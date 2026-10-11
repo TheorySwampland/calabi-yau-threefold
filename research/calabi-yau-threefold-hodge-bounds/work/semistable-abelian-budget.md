@@ -6,6 +6,8 @@ This note proves a quantitative bound for an abelian surface fibration that is s
 
 No semistable base change is used. A fibration which becomes semistable only after changing the base or the total space is outside the theorem unless the resulting polarization and canonical bundle satisfy its hypotheses separately.
 
+The subsequent [critical-locus budget](critical-locus-budget.md) gives a different original-model argument for arbitrary abelian-surface fibers: $\rho\le5c_2H+13$ for ample $H$, and $h^{2,1}\le8c_2H+13$ for very ample $H$. It uses the saturated differential and retains the residual critical scheme and multiplicity correction. The sharper identity, Euler sign, and Chern floor sixteen proved in this note remain specific to its semistable hypothesis.
+
 ## Theorem
 
 Let \(X\) be a smooth projective complex threefold with

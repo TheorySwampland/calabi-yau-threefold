@@ -4,6 +4,8 @@ Research date: 2026-10-12. Let $X$ be a smooth strict projective Calabi–Yau th
 
 The argument is complete within the stated scope. It does not bound intersecting configurations, nonnormal exceptional divisors, all higher-genus ruled exceptional divisors, or the full Picard number. In particular, it does not resolve the global Hodge question or the full [fixed-Chern question](fixed-chern.md).
 
+Follow-up estimates cover three additional subclasses: [ruled-type-iii-budget.md](ruled-type-iii-budget.md) handles disjoint smooth bundles of every positive base genus; [elliptic-ade-budget.md](elliptic-ade-budget.md) handles the specified intersecting smooth elliptic ADE configurations without vertex monodromy; and [nonnormal-type-iii-budget.md](nonnormal-type-iii-budget.md) handles rational and unramified elliptic normalization cases. They retain explicit exclusions for more general intersections, singular ruling fibers, and higher-genus nonnormal divisors. Small rays require a different mechanism: [small-ray-chern-obstruction.md](small-ray-chern-obstruction.md) gives both a sheaf obstruction and infinitely many dependent rays on a fixed polarized example.
+
 ## Elliptic statement
 
 Let $E_1,\ldots,E_n$ be pairwise disjoint exceptional divisors of primitive type-III contractions on $X$. Assume that each $E_i$ is a smooth $\mathbf P^1$-bundle over a smooth elliptic curve $C_i$. In particular, there are no reducible or multiple ruling fibres. Let $F_i$ denote a fibre and set

@@ -4,6 +4,8 @@ Date: 2026-10-12.
 
 Status: derived theorem, pending independent review. The local filling input is proved in [quotient-cap.md](quotient-cap.md). This closes the previously missing homology bound for caps arising in a noncollapsed sequence whose total curvature energy tends to zero. It does not supply a diameter bound for arbitrary Calabi–Yau threefolds.
 
+Explicit limitations are now recorded in [abelian-diameter-escape.md](abelian-diameter-escape.md), [rank-one-diameter.md](rank-one-diameter.md), and [integral-collapse-example.md](integral-collapse-example.md). Normalized diameter can diverge at fixed Chern degree on a fixed simply connected threefold, or in a rank-one family with fixed primitive very ample degree. Integral polarization alone also gives no positive local energy cost for second homology in a collapsed ball. These examples violate the diameter or noncollapse hypotheses below and have fixed Hodge numbers. They leave open the possibility of selecting a uniformly controlled representative within each deformation class.
+
 ## Statement
 
 Let $(X_i,g_i)$ be connected compact Ricci-flat Kähler threefolds with $K_{X_i}\simeq\mathcal O_{X_i}$. Suppose

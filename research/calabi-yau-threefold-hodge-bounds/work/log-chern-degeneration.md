@@ -2,6 +2,10 @@
 
 Research date: 2026-10-12. This note gives a new restriction on smooth log Calabi–Yau degenerations, including triple curves and quadruple points. The specialization and counting statements are deductions here. Their positivity and equality inputs are published theorems of Chi Li and Iwai. No uniform Hodge bound for arbitrary Calabi–Yau threefolds is claimed.
 
+The subsequent [toric logarithmic localization](toric-log-hodge-localization.md) identifies the exact Hodge correction of the full-boundary toric components with degree-two cohomology of their dual complex and its actual log-form local system. Graph-shaped toric clusters have no positive correction, including graphs with cycles; contractible clusters give restriction isomorphisms. General local-system cohomology, the cohomology of non-toric components, and interface maps remain. Thus the zero-component issue is now localized more precisely than the charge count alone.
+
+For positive-charge components formed by the stated disjoint smooth boundary-curve blowups of a toric threefold, [toric-curve-charge.md](toric-curve-charge.md) identifies the Chern class with a sum of actual exceptional sections and bounds individual logarithmic cohomology by $q-1$ and $(q^2+5q)/2$. These estimates require very ample component restrictions and do not absorb gluing cohomology on a reducible union.
+
 ## Result
 
 Let \(\pi:\mathcal X\to\Delta\) be a projective semistable degeneration of threefolds with smooth total space. Write its reduced simple normal crossing central fiber as

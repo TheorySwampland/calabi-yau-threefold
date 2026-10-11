@@ -13,15 +13,24 @@ The task instruction is [ENTRY.md](ENTRY.md), which must be read in full when re
 * [Chern energy](work/chern-energy.md): primitive very ample polarizations with fixed second-Chern pairing and vanishing normalized curvature energy on one fixed threefold.
 * [Rank-one energy](work/rank-one-energy.md): a diameter-dependent energy gap and the separate Hodge bound from the primitive second-Chern pairing.
 * [Near-flat topology](work/near-flat-topology.md): vanishing curvature energy with bounded normalized diameter bounds Betti numbers, giving Hodge boundedness at fixed Chern pairing and diameter.
+* [Abelian diameter escape](work/abelian-diameter-escape.md): fixed simply connected Beauville geometry has primitive very ample fixed-Chern polarizations with unbounded normalized diameter.
+* [Rank-one diameter escape](work/rank-one-diameter.md): primitive polarized quintics have diameter growing like the square root of a logarithm, despite fixed degree, Chern pairing, and Hodge numbers.
+* [Integral collapse](work/integral-collapse-example.md): an integral polarization does not impose a positive curvature-energy cost on homology in a collapsed metric ball.
 * [Quotient cap](work/quotient-cap.md): an exact holomorphic quotient collar forces a projective crepant filling and bounds its second homology.
 * [Fixed Chern pairing](work/fixed-chern.md): the derived Euler bound $-6c<e<15c$ and the remaining Picard-rank question.
 * [Reduced type-II budget](work/reduced-type-ii-budget.md): at pairing twelve, at most five primitive type-II exceptional divisors of any degree, including singular and nonnormal ones.
 * [Smooth logarithmic refinement](work/logarithmic-type-ii-budget.md): the equality case and sharper degree-specific counts, including at most two smooth degree-six divisors.
 * [Earlier type-II correction](work/type-ii-chern-budget.md) and [degree-six smoothing](work/degree-six-smoothing-budget.md): alternative mechanisms retained after the stronger logarithmic bound.
 * [Type-III Chern budget](work/type-iii-chern-budget.md): at pairing twelve, at most five pairwise disjoint smooth elliptic ruled exceptional divisors.
+* [Positive-genus ruled budget](work/ruled-type-iii-budget.md): at pairing twelve, at most 21 pairwise disjoint smooth projective-line-bundle exceptional divisors over curves of arbitrary positive genus.
+* [Elliptic ADE budget](work/elliptic-ade-budget.md): at pairing twelve, at most five independent rays in the specified intersecting smooth elliptic configurations.
+* [Nonnormal type-III budget](work/nonnormal-type-iii-budget.md): a combined charge for the rational and unramified elliptic normalization cases.
+* [Small-ray obstruction](work/small-ray-chern-obstruction.md): exceptional bundle modifications have the wrong Chern sign, and a fixed polarized Schoen threefold has infinitely many individually contractible disjoint small curves.
 * [Semistable abelian budget](work/semistable-abelian-budget.md): the critical-curve Chern identity, explicit Picard bound, and very ample Chern floor sixteen on an original semistable abelian-surface fibration.
+* [Critical locus budget](work/critical-locus-budget.md): original-model bounds $\rho\le5c_2H+13$ for every abelian-surface fibration, allowing arbitrary singular and nonreduced fibers.
 * [Toric Chern rank](work/toric-chern-rank.md): the bound $\rho\le c_2H$ for generic Batyrev MPCP hypersurfaces.
 * [Nef lattice budget](work/nef-lattice-budget.md): the exact cone-index bound and why fixed-variety finiteness is not a uniform rank theorem.
+* [Cubic lattice obstruction](work/cubic-lattice-obstruction.md): arbitrary-rank data saturate the cone-index bound while satisfying full Riemann–Roch, Hodge signature, and smooth almost-complex realization; no projective Calabi–Yau realization is claimed.
 * [Elliptic null contraction](work/elliptic-null-bound.md): explicit Hodge bounds for a semiample numerical-dimension-two Chern-null divisor.
 * [Heisenberg polarization](work/heisenberg-chern.md): primitive very ample pairing twelve and unbounded degree on a fixed threefold of Hodge pair $(4,0)$.
 * [Heisenberg degree congruence](work/heisenberg-progression.md): every ample pairing-twelve divisor on that model has cube $18m^3-12$, excluding the partner's proposed degree progression.
@@ -41,7 +50,10 @@ The task instruction is [ENTRY.md](ENTRY.md), which must be read in full when re
 * [Scroll obstruction](work/scroll-obstruction.md): fixed branch components and normalization at large twist.
 * [Log gluing](work/log-gluing.md): normal-bundle matching forces a weak Fano complement and bounds the twisting parameter.
 * [Logarithmic degeneration budget](work/log-chern-degeneration.md): nonnegative component charges and a double-surface bound in semistable models with the stated polarization hypotheses.
+* [Toric Hodge localization](work/toric-log-hodge-localization.md): exact dual-complex correction and cancellation of graph-shaped zero-charge toric clusters.
+* [Toric curve charge](work/toric-curve-charge.md): actual Chern-cycle representatives bound genus and individual logarithmic Hodge cohomology for disjoint boundary-curve blowups, independently of toric fan size.
 * [Triple elliptic construction](work/triple-elliptic-budget.md): an explicit projective three-component smoothing with fixed Hodge pair $(19,19)$.
+* [Mixed boundary obstruction](work/mixed-boundary-obstruction.md): actual high-genus curves on a negative anticanonical boundary cannot exceed the specified caps' normal budget; split insertions and a single automorphism correction also fail.
 * [Multicomponent gluing](work/multicomponent-gluing.md): section transport extends the twisting obstruction through arbitrary smooth K3 links.
 * [Big cap obstruction](work/big-cap-obstruction.md): a section and volume bound even when the boundary normal is not nef.
 * [Cap boundedness](work/cap-boundedness.md): the original smooth caps form a bounded family, excluding an unbounded fixed rational-curve correction.

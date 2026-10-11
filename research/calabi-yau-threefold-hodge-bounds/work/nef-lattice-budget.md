@@ -21,6 +21,8 @@ Thus a bound for the ray-lattice index and the dimension of the Chern-null face 
 
 This is an elementary restriction under the stated cone hypothesis. It is not a theorem asserting that an arbitrary Calabi–Yau nef cone is rational simplicial, nor does it assume that strict positivity of $c_2$ implies rational polyhedrality.
 
+The follow-up [cubic-lattice-obstruction.md](cubic-lattice-obstruction.md) attains equality $\rho=qc/2$ for every fixed positive even $c$, with minimum interior Chern degree exactly $c$. It adds an integral cubic, full Riemann–Roch, mixed-intersection positivity, the divisor Hodge signature, and realization by simply connected smooth almost-complex six-manifolds. A smooth cubic and local formal flop compatibility are also available. No complex or Kähler realization of the designated cone is constructed. These stronger numerical conditions therefore still do not eliminate the index parameter.
+
 ## Primary positivity theorem and its quantifier
 
 [Oguiso–Peternell, *Calabi–Yau threefolds with positive second Chern class*](https://doi.org/10.4310/CAG.1998.v6.n1.a5), Lemma 1.3 and Corollary 1.4, pp. 156–157, show that, for a **fixed** threefold $X$ on whose entire nonzero real nef cone $c_2(X)$ is strictly positive, there are only finitely many integral nef classes of $c_2$-degree below any prescribed number. Their proof is compactness of the slice of the fixed cone.

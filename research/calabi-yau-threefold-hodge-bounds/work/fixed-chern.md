@@ -10,6 +10,10 @@ There is also a global result with a metric hypothesis: [near-flat-topology.md](
 
 Additional algebraic subclasses are controlled: [type-iii-chern-budget.md](type-iii-chern-budget.md) counts disjoint smooth elliptic ruled exceptional divisors; [toric-chern-rank.md](toric-chern-rank.md) proves $\rho\le c_2H$ for generic Batyrev MPCP hypersurfaces; and [semistable-abelian-budget.md](semistable-abelian-budget.md) proves $\rho\le5c_2H-3$ on an original semistable abelian-surface fibration, with very ample Chern degree at least sixteen. None supplies the missing unrestricted Picard bound.
 
+The next batch removes the semistable-model restriction for the rank estimate: [critical-locus-budget.md](critical-locus-budget.md) gives $\rho\le5c+13$ for every original abelian-surface fibration. Type-III bounds now also cover [disjoint smooth bundles of arbitrary positive base genus](ruled-type-iii-budget.md), [specified intersecting elliptic ADE configurations](elliptic-ade-budget.md), and [rational or unramified elliptic nonnormal divisors](nonnormal-type-iii-budget.md). Arbitrary small rays cannot be counted: [a fixed polarized Schoen example](small-ray-chern-obstruction.md) has infinitely many, even individually contractible disjoint curves. Their independent numerical rank remains the relevant missing quantity.
+
+The metric condition remains substantive. [Fixed-complex Beauville polarizations](abelian-diameter-escape.md) and [rank-one quintic degenerations](rank-one-diameter.md) have fixed Chern pairing and unbounded normalized diameter while retaining fixed Hodge numbers. Likewise, [integral collapse](integral-collapse-example.md) rules out a local positive energy cost for homology without noncollapse. The [stronger cubic lattice model](cubic-lattice-obstruction.md) shows that even full Riemann–Roch, divisor Hodge signature, and smooth almost-complex realization do not remove the uncontrolled cone index. None is a projective Calabi–Yau counterexample to Hodge boundedness.
+
 ## Euler bound
 
 Let $X$ be a smooth projective complex threefold with $K_X\sim0$, and let $H$ be very ample. Put

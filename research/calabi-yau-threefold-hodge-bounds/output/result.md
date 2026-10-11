@@ -112,6 +112,10 @@ Here the $X_i$ are compact Ricci-flat Kähler threefolds with holomorphically tr
 
 Consequently, for strict projective Calabi–Yau threefolds, **bounded ample Chern pairing and bounded volume-normalized Ricci-flat diameter imply bounded Hodge numbers**, independently of polarization degree. Bounded degree is handled by Hilbert schemes; unbounded degree makes the energy tend to zero. This allows fixed-topology flat-quotient degenerations and supplies no unconditional diameter bound. See [the global theorem](../work/near-flat-topology.md) and [the local filling proof](../work/quotient-cap.md).
 
+The diameter hypothesis cannot be recovered from simple connectedness or rank one. On the fixed simply connected Beauville threefold there are primitive very ample classes with $c_2H_n=54$, $H_n^3=423+216n$, normalized diameter $\asymp n^{1/3}$, and energy $\asymp n^{-1/3}$. A different mechanism already occurs for rank-one quintics: the family $\prod x_i+t\sum x_i^5=0$ has primitive very ample $H_t$, fixed $(H_t^3,c_2H_t)=(5,50)$, and normalized diameter $\asymp\sqrt{\log(1/|t|)}$. Its fibers admit no algebraic fibration and retain Hodge pair $(1,101)$. These are limitations on a bound for every polarized member, not on the possibility of selecting a better representative within each deformation class. See [the fixed-complex-structure construction](../work/abelian-diameter-escape.md) and [the rank-one degeneration](../work/rank-one-diameter.md).
+
+Integral polarization does not repair local collapse either. An explicit Enriques Calabi–Yau family with fixed very ample numerical data has fixed-radius balls containing globally nonzero compact holomorphic curves while their curvature energy tends to zero. The collapsing balls meet only short cylinders in an elliptic factor whose total area remains integral. The example has fixed topology and infinite fundamental group; it isolates the failure of a local positive-energy charge without noncollapse. See [the complete product calculation](../work/integral-collapse-example.md).
+
 ## Fixed second-Chern pairing
 
 The fifth batch answers one existence question and separates it from Hodge boundedness. There is a **fixed** smooth strict projective Calabi–Yau threefold $Y$ and primitive very ample divisors $H_n$ with
@@ -159,9 +163,39 @@ A separate orbifold-Chern calculation bounds a class of type-III divisors that h
 
 Very ampleness gives at most $\lfloor4c/9\rfloor$ such divisors, hence at most **five at pairing twelve**. This does not count arbitrary intersecting or nonnormal type-III configurations. See [the exact localization formula and scope](../work/type-iii-chern-budget.md).
 
+Two further type-III classes are now controlled. For pairwise disjoint smooth $\mathbf P^1$-bundle exceptional divisors over curves of any genus at least one, an elementary transform of $T_X$ and a bound on its Harder–Narasimhan slope variance give
+
+\[
+\sum_i\frac{H^2E_i}{H\cdot F_i}<\frac95c.
+\]
+
+The summands are positive integers, giving at most **21** independent such fiber directions at $c=12$, with only integral ampleness assumed. For pairwise disjoint nonnormal divisors whose normalization has genus pair $(g(C),g(C'))=(0,0)$ or $(1,1)$, a separate conductor and transverse-$A_2$ calculation gives $2n_r+8n_e\le c$ under very ampleness. Thus at pairing twelve at most one selected elliptic divisor occurs, and a rational-only collection has at most five. General higher-genus nonnormal cases retain a negative branch/genus term. See [the ruled estimate](../work/ruled-type-iii-budget.md) and [the nonnormal estimate](../work/nonnormal-type-iii-budget.md).
+
+Intersections are also permitted in a specified smooth elliptic class: finite ADE configurations of projective-line bundles, with edges given by compatible sections, no triple or special-fiber intersections, and no vertex monodromy. The Cartan-matrix nef correction and orbifold charge bound their total independent fiber rank by $\lfloor4c/9\rfloor$, again at most **five at pairing twelve**. These geometric assumptions are essential to the calculation. See [the intersecting configuration theorem](../work/elliptic-ade-budget.md).
+
+Counting small rays cannot replace counting their independent classes. One fixed simply connected Schoen threefold, with a fixed very ample $H$ satisfying $H^3=c_2H=72$, has infinitely many pairwise disjoint $(-1,-1)$ curves, each individually admitting a primitive projective small contraction, and their $H$-degrees are unbounded. Their classes are necessarily dependent; simultaneous projective contractibility is not asserted. Moreover, every locally free modification of a pulled-back bundle supported on the exceptional divisors of a curve blowup has nonnegative discriminant change against the pulled-back polarization. This blocks the direct divisorial-sheaf budget method for small curves. See [the exact calculation and fixed example](../work/small-ray-chern-obstruction.md).
+
 Some additional fixed-pairing subclasses admit explicit Picard bounds. Generic Batyrev MPCP hypersurfaces satisfy $\rho\le c_2H$ because their positive integral Chern cycle has support spanning the curve lattice. An abelian-surface fibration which is already reduced normal crossing on the original smooth Calabi–Yau total space satisfies $c_2=[Z]$, with $Z$ the reduced critical curve, and $\rho\le5c_2H-3$. Very ampleness forces $c_2H\ge16$ in that semistable branch, excluding pairing twelve. See [the toric argument](../work/toric-chern-rank.md) and [the semistable fibration theorem](../work/semistable-abelian-budget.md).
 
+The abelian-surface rank bound now extends to **arbitrary fibers on the original smooth threefold**. Saturate $df$ by its divisorial zero $R=\sum(m_i-1)D_i$, and let $Z$ be the residual critical scheme. A mixed-nef Bogomolov argument for the rank-two tangent kernel gives
+
+\[
+H[Z]_1+\frac34(-R^2H)\le c,\qquad
+\sum_p(r_p-1)\le H[Z]_1,
+\]
+
+where $r_p$ counts the components of a fiber. The second term is a nonnegative weighted sum of adjacent multiplicity differences. The canonical bundle formula permits at most four nonreduced fibers; isolated critical points in the remaining reduced fibers do not change $R^1f_*\mathbb Q$. Leray and localization then give
+
+\[
+\boxed{\rho(X)\le5c+13\quad(H\text{ ample}),\qquad
+h^{2,1}(X)\le8c+13\quad(H\text{ very ample}).}
+\]
+
+No comparison with a semistable base change is needed. The critical-cycle and component inequalities also apply to K3 fibrations; the displayed total Picard estimate uses abelian general fibers. See [the complete original-model proof](../work/critical-locus-budget.md). Qualitative boundedness of the fibered class was already known, so this is an explicit fixed-pairing refinement.
+
 For a rational simplicial nef cone, its primitive ray lattice of index $q$ and its $z$ Chern-null rays give only $\rho-z\le qc/2$; a uniform bound on $q$ is missing. For a semiample Chern-null divisor of numerical dimension two, the quotient classification gives the explicit coarse bounds $(h^{1,1},h^{2,1})\le(309,21)$. Rationality and semiampleness remain genuine hypotheses. See [the lattice limitation](../work/nef-lattice-budget.md) and [the classified elliptic case](../work/elliptic-null-bound.md).
+
+The index obstruction persists after imposing much stronger numerical conditions. For every fixed positive even $c$, explicit rank-$r$ data satisfy $r=qc/2$, minimum interior Chern degree exactly $c$, integral cubic and full Riemann–Roch congruences, strictly positive mixed cone intersections, and Hodge signature $(1,r-1)$. Wall's theorem even realizes the data by simply connected smooth spin six-manifolds with an almost-complex structure having $c_1=c_3=0$. The cubic may be chosen smooth and the data locally compatible with the ordinary flop formulas. There is no complex or Kähler realization of the designated cone in this construction. Thus these standard numerical and smooth-topological constraints do not remove the index; the missing restriction must use additional algebraic geometry. See [the explicit model and exact realization scope](../work/cubic-lattice-obstruction.md).
 
 The partner's proposed smoothing degrees are $210+42r$ at pairing twelve; central Picard rank does not control generic Picard rank. The new Heisenberg example does not realize that progression: an explicit invariant integral lattice calculation and Riemann–Roch force **every** ample pairing-twelve divisor on this model to have exceptional degrees $(1,2,3)$ up to permutation and
 
@@ -327,6 +361,28 @@ Without quadruple points this becomes $6r+12k\le c$, where $r$ counts rational d
 
 The polarization condition is substantive: a semistable resolution may leave only nef restrictions, for which the stated equality classification and double-surface estimate do not automatically apply. Even with very ample restrictions, these inequalities do not yet bound all topology carried by components with zero contribution.
 
+The zero-charge toric part now has an exact cohomological description. Let $Z$ be the union of full-boundary toric components, $P$ the union of the others, $K_Z$ the dual complex of $Z$, and $L$ the rank-three local system supplied by the actual logarithmic-form identifications. With $E$ the relative logarithmic cotangent bundle on the central fiber, normalization and Serre duality give
+
+\[
+\begin{aligned}
+h^{1,1}(X_t)&\le h^1(P,E|_P)+h^2(K_Z,\textstyle\bigwedge^2L),\\
+h^{2,1}(X_t)&\le h^1(P,\textstyle\bigwedge^2E|_P)+h^2(K_Z,L).
+\end{aligned}
+\]
+
+If $K_Z$ is a graph, including one with cycles, its displayed correction vanishes. If every connected component is contractible, restriction gives isomorphisms in both Hodge groups. Arbitrarily large toric fans therefore do not themselves obstruct this cancellation. General degree-two local-system cohomology and the inherited cohomology on $P$ remain uncontrolled; no arbitrary affine subdivision or algebraic contraction is assumed. See [the exact localization sequence](../work/toric-log-hodge-localization.md).
+
+Positive-charge components obtained from a smooth toric threefold by disjoint smooth boundary-curve blowups also admit explicit bounds. Under transverse puncture and boundary-avoidance hypotheses, their logarithmic second Chern class is the sum of actual smooth exceptional sections $\Sigma_j\simeq\Gamma_j$. A very ample polarization gives $q=\sum H\Sigma_j$, which bounds the number of centers, their total genus, and their boundary punctures. The individual component cohomology satisfies
+
+\[
+h^1\Omega^1(\log B)\le q-1\quad(q>0),\qquad
+h^1\Omega^2(\log B)\le\frac{q^2+5q}{2}.
+\]
+
+At $q\le12$ these are at most $11$ and $102$. These are component estimates: cohomology on the reducible union $P$ still has additional interface terms, so no global smoothing bound follows just by summing them. See [the effective Chern cycle and residue calculation](../work/toric-curve-charge.md).
+
+An explicit mixed-boundary construction also closes one proposed way to increase the genus of normal corrections. On $S=\operatorname{Bl}_{15}\mathbb P^2$, the anticanonical elliptic curve has $T^2=-6$, and $A=2h+T$ is basepoint-free with $A^2=10$ and $A\cdot T=0$. General curves in $|mA|$ are smooth, avoid $T$, and have genus $1+5m^2$. The two actual log Calabi–Yau caps supply total normal correction exactly $A$, however, forcing $m\le1$ and total genus at most six even when the correction is split. Inserting $r$ split ruled links gives aggregate normal degree $-6r$ along $T$, so none can be added by the specified effective corrections. Changing the gluing by an automorphism can enlarge the correction class, but a single irreducible correction then violates ample matching whenever the plane class changes. This excludes these projective central fibers; it does not rule out projective nearby fibers of a nonprojective analytic degeneration. See [the construction and precise obstruction](../work/mixed-boundary-obstruction.md).
+
 ## Remaining obstruction
 
 The identity
@@ -341,4 +397,4 @@ Nikulin–Shokurov's exact large-rank result says that $\rho>40$ forces a small 
 
 The nef-divisor result sharpens the first case: at bounded Picard rank, a hypothetical unbounded sequence outside $\mathcal F^*$ must have no rational nef divisor of numerical dimension two on any smooth deformation or smooth Calabi–Yau birational model, after discarding finitely many terms. The obstruction has shifted from exceptional-surface irregularity to existence of such a divisor. Numerical dimension one remains unresolved, now with its specific higher-cohomology and positive-current obstruction isolated.
 
-The construction route must leave the completed Bini–Favale class, and the new triple-locus budget still leaves the topology of zero-contribution pieces uncontrolled. At fixed very ample second-Chern pairing, all primitive type-II divisors are now counted; the remaining Picard directions include general type-III configurations, small contractions, and directions unrelated to these exceptional loci. Any unbounded-Hodge sequence at fixed pairing must also escape every normalized diameter bound. Neither this diameter condition nor a bound on the Chern pairing is available in the unrestricted problem. The rank-one geometric obstruction, higher-rank horizontal small contractions, rationality of nef boundary directions, and numerical-dimension-one semiampleness remain separate problems. The [continuation record](../work/continuation.md) gives the next research actions. The original research goal remains active.
+The construction route must leave the completed Bini–Favale class. In broader degenerations, graph-shaped toric zero-charge clusters now cancel, but general degree-two local-system cohomology and interface contributions remain. At fixed very ample second-Chern pairing, all primitive type-II divisors and the stated type-III subclasses are counted; general type-III configurations and the independent span of small rays remain uncontrolled. Any unbounded-Hodge sequence at fixed pairing must escape every normalized diameter bound, yet actual fixed-topology examples show that this escape alone implies neither Hodge growth nor an algebraic fibration. A uniform bound on the Chern pairing is also absent. The rank-one geometric obstruction, higher-rank horizontal small contractions, rationality of nef boundary directions, and numerical-dimension-one semiampleness remain separate problems. The [continuation record](../work/continuation.md) gives the next research actions. The original research goal remains active.

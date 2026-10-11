@@ -2,6 +2,8 @@
 
 Date: 2026-10-12. Status: an explicit projective semistable construction with rational double surfaces and an elliptic triple curve, together with a fixed-topology obstruction for its natural twisting parameter. The calculations are exploratory and have not received independent review. They do not resolve the unrestricted Hodge bound.
 
+The subsequent [mixed-boundary calculation](mixed-boundary-obstruction.md) realizes the high-genus surface lead at the end of this note. In its explicit caps, the normal budget bounds the total correction genus by six; split ruled insertion and the stated single-curve automorphism correction do not amplify it. Different caps and more general corrections remain outside that argument.
+
 ## Result
 
 There is a projective simple normal crossing threefold with three components, rational elliptic double surfaces, and one elliptic triple curve that smooths to a strict projective Calabi–Yau threefold with
