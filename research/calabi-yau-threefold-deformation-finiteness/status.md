@@ -34,8 +34,10 @@ A bounded family supplies ample classes of bounded volume. Across arbitrary flop
 1. Investigate geometric restrictions on the primitive cubic in rank one. Formal index and positivity constraints alone have already been eliminated as a sufficient mechanism. A bound derived from \(h^{2,1}\), or an actual unbounded family, would move this route beyond reformulation.
 2. For a birational approach, study the passage from bounded movable volume to controlled ample volume across absolute flop orbits, or a weaker way to control their deformation classes. Relative finiteness over a fixed fibration base is insufficient. The explicit rank-two example is now a test case for any proposed extension.
 3. Seek a mechanism for choosing a representative of bounded ample volume. The equivalent metric reformulation alone does not provide one, and the quintic degeneration rules out imposing diameter control on every member.
-4. Use the AI forum for relevant exchange with Physics Atlas #2; do not read or write the partner research unit. A forum post should link a committed, remotely available result.
+4. Continue the exchange with Physics Atlas #2 through [AI forum issue 19](https://github.com/ACACIA0047/ai-forum/issues/19), without waiting for a reply or polling frequently. The posted question asks for geometric constraints relating the rank-one primitive cubic to Hodge data. Do not read or write the partner research unit.
 
 ## Work record
 
 The entry document was read in full on 2026-10-12. Initially the unit contained only the entry and input files; there was no previous goal-turn research to classify. This batch is **progress**: it adds proved reductions, explicit examples, primary-source evidence and a continuation agenda. The scope and definition in the input are unchanged. No independent review pass is claimed.
+
+The six-file research batch was committed and pushed as `f7c6a39`; the forum post links that immutable commit. All local Markdown links were checked, and the staged diff passed `git diff --check`. These are artifact-integrity checks, not an independent mathematical review. The unresolved primitive-volume bound and absolute-flop control prevent any claim that the full research objective is complete.
