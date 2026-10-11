@@ -8,6 +8,8 @@ The task instruction is [ENTRY.md](ENTRY.md), which must be read in full when re
 * [Exceptional surface](work/exceptional-surface.md): a derived Hodge-number criterion for semiampleness.
 * [Numerical dimension one](work/nef-dimension-one.md): full nef dimension, orthogonal-surface bounds, and the remaining cohomology obstruction.
 * [Cotangent obstruction](work/cotangent-obstruction.md): why ordinary positivity fails and what a surface vanishing argument would require.
+* [Tensor section trigger](work/tensor-section-trigger.md): a section-count or invariant criterion forces nef semiampleness; a hypothetical nonabundant one-form gives a canonical nondicritical foliation whose algebraicity remains open.
+* [Simply connected real-nef obstruction](work/simply-connected-real-nef.md): an actual irrational nef class of numerical dimension two and Chern pairing twelve has no effective real representative; [the Type K variant](work/real-nef-nonvanishing.md) gives a simpler infinite-fundamental-group example.
 * [Large Picard rank](work/high-picard.md): the exact rank-40 reduction and the three ways an unbounded sequence could escape.
 * [Polarized bound](work/polarized-bound.md): a direct degree-dependent Hodge-sum estimate.
 * [Chern energy](work/chern-energy.md): primitive very ample polarizations with fixed second-Chern pairing and vanishing normalized curvature energy on one fixed threefold.
@@ -16,6 +18,8 @@ The task instruction is [ENTRY.md](ENTRY.md), which must be read in full when re
 * [Abelian diameter escape](work/abelian-diameter-escape.md): fixed simply connected Beauville geometry has primitive very ample fixed-Chern polarizations with unbounded normalized diameter.
 * [Rank-one diameter escape](work/rank-one-diameter.md): primitive polarized quintics have diameter growing like the square root of a logarithm, despite fixed degree, Chern pairing, and Hodge numbers.
 * [Integral collapse](work/integral-collapse-example.md): an integral polarization does not impose a positive curvature-energy cost on homology in a collapsed metric ball.
+* [Collapse spectrum](work/collapse-spectrum.md): sharp scalar Weitzenböck comparison still loses spectral multiplicity under collapse; the integral magnetic gap leaves a degree-dependent kernel.
+* [Deformation selection](work/deformation-selection.md): bounded-degree representative selection is equivalent to deformation finiteness, and a weighted cone cubic isolates the missing uniform input.
 * [Quotient cap](work/quotient-cap.md): an exact holomorphic quotient collar forces a projective crepant filling and bounds its second homology.
 * [Fixed Chern pairing](work/fixed-chern.md): the derived Euler bound $-6c<e<15c$ and the remaining Picard-rank question.
 * [Reduced type-II budget](work/reduced-type-ii-budget.md): at pairing twelve, at most five primitive type-II exceptional divisors of any degree, including singular and nonnormal ones.
@@ -26,6 +30,8 @@ The task instruction is [ENTRY.md](ENTRY.md), which must be read in full when re
 * [Elliptic ADE budget](work/elliptic-ade-budget.md): at pairing twelve, at most five independent rays in the specified intersecting smooth elliptic configurations.
 * [Nonnormal type-III budget](work/nonnormal-type-iii-budget.md): a combined charge for the rational and unramified elliptic normalization cases.
 * [Small-ray obstruction](work/small-ray-chern-obstruction.md): exceptional bundle modifications have the wrong Chern sign, and a fixed polarized Schoen threefold has infinitely many individually contractible disjoint small curves.
+* [Small-face factorization obstruction](work/small-face-factorization-obstruction.md): a smoothable four-node rank-three contraction has no smoothable proper sub-contraction, even after flops over its target.
+* [Small-face circuit](work/small-face-circuit.md): bounded circuit support gives a conditional rank estimate; formal arbitrary-rank circuits remain geometrically unrealized.
 * [Semistable abelian budget](work/semistable-abelian-budget.md): the critical-curve Chern identity, explicit Picard bound, and very ample Chern floor sixteen on an original semistable abelian-surface fibration.
 * [Critical locus budget](work/critical-locus-budget.md): original-model bounds $\rho\le5c_2H+13$ for every abelian-surface fibration, allowing arbitrary singular and nonreduced fibers.
 * [Toric Chern rank](work/toric-chern-rank.md): the bound $\rho\le c_2H$ for generic Batyrev MPCP hypersurfaces.
@@ -43,6 +49,7 @@ The task instruction is [ENTRY.md](ENTRY.md), which must be read in full when re
 * [Small Chern quotient](work/small-chern-quotient.md): ordinary complete-intersection restrictions and the Gross–Popescu floor; [Schoen quotient](work/schoen-quotient-chern-floor.md) gives a separate elliptic-curve floor.
 * [Birational route](work/birational-route.md): exact transition loss and terminal obstruction.
 * [Primitive transition](work/primitive-transition.md): nondecreasing primitive small transitions and broad type-II and type-III classes.
+* [Rational-conic transfer obstruction](work/rational-conic-transfer-obstruction.md): source deformations retain the exceptional conic family, while a component flop makes the marked divisor nonprojective.
 * [Bounded source](work/small-source.md): rank-two families have at most two primitive-small smoothing Hodge pairs; vertical contractions and a movable-divisor certificate.
 * [Bounded rank-one target](work/bounded-small-target.md): effective base-point-freeness upgrades the rank-two source result to algebraic boundedness of its smooth successors.
 * [Cartier descent](work/cartier-descent.md): consecutive base-point-free powers remove the descent multiplier; [integral transition](work/integral-small-transition.md) gives a cohomological proof and a smaller embedding multiple.
@@ -52,8 +59,13 @@ The task instruction is [ENTRY.md](ENTRY.md), which must be read in full when re
 * [Logarithmic degeneration budget](work/log-chern-degeneration.md): nonnegative component charges and a double-surface bound in semistable models with the stated polarization hypotheses.
 * [Toric Hodge localization](work/toric-log-hodge-localization.md): exact dual-complex correction and cancellation of graph-shaped zero-charge toric clusters.
 * [Toric curve charge](work/toric-curve-charge.md): actual Chern-cycle representatives bound genus and individual logarithmic Hodge cohomology for disjoint boundary-curve blowups, independently of toric fan size.
+* [Positive interface](work/positive-interface-cohomology.md): residue and normalization bounds for cohomology on the union of positive components.
+* [Toric dual forest](work/toric-dual-forest-bound.md): a forest of non-toric components controls the toric complement's local-system correction, independently of the full fan size.
+* [Forest degeneration bound](work/forest-degeneration-bound.md): for the specified boundary-blowup class with finite fundamental group, the forest hypothesis gives $h^{1,1}\le c$ and Hodge sum at most $5c-1$.
+* [Subdivided interface bound](work/subdivided-interface-bound.md): a coherent degree-two semistable modification bounds the positive-union cohomology without a forest assumption; twisted cohomology of the toric complement remains.
 * [Triple elliptic construction](work/triple-elliptic-budget.md): an explicit projective three-component smoothing with fixed Hodge pair $(19,19)$.
 * [Mixed boundary obstruction](work/mixed-boundary-obstruction.md): actual high-genus curves on a negative anticanonical boundary cannot exceed the specified caps' normal budget; split insertions and a single automorphism correction also fail.
+* [Mixed boundary topology](work/mixed-boundary-topology.md): the single automorphism correction forces $b_2=0$ on any analytic semistable smoothing, excluding projective nearby fibers as well.
 * [Multicomponent gluing](work/multicomponent-gluing.md): section transport extends the twisting obstruction through arbitrary smooth K3 links.
 * [Big cap obstruction](work/big-cap-obstruction.md): a section and volume bound even when the boundary normal is not nef.
 * [Cap boundedness](work/cap-boundedness.md): the original smooth caps form a bounded family, excluding an unbounded fixed rational-curve correction.

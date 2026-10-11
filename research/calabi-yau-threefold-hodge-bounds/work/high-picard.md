@@ -46,7 +46,11 @@ In case 1, the derived numerical-dimension-two theorem in [exceptional-surface.m
 
 In case 2, primitive conifold monotonicity would be useful only after proving smoothing and suitable endpoint coverage. A flop alone preserves both $\rho$ and $s$ and need not reduce the problem.
 
+The later [four-node Schoen example](small-face-factorization-obstruction.md) shows that a smoothable simultaneous face can have every proper sub-contraction unsmoothable, even after flops over the same target. A [circuit-support estimate](small-face-circuit.md) isolates one possible additional rank input, without supplying a uniform geometric bound.
+
 In case 3, finite polyhedrality would resolve rationality, but has not been established for arbitrary members. Numerical dimension, nef dimension, and semiampleness remain distinct. The nef-dimension results in [nef-dimension-one.md](nef-dimension-one.md) refine the last issue without producing the rational class.
+
+Even positive Chern pairing for the individual real class does not give numerical effectivity: [an actual simply connected example](simply-connected-real-nef.md) has an irrational nef $D$ with $D^3=0$, $\nu(D)=2$, and $c_2D=12$, but no effective real representative. Its Chern functional is not strictly positive on the full nonzero nef cone, so that stronger condition remains separate.
 
 ## Research implication
 
