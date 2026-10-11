@@ -235,6 +235,8 @@ This obstruction does not contradict the positive local parameter: a flat global
 
 The later [two-block calculation](section-ring-smoothing.md) exhibits additional joining directions, an exact flat family using them, and explicit mixed obstructions with some internal directions. That family still retains its gluing quartic. The mixed obstructions do not exclude every compatible combination, so they do not settle the full smoothing problem.
 
+The subsequent [compatible matrix construction](section-ring-compatibility.md) removes every persistent cross-block monomial and the gluing quartic for the smaller sphere \(C_6\#C_6\). It gives an actual flat projective smoothing to a smooth intersection of four quadrics. This solves compatibility in that example; its larger-matrix analogue has the wrong codimension, so no smoothing of \(K_r\) follows.
+
 ## Reproduction and scope
 
 [section-ring-global-calculation.py](section-ring-global-calculation.py) uses the standard library and the existing local calculation. Run it from any directory with the appropriate path; from the repository root:
