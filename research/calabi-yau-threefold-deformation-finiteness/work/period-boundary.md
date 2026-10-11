@@ -137,6 +137,8 @@ Doran–Morgan go further and classify the symplectic representations with these
 
 ## Research consequence
 
+The continuation [period-integrality.md](period-integrality.md) strengthens the global restriction: any fixed algebraic curve, or compact set of pointed curves of fixed type, bounds the peripheral invariant in rank four. It also exhibits unbounded invariant self-dual lattices for one fixed rational local representation, and proves why global semisimplicity prevents that phenomenon. A sequence with unbounded invariant must therefore degenerate its global pointed bases if their topological type remains fixed.
+
 A mirror-period strategy would need more than bounded Hodge dimensions and the existence of a maximally unipotent point. To use the bound above for the rank-one geometric problem, one would have to establish an appropriate global family for every relevant mirror, control its boundary type, and identify the integral monodromy invariant with the original primitive ample cubic with controlled index. None of these universal steps is supplied here.
 
 The local construction and global determinant bound together indicate a specific direction: seek a uniform bound on global degeneration complexity or a substitute for the rank-one monodromy coupling. Simply strengthening the local axioms from Riemann–Roch integrality to a polarized integral variation does not remove the unbounded direction.

@@ -8,7 +8,7 @@ There is an explicit Kustin–Miller presentation that grows
 \quad\longrightarrow\quad
 \partial C_4(n)\#\partial C_4(m+1),\qquad n,m\ge6.
 \]
-This is an algebraic extension of the [Huneke–Ulrich construction](section-ring-hu.md) at the level of Stanley–Reisner rings. It identifies a precise deformation-of-pairs problem for the next case. It does not yet provide another smoothing: the immediate homogeneous hyperplane family retains components and stays reducible.
+This is an algebraic extension of the [Huneke–Ulrich construction](section-ring-hu.md) at the level of Stanley–Reisner rings. The immediate homogeneous hyperplane family retains components and stays reducible, so the general presentation alone supplies no further smoothing. The compatible-pair problem has subsequently been solved for \(C_7\#C_7\) in [section-ring-continuation.md](section-ring-continuation.md); the general \((n,m)\) boundary remains unchanged.
 
 The presentation below is derived here by adapting the cyclic construction of [Böhm–Papadakis, Lemma 3.2 and Theorem 3.3](https://doi.org/10.18910/6731). The Gorenstein unprojection input is [Papadakis–Reid, Theorem 1.5 and Remark 1.3](https://arxiv.org/pdf/math/0011094).
 

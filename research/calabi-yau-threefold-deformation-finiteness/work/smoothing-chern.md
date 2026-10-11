@@ -226,4 +226,6 @@ the required Calabi–Yau Hilbert polynomial. Thus fixed Betti numbers, simple c
 
 ## Remaining condition
 
+The continuation [smoothing-zero-local.md](smoothing-zero-local.md) proves \(b_2(M)\ge1\) by a nonzero residue period, and hence identifies every algebraic zero-charge polygon-cone smoothing with the toric equality case. [smoothing-zero-class.md](smoothing-zero-class.md) expresses the remaining Picard obstruction through the global sheaf of local Cartier relations. [smoothing-zero-affine.md](smoothing-zero-affine.md) gives the exact multiplicative compatibility that would remove the missing three-dimensional affine shear, while retaining its unproved marked node-parameter identification.
+
 The most concrete unrestricted route is now the nonnegative budget (1), (13): prove that the \(4+r\) cyclic summands cannot all carry zero-charge local smoothings compatibly. The local torus construction prevents proving that assertion from valence alone. A uniform bound for the Chern-class order in (6), under the special hypothesis \(c_2H=12\), would provide a different route. The primitive Pfaffian example excludes automatic extension, but does not exclude such a low-Chern bound.

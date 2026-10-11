@@ -265,8 +265,10 @@ Even the special case \(\delta_1=0\), which would give \(\alpha(S)\le37\), is no
 
 ## Remaining gap
 
+The continuation [rank-one-positive-module.md](rank-one-positive-module.md) closes the multiplication-cokernel gap for a general smooth section under these same primitive hypotheses: all negative tangent groups vanish, all positive multiplication maps are surjective, and \(\alpha(S)=1\) without assuming projective normality. The remaining degree problem is the degree-one positive cotangent module and its length, or a further geometric restriction on the actual extension.
+
 The statements above impose concrete geometric requirements on every rank-one candidate: stable restricted tangent bundle, a uniformly bounded decreasing negative-tangent cohomology sequence, sufficiently large intrinsic surface deformation space, and the exact canonical-extension formula. They are compatible with \(d\to\infty\).
 
-To turn this route into an exclusion, one would need an additional theorem forcing failure of one of these requirements for canonical surfaces with \(K_S^2=6p_g(S)\) and \(c_2(S)-K_S^2=12\), or a theorem controlling \(\delta_1\) together with a degree-sensitive lower bound on the extension invariant. Generality in a Brill–Noether or Petri moduli space is not available. The elementary surface Chern inequalities also do not provide the missing input.
+To turn this route into an exclusion after the continuation, one would need a degree-sensitive restriction on canonical surfaces with \(K_S^2=6p_g(S)\), \(c_2(S)-K_S^2=12\), and the now-forced extension invariant one. Controlling \(\delta_1\) alone is no longer a remaining task. Generality in a Brill–Noether or Petri moduli space is not available. The elementary surface Chern inequalities also do not provide the missing input.
 
 The proof and numerical constants in this note come from the explicit derivations above. The external inputs used here are finite fundamental group from the already established unit result, Ricci-flat holonomy and tangent stability, Bogomolov's inequality, standard logarithmic deformation theory, and Riemann–Roch.

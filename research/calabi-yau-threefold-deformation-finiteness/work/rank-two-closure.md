@@ -177,6 +177,8 @@ The result applies to the two-rigid-divisor seeds and the specified sectioned el
 
 ## Scope of the remaining problem
 
+The continuation [rank-two-fibration.md](rank-two-fibration.md) applies this commutation to the bounded actual-fibration class. Its entire rank-two alternating closure reduces to finitely many fixed absolute birational orbits. The missing input is finiteness on those fixed orbits, without an additional family-uniform requirement.
+
 The commutation argument controls the relation between deformation and birational operations; it does not establish finiteness of \(\mathscr R(X)\) for an arbitrary starting threefold. In rank two, the still-unresolved input from this exploration is the actual geometry of finite-\(\operatorname{Bir}\) classes with a possible irrational non-big movable boundary and no established cone theorem.
 
 For the main global problem, even finiteness of each individual alternating closure would leave the number of such closures uncontrolled. The result proves that alternating the two operations is not an additional source of infinitely many classes once one seed's birational orbit has finite deformation image. A global finiteness proof still needs finitely many seeds or an independent uniform bound covering all components.

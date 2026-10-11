@@ -179,3 +179,5 @@ The script completed successfully over \(\mathbf Q\) in approximately \(0.29\) s
 ## Extension boundary
 
 [section-ring-unprojection.md](section-ring-unprojection.md) gives an explicit Kustin–Miller presentation growing \(C_n\#C_m\) to \(C_n\#C_{m+1}\). Its straightforward homogeneous hyperplane family remains reducible. Turning that presentation into another smoothing requires a compatible deformation of the base ring, its center, and the unprojection map. The actual smoothing above does not by itself supply those additional data.
+
+[section-ring-continuation.md](section-ring-continuation.md) constructs those additional data for \(C_7\#C_7\), producing a smooth degree-\(26\) Calabi–Yau threefold. The general connected-sum continuation remains unresolved.

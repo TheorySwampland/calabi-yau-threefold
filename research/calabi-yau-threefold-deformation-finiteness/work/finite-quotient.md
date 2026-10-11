@@ -288,6 +288,8 @@ Cone geometry can supply missing information in other settings. For example, [Ca
 
 ## Remaining target
 
-Assuming finitely many simply connected deformation classes, a failure of the desired reduction can now only remain among quotients of Picard rank at least two, with bounded finite fundamental-group order and a finite list of cubic and \(c_2\) forms.
+The continuation [quotient-family.md](quotient-family.md) proves finite quotient diffeomorphism types in every rank and extends the deformation-finiteness conclusion to quotient Picard rank two. The remaining complex deformation issue is therefore rank at least three under the covering-finiteness hypothesis. The stronger algebraic boundedness conclusion in arbitrary rank is still unproved.
 
-A sufficient additional theorem would bound the volume of some ample integral class on each quotient in that finite numerical list, or provide a uniform equivariant polarization construction for the source families. The rank-one argument proves this additional step in rank one. Neither the Euler-characteristic order bound, birational finite-group boundedness, nor numerical arithmetic conjugacy supplies it in general.
+Assuming finitely many simply connected deformation classes and incorporating that continuation, a failure of the desired deformation-finiteness reduction can only remain among quotients of Picard rank at least three, with bounded finite fundamental-group order and a finite list of smooth manifolds and cubic and \(c_2\) forms.
+
+A sufficient additional theorem would bound the volume of some ample integral class on one representative of each quotient deformation class in that finite numerical list, or provide finitely many global equivariant families meeting all actions. The rank-one argument here gives the stronger algebraic boundedness result in rank one. The continuation establishes deformation finiteness in rank two. Neither the Euler-characteristic order bound, birational finite-group boundedness, nor numerical arithmetic conjugacy supplies the higher-rank complex conclusion.

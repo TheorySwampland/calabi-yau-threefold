@@ -143,6 +143,8 @@ Therefore \(r\ge9\) is impossible in the stated class.
 
 ## Scope
 
+The later [zero-charge analysis](smoothing-zero-local.md) classifies the transverse equality case without assuming the original toric framework. The [affine continuation](smoothing-zero-affine.md) isolates the additional marked node-parameter compatibility required to reconstruct the full three-dimensional affine charts. It proves conditional shear cancellation, but does not remove that compatibility hypothesis or extend the preceding bound to arbitrary projective smoothings.
+
 The subsequent [modification analysis](smoothing-modification.md) gives actual projective quintic smoothings that fail the original-stratum toricity hypothesis, including after finite base change. The [metric and skeleton theorems](metric-skeleton.md) provide torus fibrations without the required identification of their affine cells with the original polarized complex. The separate [local Euler budget](smoothing-chern.md) holds without toric hypotheses, but zero-charge local smoothings at arbitrary polygonal valence prevent a purely local positivity replacement.
 
 This excludes all sufficiently large members of the proposed family as central fibers of Gross–Siebert toric degenerations with the original component and stratum structure. It allows arbitrary positive integral thickness in local equations such as \(uv=t^m\), so it is independent of the first-order obstruction at the double plane \(012\). The monodromy coefficients \(n_\tau\) are not those thicknesses.
