@@ -123,7 +123,7 @@ These cases may be added to the zero-loss arrows of the conditional theorem, pro
 \frac{b_2(E)-b_3(E)+b_3(M)-b_2(M)-3}{2}.
 \]
 
-The singular and nonnormal exceptional cases require further inequalities before this expression has a controlled sign. General type III also needs care: the Picard number of a smoothing need not equal that of the singular target, as the elliptic-scroll example already shows.
+The follow-up [primitive transition sign](primitive-transition.md) resolves the type-II sign for every normal low-degree smoothing and constructs a nondecreasing compatible branch for every smoothable high-degree type-II contraction, including nonnormal degree seven. It also proves $e(X)-e(Y)=28-4E^3$ and $\Delta S\geq12-2E^3\geq0$ for every rational type-III smoothing with $E^3\leq6$, including nonnormal divisors. Positive-genus type III admits a compatible nondecreasing branch by deformation to a primitive small contraction or an isomorphism. Arbitrary other high-degree type-II branches and the exceptional rational type-III degrees seven and eight remain open in these notes. The type-III proof uses only $h^{1,1}(Y)\geq h^{1,1}(X)-1$, since equality fails for an elliptic scroll.
 
 ## Primitive geometry
 

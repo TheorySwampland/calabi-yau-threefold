@@ -1,6 +1,6 @@
 # Current research result
 
-Date: 2026-10-12. Status: the unrestricted proposition is **unresolved**. Two exploration batches have produced reductions and construction obstructions, not a proof of the proposition or its negation. The arguments are research deductions from the cited sources and have not received a separate independent review.
+Date: 2026-10-12. Status: the unrestricted proposition is **unresolved**. The exploration has produced reductions and construction obstructions, not a proof of the proposition or its negation. The arguments are research deductions from the cited sources and have not received a separate independent review.
 
 ## Proposition
 
@@ -45,6 +45,18 @@ The argument preserves the nef divisor on a very general deformation and removes
 
 This is a derived result recorded for subsequent independent review, not a claimed new theorem of the cited authors. Its substantial limitation is the existence of $D$: Picard-rank-one threefolds have no such class. See [the full argument and exact literature dependencies](../work/exceptional-surface.md).
 
+The numerical-dimension-one case has now been narrowed as well. A nonsemiample rational nef divisor with $\nu(D)=1$ must have **nef dimension** $n(D)=3$. Its orthogonal prime surfaces number at most $\rho-2$, and their resolution irregularities are at most one on suitable general moduli. Nevertheless, the residual formula is
+
+\[
+\frac{e(X)}2
+=h^1\bigl(\Omega_X^1(mD)\bigr)-h^2\bigl(\Omega_X^1(mD)\bigr)
+\qquad(|m|\gg0).
+\]
+
+Negative Euler characteristic can therefore remain in the higher cohomology; the numerical-dimension-two Euler formula cannot be reused. Equivalently, semiampleness would follow from a positive current in $c_1(D)$ with one positive Lelong number, while nonsemiampleness forces all these numbers to vanish. See [the derived restrictions and exact missing implication](../work/nef-dimension-one.md).
+
+The natural cotangent-positivity shortcut is unavailable: for every twist by $D$, a mixed Segre intersection shows that $\Omega_X^1(mD)$ is not nef. Restriction to an ample surface instead gives an exact criterion involving a surface cohomology group and a conormal connecting map; genericity alone establishes neither required condition. See [the calculation and surface criterion](../work/cotangent-obstruction.md).
+
 ## A direct numerical estimate
 
 For any very ample $H$ on a target threefold,
@@ -80,6 +92,15 @@ This reduction cannot silently replace arbitrary transitions with primitive ones
 
 See [the transition formula, example, and exact divisorial scope](../work/birational-route.md).
 
+The sign-controlled class now extends substantially beyond nodal and smooth-divisor examples:
+
+* Every smoothable primitive small contraction has a nondecreasing Hodge sum, including nonnodal targets.
+* For type II with a normal divisor of degree at most four, every smoothing is nondecreasing. For smoothable high-degree contractions, Gross's local construction supplies a compatible branch with the smooth-del-Pezzo Hodge change. The nonnormal degree-seven case has exactly $(\Delta h^{1,1},\Delta h^{2,1})=(-1,1)$.
+* For rational type III with $d=E^3\le6$, an intrinsic cotangent calculation, including the nonnormal case by deformation, gives $e(X)-e(Y)=28-4d$ for every smoothing. The Picard lower bound gives $\Delta s\ge12-2d\ge0$.
+* Positive-genus type III admits a compatible nondecreasing branch by deformation to a primitive small contraction or an isomorphism.
+
+Rational type III of degree seven or eight remains a sign-and-smoothability gap. Arbitrary high-degree type-II branches are also unclassified, although the existence of a chosen nondecreasing branch suffices for a directed-path argument. Endpoint coverage remains independent of these sign statements. See [the proof and exact component scope](../work/primitive-transition.md).
+
 ## Construction obstruction
 
 The following proposed parameter increases fail for explicit geometric reasons.
@@ -107,9 +128,28 @@ A smooth projective complementary component $Z$, with one anticanonical K3 bound
 (-K_Z)^3=4n+2.
 \]
 
-The canonical weak Fano volume bound $(-K_Z)^3\le72$ therefore gives $n\le17$. An unchanged Bini–Favale component with $n\ge18$ has no such complement. This excludes the unbounded tail in this two-component projective semistable construction; it does not exclude arbitrary multicomponent or nonsemistable degenerations.
+The canonical weak Fano volume bound $(-K_Z)^3\le72$ therefore gives $n\le17$. An unchanged Bini–Favale component with $n\ge18$ has no such two-component complement.
 
 See [the complete obstruction](../work/log-gluing.md), [the boundary calculation](../work/log-gluing-normal.md), and [the separate projectivity condition](../work/log-gluing-projectivity.md).
+
+The cap argument now also allows a non-nef normal bundle of the form $A+E$, where $A$ is ample and globally generated and $E$ is effective. A derived reduction to a canonical weak Fano model gives
+
+\[
+A^2\le\operatorname{vol}(-K_Z)\le72,
+\qquad h^0(D,A)+1\le h^0(Z,-K_Z)\le39.
+\]
+
+The smooth irreducible anticanonical boundary controls discrepancies in this reduction; bigness alone would not suffice. For $A=L_n$ this again forces $n\le17$, regardless of the effective correction. See [the complete cap proof](../work/big-cap-obstruction.md).
+
+These arguments extend to **every finite semistable gluing in the smooth disjoint-K3-boundary class**. Assume smooth projective components, K3 double surfaces, no triple intersections, trivial dualizing sheaf, and matching inverse normal bundles. Connectedness forces the dual graph containing the Bini–Favale component to be a chain. Each internal component is birationally linked over a K3 surface. Its two normal bundles need not be inverse, but a restriction-of-sections argument transports the same globally generated ample summand $L_n$ across every link. The final cap must consequently have normal $L_n+E$ with $E\ge0$, so the cap bound again yields
+
+\[
+\boxed{n\le17.}
+\]
+
+Ordinary smooth boundary-curve blowups of the initial Bini–Favale component do not evade the result. No bound is asserted here for singular components, non-K3 double surfaces, triple intersections, or all topological modifications at a fixed $n$. See [the full multicomponent theorem](../work/multicomponent-gluing.md) and [the section-transport lemma](../work/multicomponent-link.md).
+
+The original smooth caps themselves form a bounded family. Indeed, bigness and two smooth anticanonical members $D,D_1$ give the uniformly $1/2$-lc log Calabi–Yau pair $(Z,(D+D_1)/2)$ with big boundary, to which Birkar's boundedness theorem applies. Their Hodge numbers and raw anticanonical cubics therefore range over finite sets. This also excludes unbounded repetition of the explicit rational-curve correction $L_n+mR$: its raw square is $4n+2+4nm-2m^2$, which tends to minus infinity for fixed $n$. This is a qualitative bound on $m$, not a numerical maximum or a bound on all internal chains. See [the bounded-cap deduction](../work/cap-boundedness.md).
 
 ## Remaining obstruction
 
@@ -121,6 +161,8 @@ s=2\rho-\frac{e(X)}2
 
 separates two necessary controls: Picard rank above and Euler characteristic below. Even a theorem forcing fibrations at large Picard rank would leave complex-moduli growth at bounded Picard rank, especially rank one, untreated.
 
-The nef-divisor result sharpens the residual problem: at bounded Picard rank, a hypothetical unbounded sequence outside $\mathcal F^*$ must have no rational nef divisor of numerical dimension two on any smooth deformation or smooth Calabi–Yau birational model. The obstruction has shifted from exceptional-surface irregularity to existence of such a divisor. Numerical dimension one with $c_2\cdot D=0$, irrational nef boundaries, and rank one remain untreated.
+Nikulin–Shokurov's exact large-rank result says that $\rho>40$ forces a small extremal ray or a nonzero **real** nef class of cube zero. It supplies no automatic rationality, semiampleness, or smoothing. Consequently a hypothetical unbounded sequence has a subsequence in one of three cases: bounded rank with $e\to-\infty$; unbounded rank with a small contraction; or unbounded rank with a real cubic-zero nef boundary and no small contraction. See [the precise escape alternative](../work/high-picard.md).
 
-The construction route now needs a substantive change to escape the two-component gluing obstruction: modified normal classes, genuinely different multicomponent geometry, or a different source of projective smoothings. No such construction is available. The [continuation record](../work/continuation.md) gives the next research actions. The original research goal remains active.
+The nef-divisor result sharpens the first case: at bounded Picard rank, a hypothetical unbounded sequence outside $\mathcal F^*$ must have no rational nef divisor of numerical dimension two on any smooth deformation or smooth Calabi–Yau birational model, after discarding finitely many terms. The obstruction has shifted from exceptional-surface irregularity to existence of such a divisor. Numerical dimension one remains unresolved, now with its specific higher-cohomology and positive-current obstruction isolated.
+
+The construction route now needs to leave the smooth disjoint-K3-boundary class to use the unbounded Bini–Favale parameter. Adding links or ordinary boundary-curve blowups does not suffice. A separate unresolved possibility is unbounded topology in arbitrary internal chains at a fixed allowed $n$; cap boundedness also eliminates the explicit repeated fixed-rational-curve correction, but does not yet control every such chain. The [continuation record](../work/continuation.md) gives the next research actions. The original research goal remains active.
