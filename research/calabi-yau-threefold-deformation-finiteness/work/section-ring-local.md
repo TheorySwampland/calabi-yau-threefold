@@ -2,7 +2,7 @@
 
 Every affine vertex chart of the family in [section-ring.md](section-ring.md) is smoothable. An explicit finite-type flat family smooths each chart to a three-dimensional torus. Thus unrestricted local nonsmoothability cannot rule out the proposed projective schemes. The remaining local approach must control which deformations arise from the projective scheme, including their higher-order terms.
 
-The toric construction below is a complete argument. The first-order restriction calculation is exact for the four computed examples. The proposed projective obstruction is conditional on a premise about the full deformation that has not been established.
+The toric construction below is a complete argument. The first-order restriction calculation is exact for the four computed examples. The proposed projective obstruction is conditional on additional compactification hypotheses. The subsequent [global calculation](section-ring-global.md) constructs positive local parameters at second order in an actual flat projective family, so the proposed universal nonpositive premise is false. The [torus-chart obstruction](toric-chart-obstruction.md) separately shows that the particular affine torus families below cannot themselves be restrictions of a smooth projective CY smoothing.
 
 ## Construction
 
@@ -165,4 +165,4 @@ because a smooth projective surface has \(b_2\ge1\). Thus \(n\ge10\) is incompat
 
 A genuinely nonpositive deformation for the standard grading is a candidate for such a homogenization. Neither the required homogenization nor its application to the projective family has been proved here. In particular, the first-order restriction to \(d=0,1\) does **not** show that every higher-order term stays in the nonpositive deformation family. Such terms can introduce positive cotangent degrees even when the tangent image has none.
 
-Consequently the bound cannot presently be applied to \(n=34+7r\) to deduce that \(Z_r\) is nonsmoothable. The missing premise is control of the full induced deformation and its compactification. The explicit unrestricted affine smoothing above remains valid regardless of that premise.
+Consequently the bound cannot be applied to every projective deformation of \(Z_r\) with \(n=34+7r\). The [explicit higher-order family](section-ring-global.md) disproves the universal nonpositive premise; the conditional compactification statement itself remains valid. The unrestricted affine smoothing above also remains valid, while the existence of a global projective smoothing is unresolved.

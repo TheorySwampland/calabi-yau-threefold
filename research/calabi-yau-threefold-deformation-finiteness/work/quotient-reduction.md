@@ -24,6 +24,8 @@ The needed algebraic statements are recorded in [Szendrői, *Some finiteness res
 
 ## Finite cover
 
+A separate [very ample polarization argument](quotient-polarization.md) gives a useful test without assuming a fibration or Picard number: if \(L\) is very ample and \(c_2(X)\cdot L=12\), then \(\pi_1(X)\) is finite. Type A has intersection zero; every type K has intersection at least \(18\). This applies to a hypothetical projective smoothing of the low-Chern-degree Stanley–Reisner family because its hyperplane bundle extends and remains very ample.
+
 If \(X\in\mathcal C\) has finite fundamental group, its universal cover \(Y\to X\) is a finite étale morphism of smooth projective varieties. The pullback of the canonical bundle is trivial. Since \(Y\) is simply connected, \(H^1(Y,\mathcal O_Y)=0\); Serre duality gives \(H^2(Y,\mathcal O_Y)=0\). Thus \(Y\in\mathcal C\).
 
 This does not by itself reduce the target to the simply connected case. A reduction would also need control of the deformation classes of free finite group actions on the covers and their quotients. Merely choosing finitely many underlying deformation classes of covers gives no such equivariant control.

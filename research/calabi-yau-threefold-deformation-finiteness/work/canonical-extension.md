@@ -93,6 +93,8 @@ A^3=\frac{d}{d-4}\in\{5,3,2\}.
 
 This assertion does not assume that the extension is one of the displayed examples. The [bounded-volume lemma](numerical-route.md#bounded-volume-lemma) therefore proves boundedness, and hence finite smooth deformation types, for the entire class of strict Calabi–Yau threefolds containing a smooth \(\mathbf P^3\) hypersurface as an ample divisor.
 
+The subsequent [complete-intersection extension argument](complete-intersection-extension.md) generalizes this result: every strict CY threefold containing any smooth ordinary projective complete-intersection surface as an ample divisor admits an ample class of cube at most \(16\), with equality attained. The decisive additional input is a section-ring quotient identity and its root-of-unity poles, beyond the numerical divisibility condition alone.
+
 ## Source boundary
 
 [Wahl, *Hyperplane sections of Calabi–Yau varieties*, introduction and §5](https://arxiv.org/html/math/0104172), studies extensions while allowing isolated canonical singularities in the extending variety. His hypersurface result includes the interval \(5\leq d\leq8\) for surfaces in \(\mathbf P^3\). That broader statement includes \(d=7\); it does not provide a smooth extension in that degree. The integral obstruction above specifically uses smoothness of the threefold and proves that a smooth septic surface cannot be an ample divisor on a smooth \(K\)-trivial threefold. A resolution of a singular extension is not automatically an ample-divisor extension and does not evade this distinction.
