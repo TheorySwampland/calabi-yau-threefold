@@ -78,6 +78,26 @@ Thus the cited polarized work can control the sum as well as the difference, onc
 
 See [the complete derivation](../work/polarized-bound.md).
 
+## Curvature-energy obstruction
+
+A general analytic shortcut through normalized second-Chern energy is false. On one fixed simply connected Calabi–Yau threefold $Z$ with Hodge pair $(36,0)$, there are primitive very ample divisors $L_n$, $n\ge2$, satisfying
+
+\[
+c_2(Z)\cdot L_n=54,\qquad L_n^3=54n^3-9.
+\]
+
+Thus $c_2\cdot L_n/(L_n^3)^{1/3}\to0$, even though the volume-normalized Ricci-flat metrics have bounded diameter and uniform ball-volume noncollapse. They converge to a flat torus quotient while curvature concentrates at shrinking scales. This disproves the proposed energy gap in the full class; it supplies neither an unbounded Hodge sequence nor a rank-one example.
+
+The rank-one situation is different: a rank-one threefold has no nonzero big nef nonample class, so the displayed fixed-variety degeneration is unavailable. A derived argument now proves an energy gap for nonflat Ricci-flat Kähler threefolds with $b_1=0$, $b_2=1$, unit volume, and diameter at most $D$. A symplectic boundary-flux argument forces the neighborhood of a possible flat quotient singularity to carry no second homology; Chen–Donaldson's homology-sensitive estimate then rules out that singular limit. No uniform diameter bound for all rank-one threefolds is supplied.
+
+For a simply connected rank-one member with primitive ample generator $L$, writing $c=c_2\cdot L$ and $d=L^3$, this gives
+
+\[
+\frac{c}{d^{1/3}}\ge\varepsilon(D)>0.
+\]
+
+Separately, the very ampleness of $8L$ and Kanazawa's Euler inequality give $h^{2,1}\le24c$ for arbitrary ample $L$, or $h^{2,1}\le3c$ if $L$ itself is very ample. Thus bounded $c$ already bounds rank-one Hodge numbers. A hypothetical unbounded rank-one Hodge sequence must have $c\to\infty$; bounded $c$ with unbounded primitive degree would instead force the normalized diameters to tend to infinity. See [the counterexample](../work/chern-energy.md) and [the conditional rank-one theorem and algebraic consequence](../work/rank-one-energy.md).
+
 ## Transition mechanism
 
 For a projective conifold transition $X_i\to Z_i\rightsquigarrow X_{i+1}$, let $N_i$ count the nodes and $k_i$ be the rank of the span of its exceptional curve classes. Then
@@ -100,6 +120,18 @@ The sign-controlled class now extends substantially beyond nodal and smooth-divi
 * Positive-genus type III admits a compatible nondecreasing branch by deformation to a primitive small contraction or an isomorphism.
 
 Rational type III of degree seven or eight remains a sign-and-smoothability gap. Arbitrary high-degree type-II branches are also unclassified, although the existence of a chosen nondecreasing branch suffices for a directed-path argument. Endpoint coverage remains independent of these sign statements. See [the proof and exact component scope](../work/primitive-transition.md).
+
+The opposite direction—using a bounded source to generate large Hodge numbers after smoothing—now has a useful restriction. For a primitive small contraction, let $n_j$ be its local virtual $(-1,-1)$-curve counts along the primitive contracted class. The total Euler change is $2\sum_jn_j$, and
+
+\[
+h^{2,1}(Y)=h^{2,1}(X)+\sum_jn_j-1.
+\]
+
+These counts are determined by deformation-invariant Gromov–Witten invariants. Every special-fiber small ray persists as a small ray on one very general member of a marked source family. In Picard rank two, its cone has only two extremal rays. Consequently **each connected rank-two source family gives at most two smoothing Hodge pairs**, or at most one if a source fiber is fibered.
+
+In fact the smooth rank-one successors of finitely many rank-two source families are **algebraically bounded**, not just Hodge bounded. Each of the finitely many rays fixes a primitive nef supporting divisor class and its cubic and second-Chern pairing. A dimension-only base-point-free multiple descends to an ample Cartier divisor on the singular target and extends to every smoothing. Its Hilbert polynomial is fixed by Riemann–Roch. This gives finitely many target deformation classes, including their smooth projective continuations. See [the bounded-target theorem](../work/bounded-small-target.md). It supplies no presentation of an arbitrary rank-one threefold by such a transition.
+
+In higher rank the same conclusion follows from finitely many automorphism orbits of generic small rays, as predicted by the nef cone conjecture. Independently, contractions vertical to genus-one or K3 fibrations carry the fibration divisor to a very general smoothing; the preceding nef-divisor result or the positive $c_2$ pairing then gives a Hodge bound. Higher-rank horizontal contractions and the abelian-surface, zero-$c_2$ case remain. Local pagodas have unbounded Milnor number but do not provide the missing compact examples. See [the source-family theorem, movable-divisor certificate, and residual case](../work/small-source.md).
 
 ## Construction obstruction
 
@@ -147,9 +179,35 @@ These arguments extend to **every finite semistable gluing in the smooth disjoin
 \boxed{n\le17.}
 \]
 
-Ordinary smooth boundary-curve blowups of the initial Bini–Favale component do not evade the result. No bound is asserted here for singular components, non-K3 double surfaces, triple intersections, or all topological modifications at a fixed $n$. See [the full multicomponent theorem](../work/multicomponent-gluing.md) and [the section-transport lemma](../work/multicomponent-link.md).
+Ordinary smooth boundary-curve blowups of the initial Bini–Favale component do not evade the result. See [the full multicomponent theorem](../work/multicomponent-gluing.md) and [the section-transport lemma](../work/multicomponent-link.md).
 
-The original smooth caps themselves form a bounded family. Indeed, bigness and two smooth anticanonical members $D,D_1$ give the uniformly $1/2$-lc log Calabi–Yau pair $(Z,(D+D_1)/2)$ with big boundary, to which Birkar's boundedness theorem applies. Their Hodge numbers and raw anticanonical cubics therefore range over finite sets. This also excludes unbounded repetition of the explicit rational-curve correction $L_n+mR$: its raw square is $4n+2+4nm-2m^2$, which tends to minus infinity for fixed $n$. This is a qualitative bound on $m$, not a numerical maximum or a bound on all internal chains. See [the bounded-cap deduction](../work/cap-boundedness.md).
+The original smooth caps themselves form a bounded family. Indeed, bigness and two smooth anticanonical members $D,D_1$ give the uniformly $1/2$-lc log Calabi–Yau pair $(Z,(D+D_1)/2)$ with big boundary, to which Birkar's boundedness theorem applies. Their Hodge numbers and raw anticanonical cubics therefore range over finite sets. See [the bounded-cap deduction](../work/cap-boundedness.md).
+
+The fourth batch closes the remaining topology question in this construction class:
+
+> The strict projective Calabi–Yau smoothings of these Bini–Favale chains have only finitely many Hodge pairs, allowing arbitrary smooth internal K3 links, arbitrary gluing isomorphisms, and arbitrarily many components.
+
+The precise hypotheses are a proper analytic semistable smoothing with smooth total space, smooth projective central components satisfying the componentwise log Calabi–Yau relation, smooth K3 double surfaces, and no triple intersections. Ordinary boundary-curve blowups on the distinguished initial component remain allowed. The theorem assumes a smoothing exists; it does not construct one.
+
+The new structure is that every internal link has an algebraic $\mathbf C^*$ action with its two K3 boundaries as source and sink, and an **effective integral defect**
+
+\[
+N_0\otimes N_\infty\simeq\mathcal O_S(-E),\qquad E\ge0.
+\]
+
+Zero defect forces a split $\mathbf P^1$-bundle. Positive defects add along the chain. A bounded polarization on the final cap bounds their total degree, including after arbitrary gluing automorphisms.
+
+For an individual link, let $c$ count interior fixed curves, let $G$ be their total genus, and let $2p$ count isolated fixed points. If $T=H\cdot E$, a valuation calculation gives
+
+\[
+c+p\le T,\qquad G\le T+\frac{T^2}{2H^2}.
+\]
+
+Białynicki–Birula decomposition gives $b_2=23+c+p$ and $b_3=2G$. These estimates include the isolated-point contributions of quotient resolutions, which ordinary boundary-blowup formulas miss. Pure bundle insertions cancel exactly in the smoothing formulas on full rational cohomology. Thus the total defect degree bounds the Hodge contribution of the entire chain. See [the divisor budget and complete chain deduction](../work/link-divisor-budget.md).
+
+A second proof associates to each link a bounded conic model $xy=s_Ez^2$, sharing whole neighborhoods of both boundaries and $K$-equivalent to the link. Smooth models $K$-equivalent to bounded canonical models have bounded $b_2,b_3$: a resolution extracts every possible crepant divisor, and Deligne's weight filtration gives the cohomological comparison. This proves the same qualitative bound without a factorization of arbitrary links into boundary blowups. See [the conic proof](../work/link-conic-bound.md), [the normal-defect and smoothing formulas](../work/link-topology-projectivity.md), and [the localization formula](../work/link-localization.md).
+
+No explicit universal constant for this construction class is extracted. Singular components, other double surfaces, and triple intersections remain outside both arguments.
 
 ## Remaining obstruction
 
@@ -165,4 +223,4 @@ Nikulin–Shokurov's exact large-rank result says that $\rho>40$ forces a small 
 
 The nef-divisor result sharpens the first case: at bounded Picard rank, a hypothetical unbounded sequence outside $\mathcal F^*$ must have no rational nef divisor of numerical dimension two on any smooth deformation or smooth Calabi–Yau birational model, after discarding finitely many terms. The obstruction has shifted from exceptional-surface irregularity to existence of such a divisor. Numerical dimension one remains unresolved, now with its specific higher-cohomology and positive-current obstruction isolated.
 
-The construction route now needs to leave the smooth disjoint-K3-boundary class to use the unbounded Bini–Favale parameter. Adding links or ordinary boundary-curve blowups does not suffice. A separate unresolved possibility is unbounded topology in arbitrary internal chains at a fixed allowed $n$; cap boundedness also eliminates the explicit repeated fixed-rational-curve correction, but does not yet control every such chain. The [continuation record](../work/continuation.md) gives the next research actions. The original research goal remains active.
+The construction route must now leave this entire Bini–Favale completion class to produce unbounded Hodge numbers: increasing the initial parameter, changing arbitrary smooth internal links, repeating boundary blowups, and adding pure bundle bridges are all controlled. This does not classify projective Calabi–Yau threefolds or supply a reduction to such a degeneration. The rank-one geometric obstruction, higher-rank horizontal small contractions, and numerical-dimension-one semiampleness remain separate problems. The [continuation record](../work/continuation.md) gives the next research actions. The original research goal remains active.
