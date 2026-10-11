@@ -2,7 +2,7 @@
 
 Research date: 2026-10-12. This note gives a partial answer to the fixed-$c_2\cdot H$ question in [fixed-chern.md](fixed-chern.md). Let $X$ be a smooth strict projective Calabi–Yau threefold and $H$ an integral ample divisor. Write $c=c_2(X)\cdot H>0$. Among the exceptional divisors of primitive contractions to points, at most $c/2$ can be smooth del Pezzo surfaces of degree at least seven. When $c=12$, the stronger bound is **five**. The argument already works for ample $H$, so it applies to very ample $H$.
 
-This does not bound the full Picard number. Smooth degree-six del Pezzo exceptional divisors have exactly zero cost in the correction used below, but the subsequent [smoothing budget](degree-six-smoothing-budget.md) bounds their number by a separate global argument: at $c=12$ with $H$ very ample, there are at most $125$.
+This does not bound the full Picard number. The stronger [reduced-divisor budget](reduced-type-ii-budget.md) now bounds all primitive type-II divisors by five at $c=12$ with $H$ very ample, including singular and nonnormal ones. Its [smooth refinement](logarithmic-type-ii-budget.md) bounds degree-six divisors by two. The correction below and the [smoothing budget](degree-six-smoothing-budget.md) remain valid alternative mechanisms; degree six has zero cost only in this particular direct correction.
 
 ## Nef correction
 

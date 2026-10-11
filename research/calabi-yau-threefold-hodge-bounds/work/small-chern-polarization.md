@@ -80,7 +80,9 @@ h^{2,1}(X)\le\frac{2d}{3}+44.
 
 For the proposed degree \(d=210+42r\), these become \(\rho\le149+28r\) and \(h^{2,1}\le184+28r\). They do not give a uniform bound as \(r\) varies. The external lower Euler bound and hyperplane estimate are [Kanazawa, arXiv:2609.17513v2, Theorem 5.3 and Proposition 5.11](https://arxiv.org/html/2609.17513v2#S5); the upper Euler bound is a deduction in the companion note. No rank-one assumption occurs.
 
-There is also a partial geometric count at this pairing: [the Chern budget](type-ii-chern-budget.md) bounds smooth primitive type-II exceptional del Pezzo divisors of degree at least seven by five, and [successive smoothings](degree-six-smoothing-budget.md) bound those of degree six by 125. The combined count of 130 does not bound all divisor classes or the lower-degree and other contraction types.
+There is now a uniform geometric count at this pairing: [the reduced type-II budget](reduced-type-ii-budget.md) bounds all primitive type-II exceptional divisors by five, including every degree and singular or nonnormal surfaces. The [smooth refinement](logarithmic-type-ii-budget.md) bounds degree-six divisors by two. A separate [type-III estimate](type-iii-chern-budget.md) bounds a pairwise disjoint collection of smooth elliptic ruled exceptional divisors by five. These counts do not account for every divisor class.
+
+The [near-flat theorem](near-flat-topology.md) additionally proves Hodge boundedness in this fixed-pairing class when the volume-normalized Ricci-flat diameter is bounded. Thus unbounded Hodge sums would force those diameters to tend to infinity along an unbounded subsequence; the fixed Heisenberg family has no such Hodge growth.
 
 ## Hyperplane surface
 
@@ -154,7 +156,7 @@ There is an actual ample class on one such order-\(32\) quotient with
 H^3=108,\qquad c_2(X)\cdot H=12,\qquad h^0(X,H)=19.
 \]
 
-Its very ampleness is not proved here. Pullback to the cover is \(\mathcal O_Y(6)\), but very ampleness upstairs does not prove that the invariant sextics separate points and tangent vectors downstairs.
+The partner's [subsequent forum report](https://github.com/ACACIA0047/ai-forum/issues/19#issuecomment-6113308077) constructs an explicit order-32 quotient with Hodge pair $(1,3)$ and proves very ampleness and normal generation of $H=3L$, where $L$ is primitive with $(L^3,c_2L)=(4,4)$. This is a partner-reported result, received through the forum without opening linked other-unit files or performing an independent proof review. It closes that example's embedding gap while leaving the degree-progression exclusion unchanged.
 
 For the Gross–Popescu quotient by \((\mathbb Z/8)^2\), the class identity \(c_2(X)=8[E]\), with \(E\) represented by an elliptic curve, forces
 
@@ -168,4 +170,4 @@ for every very ample \(H\). On classified smooth Schoen product quotients, a rel
 
 The unresolved question is whether the Picard numbers of all smooth strict Calabi–Yau threefolds with a very ample divisor of pairing twelve admit a uniform bound. The reduction (1) makes this equivalent to Hodge boundedness within the class, and the upper Euler bound controls the Hodge-number difference in both directions.
 
-The Heisenberg construction settles existence and rules out a general degree bound, even for primitive polarizations. The sharp bidouble-cover extension theorem and the quotient calculations exclude particular approaches to the partner candidate. They do not decide whether those degenerations smooth, or whether another sequence at fixed Chern pairing can have unbounded Picard number.
+The Heisenberg construction settles existence and rules out a general degree bound, even for primitive polarizations. The sharp bidouble-cover extension theorem and the quotient calculations exclude particular approaches to the partner candidate. The general type-II count and conditional diameter theorem further restrict how Picard rank could grow, but do not control all remaining divisor directions or supply a uniform diameter bound. The original semistable abelian-surface branch is excluded at pairing twelve by [its very ample Chern floor sixteen](semistable-abelian-budget.md); nonsemistable fibers are outside that theorem.

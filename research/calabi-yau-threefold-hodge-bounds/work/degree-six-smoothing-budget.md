@@ -2,6 +2,8 @@
 
 Research date: 2026-10-12. The zero local Chern cost of degree-six del Pezzo divisors in [type-ii-chern-budget.md](type-ii-chern-budget.md) does not prevent a global count. Smoothing them successively, while preserving an ample polarization's second-Chern pairing, gives such a count.
 
+Subsequent improvement: [the logarithmic argument](logarithmic-type-ii-budget.md) now bounds the same degree-six collection by two at $c=12$, and [the reduced-divisor version](reduced-type-ii-budget.md) bounds all primitive type-II divisors together by five. The proof below is retained for its independent smoothing, polarization, and persistence mechanism.
+
 ## Theorem
 
 Let $X$ be a smooth strict projective Calabi–Yau threefold, let $H$ be very ample, and write

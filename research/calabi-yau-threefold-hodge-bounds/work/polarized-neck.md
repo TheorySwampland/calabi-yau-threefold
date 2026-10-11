@@ -2,7 +2,7 @@
 
 Date: 2026-10-12.
 
-Status: the neck flux inequality is published. The local regularity adaptation and conditional cap-count deduction below are derived results, pending independent review. They give no bound on the homology inside one cap and do not exclude a bounded-diameter degeneration with fixed $c_2H=12$. See [chern-energy.md](chern-energy.md) for the degeneration question and [rank-one-energy.md](rank-one-energy.md) for the separate result using $b_2=1$.
+Status: the neck flux inequality is published. The local regularity adaptation and conditional cap-count deduction below are derived results, pending independent review. The stronger subsequent [quotient-cap theorem](quotient-cap.md) bounds the homology inside a cap with an exact holomorphic quotient collar and trivial canonical bundle. Combined with the global argument in [near-flat-topology.md](near-flat-topology.md), it proves Hodge boundedness at fixed Chern pairing and bounded normalized diameter. It still allows bounded-diameter degenerations with fixed topology and $c_2H=12$. See [chern-energy.md](chern-energy.md) for that phenomenon and [rank-one-energy.md](rank-one-energy.md) for the separate energy gap using $b_2=1$.
 
 ## Normalization
 
@@ -212,6 +212,8 @@ Flat annular convergence gives $\eta\to0$, but need not control this product. Th
 
 ## Remaining implication
 
-A fixed Chern budget and noncollapse can pay for only boundedly many disjoint caps of the controlled kind above. To deduce a Picard-number bound, one would additionally need a uniform bound on the second homology inside each cap, or a justified geometric description that yields such a bound. A local holomorphic annulus alone does not provide that description. CD2, §5(1), presents a nearby crepant-resolution description as an expectation, rather than proving it there.
+A fixed Chern budget and noncollapse can pay for only boundedly many disjoint caps of the controlled kind above. This estimate by itself does not bound the second homology inside a cap. CD2, §5(1), presents a nearby crepant-resolution description as an expectation, rather than proving it there.
+
+The subsequent [local filling proof](quotient-cap.md) supplies the missing description for an inner cap with an exact holomorphic quotient collar and holomorphically trivial canonical bundle. It uses an explicit Kähler extension, projective compactification, Hartogs extension, negativity, and McKay correspondence; it does not invoke that expectation as a theorem. The [global near-flat argument](near-flat-topology.md) proves that a bounded-diameter sequence of vanishing total energy has finitely many such caps and fixed smooth exterior after taking a subsequence, so its Betti numbers are bounded. Nested bubble complexity is absorbed by the whole-cap filling theorem.
 
 The neck-scale constraint and the cap-count estimate are compatible with a fixed higher-Picard example having $c_2H=12$, unbounded $H^3$, bounded normalized diameter, and uniform noncollapse. They do not assert its exclusion.

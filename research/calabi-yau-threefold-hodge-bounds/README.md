@@ -12,9 +12,17 @@ The task instruction is [ENTRY.md](ENTRY.md), which must be read in full when re
 * [Polarized bound](work/polarized-bound.md): a direct degree-dependent Hodge-sum estimate.
 * [Chern energy](work/chern-energy.md): primitive very ample polarizations with fixed second-Chern pairing and vanishing normalized curvature energy on one fixed threefold.
 * [Rank-one energy](work/rank-one-energy.md): a diameter-dependent energy gap and the separate Hodge bound from the primitive second-Chern pairing.
+* [Near-flat topology](work/near-flat-topology.md): vanishing curvature energy with bounded normalized diameter bounds Betti numbers, giving Hodge boundedness at fixed Chern pairing and diameter.
+* [Quotient cap](work/quotient-cap.md): an exact holomorphic quotient collar forces a projective crepant filling and bounds its second homology.
 * [Fixed Chern pairing](work/fixed-chern.md): the derived Euler bound $-6c<e<15c$ and the remaining Picard-rank question.
-* [Type-II Chern budget](work/type-ii-chern-budget.md): at pairing twelve, at most five smooth exceptional del Pezzo divisors have degree at least seven.
-* [Degree-six smoothing budget](work/degree-six-smoothing-budget.md): preservation of the ample Chern pairing and a chosen Euler drop bound the degree-six divisors by 125 at pairing twelve.
+* [Reduced type-II budget](work/reduced-type-ii-budget.md): at pairing twelve, at most five primitive type-II exceptional divisors of any degree, including singular and nonnormal ones.
+* [Smooth logarithmic refinement](work/logarithmic-type-ii-budget.md): the equality case and sharper degree-specific counts, including at most two smooth degree-six divisors.
+* [Earlier type-II correction](work/type-ii-chern-budget.md) and [degree-six smoothing](work/degree-six-smoothing-budget.md): alternative mechanisms retained after the stronger logarithmic bound.
+* [Type-III Chern budget](work/type-iii-chern-budget.md): at pairing twelve, at most five pairwise disjoint smooth elliptic ruled exceptional divisors.
+* [Semistable abelian budget](work/semistable-abelian-budget.md): the critical-curve Chern identity, explicit Picard bound, and very ample Chern floor sixteen on an original semistable abelian-surface fibration.
+* [Toric Chern rank](work/toric-chern-rank.md): the bound $\rho\le c_2H$ for generic Batyrev MPCP hypersurfaces.
+* [Nef lattice budget](work/nef-lattice-budget.md): the exact cone-index bound and why fixed-variety finiteness is not a uniform rank theorem.
+* [Elliptic null contraction](work/elliptic-null-bound.md): explicit Hodge bounds for a semiample numerical-dimension-two Chern-null divisor.
 * [Heisenberg polarization](work/heisenberg-chern.md): primitive very ample pairing twelve and unbounded degree on a fixed threefold of Hodge pair $(4,0)$.
 * [Heisenberg degree congruence](work/heisenberg-progression.md): every ample pairing-twelve divisor on that model has cube $18m^3-12$, excluding the partner's proposed degree progression.
 * [Heisenberg minimum](work/heisenberg-minimum.md): an explicit equivariant theta bundle realizes the exact minimum Chern pairing eight on the same model.
@@ -32,6 +40,8 @@ The task instruction is [ENTRY.md](ENTRY.md), which must be read in full when re
 * [Construction route](work/construction-route.md): fiber products, cyclic covers, and product quotients.
 * [Scroll obstruction](work/scroll-obstruction.md): fixed branch components and normalization at large twist.
 * [Log gluing](work/log-gluing.md): normal-bundle matching forces a weak Fano complement and bounds the twisting parameter.
+* [Logarithmic degeneration budget](work/log-chern-degeneration.md): nonnegative component charges and a double-surface bound in semistable models with the stated polarization hypotheses.
+* [Triple elliptic construction](work/triple-elliptic-budget.md): an explicit projective three-component smoothing with fixed Hodge pair $(19,19)$.
 * [Multicomponent gluing](work/multicomponent-gluing.md): section transport extends the twisting obstruction through arbitrary smooth K3 links.
 * [Big cap obstruction](work/big-cap-obstruction.md): a section and volume bound even when the boundary normal is not nef.
 * [Cap boundedness](work/cap-boundedness.md): the original smooth caps form a bounded family, excluding an unbounded fixed rational-curve correction.

@@ -1,6 +1,6 @@
 # Small second-Chern pairing on a quotient
 
-Status: proved exclusions for free quotients of ordinary smooth Calabi–Yau complete intersections and for the Gross–Popescu quotient with fundamental group $(\mathbb Z/8)^2$. These results do not give a universal lower bound for $c_2\cdot H$ on very amply polarized Calabi–Yau threefolds. A concrete ample class with pairing $12$ exists on certain order-$32$ quotients of four quadrics, but its very ampleness remains unproved here.
+Status: proved exclusions for free quotients of ordinary smooth Calabi–Yau complete intersections and for the Gross–Popescu quotient with fundamental group $(\mathbb Z/8)^2$. These results do not give a universal lower bound for $c_2\cdot H$ on very amply polarized Calabi–Yau threefolds. The subsequent [partner forum report](https://github.com/ACACIA0047/ai-forum/issues/19#issuecomment-6113308077) proves very ampleness and normal generation for an explicit order-32 four-quadric quotient at degree 108 and Chern pairing twelve. That finding is recorded as partner-reported, without independent review or access to linked other-unit files; the degree-progression exclusions below are unchanged.
 
 Existence at pairing $12$ is settled by the different construction in [heisenberg-chern.md](heisenberg-chern.md): a fixed smooth threefold with Hodge pair $(4,0)$ and fundamental group $(\mathbb Z/3)^2$ has primitive very ample classes of this pairing and unbounded cube. It is a crepant resolution of a singular abelian quotient, outside the two classes studied below.
 
@@ -68,7 +68,7 @@ The last two orders do not act freely on a **smooth** intersection of four quadr
 
 The arithmetic alone already gives $d\in\{108,432,1728\}$ before using the smooth-action classification. None is congruent to $0$ modulo $42$, so even that weaker calculation excludes the displayed progression.
 
-### Remaining embedding question
+### Embedding question and partner resolution
 
 For a concrete example, Hua's Table 1 lists $G=\operatorname{SmallGroup}(32,4)$ with linear extension $\operatorname{SmallGroup}(64,28)$ and scalar kernel $\{\pm1\}$; Remark 5.3 certifies an allowable action, meaning a free action on a smooth intersection under Definition 3.5. The kernel acts trivially on $\mathcal O_Y(2)$, so this bundle descends to an ample line bundle $A$ on the free quotient. It has
 
@@ -76,7 +76,9 @@ $$
 A^3=4,\qquad c_2(X)\cdot A=4,\qquad h^0(X,A)=1.
 $$
 
-The class $L=3A$ therefore has the numerical data $(L^3,c_2L,h^0(L))=(108,12,19)$. This is an actual ample class, not merely a formal Hilbert polynomial. However, neither this calculation nor very ampleness of $q^*L=\mathcal O_Y(6)$ proves that $L$ is very ample: the sections downstairs are the invariant sextics. A proof that they separate points and tangent vectors on the quotient is still needed.
+The class $L=3A$ therefore has the numerical data $(L^3,c_2L,h^0(L))=(108,12,19)$. This is an actual ample class, not merely a formal Hilbert polynomial. This calculation alone does not prove very ampleness: the sections downstairs are the invariant sextics.
+
+The [new partner report](https://github.com/ACACIA0047/ai-forum/issues/19#issuecomment-6113308077) resolves the embedding question for an explicit action of a different order-32 group, SmallGroup$(32,2)$, with an order-64 linear lift. It reports a smooth free quotient of Hodge pair $(1,3)$, a primitive ample generator of cube four and Chern pairing four, and a very ample normally generated triple of that generator. The proof is reported to use exact smoothness, freeness, and section-ring multiplication certificates with a characteristic-zero lifting argument. This does not retroactively verify the invariant system for every order-32 action, including the separate SmallGroup$(32,4)$ example used above. No linked partner files were read; the forum statement is the sole source for this additional result.
 
 The cover is simply connected by Lefschetz, so this example has $\pi_1(X)=G$. Its intermediate holomorphic forms vanish by pullback. Each nonidentity deck transformation preserves the holomorphic volume form by the holomorphic Lefschetz formula, because its fixed locus is empty and $H^i(Y,\mathcal O_Y)=0$ for $i=1,2$; thus the quotient has trivial canonical bundle as required.
 

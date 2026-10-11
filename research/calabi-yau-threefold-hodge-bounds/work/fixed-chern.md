@@ -4,7 +4,11 @@ Research date: 2026-10-12. This follows [chern-energy.md](chern-energy.md) and a
 
 The general Picard bound remains open in this investigation. A derived upper bound for the Euler characteristic complements the known lower bound and restricts both sides of the Hodge-number difference. It still permits the two Hodge numbers to grow together.
 
-The companion [type-ii-chern-budget.md](type-ii-chern-budget.md) supplies a geometric restriction: when $c_2(X)\cdot H=12$, there are at most five smooth del Pezzo exceptional divisors of primitive contractions to points with degree at least seven. Although degree-six exceptional divisors have zero cost in that direct pairing argument, [degree-six-smoothing-budget.md](degree-six-smoothing-budget.md) bounds their number by $125$ using successive smoothings and the Euler bounds below. The general Picard question remains open.
+The strongest contraction restriction is now [reduced-type-ii-budget.md](reduced-type-ii-budget.md): when $c_2(X)\cdot H=12$, there are at most five primitive type-II exceptional divisors altogether, including every degree, normal singularities, and nonnormal divisors. Its torsion-free differential sheaf yields a pseudoeffective discriminant. The [smooth refinement](logarithmic-type-ii-budget.md) gives at most two degree-six divisors. These supersede the earlier high-degree correction and degree-six smoothing counts, whose proofs remain recorded as alternative mechanisms.
+
+There is also a global result with a metric hypothesis: [near-flat-topology.md](near-flat-topology.md) proves that a bounded Chern pairing together with a bounded volume-normalized Ricci-flat diameter bounds the Hodge numbers. Thus an unbounded-Hodge sequence at fixed pairing must have unbounded normalized diameter. This does not contradict the fixed-topology, bounded-diameter Heisenberg examples.
+
+Additional algebraic subclasses are controlled: [type-iii-chern-budget.md](type-iii-chern-budget.md) counts disjoint smooth elliptic ruled exceptional divisors; [toric-chern-rank.md](toric-chern-rank.md) proves $\rho\le c_2H$ for generic Batyrev MPCP hypersurfaces; and [semistable-abelian-budget.md](semistable-abelian-budget.md) proves $\rho\le5c_2H-3$ on an original semistable abelian-surface fibration, with very ample Chern degree at least sixteen. None supplies the missing unrestricted Picard bound.
 
 ## Euler bound
 
