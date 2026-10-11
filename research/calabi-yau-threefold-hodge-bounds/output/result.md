@@ -112,6 +112,8 @@ The construction uses the second Heisenberg torus quotient in the Gleißner–Ko
 
 Thus neither the existence of very ample pairing twelve nor unbounded degree at that pairing is an obstruction. These examples have fixed Hodge numbers. They also admit the flat-orbifold metric degeneration underlying the earlier curvature-energy counterexample. The precise integral-polarization neck inequality and a conditional bound on the number of separated curvature caps are recorded in [the metric note](../work/polarized-neck.md); neither bounds the second homology within one cap.
 
+A further explicit line-bundle construction determines the exact minimum on this same model: **eight**, for both ample integral and very ample divisors. An invariant positive Hermitian form and quadratic semicharacter give a primitive torus polarization with an honest Heisenberg linearization. A flat twist and dualization produce exceptional degrees $(1,1,2)$; large ample pullbacks give primitive very ample divisors of pairing eight and unbounded cube. The cubic lattice and Riemann–Roch exclude the only smaller positive possibility, six. See [the full construction and lower bound](../work/heisenberg-minimum.md). This remains a result on one fixed Hodge pair, not a uniform theorem for all threefolds.
+
 There is nevertheless a uniform bound on the **difference** of the Hodge numbers at fixed pairing. For any very ample $H$, put $c=c_2(X)H>0$. Applying the symmetric-power volume estimate to the globally generated bundle $T_X(3H)$ gives the derived upper bound $e(X)<15c$. Combined with Kanazawa's lower bound, this yields
 
 \[

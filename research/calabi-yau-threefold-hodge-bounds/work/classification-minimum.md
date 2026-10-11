@@ -100,4 +100,4 @@ c_2(Y)\cdot H_n
 
 This proves the exact minimum.
 
-The same argument without cyclic descent gives the exact minimum $54$ on Beauville's simply connected threefold itself. The Klein model is handled separately in [the Klein calculation](klein-chern.md). The second Heisenberg model has the explicit Chern-degree-twelve construction in [the Heisenberg calculation](heisenberg-chern.md); this cyclic descent argument does not determine either Heisenberg model's exact minimum.
+The same argument without cyclic descent gives the exact minimum $54$ on Beauville's simply connected threefold itself. The Klein model is handled separately in [the Klein calculation](klein-chern.md). The second Heisenberg model has the explicit Chern-degree-twelve construction in [the Heisenberg calculation](heisenberg-chern.md), and a separate [equivariant theta-bundle proof](heisenberg-minimum.md) determines its exact minimum as eight. Cyclic descent alone does not prove that result, and the first Heisenberg model's minimum remains unasserted here.

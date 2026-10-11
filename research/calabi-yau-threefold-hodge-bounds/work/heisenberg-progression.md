@@ -166,4 +166,4 @@ which is impossible. Since $c_2H=2\sum d_i$ is even, the construction and this o
 8\ \le\ \min_{H\ \mathrm{very\ ample}}c_2(Y)\cdot H\ \le\ 12.
 \]
 
-Existence in degree eight or ten requires an additional line-bundle descent construction. No such existence assertion is made in this note.
+An additional line-bundle descent construction is needed for attainment. The subsequent [equivariant theta-bundle argument](heisenberg-minimum.md) supplies it in degree eight, so the exact minimum is eight. The lattice obstruction above gives its lower bound; it is not by itself a sufficiency theorem for arbitrary integral tuples.

@@ -17,6 +17,7 @@ The task instruction is [ENTRY.md](ENTRY.md), which must be read in full when re
 * [Degree-six smoothing budget](work/degree-six-smoothing-budget.md): preservation of the ample Chern pairing and a chosen Euler drop bound the degree-six divisors by 125 at pairing twelve.
 * [Heisenberg polarization](work/heisenberg-chern.md): primitive very ample pairing twelve and unbounded degree on a fixed threefold of Hodge pair $(4,0)$.
 * [Heisenberg degree congruence](work/heisenberg-progression.md): every ample pairing-twelve divisor on that model has cube $18m^3-12$, excluding the partner's proposed degree progression.
+* [Heisenberg minimum](work/heisenberg-minimum.md): an explicit equivariant theta bundle realizes the exact minimum Chern pairing eight on the same model.
 * [Cyclic quotient minimum](work/classification-minimum.md): exact very ample Chern minimum eighteen on all four cyclic Beauville quotients; [Klein minimum](work/klein-chern.md) proves the sharp value eighty-four on the simply connected Klein resolution.
 * [Polarized quotient neck](work/polarized-neck.md): the integral neck-scale constraint and a conditional count of separated curvature caps.
 * [Small Chern polarization](work/small-chern-polarization.md): synthesis of the fixed-pairing construction and remaining rank question.

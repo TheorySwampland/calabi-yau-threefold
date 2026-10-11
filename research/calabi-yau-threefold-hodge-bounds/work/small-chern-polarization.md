@@ -40,6 +40,8 @@ Each \(H_n\) is primitive because its degree on a line in the first exceptional 
 
 An additional [integral lattice calculation](heisenberg-progression.md) proves that every ample divisor of Chern degree twelve on this fixed model has exceptional plane degrees $(1,2,3)$ up to permutation and cube $18m^3-12$. Its degree is never divisible by seven. Thus the model realizes pairing twelve and unbounded degree, but cannot realize the partner's progression $210+42r$.
 
+The same model has an even smaller exact minimum: [an explicit equivariant theta-bundle construction](heisenberg-minimum.md) produces exceptional degrees $(1,1,2)$ and primitive very ample divisors with pairing eight and unbounded cube. Riemann–Roch excludes pairing six. This does not change the pairing-twelve progression obstruction or the fixed Hodge pair.
+
 ## Exact reduction
 
 Let \(X\) be smooth, connected, and projective, with \(K_X\sim0\) and \(H^1(X,\mathcal O_X)=H^2(X,\mathcal O_X)=0\). Suppose \(H\) is very ample and \(c_2(X)\cdot H=12\). Riemann–Roch and Kodaira vanishing give

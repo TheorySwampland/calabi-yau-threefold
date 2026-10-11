@@ -210,7 +210,7 @@ The elementary plane-degree estimate and the construction give the rigorous inte
 6\ \le\ \min\{c_2(Y)\cdot H:H\text{ very ample}\}\ \le\ 12.
 \]
 
-The construction does not assert an exact minimum. The unresolved smaller Chern degrees play no role in the existence of the very ample family of degree twelve.
+This flat-bundle construction alone does not determine the exact minimum. The subsequent [integral lattice calculation](heisenberg-progression.md) excludes degree six, and a separate [equivariant positive-bundle construction](heisenberg-minimum.md) attains degree eight. Thus the exact minimum on this fixed model is eight. The degree-twelve construction and its other conclusions remain valid.
 
 ## Ricci-flat degeneration
 
