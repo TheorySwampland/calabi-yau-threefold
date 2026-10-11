@@ -2,6 +2,8 @@
 
 Date: 2026-10-12. This continues the necessary condition in [the parabolic-pairing calculation](period-parabolic.md). It constructs global real polarized variations with the required local Hodge types and divisor pattern. It does not identify their monodromy with the prescribed integral representations \(\rho_n\).
 
+The continuation [period-higgs-kernel.md](period-higgs-kernel.md) excludes the degree-five type for every prescribed \(\rho_n\), using its nontrivial kernel and Filip's theorem. All five real constructions below remain valid; only degrees one through four remain candidates for that specific monodromy.
+
 ## Result
 
 Let \(C=\mathbf P^1\), let

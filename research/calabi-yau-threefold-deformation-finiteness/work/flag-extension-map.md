@@ -1,5 +1,7 @@
 # Tangent map for the stellar fourfold extension
 
+Continuation: [flag-relative-obstruction.md](flag-relative-obstruction.md) constructs a flat degree-zero arc that does not lift to this fourfold, despite the tangent surjectivity proved here. Its generic fiber remains reducible.
+
 ## Result
 
 For the first six-cycle stellar step \(\Delta_{29}\to\Delta_{30}\), every degree-zero tangent class of the final Stanley–Reisner ring lifts to its full Kustin–Miller fourfold extension. There are \(398\) such classes. This is a finite result at \(n=30\), with a complete monomial-syzygy certificate; it is not a theorem of formal lifting.

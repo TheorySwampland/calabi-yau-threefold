@@ -1,6 +1,6 @@
 # The necessary escape from the flag fourfold
 
-Date: 2026-10-12. Status: the nonconical-extension obstruction below is proved for every stage. The first-order surjectivity calculation applies only to the first recurrence output, \(\Delta_{30}\). Formal surjectivity and smoothability remain open.
+Date: 2026-10-12. Status: the nonconical-extension obstruction below is proved for every stage. The first-order surjectivity calculation applies only to the first recurrence output, \(\Delta_{30}\). The continuation [flag-relative-obstruction.md](flag-relative-obstruction.md) constructs an actual higher-order escape from the marked fourfold extension; that family is still reducible, and smoothability remains open.
 
 ## Result
 
@@ -144,4 +144,4 @@ This conversion supplies a deformation of \(A\), not a deformation of \(S\). The
 
 A compatible tower of graded pair lifts over the Artin quotients of a complete parameter DVR is effective: choose compatible degree-one coordinates and a basis of the quadratic ideal, take the limits of their finitely many coefficients, and use degreewise flatness to recover the prescribed tower. Thus such a tower gives a fourfold over the complete DVR to which the geometric generic-fiber argument applies.
 
-The remaining alternatives are therefore explicit. Either every prospective primitive rank-one smoothing component lifts through the full formal pair tower, in which case the geometric argument excludes it, or a prospective smoothing must encounter a nonzero higher-order obstruction to that lift. The present batch proves neither alternative. It identifies the relative obstruction group and removes loss of the degree-six center as an escape while the fourfold itself is retained.
+The remaining alternatives are therefore explicit. Either every prospective primitive rank-one smoothing component lifts through the full formal pair tower, in which case the geometric argument excludes it, or a prospective smoothing must encounter a nonzero higher-order obstruction to that lift. The tangent calculation alone distinguishes neither alternative. The continuation [flag-relative-obstruction.md](flag-relative-obstruction.md) constructs a flat reducible arc that fails to lift beyond first order, so persistence along every deformation is false. It does not determine which alternative applies to prospective smoothing components.
