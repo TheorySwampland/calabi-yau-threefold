@@ -98,6 +98,74 @@ For a simply connected rank-one member with primitive ample generator $L$, writi
 
 Separately, the very ampleness of $8L$ and Kanazawa's Euler inequality give $h^{2,1}\le24c$ for arbitrary ample $L$, or $h^{2,1}\le3c$ if $L$ itself is very ample. Thus bounded $c$ already bounds rank-one Hodge numbers. A hypothetical unbounded rank-one Hodge sequence must have $c\to\infty$; bounded $c$ with unbounded primitive degree would instead force the normalized diameters to tend to infinity. See [the counterexample](../work/chern-energy.md) and [the conditional rank-one theorem and algebraic consequence](../work/rank-one-energy.md).
 
+## Fixed second-Chern pairing
+
+The fifth batch answers one existence question and separates it from Hodge boundedness. There is a **fixed** smooth strict projective Calabi–Yau threefold $Y$ and primitive very ample divisors $H_n$ with
+
+\[
+\boxed{(h^{1,1},h^{2,1})=(4,0),\quad
+\pi_1(Y)\simeq(\mathbf Z/3)^2,\quad
+c_2(Y)H_n=12,\quad H_n^3\longrightarrow\infty.}
+\]
+
+The construction uses the second Heisenberg torus quotient in the Gleißner–Kotonski classification. An explicit equivariant flat line bundle has three different stabilizer characters at its three quotient singularities. On the crepant resolution it extends with degrees $(1,2,3)$ on the three exceptional planes. The resulting bundle is relatively very ample; adding large pullbacks of an ample bundle $A$ makes it very ample globally, with $H_n^3=n^3A^3-12$. Degree one on one exceptional line proves primitivity. The classification is cited input; the lattice character, descent, extension, and polarization calculations are derived here. See [the complete construction](../work/heisenberg-chern.md).
+
+Thus neither the existence of very ample pairing twelve nor unbounded degree at that pairing is an obstruction. These examples have fixed Hodge numbers. They also admit the flat-orbifold metric degeneration underlying the earlier curvature-energy counterexample. The precise integral-polarization neck inequality and a conditional bound on the number of separated curvature caps are recorded in [the metric note](../work/polarized-neck.md); neither bounds the second homology within one cap.
+
+There is nevertheless a uniform bound on the **difference** of the Hodge numbers at fixed pairing. For any very ample $H$, put $c=c_2(X)H>0$. Applying the symmetric-power volume estimate to the globally generated bundle $T_X(3H)$ gives the derived upper bound $e(X)<15c$. Combined with Kanazawa's lower bound, this yields
+
+\[
+\boxed{-6c<e(X)<15c.}
+\]
+
+At $c=12$, evenness gives $-70\leq e(X)\leq178$, or
+
+\[
+-35\leq h^{1,1}(X)-h^{2,1}(X)\leq89.
+\]
+
+In particular rigid members have $\rho\leq89$. The unrestricted fixed-pairing class is Hodge bounded if and only if its Picard numbers are bounded; both Hodge numbers could still grow together. See [the volume argument and its precise limitation](../work/fixed-chern.md).
+
+The same small pairing limits some contractions: when $c=12$, there are at most **five** smooth del Pezzo exceptional divisors of primitive contractions to points with degree at least seven. A simultaneous nef correction charges at least two units of Chern pairing per divisor; the apparent six-divisor endpoint would be a birational $c_2$-contraction of relative rank six, excluded by the exact quotient classification. See [the contraction budget](../work/type-ii-chern-budget.md).
+
+Degree-six exceptional divisors cost zero in that correction, but successive smoothings give a different bound. The other disjoint divisors persist and remain primitively contractible after each transition; an integral ample polarization descends and extends with its Chern pairing unchanged. Choosing the globally available Euler-drop-six branch at each step gives $e(X)-e(Y)=6n$. The final ample divisor $A$ has $8A$ very ample, so $e(Y)>-48c$. Consequently
+
+\[
+6n<63c,\qquad c=12\Longrightarrow n\leq125.
+\]
+
+Thus pairing twelve allows at most **130** smooth primitive type-II exceptional del Pezzo divisors of degree at least six altogether. Lower degrees and other contraction types remain outside this count. See [the persistence, branch choice, and smoothing budget](../work/degree-six-smoothing-budget.md).
+
+The partner's proposed smoothing degrees are $210+42r$ at pairing twelve; central Picard rank does not control generic Picard rank. The new Heisenberg example does not realize that progression: an explicit invariant integral lattice calculation and Riemann–Roch force **every** ample pairing-twelve divisor on this model to have exceptional degrees $(1,2,3)$ up to permutation and
+
+\[
+H^3=18m^3-12\not\equiv0\pmod7.
+\]
+
+See [the complete lattice and congruence calculation](../work/heisenberg-progression.md). Other familiar construction classes are also excluded at the candidate data: free quotients of ordinary complete intersections by degree arithmetic, and the Gross–Popescu quotient and classified smooth Schoen product quotients by a very ample Chern floor of $24$. These are construction-class restrictions. See [the focused synthesis](../work/small-chern-polarization.md), [the quotient calculation](../work/small-chern-quotient.md), and [the Schoen floor](../work/schoen-quotient-chern-floor.md).
+
+## Surface extension obstruction
+
+Smooth simply connected surfaces of unbounded degree realize the intrinsic invariants required of a canonical section at pairing twelve:
+
+\[
+K_S^2=6p_g(S),\qquad q(S)=0,\qquad c_2(S)-K_S^2=12.
+\]
+
+Their canonical embeddings are projectively normal and their canonical rings are Cohen–Macaulay and Gorenstein. An infinite subsequence even has degree $210+42r$. These facts by themselves do not produce a threefold extension. See [the explicit bidouble-cover family](../work/small-chern-surface.md).
+
+The missing extension condition gives a sharp obstruction for this entire cover class. For a smooth simple bidouble cover of $\mathbf P^1\times\mathbf P^1$ whose two half-branch bundles have all bidegree coordinates at least two, put $\kappa=c_2(S)-K_S^2$. The explicit ramification tangent sequence proves
+
+\[
+\kappa<80\quad\Longrightarrow\quad
+H^0(T_S(-mK_S))=H^1(T_S(-mK_S))=0
+\quad(m\geq1).
+\]
+
+The normal-bundle sequence excludes every noncone projective extension, and a direct normal-bundle argument separately excludes a smooth Calabi–Yau extension. Therefore a Calabi–Yau hyperplane section in this cover class forces $c_2(X)H\geq80$. Equality occurs for the bidouble cover of $\mathbf P^3$ branched in two quartics, polarized by twice the pullback of a hyperplane. See [the complete obstruction and sharp example](../work/small-chern-extension.md).
+
+This closes the specific bidouble-cover extension route at pairing twelve, while the Heisenberg example proves that a different section geometry realizes the pairing. It does not impose this lower bound on arbitrary Calabi–Yau hyperplane sections.
+
 ## Transition mechanism
 
 For a projective conifold transition $X_i\to Z_i\rightsquigarrow X_{i+1}$, let $N_i$ count the nodes and $k_i$ be the rank of the span of its exceptional curve classes. Then
@@ -223,4 +291,4 @@ Nikulin–Shokurov's exact large-rank result says that $\rho>40$ forces a small 
 
 The nef-divisor result sharpens the first case: at bounded Picard rank, a hypothetical unbounded sequence outside $\mathcal F^*$ must have no rational nef divisor of numerical dimension two on any smooth deformation or smooth Calabi–Yau birational model, after discarding finitely many terms. The obstruction has shifted from exceptional-surface irregularity to existence of such a divisor. Numerical dimension one remains unresolved, now with its specific higher-cohomology and positive-current obstruction isolated.
 
-The construction route must now leave this entire Bini–Favale completion class to produce unbounded Hodge numbers: increasing the initial parameter, changing arbitrary smooth internal links, repeating boundary blowups, and adding pure bundle bridges are all controlled. This does not classify projective Calabi–Yau threefolds or supply a reduction to such a degeneration. The rank-one geometric obstruction, higher-rank horizontal small contractions, and numerical-dimension-one semiampleness remain separate problems. The [continuation record](../work/continuation.md) gives the next research actions. The original research goal remains active.
+The construction route must now leave this entire Bini–Favale completion class to produce unbounded Hodge numbers: increasing the initial parameter, changing arbitrary smooth internal links, repeating boundary blowups, and adding pure bundle bridges are all controlled. This does not classify projective Calabi–Yau threefolds or supply a reduction to such a degeneration. At fixed very ample second-Chern pairing, the remaining issue is Picard-rank growth, not existence or degree growth: the new Heisenberg family already supplies the latter two with fixed topology. The rank-one geometric obstruction, higher-rank horizontal small contractions, and numerical-dimension-one semiampleness remain separate problems. The [continuation record](../work/continuation.md) gives the next research actions. The original research goal remains active.

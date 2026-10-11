@@ -12,6 +12,17 @@ The task instruction is [ENTRY.md](ENTRY.md), which must be read in full when re
 * [Polarized bound](work/polarized-bound.md): a direct degree-dependent Hodge-sum estimate.
 * [Chern energy](work/chern-energy.md): primitive very ample polarizations with fixed second-Chern pairing and vanishing normalized curvature energy on one fixed threefold.
 * [Rank-one energy](work/rank-one-energy.md): a diameter-dependent energy gap and the separate Hodge bound from the primitive second-Chern pairing.
+* [Fixed Chern pairing](work/fixed-chern.md): the derived Euler bound $-6c<e<15c$ and the remaining Picard-rank question.
+* [Type-II Chern budget](work/type-ii-chern-budget.md): at pairing twelve, at most five smooth exceptional del Pezzo divisors have degree at least seven.
+* [Degree-six smoothing budget](work/degree-six-smoothing-budget.md): preservation of the ample Chern pairing and a chosen Euler drop bound the degree-six divisors by 125 at pairing twelve.
+* [Heisenberg polarization](work/heisenberg-chern.md): primitive very ample pairing twelve and unbounded degree on a fixed threefold of Hodge pair $(4,0)$.
+* [Heisenberg degree congruence](work/heisenberg-progression.md): every ample pairing-twelve divisor on that model has cube $18m^3-12$, excluding the partner's proposed degree progression.
+* [Cyclic quotient minimum](work/classification-minimum.md): exact very ample Chern minimum eighteen on all four cyclic Beauville quotients; [Klein minimum](work/klein-chern.md) proves the sharp value eighty-four on the simply connected Klein resolution.
+* [Polarized quotient neck](work/polarized-neck.md): the integral neck-scale constraint and a conditional count of separated curvature caps.
+* [Small Chern polarization](work/small-chern-polarization.md): synthesis of the fixed-pairing construction and remaining rank question.
+* [Canonical surface](work/small-chern-surface.md): simply connected canonical surfaces with the pairing-twelve section invariants in unbounded degree.
+* [Surface extension](work/small-chern-extension.md): a sharp Chern threshold of eighty for Calabi–Yau sections in the simple bidouble-cover class.
+* [Small Chern quotient](work/small-chern-quotient.md): ordinary complete-intersection restrictions and the Gross–Popescu floor; [Schoen quotient](work/schoen-quotient-chern-floor.md) gives a separate elliptic-curve floor.
 * [Birational route](work/birational-route.md): exact transition loss and terminal obstruction.
 * [Primitive transition](work/primitive-transition.md): nondecreasing primitive small transitions and broad type-II and type-III classes.
 * [Bounded source](work/small-source.md): rank-two families have at most two primitive-small smoothing Hodge pairs; vertical contractions and a movable-divisor certificate.
