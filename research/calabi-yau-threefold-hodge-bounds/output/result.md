@@ -1,6 +1,6 @@
 # Current research result
 
-Date: 2026-10-12. Status: the unrestricted proposition is **unresolved**. The first exploration has produced reductions and construction obstructions, not a proof of the proposition or its negation. The arguments are research deductions from the cited sources and have not received a separate independent review.
+Date: 2026-10-12. Status: the unrestricted proposition is **unresolved**. Two exploration batches have produced reductions and construction obstructions, not a proof of the proposition or its negation. The arguments are research deductions from the cited sources and have not received a separate independent review.
 
 ## Proposition
 
@@ -25,6 +25,25 @@ Let $\mathcal F^*$ be the class generated from fibered target threefolds by conn
 Any failure of the target can consequently be witnessed by a sequence of simply connected threefolds outside $\mathcal F^*$, with $s\to\infty$. This residual class is nonempty: Picard-rank-one threefolds cannot admit a fibration on any of these deformation or birational models. A smooth quintic is an example, not a counterexample sequence.
 
 The full proof and source scope are in [the geometric reduction](../work/geometric-reduction.md).
+
+## Nef divisor consequence
+
+The second batch derives a sharper result from the generic-deformation description of exceptional surfaces and the Liu–Svaldi semiampleness criterion. If $X$ is simply connected and $D$ is a rational nef divisor with numerical dimension two, then
+
+\[
+\boxed{D\text{ is semiample}\quad\text{or}\quad
+2\le h^{2,1}(X)\le h^{1,1}(X).}
+\]
+
+In particular, negative Euler characteristic forces such a divisor to define a fibration. At Picard rank at most $R$, this entire nef-divisor subclass satisfies
+
+\[
+s(X)\le\max\{B_{\mathrm{fib}},2R\}.
+\]
+
+The argument preserves the nef divisor on a very general deformation and removes exceptional surfaces of resolution irregularity greater than one. It uses neither an arbitrary-contraction monotonicity assertion nor an uncorrected older claim that all orthogonal surfaces are rational. The detailed proof also distinguishes ordinary from reflexive differentials along a singular curve, a relevant issue in the older argument.
+
+This is a derived result recorded for subsequent independent review, not a claimed new theorem of the cited authors. Its substantial limitation is the existence of $D$: Picard-rank-one threefolds have no such class. See [the full argument and exact literature dependencies](../work/exceptional-surface.md).
 
 ## A direct numerical estimate
 
@@ -78,6 +97,20 @@ The scroll analysis also retains canonical hypersurfaces with nonisolated singul
 
 See [the construction calculation](../work/construction-route.md) and [the scroll calculation](../work/scroll-obstruction.md).
 
+## Log gluing obstruction
+
+The log family was also tested as a component of a genuine Calabi–Yau smoothing. Its anticanonical K3 boundary has normal bundle $L_n^{-1}$, where $L_n$ is ample and $L_n^2=4n+2$. Two such components cannot be glued semistably under any K3 identification: their normal bundles have the same negative sign. Ordinary boundary curve blowups cannot repair this.
+
+A smooth projective complementary component $Z$, with one anticanonical K3 boundary and the required inverse normal $L_n$, must be weak Fano. Indeed, $-K_Z$ is the effective boundary, is nef because its restriction to the boundary is ample, and has positive cube
+
+\[
+(-K_Z)^3=4n+2.
+\]
+
+The canonical weak Fano volume bound $(-K_Z)^3\le72$ therefore gives $n\le17$. An unchanged Bini–Favale component with $n\ge18$ has no such complement. This excludes the unbounded tail in this two-component projective semistable construction; it does not exclude arbitrary multicomponent or nonsemistable degenerations.
+
+See [the complete obstruction](../work/log-gluing.md), [the boundary calculation](../work/log-gluing-normal.md), and [the separate projectivity condition](../work/log-gluing-projectivity.md).
+
 ## Remaining obstruction
 
 The identity
@@ -88,12 +121,6 @@ s=2\rho-\frac{e(X)}2
 
 separates two necessary controls: Picard rank above and Euler characteristic below. Even a theorem forcing fibrations at large Picard rank would leave complex-moduli growth at bounded Picard rank, especially rank one, untreated.
 
-A useful remaining intermediate class has a rational nef divisor $D$ of numerical dimension two. At Picard rank two it is already Hodge-bounded: the cited semiampleness theorem applies unless $e=0$, and then the Hodge pair is $(2,2)$. In higher rank, Liu–Svaldi identifies the possible nonfibered case by
+The nef-divisor result sharpens the residual problem: at bounded Picard rank, a hypothetical unbounded sequence outside $\mathcal F^*$ must have no rational nef divisor of numerical dimension two on any smooth deformation or smooth Calabi–Yau birational model. The obstruction has shifted from exceptional-surface irregularity to existence of such a divisor. Numerical dimension one with $c_2\cdot D=0$, irrational nef boundaries, and rank one remain untreated.
 
-\[
-h^{2,1}=\rho-r+\sum_{j=1}^r q(\widetilde S_j),
-\]
-
-where the $S_j$ are the prime divisors numerically orthogonal to $D$. The next geometric route is to control or remove those irregular surfaces while preserving the nef class. This does not supply such a divisor for an arbitrary threefold.
-
-A second next route tests whether the unbounded log Calabi–Yau family can enter a genuine Calabi–Yau smoothing through boundary gluing; matching normal bundles and projective polarizations are essential unresolved checks. The [continuation record](../work/continuation.md) records the live state. The original research goal remains active.
+The construction route now needs a substantive change to escape the two-component gluing obstruction: modified normal classes, genuinely different multicomponent geometry, or a different source of projective smoothings. No such construction is available. The [continuation record](../work/continuation.md) gives the next research actions. The original research goal remains active.

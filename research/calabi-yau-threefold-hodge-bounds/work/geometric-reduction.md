@@ -12,7 +12,7 @@ Write $s(X)=h^{1,1}(X)+h^{2,1}(X)$. The target proposition is equivalent to a un
 * If $s(Y)\leq B_{\mathrm{sc}}$ for every simply connected target threefold $Y$, then $s(X)\leq\max\{22,B_{\mathrm{sc}}\}$ for every target threefold $X$.
 * The known boundedness theorem for fibered threefolds removes every smooth deformation and smooth Calabi–Yau birational equivalent of a fibered target threefold as a possible source of unbounded Hodge numbers.
 * This removal leaves a nonempty class. In particular, the entire class with Picard rank one is outside that deformation/birational collection. A smooth quintic threefold is an example.
-* A further bounded subclass consists of simply connected target threefolds of Picard rank two admitting a rational nef divisor of numerical dimension two: either they are fibered, or their Hodge pair is $(2,2)$.
+* A further bounded subclass consists of simply connected target threefolds of bounded Picard rank admitting a rational nef divisor of numerical dimension two: by the derived result in [exceptional-surface.md](exceptional-surface.md), either the divisor is semiample or $2\leq h^{2,1}\leq\rho$. At Picard rank two, the only possible nonsemiample Hodge pair is $(2,2)$.
 
 Thus finite covering degree and infinite fundamental group are not essential obstacles to this particular Hodge-number question. The remaining difficulty already occurs among simply connected threefolds with no fibered model reachable by smooth deformation and smooth Calabi–Yau birational equivalence.
 
@@ -179,7 +179,15 @@ $$
 h^{2,1}(X)=\rho(X)-r+\sum_{j=1}^r g_j.
 $$
 
-This equality is a useful relocation of the difficulty. If there are no such surfaces, the two Hodge numbers are equal. If every such surface has irregularity zero, then $h^{2,1}\leq\rho$. More generally, at bounded Picard rank, unbounded $h^{2,1}$ within this nef-divisor subclass would require unbounded total irregularity $\sum_jg_j$. No bound on those irregularities is proved here. The existence of the divisor itself also remains an assumption.
+On an individual fiber, this equality leaves the irregularities uncontrolled: if there are no orthogonal surfaces, the two Hodge numbers are equal, while surfaces with large irregularity could contribute positively to $h^{2,1}$. The follow-up [exceptional-surface.md](exceptional-surface.md) closes this particular gap by passing to a very general deformation. It proves
+
+$$
+D\text{ nonsemiample},\quad\nu(D)=2
+\quad\Longrightarrow\quad
+2\leq h^{2,1}(X)\leq\rho(X).
+$$
+
+The argument retains nefness and non-effectivity of every positive multiple on a common very general fiber, then applies Wilson's classification of persistent nonmovable surfaces to obtain resolution irregularity at most one. Thus $e(X)<0$ forces any rational nef divisor of numerical dimension two to be semiample already on $X$. For $\rho\leq R$, this entire divisor class satisfies $s(X)\leq\max\{B_{\mathrm{fib}},2R\}$. The existence of the divisor remains an assumption; the proof supplies no such divisor on an arbitrary threefold.
 
 ## Failed implication and research direction
 
@@ -191,6 +199,6 @@ $$
 
 so a Picard-rank bound still needs a uniform lower bound on the Euler characteristic. Equivalently, it still needs an upper bound on $b_3$. Large complex-structure deformation dimension is not controlled by the number of divisor classes in any argument above.
 
-The sharp research question left by this route is therefore: can one control $b_3$ for simply connected, nonfibered threefolds at bounded Picard rank, or force a fibration from sufficiently large $b_3$ rather than from large Picard rank? Either implication would require new input. No such implication has been established in this note.
+The sharp research question left by this route is therefore: can one control $b_3$ for simply connected, nonfibered threefolds at bounded Picard rank that have no rational nef divisor of numerical dimension two on any allowed deformation or smooth Calabi–Yau birational model? The follow-up proves that such a divisor would force a fibration whenever $h^{2,1}>\rho$, but constructing it remains open here. Picard rank one, numerical dimension one with $c_2\cdot D=0$, and irrational nef boundaries remain outside this reduction.
 
 The cover reduction is a completed deduction, not a resolution of the target. Its practical value is that future attempts may assume simple connectedness without losing the original global quantifier, and should concentrate on the part of the geometry where known fibration bounds do not apply.
