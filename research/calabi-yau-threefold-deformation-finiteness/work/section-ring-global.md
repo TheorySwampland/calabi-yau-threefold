@@ -219,6 +219,22 @@ x_6G_{035}-x_5G_{036}=st\alpha x_4^3x_6.
 
 Both residual monomials survive in the central ring because \(\{1,4\}\) and \(\{4,6\}\) are faces. Flatness would require both \(\alpha=-1\) and \(\alpha=0\). Thus the product \(st\) is obstructed in this tangent plane. This calculation shows why one must distinguish a possible multidegree from an actual higher-order deformation. The common-coordinate family above avoids this obstruction and supplies an actual positive term.
 
+## Persistent monomial
+
+The common-coordinate family cannot itself give a smooth connected projective fiber. There is a simple global reason, independent of the local cubic calculation.
+
+**Lemma.** If an integral projective scheme \(X\subset\mathbf P^N\) is nondegenerate, its homogeneous vanishing ideal contains no nonzero monomial in the projective coordinates.
+
+**Proof.** The homogeneous ideal is prime. If a product of coordinates belongs to it, one coordinate belongs to it. This puts \(X\) in a coordinate hyperplane, contrary to nondegeneracy. \(\square\)
+
+In the constructed family, every minimal nonface avoiding \(0\) remains an unchanged monomial equation. Such nonfaces exist for every \(K_r\): choose vertices exclusive to two different cyclic-polytope summands. The pair is a nonedge and avoids the common gluing vertex \(0\). Hence its quadratic monomial belongs to every fiber ideal.
+
+The fibers remain nondegenerate. The monic Gröbner basis gives every fiber the same initial ideal \(I_{K_r}\). Since this initial ring is Cohen–Macaulay of dimension four, each fiber ring is Cohen–Macaulay: a Gröbner degeneration to the initial ring, openness of the Cohen–Macaulay locus, and the isomorphism of its nonzero fibers prove the assertion. In particular each homogeneous ideal is saturated. Its degree-one part is zero, as follows directly from its initial ideal. The lemma therefore excludes an integral fiber for every parameter value. A smooth connected projective fiber would be integral, so none occurs in this family.
+
+This obstruction does not contradict the positive local parameter: a flat global deformation can improve one stratum while leaving other reducible structure. A prospective smoothing must involve additional directions which remove all persistent monomial equations, possibly after nontrivial higher-order corrections. The criterion concerns the actual equations of a deformation, and does not justify inferring persistence at all orders merely from a zero first-order coefficient.
+
+The later [two-block calculation](section-ring-smoothing.md) exhibits additional joining directions, an exact flat family using them, and explicit mixed obstructions with some internal directions. That family still retains its gluing quartic. The mixed obstructions do not exclude every compatible combination, so they do not settle the full smoothing problem.
+
 ## Reproduction and scope
 
 [section-ring-global-calculation.py](section-ring-global-calculation.py) uses the standard library and the existing local calculation. Run it from any directory with the appropriate path; from the repository root:

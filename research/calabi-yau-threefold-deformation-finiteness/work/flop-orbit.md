@@ -69,7 +69,9 @@ A rational map obtained by transporting a fibration across an arbitrary flop nee
 
 ## Conditional family reduction
 
-Here is a clean sufficient condition that isolates the missing family-level step without assuming it is established. Let \(\mathcal X\to T\) be a finite-type projective family of smooth strict Calabi–Yau threefolds. Suppose that after a finite stratification of \(T\) and suitable finite-type base changes:
+The following remains a sufficient condition for boundedness. For deformation finiteness alone, the later [generic-model proposition](generic-orbit.md) gives a sharper criterion: finiteness of the smooth models of the geometric generic fiber suffices, and the needed individual algebraic extension is proved there. No finite relative list is required for that weaker conclusion.
+
+Let \(\mathcal X\to T\) be a finite-type projective family of smooth strict Calabi–Yau threefolds. Suppose that after a finite stratification of \(T\) and suitable finite-type base changes:
 
 1. Every smooth birational model \(Z\) of a fiber \(\mathcal X_t\) occurs as a fiber of a relative minimal model \(\mathcal X\dashrightarrow\mathcal X'\) over that stratum.
 2. There are only finitely many such total-space minimal models, up to isomorphism over the stratum.
@@ -86,7 +88,7 @@ Lutz, [*The Morrison cone conjecture under deformation*, arXiv:2410.05949v3, The
 
 A bounded family provides relatively ample divisors of bounded volume. Under a flop, their strict transforms remain big and movable, and their section-theoretic volumes are unchanged. They need not remain nef or ample. Thus absolute flop saturation automatically retains a useful bounded *movable* volume, but the Szendrői argument requires a bounded *ample* volume. Replacing one by the other would assume precisely the missing birational control.
 
-This explains why fixed Hodge numbers, a fixed birational \(H^3\) period point, or birational boundedness alone do not complete the proof. A promising next target is either a uniform ample-volume bound for all models over the fibered bounding family, or a directly weaker finite-deformation version of the two-hypothesis family reduction. Neither is supplied by the cited fibered boundedness theorem.
+This explains why fixed Hodge numbers, a fixed birational \(H^3\) period point, or birational boundedness alone do not complete the proof. The [generic-model proposition](generic-orbit.md) now supplies a directly weaker finite-deformation version of the family reduction. Its unresolved input is absolute model finiteness at the geometric generic fiber. The [rank-two analysis](rank-two-orbit.md) records the known infinite-birational-group case and concrete constraints on the remaining case; the [formal fan](formal-rank-two-fan.md) separates numerical feasibility from geometric realization.
 
 ## Solved construction
 

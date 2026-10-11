@@ -1,0 +1,219 @@
+# Flag construction at fixed Hilbert linear coefficient
+
+This note gives an explicit flag triangulation \(\Delta_n\) of \(S^3\) with
+
+\[
+h(\Delta_n)=(1,n,4n+16,n,1)
+\]
+
+for every integer \(n\ge29\). Consequently, over an infinite field, these vectors occur as Hilbert functions of quadratic Koszul Artinian Gorenstein algebras. They also occur as the Hilbert numerators of reduced projective Gorenstein threefold schemes with trivial dualizing sheaf. The construction does not establish smoothability or give a smooth Calabi–Yau threefold.
+
+In particular it covers every \(n=32+7k\), \(k\ge0\), arising in the proposed fixed-\(c_2\)-pairing numerical sequence. An obstruction to smooth realization cannot follow just from the Hilbert vector, Gorensteinness, quadratic generation, or Koszulness.
+
+Status: complete elementary combinatorial derivation with a reproducible facet calculation through \(n=32\); the usual Stanley–Reisner implications are standard input. No independent review or smoothability claim is included.
+
+## Initial sphere
+
+Let \(C_a\) denote the cycle on \(a\ge4\) vertices. It is a flag simplicial 1-sphere and has
+
+\[
+h_{C_a}(t)=1+(a-2)t+t^2.
+\]
+
+The join \(C_a*C_b\) is a flag simplicial 3-sphere. Since joins multiply \(h\)-polynomials,
+
+\[
+h_{C_a*C_b}(t)
+=1+(a+b-4)t+\big((a-2)(b-2)+2\big)t^2+(a+b-4)t^3+t^4.
+\]
+
+Start with
+
+\[
+\Delta^{(0)}=C_8*C_{23},\qquad
+h(\Delta^{(0)})=(1,27,128,27,1).
+\]
+
+Write the first cycle as \(a_0,\ldots,a_7\), the second as \(b_0,\ldots,b_{22}\), with indices modulo the corresponding cycle length. Its tetrahedral facets are exactly
+
+\[
+\{a_i,a_{i+1},b_j,b_{j+1}\},
+\qquad 0\le i<8,\quad 0\le j<23.
+\]
+
+The distinguished cross edge
+
+\[
+e=\{a_0,b_0\}
+\]
+
+has link
+
+\[
+\operatorname{lk}_{\Delta^{(0)}}(e)
+=\{a_1,a_7\}*\{b_1,b_{22}\}\cong C_4,
+\]
+
+where each two-point complex in the join is a 0-sphere.
+
+## Subdivision rule
+
+For an edge \(s=\{u,v\}\) in a simplicial 3-sphere \(\Delta\), let \(L=\operatorname{lk}_{\Delta}(s)\). Stellar subdivision at \(s\) introduces a new vertex \(w\), removes every simplex containing \(s\), and replaces the closed star \(s*L\) by \(w*\partial s*L\). At the facet level, every tetrahedron \(T\supset s\) is replaced by
+
+\[
+(T\setminus\{u\})\cup\{w\},\qquad
+(T\setminus\{v\})\cup\{w\}.
+\]
+
+This is a subdivision of the same topological sphere. If \(\Delta\) is flag, the resulting complex is flag: a clique avoiding \(w\) is an old clique not containing the deleted edge \(s\); a clique containing \(w\) contains at most one of \(u,v\), and all other vertices form a face of \(L\). Thus every clique is a simplex.
+
+Let \(F_\Delta(x)=\sum_{\sigma\in\Delta}x^{|\sigma|}\), including the empty face. In the old star, the faces containing \(s\) contribute \(x^2F_L(x)\). The new faces containing \(w\) contribute \(x(1+2x)F_L(x)\). Therefore
+
+\[
+F_{\operatorname{sd}_s\Delta}(x)-F_\Delta(x)=x(1+x)F_L(x).
+\]
+
+Applying \(h_\Delta(t)=(1-t)^4F_\Delta(t/(1-t))\) gives
+
+\[
+h_{\operatorname{sd}_s\Delta}(t)-h_\Delta(t)=t\,h_L(t).
+\]
+
+If \(L\cong C_\ell\), this means
+
+\[
+\Delta h=(0,1,\ell-2,1,0).
+\]
+
+In addition, each child edge \(\{u,w\}\), \(\{w,v\}\) has link exactly \(L\). Thus once an edge with 6-cycle link exists, it can be subdivided indefinitely, always choosing a child edge, with increment \((0,1,4,1,0)\).
+
+## Preparation
+
+Perform stellar subdivisions at the two edges
+
+\[
+s_1=\{a_1,b_1\},\qquad
+s_2=\{a_7,b_{22}\}.
+\]
+
+Both are cross edges and initially have 4-cycle links. No simplex of \(\Delta^{(0)}\) contains \(s_1\cup s_2\), since \(a_1\) and \(a_7\) are not adjacent in \(C_8\). The subdivision at \(s_1\) therefore changes no facet containing \(s_2\), so \(\operatorname{lk}(s_2)\) remains a 4-cycle. Each operation consequently increments \(h\) by \((0,1,2,1,0)\).
+
+Both \(s_1\) and \(s_2\) are edges of \(\operatorname{lk}(e)\). Their subdivisions induce the corresponding ordinary edge subdivisions in that link, increasing its length from 4 to 5 and then to 6. The resulting sphere \(\Delta_{29}\) has
+
+\[
+h(\Delta_{29})=(1,29,132,29,1),\qquad
+\operatorname{lk}_{\Delta_{29}}(e)\cong C_6.
+\]
+
+The equality \(132=4\cdot29+16\) puts it on the desired numerical line.
+
+## Recurrence
+
+For \(n\ge29\), suppose \(\Delta_n\) has the target \(h\)-vector and a distinguished edge with link \(C_6\). Subdivide that edge, and distinguish either child edge. The preceding rule gives
+
+\[
+h(\Delta_{n+1})
+=h(\Delta_n)+(0,1,4,1,0)
+=(1,n+1,4(n+1)+16,n+1,1),
+\]
+
+and the new distinguished edge still has link \(C_6\). This proves existence for every \(n\ge29\), with no further numerical restriction.
+
+## Algebraic consequence
+
+Let \(k\) be an infinite field and \(R_n=k[\Delta_n]\) its Stanley–Reisner ring. Because \(\Delta_n\) is a simplicial sphere, \(R_n\) is Cohen–Macaulay and Gorenstein of Krull dimension 4. Because \(\Delta_n\) is flag, its defining ideal is generated by squarefree quadratic monomials, which themselves form a quadratic Gröbner basis; hence \(R_n\) is Koszul. The combined sphere/flag implication is explicitly recalled in [D’Alì–Venturello, *Koszul Gorenstein algebras from Cohen–Macaulay simplicial complexes*, introduction](https://arxiv.org/html/2106.05051v2).
+
+Choose a linear system of parameters \(\theta_1,\ldots,\theta_4\). It is a regular sequence, and
+
+\[
+A_n=R_n/(\theta_1,\ldots,\theta_4)
+\]
+
+is Artinian Gorenstein with Hilbert function \((1,n,4n+16,n,1)\). Eliminating four linear variables leaves a presentation with \(n\) variables and quadratic generators. Koszulness is preserved upon quotienting by a regular sequence of linear forms, so \(A_n\) is Koszul as well. This claim does not assert that the resulting Artinian presentation still has a quadratic Gröbner basis.
+
+For an entirely specified linear system in characteristic zero, number the \(n+4\) vertices by distinct integers \(r_v\), and take
+
+\[
+\theta_j=\sum_v r_v^{j-1}x_v,\qquad 1\le j\le4.
+\]
+
+The coefficient matrix restricted to each tetrahedral facet is a nonsingular Vandermonde matrix, which is the standard facet criterion for a linear system of parameters. Thus the construction can be turned directly into rational quadratic presentations without choosing unspecified generic coefficients.
+
+The construction satisfies property \(N_1\) but fails \(N_2\). Indeed the four original vertices
+
+\[
+W=\{a_3,a_5,b_5,b_7\}
+\]
+
+induce a 4-cycle: every cross pair is an edge, whereas \(\{a_3,a_5\}\) and \(\{b_5,b_7\}\) are nonedges. None of the preparation or recurrence subdivisions deletes any edge between these four vertices, so the induced cycle persists for every \(n\ge29\). Hochster's formula gives
+
+\[
+\beta_{2,4}(R_n)\geq
+\dim_k\widetilde H_1((\Delta_n)_W;k)=1.
+\]
+
+Thus the first syzygies of the ideal include a nonlinear syzygy. Koszulness concerns the resolution of the residue field over \(R_n\), and does not imply \(N_2\), which concerns the resolution of \(R_n\) over its polynomial ring. No conclusion is drawn about whether some different realization of this Hilbert vector can satisfy \(N_2\).
+
+## Projective consequence and limit
+
+The projective scheme \(X_n=\operatorname{Proj}R_n\subset\mathbf P^{n+3}\) is a reduced union of coordinate copies of \(\mathbf P^3\). The ring is Gorenstein with \(a\)-invariant \(4-4=0\), so \(\omega_{X_n}\simeq\mathcal O_{X_n}\). Cohen–Macaulayness gives \(H^1(X_n,\mathcal O_{X_n})=H^2(X_n,\mathcal O_{X_n})=0\). Its Hilbert polynomial is
+
+\[
+\begin{aligned}
+P_{X_n}(m)
+&=\binom{m+3}{3}+n\binom{m+2}{3}+(4n+16)\binom{m+1}{3}
+ +n\binom m3+\binom{m-1}{3}\\
+&=(n+3)m^3+m.
+\end{aligned}
+\]
+
+Thus \(H^3=6n+18\). If such a polarized scheme had a flat smoothing to a smooth Calabi–Yau threefold with the corresponding polarization, Riemann–Roch would force
+
+\[
+H^3=6n+18,\qquad c_2\cdot H=12.
+\]
+
+For \(n=32+7k\), the cubic degree is \(210+42k\). The value 12 here is a conditional smooth-fiber Chern pairing read from the Hilbert polynomial, not an assertion that the singular reducible scheme has the same ordinary tangent-bundle Chern class. The construction establishes no smoothing, irreducibility, Picard rank, simple connectedness, or deformation-class infinitude. It does show that adding quadratic generation and Koszulness to the numerical section-ring tests does not eliminate this sequence.
+
+## Local chart
+
+Every vertex chart in this particular family is affine-smoothable to \((\mathbf C^*)^3\). Thus an immediate local nonsmoothability test does not eliminate these schemes.
+
+To see this, realize \(C_8\) and \(C_{23}\) as smooth projective complete two-dimensional fans. Such fans with any prescribed number of rays at least three are obtained from the fan of \(\mathbf P^2\) by successive toric blowups. Their product is a smooth projective complete four-dimensional fan whose underlying complex is \(C_8*C_{23}\). An edge subdivision inserts the ray \(u_a+u_b\) in a smooth cone \(\langle u_a,u_b\rangle\), hence is a toric blowup and preserves smoothness, completeness, and projectivity. Every \(\Delta_n\) therefore has such a fan realization.
+
+The link of a vertex is the underlying complex of the smooth projective complete three-dimensional quotient fan obtained from its star. The [support-function construction](section-ring-local.md) supplies a finite-type flat torus smoothing of its Stanley–Reisner affine scheme, which is the coordinate chart of \(X_n\) at that vertex.
+
+The link update can also be checked directly. For subdivision of \(e=\{a,b\}\) with new vertex \(w\),
+
+\[
+\operatorname{lk}(w)=\partial e*\operatorname{lk}(e)\cong S^0*C_\ell.
+\]
+
+The links at \(a\) and \(b\) are unchanged up to replacing the other endpoint by \(w\). For any other old vertex \(v\), its link undergoes the edge subdivision at \(e\) if \(e\in\operatorname{lk}(v)\), and is unchanged otherwise. New links are therefore product fans for \(\mathbf P^1\) times a smooth projective toric surface, while changes to old links are toric blowups.
+
+This is unrestricted affine smoothability only. As in the [torus-chart gluing obstruction](toric-chart-obstruction.md), these particular torus chart smoothings cannot glue into a smooth projective Calabi–Yau fiber. The construction is consequently a stronger counterexample to ring-only restrictions, with no additional evidence for global smoothability.
+
+## Reproduction
+
+The dependency-free Python script [low-chern-flag-calculation.py](low-chern-flag-calculation.py) constructs the tetrahedral facets directly, computes all faces and \(h\)-vectors, verifies flagness by enumerating graph cliques, and checks each distinguished link is a connected cycle of the claimed length.
+
+From the repository root, run:
+
+```sh
+uv run research/calabi-yau-threefold-deformation-finiteness/work/low-chern-flag-calculation.py --n 32
+```
+
+Append `--show-facets` to print the complete final facet list. Vertex labels \(0,\ldots,7\) stand for \(a_0,\ldots,a_7\); labels \(8,\ldots,30\) stand for \(b_0,\ldots,b_{22}\); subsequent labels are subdivision vertices. For \(n=32\), the final complex has 36 vertices and 210 tetrahedral facets.
+
+The facet calculation gives:
+
+| Stage | \(f=(f_0,f_1,f_2,f_3)\) | \(h\) | Distinguished link |
+| --- | --- | --- | --- |
+| Initial join | \((31,215,368,184)\) | \((1,27,128,27,1)\) | \(C_4\) |
+| First preparation | \((32,220,376,188)\) | \((1,28,130,28,1)\) | \(C_5\) |
+| Second preparation | \((33,225,384,192)\) | \((1,29,132,29,1)\) | \(C_6\) |
+| First recurrence | \((34,232,396,198)\) | \((1,30,136,30,1)\) | \(C_6\) |
+| Second recurrence | \((35,239,408,204)\) | \((1,31,140,31,1)\) | \(C_6\) |
+| Third recurrence | \((36,246,420,210)\) | \((1,32,144,32,1)\) | \(C_6\) |
+
+Flagness is true at every recorded stage. The two preparation edges have 4-cycle links at the moment they are subdivided; each recurrence edge has a 6-cycle link.
