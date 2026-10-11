@@ -1,5 +1,7 @@
 # Zero charge and affine compatibility
 
+The subsequent [projective smoothing obstruction](smoothing-obstruction.md) proves \(r\le8\) without the global toric-degeneration hypothesis, using the marked node-parameter and effective-cycle arguments. The original restricted proof below is retained as an input and comparison.
+
 ## Status
 
 The [local classification](smoothing-zero-local.md) identifies zero-charge algebraic \(E_n\) smoothings analytically as full-boundary toric monomial germs. This note isolates the further compatibility needed to recover the unit-tetrahedron affine argument from those transverse germs. It proves a conditional shear-cancellation statement. It does not establish that arbitrary projective smoothings satisfy its identification hypothesis, and it gives no unconditional bound on \(r\).

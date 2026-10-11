@@ -1,5 +1,7 @@
 # Section-ring obstruction and singular construction
 
+The subsequent [projective smoothing obstruction](smoothing-obstruction.md) proves that the exact connected-sum family below is projectively smoothable only for \(r\le8\). The singular algebra remains valid, but its unbounded tail cannot provide the hoped-for smooth counterexample; the finite smaller cases remain open.
+
 Date: 2026-10-12. Scope: the strict smooth projective Calabi–Yau threefold of [the numerical route](numerical-route.md), with an ample line bundle \(H\). This note tests whether section-ring realizability can bound the primitive ample cube in Picard rank one.
 
 ## Result

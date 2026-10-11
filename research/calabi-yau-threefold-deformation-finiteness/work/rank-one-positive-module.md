@@ -1,5 +1,7 @@
 # Primitive polarization and positive cotangent multiplication
 
+The subsequent [nonextendability result](rank-one-nonextendability.md) bounds the degree if the threefold has a nonconical projective fourfold extension, and gives a primitive rank-four example with the same vanishing profile. The general primitive-degree question remains open.
+
 Date: 2026-10-12. Status: new vanishing and multiplication-surjectivity theorems for a primitive very ample polarization. The former extension-cokernel gap is closed for a general hyperplane section. Vanishing of the whole positive cotangent module, and an upper bound on the primitive degree, remain unproved.
 
 ## Result

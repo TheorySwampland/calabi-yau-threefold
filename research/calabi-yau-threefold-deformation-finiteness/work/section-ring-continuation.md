@@ -1,5 +1,7 @@
 # A degree-26 continuation by compatible unprojection
 
+The subsequent [parallel continuation](section-ring-parallel.md) constructs the next central ring and identifies a ramification-stable obstruction in the present path. The [extension analysis](section-ring-extension-bound.md) proves this degree-26 fourfold terminal and limits indefinite canonical-Fano continuation.
+
 ## Result
 
 The Stanley–Reisner threefold of

@@ -1,5 +1,7 @@
 # Quotient family reduction
 
+The subsequent [cohomological transport theorem](quotient-kernel.md), [Chern-cone result](quotient-c2.md), and [restricted rank-three criterion](rank-three-quotient.md) control additional higher-rank sectors. They do not settle arbitrary finite quotients in every rank.
+
 Date: 2026-10-12. Status: a topological reduction in every Picard rank and a deformation reduction for quotient Picard rank at most two. The rank-two extension is a deduction from Wilson's proof with the replacements below, not the literal statement of his theorem.
 
 ## Result

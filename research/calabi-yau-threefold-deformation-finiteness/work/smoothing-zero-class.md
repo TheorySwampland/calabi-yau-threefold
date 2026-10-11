@@ -1,6 +1,6 @@
 # Global gluing of local divisor relations
 
-Date: 2026-10-12. Scope: the divisor-class consequences of zero local Euler charge in a hypothetical projective smoothing of \(Z_r\). The local nonnegativity and zero-charge analysis are in [smoothing-chern.md](smoothing-chern.md). This note constructs no smoothing of \(Z_r\).
+Date: 2026-10-12. Scope: the divisor-class consequences of zero local Euler charge in a hypothetical projective smoothing of \(Z_r\). The local nonnegativity and zero-charge classification are in [smoothing-chern.md](smoothing-chern.md) and [smoothing-zero-local.md](smoothing-zero-local.md). This note constructs no smoothing of \(Z_r\).
 
 ## Result
 
@@ -17,7 +17,7 @@ H^2_{\mathrm{Zar}}(\mathcal X,\mathcal O_{\mathcal X}^{*})\otimes\mathbf Q
 \tag{1}
 \]
 
-where \(\mathscr C\) is the local divisor-class sheaf and \(V\) is the forced space of vertical classes. Thus extra generic Picard classes arise from global local-class sections whose Cartier gluing obstruction vanishes. Local ranks alone do not determine either the space of sections or this obstruction.
+where \(\mathscr C\) is the local divisor-class sheaf and \(V\) is the forced space of vertical classes. The subsequent [Cartier gluing calculation](smoothing-cartier.md) proves that the last term vanishes for the projective Stanley–Reisner sphere degeneration considered here, without assuming a regular total space. Thus global local-class sections modulo \(\operatorname{loc}(V)\) identify with the extra generic Picard space. Local ranks alone still do not determine those global sections.
 
 An actual primitive Picard-one quintic smoothing demonstrates the issue. Its general central hyperplane section has ten \(E_3\) points, all with zero charge. On the total fourfold, ten singular curves carry local divisor classes, but their triple junctions force all global sections of the vertical local-class sheaf into the four-dimensional vertical space. The precise relation-sheaf group in this example vanishes. The example has \(c_2H=50\), so it does not answer the fixed-value-12 question for \(K_r\).
 
@@ -128,6 +128,8 @@ H^2_{\mathrm{Zar}}(\mathcal X,\mathcal O_{\mathcal X}^*)\otimes\mathbf Q
 \right].
 \tag{6}
 \]
+
+By the subsequent [vanishing theorem](smoothing-cartier.md), the target in (6) is zero in this setting. More generally, without assuming \(\mathscr C_{\mathbf Q}=\mathscr C_{\mathrm{vert}}\), equation (5) injects into \(\operatorname{Pic}(X_\eta)_{\mathbf Q}/\mathbf QH_\eta\). A Picard-one smoothing must therefore have \(H^1(\mathscr P_{\mathrm{vert}})=0\).
 
 This is a concrete global compatibility criterion. To use it for \(K_r\), one needs the restriction maps of the actual relation sheaf, including compatibility along curves and at coordinate vertices. Knowing only that many stalks have dimension three does not compute (5) or (6).
 

@@ -1,5 +1,7 @@
 # Integral monodromy and the geometry of the base
 
+The subsequent [proper-monodromy result](period-proper-monodromy.md) bounds the primitive peripheral invariant at fixed base complexity even for degenerating bases when connected monodromy is proper. The remaining unbounded sector has full \(\mathrm{Sp}_4\) monodromy.
+
 Date: 2026-10-12. Status: a strengthened global period restriction and an elementary integral-lattice argument. No universal mirror correspondence, geometric realization of the local period models, or bound on primitive ample degree is asserted.
 
 ## Result

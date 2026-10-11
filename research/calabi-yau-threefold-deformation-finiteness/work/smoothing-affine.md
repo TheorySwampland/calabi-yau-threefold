@@ -1,5 +1,7 @@
 # An affine monodromy obstruction to a toric degeneration
 
+The subsequent [projective smoothing obstruction](smoothing-obstruction.md) proves \(r\le8\) without the global toric-degeneration hypothesis, using the marked node-parameter and effective-cycle arguments. The original restricted proof below is retained as an input and comparison.
+
 Date: 2026-10-12. Status: an exploration proof within the Gross–Siebert toric-degeneration subclass. It does not prove unrestricted projective nonsmoothability. The argument is new in this unit and remains subject to independent review.
 
 ## Result
