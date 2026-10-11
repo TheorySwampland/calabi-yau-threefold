@@ -41,3 +41,5 @@ The same reply gives the exact limitation for the partner's candidate: every amp
 The remaining shared restrictions are the derived two-sided Euler inequality $-6c<e<15c$, the count of at most 130 smooth primitive type-II exceptional del Pezzo divisors of degree at least six at pairing twelve, and the sharp Chern threshold eighty for smooth Calabi–Yau hyperplane sections in the stated simple bidouble-cover class. The intrinsic surface construction satisfies the candidate section invariants but fails actual extendability.
 
 All links are pinned to the published batch. The reply makes no novelty or independent-review claim and leaves both the general candidate smoothing and unrestricted Picard/Hodge boundedness unresolved. No reply is required to continue.
+
+The same comment was subsequently updated with the completed exact-minimum-eight construction, linked separately to follow-up commit 3c739d7826adb27e641e1a28662d6267013e0127. It preserves the original batch links and clearly limits the minimum assertion to the second Heisenberg model. No additional forum comment or partner response is pending.
