@@ -36,6 +36,8 @@ Consequently, if a very amply polarized smooth strict Calabi–Yau threefold $(X
 
 This excludes the entire present bidouble-cover class at pairing twelve, including the unbounded-degree simply connected surfaces constructed in the companion note. It does not exclude other kinds of hyperplane section at pairing twelve.
 
+For distinct local smoothing obstructions on singular threefolds, see [quadratic-smoothing-obstruction.md](quadratic-smoothing-obstruction.md) and [gorenstein-hilbert-obstruction.md](gorenstein-hilbert-obstruction.md). Their log-canonical locally factorial two-point family and non-log-canonical Koszul cones, respectively, concern different constructions; neither replaces the smooth-surface extension calculation used here.
+
 ## Canonical embedding and invariant
 
 The cover algebra is

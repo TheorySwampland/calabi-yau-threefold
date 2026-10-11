@@ -83,7 +83,9 @@ There are two useful consequences.
 * Every invariant prime divisor in the hypothetical residual case must contain a curve in \(\operatorname{Sing}(\mathcal F)\).
 * If the entire singular locus of \(\mathcal F\) is finite, then \(\mathcal F\) has no invariant algebraic hypersurface. In particular, any local analytic separatrix germ at an isolated point is Zariski dense in \(X\): a proper algebraic closure would be an invariant prime divisor, and the proposition would apply.
 
-The second statement is a restriction on the hypothetical foliation, not a contradiction. A local analytic hypersurface germ need not lie in a proper algebraic hypersurface.
+Under the stated zero-irregularity hypothesis alone, the second statement is a restriction rather than a contradiction: a local analytic hypersurface germ need not lie in a proper algebraic hypersurface. If \(X\) is additionally simply connected, [Negative twist and Bott obstruction](nef-extension-bott.md) excludes a finite singular locus altogether. Its line-bundle vanishing and Bott-class argument force a nonempty singular curve with at least one connected component that cannot be analytically contracted as a whole exceptional set. They do not exclude isolated point defects in the presence of a singular curve.
+
+[Smooth invariant surface](smooth-invariant-surface.md) also strengthens the divisor restriction: every smooth invariant prime divisor in the residual case must be uniruled, even when it contains singular curves. A smooth non-uniruled invariant surface would force \(n(D)\le2\), contradicting the full nef dimension of the nonsemiample divisor. Singular invariant surfaces remain outside that argument.
 
 ## What an isolated point supplies
 
@@ -230,4 +232,4 @@ Thus **the quotient metric cannot be semipositive in the residual setting when t
 
 Lazić–Oguiso–Peternell, [Theorem 3.8](https://arxiv.org/pdf/1601.01273), gives the desired endpoint: in the numerical-dimension-one Calabi–Yau setting, a semipositive singular metric on a positive multiple of \(D\) with a nontrivial multiplier ideal forces semiampleness. A closed positive current in \(c_1(D)\) with positive Lelong number would satisfy this criterion after taking a sufficiently large tensor power.
 
-The missing step is consequently precise. One must either globalize a local separatrix to an invariant divisor without a curve of foliation singularities, or construct a globally semipositive metric in the prescribed normal class while retaining a positive Lelong number. A local first integral, nefness of the class, and the Ricci-flat quotient metric do not individually provide that step. No transverse affine or projective structure, compact leaf, or global first integral has been deduced from an arbitrary isolated singularity here.
+The missing step is consequently precise. Sufficient geometric targets are an invariant divisor without a curve of foliation singularities, or a smooth non-uniruled invariant divisor. A globally semipositive metric in the prescribed normal class with a positive Lelong number would also suffice. A local first integral, nefness of the class, and the Ricci-flat quotient metric do not individually provide any of these targets. No transverse affine or projective structure, compact leaf, or global first integral has been deduced from an arbitrary isolated singularity here.

@@ -35,6 +35,8 @@ The first six columns follow from the argument below without using a catalogue. 
 
 Together with the complete-intersection extension result in [complete-intersection-extension.md](complete-intersection-extension.md), this disposes of the rank-one core whenever some smooth ample surface has an arithmetically Gorenstein embedding of codimension at most three: codimension one and two Gorenstein ideals are complete intersections, and the genuinely new codimension-three case is the theorem above. This statement concerns existence of such an embedding, not every polarization of the surface.
 
+The arbitrary-codimension constructions in [quadratic-smoothing-obstruction.md](quadratic-smoothing-obstruction.md) and [gorenstein-hilbert-obstruction.md](gorenstein-hilbert-obstruction.md) do not satisfy the smooth-threefold hypothesis: both are singular and nonsmoothable. Their unbounded Hilbert coefficient $\Gamma$ is therefore distinct from the genuine $c_2(X)L$ of the smooth Pfaffian families above.
+
 ## Lift
 
 An arithmetically Gorenstein surface is subcanonical, so $K_S\simeq mA$ for an integer $m$. Adjunction gives $K_S\simeq\mathcal O_X(S)|_S$, which is ample; hence $m>0$.

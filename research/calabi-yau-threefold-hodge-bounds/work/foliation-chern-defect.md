@@ -246,6 +246,8 @@ The global information is the exact singular-scheme identity (1), the curve-degr
 
 [Isolated foliation defect](isolated-foliation-defect.md) shows that local defect is unbounded even for terminal index-one germs. It also constructs canonical nondicritical foliations on one fixed simply connected quintic with unbounded total defect and fixed \(c_2(X)H\). Their normal bundles are ample, of numerical dimension three, so they do not settle the nonabundant numerical-dimension-one case here. Any bound in that residual case must use its global numerical hypotheses, rather than canonical or terminal singularities alone.
 
+There is now a global restriction under simple connectedness and \(\kappa(N_{\mathcal F})=-\infty\). [Negative twist and Bott obstruction](nef-extension-bott.md) proves vanishing of every cohomology group of every nonzero tensor power of \(N_{\mathcal F}\), and uses the Bott class to show that the singular curve is nonempty. At least one connected component of its reduced support cannot be analytically contracted as a whole exceptional set. This excludes an isolated-only singular locus; it does not bound \(\lambda\) when a singular curve is present. [Baum–Bott normal sheaf](baum-bott-normal-sheaf.md) records how the normal quotient sheaf detects the point defect without supplying such a bound.
+
 No argument here forces \(e(X)\ge0\) for the residual canonical nondicritical foliation. To obtain that sign from (1), one needs
 
 \[

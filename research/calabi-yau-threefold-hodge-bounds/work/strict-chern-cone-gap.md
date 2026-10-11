@@ -14,6 +14,8 @@ Then the action of \(\operatorname{Aut}(X)\) on \(N^1(X)\) is finite, and every 
 
 The implication from (1) alone to rational polyhedrality is a separate geometric problem. A concrete rank-two model below satisfies strict Chern positivity, integral Riemann–Roch, the Hodge signature, nonnegative mixed cubic intersections, and a trivial lattice symmetry group, but has an irrational nonbig boundary ray. It also has an interior integral class of Chern degree \(12\). The model is formal intersection data; no complex Calabi–Yau realization is asserted.
 
+The later [high-rank extension](high-rank-cubic-boundary.md) shows that this formal obstruction persists at arbitrary rank, even with local rational polyhedrality away from the cubic-zero locus. Its actual geometric deduction is narrower: high-rank arithmetic supplies nearby rational cubic zeros, while an absence of fibrations forces infinitely many birational contraction walls to obstruct their being nef.
+
 The conditional deduction and model calculation are complete as written, pending independent review. They do not prove a Hodge bound or produce a geometric counterexample under (1).
 
 ## Conditional geometric deduction
@@ -123,3 +125,9 @@ Every nonzero rational point of \(C\) satisfies the strict inequality because \(
 Hence \(C^+\) is dense in \(C\) but misses its irrational extremal ray. Strict positivity, compact slices, lattice finiteness, the cubic signature, Riemann–Roch, and the absence of lattice symmetries all coexist with this failure of closure.
 
 The additional geometric step is therefore precise: one must establish enough rational boundary structure to close the rational hull, or directly produce a suitable rational nef nonbig direction. Compactness of a Chern slice only controls lattice points of bounded Chern degree; it does not supply that boundary structure. The model isolates this logical gap without claiming that the gap can occur for an actual Calabi–Yau threefold.
+
+## High-rank refinement
+
+For an actual smooth projective Calabi–Yau threefold with \(\rho\ge19\), [high-rank-cubic-boundary.md](high-rank-cubic-boundary.md) establishes rational approximation near every nonzero smooth real zero of the intersection cubic. This ambient approximation need not stay in the nef cone. If \(X\) has no proper algebraic fibre space structure, every nonzero real nef \(\alpha\) with \(\alpha^3=0\) and \(c_2\alpha>0\) must instead be approached by infinitely many distinct primitive birational contraction walls. The latter statement does not require \(\alpha\) to be a smooth point of the cubic or require global strict Chern positivity.
+
+Under (1), \(\rho>40\), and the absence of small extremal contractions, non-fibration therefore forces infinitely many primitive type-III contractions whose exceptional divisor is not both smooth and relatively minimal. If singular exceptional divisors occur only finitely often, the smooth exceptional conic bundles have unbounded second Betti numbers, equivalently unbounded numbers of singular fibres, on the fixed threefold. Controlling this wall accumulation or exceptional-surface complexity remains an additional geometric input. The actual irrational nef examples with a nonzero nef \(c_2\)-null class remain outside (1); the formal models here and in the linked note do not change that distinction.

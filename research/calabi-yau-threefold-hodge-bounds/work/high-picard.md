@@ -50,6 +50,10 @@ The later [four-node Schoen example](small-face-factorization-obstruction.md) sh
 
 In case 3, finite polyhedrality would resolve rationality, but has not been established for arbitrary members. Numerical dimension, nef dimension, and semiampleness remain distinct. The nef-dimension results in [nef-dimension-one.md](nef-dimension-one.md) refine the last issue without producing the rational class.
 
+The later [high-rank cubic analysis](high-rank-cubic-boundary.md) separates the arithmetic issue from the nef-cone issue. For $\rho\ge19$, rational zeros of the actual intersection cubic are dense near every nonzero smooth real zero. The remaining obstruction is keeping those rational zeros nef. More precisely, if $X$ has no proper algebraic fibre space structure and $0\ne\alpha\in\operatorname{Nef}(X)$ satisfies $\alpha^3=0$ and $c_2\alpha>0$, every neighbourhood of its ray must meet infinitely many distinct walls of primitive birational contractions. This last conclusion also covers singular points of the cubic.
+
+Consequently, in case 3 with global strict Chern positivity, the absence of a proper fibration forces infinitely many primitive type-III contractions whose exceptional divisor is not both smooth and relatively minimal. If only finitely many exceptional divisors are singular, the smooth exceptional conic bundles must have unbounded second Betti numbers, equivalently unbounded numbers of singular fibres, on each fixed $X$. This is a necessary residual mechanism, not a bound on its complexity.
+
 Even positive Chern pairing for the individual real class does not give numerical effectivity: [an actual simply connected example](simply-connected-real-nef.md) has an irrational nef $D$ with $D^3=0$, $\nu(D)=2$, and $c_2D=12$, but no effective real representative. Its Chern functional is not strictly positive on the full nonzero nef cone, so that stronger condition remains separate.
 
 ## Research implication

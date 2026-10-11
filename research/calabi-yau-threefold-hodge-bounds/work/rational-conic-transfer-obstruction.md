@@ -110,3 +110,12 @@ Smoothing the singular target is a different operation. [Gross, Theorem 0.4](htt
 ## Remaining input
 
 The unresolved fixed-Chern problem needs a mechanism controlling the number of independent rational type-III rays while allowing their singular-fibre complexities $N$ to vary. Neither source deformation, local component flops, nor the curve count $2N$ provides that mechanism. A target-smoothing argument would additionally need quantitative control of the descended polarization and of independent relative numerical rank across successive transitions; those controls are not supplied by the persistence and smoothability theorems above.
+
+For the smooth rational conic setting here, [the mixed Hodge calculation](rational-conic-mixed-hodge.md) identifies the missing intrinsic divisor directions precisely:
+
+\[
+0\longrightarrow\mathbf Q(-1)^N\longrightarrow H^3(Y)
+\longrightarrow H^3(X)\longrightarrow0.
+\]
+
+They appear in weight two of the singular target's ordinary cohomology, rather than as a forced subspace of the smooth source's third cohomology. The same note constructs an actual compact primitive example with $N=22$ and restriction rank two from a Picard-rank-$24$ exceptional surface. This confirms that large intrinsic restriction kernels are globally possible, while supplying neither an unbounded family of rays nor a bound in terms of a prescribed very ample $c_2H$.

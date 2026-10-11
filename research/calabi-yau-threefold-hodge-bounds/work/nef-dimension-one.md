@@ -14,7 +14,7 @@ If $D$ is not semiample, the following restrictions hold simultaneously.
 * Its orthogonal prime divisors $S$, defined by $D|_S\equiv0$, are finite in number, with $r\leq\rho-2$. Their numerical classes are independent modulo $\mathbb R D$.
 * On a suitable very general smooth deformation retaining nonsemiampleness and nefness of $D$, every such surface has resolution irregularity at most one.
 * Every closed positive current representing $c_1(D)$ has all Lelong numbers zero. The corresponding statement holds for pullbacks to resolutions.
-* For all sufficiently large $|m|$, every cohomology group of $\mathcal O_X(mD)$ vanishes, but the remaining twisted-cotangent equation is
+* For every nonzero integer $m$, every cohomology group of $\mathcal O_X(mD)$ vanishes. For sufficiently large $|m|$, the remaining twisted-cotangent equation is
 
 $$
 \frac e2
@@ -134,6 +134,8 @@ H^0(X,\Omega_X^p(mD))=0\quad(0\leq p\leq3).
 $$
 
 Serre duality extends the first vanishing to sufficiently large negative $m$ and gives $H^3(X,\Omega_X^p(mD))=0$ for sufficiently large $|m|$.
+
+The subsequent extension argument in [Negative twist and Bott obstruction](nef-extension-bott.md) strengthens the line-bundle statement to $H^q(X,\mathcal O_X(mD))=0$ for every $q$ and every $m\ne0$. It first proves $H^1(X,\mathcal O_X(-mD))=0$ for every $m>0$, using the nef rank-two extension and the equality filtration theorem on the simply connected variety. Nonabundance, $c_2(X)D=0$, Riemann–Roch, and Serre duality give the remaining groups. The twisted-cotangent vanishings above remain asymptotic.
 
 Nonsemiampleness also gives $c_2(X)D=0$. Hirzebruch–Riemann–Roch therefore reads
 

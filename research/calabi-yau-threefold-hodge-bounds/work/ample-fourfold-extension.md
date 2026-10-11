@@ -31,6 +31,8 @@ The smooth threefolds admitting such a nonconical ample extension belong to fini
 
 This is a consequence of the section-ring argument below, Ishii's cone theorem with modern relative finite generation, and Birkar's boundedness theorem. It concerns actual ample extensions. A nonzero infinitesimal extension class alone does not supply its hypothesis.
 
+The singular threefolds in [quadratic-smoothing-obstruction.md](quadratic-smoothing-obstruction.md) and [gorenstein-hilbert-obstruction.md](gorenstein-hilbert-obstruction.md) fall outside the smoothness hypothesis on $X$: the first has two log-canonical noncanonical, locally factorial points, and the second is a non-log-canonical Koszul cone. Their unbounded Hilbert coefficient $\Gamma$ is not a Chern pairing on a smooth Calabi–Yau threefold, and their existence does not contradict this extension theorem.
+
 ## Vanishing on the ambient fourfold
 
 Put \(A=\mathcal O_Z(X)\), an ample line bundle. A normal variety is understood here to be integral. Take a projective resolution

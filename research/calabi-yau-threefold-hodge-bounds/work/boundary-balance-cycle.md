@@ -109,6 +109,8 @@ g_{ij}=0,\qquad r_{ij}=2
 
 This does not yet classify \(V_i\) as a projective-line bundle. Different centres can lie on different boundary divisors, and the existence of their individual torus fibrations does not by itself supply a common global ruling.
 
+[Degree-two-centre-normal.md](degree-two-centre-normal.md) derives further restrictions without a global scroll hypothesis. If \(v_+,v_-\) are the endpoint rays and \(v_D\) is a host ray, then \(v_++v_-=k_Dv_D\) and every centre in that host has normal bundle \(\mathcal O\oplus\mathcal O(-k_D)\). Opposite endpoints force \(k_D=0\), so all centres have trivial normal bundle. Otherwise there are at most two opposite host rays; an integral character annihilating them splits the logarithmic normal-residue extension on each bad endpoint surface, whose boundary monodromy is a transvection with exponent equal to the number of centres. That number is constant around a degree-two bad cycle. These restrictions leave unresolved the matching of the two sides' toric blowdown structures under the semistable normal equation and a global polarization; they do not exclude all such cycles.
+
 ## Forest consequence
 
 A nonempty finite graph all of whose vertices have degree at least two contains a cycle. More precisely, each connected component of \(G_{\mathrm{bad}}\) has first Betti number at least one.
