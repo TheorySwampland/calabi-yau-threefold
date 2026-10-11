@@ -1,5 +1,7 @@
 # The second Chern class and finite quotient
 
+Later continuation: [generic-cone folding](quotient-cone-action.md) removes the strict Chern-positivity hypothesis for boundedness of one deformation class itself. Its quotient extension uses a finite-conjugacy condition, with [concrete cone criteria](quotient-cone-criterion.md) and [additional null-face tests](quotient-null-face.md).
+
 Date: 2026-10-12. Status: derived results with complete arguments below, subject to independent review. This note supplies geometric cases of the remaining higher-rank quotient problem in [quotient-family.md](quotient-family.md).
 
 ## Result

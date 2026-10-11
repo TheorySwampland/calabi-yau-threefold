@@ -1,5 +1,7 @@
 # Generic model finiteness and fiberwise deformation finiteness
 
+Later continuation: [algebraic boundedness of each strict CY deformation class](quotient-cone-action.md) upgrades the finite-class conclusions below to boundedness without simple connectedness. The model-finiteness hypotheses remain necessary inputs.
+
 ## Result
 
 Let \(f:\mathcal X\to T\) be a smooth projective family of strict Calabi–Yau threefolds over an irreducible smooth complex algebraic variety of finite type. Write \(\bar\eta\) for its geometric generic point, and suppose that \(\mathcal X_{\bar\eta}\) has only \(m<\infty\) smooth projective birational models up to isomorphism over \(\overline{\mathbb C(T)}\).

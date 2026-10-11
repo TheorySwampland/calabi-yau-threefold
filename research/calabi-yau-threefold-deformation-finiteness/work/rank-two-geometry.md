@@ -1,5 +1,7 @@
 # Rank-two geometry beyond the wall formula
 
+Later continuation: [algebraic boundedness of each strict CY deformation class](quotient-cone-action.md) upgrades the finite-class conclusions below to boundedness without simple connectedness. The model-finiteness hypotheses remain necessary inputs.
+
 ## Result
 
 The finite-birational-group case has a geometric sufficient condition that does not require a fibration or a prescribed complete-intersection presentation.

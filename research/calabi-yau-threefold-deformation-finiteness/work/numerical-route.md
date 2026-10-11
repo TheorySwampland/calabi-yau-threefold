@@ -69,7 +69,7 @@ Both minima exist because they are minima of nonempty sets of positive integers.
 
 **Proof.** If there are finitely many classes, choose one ample line bundle on one representative of each and take the maximum of their cubes. Conversely, a bound on \(\nu\) supplies in every class a representative carrying an ample line bundle of cube at most \(D\). By the bounded-volume lemma these representatives occupy only finitely many deformation classes. Every original threefold is equivalent to one of them. ∎
 
-The quantifier over a representative is essential. A uniform bound on \(\delta(X)\) for **every** member is a stronger sufficient statement and yields algebraic boundedness. This note does not identify that stronger statement with the input proposition. The equivalence with \(\nu\) is useful as a target for deformation constructions, but by itself supplies no mechanism for bounding \(\nu\).
+This elementary proof uses only one representative per class. The later [generic-cone argument](quotient-cone-action.md) proves that each entire strict CY deformation class is algebraically bounded. Thus the input proposition is also equivalent to a uniform bound on \(\delta(X)\) for every member, although the elementary argument alone did not establish that equivalence. Neither proof supplies the required universal bound on \(\nu\) or \(\delta\).
 
 ## Rank-one reduction
 

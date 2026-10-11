@@ -1,5 +1,7 @@
 # Proper monodromy bounds the peripheral invariant
 
+Continuation: [an explicit dense representation family](period-conifold-factorization.md) has fixed rational peripheral classes and thirteen primitive same-sign transvections, but unbounded integral peripheral invariant. No Hodge or CY realization is claimed; the example isolates the global Hodge condition still needed in the dense case.
+
 Date: 2026-10-12. Status: a derived restriction on rank-four period data, including degenerating base curves; independent review remains pending. This does not give a bound on a Calabi–Yau polarization degree.
 
 ## Statement

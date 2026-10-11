@@ -49,7 +49,7 @@ For any collection of smooth strict Calabi–Yau threefolds, a uniform bound on 
 \#\bigl(\operatorname{Bir}_{\rm sm}(\mathcal F)/\sim_{\rm def}\bigr)<\infty.
 \]
 
-The last implication follows after finite flat stratification and restriction to smooth Calabi–Yau fibers, followed by a finite stratification of the entire remaining parameter space into connected smooth locally closed strata. The resulting families realize exactly the allowed deformation relation; singular parameter points are retained in lower-dimensional strata. See the Calabi–Yau locus construction in [Numerical route to deformation finiteness](numerical-route.md#bounded-volume-lemma). This bridge is stronger than the requested deformation finiteness, so its failure to be known does not prove the weaker statement false.
+The last implication follows after finite flat stratification and restriction to smooth Calabi–Yau fibers, followed by a finite stratification of the entire remaining parameter space into connected smooth locally closed strata. The resulting families realize exactly the allowed deformation relation; singular parameter points are retained in lower-dimensional strata. See the Calabi–Yau locus construction in [Numerical route to deformation finiteness](numerical-route.md#bounded-volume-lemma). The later [generic-cone theorem](quotient-cone-action.md) identifies algebraic boundedness with deformation finiteness for strict CY collections. Neither conclusion is established here for unrestricted birational saturation.
 
 ## Deformation is not boundedness
 

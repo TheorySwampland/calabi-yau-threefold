@@ -1,5 +1,7 @@
 # Cohomological quotient transport
 
+Later continuation: [invariant-cone polarization](quotient-cone-action.md) bounds all free quotients with trivial rational degree-two action at every Euler characteristic, without requiring trivial degree-three action. The transport theorem below remains a separate result with its original hypotheses.
+
 Date: 2026-10-12. Status: a proved deformation-transport result for the joint cohomological kernel, and a complete reduction of the degree-two kernel for Euler-zero covers. Residual actions faithful on degree-two cohomology are not covered.
 
 ## Result

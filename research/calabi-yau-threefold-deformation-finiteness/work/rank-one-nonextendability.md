@@ -1,5 +1,7 @@
 # A degree bound for nonconical fourfold extension
 
+Continuation: [the canonical-curve calculation](rank-one-curve.md) adds quantitative cotangent subbundle and gonality bounds, while actual K3 curve/bundle examples show why those conditions alone do not bound the primitive CY degree.
+
 Date: 2026-10-12. Status: derived obstruction, with an explicit boundary example. This note uses the stable-extension lemma and the negative tangent vanishing proved in [rank-one-positive-module.md](rank-one-positive-module.md). It does not assert a degree bound for arbitrary Calabi–Yau threefolds.
 
 ## Result

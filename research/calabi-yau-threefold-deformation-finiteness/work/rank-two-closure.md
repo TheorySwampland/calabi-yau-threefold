@@ -1,5 +1,7 @@
 # Deformation and birational closure
 
+Later continuation: [boundedness of each strict CY deformation class](quotient-cone-action.md) upgrades every finite-class closure established below to algebraic boundedness without simple connectedness. A [finite-cover criterion](finite-cover.md) supplies additional two-chamber seeds and bounded full source closures.
+
 ## Result
 
 The one-step conclusion of [the rank-two geometric note](rank-two-geometry.md#deformation-saturation) can be closed under arbitrary finite alternation of smooth deformation and smooth projective birational modification. The mechanism is an invariance of the **set of deformation classes represented in one birational orbit**, rather than a sequence of increasing degree bounds.

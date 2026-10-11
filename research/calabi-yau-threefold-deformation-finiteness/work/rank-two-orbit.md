@@ -1,5 +1,7 @@
 # Rank-two birational orbit
 
+Later continuation: [algebraic boundedness of each strict CY deformation class](quotient-cone-action.md) upgrades the finite-class conclusions below to boundedness without simple connectedness. The model-finiteness hypotheses remain necessary inputs.
+
 ## Status
 
 The unrestricted smooth projective birational orbit of a strict Calabi–Yau threefold of Picard rank two is not settled by the rank-two cone results checked here. There is a sharp proved case: **an infinite birational automorphism group gives finitely many smooth projective birational models up to isomorphism**. The unresolved direction in this approach is a finite birational automorphism group with potentially infinitely many distinct chambers.

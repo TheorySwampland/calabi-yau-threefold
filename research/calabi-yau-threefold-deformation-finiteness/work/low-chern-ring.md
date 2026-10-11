@@ -1,5 +1,7 @@
 # Embedding algebra on the low-Chern ray
 
+Continuation for this flag family: [stellar algebra](flag-stellar.md), [the compatible-pair obstruction](flag-pair.md), [an arbitrarily long zero-charge tube and affine collar](flag-affine.md), and [exact toric Cartier cancellation](flag-cartier.md). None decides global projective smoothability.
+
 Date: 2026-10-12. Status: a stronger explicit singular realization and an exact bound on linear syzygies; no obstruction to every smooth realization has been obtained.
 
 ## Result

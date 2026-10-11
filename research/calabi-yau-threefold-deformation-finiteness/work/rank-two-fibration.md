@@ -1,5 +1,7 @@
 # Rank-two fibration and absolute birational saturation
 
+Later continuation: [finite covers of rank-two Mori dream threefolds](finite-cover.md) control an additional full birational subclass; smooth toric targets give a bounded alternating closure. The general fibered seed need not admit the required everywhere finite presentation.
+
 The subsequent [horizontal-flop calculation](horizontal-flop.md) resolves the entire quartic-scroll subclass: its full alternating closure has exactly six deformation classes and is bounded. It also treats the Gross–Popescu (1,8) example, while the general fixed-orbit problem remains open.
 
 Date: 2026-10-12. Status: a finite-seed reduction, a geometric obstruction to replacing birational saturation by fibered deformation saturation, and a formal numerical construction. No general absolute model-finiteness theorem for every fibered rank-two threefold is proved here.
