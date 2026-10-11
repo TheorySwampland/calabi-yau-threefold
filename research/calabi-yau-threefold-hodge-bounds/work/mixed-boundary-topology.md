@@ -265,3 +265,5 @@ When \(v=h\), the rational-interface rank drops by one. With one correction the 
 ## Remaining construction
 
 For several correction curves, the numerical test \(N\ge u+2\) leaves possible projective nearby fibers. It does not imply them: ample matching, analytic smoothability, and preservation of the required canonical and cohomology conditions still need proof. Different caps or different triple-curve normal degrees also lie outside this calculation. The unrestricted Hodge-bound problem remains unresolved.
+
+The subsequent [split-correction construction](split-correction-chern-obstruction.md) realizes actual boundary-fixing automorphisms and three correction curves with unbounded genus on a special member of this same surface family. It attains \(b_2=1\), but a spanning nearby class has negative cube and positive second-Chern pairing. This excludes Kähler Calabi–Yau smoothings for that specified decomposition and placement of the centers. Other decompositions and placements remain outside the new obstruction.

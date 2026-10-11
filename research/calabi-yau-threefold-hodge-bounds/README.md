@@ -9,7 +9,10 @@ The task instruction is [ENTRY.md](ENTRY.md), which must be read in full when re
 * [Numerical dimension one](work/nef-dimension-one.md): full nef dimension, orthogonal-surface bounds, and the remaining cohomology obstruction.
 * [Cotangent obstruction](work/cotangent-obstruction.md): why ordinary positivity fails and what a surface vanishing argument would require.
 * [Tensor section trigger](work/tensor-section-trigger.md): a section-count or invariant criterion forces nef semiampleness; a hypothetical nonabundant one-form gives a canonical nondicritical foliation whose algebraicity remains open.
+* [Foliation Chern defect](work/foliation-chern-defect.md): an exact Euler identity and a bounded singular-curve degree leave point defects and nonreduced structure uncontrolled.
+* [Foliation pullback exclusion](work/foliation-pullback-exclusion.md): the residual foliation cannot come from a rational surface pullback or a closed rational one-form on the original threefold.
 * [Simply connected real-nef obstruction](work/simply-connected-real-nef.md): an actual irrational nef class of numerical dimension two and Chern pairing twelve has no effective real representative; [the Type K variant](work/real-nef-nonvanishing.md) gives a simpler infinite-fundamental-group example.
+* [Strict Chern cone gap](work/strict-chern-cone-gap.md): global strict positivity plus the cone conjecture gives a rational polyhedral nef cone; formal rank-two data isolate the missing rationality input.
 * [Large Picard rank](work/high-picard.md): the exact rank-40 reduction and the three ways an unbounded sequence could escape.
 * [Polarized bound](work/polarized-bound.md): a direct degree-dependent Hodge-sum estimate.
 * [Chern energy](work/chern-energy.md): primitive very ample polarizations with fixed second-Chern pairing and vanishing normalized curvature energy on one fixed threefold.
@@ -27,11 +30,15 @@ The task instruction is [ENTRY.md](ENTRY.md), which must be read in full when re
 * [Earlier type-II correction](work/type-ii-chern-budget.md) and [degree-six smoothing](work/degree-six-smoothing-budget.md): alternative mechanisms retained after the stronger logarithmic bound.
 * [Type-III Chern budget](work/type-iii-chern-budget.md): at pairing twelve, at most five pairwise disjoint smooth elliptic ruled exceptional divisors.
 * [Positive-genus ruled budget](work/ruled-type-iii-budget.md): at pairing twelve, at most 21 pairwise disjoint smooth projective-line-bundle exceptional divisors over curves of arbitrary positive genus.
+* [Adjoint conic budget](work/adjoint-conic-budget.md): a positive charge for disjoint smooth rational conic divisors with at most seven ordinary reducible fibers; at pairing twelve the two-fiber class has at most two members.
+* [Conic cotangent transform](work/conic-type-iii-transform.md): the reflexive transform retains an unfavorable singular-fiber term that node-supported repairs cannot remove.
+* [Balanced conic surface](work/balanced-conic-surface.md): explicit very ample surfaces make the general weighted charge tend to zero; their local Calabi–Yau contractions are nonprimitive.
 * [Elliptic ADE budget](work/elliptic-ade-budget.md): at pairing twelve, at most five independent rays in the specified intersecting smooth elliptic configurations.
 * [Nonnormal type-III budget](work/nonnormal-type-iii-budget.md): a combined charge for the rational and unramified elliptic normalization cases.
 * [Small-ray obstruction](work/small-ray-chern-obstruction.md): exceptional bundle modifications have the wrong Chern sign, and a fixed polarized Schoen threefold has infinitely many individually contractible disjoint small curves.
 * [Small-face factorization obstruction](work/small-face-factorization-obstruction.md): a smoothable four-node rank-three contraction has no smoothable proper sub-contraction, even after flops over its target.
 * [Small-face circuit](work/small-face-circuit.md): bounded circuit support gives a conditional rank estimate; formal arbitrary-rank circuits remain geometrically unrealized.
+* [Reflexive polarization obstruction](work/reflexive-polarization-obstruction.md): a prescribed ample class cannot cross a nodal smoothing through a flat family of rank-one reflexive sheaves.
 * [Semistable abelian budget](work/semistable-abelian-budget.md): the critical-curve Chern identity, explicit Picard bound, and very ample Chern floor sixteen on an original semistable abelian-surface fibration.
 * [Critical locus budget](work/critical-locus-budget.md): original-model bounds $\rho\le5c_2H+13$ for every abelian-surface fibration, allowing arbitrary singular and nonreduced fibers.
 * [Toric Chern rank](work/toric-chern-rank.md): the bound $\rho\le c_2H$ for generic Batyrev MPCP hypersurfaces.
@@ -46,6 +53,7 @@ The task instruction is [ENTRY.md](ENTRY.md), which must be read in full when re
 * [Small Chern polarization](work/small-chern-polarization.md): synthesis of the fixed-pairing construction and remaining rank question.
 * [Canonical surface](work/small-chern-surface.md): simply connected canonical surfaces with the pairing-twelve section invariants in unbounded degree.
 * [Surface extension](work/small-chern-extension.md): a sharp Chern threshold of eighty for Calabi–Yau sections in the simple bidouble-cover class.
+* [Complete-intersection extension](work/complete-intersection-extension.md): any smooth ample ordinary complete-intersection surface forces its Calabi–Yau extension into nine deformation families, with Hodge sum at most 150.
 * [Small Chern quotient](work/small-chern-quotient.md): ordinary complete-intersection restrictions and the Gross–Popescu floor; [Schoen quotient](work/schoen-quotient-chern-floor.md) gives a separate elliptic-curve floor.
 * [Birational route](work/birational-route.md): exact transition loss and terminal obstruction.
 * [Primitive transition](work/primitive-transition.md): nondecreasing primitive small transitions and broad type-II and type-III classes.
@@ -54,6 +62,7 @@ The task instruction is [ENTRY.md](ENTRY.md), which must be read in full when re
 * [Bounded rank-one target](work/bounded-small-target.md): effective base-point-freeness upgrades the rank-two source result to algebraic boundedness of its smooth successors.
 * [Cartier descent](work/cartier-descent.md): consecutive base-point-free powers remove the descent multiplier; [integral transition](work/integral-small-transition.md) gives a cohomological proof and a smaller embedding multiple.
 * [Construction route](work/construction-route.md): fiber products, cyclic covers, and product quotients.
+* [Determinantal reflection](work/determinantal-reflection.md): the full pure tautological determinantal threefold class has only Hodge pairs $(2,52)$ and $(2,34)$.
 * [Scroll obstruction](work/scroll-obstruction.md): fixed branch components and normalization at large twist.
 * [Log gluing](work/log-gluing.md): normal-bundle matching forces a weak Fano complement and bounds the twisting parameter.
 * [Logarithmic degeneration budget](work/log-chern-degeneration.md): nonnegative component charges and a double-surface bound in semistable models with the stated polarization hypotheses.
@@ -63,9 +72,13 @@ The task instruction is [ENTRY.md](ENTRY.md), which must be read in full when re
 * [Toric dual forest](work/toric-dual-forest-bound.md): a forest of non-toric components controls the toric complement's local-system correction, independently of the full fan size.
 * [Forest degeneration bound](work/forest-degeneration-bound.md): for the specified boundary-blowup class with finite fundamental group, the forest hypothesis gives $h^{1,1}\le c$ and Hodge sum at most $5c-1$.
 * [Subdivided interface bound](work/subdivided-interface-bound.md): a coherent degree-two semistable modification bounds the positive-union cohomology without a forest assumption; twisted cohomology of the toric complement remains.
+* [Twisted complement reduction](work/twisted-complement-reduction.md): exact Fox-nullity and Alexander-module formulas, with a conditional bound by spatial-graph tunnel number.
+* [Transvection knot obstruction](work/transvection-knot-obstruction.md): fixed integral image and peripheral monodromy allow unbounded twisted cohomology on actual knot exteriors; no Calabi–Yau realization is claimed.
+* [Logarithmic meridian](work/log-meridian-normal-monodromy.md): normal-bundle transport, a splitting criterion, and projective log Calabi–Yau pairs with fixed charge nine and infinitely many integral meridian types.
 * [Triple elliptic construction](work/triple-elliptic-budget.md): an explicit projective three-component smoothing with fixed Hodge pair $(19,19)$.
 * [Mixed boundary obstruction](work/mixed-boundary-obstruction.md): actual high-genus curves on a negative anticanonical boundary cannot exceed the specified caps' normal budget; split insertions and a single automorphism correction also fail.
 * [Mixed boundary topology](work/mixed-boundary-topology.md): the single automorphism correction forces $b_2=0$ on any analytic semistable smoothing, excluding projective nearby fibers as well.
+* [Split correction Chern obstruction](work/split-correction-chern-obstruction.md): actual unbounded-genus corrections give conditional $b_2=1$, but incompatible cubic and Chern signs still exclude Kähler nearby fibers.
 * [Multicomponent gluing](work/multicomponent-gluing.md): section transport extends the twisting obstruction through arbitrary smooth K3 links.
 * [Big cap obstruction](work/big-cap-obstruction.md): a section and volume bound even when the boundary normal is not nef.
 * [Cap boundedness](work/cap-boundedness.md): the original smooth caps form a bounded family, excluding an unbounded fixed rational-curve correction.

@@ -67,6 +67,18 @@ Evaluation determinants and generic semipositivity prove this implication. A sin
 
 Real nef classes cannot replace rational ones in these statements. An explicit simply connected Borcea–Voisin threefold, built from a Coble-surface K3 cover, has an irrational real nef class $D$ with $D^3=0$, $\nu(D)=2$, and $c_2D=12$, yet no numerically equivalent effective real divisor. Restriction to its K3 fiber reduces the contradiction to an irrational isotropic nef ray on the rational surface. Its Chern functional vanishes on another nonzero nef class, so global strict positivity on the whole nef cone remains a distinct hypothesis. See [the simply connected construction](../work/simply-connected-real-nef.md) and [the Type K variant](../work/real-nef-nonvanishing.md). These examples do not refute rational nef abundance or Hodge boundedness.
 
+The hypothetical numerical-dimension-one foliation now has more precise restrictions. Write its singular scheme as a pure curve $C$ together with a zero-dimensional defect of length $\lambda$. Generic nefness and the exact Chern calculation give
+
+\[
+e(X)=-2\chi(\mathcal O_C)-\lambda,\qquad
+0\le H[C]\le c_2(X)H,\qquad
+\lambda=c_3(\mathcal F)\in2\mathbf Z_{\ge0}.
+\]
+
+Equality in the curve-degree bound forces $\lambda=0$. For reduced $C$, this gives $h^{2,1}-\rho\le c_2H+\lambda/2$; the point length and nonreduced structure still need control. Nondicriticalness also excludes rational surface pullbacks, and $h^1(\mathcal O_X)=0$ excludes a closed rational defining one-form on $X$. A transverse structure has not been produced, and ramified-cover cases remain. See [the Chern identity](../work/foliation-chern-defect.md) and [the pullback exclusions](../work/foliation-pullback-exclusion.md).
+
+Under global strict positivity of $c_2$ on the closed nef cone, the automorphism action is finite. The nef cone conjecture would then force the cone to be rational polyhedral, giving effective real representatives. Strict positivity alone does not supply that conjectural input: explicit formal rank-two data satisfy the usual cubic signature and integral Riemann–Roch constraints while retaining an irrational nonbig boundary. No Calabi–Yau realization of those data is claimed. See [the precise conditional implication](../work/strict-chern-cone-gap.md).
+
 ## A direct numerical estimate
 
 For any very ample $H$ on a target threefold,
@@ -187,6 +199,16 @@ The summands are positive integers, giving at most **21** independent such fiber
 
 Intersections are also permitted in a specified smooth elliptic class: finite ADE configurations of projective-line bundles, with edges given by compatible sections, no triple or special-fiber intersections, and no vertex monodromy. The Cartan-matrix nef correction and orbifold charge bound their total independent fiber rank by $\lfloor4c/9\rfloor$, again at most **five at pairing twelve**. These geometric assumptions are essential to the calculation. See [the intersecting configuration theorem](../work/elliptic-ade-budget.md).
 
+There is now a positive charge for smooth rational conic-bundle divisors. For a nonempty pairwise disjoint collection with $0\le N_i\le7$ ordinary reducible fibers, let $n_0$ count those with $N_i=0$. Then integral ampleness alone gives
+
+\[
+\boxed{4n_0+\sum_{N_i\ge1}(8-N_i)<\tfrac32c.}
+\]
+
+At $c=12$, the collection has at most 17 members; a collection entirely of $N_i=2$ members has at most two. The argument uses fractional logarithmic residues and nefness of the surface adjoint, without requiring $-K_{E_i}$ nef or the contractions primitive. In the exceptional case, the ruling classes are independent. See [the theorem and equality exclusion](../work/adjoint-conic-budget.md).
+
+For arbitrary genus and $N_i\ge1$, a weaker estimate is $\sum_{a_i>0}a_i^2/m_i\le3c/2$, where $a_i=-HE_i^2$ and $m_i=H^2E_i$; at most one member has $a_i\le0$. Actual balanced very ample conic surfaces have $a_i=4$ and $m_i\to\infty$, so the weights need not stay positive uniformly. Their explicit local Calabi–Yau realizations are nonprimitive, and no compact counterexample is claimed. The different relative-cotangent transform retains a positive $d_iN_i$ discriminant term, unchanged by node-supported repairs. See [the surface family](../work/balanced-conic-surface.md) and [the reflexive transform](../work/conic-type-iii-transform.md).
+
 Counting small rays cannot replace counting their independent classes. One fixed simply connected Schoen threefold, with a fixed very ample $H$ satisfying $H^3=c_2H=72$, has infinitely many pairwise disjoint $(-1,-1)$ curves, each individually admitting a primitive projective small contraction, and their $H$-degrees are unbounded. Their classes are necessarily dependent; simultaneous projective contractibility is not asserted. Moreover, every locally free modification of a pulled-back bundle supported on the exceptional divisors of a curve blowup has nonnegative discriminant change against the pulled-back polarization. This blocks the direct divisorial-sheaf budget method for small curves. See [the exact calculation and fixed example](../work/small-ray-chern-obstruction.md).
 
 Some additional fixed-pairing subclasses admit explicit Picard bounds. Generic Batyrev MPCP hypersurfaces satisfy $\rho\le c_2H$ because their positive integral Chern cycle has support spanning the curve lattice. An abelian-surface fibration which is already reduced normal crossing on the original smooth Calabi–Yau total space satisfies $c_2=[Z]$, with $Z$ the reduced critical curve, and $\rho\le5c_2H-3$. Very ampleness forces $c_2H\ge16$ in that semistable branch, excluding pairing twelve. See [the toric argument](../work/toric-chern-rank.md) and [the semistable fibration theorem](../work/semistable-abelian-budget.md).
@@ -243,6 +265,8 @@ The normal-bundle sequence excludes every noncone projective extension, and a di
 
 This closes the specific bidouble-cover extension route at pairing twelve, while the Heisenberg example proves that a different section geometry realizes the pairing. It does not impose this lower bound on arbitrary Calabi–Yau hyperplane sections.
 
+A broader classification holds for ordinary complete-intersection surfaces: if a smooth ample divisor on a strict Calabi–Yau threefold admits any smooth complete-intersection presentation in ordinary projective space, then the threefold lies in nine smooth deformation families. Lifting the surface polarization and reconstructing the section ring gives five ordinary complete intersections and four further weighted complete intersections. All have $\rho=1$, primitive $c_2L\le64$, and $h^{2,1}\le149$. This does not assume that the surface itself has Picard rank one. In particular, a smooth surface of degree $d\ge5$ in $\mathbf P^3$ has such an ample Calabi–Yau extension exactly for $d=5,6,8$. See [the classification and explicit models](../work/complete-intersection-extension.md).
+
 ## Transition mechanism
 
 For a projective conifold transition $X_i\to Z_i\rightsquigarrow X_{i+1}$, let $N_i$ count the nodes and $k_i$ be the rank of the span of its exceptional curve classes. Then
@@ -260,6 +284,8 @@ See [the transition formula, example, and exact divisorial scope](../work/birati
 The primitive-factorization obstruction now has a small explicit example. A $2\times2$ section grid on a smooth Schoen threefold contracts four disjoint nodal curves whose classes have rank three and one full-support relation. The full target has a projective smoothing, but every proper nonempty sub-contraction is unsmoothable. After any projective flops over that same target, the unique relation merely changes signs and the obstruction persists. This example has $c_2H=72$; it is not an unbounded-rank construction. See [the actual geometry and smoothing](../work/small-face-factorization-obstruction.md).
 
 For a general smoothable nodal face with $N$ curves of rank $k$, if its relation space is generated by circuits supported on at most $b$ curves, then $k\le(b-1)(N-k)$. No universal bound on $b$ follows from the linear algebra. Simplicial faces whose curves all lie on extremal rays do satisfy $N\ge2k$, but the four-node example is nonsimplicial. See [the circuit estimate and formal limitation](../work/small-face-circuit.md).
+
+The prescribed ample polarization cannot be transported through a nodal smoothing by replacing Cartier descent with a flat family of rank-one reflexive sheaves. The local four-dimensional smoothing ring $xy-zw=t^m$ is factorial, including after ramified base change, so such a family would force the central pushforward to be invertible. Its positive degree on the exceptional curve prevents this. This excludes that transport mechanism without bounding contraction rank. See [the local proof](../work/reflexive-polarization-obstruction.md).
 
 The sign-controlled class now extends substantially beyond nodal and smooth-divisor examples:
 
@@ -300,6 +326,8 @@ The following proposed parameter increases fail for explicit geometric reasons.
 The scroll analysis also retains canonical hypersurfaces with nonisolated singularities: $(0,2,2,2)$ has an admissible transverse $A_1$ curve. Excluding that case would improperly shrink the original class. The nearby Bini–Favale family with unbounded Euler characteristic is log Calabi–Yau with nonzero boundary, so it is not itself a counterexample.
 
 See [the construction calculation](../work/construction-route.md) and [the scroll calculation](../work/scroll-obstruction.md).
+
+The apparent infinite pure tautological determinantal class also has bounded topology. For positive integers satisfying $mab-a^2-b^2=3$, the general zero locus of $(\mathcal S_a^*\boxtimes\mathcal S_b^*)^{\oplus m}$ on $\operatorname{Gr}(a,mb)\times\operatorname{Gr}(b,ma)$ reduces by explicit reflection isomorphisms and nodal flops to two initial models. Every smooth regular member has Hodge pair $(2,52)$ or $(2,34)$. This includes all four infinite presentation sequences in Honma–Manabe; arbitrary singular specializations are outside the statement. See [the geometric reflection and arithmetic descent](../work/determinantal-reflection.md).
 
 ## Log gluing obstruction
 
@@ -419,9 +447,21 @@ h^1(P',\textstyle\bigwedge^2E')\le\frac{c^2+9c}{2}+3M(c).
 
 The pullback polarization is only nef on the modified central fiber; the proof uses the original very ample charges and cohomological pullback. It does not claim a new very ample charge budget. The remaining obstruction within this component class is now the twisted $H^2$ of the toric complement, including its embedding and monodromy around cycles. See [the controlled modification and proof](../work/subdivided-interface-bound.md).
 
+That term now has an exact group-cohomological formulation. For the exterior $M$ of the positive subcomplex $A$ in a closed orientable three-manifold, with $k$ exterior components and rank-$r$ local system $L$,
+
+\[
+h^2(M,L)=\sum_a\dim Z^1(\pi_1M_a,L)+r(\chi(A)-k).
+\]
+
+The first term is the nullity of an evaluated Fox matrix. If $A\subset S^3$ is a connected spatial graph, each rank-three correction is at most $3t(A)$, with $t(A)$ its tunnel number. Fixed peripheral monodromy cannot bound this term: connected sums of $n$ square knots have fixed integral monodromy image, the same primitive meridian transvection and identity longitude, but both relevant twisted $H^2$ dimensions equal $2n-1$. These are actual topological examples, without a Calabi–Yau realization. See [the reduction](../work/twisted-complement-reduction.md) and [the knot calculation](../work/transvection-knot-obstruction.md).
+
+Local projective logarithmic geometry does not by itself bound integral monodromy type either. Projective log Calabi–Yau threefold pairs with a very ample logarithmic Chern charge of nine have infinitely many integral meridian conjugacy classes. Normal matching makes the two residue-extension obstructions opposite, without forcing their vanishing. This leaves global compatibility of the complement representation, or cancellation by localization maps, as a necessary additional input. See [the normal-bundle transport and fixed-charge family](../work/log-meridian-normal-monodromy.md).
+
 An explicit mixed-boundary construction also closes one proposed way to increase the genus of normal corrections. On $S=\operatorname{Bl}_{15}\mathbb P^2$, the anticanonical elliptic curve has $T^2=-6$, and $A=2h+T$ is basepoint-free with $A^2=10$ and $A\cdot T=0$. General curves in $|mA|$ are smooth, avoid $T$, and have genus $1+5m^2$. The two actual log Calabi–Yau caps supply total normal correction exactly $A$, however, forcing $m\le1$ and total genus at most six even when the correction is split. Inserting $r$ split ruled links gives aggregate normal degree $-6r$ along $T$, so none can be added by the specified effective corrections. Changing the gluing by an automorphism can enlarge the correction class, but a single irreducible correction then violates ample matching whenever the plane class changes. See [the construction and ample obstruction](../work/mixed-boundary-obstruction.md).
 
 A topological calculation now also excludes projective nearby fibers for that single automorphism correction, even if the central fiber and total space are allowed to be non-Kähler. Any proper analytic semistable smoothing with smooth total space has $b_1=b_2=0$. For $N$ smooth correction curves, the exact replacement is $b_2=N-1-u$, where $u$ is their rank modulo the span of $2h+T$ and $2\theta^*h+T$. Thus $N\ge u+2$ is necessary for projectivity. The proof uses the logarithmic collapse map and its two transgressions; it makes no projective Hodge-degeneration assumption. Multiple corrections and different caps remain open. See [the topology and analytic scope](../work/mixed-boundary-topology.md).
+
+An actual split correction now passes that Betti-number test but fails a stronger one. On a special member of the exact fifteen-point surface family, cubic involutions give $h+\theta_n^*h+T=2D_n+U$, with $U$ a fixed rational $(-2)$-curve and smooth curves in $|D_n|$ of unbounded genus. Blowing up two such curves and then $U$ on the same cap gives conditional $b_2=1$. Its spanning nearby class satisfies $\delta^3=-4D_n^2$ and $c_2\delta=2D_n^2$. A positive-volume class consequently has negative Chern pairing, excluding Kähler Calabi–Yau nearby fibers. Existence of analytic smoothings is not asserted; other decompositions and distributions between caps remain open. See [the explicit surface construction and Chern obstruction](../work/split-correction-chern-obstruction.md).
 
 ## Remaining obstruction
 
