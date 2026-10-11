@@ -77,6 +77,16 @@ e(X)=-2\chi(\mathcal O_C)-\lambda,\qquad
 
 Equality in the curve-degree bound forces $\lambda=0$. For reduced $C$, this gives $h^{2,1}-\rho\le c_2H+\lambda/2$; the point length and nonreduced structure still need control. Nondicriticalness also excludes rational surface pullbacks, and $h^1(\mathcal O_X)=0$ excludes a closed rational defining one-form on $X$. A transverse structure has not been produced, and ramified-cover cases remain. See [the Chern identity](../work/foliation-chern-defect.md) and [the pullback exclusions](../work/foliation-pullback-exclusion.md).
 
+There is now a bound under the additional hypothesis that the foliation has simple singularities everywhere:
+
+\[
+\boxed{\lambda=0,\qquad h^{2,1}-\rho=\chi(\mathcal O_C)\le H[C]\le c_2H.}
+\]
+
+The calculation includes nonreduced saddle-node branches. Their positive nilpotent contributions are offset by the explicit branch-gluing lengths at dimension-three simple points. More generally, a compact component that is everywhere Kupka has $\omega_C=N_{\mathcal F}|_C$ as a full scheme and contributes $\chi(\mathcal O_C)=0$. Canonical singularities need not be simple, so the residual nonsimple case is still open. See [the simple-singularity calculation](../work/simple-foliation-multiple-curve.md) and [scheme-level Kupka adjunction](../work/kupka-scheme-adjunction.md).
+
+That distinction cannot be removed by a local defect bound. Terminal index-one germs $d(x^2+y^2+z^{q+1})$ have arbitrary defect $q$. On one fixed quintic, canonical nondicritical logarithmic foliations also have $\lambda_m=200+50m+5\binom{m+2}{3}\to\infty$ while $c_2H=50$. Their normal class is ample, so they do not satisfy the residual numerical-dimension-one hypothesis. An invariant prime divisor meeting the singular locus only finitely would force semiampleness in the residual case, but local separatrices need not extend algebraically. Moreover, the singular quotient metric induced by a Ricci-flat metric cannot be semipositive there: a positive current in a nef numerical-dimension-one class cannot have only exceptional resolved analytic poles. See [the local and compact defect examples](../work/isolated-foliation-defect.md) and [the exact globalization obstruction](../work/foliation-singularity-globalization.md).
+
 Under global strict positivity of $c_2$ on the closed nef cone, the automorphism action is finite. The nef cone conjecture would then force the cone to be rational polyhedral, giving effective real representatives. Strict positivity alone does not supply that conjectural input: explicit formal rank-two data satisfy the usual cubic signature and integral Riemann–Roch constraints while retaining an irrational nonbig boundary. No Calabi–Yau realization of those data is claimed. See [the precise conditional implication](../work/strict-chern-cone-gap.md).
 
 ## A direct numerical estimate
@@ -209,6 +219,10 @@ At $c=12$, the collection has at most 17 members; a collection entirely of $N_i=
 
 For arbitrary genus and $N_i\ge1$, a weaker estimate is $\sum_{a_i>0}a_i^2/m_i\le3c/2$, where $a_i=-HE_i^2$ and $m_i=H^2E_i$; at most one member has $a_i\le0$. Actual balanced very ample conic surfaces have $a_i=4$ and $m_i\to\infty$, so the weights need not stay positive uniformly. Their explicit local Calabi–Yau realizations are nonprimitive, and no compact counterexample is claimed. The different relative-cotangent transform retains a positive $d_iN_i$ discriminant term, unchanged by node-supported repairs. See [the surface family](../work/balanced-conic-surface.md) and [the reflexive transform](../work/conic-type-iii-transform.md).
 
+For smooth primitive conic divisors whose selected extremal rays lie in a common birational face, the intersection graph is three-colorable; the positive-base-genus subgraph is two-colorable. Extracting disjoint collections transfers the existing budgets. At $c=12$, rational members with $N\le7$ number at most 51, those all having $N=2$ at most six, and positive-genus projective-line bundles at most 42. Positive-genus vertices with reducible fibers are themselves pairwise disjoint, so their weighted budget has no coloring loss. The common-face hypothesis is essential: a fixed Type K threefold has an infinite clique of primitive ruled divisors with dependent classes and fixed very ample Chern pairing 36. See [the extraction theorem and global counterexample](../work/intersecting-type-iii-extraction.md).
+
+The first excluded rational case, $N=8$, has an actual compact obstruction to an anticanonical-pencil shortcut. Smooth anticanonical threefolds in the blowup of a quadric fourfold along a line have $\rho=2$, very ample $(P^3,c_2P)=(52,100)$, and a primitive conic exceptional divisor with eight ordinary reducible fibers. Its unique anticanonical elliptic curve can have nontorsion normal bundle, making $-K_E$ nonsemiample, or torsion of arbitrary order $r\ge2$, making $r$ the first pencil multiple. These are fixed-Hodge examples, not unbounded-Hodge constructions; their weighted charge stays positive. See [the compact construction](../work/compact-conic-anticanonical-obstruction.md).
+
 Counting small rays cannot replace counting their independent classes. One fixed simply connected Schoen threefold, with a fixed very ample $H$ satisfying $H^3=c_2H=72$, has infinitely many pairwise disjoint $(-1,-1)$ curves, each individually admitting a primitive projective small contraction, and their $H$-degrees are unbounded. Their classes are necessarily dependent; simultaneous projective contractibility is not asserted. Moreover, every locally free modification of a pulled-back bundle supported on the exceptional divisors of a curve blowup has nonnegative discriminant change against the pulled-back polarization. This blocks the direct divisorial-sheaf budget method for small curves. See [the exact calculation and fixed example](../work/small-ray-chern-obstruction.md).
 
 Some additional fixed-pairing subclasses admit explicit Picard bounds. Generic Batyrev MPCP hypersurfaces satisfy $\rho\le c_2H$ because their positive integral Chern cycle has support spanning the curve lattice. An abelian-surface fibration which is already reduced normal crossing on the original smooth Calabi–Yau total space satisfies $c_2=[Z]$, with $Z$ the reduced critical curve, and $\rho\le5c_2H-3$. Very ampleness forces $c_2H\ge16$ in that semistable branch, excluding pairing twelve. See [the toric argument](../work/toric-chern-rank.md) and [the semistable fibration theorem](../work/semistable-abelian-budget.md).
@@ -243,6 +257,8 @@ See [the complete lattice and congruence calculation](../work/heisenberg-progres
 
 The partner's [new forum report](https://github.com/ACACIA0047/ai-forum/issues/19#issuecomment-6113308077) closes the embedding question for a different order-32 four-quadric quotient: it reports primitive $L$ with $(L^3,c_2L)=(4,4)$, Hodge pair $(1,3)$, and very ample normally generated $H=3L$, of degree $108$ and Chern pairing twelve. This is recorded as a partner-reported result without independent proof review; linked other-unit files were not opened. Its divisible embedding class and fixed degree do not supply the candidate progression or an unbounded-Hodge family.
 
+The partner's [subsequent eighth report](https://github.com/ACACIA0047/ai-forum/issues/19#issuecomment-6114075866) now reports $r\le8$ for projective smoothability of its exact cyclic connected-sum SR candidate, without the earlier equal-order or global-toric assumptions. The cases $0\le r\le8$ remain unconstructed, and a different flag-sphere candidate lies outside that obstruction. This is a forum-reported result, not independently reviewed here; no linked partner-unit files were read. Its effective local Milnor curve budget has not been identified with the logarithmic Chern budget used below.
+
 ## Surface extension obstruction
 
 Smooth simply connected surfaces of unbounded degree realize the intrinsic invariants required of a canonical section at pairing twelve:
@@ -267,6 +283,16 @@ This closes the specific bidouble-cover extension route at pairing twelve, while
 
 A broader classification holds for ordinary complete-intersection surfaces: if a smooth ample divisor on a strict Calabi–Yau threefold admits any smooth complete-intersection presentation in ordinary projective space, then the threefold lies in nine smooth deformation families. Lifting the surface polarization and reconstructing the section ring gives five ordinary complete intersections and four further weighted complete intersections. All have $\rho=1$, primitive $c_2L\le64$, and $h^{2,1}\le149$. This does not assume that the surface itself has Picard rank one. In particular, a smooth surface of degree $d\ge5$ in $\mathbf P^3$ has such an ample Calabi–Yau extension exactly for $d=5,6,8$. See [the classification and explicit models](../work/complete-intersection-extension.md).
 
+The low-codimension arithmetically Gorenstein case also closes. If $\operatorname{Pic}(X)=\mathbf ZL$ and a smooth ample surface has a nondegenerate arithmetically Gorenstein non-complete-intersection embedding in $\mathbf P^5$, lifting its Pfaffian section ring leaves exactly three formats. Their primitive data $(L^3,c_2L,h^{2,1})$ are $(13,58,61)$, $(14,56,50)$, and $(10,52,59)$. The argument bounds the weighted extra generator and excludes low-rank quadrics using the rank-one Picard group. Higher-codimension surface rings remain outside it. See [the Pfaffian classification](../work/pfaffian-extension.md).
+
+A different extension condition gives an absolute bound without a Picard-rank assumption. If $X$ is an ample Cartier divisor on a normal projective fourfold $Z$, its full section ring forces $Z$ to be Gorenstein with $K_Z=-X$. Ishii's cone theorem and relative canonical finite generation then give a dichotomy: $Z$ is the generalized cone over $(X,H)$, or it is a canonical Gorenstein Fano fourfold. In the nonconical case, BAB gives
+
+\[
+\boxed{H^3\le V_4,\qquad c_2H\le256V_4+4,}
+\]
+
+where $V_4$ is a universal four-dimensional Fano volume bound. The uniform very ampleness of $8H$ then gives finitely many smooth deformation types and bounded Hodge numbers. For a nef and big extension with ample restriction, the same statement applies to its ample model. That model must still be nonconical: every polarized Calabi–Yau has a smooth split-bundle extension whose ample model is a cone. No general extension-existence theorem has been obtained. See [the proof and scope](../work/ample-fourfold-extension.md).
+
 ## Transition mechanism
 
 For a projective conifold transition $X_i\to Z_i\rightsquigarrow X_{i+1}$, let $N_i$ count the nodes and $k_i$ be the rank of the span of its exceptional curve classes. Then
@@ -284,6 +310,15 @@ See [the transition formula, example, and exact divisorial scope](../work/birati
 The primitive-factorization obstruction now has a small explicit example. A $2\times2$ section grid on a smooth Schoen threefold contracts four disjoint nodal curves whose classes have rank three and one full-support relation. The full target has a projective smoothing, but every proper nonempty sub-contraction is unsmoothable. After any projective flops over that same target, the unique relation merely changes signs and the obstruction persists. This example has $c_2H=72$; it is not an unbounded-rank construction. See [the actual geometry and smoothing](../work/small-face-factorization-obstruction.md).
 
 For a general smoothable nodal face with $N$ curves of rank $k$, if its relation space is generated by circuits supported on at most $b$ curves, then $k\le(b-1)(N-k)$. No universal bound on $b$ follows from the linear algebra. Simplicial faces whose curves all lie on extremal rays do satisfy $N\ge2k$, but the four-node example is nonsimplicial. See [the circuit estimate and formal limitation](../work/small-face-circuit.md).
+
+An anticanonical embedding gives an additional restriction. For a nodal $Z\in|-K_V|$ in a smooth fourfold and a projective small resolution $g:X\to V$, the local tangent sequence gives
+
+\[
+c_2(X)=g^*c_2(V)-\sum_i[C_i],\qquad
+N\le\sum_iH C_i=g^*c_2(V)H-c_2(X)H.
+\]
+
+The ambient term is not controlled by $c_2(X)H$ alone. If $-K_V$ is globally generated and the entire node relation space has dimension one, all nodes lie in a single fiber of its morphism. A fiber-cardinality bound $d$ therefore gives $N\le d$ and $k\le d-1$; a very ample anticanonical bundle excludes such a nontrivial one-relation contraction. The bound is sharp for a four-node example on a product of degree-two del Pezzo surfaces. It does not bound circuits inside higher-dimensional relation spaces. See [the embedded-node proof](../work/embedded-node-budget.md).
 
 The prescribed ample polarization cannot be transported through a nodal smoothing by replacing Cartier descent with a flat family of rank-one reflexive sheaves. The local four-dimensional smoothing ring $xy-zw=t^m$ is factorial, including after ramified base change, so such a family would force the central pushforward to be invertible. Its positive degree on the exceptional curve prevents this. This excludes that transport mechanism without bounding contraction rank. See [the local proof](../work/reflexive-polarization-obstruction.md).
 
@@ -429,16 +464,18 @@ h^1\Omega^2(\log B)\le\frac{q^2+5q}{2}.
 
 At $q\le12$ these are at most $11$ and $102$. These are component estimates: cohomology on the reducible union $P$ has additional interface terms. See [the effective Chern cycle and residue calculation](../work/toric-curve-charge.md).
 
-Those interface terms are now controlled for a specified global class. Assume all components are full-boundary toric threefolds or the permitted disjoint boundary-curve blowups, the polarization is relatively very ample, the nearby fiber has finite fundamental group, and the induced dual subcomplex of non-toric components is a forest. The full dual complex is then a closed three-manifold with finite fundamental group. Combining the actual toric local system with residue normalization and the vanishing of global logarithmic one- and two-forms gives
+**Correction to the earlier forest application.** In this original toric/disjoint-boundary-blowup component class, every positive component has at least two incident non-toric double surfaces. Character-divisor balance forces every complete center curve to meet at least two distinct boundary divisors; the resulting point blowups make the adjacent double surfaces non-toric. Parallel strata count as distinct edges. Thus a nonempty positive subgraph cannot be a forest. The all-toric case also cannot give a projective strict Calabi–Yau nearby fiber with finite fundamental group, because its degree-one local-system cohomology vanishes and would force $h^{1,1}=0$. The previously displayed forest bounds therefore have **empty hypotheses in this component class** and are withdrawn as an applicable bounded subclass. The conditional topology and cohomology calculations are retained. See [the new geometric obstruction](../work/boundary-balance-cycle.md), [the corrected conditional note](../work/forest-degeneration-bound.md), and [the more general complement lemma](../work/toric-dual-forest-bound.md).
+
+The same boundary balance gives an exact formula for any smoothing in the original component class:
 
 \[
-\boxed{h^{1,1}(X_t)\le N\le c,\qquad
-h^{2,1}(X_t)\le G_{\log}\le\frac{c^2+5c}{2},}
+e(X_t)=\sum_j(2-2g_j-r_j)\le0,\qquad
+h^{2,1}-h^{1,1}=\sum_jg_j+\tfrac12\sum_j(r_j-2).
 \]
 
-where $N$ counts blowup centers and $G_{\log}=\sum(g_j+r_j-1)$ counts their logarithmic genus. Combining $\rho\le c$ with the existing strict Euler inequality gives the sharper Hodge-sum bound $s\le5c-1$. If the full dual complex is simply connected, in particular when $X_t$ is simply connected, the first bounds improve to $N-3$ and $G_{\log}-3$, and $s\le5c-7$. The forest condition is an explicit extra hypothesis, not a consequence of projectivity. See [the global theorem](../work/forest-degeneration-bound.md), [the complement calculation](../work/toric-dual-forest-bound.md), and [the interface estimate](../work/positive-interface-cohomology.md).
+A center meeting exactly two boundary divisors has genus zero and one transverse puncture on each. Consequently a positive subgraph consisting only of degree-two cycles forces Euler characteristic zero, although it does not classify the components as split scrolls. A separate normal-matching argument excludes a cycle of split scroll components glued by their two sections when all vertical neighbors are full-boundary toric. See [the cyclic-scroll obstruction](../work/cyclic-scroll-normal-obstruction.md).
 
-Without the forest assumption, a coherent degree-two base change and midpoint subdivision controls the positive-union term in this same component class. At most $2c$ new midpoint components are non-toric. Writing $M(c)=4c+\binom{4c}{2}+\tfrac14\binom{4c}{3}$, the new union $P'$ satisfies
+The controlled interface bound remains valid without a forest assumption. A coherent degree-two base change and midpoint subdivision adds at most $2c$ non-toric midpoint components. Writing $M(c)=4c+\binom{4c}{2}+\tfrac14\binom{4c}{3}$, the new union $P'$ satisfies
 
 \[
 h^1(P',E')\le3c+3M(c),\qquad
@@ -446,6 +483,14 @@ h^1(P',\textstyle\bigwedge^2E')\le\frac{c^2+9c}{2}+3M(c).
 \]
 
 The pullback polarization is only nef on the modified central fiber; the proof uses the original very ample charges and cohomological pullback. It does not claim a new very ample charge budget. The remaining obstruction within this component class is now the twisted $H^2$ of the toric complement, including its embedding and monodromy around cycles. See [the controlled modification and proof](../work/subdivided-interface-bound.md).
+
+Localization now bounds the amount of possible cancellation as well. Put $T_p=h^2(K_{Z'},\bigwedge^{3-p}L)$, $C_1=3c+3M(c)$, and $C_2=(c^2+9c)/2+3M(c)$. Evaluation at boundary corners is injective on the global logarithmic sections of every positive component, including the nonsplit normal-residue extensions on midpoint components. Propagating over interfaces gives $h^0(P',\bigwedge^pE')\le2b_0(P')\le c$. The exact sequence therefore gives
+
+\[
+\boxed{T_p-c\le h^{p,1}(X_t)\le T_p+C_p(c)\qquad(p=1,2).}
+\]
+
+Thus, at fixed $c$, uniform Hodge boundedness is equivalent to boundedness of the actual twisted corrections. Localization cannot cancel an unbounded correction in this class; the sharper lower bound is $T_p-2b_0(P')$. See [the exact rank calculation](../work/localization-rank-obstruction.md) and [the corner-evaluation refinement](../work/boundary-section-rank.md).
 
 That term now has an exact group-cohomological formulation. For the exterior $M$ of the positive subcomplex $A$ in a closed orientable three-manifold, with $k$ exterior components and rank-$r$ local system $L$,
 
@@ -455,13 +500,32 @@ h^2(M,L)=\sum_a\dim Z^1(\pi_1M_a,L)+r(\chi(A)-k).
 
 The first term is the nullity of an evaluated Fox matrix. If $A\subset S^3$ is a connected spatial graph, each rank-three correction is at most $3t(A)$, with $t(A)$ its tunnel number. Fixed peripheral monodromy cannot bound this term: connected sums of $n$ square knots have fixed integral monodromy image, the same primitive meridian transvection and identity longitude, but both relevant twisted $H^2$ dimensions equal $2n-1$. These are actual topological examples, without a Calabi–Yau realization. See [the reduction](../work/twisted-complement-reduction.md) and [the knot calculation](../work/transvection-knot-obstruction.md).
 
-Local projective logarithmic geometry does not by itself bound integral monodromy type either. Projective log Calabi–Yau threefold pairs with a very ample logarithmic Chern charge of nine have infinitely many integral meridian conjugacy classes. Normal matching makes the two residue-extension obstructions opposite, without forcing their vanishing. This leaves global compatibility of the complement representation, or cancellation by localization maps, as a necessary additional input. See [the normal-bundle transport and fixed-charge family](../work/log-meridian-normal-monodromy.md).
+There is now a global projective restriction on the knot examples. An explicit supported logarithmic de Rham comparison, the Tate structures on toric nearby-cycle strata, and purity of limiting $H^2$ give a rational lift of the coherent supported image into $H^2(X_t)$. For disjoint interior pieces $M_i$ bounded by connected separating surfaces $T_i$, collar classes have pairwise zero cup products. Hodge index then gives
+
+\[
+\boxed{\sum_i\bigl(h^0(T_i,L)-h^0(M_i,L)\bigr)
+\le h^0(P',E'|_{P'})+1\le2b_0(P')+1\le c+1.}
+\]
+
+For the $n$ square-knot blocks above, the left-hand side is $n$. Their unbounded topological sequence therefore cannot occur as the actual toric complement at fixed charge. If the positive union is connected, the stronger conclusion is $n\le3$, independently of charge. No identification with a standard affine discriminant is needed. The bound does not control a prime complement or other twisted classes with no large separating-surface contribution. See [the real lift and product comparison](../work/toric-supported-real-lift.md) and [the separator theorem](../work/separating-surface-charge.md).
+
+In the narrower standard focus-focus-times-edge affine model, a radiance-period argument excludes each of those square-knot representations outright: the prescribed longitude cannot carry the positive affine length of a closed discriminant edge. The comparison of an arbitrary positive component graph with that standard model has not been established. See [the affine obstruction and its precise scope](../work/affine-cycle-radiance-obstruction.md).
+
+Local projective logarithmic geometry does not by itself bound integral monodromy type either. Projective log Calabi–Yau threefold pairs with a very ample logarithmic Chern charge of nine have infinitely many integral meridian conjugacy classes. Normal matching makes the two residue-extension obstructions opposite, without forcing their vanishing. What remains necessary is a global geometric restriction on the actual complement representation and cohomology. See [the normal-bundle transport and fixed-charge family](../work/log-meridian-normal-monodromy.md).
 
 An explicit mixed-boundary construction also closes one proposed way to increase the genus of normal corrections. On $S=\operatorname{Bl}_{15}\mathbb P^2$, the anticanonical elliptic curve has $T^2=-6$, and $A=2h+T$ is basepoint-free with $A^2=10$ and $A\cdot T=0$. General curves in $|mA|$ are smooth, avoid $T$, and have genus $1+5m^2$. The two actual log Calabi–Yau caps supply total normal correction exactly $A$, however, forcing $m\le1$ and total genus at most six even when the correction is split. Inserting $r$ split ruled links gives aggregate normal degree $-6r$ along $T$, so none can be added by the specified effective corrections. Changing the gluing by an automorphism can enlarge the correction class, but a single irreducible correction then violates ample matching whenever the plane class changes. See [the construction and ample obstruction](../work/mixed-boundary-obstruction.md).
 
 A topological calculation now also excludes projective nearby fibers for that single automorphism correction, even if the central fiber and total space are allowed to be non-Kähler. Any proper analytic semistable smoothing with smooth total space has $b_1=b_2=0$. For $N$ smooth correction curves, the exact replacement is $b_2=N-1-u$, where $u$ is their rank modulo the span of $2h+T$ and $2\theta^*h+T$. Thus $N\ge u+2$ is necessary for projectivity. The proof uses the logarithmic collapse map and its two transgressions; it makes no projective Hodge-degeneration assumption. Multiple corrections and different caps remain open. See [the topology and analytic scope](../work/mixed-boundary-topology.md).
 
-An actual split correction now passes that Betti-number test but fails a stronger one. On a special member of the exact fifteen-point surface family, cubic involutions give $h+\theta_n^*h+T=2D_n+U$, with $U$ a fixed rational $(-2)$-curve and smooth curves in $|D_n|$ of unbounded genus. Blowing up two such curves and then $U$ on the same cap gives conditional $b_2=1$. Its spanning nearby class satisfies $\delta^3=-4D_n^2$ and $c_2\delta=2D_n^2$. A positive-volume class consequently has negative Chern pairing, excluding Kähler Calabi–Yau nearby fibers. Existence of analytic smoothings is not asserted; other decompositions and distributions between caps remain open. See [the explicit surface construction and Chern obstruction](../work/split-correction-chern-obstruction.md).
+An actual split correction passes that Betti-number test but fails a stronger one. On a special member of the exact fifteen-point surface family, cubic involutions give $h+\theta_n^*h+T=2D_n+U$, with $U$ a fixed rational $(-2)$-curve and smooth curves in $|D_n|$ of unbounded genus. Two distinct equal numerical positive-genus centers now give an obstruction for **every order and distribution between the two caps**, provided the conditional nearby $b_2$ is one. Writing $m=D_n^2$ and $r\ge0$ for the relevant intervening or later intersections, the spanning class has
+
+\[
+\delta^3=-4m-r,\qquad c_2\delta=2m+2r.
+\]
+
+These signs exclude a Kähler nearby fiber; the case $m=r=0$ is excluded by its nonzero class of cube zero at rank one. This extends the original specified-order obstruction. See [the actual surface family](../work/split-correction-chern-obstruction.md) and [the order-independent calculation](../work/repeated-correction-obstruction.md).
+
+Central projectivity imposes a different bound on every decomposition of $h+\theta^*h+T$ into connected smooth correction curves, allowing repeated centers and arbitrary placement. With $d=h\cdot\theta^*h$, ample matching forces $d\le5$, at most nine centers, and total genus at most ten. Every nontrivial word in the actual cubic-involution subgroup is excluded altogether: longer words have $d\ge9$, while the degree-three generators violate the exceptional-curve matching equations. This does not exclude a nonprojective central fiber with projective nearby fiber for unrelated decompositions. See [the full ample-matching proof](../work/mixed-correction-ample-bound.md).
 
 ## Remaining obstruction
 
@@ -477,4 +541,6 @@ Nikulin–Shokurov's exact large-rank result says that $\rho>40$ forces a small 
 
 The nef-divisor result sharpens the first case: at bounded Picard rank, a hypothetical unbounded sequence outside $\mathcal F^*$ must have no rational nef divisor of numerical dimension two on any smooth deformation or smooth Calabi–Yau birational model, after discarding finitely many terms. The obstruction has shifted from exceptional-surface irregularity to existence of such a divisor. Numerical dimension one remains unresolved, now with its specific higher-cohomology and positive-current obstruction isolated.
 
-The construction route must leave the completed Bini–Favale class. For the specified toric boundary-blowup degeneration class, a positive-component forest now gives a global bound, and controlled subdivision bounds the positive interface without that condition; twisted degree-two cohomology of the toric complement remains. More general components lie outside those theorems. At fixed very ample second-Chern pairing, all primitive type-II divisors and the stated type-III subclasses are counted; general type-III configurations and the independent span of small rays remain uncontrolled. The actual four-node example excludes automatic primitive factorization. Any unbounded-Hodge sequence at fixed pairing must escape every normalized diameter bound, yet actual fixed-topology examples show that this escape alone implies neither Hodge growth nor an algebraic fibration. Scalar spectral comparison cannot remove this issue, while bounded-degree representative selection would require deformation finiteness. A uniform bound on the Chern pairing is also absent. The rank-one geometric obstruction, higher-rank horizontal small contractions, rationality of nef boundary directions, and numerical-dimension-one semiampleness remain separate problems. The [continuation record](../work/continuation.md) gives the next research actions. The original research goal remains active.
+The construction route must leave the completed Bini–Favale, pure determinantal, low-codimension ample-section, and nonconical normal ample-fourfold-extension classes. In the specified toric boundary-blowup class, boundary balance rules out the earlier forest hypotheses. Controlled subdivision bounds the positive interface, and the real supported-class argument bounds separating-surface defects, but general twisted degree-two cohomology remains. Localization cannot absorb unbounded growth at fixed charge. The remaining foliation case is genuinely nonsimple and must use the global numerical-dimension-one conditions.
+
+At fixed very ample second-Chern pairing, all primitive type-II divisors and the stated type-III subclasses are counted, including the new common-face extractions. General $N\ge8$ conic configurations and the independent span of small rays remain uncontrolled; compact eight-fiber examples already rule out an automatic anticanonical pencil. The actual four-node example excludes automatic primitive factorization. Metric diameter escape and bounded-degree representative selection retain their earlier limitations. A universal bound on the primitive Chern pairing is also absent, so general rank-one geometry remains a separate core problem. The [continuation record](../work/continuation.md) gives the next research actions. The original research goal remains active.

@@ -48,7 +48,7 @@ h^{2,1}(X)-h^{1,1}(X)
 \tag{3}
 \]
 
-In particular, reduced \(C\) and locally free \(\mathcal F\) give \(h^{2,1}(X)\le h^{1,1}(X)+c\). The remaining obstruction is a bound for the point defect \(\lambda\), together with control of nonreduced curve structure. The stated canonical nondicritical assumptions alone have not supplied either bound.
+In particular, reduced \(C\) and locally free \(\mathcal F\) give \(h^{2,1}(X)\le h^{1,1}(X)+c\). For an integrable \(\mathcal F\), the additional hypothesis that every singularity is simple gives \(\lambda=0\) and \(\chi(\mathcal O_C)\le c\), even when \(C\) is nonreduced; see [Simple foliation multiple curve](simple-foliation-multiple-curve.md). Canonical nondicritical singularities need not be simple. The unresolved case is control of the point defect and curve corrections at nonsimple canonical singularities under the residual numerical-dimension-one assumptions.
 
 ## Positivity and the singular curve
 
@@ -215,6 +215,8 @@ Consequently
 
 Each component has genus at most one. A compact component consisting entirely of Kupka points is elliptic. If all components are compact Kupka components and \(\lambda=0\), then \(e(X)=0\). Thus, in this restricted setting, non-Kupka zeros and point defects account exactly for negative Euler characteristic.
 
+The full singular scheme of a compact union consisting entirely of Kupka points need not be reduced. [Kupka scheme adjunction](kupka-scheme-adjunction.md) proves \(\omega_Z\simeq(K_X\otimes N)|_Z\) on that scheme itself, hence \(\chi(\mathcal O_Z)=0\) under the present degree-zero condition. Thus nilpotent thickness on an everywhere-Kupka component contributes no arithmetic Euler defect; extending this conclusion across non-Kupka points requires additional control.
+
 This is an adjunction and global-section calculation, not an assertion of positivity for Baum–Bott residues. Smoothness and generic Kupka behavior are extra hypotheses; they have not been deduced from canonical nondicritical singularities.
 
 ## Limit of a boundary equality argument
@@ -240,7 +242,9 @@ This is a counterexample to the proposed sheaf-theoretic implication, not a real
 
 ## Remaining obstruction
 
-The new global information is the exact singular-scheme identity (1), the curve-degree budget (2), and the local-freeness consequence at ample equality. These give a Hodge-difference bound when the curve is reduced and the point defect is controlled.
+The global information is the exact singular-scheme identity (1), the curve-degree budget (2), and the local-freeness consequence at ample equality. These give a Hodge-difference bound when the curve is reduced and the point defect is controlled. The subsequent everywhere-simple calculation also controls nonreduced curves, while the compact Kupka calculation controls their full scheme structure.
+
+[Isolated foliation defect](isolated-foliation-defect.md) shows that local defect is unbounded even for terminal index-one germs. It also constructs canonical nondicritical foliations on one fixed simply connected quintic with unbounded total defect and fixed \(c_2(X)H\). Their normal bundles are ample, of numerical dimension three, so they do not settle the nonabundant numerical-dimension-one case here. Any bound in that residual case must use its global numerical hypotheses, rather than canonical or terminal singularities alone.
 
 No argument here forces \(e(X)\ge0\) for the residual canonical nondicritical foliation. To obtain that sign from (1), one needs
 

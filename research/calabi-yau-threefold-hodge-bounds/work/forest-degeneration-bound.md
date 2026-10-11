@@ -1,8 +1,10 @@
 # Forest degeneration Hodge bound
 
-Research date: 2026-10-12. This note combines the logarithmic Chern-cycle calculation, the positive-interface estimate, and the actual topology of the toric complement into a global Hodge bound for a specified class of semistable degenerations. The new step is the cancellation of degree-zero logarithmic forms using the strict Calabi–Yau condition. The forest condition is an explicit additional hypothesis; it has not been deduced from projectivity.
+**Scope correction (2026-10-12).** [Boundary balance forces a cycle](boundary-balance-cycle.md) proves that every non-toric component in the original toric/disjoint boundary-curve blowup class has at least two incident bad double-surface cells. Hence its nonempty positive subcomplex cannot be a forest. The remaining all-toric case is also impossible under the projectivity, strict Calabi–Yau, and finite-fundamental-group assumptions below. **The full stated conjunction of hypotheses is empty; this note does not establish a realized bounded subclass of Calabi–Yau threefolds.**
 
-## Result
+Research date: 2026-10-12. The conditional calculation below is retained to record the cancellation of degree-zero logarithmic forms and its interaction with the component Chern estimates. The general forest topology and local-system lemma in [toric-dual-forest-bound.md](toric-dual-forest-bound.md) remains valid under its own hypotheses. Neither this scope correction nor the boundary-balance argument changes the separate cancellation for graph-shaped **toric** clusters in [toric-log-hodge-localization.md](toric-log-hodge-localization.md).
+
+## Conditional calculation
 
 Let \(\mathcal X\to\Delta\) be a projective semistable degeneration with smooth total space and connected reduced simple normal crossing central fiber \(X=\bigcup_iV_i\). Suppose:
 
@@ -21,7 +23,7 @@ G_{\log}=\sum_{i,j}(g_{ij}+r_{ij}-1),
 
 where \(N_i\) is the number of curve centers on the \(i\)-th modified component, and \(g_{ij}\), \(r_{ij}\) are their genera and puncture counts as in the component note.
 
-Then
+The formal implication is
 
 \[
 \boxed{
@@ -43,9 +45,9 @@ h^{2,1}(X_t)\le G_{\log}-3.
 
 In particular (2) applies when \(X_t\) itself is simply connected. The finite-fundamental-group statement (1) involves no bound on the order of that group.
 
-The hypotheses impose \(c>0\). Indeed, if every component were toric, the argument below would identify \(h^{1,1}(X_t)\) with degree-one cohomology of a local system on a closed three-manifold with finite fundamental group, which vanishes. That contradicts projectivity.
+The all-toric case is impossible: the argument below would identify \(h^{1,1}(X_t)\) with degree-one cohomology of a local system on a closed three-manifold with finite fundamental group, which vanishes. That contradicts projectivity. Boundary balance excludes the other possibility, a nonempty positive forest, so no degeneration satisfies all the displayed assumptions.
 
-Consequently fixed \(c\) permits only finitely many Hodge pairs within this degeneration class. This is a global conditional theorem for smoothings, not merely a component estimate.
+Thus (1)–(2) are conditional numerical implications with empty scope in this original component class. Their derivation records a reusable cancellation pattern, but it provides no Hodge bound for any realized smoothing in that class.
 
 ## Topology supplied by the component class
 
@@ -185,12 +187,12 @@ h^{1,1}(X_t)+h^{2,1}(X_t)\le5c-1.
 \tag{11}
 \]
 
-If \(K\) is simply connected, the corresponding estimates are \(h^{2,1}\le4c-4\) and Hodge sum at most \(5c-7\). Thus at \(c=12\) the forest class has Hodge sum at most \(59\), or at most \(53\) when \(K\) is simply connected. These linear corollaries use that additional published Euler estimate; (1)–(2) do not.
+If \(K\) is simply connected, the corresponding formal estimates are \(h^{2,1}\le4c-4\) and Hodge sum at most \(5c-7\). At \(c=12\), the formal Hodge-sum bounds would be \(59\) in the finite-fundamental-group case and \(53\) in the simply connected case. They are not bounds established here for an existing degeneration family, because the full hypotheses have no realization. These linear implications use the additional published Euler estimate; (1)–(2) do not.
 
 ## Remaining case
 
-The forest condition has geometric content. A regular neighborhood of a graph with cycles has positive-genus boundary, and deleting it may introduce new monodromy for the logarithmic local system. The extension to \(K\), the vanishing of degree-one local-system cohomology, and formula (5) then need not hold in this form.
+In the original component class, [boundary balance](boundary-balance-cycle.md#forest-consequence) forces a cycle in every nonempty connected component of the bad graph. Such a graph is a subgraph of the positive subcomplex. A regular neighborhood of a graph with cycles has positive-genus boundary, and deleting it may introduce new monodromy for the logarithmic local system. The extension to \(K\), the vanishing of degree-one local-system cohomology, and formula (5) then need not hold in this form.
 
 Only finitely many double surfaces in this component class can be non-toric: their logarithmic surface charge counts the boundary-point blowups, and the total charge is at most \(2c\). Nevertheless, many toric interfaces may remain. Subdividing the dual complex does not by itself remove cycles from the actual non-toric subcomplex, nor prove compatibility with a relative very ample polarization.
 
-The next unresolved geometric question is therefore whether cycles and their logarithmic holonomy can contribute arbitrarily many surviving classes at fixed \(c\), or whether projective semistable geometry supplies a further cancellation. The present proof resolves the forest class and does not infer a forest condition for arbitrary strict Calabi–Yau degenerations.
+The unresolved geometric question for this component class is therefore whether its unavoidable cycles and their logarithmic holonomy can contribute arbitrarily many surviving classes at fixed \(c\), or whether projective semistable geometry supplies a further restriction. The present calculation does not resolve a nonempty subclass. Its general forest-localization argument remains available for other geometric settings in which the forest hypothesis and the required component estimates can actually hold.

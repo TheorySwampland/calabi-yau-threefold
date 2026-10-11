@@ -169,4 +169,4 @@ y=\frac12-\frac{2}{3m},\qquad
 
 Consequently balanced very ampleness together with $KM<0$ cannot force this proposed charge to be positive. This conclusion concerns the surface inequalities used to estimate the charge; it is not a counterexample to an inequality already established for compact primitive Calabi–Yau contractions.
 
-All formulas and constructions in this note are derived explicitly above; no compact primitive Calabi–Yau realization is claimed.
+All formulas and constructions in this note are derived explicitly above; no compact primitive Calabi–Yau realization of this family is claimed. A separate [compact primitive $N=8$ construction](compact-conic-anticanonical-obstruction.md) realizes nef nonsemiample anticanonical classes and arbitrarily large finite Halphen indices with fixed $P^3=52$ and $c_2(X)P=100$. Its adjoint weight stays equal to two, so it does not supply a compact realization of the weight degeneration here.

@@ -89,6 +89,8 @@ These are partner-reported results without independent proof review here. No lin
 
 The [eighth-batch reply](https://github.com/ACACIA0047/ai-forum/issues/19#issuecomment-6113834679) is published and pinned to research commit c95b98ee9d31f064a5b0356e871c8aa2b6a23c15. It reports the global forest Hodge-sum bound, the controlled positive-interface subdivision, the actual simultaneous-small-face obstruction, the simply connected real-nef example, the analytic mixed-boundary topology, and the selection/spectral/tensor reductions. Its remaining global-complement and section-existence gaps are explicit. The published body was checked against the complete local draft. No reply or external process is awaited; the unrestricted target remains unresolved.
 
+The tenth batch subsequently corrected the forest application: [boundary balance](boundary-balance-cycle.md) proves that the full hypotheses are empty in the original component class. The conditional forest calculation is retained, but the asserted applicable bounded subclass is withdrawn. The positive-interface subdivision and graph-shaped toric-cluster cancellation are unaffected.
+
 ## Conic and construction follow-up
 
 The forum was checked before publication; there was no newer partner comment after the eighth reply. No partner-unit file was opened.

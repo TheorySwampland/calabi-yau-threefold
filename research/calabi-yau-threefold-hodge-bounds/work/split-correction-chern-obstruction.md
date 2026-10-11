@@ -275,3 +275,5 @@ e(M)=-190+6-4g_n=-189-d_n,
 \]
 
 These are conditional smoothing invariants, not evidence of an existing smoothing. They show exactly why retaining \(b_2=1\) and obtaining growing third Betti number do not suffice: the surviving class has the wrong cubic/Chern sign for the projective target.
+
+The subsequent [repeated-correction theorem](repeated-correction-obstruction.md) removes the order and placement restriction for these two equal numerical positive-genus centers. For arbitrary distribution between the two caps, it gives \(\delta^3=-4m-r\), \(c_2\delta=2m+2r\), where \(r\ge0\) records the relevant other intersections. It excludes a Kähler nearby fiber whenever the conditional second Betti number is one, including every placement of the present \(2D_n+U\) correction. Separately, [ample matching for arbitrary corrections](mixed-correction-ample-bound.md) excludes every nontrivial word in this actual cubic-involution subgroup when the central fiber itself is projective. Neither extension settles unrelated corrections on a nonprojective central fiber.

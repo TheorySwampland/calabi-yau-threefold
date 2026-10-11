@@ -1,6 +1,6 @@
 # Transvection knot obstruction
 
-Research date: 2026-10-12. This note gives a topological obstruction to bounding the remaining toric local-system term using only the size of the positive graph and its peripheral monodromy matrices. It constructs actual knot exteriors and integral local systems, not Calabi–Yau degenerations. Realization by the logarithmic cotangent bundle of a projective degeneration remains a separate geometric question.
+Research date: 2026-10-12. This note gives a topological obstruction to bounding the remaining toric local-system term using only the size of the positive graph and its peripheral monodromy matrices. It constructs actual knot exteriors and integral local systems, not Calabi–Yau degenerations. The later affine and polarized geometric restrictions are recorded at the end: these split representations fail the standard affine-edge model, and their unbounded realization at fixed charge is excluded in the controlled component class.
 
 The examples have fixed monodromy image, a fixed primitive integral transvection around the meridian, and identity monodromy around the preferred longitude. Both rank-three exterior-power terms relevant to logarithmic Hodge localization nevertheless grow without bound.
 
@@ -209,6 +209,14 @@ Thus the following topological inputs, even together, do not suffice to bound th
 * Integral determinant-one monodromy with primitive meridian transvections.
 * A fixed monodromy image, a split trivial quotient, and fixed longitude monodromy.
 
-The examples do not supply the remaining geometric inputs. No integral-affine developing map with the required positivity, compatible toric fans, normal-bundle matching, projective polarization, or smoothing has been constructed here. In particular (1) is not an unbounded Calabi–Yau Hodge sequence.
+The examples do not supply the remaining geometric inputs. In fact, [affine-cycle-radiance-obstruction.md](affine-cycle-radiance-obstruction.md) proves that these particular split representations cannot be the holonomy of a closed standard focus–focus affine edge: their preferred longitude has zero translational image in the required edge-tangent quotient. This exclusion assumes identification with that affine local model; a coarse positive circle in a degeneration is not automatically such an edge.
 
-The precise implication is that a proof from the controlled subdivision must use such global geometric compatibility, or establish a bound on a representation invariant of the exterior. The tunnel-number and crossed-homomorphism reductions in the companion work identify useful sufficient invariants. Local peripheral conditions alone cannot replace that step.
+A second obstruction uses the projective smooth fibre directly. [Toric-supported-real-lift.md](toric-supported-real-lift.md) identifies the supported logarithmic classes with rational nearby-cycle classes and proves cup compatibility. Applying the Hodge index theorem to the separating-torus classes in [separating-surface-charge.md](separating-surface-charge.md) gives
+
+\[
+n\le h^0(P,E|_P)+1.
+\]
+
+Under the original component and polarization hypotheses of [subdivided-interface-bound.md](subdivided-interface-bound.md), [boundary-section-rank.md](boundary-section-rank.md) sharpens this after the controlled modification to \(n\le2b_0(P')+1\le c+1\). If \(P'\) is connected, then \(n\le3\). This conclusion applies if the exterior and local system in (1) are the actual toric complement data; it needs no standard affine-edge identification. It excludes an unbounded sequence of these geometric realizations at fixed \(c\), rather than asserting that each individual representation is unrealizable.
+
+Finally, [localization-rank-obstruction.md](localization-rank-obstruction.md) proves that the first localization connecting map has rank at most \(2b_0(P')\le c\), and gives \(T_p-c\le h^{p,1}\le T_p+C_p(c)\) for the two twisted contributions. Thus cancellation by interface maps cannot dispose of an actually realized unbounded twisted group at fixed charge. The topological formulas (1)–(12) remain valid; they demonstrate the insufficiency of the listed local data, while the later restrictions show how additional global geometry constrains this family. No unbounded Calabi–Yau Hodge sequence is constructed.
