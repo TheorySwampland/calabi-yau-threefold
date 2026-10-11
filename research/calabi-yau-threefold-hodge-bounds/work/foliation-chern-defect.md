@@ -248,6 +248,8 @@ The global information is the exact singular-scheme identity (1), the curve-degr
 
 There is now a global restriction under simple connectedness and \(\kappa(N_{\mathcal F})=-\infty\). [Negative twist and Bott obstruction](nef-extension-bott.md) proves vanishing of every cohomology group of every nonzero tensor power of \(N_{\mathcal F}\), and uses the Bott class to show that the singular curve is nonempty. At least one connected component of its reduced support cannot be analytically contracted as a whole exceptional set. This excludes an isolated-only singular locus; it does not bound \(\lambda\) when a singular curve is present. [Baum–Bott normal sheaf](baum-bott-normal-sheaf.md) records how the normal quotient sheaf detects the point defect without supplying such a bound.
 
+[Persistent Kupka curve](persistent-kupka-curve.md) further forces a generically Kupka component. If every generic point of \(C\) is Kupka, its global Koszul section gives a finite cokernel \(Q\) with \(\operatorname{length}Q=-2\chi(\mathcal O_C)\), so (1) becomes \(e(X)=\operatorname{length}Q-\lambda\). This is a conditional reduction to a punctual comparison, not a proof that \(\lambda\le\operatorname{length}Q\).
+
 No argument here forces \(e(X)\ge0\) for the residual canonical nondicritical foliation. To obtain that sign from (1), one needs
 
 \[

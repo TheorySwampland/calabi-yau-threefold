@@ -215,6 +215,8 @@ The constant \(V_4\) is left as the universal Fano-volume bound; no numerical va
 
 ## Nef and big boundary
 
+The stronger result in [nef-big-fourfold-extension.md](nef-big-fourfold-extension.md) now removes ampleness of the restriction $H$ as well. Its ample model has a canonical Gorenstein Calabi–Yau section $W$, with $X\to W$ crepant; the ambient model is still a cone or a canonical Gorenstein Fano fourfold. In the nonconical alternative, bounded nef volume and effective base-point-freeness give bounded Hodge numbers. The argument below remains the simpler special case where $H$ is ample.
+
 There is an extension of the argument, but also an explicit obstruction to weakening its hypothesis carelessly. Suppose that \(X\) is only nef and big on a normal projective fourfold \(Z\), while \(H=\mathcal O_Z(X)|_X\) is ample. The proof of (5) still works: its negative-twist step uses only nefness and bigness, and its other step uses (3).
 
 For sufficiently large \(m\), \(mH\) is globally generated. Every section on \(X\) lifts by (5), so \(|mX|\) has no base point on \(X\). Away from \(X\), the section \(t^m\) is nonzero. Thus \(|mX|\) is globally generated everywhere, proving semiampleness directly.

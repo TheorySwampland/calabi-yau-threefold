@@ -38,6 +38,8 @@ The previously established reduction gives \(n(D)=3\); see [Foliation pullback e
 
 Equivalently, a smooth invariant divisor of nonnegative Kodaira dimension would force the residual semiampleness alternative. This extends the earlier result for an invariant divisor meeting the singular locus in only finitely many points: \(S\) may now contain singular curves of arbitrary scheme multiplicity.
 
+The subsequent [Singular invariant surface](singular-invariant-surface.md) removes the smoothness assumption: every invariant prime divisor in the residual case has uniruled normalization. The argument below remains a direct proof of the smooth case.
+
 The standalone geometric conclusion is \(n(D)\le2\). Its conversion to semiampleness in the residual setting uses the existing numerical-dimension-one nef-reduction result, rather than a theorem stated only for \(\nu(D)=2\).
 
 ## Invariant adjunction
@@ -191,11 +193,11 @@ Consequently, in both surface types, through a very general point of \(F\) there
 
 There is also a precise way for a local surface to enter this argument. [Pereira, *Closed meromorphic 1-forms*, Theorem 7.13, p. 33](https://arxiv.org/pdf/2206.09745#page=33), proves that a semi-global separatrix whose normalized singular intersection is a smooth curve with torsion normal bundle is either algebraic or belongs to a foliation pulled back rationally from a projective surface. The latter possibility is already excluded in the residual setting. Thus such a separatrix algebraizes. If its algebraic closure is smooth and non-uniruled, (2) excludes it.
 
-This criterion requires a convergent semi-global separatrix. It does not algebraize an arbitrary formal weak separatrix, and it does not ensure that the algebraic closure is smooth or non-uniruled.
+This criterion requires a convergent semi-global separatrix. It does not algebraize an arbitrary formal weak separatrix or ensure that its algebraic closure has non-uniruled normalization. Smoothness of that closure is no longer needed by the subsequent extension.
 
 ## Remaining gap
 
-The proof leaves two distinct possibilities: a smooth invariant surface can be uniruled, or an invariant surface can be singular. Smoothness is used to identify the normal bundle with \(K_S\), classify the negative curves as \((-1)\)-curves, and preserve smoothness under the ordinary ambient flops.
+The proof above uses smoothness to identify the normal bundle with \(K_S\), classify the negative curves as \((-1)\)-curves, and preserve smoothness under the ordinary ambient flops. The subsequent singular-surface argument replaces those steps and closes this particular gap.
 
 For a nonnormal invariant surface with normalization \(\nu:\overline S\to S\), the corresponding bookkeeping has the form
 
@@ -205,6 +207,6 @@ For a nonnormal invariant surface with normalization \(\nu:\overline S\to S\), t
 \nu^*S=K_{\overline S}+B,
 \]
 
-where \(B\) is the conductor divisor and \(\Delta\) is the foliation different. Even when their supported curves are \(D\)-null and the numerical equality \(DS^2=0\) survives, the smooth flop argument does not automatically extend. Ambient contractions can interact with the conductor and surface singularities; no replacement preserving a smooth non-uniruled surface has been established here.
+where \(B\) is the conductor divisor and \(\Delta\) is the foliation different. [Singular invariant surface](singular-invariant-surface.md) proves \(\Delta-B\ge0\) using the branchwise GSV inequality, and uses the minimal resolution of the normalization to control every negative curve through the ambient MMP. It does not require the invariant surface itself to become smooth.
 
-Neither this result nor surface-level semiampleness by itself bounds the remaining foliation defect. The established global consequence is the exclusion of **smooth non-uniruled invariant surfaces**, including those containing singular curves.
+Neither this result nor its singular extension bounds the remaining foliation defect. The surviving possibilities are a nonalgebraic separatrix or an invariant divisor with uniruled normalization.

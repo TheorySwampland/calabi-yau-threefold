@@ -277,4 +277,6 @@ h^2(N^*)
 
 本族是锥，所以它没有在“光滑且 nonextendable 的 primitive Picard 秩一 CY”目标类内产生例子。其作用是精确阻断一种推理：不能先遗忘光滑性，只留下上述分次环和 Picard 条件，然后希望这些条件自动给出次数或线性 Riemann–Roch 系数的绝对上界。
 
+已有的跨余维 complete-intersection 有界性见 [crepant-bounded-family.md](crepant-bounded-family.md)：Borisov–Li 的结论要求无基点 Cartier 除子、bpf-big Fano 宿主及反典范和式，不能直接用于任意 AG 非 complete-intersection 环。另有两个具备实际几何假设的补充：[primitive-surface-host.md](primitive-surface-host.md) 通过光滑本原截面的 Fano 宿主控制真正的 \(c_2(X)L\)；[abelian-quotient-hilbert-bound.md](abelian-quotient-hilbert-bound.md) 则证明 strict Picard 秩一 canonical 阿贝尔有限商的本原次数与 Hilbert \(\Gamma\) 有界，并另行控制其光滑 crepant resolution 的 Hodge 数。
+
 局部不可光滑化仅排除这些具体 \(Z_e\) 所在的光滑化路径，没有排除同一个 Hilbert 多项式在另一个 Hilbert scheme 分支中存在光滑 CY。要完成原问题，仍需从光滑性、本原极化、nonextendability 或余法模中提出额外的跨余维机制。
