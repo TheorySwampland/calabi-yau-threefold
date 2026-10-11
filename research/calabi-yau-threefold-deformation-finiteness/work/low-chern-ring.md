@@ -129,6 +129,8 @@ The fact that these spheres underlie smooth projective toric fans does not make 
 
 The later [order-32 quotient construction](rank-one-quotient.md) realizes the normally generated nonrigid case at \(n=15\): its numerator is \((1,15,76,15,1)\), degree \(108\), and Picard number one. The embedding class is three times the primitive ample generator. This supplies an actual smooth point on one smaller Hilbert scheme along the numerical ray, without constructing a smoothing of the flag spheres or an unbounded primitive-degree sequence. Thus the remaining geometric question is the unbounded part of the ray and the particular candidate components, rather than existence anywhere on the ray.
 
+Within the ordinary complete-intersection étale-cover class, the later [descent obstruction](rank-one-obstruction.md) proves that this degree is the only possible ample degree at \(c_2H=12\), using Hua's smooth-action classification for the final step. All such classes are divisible by three. An unbounded primitive realization must therefore leave that cover class.
+
 ## Reproduction
 
 The [facet script](low-chern-flag-calculation.py) was run with `uv` through \(n=32\), giving

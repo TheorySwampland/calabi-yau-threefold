@@ -147,7 +147,7 @@ There is a further consequence for an entire deformation class, rather than a pr
 \tag{6}
 \]
 
-This is one birational saturation of the entire deformation class. No claim about arbitrary repeated alternation of deformation and birational operations is needed for (6).
+The argument for (6) establishes one birational saturation of the entire deformation class. The subsequent [closure deduction](rank-two-closure.md) supplies the additional reverse-extension argument and proves that deformation and smooth birational saturation commute. Thus this same set is the full closure under arbitrary finite alternation of the two operations, and is bounded in the stated simply connected rank-two scope. That extension uses the new closure proof; it is not part of the one-step argument above.
 
 ## Example with two divisorial ends
 

@@ -143,6 +143,8 @@ Therefore \(r\ge9\) is impossible in the stated class.
 
 ## Scope
 
+The subsequent [modification analysis](smoothing-modification.md) gives actual projective quintic smoothings that fail the original-stratum toricity hypothesis, including after finite base change. The [metric and skeleton theorems](metric-skeleton.md) provide torus fibrations without the required identification of their affine cells with the original polarized complex. The separate [local Euler budget](smoothing-chern.md) holds without toric hypotheses, but zero-charge local smoothings at arbitrary polygonal valence prevent a purely local positivity replacement.
+
 This excludes all sufficiently large members of the proposed family as central fibers of Gross–Siebert toric degenerations with the original component and stratum structure. It allows arbitrary positive integral thickness in local equations such as \(uv=t^m\), so it is independent of the first-order obstruction at the double plane \(012\). The monodromy coefficients \(n_\tau\) are not those thicknesses.
 
 The argument does not exclude \(0\le r\le8\), construct a compatible affine structure for those cases, or apply to an arbitrary projective smoothing. Such a smoothing need not be toroidal near every coordinate stratum, as required by Definition 4.1. Passing to a semistable or toroidal modification can change the central components and the unit-tetrahedron decomposition; the above bound cannot simply be transferred to that changed central fiber.

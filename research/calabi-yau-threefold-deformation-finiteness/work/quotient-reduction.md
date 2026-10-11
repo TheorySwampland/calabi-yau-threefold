@@ -28,7 +28,20 @@ A separate [very ample polarization argument](quotient-polarization.md) gives a 
 
 If \(X\in\mathcal C\) has finite fundamental group, its universal cover \(Y\to X\) is a finite étale morphism of smooth projective varieties. The pullback of the canonical bundle is trivial. Since \(Y\) is simply connected, \(H^1(Y,\mathcal O_Y)=0\); Serre duality gives \(H^2(Y,\mathcal O_Y)=0\). Thus \(Y\in\mathcal C\).
 
-This does not by itself reduce the target to the simply connected case. A reduction would also need control of the deformation classes of free finite group actions on the covers and their quotients. Merely choosing finitely many underlying deformation classes of covers gives no such equivariant control.
+The [finite-quotient argument](finite-quotient.md) now gives a group-order bound depending only on the covering deformation class, including when \(e(Y)=0\). Define the deformation-invariant Euler index
+\[
+\iota_\chi(Y)=\gcd\{\chi(Y,L):L\in\operatorname{Pic}(Y)\}>0.
+\]
+Every free finite group \(G\) on \(Y\) satisfies
+\[
+|G|\mid \iota_\chi(Y)^2
+\bigl|\operatorname{GL}_{b_2(Y)}(\mathbb F_3)\bigr|.
+\]
+For the kernel of the action on \(H^2(Y,\mathbb Z)\), the key divisibility follows by descending \(L\boxtimes L^\vee\) through the free diagonal action on \(Y\times Y\); the cohomological image is bounded by reduction modulo three.
+
+Consequently, finitely many simply connected covering deformation classes imply bounded orders for all finite fundamental groups arising from their free quotients. Arithmetic conjugacy and integral transfer further give finitely many quotient cubic intersection forms and \(c_2\)-pairings. For quotients of Picard rank one, these data bound the primitive ample cube and give algebraic boundedness, hence finitely many deformation classes in the input's exact sense. The covers themselves need not have Picard rank one.
+
+The full reduction in arbitrary Picard rank still requires equivariant or ample-cone control. The finite numerical list does not yet provide bounded ample polarizations on all higher-rank quotients.
 
 There is a useful numerical restriction. If a group \(G\) acts freely on \(Y\), with quotient \(X\in\mathcal C\), Euler characteristic multiplicativity gives
 
@@ -45,8 +58,10 @@ Consequently, if \(e(Y)\ne0\), then
 |G|\le |h^{1,1}(Y)-h^{2,1}(Y)|.
 \]
 
-This is an elementary deduction, not a new boundedness theorem. When \(e(Y)=0\), the equation gives no bound. Even away from zero Euler characteristic, bounded group order alone does not establish finiteness of equivariant deformation classes.
+This elementary Euler restriction can sharpen the general bound when \(e(Y)\ne0\). When \(e(Y)=0\), the Euler equation is vacuous, but the Euler-index bound above still applies. Bounded group order alone does not establish equivariant deformation finiteness; the rank-one quotient conclusion additionally uses the finite numerical forms and the primitive ample generator.
 
 ## Next direction
 
-Do not spend further effort trying to obtain a counterexample from the already classified infinite-fundamental-group sector. A finite-cover approach should isolate two missing steps: control of free actions on zero-Euler-characteristic simply connected covers, and a theorem bounding equivariant deformation classes rather than just abstract finite groups. The [numerical route](numerical-route.md) currently supplies a more direct scalar target, especially in Picard number one.
+The infinite-fundamental-group sector is already finite. The finite-cover route now controls free group orders even for zero-Euler-characteristic covers and gives a complete conditional reduction for rank-one quotients.
+
+Assuming finitely many simply connected deformation classes, the remaining quotient problem is confined to Picard rank at least two, with bounded group order and finitely many cubic/\(c_2\) forms. A useful next theorem would supply invariant ample classes of bounded volume, or finitely many equivariant families, in that setting. Averaging a covering polarization gives a quotient polarization of bounded \(c_2\)-degree but does not control its cubic because mixed intersections remain unbounded by the present argument. See [the finite-quotient note](finite-quotient.md) for the precise obstruction and [the numerical route](numerical-route.md) for the resulting scalar target.

@@ -51,6 +51,8 @@ h^1(S,T_S(-K_S))=1+u_1-u_2+\delta_1.
 
 The bounded Hodge number controls \(u_1-u_2\le36\), but does not, from the arguments available here, control \(\delta_1\). This is the precise gap in this extension-theoretic route.
 
+The subsequent [descent and cotangent-module calculation](rank-one-obstruction.md) excludes primitive \(c_2H=12\) polarizations throughout the ordinary complete-intersection étale-cover class. It also shows that the Picard class is annihilated by every positive-degree section, so it cannot generate the positive cotangent module controlling \(\delta_1\). For the actual divisible degree-108 quotient, that whole module vanishes and the canonical extension invariant is one.
+
 ## Stable restriction lemma
 
 The following statement uses only rank-one integral divisor classes, stability, and Bogomolov's inequality.
