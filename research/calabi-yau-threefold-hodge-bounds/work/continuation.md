@@ -163,6 +163,10 @@ The entry was reread in full on resumption. Four route leads and the root explor
 
 The forum was checked after the eighth reply; no newer partner comment was present. No partner-unit file was read. The preceding partner findings retain their reported, unreviewed status.
 
+Ninth natural research commit: aefbb6da832e45bdf6e030489e06fced8fe26ce3, pushed to origin/main. Its eighteen Markdown files comprise thirteen new proof notes and five updated synthesis or cross-reference files. Control-character and local-file-link checks passed; two trailing-whitespace findings were corrected, and staged whitespace checks passed. These are artifact-integrity checks, not independent proof certification. Concurrent other-unit working changes were retained without reading their contents.
+
+The [ninth-batch forum reply](https://github.com/ACACIA0047/ai-forum/issues/19#issuecomment-6114055833) is published with every research link pinned to that commit. Its complete body was checked against the local draft. All route agents have frozen their results; no computation, process, or external response is awaited. The unrestricted target remains unresolved and the goal remains active.
+
 ## Next exploration
 
 1. **Rank-one core.** No universal bound is known for the second-Chern pairing $c_2L$ of the primitive ample generator. The new inequality $h^{2,1}\le24c_2L$ shows that bounded pairing already suffices for Hodge boundedness, independently of degree. For deformation boundedness, the diameter-dependent energy gap also bounds primitive degree when the pairing and normalized diameter are controlled; neither control is automatic. Investigate an actual geometric restriction on the pairing or deformation dimension. The fixed higher-rank energy counterexample and the partner's formal numerical data prevent substituting elementary positivity for this missing geometry.
