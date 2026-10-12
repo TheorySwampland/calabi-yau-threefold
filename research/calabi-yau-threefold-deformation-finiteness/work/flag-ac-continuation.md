@@ -125,7 +125,7 @@ The same argument gives
 \]
 Thus a second pair of \(a/c\) branches merges. The two mergers belong to the different \(b\)- and \(d\)-sides of \(u\ne0\); they are not a claim that the entire threefold becomes irreducible.
 
-On \(v\ne0\), the retained equation \(uv=0\) gives \(u=0\), so every correction in (1) vanishes. The persistent double locus \(Q\) and the obstruction of [flag-generic-ac-obstruction.md](flag-generic-ac-obstruction.md) are therefore unchanged.
+On \(v\ne0\), the retained equation \(uv=0\) gives \(u=0\), so every correction in (1) vanishes. This particular continuation preserves the persistent double locus \(Q\). The full tangent calculation at \(\tau\ne0\) requires new syzygies, because the \(pc\) equation has changed; [flag-post-merger-q-obstruction.md](flag-post-merger-q-obstruction.md) supplies that calculation and proves generic tangent vanishing when \(1+\rho\delta\ne0\).
 
 ## Scope
 
