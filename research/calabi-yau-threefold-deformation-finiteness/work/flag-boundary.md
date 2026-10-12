@@ -54,7 +54,7 @@ H^1(\mathcal X,\mathscr P_{\mathrm{vert}})
 
 The [Cartier vanishing theorem](smoothing-cartier.md) injects this group into \(\operatorname{Pic}(X_\eta)_{\mathbf Q}/\mathbf QH\). Thus its nonvanishing would force extra generic Picard rank.
 
-The additional assumption in this note is that the marked vertical relation sheaf on \(U\), including its generization maps, is that of the explicit toric core. A combinatorial identification of the central fiber or the assertion that individual transverse germs have zero charge does not establish this assumption.
+The additional assumption in this note is that the marked vertical relation sheaf on \(U\), including its generization maps, is that of the explicit toric core. A combinatorial identification of the central fiber or the assertion that individual transverse germs have zero charge does not establish this assumption. The comparison concerns marked local Cartier relations and their generization maps; compatible formal completions suffice. It does not identify the whole algebraic open family \(U\) with the standalone toric family. The distinction, and an actual quintic example, are proved in [flag-algebraization.md](flag-algebraization.md).
 
 ## Interior coefficient kernel
 

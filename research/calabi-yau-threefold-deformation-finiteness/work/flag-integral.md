@@ -1,6 +1,6 @@
 # Integral cancellation at the flag collar
 
-Date: 2026-10-12. Scope: the actual positive toric collar in [flag-collar-height.md](flag-collar-height.md), with \(L\ge3\). The global statements below are conditional on a hypothetical full smoothing carrying these marked integral toric charts. They do not follow from local zero charge alone. This note continues the rational attachment calculation in [flag-boundary.md](flag-boundary.md).
+Date: 2026-10-12. Scope: the actual positive toric collar in [flag-collar-height.md](flag-collar-height.md), with \(L\ge3\). The global statements below are conditional on a hypothetical full smoothing carrying these marked integral toric charts. They do not follow from local zero charge alone. This note continues the rational attachment calculation in [flag-boundary.md](flag-boundary.md). Marked formal comparisons of the vertical Cartier lattices and their restriction maps suffice; an embedding of the whole algebraic torus family is neither assumed nor possible, as explained in [flag-algebraization.md](flag-algebraization.md).
 
 ## Result
 

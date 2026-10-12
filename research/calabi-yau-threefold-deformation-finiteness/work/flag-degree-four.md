@@ -1,6 +1,6 @@
 # Degree-four lattice at the toric collar
 
-Date: 2026-10-12. Scope: the actual positive toric collar in [flag-collar-height.md](flag-collar-height.md), inside a hypothetical projective Calabi–Yau smoothing that realizes this marked local family analytically. This is a stronger local identification than an equality of rational Cartier-relation sheaves. The exterior remains unspecified. No global smoothing or degree bound is constructed.
+Date: 2026-10-12. Scope: the actual positive toric collar in [flag-collar-height.md](flag-collar-height.md), inside a hypothetical projective Calabi–Yau smoothing that realizes this marked local family analytically. This is a stronger local identification than an equality of rational Cartier-relation sheaves. The exterior remains unspecified. No global smoothing or degree bound is constructed. The required convergent identification is only on a bounded analytic neighborhood; the formal and algebraic distinctions are recorded in [flag-algebraization.md](flag-algebraization.md).
 
 ## Result
 
