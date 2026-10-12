@@ -2,6 +2,8 @@
 
 Date: 2026-10-12. Status: a derived exclusion using Filip's log-Anosov theorem. This narrows the inverse-monodromy problem; it gives no bound on the integer parameter.
 
+Continuation: [the collar argument](period-unipotent-neck.md) shows that an unbounded realizable subsequence must also have a shrinking essential geodesic with an infinite-order unipotent monodromy part. It does not identify that geodesic with the previously excluded node.
+
 ## Result
 
 For every positive integer \(n\), a polarized real variation of Hodge structure realizing the prescribed representation \(\rho_n\) cannot have a nowhere-vanishing middle logarithmic Higgs map. Combining this with [the parabolic-pairing calculation](period-parabolic.md) reduces the necessary Hodge degree from
