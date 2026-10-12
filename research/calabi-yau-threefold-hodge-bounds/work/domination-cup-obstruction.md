@@ -242,4 +242,6 @@ Under the controlled original component hypotheses this strengthens to
 
 For connected \(P'\), no member with \(n\ge4\) can occur with either coefficient system. This is an actual geometric obstruction obtained from projective Hodge index, even though the source exterior is prime and hyperbolic and its coefficient system can be irreducible.
 
+The later natural-comparison argument in [peripheral-residue-polarization.md](peripheral-residue-polarization.md) strengthens this without any charge or connectedness assumption on \(P\). It gives \(u\le\delta=h^0(\partial M,L)-h^0(M,L)\), hence \(\nu(M,L)\le\delta+1\). Here \(\delta=1\) for the reducible systems and \(\delta=2\) for the irreducible systems, including their surjective hyperbolic pullbacks. Actual realization therefore requires \(n\le2\) and \(n\le3\), respectively. The topological constructions and the domination theorem are unchanged.
+
 The statement does not bound the volume of the source: for fixed \(n\), Silver–Whitten allows unbounded volume while (18) is unchanged. Nor does it bound arbitrary prime-knot coefficient cohomology. The remaining problem includes representations with large twisted cohomology and small \(\nu\), as well as proving that actual geometric complements admit sufficiently informative domination targets.

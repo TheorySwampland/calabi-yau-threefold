@@ -279,4 +279,6 @@ h^2(N^*)
 
 已有的跨余维 complete-intersection 有界性见 [crepant-bounded-family.md](crepant-bounded-family.md)：Borisov–Li 的结论要求无基点 Cartier 除子、bpf-big Fano 宿主及反典范和式，不能直接用于任意 AG 非 complete-intersection 环。另有两个具备实际几何假设的补充：[primitive-surface-host.md](primitive-surface-host.md) 通过光滑本原截面的 Fano 宿主控制真正的 \(c_2(X)L\)；[abelian-quotient-hilbert-bound.md](abelian-quotient-hilbert-bound.md) 则证明 strict Picard 秩一 canonical 阿贝尔有限商的本原次数与 Hilbert \(\Gamma\) 有界，并另行控制其光滑 crepant resolution 的 Hodge 数。
 
+一个实际非 complete-intersection 格式的任意余维约束见 [symmetric-determinantal-primitive.md](symmetric-determinantal-primitive.md)：对分裂丛间所有矩阵项次数严格为正的对称退化轨迹，光滑 CY 条件与本原极化最终只留下 Reye 格式，\((H^3,c_2H,h^{1,1},h^{2,1})=(35,50,1,26)\)。严格正次数、对称格式及预期余维均为该结论的必要范围，不能推广成任意 AG 环的结论。
+
 局部不可光滑化仅排除这些具体 \(Z_e\) 所在的光滑化路径，没有排除同一个 Hilbert 多项式在另一个 Hilbert scheme 分支中存在光滑 CY。要完成原问题，仍需从光滑性、本原极化、nonextendability 或余法模中提出额外的跨余维机制。

@@ -48,7 +48,7 @@ h^{2,1}(X)-h^{1,1}(X)
 \tag{3}
 \]
 
-In particular, reduced \(C\) and locally free \(\mathcal F\) give \(h^{2,1}(X)\le h^{1,1}(X)+c\). For an integrable \(\mathcal F\), the additional hypothesis that every singularity is simple gives \(\lambda=0\) and \(\chi(\mathcal O_C)\le c\), even when \(C\) is nonreduced; see [Simple foliation multiple curve](simple-foliation-multiple-curve.md). Canonical nondicritical singularities need not be simple. The unresolved case is control of the point defect and curve corrections at nonsimple canonical singularities under the residual numerical-dimension-one assumptions.
+In particular, reduced \(C\) and locally free \(\mathcal F\) give \(h^{2,1}(X)\le h^{1,1}(X)+c\). For an integrable \(\mathcal F\), the additional hypothesis that every singularity is simple gives \(\lambda=0\) and \(\chi(\mathcal O_C)\le c\), even when \(C\) is nonreduced; see [Simple foliation multiple curve](simple-foliation-multiple-curve.md). Under the full simply connected nonabundant residual assumptions, [Persistent curve decomposition](persistent-curve-decomposition.md) strengthens this to \(\chi(\mathcal O_C)\le c-1\) for every canonical pure singular curve, including nonsimple and nonreduced curves. It gives \(h^{2,1}(X)\le h^{1,1}(X)+c-1+\lambda/2\), leaving only the point defect uncontrolled in this quantitative reduction.
 
 ## Positivity and the singular curve
 
@@ -250,10 +250,12 @@ There is now a global restriction under simple connectedness and \(\kappa(N_{\ma
 
 [Persistent Kupka curve](persistent-kupka-curve.md) further forces a generically Kupka component. If every generic point of \(C\) is Kupka, its global Koszul section gives a finite cokernel \(Q\) with \(\operatorname{length}Q=-2\chi(\mathcal O_C)\), so (1) becomes \(e(X)=\operatorname{length}Q-\lambda\). This is a conditional reduction to a punctual comparison, not a proof that \(\lambda\le\operatorname{length}Q\).
 
+[Persistent curve decomposition](persistent-curve-decomposition.md) removes the generic-Kupka hypothesis from the arithmetic upper bound by separating the scheme supporting the Koszul section from the reduced holomorphic-division component. It proves \(\chi(\mathcal O_C)\le c-1\), improved to \(c-2\) when \(\lambda>0\). [Derived defect comparison](derived-defect-comparison.md) identifies the Atiyah-extension diagram behind the punctual comparison, and constructs canonical mixed germs with fixed reduced \(C\), \(\operatorname{length}Q=0\), and arbitrary \(\lambda\). These germs do not realize the global residual hypotheses, but rule out a purely local length inequality.
+
 No argument here forces \(e(X)\ge0\) for the residual canonical nondicritical foliation. To obtain that sign from (1), one needs
 
 \[
 \chi(\mathcal O_C)\le-\lambda/2.
 \]
 
-Alternatively, for a quantitative Hodge bound, it would suffice to control the positive arithmetic contribution of \(C\) and \(\lambda\) in terms of \(c_2(X)H\). The foliation assumptions, nonabundance, or simple connectedness must supply such an additional global restriction; the Chern equalities alone do not.
+For a quantitative Hodge bound, the positive arithmetic contribution of \(C\) is now controlled. It remains to bound \(\lambda\) in terms of \(c_2(X)H\), using a further global consequence of the residual hypotheses; the Chern equalities and local canonicity alone do not supply it.

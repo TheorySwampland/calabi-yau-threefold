@@ -36,6 +36,8 @@ Consequently, if a very amply polarized smooth strict Calabi–Yau threefold $(X
 
 This excludes the entire present bidouble-cover class at pairing twelve, including the unbounded-degree simply connected surfaces constructed in the companion note. It does not exclude other kinds of hyperplane section at pairing twelve.
 
+A different restriction, specific to a Picard-rank-one Calabi–Yau ambient threefold, is proved in [persistent-picard-extension.md](persistent-picard-extension.md): when all four halfbranch coordinates are at least three, no such surface can occur as any smooth ample divisor, with no restriction on $\kappa$. That argument uses persistent Picard classes under deformation and Noether–Lefschetz theory; the present threshold theorem instead allows arbitrary ambient Picard rank and halfbranch coordinates equal to two.
+
 For distinct local smoothing obstructions on singular threefolds, see [quadratic-smoothing-obstruction.md](quadratic-smoothing-obstruction.md) and [gorenstein-hilbert-obstruction.md](gorenstein-hilbert-obstruction.md). Their log-canonical locally factorial two-point family and non-log-canonical Koszul cones, respectively, concern different constructions; neither replaces the smooth-surface extension calculation used here.
 
 ## Canonical embedding and invariant

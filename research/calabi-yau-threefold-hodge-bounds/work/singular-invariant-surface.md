@@ -266,4 +266,6 @@ G=\operatorname{div}(s)\ge0,
 
 在 \(n(D)=3\) 分支中，本结果已经排除非 uniruled 正规化的所有代数不变素曲面，包含非正规曲面和任意孤立曲面奇点。条件“\(S\) 光滑”不再是瓶颈。
 
-它仍不保证局部或形式 separatrix 代数化，也不排除正规化为有理或 ruled 曲面的不变因子。特别是，不能从本笔记推出 \(D\) semiample，或推出全局 Hodge 数有界。余下的曲面方向是 uniruled 正规化上的约束，以及能否从奇异曲线制造必须非 uniruled 的代数不变曲面。
+对紧致椭圆 everywhere-Kupka 鞍结曲线，[强 Kupka separatrix 的代数化](kupka-strong-separatrix.md) 已证明强法特征线为挠、强 separatrix 收敛，并由 Pereira 定理及曲面拉回排除得到代数化；弱 separatrix 无须收敛。其闭包仍可能沿曲线返回弱分支，故须保留正规化。[强 Kupka separatrix 的有理正规化](kupka-rational-normalization.md) 进一步排除正规化为有理曲面且拉回 \(N_{\mathcal F}\) 数值平凡的情形，包含潜在导子和返回分支。
+
+一般局部或形式 separatrix 的代数化仍未得到证明。上述补充也不排除有理正规化上非零的 nef 限制，或 irrational ruled 正规化。特别是，不能从这些笔记推出 \(D\) semiample，或推出全局 Hodge 数有界。

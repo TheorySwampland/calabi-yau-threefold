@@ -211,6 +211,8 @@ In the controlled original component class this becomes
 
 For a connected positive union, \(n\le3\), independently of the charge. The earlier topological calculation \(h^2(M_n,L)=2n-1\) is unchanged. Equations (13)–(14) show that the corresponding unbounded sequence cannot be realized at fixed charge by the actual projective semistable geometry under consideration. Unlike [affine-cycle-radiance-obstruction.md](affine-cycle-radiance-obstruction.md), this argument does not require the positive circle to be a standard affine edge and does not assert that each individual square-knot representation is impossible.
 
+[Peripheral-residue-polarization.md](peripheral-residue-polarization.md) gives a stronger necessary condition from the natural relative-to-ordinary comparison: \(u\le h^0(\partial M,L)-h^0(M,L)\), so the full relative cup-zero index is at most that peripheral defect plus one. For this reducible family the defect is one, giving \(n\le2\) without a charge bound or a connected-positive-union assumption. For the irreducible prime hyperbolic family below, the defect is two and the corresponding bound is \(n\le3\).
+
 ## Remaining scope
 
 The separator defect can vanish for an exterior with large twisted cohomology. A prime knot, or a representation whose peripheral invariant sections all extend into every available piece, need not contribute to (4). Thus (5) gives a genuine geometric restriction on decomposable complement complexity, but it is not a general bound for the Fox nullity or tunnel number.

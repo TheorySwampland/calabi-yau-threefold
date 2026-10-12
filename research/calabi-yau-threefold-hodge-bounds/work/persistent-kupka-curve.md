@@ -6,6 +6,8 @@ The residual foliation must have a singular curve that is Kupka at its general p
 
 Two further conditional conclusions are proved below. If every generic point of the pure singular curve is Kupka, the Euler identity becomes a comparison of two punctual lengths. If a connected component of the pure singular scheme is smooth and reduced and is generically Kupka, it is everywhere Kupka and elliptic. Neither conclusion makes a nonsimple or nonreduced connected component everywhere Kupka without an additional argument.
 
+[Persistent curve decomposition](persistent-curve-decomposition.md) now uses the generic support of this same class to prove \(\chi(\mathcal O_C)\le c_2(X)H-1\) without requiring every component to be generically Kupka. [Derived defect comparison](derived-defect-comparison.md) shows why a local comparison of the punctual lengths does not follow: canonical germs can have fixed reduced pure curve, arbitrarily large \(\lambda\), and \(Q=0\).
+
 These are derived results, pending independent review. This note combines the persistent-singularity and Bott-local-cohomology arguments; it does not change their earlier source notes.
 
 ## Setting
@@ -277,4 +279,4 @@ This argument does not apply to a nonreduced saddle-node component by replacing 
 
 The unconditional advance is a nonzero pure-curve class whose generic support is Kupka. The Bott and persistent-singularity descriptions identify the same scheme-theoretic obstruction and retain its nonreduced multiplicity.
 
-No argument above forces every generic curve component to be Kupka, smooths the pure singular curve, controls its nonreduced structure at exceptional points, or compares the punctual lengths in (12). In particular, it does not bound \(\lambda\), establish a global transverse structure, or resolve the Hodge-bound question.
+No argument above forces every generic curve component to be Kupka, smooths the pure singular curve, or compares the punctual lengths in (12). The subsequent decomposition note controls the positive arithmetic contribution even for nonsimple nonreduced curves. The remaining numerical obstruction is the point defect \(\lambda\); neither note establishes a global transverse structure or resolves the Hodge-bound question.
