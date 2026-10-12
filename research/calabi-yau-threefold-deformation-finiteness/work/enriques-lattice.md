@@ -71,7 +71,7 @@ M=\operatorname{Pic}(\overline S)^\theta
 \tag{5}
 \]
 
-One can see the factor of two directly from the Enriques quotient \(\overline S\to T\). Its numerical lattice is \(\operatorname{Num}(T)\cong E_{10}\), and pullback doubles the intersection form. Every invariant line bundle on the geometric K3 is linearizable and descends through this free action; the only kernel of pullback from \(\operatorname{Pic}(T)\) is its canonical two-torsion. This gives (5). The numerical Enriques lattice and its reflection group are treated in [Dolgachev–Kondō, Enriques Surfaces I](https://sites.lsa.umich.edu/idolga/wp-content/uploads/sites/1334/2024/08/EnriquesOne.pdf).
+One can see the factor of two directly from the Enriques quotient \(\overline S\to T\). Its numerical lattice is \(\operatorname{Num}(T)\cong E_{10}\), and pullback doubles the intersection form. Every invariant line bundle on the geometric K3 is linearizable and descends through this free action; the only kernel of pullback from \(\operatorname{Pic}(T)\) is its canonical two-torsion. This gives (5). The numerical Enriques lattice and its reflection group are treated in [Cossec–Dolgachev–Liedtke, Enriques Surfaces I](https://sites.lsa.umich.edu/idolga/wp-content/uploads/sites/1334/2024/08/EnriquesOne.pdf).
 
 Because \(\theta\) is defined over \(K\), Galois acts on \(M\). Let \(G\subset O(M)\) be its image. It fixes the positive vector \(h\). The orthogonal complement \(h^\perp\) is negative definite, so the integral stabilizer of \(h\) is finite. Consequently \(G\) is finite.
 
