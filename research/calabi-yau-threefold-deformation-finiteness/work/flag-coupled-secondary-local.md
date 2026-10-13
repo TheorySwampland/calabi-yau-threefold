@@ -184,3 +184,7 @@ uv run --no-project --with sympy python research/calabi-yau-threefold-deformatio
 ```
 
 The successful exploration computed the single-character basis and each required lift, then verified the unchanged local-equation identities. The portable script records those same representatives and companions for independent reproduction; the earlier full-character and Macaulay2 checks were not rerun.
+
+## Twenty-sixth continuation
+
+The [exact nonzero-character slice](flag-coupled-alpha-slice.md) adds a restricted all-order result: its three tangent parameters satisfy one quadratic relation and both resulting parameter planes retain the constant completed germ. Its exhaustive scope requires an equivariant base generated in the specified opposite character; unrestricted mixed-character paths remain open.

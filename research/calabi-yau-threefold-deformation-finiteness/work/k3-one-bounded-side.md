@@ -155,3 +155,7 @@ With no centers, \(n^2=v\le64\). This proves (1).
 Any putative sequence with unbounded center genus in this format can, after exchanging components and taking a subsequence, be arranged so that one marked block has fixed numerical type and the common normal square is fixed. The unbounded genus must occur on the other component. This is a restriction on possible escape mechanisms, rather than a bound on both genera.
 
 The [all-low-genus theorem](k3-all-low-genus-center.md) already handles both components when every center has genus at most one. The [one-arbitrary-center theorem](k3-one-arbitrary-to-low-genus.md) handles a single arbitrary-genus center against a low-genus component. With several centers on a component containing a higher-genus curve, bounding the remaining gluing graph or the opposite genus requires further information about its ample boundary; finite-type boundedness of one component alone is insufficient.
+
+## Twenty-sixth continuation
+
+The [full disjoint-center theorem](k3-disjoint-center-finiteness.md) now uses this bounded-side selection to bound the opposite genus and the gluing graph as well, including a higher-genus center on each block.

@@ -246,3 +246,7 @@ When \(k\le0\), a bound on \(A,B,k,h_1,h_2\) does not supply the upper bound (12
 The common ample class also generally has different exceptional coefficients, so it need not belong to \(\operatorname{span}(H_i,n)\). The plane-ordering argument and its one-variable cubic cutoff therefore require new justification here. Projecting away rational center classes need not preserve either that coefficient condition or ampleness.
 
 The established endpoint is consequently bounded individual blocks at fixed Hodge bound, unconditional bounded blocks when all centers have genus at most one, and fixed-Hodge finiteness when the normal square is positive. Bounding the gluing graph for nonpositive square, or bounding the at-most-two positive genera without a Hodge assumption, remains open in this note.
+
+## Twenty-sixth continuation
+
+The later [full disjoint-center theorem](k3-disjoint-center-finiteness.md) proves deformation finiteness for this entire two-block Picard-one Fano format without a genus or Hodge cutoff, under its projective normal-matched smooth-total-space smoothing hypotheses.

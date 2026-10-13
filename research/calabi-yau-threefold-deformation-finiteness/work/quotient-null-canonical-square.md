@@ -128,3 +128,7 @@ dd^c\Sigma=a\mu-\omega\wedge\mathsf P_D^2.
 \tag{16}
 \]
 Equation (15) makes no bounded-mass assertion about \(\Sigma_t\). It identifies a source which was previously available only with an unspecified square-current cluster. The [boundary regularity argument](quotient-null-boundary-regularity.md) proves that this source is necessarily nonzero in the residual setting: \(\omega\wedge\mathsf P_D^2\ne a\mu\) for every Kähler approach form \(\omega\). Thus any finite multiplier satisfying (16) must also be nonzero. The remaining issue is its existence with bounded mass, rather than source vanishing.
+
+## Twenty-sixth continuation
+
+The [real woven extension](quotient-null-real-woven.md) removes the rational-class restriction, and [mixed-carrier exhaustion](quotient-null-mixed-carrier.md) gives a Green hypersurface carrier for each canonical–Green product. [Order rigidity](quotient-null-canonical-order.md) shows that order preservation would force equality of normalized canonical squares, but the order property and full canonical-square carrier coverage remain open.

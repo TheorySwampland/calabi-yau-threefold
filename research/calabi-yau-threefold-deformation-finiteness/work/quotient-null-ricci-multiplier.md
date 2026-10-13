@@ -341,3 +341,7 @@ S\ge0,\qquad dS=0,\qquad
 Thus failure of bounded multiplier mass produces an actual positive closed current on the second-Chern ray. No laminarity or harmonicity of this new current is inferred.
 
 The dichotomy applies after taking a subsequence of any sequence of parameters tending to zero. Existence of a finite multiplier without a subsequence hypothesis still requires a bounded-mass estimate, or a justified positive renormalization that removes the \(c_2\)-current divergence.
+
+## Twenty-sixth continuation
+
+The [finite positive seed](quotient-null-multiplier-seed.md) solves the stationary source equation with a strict positive contact gap. The [parameter estimate](quotient-null-multiplier-parameter.md) bounds the negative minimum by the fourth root of the action and controls logarithmic integrability of the renormalized mass, without establishing a finite complementary limit.

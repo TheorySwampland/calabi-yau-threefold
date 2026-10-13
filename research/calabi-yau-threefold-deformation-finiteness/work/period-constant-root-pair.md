@@ -176,3 +176,7 @@ c>1/6,\qquad A=c-1/6,\qquad B=1.
 \]
 
 These are necessary profiles, not constructed representations. In addition, a degeneration could have zero outer energy on the entire constant side; conservation for the full ten-puncture curve does not force this particular side to retain a positive amount. Neither possibility is excluded by the present note.
+
+## Twenty-sixth continuation
+
+The [low-pairing theorem](period-root-low-pair.md) excludes roots with retained pairing of absolute value at most two. The [signed triple classification](period-three-positive-node-sign.md) leaves three local node types, and an [actual 212-move braid](period-root-two-transvection.md) realizes an irreducible mixed root with pairing minus three. Separately, the [zero-outer component pattern](period-constant-zero-outer.md) shows why positive energy on the whole constant side cannot be inferred from independently normalized component data alone.

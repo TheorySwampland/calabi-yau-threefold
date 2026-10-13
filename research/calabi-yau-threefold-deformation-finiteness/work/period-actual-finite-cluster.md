@@ -2,6 +2,8 @@
 
 Date: 2026-10-14. Status: exact uniform Hurwitz identities for the [ten-puncture family](period-mum-content-counterfamily.md), and a Hodge obstruction for the resulting four-conifold leaf. A fixed braid produces a finite node of order ten for every \(n\); a second fixed braid puts all leaf tuples in one integral Hurwitz orbit. Correcting the finite-node phase convention excludes CY-type Hodge realization of that leaf on every five-punctured sphere. Global Hodge realization of the full prescribed family remains open.
 
+Continuation, 2026-10-14: [the finite-leaf tree argument](period-finite-leaf-tree.md) now excludes every further stable degeneration of this leaf under pure polarized component convergence. It gives a uniform positive lower bound for the length of this fixed braid-produced separating curve, over all parameters and hypothetical Hodge realizations. It does not bound the full-family parameter.
+
 ## Result
 
 Three Hurwitz moves in the original nine-conifold word produce four consecutive factors with an integral vanishing basis and product \(Q_n\) satisfying

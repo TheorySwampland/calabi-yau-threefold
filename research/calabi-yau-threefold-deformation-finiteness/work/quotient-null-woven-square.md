@@ -214,3 +214,7 @@ There is also a supported-plaque statement. Choose a local closed graphical subc
 Indeed \(U\wedge\mathsf P_D^2=0\) by positivity and the null triple intersection. If the meeting were proper, its positive intersection multiplicity would persist for nearby curve and hypersurface graphs. Supported parameters give positive measure to both neighborhoods; Fubini and Poincaré–Lelong would then produce positive mass in \(U\wedge\mathsf P_D^2\), a contradiction. This is exactly the persistence argument of [quotient-null-orbit-support.md](quotient-null-orbit-support.md#compatibility-with-the-actual-woven-plaque), which uses only the stated zero product and local graph structure.
 
 Consequently, at any point of such a supported canonical-square plaque through which two supported Green hypersurfaces pass transversely, the curve germ equals their intersection. Its tangent there is the accepted common-null line. This comparison is restricted to the transverse-pair carrier; no conclusion here says that the canonical square gives full mass to that carrier.
+
+## Twenty-sixth continuation
+
+The [real mixed-product extension](quotient-null-real-woven.md) now covers every bounded mixed product in real nef null classes in the residual setting. It constructs one complete-intersection sequence with a uniform tangent-lift estimate, without assuming closure of arbitrary woven currents under weak limits.

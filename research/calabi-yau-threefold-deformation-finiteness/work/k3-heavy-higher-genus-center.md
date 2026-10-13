@@ -182,3 +182,7 @@ Center independence allows at most one positive-genus center on the other block.
 An unbounded mixed-polarization degree forces at least one normalized projected square to tend to zero. The [one-sided integral-projection lemma](k3-one-sided-pencil-collision.md#one-classified-boundary-is-enough) then puts that integral pencil into the common hyperbolic restriction plane, perpendicular to its negative-square normal, which is impossible. The graph degree is bounded. The established finite-type gluing and smoothing argument gives the stated deformation finiteness.
 
 This concludes the one-all-rational-block format without an imposed genus or Hodge-number bound. It does not settle the general Calabi–Yau finiteness problem or all formats with positive-genus centers on both blocks, including a higher-genus center with rational companions opposite an elliptic center with rational companions.
+
+## Twenty-sixth continuation
+
+The later [full disjoint-center theorem](k3-disjoint-center-finiteness.md) also treats positive-genus centers on both blocks. It uses the new normal-square-minus-two exclusion, positive-genus pencils and isotropic estimate; the all-rational-opposite proof here remains an input.

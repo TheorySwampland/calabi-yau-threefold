@@ -262,3 +262,7 @@ Thus a uniform representative-selection theorem would be a substantive boundedne
 ## Critical-cycle quantization
 
 Under the compactification hypotheses of [Gross, Theorem 2.17](https://arxiv.org/pdf/math/9909015), the critical cycle of the torus fibration represents the Poincaré dual of \(c_2\). If its closed integral surface components have positive \(H\)-periods, the equality \(c_2H=12\) bounds their number, counted with positive integral multiplicity, by twelve. This is a conditional statement about closed components. A critical cylinder over an open discriminant edge is not a closed integral cycle, and its symplectic area need not be an integer. The identity therefore supplies neither an integral charge per edge nor a bound for affine edge length, cell volume, or \(H^3\).
+
+## Twenty-sixth continuation
+
+The [closed ALE quotient theorem](primitive-closed-ale-quotient.md) classifies a specified closed diagonal product model, removes its transverse translation action and quantizes its elliptic Chern cost. Budget 12 bounds the fiber degree by 16; a degree bound additionally requires actual holomorphic realization of a covering fiber family. Arbitrary collapse is not shown to produce that model.
