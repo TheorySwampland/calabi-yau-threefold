@@ -302,4 +302,30 @@ The task instruction is [ENTRY.md](ENTRY.md), which must be read in full when re
 * [Normal-star smoothing criterion](work/normal-star-smoothing-criterion.md): the canonical target smooths exactly when no degree-nine prime occurs; a rigid projective star is realized.
 * [Twelve-node circuit](work/rigid-quotient-node-circuit.md): an actual rank-eleven projective circuit gives Hodge-sum loss ten; the full configuration has loss fifteen.
 
+* [Fano quotient bound](work/fano-quotient-bound.md): Actual finite Fano quotients give a uniform Hodge bound and algebraic boundedness when the fundamental group is finite.
+* [Chern-null surface positivity](work/chern-null-surface-positivity.md): Directed canonical flops force DB² ≥ 0 on every D²-null prime and restrict the actual null-prime span.
+* [Movable Chern class](work/chern-null-movable-chern.md): On a smooth model, a Chern-null nef class pairs nonnegatively with the Chern degree of every prime on which it is nontrivial.
+* [Canonical reflexive Euler obstruction](work/canonical-reflexive-euler.md): The prime-free numerical-dimension-two model is a good model; quotient singularities force coarse Euler characteristic zero in the nonsemiample case.
+* [Nef-reduction surface trigger](work/nef-reduction-surface-trigger.md): A square-null prime with nonuniruled normalization forces numerical-dimension-two semiampleness.
+* [cDV singular incidence](work/cdv-singular-incidence.md): A small exceptional curve meets at most three singular points over a cDV target; this does not bound ADE rank.
+* [Rational ADE projectivity obstruction](work/rational-ade-curve-projectivity-obstruction.md): An actual rank-one quintic quotient with a rational ADE curve has no projective small target; it is outside the nef-nonbig residual.
+* [Chern-null face semiampleness](work/chern-null-nef-effectivity-on-abelian-model.md): A big Chern-null nef class makes every rational class in that Chern-null nef face semiample, excluding divisor-trivial quotient stars.
+* [Rigid quotient direction bound](work/rigid-quotient-direction-bound.md): At most 2,457 elliptic-derived curves are contracted for any polarization on the original quotient; isogeny pullbacks introduce noncrepant blowups.
+* [Eighteen-node circuit](work/rigid-quotient-eighteen-node-circuit.md): An actual projective rank-seventeen circuit smooths to (19,1), with Hodge-sum loss sixteen.
+* [Coordinate circuit enumeration](work/coordinate-curve-circuit.py): Exact arithmetic enumerates 603 circuits and certifies eighteen as the largest exposed circuit in the fixed configuration.
+* [Normalized Kupka vector field](work/normalized-kupka-vector-field.md): The volume form forces genus at most one; the rational residual has exactly two units of normalized boundary vanishing.
+* [Kupka eigenline boundary](work/kupka-eigenline-boundary.md): An exact eigenline formula retains ramification, eigenline collision, and weak-jet corrections at at most two points.
+* [Rational separatrix algebraization](work/rational-snc-separatrix-algebraization.md): A specified semidefinite rational curve chain algebraizes the strong separatrix; forcing that configuration remains open.
+* [Jet-bundle obstruction cutoff](work/jet-bundle-obstruction-cutoff.md): Uniform cotangent vanishing makes the extension test finite and removes sufficiently negative tangent weights.
+* [Conormal syzygy criterion](work/primitive-conormal-syzygy-criterion.md): A finite conormal Betti-tail condition supplies extension obstruction vanishing; a primitive degree-twenty-one example satisfies it.
+* [Pfaffian host Cartier intersection](work/pfaffian-host-cartier-intersection.md): Singular Lefschetz forces every effective Cartier divisor on the host to meet the threefold; non-Cartier defects remain.
+* [Pfaffian host Mori obstruction](work/pfaffian-host-mori-obstruction.md): The normal corank-five host has no fiber-type canonical-modification escape; birational contractions remain uncontrolled.
+* [Reached complete-intersection closure](work/two-block-complete-intersection-closure.md): All forward branches from the reached (3,56) class have exactly six Hodge pairs and sum at most 274.
+* [Double-octic complete-intersection closure](work/ci-double-octic-flop-closure.md): Two marked chambers give one abstract model; its entire forward closure consists of the (2,62) and (1,149) classes.
+* [Terminal double cover of a blowup](work/double-cover-blowup-terminal.md): The reached (2,132) double-cover deformation class has no projective flop or small transition.
+* [Complete-intersection deformation](work/del-pezzo-complete-intersection-deformation.md): The relevant del Pezzo product equation families are locally complete in their Calabi–Yau deformation spaces.
+* [Two-block Schoen host](work/schoen-two-block-host.md): Every two-block first successor has a representative from 676 weak Fano host family types, up to at most 65 initial flops.
+
+* [Negative tangent extension obstruction](work/primitive-negative-tangent-extension-obstruction.md): vanishing at weight minus one excludes every canonical Fano extension with normal H^m; the proposed degree-sixteen example remains computationally unresolved.
+
 No unrestricted proof or counterexample has been established. The original goal remains active.
