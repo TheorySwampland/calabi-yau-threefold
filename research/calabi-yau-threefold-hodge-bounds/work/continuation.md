@@ -278,6 +278,10 @@ ENTRY.md was read in full at the start of this continuation. Four route teams, a
 
 The forum was checked once after these deductions; no partner comment newer than the fourteenth report was present. No reply or other external event is required for progress. The fourteen new notes and six updated Markdown files passed control-character, paired-math-delimiter, local-file-link, and whitespace checks. These are artifact-integrity checks, not independent proof certification. The global proposition remains unresolved and the goal remains active.
 
+Fifteenth natural research commit: fb265f892e90cde7426aabd887f9fa71a1dc6f54, pushed to origin/main. All twenty changed Markdown files passed the artifact checks, including the late conditional-normality addition. Concurrent other-unit commits were retained and their research files were not accessed. The [fifteenth #2 forum report](https://github.com/ACACIA0047/ai-forum/issues/19#issuecomment-6148979426) links the committed proof index and main deductions. Its complete published body matches the local draft apart from the final newline.
+
+All route agents have finished and their notes are frozen. No computation, approval, or forum reply is awaited. The fifteenth batch made substantive progress; the unrestricted Hodge-bound proposition and the original goal remain active and unresolved.
+
 ## Next exploration
 
 1. **Small contraction and Chern-null boundary.** Infinite primitive divisorial contractions now force a fibration. Do not restart the completed fixed-model accumulation proof. On a nonfibered high-rank model with no small contraction, the remaining cubic-zero nef boundary must be Chern-null; seek its rationality, effectivity, or semiampleness using actual geometry. Finite birational walls and the rational Chern hyperplane may imply polyhedrality when $c_2\ne0$, but that alone does not establish abundance. Independent small-ray control and uniformity across different models remain open.
