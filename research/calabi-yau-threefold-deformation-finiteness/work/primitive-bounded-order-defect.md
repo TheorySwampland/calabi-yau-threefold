@@ -2,6 +2,8 @@
 
 Date: 2026-10-14. Status: a derived extension of the quadratic argument to every fixed order. It uses the actual jet filtration, the codimension-one contraction construction in [primitive-characteristic-curve.md](primitive-characteristic-curve.md), and the established [finite-characteristic termination theorem](primitive-characteristic-termination.md). The result does not give an unconditional primitive-degree bound.
 
+Two separate global restrictions are now available: [divisorial fixed loci are excluded](primitive-fixed-divisor-obstruction.md) on this very ample low-Chern ray, and [integral four-cycle periods exclude ALE bubbles](primitive-energy-escape.md) for every strict Picard-one CY threefold. Neither currently supplies a uniform first defective order or an unconditional degree bound.
+
 ## Result
 
 Let \(X\) be a smooth strict projective Calabi–Yau threefold with

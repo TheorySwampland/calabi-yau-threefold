@@ -1,0 +1,124 @@
+# The integral vanishing lattice of a Lefschetz pencil
+
+Date: 2026-10-14. Status: an exact topological comparison for an actual ample Lefschetz pencil. It identifies the ambient torsion quotient measured by a full vanishing lattice. It does not construct such a pencil for an arbitrary Calabi–Yau threefold or produce a rank-four subvariation.
+
+## Integral comparison
+
+Let \(X\) be a smooth projective fourfold and let a Lefschetz pencil in an ample linear system have smooth base surface \(Z\) and smooth fiber \(F\). Thus the resolved map
+
+\[
+f:Y=\operatorname{Bl}_Z X\longrightarrow\mathbf P^1
+\]
+
+has only ordinary quadratic critical points. Fix paths from one regular value to all critical values, and let \(\delta_1,\ldots,\delta_m\in H_3(F,\mathbf Z)\) be their vanishing classes. Put \(V=\sum_i\mathbf Z\delta_i\).
+
+For a hyperplane pencil, the integral first and second Lefschetz theorems give
+
+\[
+\boxed{
+H_3(F,\mathbf Z)/V\ \simeq\ H_3(X,\mathbf Z).
+}
+\tag{1}
+\]
+
+The kernel assertion is exactly [Andreotti–Frankel, *The second Lefschetz theorem on hyperplane sections*, §6, Theorem 3, printed p. 10](https://api.pageplace.de/preview/DT0400.9781400871230_A26060198/preview-9781400871230_A26060198.pdf); surjectivity is the first Lefschetz theorem recalled on printed p. 1. Their theorem uses integral coefficients and does not require \(H_1(F,\mathbf Z)=0\). The proof below also establishes (1) for an ample Lefschetz pencil with smooth base under the convenient additional hypothesis \(H_1(F,\mathbf Z)=0\).
+
+Let \(T_F=\operatorname{Tor}H_3(F,\mathbf Z)\), let \(j:F\hookrightarrow X\), and pass to the free symplectic lattice
+
+\[
+L=H_3(F,\mathbf Z)/T_F,
+\qquad
+\Lambda=\sum_i\mathbf Z\bar\delta_i\subseteq L.
+\]
+
+Taking the quotient of (1) by the image of \(T_F\) gives the precise free-lattice version:
+
+\[
+\boxed{
+L/\Lambda\ \simeq\
+H_3(X,\mathbf Z)/j_*T_F.
+}
+\tag{2}
+\]
+
+In particular, \(\Lambda\) has full rank exactly when \(H_3(X,\mathbf Q)=0\). In that case
+
+\[
+\boxed{
+[L:\Lambda]
+=\frac{|\operatorname{Tor}H_3(X,\mathbf Z)|}{|j_*T_F|}.
+}
+\tag{3}
+\]
+
+More generally, \(\Lambda\) is saturated in \(L\) exactly when \(j_*T_F=\operatorname{Tor}H_3(X,\mathbf Z)\). Thus a torsion-free \(H_3(X,\mathbf Z)\) gives saturation, and \(H_3(X,\mathbf Z)=0\) gives \(\Lambda=L\). These statements do not assume that the individual vanishing classes are primitive.
+
+## Disk and closing map
+
+Here assume \(H_1(F,\mathbf Z)=0\). Choose a closed disk \(D\subset\mathbf P^1\) containing all critical values, with regular boundary, and write \(A=f^{-1}(D)\). The Lefschetz thimble construction attaches one real four-cell to \(F\) for each critical point. Consequently
+
+\[
+\mathbf Z^m\xrightarrow{(\delta_i)}H_3(F,\mathbf Z)
+\longrightarrow H_3(A,\mathbf Z)\longrightarrow0,
+\qquad
+H_2(A,\mathbf Z)\simeq H_2(F,\mathbf Z).
+\tag{4}
+\]
+
+The cell description is also [Andreotti–Frankel, §3, Theorem 1, printed p. 7](https://api.pageplace.de/preview/DT0400.9781400871230_A26060198/preview-9781400871230_A26060198.pdf). It identifies the quotient over a disk, before the regular complementary disk is glued back.
+
+Indeed, trivialize over that complementary disk. The overlap is \(F\times S^1\), and Mayer–Vietoris gives
+
+\[
+H_2(F,\mathbf Z)\xrightarrow{\sigma}H_3(A,\mathbf Z)
+\longrightarrow H_3(Y,\mathbf Z)\longrightarrow0.
+\tag{5}
+\]
+
+To see the map explicitly, the \(H_3(F)\) summand in \(H_3(F\times S^1)=H_3(F)\oplus H_2(F)\) eliminates the homology of the complementary product. The remaining summand sweeps a two-cycle around the gluing circle and defines \(\sigma\). On the next term, \(H_2(F\times S^1)=H_2(F)\), since \(H_1(F)=0\); its map to the complementary product is the identity and hence injective. For a general Lefschetz fibration, (4) alone does not justify setting \(\sigma=0\).
+
+For the pencil, however, the exceptional divisor is
+
+\[
+E=\mathbf P(N_{Z/X})\simeq Z\times\mathbf P^1,
+\]
+
+because the two normal summands are the same pencil line bundle. Integral weak Lefschetz for the ample surface \(Z\subset F\) makes \(H_2(Z,\mathbf Z)\to H_2(F,\mathbf Z)\) surjective. Choose the complementary trivialization compatibly with \(E\). Every class entering \(\sigma\) then comes from a class \(a\in H_2(Z)\); its swept cycle \(a\times S^1\) bounds \(a\times D\) inside \(E\cap A\). Thus \(\sigma=0\), including on torsion classes.
+
+Finally, the integral blowup formula gives
+
+\[
+H_3(Y,\mathbf Z)\simeq H_3(X,\mathbf Z)\oplus H_1(Z,\mathbf Z).
+\]
+
+Weak Lefschetz gives \(H_1(Z)\simeq H_1(F)=0\). Combining this with (4)–(5) proves (1). This proof explains the role of the pencil base in removing the possible closing relation; one cannot infer the same equality for an arbitrary fibration merely from its local thimbles.
+
+## Relation to the period bound
+
+Suppose additionally that the whole free middle lattice has rank four, the associated variation has nonzero outer Higgs arrow, and its monodromy is generated by unit transvections along the primitive classes \(\bar\delta_i\). If the vanishing lattice has full rank, [the vanishing-lattice identity](period-vanishing-lattice.md) and (2) identify
+
+\[
+L_\Gamma\simeq L/\Lambda
+\simeq H_3(X,\mathbf Z)/j_*T_F,
+\qquad
+q_\Gamma=[L:\Lambda]^2.
+\tag{6}
+\]
+
+For a fixed punctured base type, [the determinant-divisor theorem](period-determinant-bound.md) therefore bounds the order of this particular ambient torsion quotient. The primitive-unit hypothesis in this assertion is additional: (1)–(3) themselves supply no primitivity claim about an individual \(\delta_i\).
+
+## Geometric scope
+
+An ample Calabi–Yau divisor in a smooth projective fourfold is already a restrictive extension assumption. Adjunction gives \((K_X+F)|_F\simeq\mathcal O_F\). Weak Lefschetz makes \(H^2(X,\mathbf Z)\to H^2(F,\mathbf Z)\) injective, so \(-K_X\) is numerically equivalent to the ample divisor \(F\); hence \(X\) is Fano. This construction therefore lies within the smooth Fano ambient setting. Primitive Picard rank one and a small value of \(c_2(F)\cdot H\) do not provide that extension in the present argument. They also do not evaluate the torsion quotient in (2). Any saturation result from those numerical hypotheses would need another theorem.
+
+For example, a general pencil of quintic hypersurfaces in \(\mathbf P^4\) has
+
+\[
+H_3(\mathbf P^4,\mathbf Z)=0,
+\qquad \Lambda=L,
+\qquad [L:\Lambda]=1.
+\]
+
+Its smooth fiber has primitive Picard rank one, \(H^3=5\), and \(c_2(F)H=50\). From \(c(TF)=(1+H)^5/(1+5H)\), one gets \(c_3(F)=-40H^3\), hence Euler characteristic \(-200\) and \(b_3(F)=204\). Thus the index is already one for a purely topological reason, while the middle variation has rank 204. This example gives no rank-four subvariation or integral comparison with a rank-four mirror family.
+
+The relevant ambient invariant throughout is homology \(H_3(X,\mathbf Z)\). In complex dimension four its torsion must not be replaced by the Brauer torsion in cohomology \(H^3(X,\mathbf Z)\); these involve different integral homology degrees.

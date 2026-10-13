@@ -2,6 +2,8 @@
 
 Date: 2026-10-14. Status: new derived local countermodel and conditional global obstruction. The accepted laminarity theorem is used without another review. The new arguments do not establish a coherent foliation or resolve the residual case.
 
+The [compact smooth null-form theorem](quotient-null-smooth.md) now makes a smooth global semipositive kernel holomorphic without the polarized Betti premise used here. Its weighted boundary criterion and the separate [Sobolev trace theorem](quotient-null-transverse-energy.md) identify sufficient global estimates; the local counterexample in this note does not satisfy those compact hypotheses.
+
 Full support and a rich Lorentz family of hypersurface plaques do not force their common null curves to form a holomorphic foliation. An explicit real-analytic Betti model has smooth positive currents, a non-elementary volume-preserving action, the residual cubic shape, and even a Ricci-flat Kähler metric, while its null direction has no finite analytic-web extension. Global compactness and topology exclude certain continuations of this mechanism. The missing conditions can be expressed without an abelian fibration: a smooth rank-one complement in a Ricci-flat metric, or a polarized flat transverse structure outside an analytic set of codimension at least two. Neither has yet been extracted from the measured Green lamination.
 
 ## Accepted input

@@ -2,6 +2,8 @@
 
 Date: 2026-10-14. Status: a new conditional obstruction using compact Ricci-flat geometry. No harmonicity of the residual current is proved.
 
+The [harmonic-square theorem](quotient-null-ricci-energy.md) proves a complementary rigidity statement for a single harmonic real \((1,1)\)-form and identifies the metric-acceleration estimate needed in the collapsing family. The [smooth null-form theorem](quotient-null-smooth.md) and [Sobolev trace criterion](quotient-null-transverse-energy.md) give different conditional routes to the coherent foliation. None proves co-closedness of the actual positive current.
+
 On a compact Ricci-flat Kähler threefold with finite fundamental group, no nonzero positive laminar curve current is harmonic. This gives a precise additional equation that would rule out the residual laminar second-Chern current. It also strengthens the obstruction for a smooth rank-two/rank-one splitting of a Ricci-flat metric: such a splitting is already impossible with finite fundamental group, without a Chern-pairing hypothesis.
 
 ## The compact almost Kähler input

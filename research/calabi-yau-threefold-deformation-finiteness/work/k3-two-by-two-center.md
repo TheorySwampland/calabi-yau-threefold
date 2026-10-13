@@ -2,6 +2,8 @@
 
 Date: 2026-10-14. Scope: the projective, normal-matched disjoint-center Fano gluing format of [k3-disjoint-center.md](k3-disjoint-center.md), with exactly two smooth connected centers of genus at most one on each block, a smooth-total-space semistable smoothing, and Picard number one on the smooth fiber.
 
+The [full low-genus theorem](k3-all-low-genus-center.md) now extends this conclusion to arbitrarily many disjoint low-genus centers on both blocks, with the same projectivity and smoothing hypotheses. A boundary approach estimate replaces the special low-rank transfer used here.
+
 ## Result
 
 The mixed K3 polarization degree is bounded in this format, for all Picard-one Fano indices. The bounded-block, bounded-graph, and polarization-extension argument of [k3-fano-gluing.md](k3-fano-gluing.md) consequently gives finitely many smoothing deformation classes.

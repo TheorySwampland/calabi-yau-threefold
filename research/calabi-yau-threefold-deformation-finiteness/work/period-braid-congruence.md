@@ -2,6 +2,8 @@
 
 Date: 2026-10-14. Status: a derived finiteness theorem for the explicit representations \(\rho_n\), using the component compactness and Higgs-energy conservation proved in [period-component-energy.md](period-component-energy.md). The argument covers arbitrary, parameter-dependent changes of marking and every stable boundary stratum. It gives no numerical bound and does not settle general Calabi–Yau deformation finiteness.
 
+The [general determinant-divisor theorem](period-determinant-bound.md) extends the fixed-part and energy mechanism to every integral rank-four CY-type VHS of fixed base topology. It does not subsume local MUM control: the [new saturated ten-puncture candidate](period-mum-content-counterfamily.md) has determinant divisor one and unbounded local content. The present fourteen-puncture family remains closed by its stronger image-wide congruence.
+
 ## Result
 
 Let \(\rho_n\) be the integral symplectic representation on the fourteen-punctured sphere constructed in [period-conifold-factorization.md](period-conifold-factorization.md). Only finitely many positive integers \(n\) can occur as monodromy of a polarized real weight-three variation with Hodge numbers \((1,1,1,1)\), while the complex structure and marking of the base are allowed to vary arbitrarily.

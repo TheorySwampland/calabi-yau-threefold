@@ -2,6 +2,8 @@
 
 ## Result
 
+The [new global-stratum continuation](flag-coupled-global-stratum.md) changes the short apex, integrates the gamma direction exactly and lifts a new zero-character tangent through order three. The [endpoint divisibility theorem](flag-coupled-endpoint-divisibility.md) explains the persistent beta obstruction on these strata, while the [five-slot Pfaffian family](flag-coupled-pfaffian-escape.md) supplies additional local smoothings with globalization still unresolved.
+
 A contracted full affine chart has a [Kustin–Miller smoothing](flag-coupled-local-smoothing.md) whose three off-diagonal slots can be chosen so that six visible global corrections are homogeneous quadrics. That local construction also lifts through the uncontracted path to an explicit sixteen-equation smoothing of the original full coupled chart. The full projective ideal imposes additional conditions on the contracted path. On the global stratum specified below, two of these three prescribed tangent slots fail to extend, even after allowing every quadratic companion and corrections supported outside the \(b\)-chart. The third slot does extend.
 
 This is an obstruction to the stated global equation prescriptions. It is not an obstruction to the affine smoothing itself, to every choice of local coordinates or slot sections, or to all global deformations of the projective threefold.

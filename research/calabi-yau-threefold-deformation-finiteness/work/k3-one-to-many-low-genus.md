@@ -2,6 +2,8 @@
 
 Date: 2026-10-14. Status: a derived finiteness theorem in the projective, normal-matched, smooth-total-space Picard-one semistable Fano gluing format. The new step excludes the negative elliptic parameter with arbitrarily many rational centers. The general Calabi–Yau deformation-finiteness question remains open.
 
+The [full low-genus theorem](k3-all-low-genus-center.md) now permits arbitrarily many low-genus centers on both blocks. Its new input is a boundary approach rate, so the one-first-center restriction of this note is no longer necessary for the low-genus finiteness conclusion.
+
 ## Result
 
 Let each block be the blowup of a smooth Picard-one Fano threefold along pairwise disjoint smooth connected curves on a smooth anticanonical K3 surface. Assume the K3 boundaries are identified projectively with opposite normal classes and the union has a semistable smoothing with smooth total space and Picard-one strict Calabi–Yau fiber, as in [k3-disjoint-center.md](k3-disjoint-center.md).
