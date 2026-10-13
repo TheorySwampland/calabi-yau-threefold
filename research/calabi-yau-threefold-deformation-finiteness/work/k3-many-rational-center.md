@@ -1,5 +1,7 @@
 # Finiteness with arbitrarily many rational centers
 
+Subsequent result (2026-10-14): the [one-to-many low-genus theorem](k3-one-to-many-low-genus.md) also closes every negative, zero and endpoint elliptic-parameter branch. The all-rational proof below remains an input to that broader theorem.
+
 Date: 2026-10-14. Status: a derived finiteness theorem for the projective, normal-matched, smooth-total-space Picard-one semistable Fano gluing format. It removes the second-block degree and center-count restrictions from the earlier one-center-versus-rational-center results. The full Calabi–Yau finiteness question remains open.
 
 ## Result

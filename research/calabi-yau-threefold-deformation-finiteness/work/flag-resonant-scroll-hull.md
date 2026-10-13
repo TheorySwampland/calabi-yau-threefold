@@ -1,5 +1,7 @@
 # The scroll attachment has no quadratic smoothing term
 
+Subsequent result (2026-10-14): [cubic probes](flag-resonant-scroll-cubic.md) treat all nine generic-node coefficient weights, while [the intrinsic deformation-sheaf calculation](flag-resonant-double-surface.md) gives a negative divisorial image. Neither gives a universal all-order obstruction. A changed coupled chart has an [exact full local smoothing](flag-coupled-local-smoothing.md), whose projective globalization remains unresolved.
+
 ## Result
 
 Let \(R\) be the homogeneous ring of the apex-\(u\) scroll fiber in [flag-resonant-scroll.md](flag-resonant-scroll.md), at scroll parameter one. Its complete homogeneous tangent space has

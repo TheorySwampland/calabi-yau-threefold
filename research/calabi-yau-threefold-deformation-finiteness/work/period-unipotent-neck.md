@@ -2,6 +2,8 @@
 
 Date: 2026-10-12. Status: a derived necessary degeneration condition, using the collar estimate of Engel–Tayou. It does not produce a global variation for the prescribed representations or bound their integer parameter.
 
+Continuation, 2026-10-14: [period-braid-congruence.md](period-braid-congruence.md), using the component compactness and energy conservation of [period-component-energy.md](period-component-energy.md), proves that only finitely many parameters \(n\) in the explicit family \(\rho_n\) can have polarized Hodge realizations. Its trace congruence handles arbitrary parameter-dependent braid images, closing that family's unbounded-parameter gap without classifying the shrinking necks. The general isotropic finiteness question discussed below remains open.
+
 ## Result
 
 Consider polarized integral variations of weight three and Hodge numbers \((1,1,1,1)\) on curves of fixed topological type \((g,s)\), with \(2g-2+s>0\). Assume that the underlying rational local systems are absolutely irreducible. Equip each punctured curve with its complete finite-area hyperbolic metric.

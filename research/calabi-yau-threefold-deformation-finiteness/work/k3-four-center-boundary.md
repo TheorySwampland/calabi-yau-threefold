@@ -1,5 +1,7 @@
 # One first center and an elliptic three-center second block
 
+Subsequent result (2026-10-14): the [one-to-many low-genus theorem](k3-one-to-many-low-genus.md) extends the first-one-versus-elliptic-and-two-rational result to any number of rational companions, at every Fano index.
+
 Date: 2026-10-14. Status: a derived finiteness theorem using a structural boundary classification. The original exact finite arithmetic certificate is retained as an independent calculation; the [later many-rational-center argument](k3-many-rational-center.md#finiteness-and-the-elliptic-extension) replaces that step and excludes the entire positive elliptic branch with any number of rational centers. This note extends [k3-all-index-boundary.md](k3-all-index-boundary.md).
 
 ## Result

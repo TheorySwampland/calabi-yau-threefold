@@ -1,5 +1,7 @@
 # Plaque constancy and current splitting for null metric potentials
 
+Subsequent result (2026-10-14): the [extremal-current decomposition](quotient-null-extremal.md) turns these closed level-set splittings into constancy on every extreme component. Almost every component of the moderate barycenter simultaneously charges no proper analytic subset, but full support and ambient determination remain unproved.
+
 Date: 2026-10-14. Status: new derived potential-rigidity theorem and quantitative estimate. They strengthen harmonicity to constancy for differences of global metric potentials and identify a precise transverse obstruction to uniqueness. They do not prove that an interior null class has a unique positive representative or establish nonvanishing. Independent review remains pending.
 
 Two positive metrics in the same null class induce the same flat connection along almost every woven plaque: their logarithmic ratio is constant on that plaque. More strongly, every bounded Borel function of this ratio reweights the woven second-Chern current to another closed current. Thus variation of the ratio produces an actual decomposition of that current on the same cohomological ray. For the collapsing Ricci-flat family, the corresponding tangential Dirichlet energy is \(O(\varepsilon)\).

@@ -4,6 +4,8 @@ Date: 2026-10-13. Status: exact component representation calculations and a cond
 
 Continuation: [period-component-energy.md](period-component-energy.md) supplies polarized component limits and conservation of every arrow energy using the horizontal Schwarz bound. It rules out the required \(4a\) defect and proves a uniform positive lower bound for the length of this separating curve, including after further degeneration. The algebraic semisimplification and contraction calculations below remain valid.
 
+Further continuation, 2026-10-14: [period-braid-congruence.md](period-braid-congruence.md) closes the arbitrary-braid, unbounded-\(n\) gap for the full explicit family. A trace congruence forces every normalized component limit along \(n\to\infty\) to split as two trivial factors plus a determinant-one rank-two representation. Every component then has zero outer-arrow energy, contradicting conservation. This proves finiteness of realizable parameters while preserving the specific component calculations below.
+
 ## Result
 
 For the partition in [period-higgs-realization.md](period-higgs-realization.md#a-nodal-partition-and-its-hodge-obstruction), neither of the two component representations is semisimple. Their semisimplifications are

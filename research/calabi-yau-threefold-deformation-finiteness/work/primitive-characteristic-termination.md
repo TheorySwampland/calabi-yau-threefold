@@ -1,6 +1,8 @@
 # Termination of the finite-characteristic jet branch
 
-Date: 2026-10-14. Status: a new derived uniform bound whenever bounded-order annihilators have a finite generic projective characteristic scheme. On the primitive low-Chern ray this bounds generic second-jet rank at most seven, rank-eight coprime pencils, and rank-nine irreducible quadratic symbols; in particular it bounds the entire everywhere-rank-nine branch. The proof uses global jet generation, cotangent stability and the [characteristic norm lemma](primitive-characteristic-norm.md). The remaining branch has generic rank ten or a shared linear characteristic factor, as specified below.
+Date: 2026-10-14. Status: a derived uniform bound whenever bounded-order annihilators have a finite generic projective characteristic scheme. The proof uses global jet generation, cotangent stability and the [characteristic norm lemma](primitive-characteristic-norm.md). The subsequent extension below supplies such systems for every defective second-jet branch on the primitive low-Chern ray.
+
+Extension in the twenty-first batch: [primitive-defective-jet-bound.md](primitive-defective-jet-bound.md) now removes the shared-linear-factor cases using [degreewise characteristic-line cutting](primitive-characteristic-line.md). Every generic second-jet rank below ten is bounded. Rank eight and split rank-nine symbols admit a coprime pair of degrees at most \((2,5)\); generic rank ten is the sole remaining second-jet branch on the stated low-Chern ray. The norm-and-termination proof below is unchanged.
 
 ## Result
 
@@ -291,12 +293,12 @@ This argument supersedes the uncontrolled-foliation alternative for this particu
 
 The global target-twist and branch bounds in [primitive-global-operator.md](primitive-global-operator.md) and [characteristic-cover-branch.md](characteristic-cover-branch.md) remain useful separate refinements, but are not assumptions in the norm-and-termination proof.
 
-The result does not cover arbitrary primitive polarizations. The remaining second-jet branches on the low-Chern ray are generic rank ten; generic rank eight with the common-linear-factor pencil just described; and generic rank nine where the quadratic symbol has rank one, or splits into two linear factors over \(\mathbf C(X)\), and the forced higher-order symbol still shares a factor. These low-rank rank-nine cases necessarily have an evaluation-rank drop somewhere. Generic ranks at most seven and rank-eight coprime pencils are bounded by (19), and every rank-nine coprime pair of the forced orders is bounded by (17). Nor has a uniform bound for arbitrary Picard number or arbitrary second Chern degree been proved. Unrestricted deformation finiteness remains open.
+The theorem here directly bounds generic ranks at most seven, rank-eight coprime pencils, and every rank-nine coprime pair of the forced orders. The [subsequent line-cut extension](primitive-defective-jet-bound.md) bounds the formerly remaining common-factor pencils and split or double rank-nine symbols as well. Generic rank ten is now the sole remaining second-jet branch on the stated low-Chern ray. No uniform bound for arbitrary Picard number or arbitrary primitive polarization has been proved; unrestricted deformation finiteness remains open.
 
-A concrete next step concerns the remaining characteristic line. Its saturated annihilator \(F\subset\Omega_X^1\) has rank two and \(c_1(F)\le-H\): it is the kernel of contraction against a saturated tangent line \(L\subset T_X\), so \(c_1(F)=c_1(L)<0\). Its inverse system has
+The characteristic-line mechanism underlying that extension starts from the saturated annihilator \(F\subset\Omega_X^1\), with rank two and \(c_1(F)\le-H\): it is the kernel of contraction against a saturated tangent line \(L\subset T_X\), so \(c_1(F)=c_1(L)<0\). Its inverse system has
 
 \[
 c_1(\operatorname{Sym}^jF)=\frac{j(j+1)}2c_1(F).
 \]
 
-This quadratic negative growth could force an equation cutting that line. To turn it into a uniform bound, one must also control the residual point component, possible nilpotent thickening, and cone-vertex torsion in the actual symbol filtration. Those corrections have not been proved bounded here; the displayed determinant alone does not close the branch.
+The [line-cut proof](primitive-characteristic-line.md) controls every actual degreewise contraction image by its rank and maximal slope, absorbing residual points, nilpotents and cone-vertex effects without a fixed-scheme equality assumption. This makes the displayed negative growth effective and forces a cutting equation by order five. A separate [characteristic-curve formula](primitive-characteristic-curve.md) and [line algebra calculation](primitive-characteristic-line-algebra.md) describe the fixed-scheme corrections explicitly.

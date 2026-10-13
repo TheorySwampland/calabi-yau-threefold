@@ -4,6 +4,8 @@ Date: 2026-10-13. Status: new restrictions on a generic rank-nine second-jet eva
 
 Subsequent result (2026-10-14): [rank-two-symbol-exclusion.md](rank-two-symbol-exclusion.md) excludes the last everywhere-rank-nine rank-two symbol. [Finite-characteristic termination](primitive-characteristic-termination.md) then bounds the whole everywhere-rank-nine branch, every generic rank-nine coprime pair, all generic ranks at most seven, and rank-eight coprime pencils. Its final scope statement replaces the broader unresolved list at the end of this earlier note.
 
+Extension in the twenty-first batch: [primitive-defective-jet-bound.md](primitive-defective-jet-bound.md) now bounds every generic second-jet rank below ten, including the shared-linear-factor cases previously left open. The restrictions below remain valid; generic rank ten is the sole remaining second-jet branch on the stated primitive low-Chern ray.
+
 ## Result
 
 Let \(X\) be a smooth strict projective Calabi–Yau threefold, and suppose

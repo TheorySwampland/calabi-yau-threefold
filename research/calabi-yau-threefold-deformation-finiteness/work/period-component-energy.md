@@ -2,6 +2,8 @@
 
 Date: 2026-10-14. Status: a derived uniform exclusion of the explicit separating neck, including degeneration into more than two components. The proof supplies component convergence and conservation of Higgs-arrow energy, so the \(4a\) energy defect in [period-node-semisimplification.md](period-node-semisimplification.md) cannot actually occur for a sequence of polarized VHS. It does not classify arbitrary shrinking curves for the prescribed representations.
 
+Continuation, 2026-10-14: [period-braid-congruence.md](period-braid-congruence.md) closes the arbitrary-braid, unbounded-\(n\) gap for the explicit family \(\rho_n\). A character congruence forces every normalized component limit along \(n\to\infty\) to have fixed vectors, and the energy conservation proved here gives a contradiction. Thus only finitely many \(n\) can admit the prescribed polarized Hodge realization. The historical curve-classification limitation below remains accurate, but that classification is no longer needed for this family-specific finiteness result.
+
 ## Uniform exclusion
 
 Let \(\gamma\) be the separating simple closed curve whose two sides have the tuples
