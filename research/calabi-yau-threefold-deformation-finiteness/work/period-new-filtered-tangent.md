@@ -142,3 +142,7 @@ V\simeq
 \]
 
 This is a condition on the canonical extension of the specified flat representation. It is stronger than a statement about the associated graded Higgs bundle; no holomorphic splitting of the flat connection is asserted. The two possibilities give a concrete Riemann–Hilbert test if one can compute the canonical extension as the marked points vary. Nothing here proves that one of these types occurs for the prescribed representation, or bounds \(n\).
+
+## Connection and determinant test
+
+The two splitting types lead to [explicit polynomial connection forms](period-polynomial-connection.md). The [isomonodromic determinant calculation](period-malgrange-jet.md) gives a five-dimensional Hankel first jet, a two-dimensional determinantal tangent and vanishing of the determinant through order five. The determinant may be identically zero; no parameter bound follows.

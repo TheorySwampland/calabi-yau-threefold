@@ -226,3 +226,7 @@ Riemann–Roch and Kodaira vanishing under (1) give \(d=6\dim V-6\), proving (3)
 Every finite-dimensional complete linear system eventually has a jet defect, since the rank of the jet bundle grows while \(\dim V\) is fixed. Its first defective order can itself increase with \(\dim V\), however. Substituting an order of size \(\dim(V)^{1/3}\) into (3) gives no contradiction and no uniform bound.
 
 Thus (2) replaces the residual generic-full-second-jet branch by a precise stronger condition for any unbounded-degree sequence: it must become generically jet-spanning at every fixed order. To deduce primitive-degree finiteness from this route, one still needs an order bound independent of \(H^3\), or another global obstruction to such an asymptotically jet-spanning sequence. Neither is supplied here.
+
+## Seshadri reformulation
+
+The [local Chern-threshold formulation](primitive-seshadri-mobility.md) identifies the missing uniform first-defect bound with a uniform Seshadri upper bound, up to an additive constant. A fixed covering integral multiple of \(c_2\) would suffice; ordinary pseudoeffectivity does not provide one.

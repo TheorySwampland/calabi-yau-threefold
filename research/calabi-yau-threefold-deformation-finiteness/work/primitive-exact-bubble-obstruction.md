@@ -278,3 +278,7 @@ The interior of a relatively compact strictly pseudoconvex domain is 1-convex: a
 Consequently no sequence of domains satisfying these controlled small-quotient-collar hypotheses exists. The argument uses rank-one real second cohomology, normalized total volume, Ricci-flat volume comparison and the specified collar geometry. It does not assume \(c_2H\) is bounded.
 
 The unresolved step is producing such a domain and collar from the actual compact degeneration. The exact Stein structure of a deepest AC bubble does not identify the boundary of a larger domain enclosing every intermediate scale. Nor does flatness of the macroscopic regular locus supply the required standard quotient boundary or the control in (12). The contact theorem alone cannot be applied to an arbitrary exact symplectic filling; this argument supplies the stronger Stein conclusion only after all the stated collar hypotheses are available.
+
+## Quotient collar without a size bound
+
+The [later quotient-collar lemma](primitive-diameter-escape.md#a-quotient-collar-obstruction) removes the enclosed-size hypothesis: the exterior Stokes sign and \(b_2=1\) force the pseudoconvex side to be exact. Unpolarized flat-limit compactness supplies such a collar in a bounded-diameter, degree-growing sequence. The resulting degree theorem uses no critical \(L^3\) bound.

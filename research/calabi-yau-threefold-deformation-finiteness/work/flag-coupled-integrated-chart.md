@@ -164,3 +164,7 @@ For \(\varepsilon\ne0\), eliminate \(v=\zeta W/\varepsilon\). The remaining hype
 It is integral: its two coefficients as a linear polynomial in \(\zeta\) are coprime in \(\mathbf k[E,W,X]\). It is smooth as well. At a putative singular point, the \(\zeta\) derivative gives \(EWX=\varepsilon^2\), so \(E,W,X\) are units. The \(E\) and \(W\) derivatives then force \(\zeta X+\varepsilon=0\), hence \(\zeta\ne0\), contradicting the \(X\) derivative \(\zeta EW=0\).
 
 This is a local construction, with no assertion that its two linear corrections extend to the projective fiber. It shows why excluding constant terms in global tangent images, though useful, does not alone exclude even an unramified smoothing through linear terms. For this integrated family, failure of integral smoothing is proved by (11). For deformations of its new generic stratum, the unresolved question is the image of the full global deformation space in the local complete-intersection deformation space.
+
+## Full local first-order image
+
+The [complete local-module calculation](flag-coupled-local-deformation.md) now proves that every global degree-zero tangent at \(t=1\) has zero image in the germ's entire \(T^1\), including higher local terms. The exact calculation covers all 343 relevant characters. This is not an all-order nonsmoothability theorem: ramified and mixed higher-order paths remain unexcluded.

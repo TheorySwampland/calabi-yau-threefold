@@ -277,3 +277,7 @@ No global Gromov–Hausdorff identification is needed for this comparison. In pa
 The new unconditional information is the topological restriction (2) on every smooth shrinking Kähler bubble, together with its exclusion of all nonflat Ricci-flat ALE threefolds. The extra critical-energy hypothesis turns that restriction into a concrete compactness and primitive-degree theorem. It does not follow from the known low-Chern identity.
 
 The normalized class \(H/d^{1/3}\) is generally not an integral polarization. Consequently the existence of this normalized Ricci-flat metric does not by itself allow application of a uniform polarized projective-embedding theorem. The argument above needs no such substitution, but also does not furnish the missing bounds in (3) or a uniform first defective jet order.
+
+## Diameter-only degree bound
+
+The [later flat-limit argument](primitive-diameter-escape.md) removes the critical-curvature hypothesis for degree boundedness when \(0<c_2H\le C\). Bounded normalized diameter alone then gives a non-effective primitive-degree bound. The stronger full-curvature compactness statement above retains its original hypotheses.

@@ -219,3 +219,7 @@ No bound for \(C_{\eta,p}\) as \(\eta\downarrow0\) follows from this argument. A
 The local conditions in the preceding trace-promotion theorem now have a geometric source: on every fixed transverse supported-pair box, exact projection identity, convergence on its carrier, and all finite Sobolev bounds are automatic. The local CR defect has the explicit bounded expression (19)–(20). What is not established is its vanishing, a globally compatible choice of these extensions, or summability of the costs in (18) over an exhaustion of the measured carrier.
 
 The quantitative denominator in that cost is the angle between the two extended hypersurface conormals. The accepted almost-everywhere transversality supplies a positive angle at each good point but does not supply an inverse-angle moment or a uniform flowbox margin. Moderation controls neighborhoods of ambient analytic sets; the angle here also depends on transverse holomorphic-motion data, so its small-value locus has not been identified as an ambient analytic sublevel set. Thus no inverse-angle estimate is inferred from moderation alone.
+
+## Compatibility across carriers
+
+The [supported-hypersurface barrier](quotient-null-barrier-energy.md) controls the entire current near each fixed supported pair, with integrated directional discrepancy \(O(r^{2+\delta})\). This complements the individual-carrier extensions above. It does not supply a tube-mass lower bound, a uniform exhaustion cost or agreement of ambient extensions away from the carriers.

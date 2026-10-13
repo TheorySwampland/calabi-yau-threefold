@@ -139,3 +139,7 @@ The obstruction excludes every stable boundary stratum obtained by pinching the 
 The proof uses \(n_j\to\infty\) essentially: bounded multiples of \(n_j\) then become zero. For a fixed \(n\), the same reasoning does not force a fixed part on prefix components. The previously known impossibility of the retained six-puncture CY-type representation only applies once that particular component and its Hodge type are actually supplied; it does not automatically treat every further degeneration.
 
 Finally, a degree-one period map onto the normalization of its image would not close this gap by itself. It identifies the base curve with that normalization, but it does not prove that the induced map from the curve's fundamental group into the arithmetic monodromy group is injective. The identity-tail kernel cannot be contradicted from degree one without an additional injectivity theorem for that period image.
+
+## Crossing continuation
+
+A [fixed crossing curve](period-crossing-building.md) has a dense constant component with a quasi-unipotent node. Its [Hodge obstruction](period-crossing-hodge-obstruction.md) excludes retaining that whole component, but not its further degeneration. A different [finite-node pattern](period-finite-node-energy-pattern.md) matches all tested real local and energy data without realizing the prescribed integral representation.

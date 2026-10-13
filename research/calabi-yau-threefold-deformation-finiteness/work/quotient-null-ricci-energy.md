@@ -429,3 +429,7 @@ The genuinely new global constraints are the harmonic-square rigidity theorem, t
 Even those estimates would concern collapsing metrics. A compactness or uniform coercivity theorem would still be required to pass from approximate projections to a parallel splitting. The fixed-metric coercivity in (9) does not provide a uniform constant through degeneration.
 
 There is also no established estimate identifying the positive laminar current \(R\) with the harmonic representatives \(\beta_t\). Their cohomology agrees after normalization, but harmonic projection does not preserve positivity or laminar direction. Thus the missing equation \(d_\omega^*R=0\) for a fixed Ricci-flat metric, isolated in [quotient-null-harmonic.md](quotient-null-harmonic.md), remains unproved. Scalar Chern–Weil energy decay alone cannot supply it.
+
+## Positive action and selected limit
+
+The [positive action](quotient-null-ricci-action.md) gives finite logarithmic-time Dirichlet energy, velocity decay and a boundary maximizing principle. The [fixed-background coercivity theorem](quotient-null-hessian-coercivity.md) then gives a unique normalized boundary potential and strong \(W^{1,2}\) convergence of the whole family. The [full mixed Gauss identity](quotient-null-ricci-mixed.md) cancels the nonharmonic products and does not control the still-missing acceleration Hessian.

@@ -123,3 +123,7 @@ K_S^2=d,\qquad c_2(S)=d+12,\qquad
 These numerical identities, simple connectedness and primitive very ample canonical class do not imply that \(S\) extends to the required threefold. The explicit family in [primitive-canonical-surface.md](primitive-canonical-surface.md) satisfies all of these surface conditions with unbounded \(d\), but violates (5). It is consequently excluded as a primitive ample divisor in any smooth Picard-one Calabi–Yau threefold.
 
 The new inequality does not produce a low-genus pencil on an arbitrary candidate divisor. In particular, it gives neither a uniform upper bound on \(H^3\) nor a resolution of the unrestricted deformation-finiteness question.
+
+## Moving system
+
+The [reflexive extension](primitive-divisor-moving-system.md) removes the generation hypothesis: after subtracting the fixed divisor, the same inequality applies even with a zero-dimensional base scheme. It also gives the rational-pencil bound \(H^3\le8(g-1)-4\sum_jm_j\), where the sum records ordinary and infinitely near base-point multiplicities.

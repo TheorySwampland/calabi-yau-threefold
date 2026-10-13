@@ -173,3 +173,7 @@ L^3=-3\alpha^2P+3\alpha\ell^2-\sum_j(r_j-2)u_j^3,
 Using (6) and \(\ell^2<h\), the right side is negative for sufficiently large \(\alpha\), exactly as in the [isotropic cubic estimate](k3-high-genus-rational-local-bound.md#exclusion-of-the-isotropic-normal-limit). This contradicts ampleness and proves the graph bound for \(k=0\).
 
 The remaining higher-genus sector has \(d+E<h\) and necessarily \(k<0\): if \(k\ge0\), then \(s\) is future causal, whereas \(Xs=d+E-h<0\). Its local numerical data are bounded, but its first-block perpendicular boundary is not classified by this note.
+
+## Two-center continuation
+
+The [higher-genus boundary theorem](k3-higher-genus-boundary.md) closes the remaining sector when the first block has exactly one rational companion. It also gives the parameter-zero pencil rate for any number of rational companions, while the [unit-parameter argument](k3-unit-boundary-parameter.md) excludes \(\lambda=1\). With at least two companions, \(0<\lambda\ne1\) remains.
