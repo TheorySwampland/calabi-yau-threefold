@@ -4,6 +4,8 @@ Research date: 2026-10-12. This note proves that the unchanged component pair of
 
 A conic centre repairs the unused endpoint equation, but creates incompatible vertical double surfaces. For the fixed choice \(a=2\), this second obstruction persists under further allowed centres disjoint from the shared section and jointly disjoint in the same toric predecessor. The result leaves a specific modification by two section curves outside its scope; no universal obstruction to all possible modifications is asserted.
 
+Update, 2026-10-13: [the protected-corner argument](pentagon-protected-corner.md) closes that two-centre escape, and [the nef endpoint argument](pentagon-nef-residual-obstruction.md) completes the exclusion for every integer parameter after any additional jointly disjoint original centres preserving the shared section in the fixed predecessors. Changes to those hypotheses remain outside the result.
+
 ## Normal descent on a boundary surface
 
 Let \(V\) be obtained from a smooth toric threefold \(\overline V\) by blowing up pairwise disjoint allowed boundary curves. Let \(S\) be the strict transform of a toric boundary surface \(\overline S\). Partition the centres into those contained in \(\overline S\), those meeting it transversally, and those disjoint from it.

@@ -6,6 +6,8 @@ The algebraic closure of a strong separatrix along an everywhere Kupka saddle-no
 
 This is a completed local-to-global deduction within the present research exploration. It does not resolve the case of a singular closure with nonzero nef restriction, or the case of an irrational ruled normalization. The case of a smooth rational closure with positive restriction is also outside the scope of this note.
 
+Update, 2026-10-13: [the genus-one pencil note](kupka-genus-one-pencil.md) proves restricted semiampleness and verticality in the positive rational case, isolates a transverse normal-extension obstruction, and restricts the irrational case to an elliptic ruling. It does not exclude these remaining branches.
+
 ## Assumption
 
 Work over the complex numbers. Assume:

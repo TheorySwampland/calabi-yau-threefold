@@ -2,6 +2,8 @@
 
 ## Status
 
+Update, 2026-10-13: [serre-target-budget.md](serre-target-budget.md) gives a quadratic global bound for the punctual defect at fixed ample Chern pairing. It does not compare the two local lengths or contradict the fixed-node germs below; the missing Euler sign remains open.
+
 There is no local inequality comparing the punctual singular-scheme defect with the cokernel of the persistent class, even for canonical nondicritical germs whose pure singular curve is a fixed reduced node and whose general curve points are all Kupka. The family below has
 
 \[

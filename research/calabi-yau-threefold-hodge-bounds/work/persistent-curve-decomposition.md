@@ -2,7 +2,7 @@
 
 ## Result
 
-The arithmetic contribution of the pure singular curve is bounded in the full canonical residual case, including nonreduced curves and nonsimple exceptional points. The remaining uncontrolled term in the Euler identity is the punctual defect.
+The arithmetic contribution of the pure singular curve is bounded in the full canonical residual case, including nonreduced curves and nonsimple exceptional points. This note leaves the punctual term uncontrolled. The later [Serre target budget](serre-target-budget.md) bounds it at fixed ample Chern pairing using the previously available Euler estimate; the unpolarized sign comparison remains open.
 
 Let \(X\) be a smooth simply connected projective threefold with \(K_X\simeq\mathcal O_X\). Let \(\mathcal F\) be the residual canonical codimension-one foliation with
 

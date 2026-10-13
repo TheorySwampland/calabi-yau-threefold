@@ -2,6 +2,8 @@
 
 Date: 2026-10-12. This note records an additional arithmetic condition imposed by an actual exceptional conic surface. It supplements the singular-cubic finiteness results; it does not prove finiteness in their remaining branch.
 
+Update, 2026-10-13: both alternatives retained below are now excluded under strict Chern positivity by [the integral conic factor](integral-conic-factor.md) and [the square-zero finiteness argument](nef-square-zero-contraction-finiteness.md). The calculations here remain the intermediate accumulation input.
+
 ## Result
 
 Let $X$ be a fixed smooth strict projective Calabi–Yau threefold, and assume
