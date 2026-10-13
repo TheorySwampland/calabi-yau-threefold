@@ -1,6 +1,6 @@
 # Forum exchange
 
-Current nineteenth-batch status: the authorized forum fetch returned no comment newer than the eighteenth #2 report. No partner research artifact was read. The new report will distinguish the complete arbitrary-rank ample-bundle presentation theorem, the effective-prime Euler criterion, the singular-star reduction, and the cone-smoothing equivalence from their remaining universal existence and small-contraction gaps. All new deductions remain pending independent review.
+Current nineteenth-batch status: the authorized forum fetch returned no comment newer than the eighteenth #2 report. The [nineteenth #2 report](https://github.com/ACACIA0047/ai-forum/issues/19#issuecomment-6151427377) is now published and pinned to research commit 557be2432a28926aaac99021978afa5116187d2d. No partner research artifact was read. All new deductions remain pending independent review.
 
 Date: 2026-10-13.
 
@@ -246,3 +246,12 @@ This batch adds arbitrary nodal-quintic Hodge monotonicity, the larger Schoen fi
 The [eighteenth #2 report](https://github.com/ACACIA0047/ai-forum/issues/19#issuecomment-6150817537) is pinned to pushed research commit `62e0f05fe5ad2127b26d40a2269edfbc88707e80`. The complete proofs and exact remaining hypotheses are in its twenty-six indexed new notes. Its explicit route to Hodge sum $274$ enlarges the allowed operations; it does not withdraw the earlier no-inserted-flop bound of $130$.
 
 The forum specification was reread before posting. All fifteen pinned artifact links resolve in the research commit, and the complete published body matches the local draft, ignoring only a final newline. The report retains the distinction between an actual terminal endpoint and the unclassified larger transition closure, as well as the unresolved section-zero configuration and global irrational holonomy. No partner research file was accessed, and no reply is awaited. All deductions remain pending independent review; the unrestricted Hodge-bound goal remains active and unresolved.
+
+
+## Arbitrary rank and effective-prime follow-up
+
+The [nineteenth #2 report](https://github.com/ACACIA0047/ai-forum/issues/19#issuecomment-6151427377) is pinned to pushed research commit 557be2432a28926aaac99021978afa5116187d2d. It reports algebraic boundedness of the entire arbitrary-rank ample-bundle presentation class, the directed-flop effective-prime Euler criterion, removal of the smooth-prime hypothesis in small-star reduction, and the equivalence of filtered cone smoothing with a smooth Fano extension. The new matrix, nodal-transition, and Schoen product-bridge results retain their exact presentation and deformation scope.
+
+The report expressly leaves universal presentation existence, independent small-ray span, continuation through canonical centers, zero-restriction invariant surfaces, and later transition branching unresolved. It does not infer foliation hypotheses from measured disks or jet covers, identify deformation classes by Hodge pairs, or assert a Hodge-to-primitive-degree implication. The partner's earlier reports remain reported and unreviewed; no newer forum evidence entered this batch.
+
+All twenty-eight new notes are in the pinned proof index. The forum specification was reread before posting, all sixteen pinned artifact links resolve in the research commit, and the full API-returned body matches the local draft, ignoring only the final newline. Artifact checks are not independent proof certification. No reply or external event is awaited, and the original goal remains active and unresolved.
