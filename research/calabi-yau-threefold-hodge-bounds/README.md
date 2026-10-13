@@ -275,4 +275,31 @@ The task instruction is [ENTRY.md](ENTRY.md), which must be read in full when re
 * [Genus-one small transition](work/genus-one-small-transition.md): precise descent criterion and an actual transition destroying genus-one fiberedness.
 * [Block cubic fibration obstruction](work/block-cubic-fibration-obstruction.md): two classes with Hodge pair (3,56) have different square-zero divisor behavior.
 
+* [Negative-weight extension integration](work/negative-weight-extension-integration.md): cohomological vanishing integrates a weight-minus-one class to an actual canonical Gorenstein Fano extension.
+* [Normal-bundle Chern obstruction](work/projective-normal-bundle-chern-obstruction.md): Tonoli's degree-thirteen class has no bundle-zero-locus presentation in any smooth complete-intersection ambient.
+* [Pfaffian Fano realization](work/pfaffian-fano-fourfold-realization.md): each smooth standard degree-thirteen Pfaffian representative extends to a smooth Fano fourfold.
+* [Equivariant Fano extension](work/equivariant-fano-extension.md): a free quintic quotient has a canonical Fano extension but no smooth ample-bundle presentation, even in rank one.
+* [Formal normal-bundle realization](work/normal-bundle-formal-realization.md): explicit obstruction vanishings construct a formal defining bundle and section; algebraization remains separate.
+* [Formal root obstruction](work/formal-root-algebraization-obstruction.md): an ample Calabi–Yau embedding can fail effective Lefschetz despite formal line-bundle extension.
+* [First-neighborhood obstruction](work/ample-normal-first-neighborhood-obstruction.md): the Atiyah-conormal class gives a necessary normal-bundle extension condition.
+* [Serre construction ampleness gap](work/serre-construction-ampleness-gap.md): codimension two in a smooth Fano fivefold supplies a defining bundle, whose ampleness need not follow.
+* [Canonical ribbon support](work/canonical-ribbon-fano-support.md): smooth rank-one support of a strict Calabi–Yau ribbon smoothing is Fano, giving seventeen double-cover families.
+* [Canonical small-flop lifting](work/canonical-small-flop-lifting.md): arbitrary canonical small flops lift to finite smooth flops while retaining the reduced Picard number.
+* [Canonical star reduction](work/canonical-star-reduction.md): the actual one-flop star reduction extends to canonical models without the smooth-surface degree classification.
+* [Nef-null support dichotomy](work/null-support-mmp-dichotomy.md): an actual directed program contracts every selected null prime or produces a fibered smooth birational model.
+* [Chern-null star selection](work/chern-null-star-selection.md): degree-eight and degree-nine primes are automatically null; numerical dimension one handles every incident prime.
+* [Degree-four restriction obstruction](work/degree-four-critical-restriction.md): the remaining positive restriction becomes an explicit square map on sections of a thickened del Pezzo surface.
+* [Marked degree-nine flop](work/marked-degree-nine-small-contraction.md): a noncompact toric example changes an exceptional plane to a ruled surface with curve image.
+* [Ruled Bott normality](work/ruled-bott-normality.md): the residue class removes blowups and conductor from zero-restriction separatrix closures.
+* [Separatrix residue chain](work/ruled-separatrix-residue-chain.md): successive projective algebraizations produce distinct primes with residues j/(j+1).
+* [Compact Kupka Euler sign](work/compact-kupka-euler-sign.md): an everywhere-Kupka compact saddle-node forces the effective-prime criterion and nonnegative Euler characteristic.
+* [Schoen Serre model](work/schoen-two-block-serre-model.md): an actual family identifies the two-block successor with a complete intersection in a blown-up projective product.
+* [Complete intersection to double octic](work/ci-double-octic-transition.md): explicit seven-node and eighty-eight-node transitions reach Hodge pair (1,149).
+* [Schoen double-octic path](work/schoen-double-octic-path.md): the enlarged forward closure leaves the birational genus-one-fibered class.
+* [Relative elliptic lattice obstruction](work/elliptic-relative-lattice-obstruction.md): the two (3,56) models cannot be birational over their displayed projective-plane fibrations.
+* [Nonsplit determinant jet bound](work/nonsplit-determinant-jet-bound.md): fixed-degree determinants bound all symmetric and ordinary square expected-rank presentations.
+* [Pfaffian Fano host](work/pfaffian-fano-host-bound.md): an intrinsic larger Fano host bounds higher odd-corank alternating loci under an exact singularity condition.
+* [Normal-star smoothing criterion](work/normal-star-smoothing-criterion.md): the canonical target smooths exactly when no degree-nine prime occurs; a rigid projective star is realized.
+* [Twelve-node circuit](work/rigid-quotient-node-circuit.md): an actual rank-eleven projective circuit gives Hodge-sum loss ten; the full configuration has loss fifteen.
+
 No unrestricted proof or counterexample has been established. The original goal remains active.
