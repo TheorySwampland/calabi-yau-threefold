@@ -380,7 +380,7 @@ The task instruction is [ENTRY.md](ENTRY.md), which must be read in full when re
 * [Mixed tangent–split closure](work/mixed-tangent-split-closure.md): The actually reached (3,51) class has seven Hodge pairs and seven to nine deformation classes, reaching the weighted sextic (1,103).
 * [Three-block flag host](work/schoen-three-block-flag-host.md): An actual 54-node incidence contraction has explicit lattice invariants; selected Schoen identifications are excluded and general reachability remains open.
 
-No unrestricted proof or counterexample has been established. The original goal remains active.
+No unrestricted proof or counterexample has been established. Owner requested a pause after completion of the twenty-fifth natural batch.
 
 * [Birational volume character](work/birational-volume-character-bound.md): terminal Riemann–Roch extends the nine permitted character orders to every finite birational action with nonuniruled quotient; the other orders enter the completed Hodge-bounded quotient class.
 * [Nonsquare adjacent rank bound](work/nonsquare-adjacent-rank-bound.md): residual rank gaps one and two force smaller rank at most eight, completing boundedness of both entire nonsplit presentation classes.
@@ -399,3 +399,19 @@ No unrestricted proof or counterexample has been established. The original goal 
 * [Three-block exact invariant](work/schoen-three-block-invariant.py): standalone exact enumeration of all thirty-one candidate blocks and the mod-five cubic/Chern certificate.
 * [Nodal quintic-host branch](work/nodal-quintic-host-small-branch.md): an actual $(3,46)$ Schoen successor has new 83-node and 57-node walls, and its double-cover branch has exactly three deformation classes.
 * [Radical twist acyclicity](work/radical-twist-acyclicity.md): effective square-null divisors are rigid with finite independent prime support; fixed radical offsets have asymptotic scalar and reflexive one-form acyclicity, and the exceptional support cycle annihilates the radical.
+
+* [Actual null-curve constraint](work/actual-null-curve-constraints.md): Actual D-null curves annihilate the Hessian radical and have arithmetic genus at most one; closed limiting Mori faces are not thereby controlled.
+* [Terminal nonnodal budget](work/cdv-terminal-nonnodal-budget.md): A terminal Hodge bound controls all nonnodal exceptional components and Milnor numbers; any remaining unbounded starting rank must come from cumulative nodal span.
+* [Foliation Chern equality](work/foliation-chern-equality-splitting.md): In the stated simply connected nonabundant residual, zero tangent second-Chern pairing, splitting, and nef dual are equivalent; equality gives positive Euler characteristic.
+* [Incidence kernel isotropy](work/incidence-kernel-isotropy.md): Canonical locally free foliation tangent sheaves give nonnegative Euler characteristic without a nef-dual or splitting hypothesis; the nonfree punctual correction remains.
+* [Negative bracket multiplication kernel](work/negative-bracket-multiplication-kernel.md): The actual primary obstruction sends the weight-two multiplication kernel into the weight-four kernel, yielding a scoped extension criterion and restriction vanishing.
+* [Primitive nonsquare flat factor](work/nonsquare-primitive-flat-factor-bound.md): Under the primitive Picard-rank-one and embedding assumptions, residual ranks satisfy b<100a(a+1) for a≥3; the a=2 large-rank branch has explicit necessary Hodge pairs.
+* [Ordinary host component](work/ordinary-host-component-reduction.md): A unique maximal-minor host component and intrinsic Fitting locus reduce presentation boundedness to a bounded-degree host problem; the higher-gap Chern term remains uncontrolled.
+* [Primitive elementary-transform restriction](work/primitive-elementary-transform-restriction.md): A stable elementary transform proves tangent restriction vanishing on every primitive hyperplane under the stated Chern inequality and gives low-charge section and Hodge estimates.
+* [Pure quotient deformation character](work/pure-quotient-deformation-character.md): For a regular purely nonsymplectic nonuniruled quotient, h21≤12u+ρ in terms of the invariant deformation dimension u; no uniform bound on u follows.
+* [Quintic del Pezzo small closure](work/quintic-del-pezzo-ci-small-closure.md): The reached (2,47) complete-intersection class has exactly two forward deformation classes, with double V5 of Hodge pair (1,101) as its only successor.
+* [Stable-bundle section phase](work/stable-bundle-section-phase.md): The reached (3,46) section phase has the return five-node wall and the Weierstrass wall leading to (2,272); its entire rank-three chamber graph remains open.
+* [Stable quartic-cover closure](work/stable-quartic-cover-closure.md): The reached (2,66) genus-one complete intersection is terminal, and the reached quartic-cover branch has exactly three deformation classes; two later partial-contraction phases remain open.
+* [Toric prism candidate](work/toric-prism-ordinary-triple-candidate.md): A proposed single ordinary-triple transition (95,3)→(93,4) retains a global fan and smoothness gap and is not an established compact example.
+* [Prism lattice enumeration](work/prism-ordinary-triple-polytope.sage): The retained Sage calculation enumerates the candidate polytope and polar; it does not certify the global transition.
+* [Uniform radical-acyclicity lead](work/uniform-radical-acyclicity-lead.md): an unfinished module and regularity argument for linear thresholds is provisional and is not used as a theorem.
