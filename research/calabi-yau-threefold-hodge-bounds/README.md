@@ -326,6 +326,32 @@ The task instruction is [ENTRY.md](ENTRY.md), which must be read in full when re
 * [Complete-intersection deformation](work/del-pezzo-complete-intersection-deformation.md): The relevant del Pezzo product equation families are locally complete in their Calabi–Yau deformation spaces.
 * [Two-block Schoen host](work/schoen-two-block-host.md): Every two-block first successor has a representative from 676 weak Fano host family types, up to at most 65 initial flops.
 
-* [Negative tangent extension obstruction](work/primitive-negative-tangent-extension-obstruction.md): vanishing at weight minus one excludes every canonical Fano extension with normal H^m; the proposed degree-sixteen example remains computationally unresolved.
+* [Negative tangent extension obstruction](work/primitive-negative-tangent-extension-obstruction.md): vanishing at weight minus one excludes every canonical Fano extension with normal H^m; the degree-sixteen example is completed in the following batch.
+
+* [Rationally connected quotient](work/rationally-connected-quotient-bound.md): Actual finite uniruled quotients have bounded Hodge sum; the finite-fundamental-group rank-one subclass has bounded primitive degree and Chern pairing.
+* [Birational quotient regularization](work/birational-quotient-regularization.md): A finite birational group regularizes on a terminal small model, extending the uniruled-quotient Hodge bound.
+* [Finite-cover intersection bound](work/finite-cover-intersection-bound.md): Bounded-degree covers of bounded pairs have finitely many intersection Betti vectors; smooth small resolutions inherit the bound.
+* [Tonoli negative tangent vanishing](work/tonoli-degree-sixteen-negative-tangent-vanishing.md): An exact finite-field certificate and characteristic-zero lift give Hodge pair (1,31) and vanishing of the weight-minus-one tangent space.
+* [Degree-sixteen simple connectedness](work/degree-sixteen-simply-connectedness.md): The Tonoli members are simply connected with primitive Picard generator and admit no canonical Gorenstein Fano fourfold extension.
+* [Negative tangent section bound](work/negative-tangent-section-bound.md): A jet-section estimate forces a weight-minus-one tangent class when the Hodge number exceeds the stated degree-dependent threshold.
+* [Negative-weight semiregularity gap](work/negative-weight-semiregularity-gap.md): The punctured-cone de Rham contraction kills the full negative obstruction space, so the usual BTT injectivity argument does not apply.
+* [Diagonal positivity obstruction](work/diagonal-positivity-obstruction.md): Nefness on the blown-up diagonal supplies low-twist vanishing; its failure gives a precise curve or cotangent-quotient obstruction.
+* [Chern-null flop budget](work/chern-null-flop-budget.md): A detecting prime supplies a weighted flop budget; a smooth prime detects only disjoint ordinary flops, bounded by half its Chern pairing.
+* [Canonical augmented irregularity](work/canonical-augmented-irregularity.md): Positive augmented irregularity makes every rational nef divisor semiample, excluding that branch of the canonical residual.
+* [Graded one-form connection](work/graded-one-form-connection.md): A numerical-dimension-one nonsemiample nef line bundle has at most one twisted one-form across all positive weights.
+* [Quotient-curve Euler defect](work/quotient-curve-euler-defect.md): The exact inertia-cover correction retains unbounded local Euler defects despite a bound on the number of branch points.
+* [Movable-curve nonattainment](work/movable-chern-nonattainment.md): A compact example outside the Calabi–Yau setting shows that a rational exposed limiting curve ray need not contain an actual covering family.
+* [Simple foliation Euler sign](work/simple-foliation-euler-sign.md): Everywhere simple singularities force nonnegative Euler characteristic in the residual foliation case.
+* [Strong boundary kernel](work/strong-boundary-kernel.md): Under the stated full-boundary hypotheses, a nonalgebraized strong separatrix has a positive kernel cycle of arithmetic genus one.
+* [Kupka weak-jet balance](work/kupka-weak-jet-balance.md): Exact conductor and conormal corrections constrain the rational fat persistent curve while retaining the unresolved weak-jet sign.
+* [Fifty-three-node circuit](work/schoen-fifty-three-node-circuit.md): An actual rank-fifty-two projective circuit smooths (83,2) to (31,3), with Hodge-sum loss fifty-one.
+* [Semistable fiber-product loss](work/semistable-fiber-product-cumulative-loss.md): The stated semistable elliptic fiber products have Picard rank at most eighty-four and cumulative positive nodal loss at most eighty-two.
+* [Flag tangent closure](work/flag-tangent-schoen-closure.md): The reached triple-trilinear (3,48) branch has exactly two forward deformation classes, despite infinitely many marked chambers.
+* [Serre universal cover host](work/serre-universal-cover-host.md): Every canonical two-block model has a degree-at-most-seven projection to a weak Fano threefold with explicit branch cycle.
+* [Higher-rank Serre obstruction](work/schoen-higher-rank-serre-obstruction.md): Smooth single incidences in the specified higher-rank Serre family deform to rank two and cannot realize three- or four-block successors.
+* [Pfaffian host contraction threshold](work/pfaffian-host-contraction-threshold.md): The normal corank-five host has only the stated low-dimensional contraction centers and threshold between seven and eight.
+* [Pfaffian host local polar criterion](work/pfaffian-host-local-polar-criterion.md): Three independent bounded-degree ambient equations at one point suffice for explicit host and threefold degree bounds.
+* [Nonsquare determinantal obstruction](work/nonsquare-determinantal-chern-obstruction.md): Residual-rank-one presentations impose Chern divisibility; a particular bicubic embedding admits no ordinary expected-rank presentation.
+* [Tonoli computation certificate](work/tonoli-degree-sixteen/README.md): Reproducible Macaulay2 input, full-section-module presentation, exact negative normal-section rank, and lifting checks.
 
 No unrestricted proof or counterexample has been established. The original goal remains active.

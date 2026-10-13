@@ -172,4 +172,8 @@ N=Hom(I,S/I);
 rank HH^0((sheaf N)(-1))
 ```
 
-A successful value of \(7\) would still need a characteristic-zero lifting and semicontinuity argument in the Pfaffian family, and a source or proof of the required fundamental group and Picard group. A value larger than \(7\) would leave the criterion inconclusive for that model. No result for this final value is recorded here.
+A successful value of \(7\) would still need a characteristic-zero lifting and semicontinuity argument in the Pfaffian family, and a source or proof of the required fundamental group and Picard group. A value larger than \(7\) would leave the criterion inconclusive for that model. No result for this final value was obtained in batch twenty-one.
+
+## Completed follow-up
+
+Batch twenty-two completes all these steps in [the negative tangent calculation](tonoli-degree-sixteen-negative-tangent-vanishing.md) and [the simple-connectedness proof](degree-sixteen-simply-connectedness.md). A nonempty open complex Tonoli family has Hodge pair $(1,31)$, primitive Picard generator $H$, trivial fundamental group, and $H^1(T_X(-H))=0$. The criterion proved here therefore excludes every canonical Gorenstein Fano fourfold extension with ample normal bundle for those members. The earlier exploratory script and its limitations above are retained as history; the successful full-section-module calculation and lifting certificate are in [the permanent computation directory](tonoli-degree-sixteen/README.md). The completed deductions remain pending independent review.

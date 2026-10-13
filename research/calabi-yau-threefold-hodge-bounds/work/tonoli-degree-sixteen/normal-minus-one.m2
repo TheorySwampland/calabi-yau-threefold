@@ -1,0 +1,17 @@
+kk=ZZ/101;
+S=kk[x_0..x_6];
+I=value get "research/calabi-yau-threefold-hodge-bounds/work/tonoli-degree-sixteen/ideal.m2";
+C=res I;
+K=prune Ext^3(S^1/I,S^{-7});
+<< "K presentation " << betti presentation K << endl;
+A=K ** dual C_1;
+B=K ** dual C_2;
+delta=(id_K) ** transpose C.dd_2;
+<< "delta " << numRows delta << " " << numColumns delta << endl;
+a=basis(-1,A);
+b=basis(-1,B);
+<< "degree dimensions " << numColumns a << " " << numColumns b << endl;
+D=(delta*a)//b;
+<< "matrix built " << numRows D << " " << numColumns D << endl;
+DD=sub(D,kk);
+<< "kernel dimension " << numColumns DD-rank DD << endl;
