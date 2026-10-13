@@ -2,6 +2,8 @@
 
 Date: 2026-10-14. Status: a rank bound, strict proximity inequalities, and the exact cubic tensor for sequential curve blowups. Intersecting centers are allowed. These results identify a genuine remaining extension beyond the completed disjoint-center theorem; they do not establish finiteness for intersecting centers.
 
+Continuation: [two intersecting centers against an unblown block](k3-two-intersecting-to-unblown.md) and [the rank-two two-plus-one format](k3-two-plus-one-rank-bound.md) now have bounded mixed degree and finitely many smoothing classes. [Nonpositive total center square](k3-nonpositive-center-sum.md) bounds the local weighted Gram data in a larger subclass. General intersecting-center gluing remains open.
+
 ## Format
 
 Start with a smooth Picard-one Fano threefold \(V\) and a smooth anticanonical K3 surface \(S\). Successively blow up smooth connected curves

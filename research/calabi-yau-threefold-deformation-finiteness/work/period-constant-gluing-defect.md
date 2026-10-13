@@ -2,6 +2,8 @@
 
 Date: 2026-10-14. Status: an exact obstruction to continuous Hodge-flag gluing of the [zero-outer component pattern](period-constant-zero-outer.md), valid for every root normalization that contracts its unipotent node. The corresponding flat local systems do glue before specialization, with an explicitly escaping integral lattice. No theorem promoting component convergence and vanishing neck energy to the required flag continuity is proved here; consequently this does not exclude an actual degenerating VHS.
 
+Continuation, 2026-10-14: the subsequent [finite-annulus estimate](period-rank-one-collar.md) gives exponential decay of the outer arrow for rank-one unipotent monodromy. Its [application to this tree](period-constant-zero-outer-exclusion.md) now excludes an actual VHS degeneration, using polynomial Hodge-norm comparison and the surviving triple-leaf node. The conditional argument and the exact prelimit flat gluing below retain their stated scope; the later proof supplies the missing analytic input without assuming bounded transitions.
+
 ## Plane calculation
 
 Keep the integral vectors

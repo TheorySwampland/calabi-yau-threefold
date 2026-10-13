@@ -2,6 +2,8 @@
 
 Date: 2026-10-14. Status: exact formal obstruction for equivariant homogeneous deformations whose base is topologically generated in nonpositive weights for the residual \(E\)-cocharacter. This includes every mixture of the four zero-character directions and the three \(\alpha=E-u\) directions. It does not assume that their first or second local equation stays constant. Unrestricted higher-order characters remain outside the conclusion.
 
+Continuation: an [exact irreducible endpoint branch](flag-coupled-endpoint-sector.md) admits no compatible single cocharacter of this form, so actual branch compatibility does not guarantee a weight barrier. Its entire selected chart is nevertheless constant. The [five-generator merger extension](flag-coupled-merger-endpoint.md) has sharp base \(mq=0\), with that constant-chart branch and a second branch covered by the theorem below.
+
 ## Result
 
 At the integrated projective fiber \(Z_1\), retain the five formal coordinates from [the secondary local calculation](flag-coupled-secondary-local.md):

@@ -2,6 +2,8 @@
 
 Date: 2026-10-14. Status: a topological consequence of the new actual defect-annihilation identity. Every fiber of the quotient defined by continuous bounded null-potential differences supports a nonzero positive closed curve current. All but at most countably many fibers are Zariski dense. This quotient is not asserted to be an analytic space or a nef reduction.
 
+Continuation: [max gluing](quotient-null-potential-fiber.md) proves that every fiber is connected and pseudoconcave, and finite-area fibers are analytic curves. The separate [energy–transport identity](quotient-null-potential-transport.md) makes the measurable potential law injective on bounded positive representatives of one fixed class. Neither result promotes the continuous quotient to an analytic space or identifies discontinuous canonical representatives in the one-point case.
+
 ## Setting
 
 Work in the accepted rank-four residual geometry. Fix a Kähler form \(h\) with class \(H\), and normalize the smooth Calabi–Yau volume measure \(\mu\) by \(\mu(X)=1\). Let \(W\) be the three-dimensional null space, and let \(K_b^\circ\) be the relative interior of the cone of null classes admitting bounded positive potentials.

@@ -2,6 +2,8 @@
 
 Author: Lacia. Date: 2026-10-14. Status: a conditional theorem with a complete argument below; not independently reviewed.
 
+Later development: the [Galois obstruction](primitive-isotrivial-galois-obstruction.md) requires no Mumford–Tate hypothesis. For a smooth Picard-one threefold with trivial canonical bundle and finite fundamental group, every irregular Galois rational cover is of general type. Any product cover \(E\times S\dashrightarrow X\) is therefore non-Galois of degree at least three, and its Galois closure is of general type. General non-Galois product covers remain outside that obstruction.
+
 ## Result
 
 Let \(X\) be a smooth projective complex threefold with \(h^{3,0}(X)=1\). Let

@@ -4,6 +4,8 @@ Date: 2026-10-14. Status: proved period and ALE-bubble exclusions, a conditional
 
 Update, 2026-10-14: [the two-period argument](primitive-two-period-bubble.md) excludes every nonexact nonflat-cone AC bubble and sharpens the remaining scale. [The exact-bubble note](primitive-exact-bubble-obstruction.md) supplies a conditional quotient-collar obstruction, while [an actual compact Stenzel comparison](stenzel-compact-comparison.md) demonstrates unbounded neck depth outside the target very ample low-Chern stratum.
 
+Further continuation: [integral cubic transport](primitive-collapse-support.md) proves, for every smooth Kähler rescaling limit of unbounded primitive degree, that the map \(H_c^2\to H^2\), the Kähler square and the ordinary real second Chern class all vanish. It excludes every compact complex divisor without a scale or curvature-energy bound. The free ALE smoothing quotients remain compatible with these restrictions.
+
 ## Result
 
 Let \(X_i\) be smooth projective threefolds with
