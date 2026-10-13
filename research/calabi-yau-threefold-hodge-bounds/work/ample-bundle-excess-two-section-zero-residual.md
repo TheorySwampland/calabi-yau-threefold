@@ -1,5 +1,7 @@
 # Section-zero residual in the excess-two branch
 
+Continuation status: the configuration isolated here is excluded in [excess-two-singular-fiber-exclusion.md](excess-two-singular-fiber-exclusion.md), together with [excess-two-zero-locus-fiber-bound.md](excess-two-zero-locus-fiber-bound.md). The resulting arbitrary-rank presentation theorem is [ample-bundle-arbitrary-rank-bound.md](ample-bundle-arbitrary-rank-bound.md). These later deductions remain pending independent review; the reduction below is retained as a proof dependency.
+
 Date: 2026-10-14. Status: synthesis of the new deductions cited below, pending independent review. This note records the stronger remaining obstruction without assuming that a section with no divisorial zero is nowhere zero.
 
 ## Result

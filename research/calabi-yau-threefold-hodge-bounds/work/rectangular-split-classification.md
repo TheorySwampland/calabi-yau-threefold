@@ -1,0 +1,272 @@
+# Classification of split rectangular determinantal Calabi–Yau threefolds
+
+Date: 2026-10-14. Status: new deduction, pending independent review. This note concerns ordinary nonsymmetric matrices. The reduction permits arbitrary signed split-bundle weights, constant entries and forced zero entries. It does not re-audit the symmetric or alternating theorem in [mixed-sign-matrix-bound.md](mixed-sign-matrix-bound.md).
+
+## Statement
+
+Work over $\mathbf C$. Let
+
+$$
+E=\bigoplus_{j=1}^{n}\mathcal O_{\mathbf P^N}(a_j),
+\qquad
+F=\bigoplus_{i=1}^{m}\mathcal O_{\mathbf P^N}(b_i),
+\qquad A:E\longrightarrow F.
+$$
+
+Thus the entry $A_{ij}$ is homogeneous of degree $b_i-a_j$, and an entry of negative degree is zero. Fix $0\le k<\min(m,n)$. Assume that the entire scheme
+
+$$
+X=D_k(A)=V(I_{k+1}(A))\subset\mathbf P^N
+$$
+
+is a nonempty smooth connected threefold, has the positive expected codimension $(m-k)(n-k)$, and satisfies $\omega_X\simeq\mathcal O_X$.
+
+**Theorem.** After cancelling constant matrix pivots, precisely the following alternatives remain:
+
+* The rank threshold is zero. Then $X$ is a complete intersection. After removing its linear equations, its multidegree is one of $(5)$, $(2,4)$, $(3,3)$, $(2,2,3)$ or $(2,2,2,2)$.
+* The matrix is $3\times3$, the threshold is one, the ambient space is $\mathbf P^7$, and, up to transpose and permutation, its row degrees are $(1,1,2)$ with constant column weights.
+* The matrix is $4\times4$ with linear entries, the threshold is two, and the ambient space is $\mathbf P^7$.
+* The matrix is $5\times5$ with linear entries, the threshold is one, and the ambient space is $\mathbf P^{19}$.
+
+In particular, a nonsquare matrix always reduces to the complete-intersection alternative. Each of the three other alternatives has Picard number at least two. Consequently, if $\rho(X)=1$, then $X$ is one of the five ordinary complete-intersection types and
+
+$$
+\boxed{h^{2,1}(X)\le101.}
+\tag{1}
+$$
+
+The original matrix size and ambient dimension can still be enlarged by redundant constant pivots and linear equations. These operations introduce no new polarized threefold. The classification is of the resulting varieties, not of all redundant presentations.
+
+## Algebraic reduction
+
+Write $S=\mathbf C[x_0,\ldots,x_N]$ and $\mathfrak m=(x_0,\ldots,x_N)$. A nonzero constant entry has $b_i=a_j$ and is a homogeneous invertible pivot. Polynomial row and column operations remove its row and column and lower the rank threshold by one. The Schur-complement entries retain the degrees $b_p-a_q$. Iterating gives
+
+$$
+I_{k+1}(A)=I_{k'+1}(A'),
+\qquad
+m'=m-p,\quad n'=n-p,\quad k'=k-p,
+\tag{2}
+$$
+
+where every entry of $A'$ belongs to $\mathfrak m$. Here $p$ is the rank of the constant matrix $A(0)$. Nonemptiness implies $p\le k$. The expected codimension is unchanged. From now on rename the reduced data $A,m,n,k$.
+
+We use three standard determinantal facts: the generic rank ring is Cohen–Macaulay of codimension $(m-k)(n-k)$; its free resolution remains exact under a specialization having that codimension; and, for $k>0$, the generic rank ring is Gorenstein exactly when $m=n$. Precise references are [Bruns–Vetter, *Determinantal Rings*, Corollary 5.17, Theorem 3.5 and Corollary 8.9](https://www.home.uni-osnabrueck.de/wbruns/brunsw/detrings.pdf).
+
+Here is the additional consequence of specialization that will control signed weights. Take a minimal free resolution of the generic ring over $\mathbf C[z_{ij}]$. Its differential entries have zero constant term. Substitute $z_{ij}=A_{ij}(x)$; since every $A_{ij}\in\mathfrak m$, every specialized differential still has entries in $\mathfrak m$. Expected codimension gives exactness, so the specialized resolution is minimal at the homogeneous maximal ideal. In particular:
+
+1. $R=S/I_{k+1}(A)$ is Cohen–Macaulay of dimension four.
+2. Its Cohen–Macaulay type equals the type of the generic rank ring.
+3. **Every one of the $\binom m{k+1}\binom n{k+1}$ specified minors remains a nonzero minimal generator.**
+
+The third assertion is stronger than merely saying that the minors generate the ideal. A vanished or redundant generator would contradict minimality and exactness of the specialized complex. No positivity of the allowed matrix-entry degrees was assumed in obtaining it.
+
+Depth four implies that the ideal is saturated and that
+
+$$
+R_d=H^0(X,\mathcal O_X(d)),
+\qquad
+H^1(X,\mathcal O_X(d))=H^2(X,\mathcal O_X(d))=0
+\quad(d\in\mathbf Z).
+\tag{3}
+$$
+
+The canonical module is therefore
+
+$$
+\omega_R=\bigoplus_dH^0(X,\omega_X(d))\simeq R.
+$$
+
+Thus $R$ is Gorenstein. The equality of types now forces
+
+$$
+\boxed{k=0\quad\text{or}\quad m=n.}
+\tag{4}
+$$
+
+This is the obstruction specific to rectangular matrices. It uses the cone vertex, although $X$ itself is smooth. Applying only adjunction on $X$ would miss this obstruction.
+
+## Complete-intersection alternative
+
+If $k=0$, the ideal is generated by the $mn$ entries and has height $mn$. These entries form a homogeneous regular sequence. After removing linear equations, write their remaining degrees as $d_1,\ldots,d_c\ge2$. Adjunction in $\mathbf P^{c+3}$ gives
+
+$$
+\sum_{i=1}^c(d_i-1)=4.
+\tag{5}
+$$
+
+The five partitions of four give exactly the five types in the theorem. Lefschetz gives $h^{1,1}=1$. The tangent-normal sequence gives
+
+$$
+e(X)=\frac{\prod_i d_i}{3}
+\left(c+4-\sum_i d_i^3\right),
+\qquad h^{2,1}=1-\frac{e(X)}2.
+$$
+
+| Multidegree | Linear span | Degree | $h^{2,1}$ |
+| --- | --- | --- | --- |
+| $(5)$ | $\mathbf P^4$ | $5$ | $101$ |
+| $(2,4)$ | $\mathbf P^5$ | $8$ | $89$ |
+| $(3,3)$ | $\mathbf P^5$ | $9$ | $73$ |
+| $(2,2,3)$ | $\mathbf P^6$ | $12$ | $73$ |
+| $(2,2,2,2)$ | $\mathbf P^7$ | $16$ | $65$ |
+
+## Square-format bound
+
+Suppose $k>0$, so $m=n$. Put
+
+$$
+s=m-k,\qquad D=\sum_{i=1}^m b_i-\sum_{j=1}^m a_j.
+$$
+
+Smoothness forces the rank to equal $k$ everywhere on $X$: at a point of smaller rank, all first derivatives of its defining $(k+1)$-minors vanish. The kernel $K$ and cokernel $C$ along $X$ are consequently bundles of rank $s$. The normal bundle is
+
+$$
+N_{X/\mathbf P^N}\simeq K^*\otimes C,
+\qquad
+\det N\simeq(\det C\otimes\det K^*)^s
+\simeq\mathcal O_X(sD).
+$$
+
+Since $N=s^2+3$, adjunction gives
+
+$$
+sD=s^2+4,
+\qquad s\in\{1,2,4\}.
+\tag{6}
+$$
+
+Set $t=k+1$. Each specified $t$-minor is nonzero by the minimal-specialization argument. Every nonzero term in it is a product of $t$ entries of positive degree, so every minor has degree at least $t$. The degree of the minor indexed by row set $I$ and column set $J$ is
+
+$$
+\delta_{I,J}=\sum_{i\in I}b_i-\sum_{j\in J}a_j.
+$$
+
+Averaging over all pairs of $t$-element subsets gives
+
+$$
+\frac{1}{\binom mt^2}\sum_{I,J}\delta_{I,J}
+=\frac{tD}{m}\ge t.
+$$
+
+Hence $D\ge m=s+k$. Together with (6), this yields the decisive bound
+
+$$
+\boxed{sk\le4.}
+\tag{7}
+$$
+
+This averaging argument is valid even when some allowed entry degrees are negative: such entries are zero, while the nonzero-minor conclusion ensures that every minor has at least one surviving product.
+
+If $sk=4$ and $s>1$, the average equals the lower bound, so every $t$-minor has degree exactly $t$. Here $t<m$. Comparing two row subsets differing in one index shows that all $b_i$ are equal; comparing column subsets shows that all $a_j$ are equal. Their common difference is $D/m=1$. Thus all entries have degree one. The equality cases are precisely
+
+$$
+(s,k,m,N)=(2,2,4,7),\qquad(4,1,5,19).
+\tag{8}
+$$
+
+## Exclusion of a smooth nontrivial determinant hypersurface
+
+When $s=1$, one has $N=4$ and $k=m-1\ge1$. The lower-rank locus is cut out by $I_{m-1}(A)$, whose determinantal height is at most four. This homogeneous ideal is proper because every matrix entry vanishes at the cone vertex. Its projective zero locus in $\mathbf P^4$ is therefore nonempty. At every such point the derivatives of $\det A$ vanish. The determinant hypersurface is singular, contradicting the hypothesis.
+
+Thus the only smooth quintic arising in this branch is the already treated rank-zero, $1\times1$ case. In particular, resolving a singular determinantal quintic is a different construction from the smooth rank locus assumed here.
+
+## The remaining $3\times3$ format
+
+The only case not covered by (8) is
+
+$$
+(s,k,m,N,D)=(2,1,3,7,4).
+\tag{9}
+$$
+
+First, no entry can be identically zero. Suppose after relabelling that $A_{11}=0$. Consider the projective scheme $Y$ defined by
+
+$$
+A_{12}=A_{13}=A_{21}=A_{31}=0,
+\qquad
+A_{22}A_{33}-A_{23}A_{32}=0.
+\tag{10}
+$$
+
+These are at most five homogeneous equations of positive degree in $\mathbf P^7$; zero equations can be omitted. Hence $Y$ is nonempty. It lies in $X$. At a rank-zero point of $Y$, all minor derivatives vanish. At a rank-one point, choose a nonzero pivot $A_{ij}$ in the lower-right $2\times2$ block. The rank-one equations locally become the four entries of the residual $2\times2$ Schur complement. Its entry corresponding to position $(1,1)$ is
+
+$$
+-\frac{A_{1j}A_{i1}}{A_{ij}}.
+$$
+
+Both numerator factors vanish on $Y$, so its differential is zero there. The four local equations have Jacobian rank at most three, whereas $X$ has codimension four. This again contradicts smoothness.
+
+Thus every entry is nonzero, and after constant cancellation every entry degree is at least one. Write these additive degrees as
+
+$$
+b_i-a_j=u_i+v_j,
+\qquad u_i\ge0,\quad v_j\ge1,
+\qquad\sum_i u_i+\sum_jv_j=4,
+$$
+
+by subtracting the smallest row weight. There is only one unit beyond the three mandatory units in the $v_j$. Consequently the degree matrix consists of linear entries with exactly one quadratic row or one quadratic column. Transpose exchanges these two descriptions.
+
+## Picard obstruction in the three remaining format types
+
+### A quadratic row
+
+Normalize the $3\times3$ case as
+
+$$
+A:\mathcal O^{\oplus3}\longrightarrow
+\mathcal O(1)^{\oplus2}\oplus\mathcal O(2).
+$$
+
+On $X$ the map has constant rank one. Its image line bundle $L$ is a quotient of $\mathcal O_X^{\oplus3}$, defining a morphism
+
+$$
+f:X\longrightarrow\mathbf P^2,
+\qquad L=f^*\mathcal O_{\mathbf P^2}(1).
+$$
+
+This morphism is nonconstant. Otherwise the two linear rows would each be proportional, on $X$, to a fixed vector in $\mathbf C^3$. The proportionality relations are linear forms. By saturation and (3), no nonzero linear form vanishes on $X$, since its ideal is generated by minors of degree at least two. Thus the same proportionality holds on the ambient space, and the minors between the two linear rows vanish identically. That contradicts their minimality proved above.
+
+Therefore $L$ is nef and numerically nontrivial, but $L^3=0$ because $f$ maps to a surface. If $\rho(X)=1$, any numerically nontrivial nef divisor is a positive numerical multiple of an ample divisor and has positive cube. This contradiction proves
+
+$$
+\rho(X)\ge2.
+\tag{11}
+$$
+
+This direct argument is enough for the rank-one theorem; it does not depend on a published Hodge-number table for the degree-seventeen model.
+
+### A linear $4\times4$ matrix
+
+The general rank-at-most-two locus of a $4\times4$ linear matrix in $\mathbf P^7$ is the degree-twenty Gulliksen–Negård threefold, with $(h^{1,1},h^{2,1})=(2,34)$; see [Kapustka–Kapustka, *A cascade of determinantal Calabi–Yau threefolds*, Theorem 3.8 and Proposition 3.10](https://arxiv.org/pdf/0802.3669).
+
+This applies to every smooth expected-codimension member of the format. Matrices form an irreducible affine space, and the locus where the rank scheme is smooth of the expected dimension is a nonempty Zariski-open set. Expected-codimension perfection gives a flat family there (equivalently, the same specialized free resolution gives the same Hilbert polynomial). Its universal family is smooth and proper, so its Hodge numbers are constant. Thus all these members have Picard number two.
+
+### A linear $5\times5$ matrix
+
+Here the matrix defines a linear map $\mathbf C^{20}\to\operatorname{Mat}_{5\times5}(\mathbf C)$. It is injective: a nonzero kernel vector would give a projective rank-zero point of $X$, which is singular. Hence $X$ is a smooth linear section of the rank-one Segre variety
+
+$$
+\mathbf P^4\times\mathbf P^4\hookrightarrow\mathbf P^{24}
+$$
+
+by a $\mathbf P^{19}$. Equivalently,
+
+$$
+X=(1,1)^5\subset\mathbf P^4\times\mathbf P^4.
+$$
+
+Lefschetz for these ample divisors gives $h^{1,1}=2$. Its Euler characteristic is $-100$, giving $h^{2,1}=52$; the Chern calculation is recorded in [determinantal-reflection.md](determinantal-reflection.md). This completes the proof of the classification and of (1).
+
+## Consequence and boundary
+
+The three non-complete-intersection degrees are $17$, $20$ and $70$. For the first, Porteous gives
+
+$$
+\deg X=c_2(F)^2-c_1(F)c_3(F)=5^2-4\cdot2=17.
+$$
+
+For the second it gives $6^2-4\cdot4=20$. The Segre section has degree $\binom84=70$. Thus every threefold in the theorem has degree at most $70$ and belongs to one of eight fixed construction families. The known Hodge pair for the quadratic-row family is $(2,58)$, as recorded explicitly in [Honma–Manabe, Table 5](https://arxiv.org/pdf/1810.03685#page=22). Consequently the full class, even without the Picard-rank-one assumption, also satisfies $h^{2,1}\le101$.
+
+The new part of the deduction is exhaustion with arbitrary signed weights and arbitrary rectangular size: constant cancellation, preservation of minimal generators and type, the averaged-minor inequality, and the zero-entry singularity obstruction. The standard example families and their individual Hodge numbers are not new.
+
+The hypotheses exclude nonsplit presenting bundles, weighted projective ambient spaces, extra equations imposed on a larger rank locus, failure of expected codimension, a selected component of the rank scheme, and resolutions of singular rank schemes. No presentation theorem for an arbitrary Picard-rank-one Calabi–Yau threefold has been established. The unrestricted Hodge-bound problem remains open here.

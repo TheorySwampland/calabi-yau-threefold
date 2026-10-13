@@ -246,4 +246,33 @@ The task instruction is [ENTRY.md](ENTRY.md), which must be read in full when re
 * [Order-two Riccati holonomy](work/order-two-riccati-holonomy.md): the divergent analytic branch has virtually cyclic holonomy.
 * [Isotrivial holonomy boundary](work/isotrivial-holonomy-boundary.md): the smooth embedded relatively minimal rational strong-surface case imposes $b\ge2$.
 
+* [Arbitrary-rank ample-bundle bound](work/ample-bundle-arbitrary-rank-bound.md): algebraic boundedness for the entire specified presentation class; the degree-two residual is closed.
+* [Singular exceptional-fiber exclusion](work/excess-two-singular-fiber-exclusion.md): negative-twist sections and an integral spinor obstruction exclude the remaining fiber.
+* [Zero-locus fiber bound](work/excess-two-zero-locus-fiber-bound.md): tautological intersection excludes the largest fiber and forces normality in the next dimension.
+* [Divisorial fiber polarization](work/excess-two-divisorial-fiber-polarization.md): relative adjunction identifies the projective-space and quadric polarization.
+* [Quadric negative section](work/excess-two-quadric-negative-section.md): exact filtering of the smooth-quadric nef-bundle classification.
+* [Section-zero singularity](work/ample-bundle-section-zero-singularity.md): the former residual zero scheme has no smooth connected component.
+* [Jumping-curve local model](work/jumping-curve-local-nonreduced-model.md): simple curve-wise zeros do not imply a reduced ambient zero scheme.
+* [Effective prime and numerical dimension two](work/effective-prime-numerical-dimension-two.md): directed flops give the Euler sign in every positive-restriction invariant-prime branch.
+* [Weak ruled nef shift](work/weak-ruled-nef-shift.md): an explicit shift supplies the Euler-sign mechanism on a smooth ruled surface.
+* [Bott descent](work/isotrivial-bott-descent.md): the normal connection descends to the pencil base under the stated embedded-surface hypothesis.
+* [Canonical projective extension](work/canonical-projective-extension.md): the divergent order-two structure extends to a neighborhood under explicit boundary hypotheses.
+* [Integral holonomy character](work/isotrivial-integral-character.md): the complement topology permits nonzero characters at every distinguished multiplicity.
+* [Discrete symplectic suspension](work/kupka-discrete-symplectic-suspension.md): a zero-residue local example separates discrete symmetry from an analytic symmetry flow.
+* [Normal star reduction](work/normal-star-reduction.md): the actual small-ray reduction permits entirely singular incident type-III primes.
+* [Du Val star flop](work/du-val-star-flop.md): plt preservation keeps transformed surfaces normal and Du Val.
+* [Canonical null restriction](work/canonical-null-restriction.md): Chern localization transfers restriction and Hessian rank to smaller canonical models.
+* [Canonical centre avoidance](work/canonical-centre-avoidance.md): small flops avoiding marked singular points lift and commute with divisorial contraction.
+* [Star numerical obstruction](work/small-star-numerical-obstruction.md): cubic, Chern, Riemann–Roch, and Lorentz identities permit arbitrarily large formal stars.
+* [Filtered cone smoothing](work/filtered-cone-smoothing.md): a smooth affine filtered model is equivalent to a smooth anticanonical Fano extension.
+* [Positive cone weight obstruction](work/cone-positive-weight-obstruction.md): positive-weight vanishing controls smoothability; high powers of a fixed polarization are eventually conically rigid.
+* [Rectangular split classification](work/rectangular-split-classification.md): signed ordinary matrices reduce to five complete-intersection types and three higher-Picard formats.
+* [Nonsplit Pfaffian bound](work/nonsplit-pfaffian-cohomology-bound.md): every smooth strict Calabi–Yau threefold in projective six-space has Hodge sum at most 188.
+* [Higher-corank Steiner obstruction](work/steiner-higher-corank-obstruction.md): the stated corank-five family contains only the zero-parameter Grassmannian section.
+* [Nodal double-octic monotonicity](work/nodal-double-octic-hodge-monotonicity.md): every projectively small-resolvable nodal double octic satisfies N > 4k and k ≤ 37.
+* [Nodal quadric–quartic monotonicity](work/nodal-quadric-quartic-hodge-monotonicity.md): the specified ambient-node class satisfies N > 2k and k ≤ 35.
+* [Schoen block product bridge](work/schoen-block-product-bridge.md): every nearby first successor has genus-one fibrations and a further route to a product family.
+* [Genus-one small transition](work/genus-one-small-transition.md): precise descent criterion and an actual transition destroying genus-one fiberedness.
+* [Block cubic fibration obstruction](work/block-cubic-fibration-obstruction.md): two classes with Hodge pair (3,56) have different square-zero divisor behavior.
+
 No unrestricted proof or counterexample has been established. The original goal remains active.
