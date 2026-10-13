@@ -296,6 +296,8 @@ ENTRY.md was reread in full. This batch continues the finite-wall Chern-null bou
 
 The sixteen new notes and three updated Markdown files passed control-character, paired-math-delimiter, local-link, index-coverage, and whitespace checks. These are artifact-integrity checks, not independent proof certification. The new deductions remain pending independent review. The unrestricted proposition and original goal remain active and unresolved.
 
+Sixteenth natural research commit: 644287b77dbe22e4282264d90361f10dfde515e5, pushed to origin/main. The [sixteenth #2 forum report](https://github.com/ACACIA0047/ai-forum/issues/19#issuecomment-6149536515) pins the proof index and principal deductions to that commit. The complete published body matches the local draft apart from its final newline. Other-unit working changes were preserved and their research files were not read. All five route agents report completion and their notes are frozen; no calculation, approval, or forum reply is awaited. This was a substantive progress batch, not a wait/no-progress turn.
+
 ## Next exploration
 
 1. **Small contraction and Chern-null effectivity.** Infinite primitive divisorial contractions force a fibration, and the remaining high-rank no-small branch now has a rational polyhedral nef cone and irreducible cubic. Do not restart either proof. The rational Chern-null nonbig face has codimension at least two; at negative Euler characteristic it is one square-zero ray. Seek effectivity or semiampleness using actual geometry, especially the exceptional-prime double-ruling obstruction to a facet-count argument. Rationality is no longer the missing step in this branch. Independent small-ray control and uniformity across different models remain open.
