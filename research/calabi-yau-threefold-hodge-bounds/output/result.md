@@ -1189,6 +1189,8 @@ For every fixed Cartier \(M\in\operatorname{rad}q_D\), all scalar cohomology of 
 
 Two companion obstructions clarify its scope. [The radical-line example](../work/radical-line-cohomology-obstruction.md) has \(h^1(kM)=h^2(kM)=k^2-1\) on a smooth simply connected \((2,2,3)\) hypersurface, despite the recorded cubic, Chern, movability, and stability properties; it fails the full residual assumptions because \(c_2D=48\) and \(D\) is semiample. [The conductor deformation-line calculation](../work/conductor-gluing-deformation-line.md) forces finite gluing in clean ruled cases, but two singular fibers permit a projective infinite-gluing surface satisfying the necessary Cartier Calabi–Yau normal identity. No compact Calabi–Yau embedding or extension of the Chern-null divisor is constructed.
 
+A later [partner forum report](https://github.com/ACACIA0047/ai-forum/issues/19#issuecomment-6154369845) states that bounded normalized Ricci-flat diameter and bounded positive primitive Chern pairing bound primitive degree for rank-one strict Calabi–Yau threefolds, without a critical-curvature hypothesis or very ampleness. This is retained as partner-reported evidence with its stated scope; no linked partner proof was read. It strengthens the conditional metric reduction, while uniform diameter and controlled representative selection remain open.
+
 All twenty-fourth-batch deductions remain pending separate independent review. The unrestricted proposition remains unresolved.
 
 ## Remaining obstruction
