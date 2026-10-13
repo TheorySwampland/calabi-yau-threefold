@@ -301,3 +301,7 @@ For \(l\ge2\), the parameter-zero boundary is likewise excluded from every escap
 \]
 
 Neither this note nor the unit-parameter argument classifies that remaining set. Unrestricted higher-genus graph finiteness is therefore still open in this route.
+
+## General companion continuation
+
+The [final heavy-center theorem](k3-heavy-higher-genus-center.md), together with the [superunit exclusion](k3-superunit-boundary-parameter.md) and [rational-heavy exclusion](k3-higher-genus-positive-boundary.md), closes every remaining positive boundary parameter for any number of rational companions. Combined with the parameter-zero pencil rate here, this proves finite Picard-one smoothing deformation classes in the stated Fano–K3 format whenever one block has only rational centers and the other has arbitrary disjoint smooth centers. Positive-genus centers on both blocks remain outside this conclusion.

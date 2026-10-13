@@ -361,3 +361,9 @@ These estimates still do not bound
 \tag{36}
 \]
 In particular, (19) supplies integrability, rather than pointwise decay, of the moving Dirichlet energy. Equation (24) controls the ambient fixed measure \(\mu\), and (27) controls only the negative part in supremum norm. Neither permits integration of \(v_t\) against arbitrary varying mixed Monge–Ampère measures without an additional uniform-integrability argument. The missing acceleration-Hessian estimate, or comparable uniform coercivity through collapse, remains separate.
+
+## Subsequent development
+
+The boundary limit selected here is now [canonical](quotient-null-canonical.md): on the stated bounded-representative domain it is independent of the Kähler approach, homogeneous, and automorphism-equivariant. [Canonical square](quotient-null-canonical-square.md) identifies its whole-family square limit; [woven square](quotient-null-woven-square.md) gives woven structure when the null class is integral or rational. These conclusions do not supply transverse regularity or equality with the orbit square.
+
+Using that selected limit and the additional boundary energy control, [Ricci multiplier](quotient-null-ricci-multiplier.md) strengthens the integrability statement above to moving Dirichlet-energy decay along the whole family. It also constructs positive approximate multipliers with vanishing complementarity: bounded mass yields a generalized finite multiplier along a subsequence, while unbounded mass yields a normalized positive closed current on the \(c_2\) ray. [Boundary obstacle](quotient-null-boundary-obstacle.md) states the constrained variational inequality, and [boundary regularity](quotient-null-boundary-regularity.md) proves that the limiting multiplier source is necessarily nonzero for every Kähler approach form. A uniform multiplier mass bound and the acceleration-Hessian estimate remain open.

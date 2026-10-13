@@ -203,3 +203,7 @@ For the stated extension \(0<c_2(X_i)H_i\le C\), equation (7) still tends to zer
 The proof uses four distinct inputs: the rank-one topology of a compact Kähler threefold; Chern–Weil and noncollapsed Einstein compactness; the unpolarized Chen–Donaldson \(L^1\)-flat orbifold result and codimension-four energy gap; and Zhou's obstruction to a Weinstein filling of a nontrivial higher-dimensional spherical quotient contact link.
 
 The remaining global possibility is normalized diameter divergence. In particular, the exact Stenzel-type bubbles discussed in [the preceding note](primitive-exact-bubble-obstruction.md) are not excluded in a diameter-divergent sequence. The theorem gives a necessary escape mechanism for any degree-unbounded primitive sequence, not a proof that such a sequence exists or that all normalized diameters are bounded.
+
+## Collapse continuation
+
+The [curvature-collapse continuation](primitive-collapse-curvature.md) shows that a degree-divergent sequence must also satisfy \(D_i^2\sup|\mathrm{Rm}_{g_i}|\to\infty\). Finite fundamental group and the symplectic collapse theorem exclude bounded sectional curvature after diameter normalization. A separate intersection argument excludes unwrapped negative transverse cycles over closed positive-area curves. Neither result controls collapse with unbounded curvature, open bases or transverse-cycle monodromy.

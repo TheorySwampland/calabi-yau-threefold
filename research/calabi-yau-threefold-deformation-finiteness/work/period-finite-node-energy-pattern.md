@@ -18,9 +18,9 @@ Two choices are available:
 | \(\Phi_{10}\) | \((1/10,13/10)\) | \((9/10,17/10)\) |
 | \(\Phi_{12}\) | \((1/12,17/12)\) | \((11/12,19/12)\) |
 
-Here \(A=\operatorname{pardeg}E^{3,0}\) and \(B=\operatorname{pardeg}E^{2,1}\). Both components have nonzero outer arrow, so neither has a fixed part. The [mixed four-cluster calculation](period-mixed-four-cluster.md) additionally supplies an integral four-positive-transvection tuple with characteristic polynomial \(\Phi_{10}\), a unimodular vanishing basis, and compatible real polarization signs. Matching that particular tuple to the first component is still an inverse-monodromy question.
+Here \(A=\operatorname{pardeg}E^{3,0}\) and \(B=\operatorname{pardeg}E^{2,1}\). Both components have nonzero outer arrow, so neither has a fixed part. Correction, 2026-10-14: the order-ten integral tuple in [the mixed four-cluster calculation](period-mixed-four-cluster.md) and the later actual family block have the opposite signed finite class from the first component here. The [corrected phase convention and Hodge exclusion](period-actual-finite-cluster.md#hodge-exclusion) exclude CY-type realization of those integral leaf tuples; they cannot be matched to this real construction.
 
-Thus positive conifold count, local real polarization, fixed-part detection, and conservation of each Higgs-arrow energy do not on their own exclude this type of boundary. A proof for the original ten-puncture family must add information about its transported integral tuple or an additional global condition.
+Thus positive conifold count, fixed-part detection, and conservation of each Higgs-arrow energy permit this real boundary pattern. The precise signed real finite class supplies additional information: it already separates this pattern from the actual integral leaf treated in the linked exclusion. Other transported integral tuples and further degeneration require separate analysis.
 
 ## Construction on a root stack
 
@@ -163,7 +163,7 @@ Every number in (11) is nonnegative. Thus the local harmonic bundle and its vari
 \tag{12}
 \]
 
-respectively. The second list is the negative of the first, modulo one, on each Hodge summand. Both lists have four distinct eigencharacters. Consequently the node monodromies have characteristic polynomial \(\Phi_m\) and are inverse up to a real polarization-preserving conjugation. Their extended polarized Hodge flags can also be identified: first use transitivity of the real symplectic group on this period domain and then match the specified eigencharacter on each Hodge line. This is stronger than equality of their complex characteristic polynomials.
+respectively. These are positive parabolic weights; the period-action eigencharacter is \(e^{+2\pi i\alpha}\), as derived in [the phase convention](period-actual-finite-cluster.md#phase-convention). The second list is the negative of the first, modulo one, on each Hodge summand. Both lists have four distinct eigencharacters. Consequently the node monodromies have characteristic polynomial \(\Phi_m\) and are inverse up to a real polarization-preserving conjugation. Their extended polarized Hodge flags can also be identified: first use transitivity of the real symplectic group on this period domain and then match the specified eigencharacter on each Hodge line. This is stronger than equality of their complex characteristic polynomials.
 
 ## Energy and zero count
 
@@ -200,4 +200,4 @@ Thus the additional outer zero and one middle zero may be accounted for at such 
 
 The constructions prove that both components exist separately as polarized real variations, that their node data can be identified inversely, and that all required degree, divisor, and energy sums agree. They do not prove that these components occur as a degeneration of \(\rho_n\), that their representations preserve compatible integral lattices, or that the pair smooths through the prescribed ten-puncture representation. A VHS gluing or smoothing theorem with those additional constraints has not been supplied.
 
-The explicit \(\Phi_{10}\) integral cluster in [the companion note](period-mixed-four-cluster.md) narrows the arithmetic issue but does not remove it: its occurrence as a transported cluster for unbounded \(n\), and the monodromy of the complementary component, remain to be determined. The earlier [identity-tail exclusion](period-identity-tail-neck.md) is unaffected. Any occurrence for the prescribed family would have to use a different degeneration, with component groups that escape the two subgroup congruences used there.
+The explicit \(\Phi_{10}\) integral cluster in [the companion note](period-mixed-four-cluster.md) and the [actual transported block](period-actual-finite-cluster.md) have the opposite signed finite class from this first component and admit no CY-type VHS on the entire four-conifold leaf. The real constructions in this note therefore remain separate examples, not candidates realizing those particular integral tuples. This does not exclude other transported clusters or further stable degeneration. The earlier [identity-tail exclusion](period-identity-tail-neck.md) is unaffected.

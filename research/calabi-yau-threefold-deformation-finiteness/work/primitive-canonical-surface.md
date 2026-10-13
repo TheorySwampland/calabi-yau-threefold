@@ -134,3 +134,5 @@ If \(S_k\) were a smooth divisor representing the primitive ample generator of a
 or \(U\le2\), contradicting \(U=12k+9\). In fact, the more general threefold inequality in that note excludes a primitive divisor extension to any smooth Picard-one threefold whose restriction of the divisor class equals \(K_{S_k}\).
 
 This example removes a possible surface-only route to a degree bound: the Chern identity, simple connectedness, canonical primitivity and canonical very ampleness all coexist with unbounded degree. The ambient elementary transform detects additional information and excludes this family. It does not show that every candidate canonical surface carries a pencil violating the inequality, and it does not construct any new Calabi–Yau threefold.
+
+The [small-Chern bundle comparison](primitive-small-chern-bundle.md) further equips every member with a canonical-slope-stable rank-three bundle of first Chern class zero and second Chern number twelve. Even the existence of a bundle with these restricted-tangent numerical properties does not force bounded canonical degree; the actual ambient tangent sequence remains additional information.

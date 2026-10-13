@@ -205,3 +205,9 @@ J_t\!\left(\frac{\chi_t+\chi_0}{2}\right)
 Apply the uniform \(D+tH\) version of (6) to \(v=\phi_t-\phi_0\). Its mean is zero. This proves (15), and (16) follows distributionally. \(\square\)
 
 The positive current \(P_0\) is unique as the limit of this Ricci-flat family and as the normalized boundary maximizer. This does not assert uniqueness of all positive currents in the class \(D\). It also does not prove continuity or smoothness of \(\phi_0\), nor fixed-metric control of the acceleration Hessian or of the CR defect of the measured line.
+
+## Subsequent development
+
+[Canonical current](quotient-null-canonical.md) proves that this boundary maximizer is independent of the Kähler approach, homogeneous in \(D\), and automorphism-equivariant on the stated domain of relative-interior null classes admitting bounded positive representatives. [Canonical square](quotient-null-canonical-square.md) upgrades the strong Sobolev convergence here to whole-family square convergence and defines the corresponding canonical \(c_2\)-current. For integral or rational \(D\), [woven square](quotient-null-woven-square.md) additionally proves that every bounded positive representative has a woven square; no irrational-class extension or equality with the orbit square is asserted.
+
+The maximizer remains constrained by positivity. [Boundary obstacle](quotient-null-boundary-obstacle.md) gives its exact variational inequality, while [boundary regularity](quotient-null-boundary-regularity.md) proves that its mixed-Hessian defect is nonzero for every Kähler approach form in the residual setting. Thus the smooth \(\Gamma_2\) solution cannot be identified with this positive maximizer. [Ricci multiplier](quotient-null-ricci-multiplier.md) supplies positive approximate multipliers and bounded-mass or normalized closed-\(c_2\)-current alternatives; it does not establish a finite multiplier or regularity of \(P_0\).

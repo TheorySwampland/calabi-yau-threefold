@@ -263,3 +263,7 @@ E(W+vX)+\varepsilon^2=0.
 For \(\varepsilon\ne0\), eliminate \(E\). The gradient of the remaining hypersurface in \((z,W,v,X)\) is \((W,z,0,2\varepsilon X)\); its vanishing contradicts the constant term \(\varepsilon^2\). Its defining quadratic is irreducible, so the generic fiber is integral as well.
 
 These are local comparisons, not global deformations of \(Z_1\). They explain the logical boundary of the tangent calculation. An all-order condition such as both actual equations belonging to the square of the spatial coordinate ideal after one compatible base-preserving coordinate change would retain a singular section and obstruct smoothing. Membership only to first parameter order, or in the square of an ideal also containing the deformation parameter, does not give that condition. No such all-order global invariant is proved here.
+
+## Secondary continuation
+
+The [secondary local calculation](flag-coupled-secondary-local.md) now controls all second-order global companions whose first tangent lies in the complete four-dimensional zero-character tangent quotient: every such lift is locally trivial at this germ. This uses the four pure squares, six mixed terms and the full first-order restriction already proved here. It does not control other first-order characters or orders three and higher.

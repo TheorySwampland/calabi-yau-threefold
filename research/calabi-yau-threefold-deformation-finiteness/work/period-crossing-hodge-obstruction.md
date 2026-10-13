@@ -94,3 +94,7 @@ The statement also permits internal marking changes while this side remains in a
 Consequently any hypothetical sequence with \(\ell(\delta)\to0\) must also degenerate the constant side. Arbitrary further degeneration of the other side is irrelevant to this conclusion. No positive lower bound for \(\ell(\delta)\) without the constant-side compactness condition is proved here.
 
 The [crossing construction](period-crossing-building.md) remains useful despite this Hodge obstruction: bounded character and a quasi-unipotent node do not themselves force a fixed part. The additional zero-parabolic-cohomology and monodromy-kernel argument is essential for this particular component. It does not classify all crossing components or show that all their possible further decompositions have zero outer energy.
+
+## Further degeneration continuation
+
+The [constant-group congruence](period-crossing-congruence.md) and [parabolic tree formula](period-tree-parabolic-index.md) force every component away from the \(Q\)-root to have zero outer Higgs arrow. The [root-node analysis](period-constant-root-pair.md) excludes every positive-energy root with a two-conifold branch; only two retained conifolds and one three-conifold branch remain. Its middle arrow is invertible, but its own group kernel and positivity of the full constant side's outer energy remain unproved. This sharpens, without completing, the further-degeneration problem.

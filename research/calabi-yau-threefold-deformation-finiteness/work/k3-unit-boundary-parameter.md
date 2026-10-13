@@ -156,3 +156,7 @@ contradicting integrality of \(C^2\). This excludes the final case and proves
 \]
 
 The conclusion is valid for any number of disjoint rational companions and requires only \(K>0\), rather than the stronger \(K\ge4\) available in the matched format. It is an additional boundary restriction, not a proof of unrestricted higher-genus graph finiteness.
+
+## Remaining parameter continuation
+
+The [superunit argument](k3-superunit-boundary-parameter.md) excludes \(\lambda>1\). For \(0<\lambda<1\), the [rational-heavy argument](k3-higher-genus-positive-boundary.md) and [last higher-genus heavy-center exclusion](k3-heavy-higher-genus-center.md) now close the residual graph sector. The resulting theorem allows arbitrary disjoint smooth centers opposite an all-rational block, within the same projective normal-matched Fano–K3 smoothing format.

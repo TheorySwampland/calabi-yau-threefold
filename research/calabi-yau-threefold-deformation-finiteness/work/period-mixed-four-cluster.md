@@ -1,6 +1,8 @@
 # Mixed four conifold components can have positive outer energy
 
-Date: 2026-10-14. This gives an explicit integral four-transvection tuple with finite-order node and locally compatible CY polarization signs, and constructs real polarized CY-type variations with that local data and positive outer energy. The constructed variation is not identified with the integral tuple or with a transported cluster of the [ten-puncture family](period-mum-content-counterfamily.md).
+Date: 2026-10-14. This gives an explicit integral four-transvection tuple with a finite-order node, and separately constructs real polarized CY-type variations with positive outer energy. The integral tuple and the order-ten real construction have opposite signed finite conjugacy classes. The corrected degree obstruction excludes CY-type realization of the integral tuple.
+
+Correction, 2026-10-14: the [phase convention and Hodge exclusion](period-actual-finite-cluster.md#hodge-exclusion) use period-action eigenvalue \(e^{+2\pi i\alpha}\) for positive parabolic weight \(\alpha\). They exclude both the integral tuple below and an actual four-conifold block produced for every \(n\) by a fixed braid of the [ten-puncture family](period-mum-content-counterfamily.md). The [arithmetic parity obstruction](period-four-cluster-parity.md) independently excludes the \(\Phi_{12}\) alternative for primitive integral unit transvections. The real constructions below survive, with different signed local data.
 
 The result isolates a genuine limitation of a small-cluster strategy: three conifold generators always fix a vector, but four independent generators need not. Even a finite node of order ten can allow a component with positive outer energy. The six standard adjacent clusters crossing the prefix–tail cut are much more constrained; their exact calculation appears at the end.
 
@@ -133,30 +135,32 @@ S\bigl(z(\lambda),\overline{z(\lambda)}\bigr)
 \tag{7}
 \]
 
-Write \(\lambda=e^{-2\pi i\alpha}\), fixing the parabolic-weight convention. At the two smaller weights,
+For the two negative-phase arguments, the exact pairing values are
 
 \[
 \begin{aligned}
-iS(z,\overline z)\big|_{\alpha=1/10}
+iS(z,\overline z)\big|_{\lambda=e^{-2\pi i/10}}
 &=\frac{\sqrt{2}\sqrt{5-\sqrt5}}2(5-4\sqrt5)<0,\\
-iS(z,\overline z)\big|_{\alpha=3/10}
+iS(z,\overline z)\big|_{\lambda=e^{-6\pi i/10}}
 &=\frac{\sqrt{2}\sqrt{5+\sqrt5}}2(5+4\sqrt5)>0.
 \end{aligned}
 \tag{8}
 \]
 
-Complex conjugation reverses these signs. Thus the four weights \(1/10,3/10,7/10,9/10\) have signs \((-,+,-,+)\) for \(iS(z,\overline z)\). Assigning them respectively to
+Complex conjugation reverses these signs. The [period-action convention](period-actual-finite-cluster.md#phase-convention) is \(\lambda=e^{+2\pi i\alpha}\), so the positive parabolic weights \((1,3,7,9)/10\) have signs \((+,-,+,-)\) for \(iS\). The allowable weights in successive Hodge types \((3,0),(2,1),(1,2),(0,3)\) are therefore
 
 \[
-(3,0),\quad(2,1),\quad(1,2),\quad(0,3)
+\frac1{10}(3,1,9,7)
+\quad\text{or}\quad
+\frac1{10}(9,7,3,1).
 \tag{9}
 \]
 
-satisfies (5). Pairings between nonreciprocal eigenspaces vanish because \(R\) preserves \(S\). Consequently (9) is a polarized pure Hodge structure fixed by the finite node monodromy. Each of the four positive transvections also admits the standard local polarized conifold model with the same sign \(S=-B\).
+Each assignment satisfies (5), and pairings between nonreciprocal eigenspaces vanish because \(R\) preserves \(S\). Thus the node alone fixes polarized pure Hodge structures. Each positive transvection separately admits the standard local polarized conifold model with the same sign \(S=-B\).
 
-These are compatible local polarized data. They do not by themselves supply one global horizontal filtration for the tuple (3).
+These separate local models do not extend to a global CY-type VHS for tuple (3): its irreducibility, four conifold points, and the weights (9) satisfy every hypothesis of the [Hodge exclusion proposition](period-actual-finite-cluster.md#hodge-exclusion). In particular, the claimed matching with the following real construction is withdrawn.
 
-## Real variation with the same local data
+## Real variation with a different signed node
 
 The finite-node alternative does admit global real CY-type variations. The following construction works on any projective line with four distinct conifold points \(D=p_1+\cdots+p_4\) and one further point \(p\).
 
@@ -245,7 +249,7 @@ Thus the variation extends over that uniformizing disk. The node is finite, with
 \tag{16}
 \]
 
-in successive Hodge types. Its characteristic polynomial is \(\Phi_{10}\) or \(\Phi_{12}\), respectively. In the first case the signed eigenspace data agree with (8)–(9).
+in successive Hodge types. Its characteristic polynomial is \(\Phi_{10}\) or \(\Phi_{12}\), respectively. With the positive-phase convention, the order-ten weights in (16) give the opposite \(iS\)-sign on each eigencharacter from the integral node (8)–(9).
 
 Parabolic Chern–Weil gives positive outer and middle energies
 
@@ -256,7 +260,7 @@ Parabolic Chern–Weil gives positive outer and middle energies
 \tag{17}
 \]
 
-For \(m=10\), the underlying Deligne Hodge lines on the coarse projective line have degrees \((0,1,-2,-1)\), and weights \((1,3,7,9)/10\) at \(p\). For \(m=12\) the same underlying degrees have weights \((1,5,7,11)/12\). No invariant integral lattice or specified global monodromy tuple is supplied by the harmonic correspondence. In particular, the integral tuple (3) and the real construction (12) have matching local data for \(m=10\), but their global representations have not been identified.
+For \(m=10\), the underlying Deligne Hodge lines on the coarse projective line have degrees \((0,1,-2,-1)\), and weights \((1,3,7,9)/10\) at \(p\). For \(m=12\) the same underlying degrees have weights \((1,5,7,11)/12\). No invariant integral lattice or specified global monodromy tuple is supplied by the harmonic correspondence. For \(m=10\), the integral tuple (3) and real construction (12) have the same complex node characteristic polynomial but opposite signed real node classes, so their representations cannot be identified with the fixed polarization sign.
 
 ## Standard crossing cluster
 
@@ -286,7 +290,7 @@ and the node product \(\tau_d\tau_r\) then recovers \(\tau_d\). In a two-compone
 \tag{18}
 \]
 
-Thus such a complement would need further degeneration or changing internal markings before this particular trace obstruction could be evaded. The argument does not control arbitrary transported peripheral vectors, and no occurrence of (3) in those braid orbits is proved.
+Thus such a complement would need further degeneration or changing internal markings before this particular trace obstruction could be evaded. The argument does not control arbitrary transported peripheral vectors. The [later braid construction](period-actual-finite-cluster.md) supplies an actual order-ten block with the same signed finite node class as (3), and the Hodge exclusion there applies to both; it does not assert equivalence of their full four-generator representations.
 
 ## Verification and scope
 
@@ -296,4 +300,4 @@ The [symbolic certificate](period-mixed-four-cluster.py) verifies (2)–(8), the
 uv run --no-project --with sympy python research/calabi-yau-threefold-deformation-finiteness/work/period-mixed-four-cluster.py
 ```
 
-The analytic construction proves that a four-conifold component with finite node can carry positive outer energy. The unresolved step for the original ten-puncture family is to identify or exclude such component representations after parameter-dependent transport and degeneration. Neither the explicit integral tuple nor the real construction establishes that identification or bounds the original MUM-content parameter.
+The analytic construction proves that a four-conifold real component with finite node can carry positive outer energy. The explicit integral tuple here and the actual order-ten leaf found later cannot realize that component: their signed finite data yield a degree contradiction. Arbitrary transported clusters and further stable degeneration remain outside this exclusion. Neither the surviving real construction nor the excluded integral examples bound the original MUM-content parameter. The certificate was not rerun for the phase correction because its exact pairing values are unchanged.

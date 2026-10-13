@@ -49,16 +49,18 @@ reduced_pairing = sp.rem(
     sp.rem(numerator, p, x) * sp.invert(denominator, p, x), p, x
 )
 assert reduced_pairing == x**3 - 17*x**2 + 18*x - 9
-expected_sign_value = {
+negative_phase_sign_value = {
     sp.Rational(1, 10): sp.sqrt(2)*sp.sqrt(5-sp.sqrt(5))*(5-4*sp.sqrt(5))/2,
     sp.Rational(3, 10): sp.sqrt(2)*sp.sqrt(5+sp.sqrt(5))*(5+4*sp.sqrt(5))/2,
 }
-for weight, expected in expected_sign_value.items():
-    eigenvalue = sp.exp(-2*sp.pi*sp.I*weight).expand(complex=True)
+# These are negative-phase angles, not positive parabolic weights.
+# For period action, eigenvalue = exp(+2*pi*i*parabolic_weight).
+for angle, expected in negative_phase_sign_value.items():
+    eigenvalue = sp.exp(-2*sp.pi*sp.I*angle).expand(complex=True)
     actual = (sp.I*reduced_pairing).subs(x, eigenvalue).expand(complex=True)
     assert sp.simplify(actual - expected) == 0
-assert expected_sign_value[sp.Rational(1, 10)].is_negative
-assert expected_sign_value[sp.Rational(3, 10)].is_positive
+assert negative_phase_sign_value[sp.Rational(1, 10)].is_negative
+assert negative_phase_sign_value[sp.Rational(3, 10)].is_positive
 
 # Cyclotomic factors of degree at most four: these are all possible m >= 2.
 cyclotomic = {m: sp.Poly(sp.cyclotomic_poly(m, x), x)
@@ -104,4 +106,4 @@ assert sp.expand(cluster[3][1].subs(n, 4) - p) == 0
 assert sp.trace(transvection(a, J)*transvection(d, J)) == 4-n**2
 assert product([transvection(vector, J) for vector in [r, s, r+s, 2*r+s]]) == sp.eye(4)
 
-print("PASS: finite integral tuple, exact polarization signs, cyclotomic list, six crossing clusters")
+print("PASS: finite integral tuple, exact negative-phase pairings, cyclotomic list, six crossing clusters")
