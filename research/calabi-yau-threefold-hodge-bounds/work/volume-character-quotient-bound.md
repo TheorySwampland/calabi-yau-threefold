@@ -107,6 +107,6 @@ Finally, finite quotients of a smooth variety have $\mathbf Q$-factorial quotien
 
 The construction compares quotient geometry and volume characters. It does not identify the Hodge numbers of $X$ and $Z$: resolving the symplectic quotient can change them. Nor does the order bound on $C$ bound $|H|$ or $|G|$. The eight stabilizer baskets and their cohomological formula apply to $Z/C$, with the invariant cohomology of $Z$ still uncontrolled.
 
-The argument uses a regular action on a smooth threefold. Although the earlier uniruled-quotient bound also treats finite birational actions, no extension of the character-order criterion to arbitrary birational actions is claimed here: the available regularization is terminal and need not be smooth, whereas (3) uses a smooth source.
+The argument in this note uses a regular action on a smooth threefold. The companion [birational volume-character theorem](birational-volume-character-bound.md) subsequently extends the character-order criterion to finite birational actions by terminal Riemann–Roch. Its terminal basket argument retains eleven formal index multisets and does not assert the eight smooth fixed-point baskets above for an arbitrary birational action.
 
 Thus the new bounded subclass consists of smooth strict projective Calabi–Yau threefolds carrying an actual finite regular action with volume-character order outside (1). The unrestricted boundedness proposition remains open in this research unit.

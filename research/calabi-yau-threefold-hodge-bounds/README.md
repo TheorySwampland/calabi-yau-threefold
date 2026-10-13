@@ -381,3 +381,21 @@ The task instruction is [ENTRY.md](ENTRY.md), which must be read in full when re
 * [Three-block flag host](work/schoen-three-block-flag-host.md): An actual 54-node incidence contraction has explicit lattice invariants; selected Schoen identifications are excluded and general reachability remains open.
 
 No unrestricted proof or counterexample has been established. The original goal remains active.
+
+* [Birational volume character](work/birational-volume-character-bound.md): terminal Riemann–Roch extends the nine permitted character orders to every finite birational action with nonuniruled quotient; the other orders enter the completed Hodge-bounded quotient class.
+* [Nonsquare adjacent rank bound](work/nonsquare-adjacent-rank-bound.md): residual rank gaps one and two force smaller rank at most eight, completing boundedness of both entire nonsplit presentation classes.
+* [Nonsquare rank-gap constraint](work/nonsquare-rank-gap-constraint.md): all positive gaps satisfy $a<100(b-a)^2$; growing smaller rank forces Chern ratios $c_2H/H^3\to2$ and $e/H^3\to-8/3$.
+* [Tensor normal rank reduction](work/tensor-normal-rank-reduction.md): Euclidean bundle reduction loses the ambient normal presentation; an actual tensor countermodel and a rational-curve criterion locate the missing input.
+* [Split foliation Euler sign](work/split-foliation-euler-sign.md): a nef tautological incidence curve gives the Euler sign for canonical split foliations; the full two-form equality residual has $e\ge2$.
+* [Weighted obstruction criterion](work/weighted-obstruction-duality-model.md): $v_2>b_4$ integrates an extension with normal $2H$, so primitive rank-one degree above $128$ forces $v_2\le b_4$; abstract duality and potential conditions give no stronger existence test.
+* [Hyperplane obstruction restriction](work/hyperplane-obstruction-restriction-gap.md): marking the canonical hyperplane retains every negative obstruction group; multiplication surjections alone do not remove higher equations.
+* [Canonical surface variation](work/canonical-surface-maximal-variation.md): an unconditional determinant section bound and Cayley–Bacharach limit are separated from stronger estimates requiring explicit restriction vanishings.
+* [Ordinary-triple global obstruction](work/ordinary-triple-global-obstruction.md): factorial fiber products, specified free six-cusp quotients, and factorized double covers exclude three proposed isolated positive-loss constructions.
+* [Radical line cohomology](work/radical-line-cohomology-obstruction.md): twisted symmetric tensor sections vanish in the canonical radical residual, but a specified smooth example shows why downstream numerical and stability properties alone do not force middle cohomology to vanish.
+* [Conductor deformation line](work/conductor-gluing-deformation-line.md): the Cartier Calabi–Yau normal identity closes clean ruled gluing cases; singular fibers admit a projective infinite-gluing model satisfying the first-order identity.
+* [Serre chain product reduction](work/serre-chain-product-reduction.md): the natural two-incidence chain with uncoupled end sections is an anticanonical blown-up del Pezzo product and cannot realize the intended three/four-block successor.
+* [Schoen flag-host exclusion](work/schoen-flag-host-exclusion.md): CICY 6013 is excluded as every first small successor of the Schoen class, including arbitrary prior deformation and flops.
+* [CICY 6013 integral Picard lattice](work/cicy6013-integral-picard.md): integral weak Lefschetz saturates the marked Picard lattice used by the flag-host exclusion.
+* [Three-block exact invariant](work/schoen-three-block-invariant.py): standalone exact enumeration of all thirty-one candidate blocks and the mod-five cubic/Chern certificate.
+* [Nodal quintic-host branch](work/nodal-quintic-host-small-branch.md): an actual $(3,46)$ Schoen successor has new 83-node and 57-node walls, and its double-cover branch has exactly three deformation classes.
+* [Radical twist acyclicity](work/radical-twist-acyclicity.md): effective square-null divisors are rigid with finite independent prime support; fixed radical offsets have asymptotic scalar and reflexive one-form acyclicity, and the exceptional support cycle annihilates the radical.
