@@ -2,6 +2,8 @@
 
 Date: 2026-10-14. Status: a finite positive stationary multiplier is constructed explicitly. Every positive constant shift in this scalar family has a strictly positive complementarity cost. Thus finite stationarity is available, while attainment of zero complementarity remains open.
 
+Later development (2026-10-14): the [actual defect annihilates every bounded admissible potential difference](quotient-null-multiplier-contact.md), and every finite actual multiplier limit has universal zero contact. The [exact-source correction](quotient-null-multiplier-correction.md) removes the moving source with vanishing mass and contact error. Neither result proves the bounded mass needed for a finite complementary multiplier, so the seed distinction below remains relevant.
+
 ## Setting
 
 Use the bounded positive boundary current \(P_0\in D\) from [the multiplier note](quotient-null-ricci-multiplier.md), and the smooth two-admissible form from [the boundary regularity note](quotient-null-boundary-regularity.md):

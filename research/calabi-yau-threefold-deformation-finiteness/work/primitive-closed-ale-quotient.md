@@ -2,6 +2,8 @@
 
 Date: 2026-10-14. Status: a classification and curvature-cost calculation for a specified complete product model, with a conditional passage to covering curves. The argument does not establish that arbitrary diameter-divergent Calabi–Yau metrics produce this model.
 
+Later development (2026-10-14): the [Hamiltonian suspension](primitive-elliptic-persistence-obstruction.md) destroys covering compact curves while retaining the integral polarization and Ricci-flat convergence on bounded domains. Thus the holomorphic realization condition below needs additional input. Complete metrics with specified dual end bounds are treated separately there; a [Mumford–Tate criterion](primitive-isotrivial-hodge-obstruction.md) also restricts actual isotrivial covers on compact threefolds.
+
 ## Model and conclusion
 
 Let \(Y\) be a nonflat hyperkähler ALE four-manifold, with a chosen parallel complex structure \(I\), Kähler form \(\omega_Y\), and parallel holomorphic two-form \(\Omega_Y\). Let \(E\) be a flat elliptic curve with holomorphic one-form \(\eta\). Suppose a finite effective group \(G\) acts diagonally on \(Y\times E\) by holomorphic isometries, acts freely on the product, and preserves \(\Omega_Y\wedge\eta\). Assume

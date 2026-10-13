@@ -2,6 +2,8 @@
 
 Date: 2026-10-14. Status: exact homogeneous projective family at the integrated fiber \(Z_1\), over a reduced base consisting of two parameter planes. Its completed local germ is constant. The character restriction makes the calculation exhaustive at every order within the stated normalized equivariant problem; no assertion is made about the unrestricted global deformation functor.
 
+Later development (2026-10-14): the [mixed weight barrier](flag-coupled-mixed-weight-barrier.md) excludes smoothing at every order throughout the equivariant zero-plus-alpha sector, even when the completed germ is no longer constant. [Negative-character support and compatibility](flag-coupled-transverse-support.md) delimit extensions to other sectors; unrestricted mixed-character paths remain open.
+
 ## Result and scope
 
 Continue from [the complete first-order local image](flag-coupled-local-deformation.md) and [the secondary calculation in the zero character](flag-coupled-secondary-local.md). Let

@@ -2,6 +2,8 @@
 
 Date: 2026-10-14. Status: exact algebra and an actual braid of the original five conifold markings, with no asserted VHS realization. The surviving root in [the positive-pair reduction](period-constant-root-pair.md) has a product-one tuple \((Q,\tau_a,\tau_b,P)\), where \(P=(Q\tau_a\tau_b)^{-1}\). Even an actual cut with rank-three unit-modulus spectrum at \(P\) and the correct local polarized CY sign does **not** force either vector to be orthogonal to the unipotent vector of \(Q\). It does not force the pair intersection to have absolute value at most two either. The explicit mixed-node cut below has intersection minus three and passes every local condition just listed.
 
+Continuation, 2026-10-14: [the short spectral-gap witness](period-root-spectral-gap.md) excludes CY-type Hodge realization of this actual mixed order-four root on every four-punctured sphere. The word \(QP_z^3\) has a complex reciprocal quartet with equal leading moduli, contradicting Filip’s estimate for the forced invertible middle Higgs arrow. The local and braid calculations below remain valid. A separate [hypergeometric obstruction](period-root-hypergeometric-obstruction.md) excludes the natural quadratic-pullback identification by an irrational word trace.
+
 An explicit sequence of 212 adjacent Hurwitz moves realizes the example while retaining the original \(Q\)-puncture and full product. Thus actual braid realizability is established here. No conclusion about the existence of an additional kernel word or of a period map follows.
 
 ## Split coordinate

@@ -2,6 +2,8 @@
 
 Date: 2026-10-14. Status: a derived finiteness theorem for the full two-block disjoint-center format below. The final new ingredients are a bound for the second higher-genus center, the normal-square \(-2\) boundary calculation, and the genuine positive-genus del Pezzo pencils. No imposed Hodge-number or center-genus bound is used. This is a theorem within this degeneration format, not a resolution of the general Calabi–Yau threefold finiteness question.
 
+Later development (2026-10-14): the [K3-double-locus topology theorem](k3-component-topology.md) forces two components in the stated broader semistable format. [Sequential intersecting centers](k3-sequential-center.md) retain the rank budget but introduce unbounded weighted intersections and strict ample-chamber inequalities; their finiteness is not established by this theorem.
+
 ## Theorem
 
 Let \(V_1,V_2\) be smooth projective Fano threefolds of Picard rank one. On each \(V_i\), choose a smooth anticanonical K3 surface and finitely many pairwise disjoint smooth connected curves on it, and blow up those curves. Glue the strict transforms of the K3 surfaces to form a projective normal-matched two-component central fiber. Assume a projective semistable smoothing with smooth total space exists and has a strict Calabi–Yau threefold fiber of Picard number one.

@@ -2,6 +2,8 @@
 
 Date: 2026-10-14. Status: new derived exhaustion theorem. The bounded potential of the canonical current suffices; neither continuity nor moderation of that current is assumed. The result gives one Green hypersurface through almost every point of a mixed product. It does not give two Green hypersurfaces through almost every point of the canonical square.
 
+Later development (2026-10-14): for a bounded positive null class, [saturated restriction and conditional surface wovenness](quotient-null-mixed-lamination.md) strengthen this mixed-carrier result to laminarity inside a fixed Green family, including countable compatibility. [Dynamical contraction](quotient-null-mixed-contraction.md) treats mixed products on a Green axis. Neither theorem gives full canonical-square carrier coverage.
+
 ## Result
 
 Use the accepted residual setting and the quantitative Green graph approximation of [quotient-null-transversality.md](quotient-null-transversality.md). Let \(U\) be one of the orbit Green currents. On relatively compact charts, its piecewise uniformly laminar subcurrents \(U_{r,Q}\le U\) satisfy

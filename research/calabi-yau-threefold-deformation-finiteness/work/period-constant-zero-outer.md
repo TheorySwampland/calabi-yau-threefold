@@ -2,6 +2,8 @@
 
 Date: 2026-10-14. Status: an explicit stable source tree, exact restrictions of the constant integral representation, independent symplectic normalizations, and polarized real CY-type variations on all normalized components. Every component has zero outer Higgs arrow. This is a counterpattern to forcing positive outer energy on the constant side from those componentwise conditions. It is not a construction of a degenerating VHS on the smooth ten-punctured base, and it does not supply compatible limiting flat gluing at the unipotent edge.
 
+Later development (2026-10-14): the [normalization-independent gluing defect](period-constant-gluing-defect.md) forces a swap of the triple leaf outer plane and the root middle plane at the contracting unipotent edge. This excludes continuous flag matching under the stated additional condition, but actual VHS degeneration has not been shown to supply that condition. Exact flat gluing with escaping lattices still exists before specialization.
+
 ## Stable tree
 
 Start from the constant six-puncture tuple

@@ -4,6 +4,8 @@ Date: 2026-10-14. This sharpens the [constant-side tree restriction](period-cros
 
 The finite-weight calculation uses the period-action convention consistently. In that convention weight \(a\) corresponds to eigenvalue \(e^{2\pi i a}\). Using its negative here would interchange the two finite real conjugacy classes and give an incorrect surviving degree profile.
 
+Later development (2026-10-14): all actual positive-energy four-puncture roots in this class have [compact base moduli and finitely many integral representation classes modulo marking](period-constant-root-compactness.md). The explicit mixed order-four example is [spectrally excluded](period-root-spectral-gap.md). These results do not exclude the separate zero-outer tree or bound the full ten-puncture parameter.
+
 ## Root reduction
 
 Let \(A=\operatorname{pardeg}E^{3,0}\) and \(B=\operatorname{pardeg}E^{2,1}\) on a normalized component. Its outer and middle Higgs energies are \(A\) and \(A+B\), respectively. Write its arrows as
