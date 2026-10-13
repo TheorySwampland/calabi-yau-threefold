@@ -2,6 +2,8 @@
 
 Date: 2026-10-14. Status: an analytic exclusion of the specific three-component [zero-outer pattern](period-constant-zero-outer.md) as a limit of actual polarized horizontal period maps. The new input is the uniform finite-annulus [rank-one collar estimate](period-rank-one-collar.md). It supplies the missing control across the escaping unipotent transition; no bounded transition matrix or unproved continuity of compact-dual flags is assumed. The finite-edge Hodge assignment uses the separate [node Hodge-holonomy argument](period-node-hodge-holonomy.md).
 
+Continuation: [all zero-outer roots](period-zero-tree-reduction.md) now reduce to one retained conifold and a four-conifold branch, whose [indefinite collar](period-indefinite-collar.md) cannot be the longest internal collar. The remaining subdivided branch includes an [actual null-radical Hurwitz cut](period-null-radical-braid.md) with a regular MUM edge. The rank-one theorem here does not apply to that exact MUM edge merely because its semisimplified boundary has rank one.
+
 ## A surviving rank-one direction
 
 Let

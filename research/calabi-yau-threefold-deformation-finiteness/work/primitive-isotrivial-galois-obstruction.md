@@ -2,6 +2,8 @@
 
 Author: Lacia. Date: 2026-10-14. Status: complete arguments under the stated hypotheses, not independently reviewed.
 
+Continuation: an [explicit cyclic \((3,3)\) example](primitive-isotrivial-cyclic-web.md) realizes a non-Galois isotrivial elliptic web on a smooth simply connected Picard-one CY. Its product cover has a general-type Galois closure as required here. Thus the remaining non-Galois case is nonempty; this example has \(c_2H=54\), rather than the primitive target value twelve.
+
 ## Result
 
 Let \(X\) be a smooth projective complex threefold with

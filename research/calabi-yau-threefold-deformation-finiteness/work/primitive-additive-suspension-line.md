@@ -2,6 +2,8 @@
 
 Date: 2026-10-14. Status: author derivation, awaiting independent review. This note records a completed reduction; it does not establish existence or nonexistence of a complete metric.
 
+Continuation: under quartic lower volume growth, the [four-note end analysis and parallel-form theorem](primitive-additive-suspension-parallel-form.md) now force a global parallel period form. Combined with the theorem here, they exclude every complete finite-energy Ricci-flat Kähler metric with that growth on the nontrivial additive suspension. The extra growth condition is used in that continuation, not in the no-line theorem below.
+
 ## Statement
 
 Let \(m\ge2\), let \(\Lambda\subset\mathbf C\) be a rank-two lattice, and let \(t\in\mathbf C^*\). Set

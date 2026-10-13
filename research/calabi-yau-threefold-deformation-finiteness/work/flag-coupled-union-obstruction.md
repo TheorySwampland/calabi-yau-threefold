@@ -2,6 +2,8 @@
 
 Date: 2026-10-14. Status: exact canonical-module calculation and complete degree-zero projected obstruction target at the integrated fiber \(t=1\). The target has dimension three and the actual global first-order map to it is zero. This does not prove preservation of the union at higher order.
 
+Continuation: the [single-syzygy functional](flag-coupled-union-functional.md) gives the exact inhomogeneous source of these three classes. The [global detecting-head calculation](flag-coupled-quadratic-union-persistence.md) now proves that every global deformation through order two preserves the union. A first unrestricted departure must occur at order at least three; selected generated-base sectors preserve it at every order.
+
 ## Result
 
 Let \(R=S/I\) be the integrated homogeneous coordinate ring, with 34 variables and 329 quadratic generators, and set

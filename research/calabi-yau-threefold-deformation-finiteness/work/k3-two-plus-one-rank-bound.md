@@ -2,6 +2,8 @@
 
 Date: 2026-10-14. Status: proved deformation finiteness for the specified rank-two case, together with an exclusion of the opposite rank-one case. The argument uses the new [two-intersecting-center lemma](k3-two-intersecting-to-unblown.md). The case in which the first restriction image has rank three and the opposite image has rank two remains open here.
 
+Continuation: the [convex rank-three chamber](k3-convex-center-gluing.md) is now deformation finite, and the [earlier center](k3-two-plus-one-first-center.md) has bounded degree and genus in every coefficient chamber. The [nonpositive-square theorem](k3-two-center-nonpositive-gluing.md) also covers the full two-plus-one format when both total center squares are nonpositive.
+
 ## Format
 
 Use the smooth initial K3 and sequential blowup format of [the sequential-center note](k3-sequential-center.md). The first block is obtained from a smooth Picard-one Fano threefold by blowing up two smooth connected curves \(C_1,C_2\subset S\), in that order, with \(C_1C_2>0\). The second block is obtained from another smooth Picard-one Fano threefold by blowing up one smooth connected curve \(C_3\subset S\).

@@ -2,6 +2,8 @@
 
 Date: 2026-10-14. This concerns all actual four-puncture roots obtained by cutting the fixed six-puncture representation \(H\), rather than only the explicit pairing-minus-three example. Any polarized CY-type realization with positive outer Higgs energy has its four-point base in one compact subset of \(\mathcal M_{0,4}\). Consequently there are only finitely many such integral root representations, up to integral conjugacy and orientation-preserving changes of marking. The proof is not effective and does not enumerate that finite set or bound the parameter of the full ten-puncture family.
 
+Continuation: the [integral negative-eigenplane obstruction](period-root-negative-eigenplane.md) excludes every actual outer-degree-one-third root. The [boundary-curve inequality](period-root-boundary-norm.md) constrains all remaining conifold vectors and their root-group conjugates. Positive MUM and order-four profiles remain; these results do not make the finite root classification effective.
+
 ## Root class
 
 Start with the fixed tuple

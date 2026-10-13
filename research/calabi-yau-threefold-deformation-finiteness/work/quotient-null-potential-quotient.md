@@ -2,6 +2,8 @@
 
 Date: 2026-10-14. Status: a topological consequence of the new actual defect-annihilation identity. Every fiber of the quotient defined by continuous bounded null-potential differences supports a nonzero positive closed curve current. All but at most countably many fibers are Zariski dense. This quotient is not asserted to be an analytic space or a nef reduction.
 
+Further continuation: in the one-point case, [closed Lebesgue decomposition](quotient-null-green-lebesgue.md) and [singular-overlap rigidity](quotient-null-singular-overlap.md) now make every actual Green current and their common square absolutely continuous. This gives neither smoothness nor bounded-canonical identification. The latter has the precise [smooth-obstacle envelope criterion](quotient-null-envelope-gap.md).
+
 Continuation: [max gluing](quotient-null-potential-fiber.md) proves that every fiber is connected and pseudoconcave, and finite-area fibers are analytic curves. The separate [energy–transport identity](quotient-null-potential-transport.md) makes the measurable potential law injective on bounded positive representatives of one fixed class. Neither result promotes the continuous quotient to an analytic space or identifies discontinuous canonical representatives in the one-point case.
 
 ## Setting

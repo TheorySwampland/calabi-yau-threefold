@@ -2,6 +2,8 @@
 
 Author: Lacia. Date: 2026-10-14. Status: a conditional theorem with a complete argument below; not independently reviewed.
 
+Further continuation: the [cyclic complete-intersection web](primitive-isotrivial-cyclic-web.md) is an actual smooth simply connected Picard-one example with a non-Galois elliptic product cover. It demonstrates that the full symplectic Mumford–Tate hypothesis in this note cannot be inferred from those two geometric assumptions.
+
 Later development: the [Galois obstruction](primitive-isotrivial-galois-obstruction.md) requires no Mumford–Tate hypothesis. For a smooth Picard-one threefold with trivial canonical bundle and finite fundamental group, every irregular Galois rational cover is of general type. Any product cover \(E\times S\dashrightarrow X\) is therefore non-Galois of degree at least three, and its Galois closure is of general type. General non-Galois product covers remain outside that obstruction.
 
 ## Result

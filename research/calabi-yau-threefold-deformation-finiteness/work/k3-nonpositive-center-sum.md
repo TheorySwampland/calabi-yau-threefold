@@ -2,6 +2,8 @@
 
 Date: 2026-10-14. Status: a uniform bound for every local numerical datum in a sequential-center subclass. Centers may intersect and may have arbitrary individual genus at the outset. A gluing-graph bound for this entire subclass is not claimed.
 
+Continuation: the [two-center boundary theorem](k3-two-center-nonpositive-gluing.md) now bounds the mixed gluing degree when each block has disjoint centers or at most two intersecting centers. This includes the rational and elliptic–rational pairs compatible with nonpositive total square. Larger intersecting graphs remain open.
+
 ## Hypothesis and bound
 
 Use the projective, normal-matched, smooth-total-space Picard-one sequential Fano gluing format of [k3-sequential-center.md](k3-sequential-center.md). On each boundary K3 surface set
