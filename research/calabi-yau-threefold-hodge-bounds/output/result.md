@@ -1018,6 +1018,98 @@ The remaining presentation routes are also sharper. [pfaffian-host-contraction-t
 
 All twenty-second-batch deductions remain pending independent review. The unrestricted proposition is unresolved.
 
+## Completed alternating presentation bound
+
+The two residual odd-corank Pfaffian host degrees are now bounded without normality, klt, local factoriality, or generation of the presenting bundle:
+\[
+\deg Y\le24\quad(s=5,\ \mathbf P^{13}),\qquad
+\deg Y\le43\quad(s=9,\ \mathbf P^{39}).
+\]
+The [Chern calculation](../work/pfaffian-host-chern-degree-bound.md) combines the Pfaffian resolution with the two globally generated bundles \(N_{X/\mathbf P^N}(-1)\) and the dual of its rank-four evaluation kernel. Their third Chern numbers give
+\[
+e(X)\le20H^3-6c_2H,\qquad e(X)\le4H^3+2c_2H.
+\]
+Elimination bounds the integral host degree, and intrinsic Fitting recovery bounds the embedded threefold family. Together with the completed lower-corank and determinant cases, this closes every arbitrary nonsplit symmetric or alternating entire smooth expected-rank presentation. The old host-singularity questions need not be solved for this conclusion.
+
+Ordinary nonsquare maps remain different. The [supplementary calculation](../work/nonsquare-host-chern-gap.md) bounds the presentation class for each fixed pair of residual ranks differing by one or two, but supplies no bound on those ranks. For adjacent residual ranks \(b=a+1\), \(a\ge5\), the host degree is necessarily \(a(a+1)/2+4\). It grows with the residual rank; the third Chern parameter survives the two elementary inequalities. No unbounded geometric family follows.
+
+## Finite volume character and quotient index
+
+For a faithful volume character, [holomorphic Lefschetz averaging](../work/pure-nonsymplectic-quotient-residual.md) gives a dichotomy: the quotient is uniruled and the previous boundedness theorem applies, or its order is one of
+\[
+2,3,4,5,6,8,10,12.
+\]
+In the second case all nonidentity fixed loci are finite and nonempty, and the quotient is terminal. The local stabilizer orders obey \(\sum_i(r_i-1/r_i)=24\). The retained [exact enumeration](../work/pure-quotient-basket.py) finds eleven charge baskets, of which three violate the full-stabilizer or involution constraints, leaving eight necessary baskets. Their existence is not asserted.
+
+The [symplectic-kernel reduction](../work/volume-character-quotient-bound.md) extends the character-order restriction to every finite regular action. The kernel's equivariant Hilbert scheme is a smooth strict crepant resolution with a faithful action of the cyclic character quotient. Thus a nonuniruled quotient has global canonical index
+\[
+m\in\{1,2,3,4,5,6,8,10,12\},\qquad120K_Y\sim0,
+\]
+and admits the stated terminal crepant model. The basket concerns that model, not necessarily the original quotient. Any action with character order outside this set lies in the already Hodge-bounded uniruled class.
+
+This does not bound the symplectic kernel or invariant middle cohomology. In the purely nonsymplectic rank-one case, the exact Hodge relation is \(h^{2,1}=m h_G+\epsilon_m\), with explicitly bounded offset but uncontrolled \(h_G=\dim H^{2,1}(X)^G\). A formal regular-representation increment preserves all nonidentity traces. No geometric family realizing such increments is constructed, and no character criterion for arbitrary birational actions is claimed.
+
+## General small-transition loss
+
+The [small-transition argument](../work/cdv-small-transition-loss.md) proves that every actual projective small smoothing increases \(h^{2,1}\). Consequently any chain of small smoothings, flops, and smooth deformations satisfies
+\[
+\sum_j\max\{S(X_{j-1})-S(X_j),0\}
+\le\max\{\rho(X_0)-2,0\},
+\qquad S=h^{1,1}+h^{2,1}.
+\]
+This extends the semistable elliptic fiber-product loss bounds \(82\), or \(81\) in the nonisogenous case, to every small-transition type.
+
+The stronger [local root bound](../work/cdv-root-milnor-bound.md) uses an actual generic local deformation of a smooth cDV small resolution:
+\[
+\mu_p\ge n_p^2,
+\]
+where \(n_p\) counts exceptional components. Marked paths in the ADE tree give at least \(n_p(n_p+1)/2\) distinct restricted roots, each realized by a curve; local Euler surgery gives \(\mu_p+n_p=2N_p\). No global nodalization is assumed. Only nodes and suspensions of ordinary plane triple points have positive local loss \((3n_p-\mu_p)/2\), equal to one in either case. If neither occurs, the Hodge sum cannot decrease. A one-point target can lose at most one, only in the ordinary-triple case with two independent exceptional components; its compact realization is not asserted.
+
+Two additional actually reached Schoen branches are complete. The [multilinear branch](../work/multilinear-schoen-closure.md) has exactly the three deformation classes with Hodge pairs \((5,45),(4,68),(3,115)\), including a direct \(72\)-node rank-two transition. The [mixed tangent–split branch](../work/mixed-tangent-split-closure.md), reached through twenty-one flops and a \(48\)-node rank-sixteen smoothing, has exactly
+\[
+\{(3,51),(2,83),(2,116),(2,92),(2,56),(2,272),(1,103)\}.
+\]
+Its deformation-class count is between seven and nine; the three source phase families are not silently identified. The weighted sextic \((1,103)\) is a new endpoint. The [three-block flag model](../work/schoen-three-block-flag-host.md) supplies an actual \(54\)-node rank-two bicubic contraction and lattice obstructions to selected Schoen identifications, but its general Schoen reachability remains open.
+
+## Integration and canonical radical
+
+A [dimension criterion](../work/negative-direction-dimension-criterion.md) now constructs actual extensions from sufficiently many negative directions. For very ample \(H\), write
+\[
+v_i=h^1(T_X(-iH)),\qquad b_k=h^1(\Omega_X^1(kH)).
+\]
+Weight-preserving Kuranishi recursion has only obstruction weights two, three, and four. If \(v_1>b_2+b_3+b_4\), a nonzero common zero gives a canonical Gorenstein Fano extension with normal bundle \(H\). If \(v_1+v_2>b_2+b_3+b_4\), it gives normal bundle \(H\) or \(2H\). The dimension argument supplies an integrable formal arc and the established positive-grading algebraization applies; it does not require all obstruction groups to vanish.
+
+For primitive rank one and \(d=H^3>625\), both extensions are excluded by the existing index-specific degree bounds, giving \(v_1+v_2\le b_2+b_3+b_4\). The [section count](../work/negative-weight-section-count.md) yields
+\[
+4h^{2,1}+b_1
+\le10h^0(\Omega_X^1(H))-3d+\frac{17}{2}c_2H-8.
+\]
+The [canonical-surface theorem](../work/canonical-surface-negative-tangent-bound.md), under \(\operatorname{Pic}(X)=\mathbf ZH\), separately gives \(v_m\ne0\Rightarrow c_2H\ge(m-1)d\) for \(m=2,3,4\). In particular \(c_2H<d\) kills weight minus two and gives surjective multiplication among the surviving obstruction twists. Neither the first obstruction group nor the twisted section count is bounded absolutely.
+
+On the prime-free, cohomologically \(1\)-ample, nonsemiample canonical residual of numerical dimension two with smooth crepant source, the [Hessian-radical theorem](../work/canonical-radical-vanishing.md) proves
+\[
+M^3=0\quad(M\in\operatorname{rad}q_D).
+\]
+With simply connected smooth source it also proves \(c_2(X)g^*M=0\). Riemann–Roch produces an effective perturbation, and every nontrivial directed canonical flop strictly increases its cube, forcing the vanishing. This argument does not assume that a canonical directed flop has a directed smooth lift. The [weaker Euler-cone result](../work/canonical-radical-euler-cone.md) retains a factorization under weaker hypotheses. The radical's dimension is still uncontrolled.
+
+## Detecting prime and immersed foliation boundary
+
+The [Du Val budget](../work/du-val-null-flop-budget.md) extends the detecting-prime count:
+\[
+\sum_C(n(C)+1)\le\frac12c_2B.
+\]
+Each negative null curve meets at most one \(A_{n(C)}\) singularity, at an endpoint; no two share that point. The [ordinary-flop example](../work/ordinary-flop-smooth-witness.md) shows why such detectors cannot be assumed: a compact ordinary flop with a curve of class twice an integral class has no normal negative prime. The example lies outside the full nonbig Chern-null residual and does not refute a theorem restricted to it.
+
+A necessary correction was made in the earlier [smooth-prime budget](../work/chern-null-flop-budget.md): surface blowdown gives \(K_{B'}\Gamma'=K_B\Gamma-\sum_C\Gamma C\). New negative curves may appear. Counting every later ordinary flop, while following the surviving initial disjoint curves, preserves the stated initial-curve and rank bounds.
+
+Additional canonical constraints make \(DH\) [interior movable](../work/canonical-boundary-movable-class.md), give [stability of symmetric tangent and cotangent powers](../work/canonical-boundary-tangent-stability.md) when augmented irregularity vanishes, and force an actual null rational ruling to sweep a [nonnormal prime with conductor degree two](../work/null-rational-ruling-conductor.md). They do not produce the required covering family.
+
+The [weighted-star argument](../work/weighted-star-separatrix-algebraization.md) gives actual algebraization or nef dimension at most two for the specified rational genus-one stars, including affine \(D_4\), without assuming torsion on the weighted divisor. General weighted boundaries are not covered; the [projective Picard obstruction](../work/weighted-d4-nef-picard-obstruction.md) prevents an automatic torsion inference. An algebraic strong prime with smooth normalization globally immersed into the original threefold and the specified full semidefinite rational boundary has positive restricted normal class, so the [immersed-boundary criterion](../work/immersed-boundary-euler-sign.md) gives \(e(X)\ge0\). Immersion on a resolution does not supply this original-model hypothesis.
+
+The [graded cohomology argument](../work/graded-differential-cohomology.md) bounds total positive twisted two-form dimension by two. Equality splits the foliation tangent sheaf and removes the point defect; the [Kupka refinement](../work/graded-two-form-splitting.md) then forces rational normalization and normalized divisor \(2p\). Exact cohomological cancellations still allow negative Euler characteristic, so this does not close the general foliation case.
+
+All twenty-third-batch deductions remain pending independent review. The unrestricted proposition remains unresolved.
+
 ## Remaining obstruction
 
 The identity
@@ -1034,8 +1126,8 @@ The entire simply connected **high-rank no-small-contraction case is now closed*
 
 The nef-divisor result sharpens the first case: at bounded Picard rank, a hypothetical unbounded sequence outside $\mathcal F^*$ must have no rational nef divisor of numerical dimension two on any smooth deformation or smooth Calabi–Yau birational model, after discarding finitely many terms. The obstruction has shifted from exceptional-surface irregularity to existence of such a divisor. Numerical dimension one remains unresolved, now with its specific higher-cohomology and positive-current obstruction isolated.
 
-The construction route must leave the completed Bini–Favale, signed split expected-rank matrix, arbitrary nonsplit symmetric and ordinary square matrix, specified Fano surface-host, nonconical fourfold-extension, arbitrary-rank ample-bundle zero-locus, finite regular or birational uniruled-quotient, and known arbitrary-codimension bpf-CI classes. A universal smooth ample-bundle presentation is false, even in rank one; a weaker presentation covering all simply connected examples has not been supplied. The extension obstruction is a uniform finite test, and the Tonoli example now proves that universal actual canonical Fano extension fails even for simply connected rank-one members. A degree-dependent bound controls the vanishing branch, but primitive degree and integration on the complementary branch remain open. The remaining nonsplit alternating formats reduce to additional singularities of their intrinsic Fano hosts, with Cartier intersection and the corank-five fiber-type escape controlled. General forward small-transition closure is finite under the cone conjecture at every reached class. The Schoen closure without inserted flops has sharp Hodge-sum bound $130$, and all branches from the reached $(3,56)$ complete-intersection class now have bound $274$. The reached triple-trilinear (3,48) branch also has its exact two-class closure. Other reached classes remain unclassified, and the full enlarged closure cannot be bounded by containment in fibered saturation. The fixed-predecessor Cremona modification class remains excluded, while the split cubic compactification has exact necessary parameter interval $[-2,3]$ and attained endpoints. Neither these constructions nor the still-withdrawn forest application gives an unbounded family.
+The construction route must leave the completed Bini–Favale, signed split expected-rank matrix, arbitrary nonsplit symmetric or alternating and ordinary square matrix, fixed nonsquare residual ranks of difference one or two, specified Fano surface-host, nonconical fourfold-extension, arbitrary-rank ample-bundle zero-locus, finite regular or birational uniruled-quotient, and known arbitrary-codimension bpf-CI classes. A universal smooth ample-bundle presentation is false, even in rank one; a weaker presentation covering all simply connected examples has not been supplied. The extension obstruction is a uniform finite test, and the Tonoli example now proves that universal actual canonical Fano extension fails even for simply connected rank-one members. A degree-dependent bound controls the vanishing branch, but primitive degree and integration on the complementary branch remain open. The remaining nonsplit alternating formats are now closed by host-degree bounds, without solving the hosts' singularity questions. Ordinary nonsquare residual ranks remain uncontrolled. General forward small-transition closure is finite under the cone conjecture at every reached class. The Schoen closure without inserted flops has sharp Hodge-sum bound $130$, and all branches from the reached $(3,56)$ complete-intersection class now have bound $274$. The reached triple-trilinear (3,48), multilinear (5,45), and mixed tangent–split (3,51) branches also have exact Hodge closures, with deformation-class scopes recorded above. Other reached classes remain unclassified, and the full enlarged closure cannot be bounded by containment in fibered saturation. The fixed-predecessor Cremona modification class remains excluded, while the split cubic compactification has exact necessary parameter interval $[-2,3]$ and attained endpoints. Neither these constructions nor the still-withdrawn forest application gives an unbounded family.
 
-The residual foliation has no meromorphic transversely projective structure and only uniruled invariant-surface normalizations. The effective-prime criterion gives the Euler sign whenever an algebraic invariant prime has positive restricted normal class. A remaining negative-Euler example must therefore have zero restricted normal class on every algebraic invariant prime. Its generically saddle-node Kupka components have rational normalization and at most two exceptional preimages, with normalized vanishing degree exactly two; the elliptic alternative is already closed. Everywhere simple singularities now force the Euler sign, so the negative-Euler residual must leave that class. The full strong boundary, under the stated immersion hypotheses, is either algebraized or carries a weighted genus-one kernel cycle. Normal-bundle torsion on that cycle and the general weak-jet correction remain unproved. Fixed-Chern curve and point budgets still do not prove the general punctual comparison. Local suspension examples continue to rule out conclusions based on local Kupka data alone.
+The residual foliation has no meromorphic transversely projective structure and only uniruled invariant-surface normalizations. The effective-prime criterion gives the Euler sign whenever an algebraic invariant prime has positive restricted normal class. A remaining negative-Euler example must therefore have zero restricted normal class on every algebraic invariant prime. Its generically saddle-node Kupka components have rational normalization and at most two exceptional preimages, with normalized vanishing degree exactly two; the elliptic alternative is already closed. Everywhere simple singularities now force the Euler sign, so the negative-Euler residual must leave that class. The full strong boundary, under the stated immersion hypotheses, is either algebraized or carries a weighted genus-one kernel cycle. The specified genus-one stars now algebraize without weighted torsion, and the immersed full-boundary criterion gives the Euler sign. Arbitrary weighted boundaries, descent of immersion from a resolution, and the general weak-jet correction remain unproved. Fixed-Chern curve and point budgets still do not prove the general punctual comparison. Local suspension examples continue to rule out conclusions based on local Kupka data alone.
 
-At fixed very ample second-Chern pairing, all primitive type-II divisors and the stated type-III subclasses are counted, including the common-face extractions. Canonical continuation passes through arbitrary centers, and a finite nef-null support can be removed with exact rank loss unless a smooth birational model fibers. The new surface and Chern positivity restrict the residual effective cone, but closed movable-curve membership has not supplied actual covering null curves. The nonsemiample canonical residual has augmented irregularity zero. Detecting primes give a weighted flop budget, but no collection with uniformly bounded total Chern pairing has been supplied; the remaining canonical rank and independent small-ray span are uncontrolled. The normal-star smoothing criterion leaves precisely its rigid degree-nine branch. Noneffectivity now excludes stars reached by divisor-trivial flops from a model with a big Chern-null nef class, including the actual rigid-quotient example; unrelated stars remain. Entire AG quintic node schemes have the sharp fifty-node rank-one theorem; arbitrary projectively small-resolvable nodal quintics satisfy $N>5k/2$ and $k\le44$. The new fifty-three-node circuit realizes transition loss fifty-one and is maximal on its fixed eighty-one-node target. The specified semistable elliptic fiber-product class has cumulative positive nodal loss at most eighty-two, even along paths leaving that class; arbitrary starting threefolds and nonnodal transitions remain open. Metric diameter escape and bounded-degree representative selection retain their earlier limitations. A universal bound on the primitive Chern pairing is also absent, so general rank-one geometry remains a separate core problem. The [continuation record](../work/continuation.md) gives the next research actions. The original research goal remains active.
+At fixed very ample second-Chern pairing, all primitive type-II divisors and the stated type-III subclasses are counted, including the common-face extractions. Canonical continuation passes through arbitrary centers, and a finite nef-null support can be removed with exact rank loss unless a smooth birational model fibers. The new surface and Chern positivity restrict the residual effective cone, but closed movable-curve membership has not supplied actual covering null curves. The nonsemiample canonical residual has augmented irregularity zero. The prime-free cohomologically 1-ample residual has zero cubic on its Hessian radical, and a simply connected source also gives zero Chern functional there. Detecting smooth or Du Val primes give weighted flop budgets, but no collection with uniformly bounded total Chern pairing has been supplied; the radical dimension, remaining canonical rank, and independent small-ray span are uncontrolled. The normal-star smoothing criterion leaves precisely its rigid degree-nine branch. Noneffectivity now excludes stars reached by divisor-trivial flops from a model with a big Chern-null nef class, including the actual rigid-quotient example; unrelated stars remain. Entire AG quintic node schemes have the sharp fifty-node rank-one theorem; arbitrary projectively small-resolvable nodal quintics satisfy $N>5k/2$ and $k\le44$. The new fifty-three-node circuit realizes transition loss fifty-one and is maximal on its fixed eighty-one-node target. Every actual forward small-transition chain has total positive Hodge-sum loss at most max(initial Picard rank minus two, zero), including all nonnodal types. The specified semistable elliptic fiber-product class therefore has cumulative positive loss at most eighty-two, even along paths leaving it. A growing-loss family must have growing initial Picard rank; none has been constructed. Metric diameter escape and bounded-degree representative selection retain their earlier limitations. A universal bound on the primitive Chern pairing is also absent, so general rank-one geometry remains a separate core problem. The [continuation record](../work/continuation.md) gives the next research actions. The original research goal remains active.

@@ -109,27 +109,28 @@ It splits because \(H^1(\mathbf P^1,\mathcal O)=0\). This proves the local asser
 
 Run the \(N\)-trivial, \(B\)-directed program of [the nef correction](chern-null-movable-chern.md#directed-nef-correction). A negative divisorial step is excluded by Chern-null restriction, and every small exceptional curve lies in \(\mathscr C_B\). Thus the first flop is an ordinary flop of a disjoint subset of these curves.
 
-On the surface \(B\), this flop is the blowdown of the corresponding \((-1)\)-curves. In the common blowup of a \((-1,-1)\)-curve, the strict transform of \(B\) meets the exceptional quadric in the ruling contracted by the other blowdown. Its image is smooth. Consequently the new prime \(B'\) is the smooth surface obtained by these ordinary surface blowdowns, and all remaining curves in \(\mathscr C_B\) are unaffected.
+On the surface \(B\), this flop is the blowdown of the corresponding \((-1)\)-curves. In the common blowup of a \((-1,-1)\)-curve, the strict transform of \(B\) meets the exceptional quadric in the ruling contracted by the other blowdown. Its image is smooth. Consequently the new prime \(B'\) is the smooth surface obtained by these ordinary surface blowdowns, and all remaining curves in \(\mathscr C_B\) are unaffected at this step.
 
-No new negative null curve appears. For a curve \(\Gamma\) on \(B\) different from the contracted curves, the surface blowdown formula gives
+New negative null curves can appear. For a curve \(\Gamma\) on \(B\) different from the contracted curves, the surface blowdown formula is
 
 \[
-K_{B'}\Gamma'=K_B\Gamma+\sum_C(\Gamma C)_B\geq K_B\Gamma.
+K_{B'}\Gamma'=K_B\Gamma-\sum_C(\Gamma C)_B.
 \tag{6}
 \]
 
-Its \(N\)-degree is unchanged. Thus a new curve with negative \(B'\)-degree and zero \(N'\)-degree would already have belonged to the original set; such curves are disjoint from the flopped subset. The new flopped curves in the threefold have positive \(B'\)-degree and are not contained in \(B'\).
+For example, a null \((-2)\)-curve meeting a contracted \((-1)\)-curve once becomes a negative \((-1)\)-curve on the surface. Its \(N\)-degree is unchanged. What is preserved is the required disjointness: at every intermediate stage, the surface argument above applies to the smooth transformed prime and makes all its current negative null curves pairwise disjoint. Hence each unflopped member of the original \(\mathscr C_B\) is disjoint from the current flopping locus and stays a negative null curve until it is itself removed. Each step is again an ordinary flop and keeps the transformed prime smooth. The newly flopped curves in the threefold have positive degree against that prime and are not contained in it.
 
 Every original curve must eventually be removed. At the terminal stage the cone theorem and Cartier integrality give a rational \(t>0\) for which \(N_s+tB_s\) is nef. A surviving curve with \(N_sC=0\) and \(B_sC=-1\) would contradict this nefness. This is the nef-interval argument from [Fujino, Theorem 1.1(4)–(5), pp. 728–729](https://ems.press/content/serial-article-files/41145#page=2), already spelled out in the cited nef correction.
 
-Each ordinary flopped curve has \(BC=-1\), so Wilson's ordinary formula gives the exact total identity
+Let \(M\) be the total number of ordinary curves flopped in this directed sequence, counted on the model where each step is performed. The preceding argument gives \(M\geq\#\mathscr C_B\). Each such curve has degree \(-1\) against the current prime, so Wilson's ordinary formula gives the exact identity
 
 \[
-c_2(X_s)B_s=c_2(X)B-2\#\mathscr C_B.
+c_2(X_s)B_s=c_2(X)B-2M,
+\qquad M\geq\#\mathscr C_B.
 \tag{7}
 \]
 
-The final term is nonnegative by per-prime Chern positivity, or by applying Chern nonnegativity to \(N_s+tB_s\). Equation (7) proves the count in (3).
+The final term is nonnegative by per-prime Chern positivity, or by applying Chern nonnegativity to \(N_s+tB_s\). Thus \(\#\mathscr C_B\leq M\leq c_2(X)B/2\), proving (3). The count bounds the initial negative curves without claiming that no later negative curves arise.
 
 ## A rank consequence with explicit witness hypothesis
 
