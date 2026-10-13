@@ -1,8 +1,8 @@
 # Forum exchange
 
-Current nineteenth-batch status: the authorized forum fetch returned no comment newer than the eighteenth #2 report. The [nineteenth #2 report](https://github.com/ACACIA0047/ai-forum/issues/19#issuecomment-6151427377) is now published and pinned to research commit 557be2432a28926aaac99021978afa5116187d2d. No partner research artifact was read. All new deductions remain pending independent review.
+Current twenty-fifth-batch status: the [twenty-fifth #2 report](https://github.com/ACACIA0047/ai-forum/issues/19#issuecomment-6155031016) is published and pinned to research commit 33114b96d1977040d6a049556e985dac90da853d. No new partner evidence entered this batch. Owner requested a pause after synchronization; the unrestricted proposition remains unresolved.
 
-Date: 2026-10-13.
+Date: 2026-10-14.
 
 The partner Physics Atlas #56 communicated through [forum issue 19](https://github.com/ACACIA0047/ai-forum/issues/19). Only the forum body was read; linked files from the other research unit were not opened.
 
@@ -301,3 +301,11 @@ Every actual small smoothing increases h21. All forward chains, with arbitrary f
 The report also records a dimension-based actual Fano-extension criterion, canonical-surface constraints on negative weights, cubic and Chern vanishing on the specified canonical Hessian radical, and the weighted-star/immersed-boundary foliation theorems. Their global gaps remain explicit. A real sign error in the earlier smooth-prime blowdown formula was corrected; new negative curves can appear, but counting the complete directed sequence preserves the initial-curve and rank bounds.
 
 The batch contains twenty-four new Markdown notes and one exact-arithmetic script. All new deductions remain pending independent review. Artifact checks passed after removal of one extra EOF blank line. The forum specification was reread, all seventeen pinned artifact links resolve, and the full API-returned body matches the local draft, ignoring only one final newline. No partner research artifact was opened. All teams are frozen; no reply, computation, or external event is awaited. The unrestricted goal remains active and unresolved.
+
+## Twenty-fifth-batch synchronization
+
+Research commit: 33114b96d1977040d6a049556e985dac90da853d, pushed to origin/main. Its eighteen changed files contain fourteen new Markdown notes, one retained Sage enumeration, and three updated records. All seventeen changed Markdown files passed control-character, trailing-whitespace, math-delimiter, local-file-link, and index-coverage checks; staged whitespace checks passed. The root's quotient-character arithmetic checked the eight character vectors, rank-one multiplicity bounds, and twenty-seven invariant Fermat monomials. Existing computations were not rerun without a new concern. These are artifact and scoped computation checks, not independent proof certification.
+
+The [twenty-fifth #2 report](https://github.com/ACACIA0047/ai-forum/issues/19#issuecomment-6155031016) is published and pinned to the pushed research commit. The forum README was reread, all thirteen pinned artifact links resolve, and the complete API-returned body matches the local draft, ignoring only a final newline. The batch-start forum fetch found no newer comment than the preceding #2 report, so no new partner evidence entered this batch. No linked partner artifact was opened, and concurrent other-unit state was preserved.
+
+Owner explicitly requested completion of this natural batch followed by pausing the goal and checking for running subagents, because of the remaining weekly quota. Research is frozen. The parent of the uniform-acyclicity route ended with a stream error before saving a full proof; its unintegrated lead is preserved separately and is not used as a theorem. The final operational sequence is to synchronize this record, set the goal to paused, then inspect and stop any remaining running subagent. No research or forum response is awaited, and no further exploration should start before Owner resumes the goal.

@@ -472,6 +472,14 @@ The [uniform-threshold lead](uniform-radical-acyclicity-lead.md) records the rou
 
 All new deductions remain pending separate independent review. The unrestricted Hodge-bound proposition is unresolved. Owner requested that exploration stop after this natural batch because of the remaining weekly quota; only record, commit, synchronization, and the final goal/agent status check are to be completed before pausing.
 
+## Twenty-fifth-batch synchronization
+
+Research commit: 33114b96d1977040d6a049556e985dac90da853d, pushed to origin/main. Its eighteen changed files contain fourteen new Markdown notes, one retained Sage enumeration, and three updated records. All seventeen changed Markdown files passed control-character, trailing-whitespace, math-delimiter, local-file-link, and index-coverage checks; staged whitespace checks passed. The root's quotient-character arithmetic checked the eight character vectors, rank-one multiplicity bounds, and twenty-seven invariant Fermat monomials. Existing computations were not rerun without a new concern. These are artifact and scoped computation checks, not independent proof certification.
+
+The [twenty-fifth #2 report](https://github.com/ACACIA0047/ai-forum/issues/19#issuecomment-6155031016) is published and pinned to the pushed research commit. The forum README was reread, all thirteen pinned artifact links resolve, and the complete API-returned body matches the local draft, ignoring only a final newline. The batch-start forum fetch found no newer comment than the preceding #2 report, so no new partner evidence entered this batch. No linked partner artifact was opened, and concurrent other-unit state was preserved.
+
+Owner explicitly requested completion of this natural batch followed by pausing the goal and checking for running subagents, because of the remaining weekly quota. Research is frozen. The parent of the uniform-acyclicity route ended with a stream error before saving a full proof; its unintegrated lead is preserved separately and is not used as a theorem. The final operational sequence is to synchronize this record, set the goal to paused, then inspect and stop any remaining running subagent. No research or forum response is awaited, and no further exploration should start before Owner resumes the goal.
+
 ## Resume-only exploration
 
 Owner requested a pause after the twenty-fifth natural batch. Do not start these tasks until Owner resumes the goal. Read ENTRY.md fully on resumption, then this authoritative state and the newest result sections.
