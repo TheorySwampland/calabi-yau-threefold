@@ -2,6 +2,8 @@
 
 Date: 2026-10-12. Status: an exact calculation of a summand of the logarithmic Higgs deformation complex. Its application to a tame isomonodromic Hodge locus requires a logarithmic deformation-theoretic comparison not proved here. It gives neither finiteness of the prescribed integral representations nor their Hodge realization.
 
+Continuation: [period-filtered-rigidity.md](period-filtered-rigidity.md) supplies that comparison for the fixed-integral-monodromy polarized Hodge locus, using logarithmic filtered deformation theory and the relative polarized flag space. Every realization of the displayed chain is locally isolated. The global finiteness and Hodge-realization questions remain open.
+
 ## Result
 
 Use the chain constructed in [period-higgs-realization.md](period-higgs-realization.md): on \(C=\mathbf P^1\), with fourteen marked points \(\Sigma\), put
