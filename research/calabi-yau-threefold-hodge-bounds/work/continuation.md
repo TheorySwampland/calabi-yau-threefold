@@ -380,6 +380,10 @@ ENTRY.md was reread in full, including after context recovery. The preceding tur
 
 No proof or counterexample settles the unrestricted proposition. This goal turn made concrete research progress; the goal remains active. No external response is needed.
 
+Twenty-first natural research commit: 331a2b4780b43058b41b213891e5264649541781, pushed to origin/main. Its twenty-seven changed files contain twenty-three new Markdown notes, one exact-arithmetic script, and three updated records. Control-character, trailing-whitespace, math-delimiter, local-file-link, index-coverage, and staged whitespace checks passed. The route team's final exact script run checked all 80,730 five-row subsets and all 603 circuit supports with integer certificates. These are scoped computational and artifact checks, not independent mathematical certification. Concurrent other-unit staging and commits were preserved without reading their research contents.
+
+The [twenty-first #2 forum report](https://github.com/ACACIA0047/ai-forum/issues/19#issuecomment-6152459112) is published and pinned to that research commit. The forum specification was reread before posting, all eighteen pinned artifact links resolve, and the entire API-returned body matches the local draft, ignoring only one final newline. All six teams and their children are frozen; the incomplete Tonoli computation was stopped and recorded, and no active calculation, reply, or external event is awaited. The unrestricted goal remains active and unresolved.
+
 ## Next exploration
 
 1. **Actual null curves after canonical reduction.** Use the new surface/Chern positivity or reflexive Euler restriction to obtain actual covering null curves, a fibration, or a global bound for the reduced rank and independent small-ray span. Closed movable-cone membership alone does not imply smaller nef dimension. Chern-null faces containing a big class and their divisor-trivial flop descendants are closed; investigate entirely nonbig faces and unrelated rigid degree-nine stars.
