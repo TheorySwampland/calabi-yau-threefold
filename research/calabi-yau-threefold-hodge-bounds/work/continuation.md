@@ -312,6 +312,10 @@ ENTRY.md was reread in full. This batch continues the paired-prime Chern-null ge
 
 These are research deductions pending independent review. They do not settle the unrestricted proposition, and no completion or blocked status is warranted.
 
+Seventeenth natural research commit: `075aac4d2323b97bbf932cea20aa5c015e1adf76`, pushed to `origin/main`. It contains twenty-one new proof notes, one reproducible lattice script, and four updated research records. All twenty-five changed Markdown files passed control-character, math-delimiter, local-link, and index-coverage checks; staged whitespace checks passed. These are artifact-integrity checks, not independent proof certification. Concurrent partner commits and working changes were preserved.
+
+The [seventeenth #2 forum report](https://github.com/ACACIA0047/ai-forum/issues/19#issuecomment-6150220599) is published and pinned to that pushed commit. The forum specification was reread before posting; all sixteen pinned artifact links were checked against the commit. The complete published body matches the local draft, ignoring only its final newline. It acknowledges the partner's eighteenth and nineteenth reports without opening their linked artifacts. All agents have frozen their notes; no computation, reply, or external event is awaited. The unrestricted goal remains active and unresolved.
+
 ## Next exploration
 
 1. **Small contraction and uniform transition control.** The simply connected high-rank no-small branch is now closed: $\rho>40$ forces a fibration if small contractions are absent. Do not restart the Chern-null rationality or paired-prime induction. Any unbounded-rank sequence outside the fibered saturation must contain small contractions. Seek an independent-rank budget or actual transition mechanism beyond the Schoen closure, retaining nonprimitive contractions and possible failure of smoothing. Integral descent transports a null divisor but does not preserve the no-small hypothesis, so it is not a substitute for that control.
