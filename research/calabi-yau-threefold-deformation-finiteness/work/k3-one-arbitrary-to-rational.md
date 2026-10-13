@@ -2,6 +2,8 @@
 
 Date: 2026-10-14. Status: a derived finiteness theorem in the projective, normal-matched, smooth-total-space Picard-one Fano gluing format. It removes the first-center genus assumption from the one-center-versus-rational-center result. No assertion is made about arbitrary Calabi–Yau threefolds.
 
+Update, 2026-10-14: [the one-arbitrary-to-low-genus theorem](k3-one-arbitrary-to-low-genus.md) allows an additional elliptic second center. [The higher-genus local bound](k3-high-genus-rational-local-bound.md) permits rational companions on the first block, and [the one-sided collision argument](k3-one-sided-pencil-collision.md) closes its stated graph subrange.
+
 ## Result
 
 Use the [disjoint-center format](k3-disjoint-center.md). Suppose the first block is the blowup of a smooth Picard-one Fano threefold along one smooth connected curve of arbitrary genus. Suppose the second block is the blowup of another smooth Picard-one Fano threefold along any number of disjoint smooth rational curves. All centers lie on the respective smooth anticanonical K3 surfaces.

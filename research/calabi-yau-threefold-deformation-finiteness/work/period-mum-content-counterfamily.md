@@ -2,6 +2,8 @@
 
 Date: 2026-10-14. Status: an explicit arithmetic counterfamily with exact symbolic verification. No polarized variation of Hodge structure or Calabi–Yau realization is asserted.
 
+Continuation, 2026-10-14: the [parabolic pairing calculation](period-new-parabolic.md) leaves only Hodge degrees \((1,3)\). The [filtered tangent and canonical extension](period-new-filtered-tangent.md), [isolation at a common zero](period-common-zero-integrability.md), and [identity-tail neck exclusion](period-identity-tail-neck.md) impose further necessary conditions on a prescribed polarized realization. None proves existence, bounds the parameter \(n\), or makes this arithmetic family a counterexample to Calabi–Yau deformation finiteness.
+
 ## Statement
 
 For every integer \(n\ge1\), there is a Zariski-dense representation

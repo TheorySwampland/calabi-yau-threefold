@@ -9,6 +9,8 @@ Date: 2026-10-14. The [new MUM-content counterfamily](period-mum-content-counter
 
 This profile is realizable by real polarized variations with the prescribed local Jordan types. Equality of their monodromy with the specified integral representation remains unproved. Neither the pairing calculation nor the construction bounds \(n\).
 
+Continuation, 2026-10-14: the [filtered tangent calculation](period-new-filtered-tangent.md) gives tangent dimension zero or one and exactly two possible canonical Deligne-bundle splitting types. The [common-zero integrability argument](period-common-zero-integrability.md) proves local isolation of every hypothetical prescribed realization, including the one-dimensional but obstructed tangent case. The [identity-tail neck argument](period-identity-tail-neck.md) excludes pinching the specified four-factor identity-tail curve along an unbounded sequence of \(n\), including further degeneration on either side. These results do not exclude boundary degeneration along curves crossing that separating curve, and do not yet bound \(n\) or establish any prescribed realization.
+
 ## Tuple
 
 Let \(J=\left(\begin{smallmatrix}0&I_2\\-I_2&0\end{smallmatrix}\right)\), \(S=-J\), and \(\tau_v=I+vv^tJ\). Define

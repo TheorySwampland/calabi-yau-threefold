@@ -2,6 +2,8 @@
 
 Date: 2026-10-12. Status: new subbundle-degree and gonality-sequence bounds, with an actual asymptotic counterexample to a proposed curve-only implication. The primitive rank-one Calabi–Yau degree bound remains open.
 
+Update, 2026-10-14: [the ambient elementary transform](primitive-divisor-pencil.md) proves a pencil bound on every smooth primitive ample divisor of a Picard-one threefold, without a Picard-rank hypothesis on that divisor. [The canonical surface comparison](primitive-canonical-surface.md) satisfies the target surface invariants and canonical primitivity but violates this ambient bound.
+
 ## Setting and Picard hypothesis
 
 Let \(X\) be a smooth strict Calabi–Yau threefold with

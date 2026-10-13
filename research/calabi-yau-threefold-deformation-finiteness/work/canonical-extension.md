@@ -2,6 +2,8 @@
 
 Date: 2026-10-12. Status: a necessary integral extension condition and a complete result for hypersurfaces in \(\mathbf P^3\). These restrict a construction route; they do not classify arbitrary canonical surfaces or arbitrary Calabi–Yau threefolds.
 
+Update, 2026-10-14: [the new canonical surface family](primitive-canonical-surface.md) has primitive very ample canonical class and the target Chern difference, so the divisibility test below does not exclude it. [The ambient elementary-transform inequality](primitive-divisor-pencil.md) instead excludes a primitive Picard-one extension by its fiber pencil.
+
 ## Integral condition
 
 Let \(X\) be a smooth complex projective threefold with \(K_X\simeq\mathcal O_X\), and let \(S\subset X\) be a smooth ample divisor. No Picard-number or simple-connectedness assumption is needed. Suppose the image of \(c_1(K_S)\) in \(H^2(S,\mathbf Z)/\mathrm{tors}\) is divisible by a positive integer \(m\). Then

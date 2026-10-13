@@ -2,6 +2,8 @@
 
 Date: 2026-10-14. Status: proved period and ALE-bubble exclusions, a conditional compactness and degree theorem, and an actual global comparison outside Picard rank one. No unconditional degree bound is obtained.
 
+Update, 2026-10-14: [the two-period argument](primitive-two-period-bubble.md) excludes every nonexact nonflat-cone AC bubble and sharpens the remaining scale. [The exact-bubble note](primitive-exact-bubble-obstruction.md) supplies a conditional quotient-collar obstruction, while [an actual compact Stenzel comparison](stenzel-compact-comparison.md) demonstrates unbounded neck depth outside the target very ample low-Chern stratum.
+
 ## Result
 
 Let \(X_i\) be smooth projective threefolds with

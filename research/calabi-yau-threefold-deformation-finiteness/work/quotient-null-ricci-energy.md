@@ -4,6 +4,8 @@ Date: 2026-10-14. Status: new global rigidity theorem and exact identities for t
 
 A single harmonic \((1,1)\)-form whose square is harmonic must be parallel on a compact Ricci-flat Kähler manifold. In the residual threefold this forbids the harmonic representative of a nonzero null nef class from having a harmonic square. The collapsing family supplies a complementary quantitative statement: failure of its metric variation to be a projection is measured, up to an explicit \(O(t^2)\) term, by the variance of its second symmetric eigenvalue function. That variance is exactly the normalized \(L^2\) energy of a second parameter derivative of the Kähler potential.
 
+Update, 2026-10-14: [the actual parameter estimates](quotient-null-ricci-parameter.md) bound logarithmic potential velocity and weak acceleration, and identify exact cancellation of acceleration energy in the cubic moment. [The plaque interpolation](quotient-null-parameter-plaque.md) gives averaged logarithmic-time decay of tangential velocity variance. Neither result bounds the transverse Hessian or forces a projection.
+
 ## Setting and normalization
 
 Choose the independently established integral nef class \(D\) in the relative interior of the null face, and an ample class \(H\). The residual identities give

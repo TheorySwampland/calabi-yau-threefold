@@ -192,3 +192,5 @@ yB=-\eta_\beta\,\frac{A^2v}{b}.
 This is precisely the failure detected intrinsically by (3). Choosing \(\gamma=\eta_\gamma/\delta\) is unnecessary for the product term: \(\Delta^2\) in (15) already has the correct degree, whereas that choice introduces a denominator into the visible \(vx\) equation.
 
 The conclusion is confined to these projective endpoint configurations. A higher-order deformation can change the geometry required for the argument, and no claim is made that every possible later stratum retains the test surface, its polarization, or the path relations.
+
+The later [closed global continuation](flag-coupled-rational-integration.md) changes several central and endpoint relations together. Its [explicit local complete intersection](flag-coupled-integrated-chart.md) provides a new stratum whose global smoothing image must be studied separately from the endpoint configurations covered here.

@@ -1,6 +1,6 @@
 # A global gamma merger and a new third-order continuation
 
-Date: 2026-10-14. Status: an exact projective gamma family, a full calculation in three specified tangent characters at its nonzero fiber, and a third-order lift of one new global tangent. A projective smoothing has not been constructed.
+Date: 2026-10-14. Status: an exact projective gamma family, a full calculation in three specified tangent characters at its nonzero fiber, and a third-order lift of one new global tangent. A projective smoothing has not been constructed. The subsequent [closed integration](flag-coupled-rational-integration.md) extends the 44-term direction algebraically and determines its remaining local components.
 
 ## Fiber
 
@@ -132,7 +132,7 @@ The exact gamma merger has the local codimension-three Gorenstein chart
 \]
 The flat five-slot family in [flag-coupled-pfaffian-escape.md](flag-coupled-pfaffian-escape.md) gives a separate precise local continuation. Opening only its \(\rho,\kappa,\sigma\) slots retains a transverse crossing. With \(\beta=0\), constant \(\rho\alpha\sigma\ne0\) gives a smooth integral affine fiber. Its accompanying Macaulay2 certificate verifies flatness and the Pfaffian identities. These local directions are not thereby available as global projective deformations.
 
-For the new zero-character direction in (6), no all-order algebraic family or generic-fiber singularity analysis has been obtained. A finite-order lift has no generic fiber over a punctured parameter curve. The next concrete task is to integrate this actual global direction, or identify its higher obstruction, and then examine whether it changes the projective divisibility mechanism. This batch stops at the proven third-order lift.
+At the stage recorded here, no all-order algebraic family or generic-fiber singularity analysis had been obtained for the new zero-character direction in (6). A finite-order lift has no generic fiber over a punctured parameter curve. The subsequent task was to integrate this actual global direction and examine whether it changes the projective divisibility mechanism. The [closed integration](flag-coupled-rational-integration.md) now supplies an exact flat family; its [generic local chart](flag-coupled-integrated-chart.md) has five components and remains singular. The finite-order calculation recorded here remains the starting point for that construction.
 
 To reproduce the new calculations from this file's directory:
 

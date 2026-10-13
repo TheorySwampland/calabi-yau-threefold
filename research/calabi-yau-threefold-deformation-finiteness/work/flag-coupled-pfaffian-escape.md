@@ -138,3 +138,5 @@ uw-t\bigl((2\eta q+t)d+\tfrac{s}{2q}t\bigr)=0,
 whose quadratic part is nondegenerate in characteristic zero.
 
 These are local possibilities only. The projective companion equations impose additional restrictions. In particular, the apparent quadratic alpha companions at apex \(L=\Delta\) do not suffice: the relation involving the original homogeneous coordinate \(q\) and \(C\) would require a term proportional to \(vE^2/b\). Here that homogeneous coordinate is unrelated to the scalar \(q=\rho k_0\) used in (10). Availability of a local slot must therefore be determined from the full projective deformation equations. The local flat family (1) by itself supplies neither a projective smoothing nor a resolution of that obstruction.
+
+A separate actual global tangent has since been [integrated algebraically](flag-coupled-rational-integration.md). Its [local chart](flag-coupled-integrated-chart.md) shifts the entry \(cp\) to \(cp+t\), a different slot from the five in this note, and becomes a five-component complete intersection near a moving section.

@@ -130,7 +130,7 @@ This supplies the measure alignment automatically. It supplies no bound for \(\n
 
 ## Promotion to a coherent line
 
-**Theorem.** Let \(X\) be a compact complex manifold, \(E\) a holomorphic Hermitian bundle, and \(\mu\) a finite measure charging no proper analytic subset. Assume restriction is compact from \(W^{1,p}(E\otimes E^*)\) to \(L^2(\mu)\), for some \(p\ge2\). Suppose smooth Hermitian positive semidefinite fields \(Q_n\) satisfy
+**Theorem.** Let \(X\) be a compact Kähler manifold, \(E\) a holomorphic Hermitian bundle, and \(\mu\) a finite measure charging no proper analytic subset. Assume restriction is compact from \(W^{1,p}(E\otimes E^*)\) to \(L^2(\mu)\), for some \(p\ge2\). Suppose smooth Hermitian positive semidefinite fields \(Q_n\) satisfy
 \[
 \begin{gathered}
 \operatorname{tr}Q_n=1,\qquad
