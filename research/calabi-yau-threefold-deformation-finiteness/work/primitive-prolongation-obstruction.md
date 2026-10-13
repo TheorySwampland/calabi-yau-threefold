@@ -2,6 +2,8 @@
 
 Date: 2026-10-13. Status: an additional global consequence of the rank-nine second-jet defect. A determinant calculation forces an independent differential equation of order at most eight for symbol twist one, or five for twist two. For a rank-three quadratic symbol, either the resulting system has uniformly bounded generic rank, giving a conditional primitive-degree bound, or a cover of bounded degree carries a null codimension-one foliation. The foliation alternative remains uncontrolled, so there is no unconditional primitive-degree bound.
 
+Subsequent result (2026-10-14): [finite-characteristic termination](primitive-characteristic-termination.md) now bounds the primitive degree in the rank-nine coprime-symbol branch, including the whole everywhere-rank-nine case. Its global jet-filtration argument removes the uncontrolled-foliation alternative as an obstruction to that bound, without asserting that the original two-equation subsystem itself has finite rank. The target-twist gap discussed below is separately closed in [primitive-global-operator.md](primitive-global-operator.md).
+
 ## Setting
 
 Use the setting of [primitive-second-jet-defect.md](primitive-second-jet-defect.md): \(X\) is a smooth strict projective Calabi–Yau threefold, \(\operatorname{Pic}(X)/\mathrm{tors}=\mathbf Z[H]\), \(H\) is very ample, \(c_2(X)H=12\), and the second-jet evaluation has generic rank nine. Its dual kernel is

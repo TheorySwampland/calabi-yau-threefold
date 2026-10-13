@@ -2,6 +2,8 @@
 
 Date: 2026-10-13. Status: new derived construction and local incidence constraint. No full-support theorem or holomorphic-web extension is obtained.
 
+Continuation: [quotient-null-transversality.md](quotient-null-transversality.md) supplies almost-everywhere transverse-pair coverage and laminar assembly, producing a unique equivariant measurable tangent line for the orbit-square trace measure. Finite analytic continuation and full transverse support remain unresolved; the new result does not establish a coherent holomorphic line field.
+
 The residual Green collection can be encoded by one Hölder current whose null-disk condition is invariant under a finitely generated non-elementary group of actual automorphisms. Its square is a nonzero woven curve current with invariant support. Separately, the vanishing of every Green triple wedge forces any supported hypersurface plaque meeting a transverse pair's intersection curve to contain that curve as a germ. The resulting geometric curve plaques are therefore compatible wherever they meet. These are actual support and incidence consequences; they do not establish a coherent line field.
 
 ## Input

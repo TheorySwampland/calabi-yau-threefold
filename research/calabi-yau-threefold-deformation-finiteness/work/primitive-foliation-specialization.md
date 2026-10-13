@@ -2,6 +2,8 @@
 
 Date: 2026-10-13. Status: a proved specialization lemma and a conditional degree bound, together with an explicit obstruction to deriving the needed hypothesis from characteristic support. The example is a rational differential system, not a Calabi–Yau example.
 
+Subsequent result (2026-10-14): [finite-characteristic termination](primitive-characteristic-termination.md) supplies a different global mechanism and bounds the primitive coprime-symbol branch without a bounded tangential connection. The specialization lemma and affine obstruction below remain valid; their missing tangential-rank hypothesis is no longer needed for that degree bound.
+
 ## Specialization lemma
 
 Let \(X\) be a smooth projective threefold with

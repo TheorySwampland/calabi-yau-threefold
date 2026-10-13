@@ -2,6 +2,8 @@
 
 Date: 2026-10-13. Status: new restrictions on a generic rank-nine second-jet evaluation. The argument controls the positive symbol left open in [second-jet-extension-obstruction.md](second-jet-extension-obstruction.md). It does not prove second-jet spanning or bound the primitive ample degree.
 
+Subsequent result (2026-10-14): [rank-two-symbol-exclusion.md](rank-two-symbol-exclusion.md) excludes the last everywhere-rank-nine rank-two symbol. [Finite-characteristic termination](primitive-characteristic-termination.md) then bounds the whole everywhere-rank-nine branch, every generic rank-nine coprime pair, all generic ranks at most seven, and rank-eight coprime pencils. Its final scope statement replaces the broader unresolved list at the end of this earlier note.
+
 ## Result
 
 Let \(X\) be a smooth strict projective Calabi–Yau threefold, and suppose

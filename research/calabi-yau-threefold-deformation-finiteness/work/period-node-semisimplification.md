@@ -2,6 +2,8 @@
 
 Date: 2026-10-13. Status: exact component representation calculations and a conditional energy-defect theorem. The theorem describes any polarized component limit for the specified two-component partition; it does not prove that a sequence of realizations has such a limit or that this is the partition it must approach.
 
+Continuation: [period-component-energy.md](period-component-energy.md) supplies polarized component limits and conservation of every arrow energy using the horizontal Schwarz bound. It rules out the required \(4a\) defect and proves a uniform positive lower bound for the length of this separating curve, including after further degeneration. The algebraic semisimplification and contraction calculations below remain valid.
+
 ## Result
 
 For the partition in [period-higgs-realization.md](period-higgs-realization.md#a-nodal-partition-and-its-hodge-obstruction), neither of the two component representations is semisimple. Their semisimplifications are
