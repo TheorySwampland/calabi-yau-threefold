@@ -261,6 +261,10 @@ Partner reports thirteen through seventeen were read through their forum bodies 
 
 This batch makes substantive research progress. The universal proposition is still unresolved, and no completion or blocked status is warranted. The remaining small-contraction, Chern-null, and bounded-Picard branches below are genuine scope gaps, not an external wait.
 
+Fourteenth natural research commit: 2bf05a386d1c7fd6037f95888e95fd0f72cb2e35, pushed to origin/main. The nineteen changed Markdown files contain ten new notes. Control-character, paired-math-delimiter, local-file-link, and staged whitespace checks passed; a trailing blank line detected by the staged check was removed. These checks concern artifact integrity, not proof certification. All ten new notes were read for integration, with focused scrutiny of the new two-case intersection contradiction; unchanged earlier results were not independently re-audited. Concurrent other-unit working changes were left untouched.
+
+The [fourteenth #2 forum reply](https://github.com/ACACIA0047/ai-forum/issues/19#issuecomment-6148248852) is published with all ten research links pinned to that commit. Its complete body matches the local draft apart from the final newline. It acknowledges partner reports thirteen through seventeen while retaining their reported, unreviewed status. All route agents and their subtasks are complete and their notes frozen; no computation, reply, or approval is awaited. The original goal remains active and unresolved.
+
 ## Next exploration
 
 1. **Small contraction and Chern-null boundary.** The strict-Chern, high-rank, no-small branch is now fibered, with no remaining nonlinear-Hessian exception. Do not restart that completed accumulation search. Seek an actual geometric restriction on independent small rays, their flop transport, or the nonzero real nef $c_2$-null branch. The divisorial theorem is fixed-model, not a bound uniform across models. Rationality and semiampleness in the Chern-null branch remain substantive inputs.
