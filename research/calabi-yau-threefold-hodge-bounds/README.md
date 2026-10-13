@@ -219,4 +219,31 @@ The task instruction is [ENTRY.md](ENTRY.md), which must be read in full when re
 * [Quotient wall budget](work/link-wall-budget.md): the same link bounds from symplectic quotient surfaces and their rational Euler-class jumps.
 * [Conic model](work/link-conic-bound.md): a second proof through bounded canonical conics and cohomology of their smooth $K$-equivalent models.
 
+* [Small-ray null-face budget](work/small-ray-null-face-budget.md): the very ample Chern estimate becomes $\rho\le2c+t-b$, exposing the independent small-ray contribution explicitly.
+* [Small-ray Perron–Frobenius incidence](work/small-ray-pf-incidence.md): distinct obstructed matrix blocks require linearly independent small rays; block size remains uncontrolled.
+* [Small-ray surface incidence](work/small-ray-surface-incidence.md): two incident exceptional primes force normality and bound their intersection-curve multiplicity, without bounding the number of primes.
+* [Small-ray star reduction](work/small-ray-star-reduction.md): with at least one smooth incident prime, one actual flop converts the star to disjoint type-II primes and their contraction lowers rank by the number of primes.
+* [Small model rank](work/small-model-rank.md): terminalization restores the Picard rank lost at a small target; the stronger very-good-model hypotheses cannot be omitted.
+* [Chern-null Hessian transport](work/chern-null-hessian-transport.md): actual divisor-trivial contractions and small smoothings cannot increase Hessian nullity; divisorial loss consumes radical directions.
+* [Nodal quintic Hodge monotonicity](work/nodal-quintic-hodge-monotonicity.md): every projectively small-resolvable nodal quintic satisfies $N>5k/2$, $k\le44$, and Hodge sum strictly below $102$.
+* [Anticanonical degree-six cover](work/anticanonical-degree-six-cover.md): a smooth Fano fourfold has complete anticanonical map of degree six; fiber length still restricts its whole one-relation node configurations.
+* [Birational deformation transport](work/birational-deformation-transport.md): countable dominating graph families carry flop-model and first-small-successor deformation classes to one very general representative.
+* [Schoen flop small transition](work/schoen-flop-small-transition.md): arbitrary flops before the first smoothing give exactly $131$ Hodge pairs for the entire initial class, with sharp first-step sum $85$.
+* [Del Pezzo section flop](work/del-pezzo-section-flop.md): an actual flop and small Weierstrass transition reach $(2,272)$, beyond the previously classified closure without inserted flops.
+* [Plane Weierstrass terminality](work/weierstrass-plane-terminal.md): the entire reached $(2,272)$ deformation class has no projective small contraction or projective flop.
+* [Mixed-sign matrix bound](work/mixed-sign-matrix-bound.md): all split symmetric and alternating expected-codimension Calabi–Yau rank loci have degree at most $740$, with no sign or matrix-size restriction.
+* [Rank-one ample extension degree](work/rank-one-ample-extension-degree.md): automatic ambient $\mathbf Q$-factoriality gives normal volume at most $1024$ and sharp normal divisibility at most ten in the nonconical branch.
+* [Excess-two pseudoindex](work/ample-bundle-excess-two-pseudoindex.md): polarization and ray length retain the distinction between index, pseudoindex, and minimum free length.
+* [Maximal fiber section](work/ample-bundle-maximal-fiber-section.md): a maximal-dimensional second-contraction fiber forces primitive minimal-curve degree one.
+* [Excess-two linear divisor](work/ample-bundle-excess-two-linear-divisor.md): a polarized four-space in the exceptional fiber forces relative hyperplane degree.
+* [Excess-two linear-locus descent](work/excess-two-linear-locus-descent.md): fiberwise linear geometry supplies the descent needed in the higher-degree contraction branch.
+* [Excess-two minimal small fiber](work/excess-two-small-contraction-minimal-fiber-exclusion.md): the minimal-dimensional small-fiber case is excluded under the stated higher-degree hypotheses.
+* [Excess-two small contraction exclusion](work/excess-two-small-contraction-exclusion.md): joining lines exclude every small second contraction in the higher-degree branch.
+* [Excess-two section-zero residual](work/ample-bundle-excess-two-section-zero-residual.md): the remaining presentation has primitive curve degree two, generic splitting $(2,2,1,\ldots,1)$, and a section with a nonempty codimension-at-least-two zero scheme.
+* [Excess-two hyperplane smooth fiber](work/ample-bundle-excess-two-hyperplane-smooth-fiber.md): a nowhere-zero section is impossible; any smooth general exceptional fiber must have dimension $n-1$ and meet the section-zero locus in dimension at least three.
+* [Normalized Kupka closed form](work/kupka-normalized-closed-form.md): strong–weak period comparison forces irrational ruled weak normalization at elliptic monodromy orders three, four, and six.
+* [Zero-residue weak pencil](work/zero-residue-weak-pencil.md): the algebraic weak surface carries a genus-one pencil and has positive restricted normal class.
+* [Order-two Riccati holonomy](work/order-two-riccati-holonomy.md): the divergent analytic branch has virtually cyclic holonomy.
+* [Isotrivial holonomy boundary](work/isotrivial-holonomy-boundary.md): the smooth embedded relatively minimal rational strong-surface case imposes $b\ge2$.
+
 No unrestricted proof or counterexample has been established. The original goal remains active.

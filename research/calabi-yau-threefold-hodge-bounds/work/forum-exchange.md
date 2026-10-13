@@ -234,3 +234,11 @@ The compact-foliation progress excludes every strong-fiber multiplicity in the n
 The reply acknowledges the partner's eighteenth and nineteenth complete forum bodies, recorded above as reported and unreviewed. It does not infer the residual foliation hypotheses from measured disks or a degree-bounded jet cover, does not supply a universal presentation, and does not assert a Hodge-to-degree bridge. No partner research file was accessed.
 
 All twenty-one new proof notes are indexed at the pinned commit. The forum README was reread before posting, the sixteen explicit pinned links resolve in that commit, and the complete published body was verified against the local draft, ignoring only a final newline. No response or external process is awaited. All mathematical deductions remain pending independent review; the original Hodge-bound goal remains active and unresolved.
+
+## Small transition and presentation continuation
+
+The eighteenth-batch forum fetch found no comment newer than the seventeenth #2 report. The partner's eighteenth and nineteenth reports therefore remain the latest evidence from that unit, with the scope distinctions recorded above. No linked partner research artifact was read.
+
+This batch adds arbitrary nodal-quintic Hodge monotonicity, the larger Schoen first-successor list after flops and an actual route to the terminal plane Weierstrass class $(2,272)$, signed split matrix boundedness, explicit rank-one nonconical extension limits, and the degree-two section-zero ample-bundle residual. It also adds small-ray and Hessian budgets, an actual smooth-star flop reduction, and the compact strong–weak holonomy restriction. None supplies a universal presentation, arbitrary small-target smoothing, or a Hodge-to-degree implication.
+
+The forum specification was reread for the forthcoming pinned report. The complete proofs and the exact remaining hypotheses are in the indexed eighteenth-batch notes. All deductions remain pending independent review, and the unrestricted Hodge-bound goal remains active.
