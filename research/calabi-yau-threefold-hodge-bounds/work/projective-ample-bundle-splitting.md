@@ -2,6 +2,8 @@
 
 Date: 2026-10-13.
 
+Continuation: the [minimal-lift comparison argument](ample-bundle-minimal-lift-comparison.md) subsequently proves the extra nefness for \(n\geq10\), so the conditional result below becomes unconditional in that range. This note retains the precise nef-to-splitting input.
+
 ## Result
 
 Let \(E\) be an ample vector bundle on \(\mathbf P^n\), with
@@ -77,4 +79,4 @@ Lefschetz gives \(h^{1,1}=1\), and \(\chi=2(h^{1,1}-h^{2,1})\) gives the display
 
 Ampleness ensures that \(E|_L\) has only positive splitting summands on every line \(L\subset\mathbf P^n\). Hence \(E(-1)|_L\) is nef on every such line. This linewise conclusion alone does not establish nefness on the whole projective bundle \(\mathbf P(E(-1))\): that would require controlling all its curve classes.
 
-Kanemitsu's Proposition 4.2 establishes the missing nefness for his rank-\(n-2\) Mukai pairs using a comparison theorem. The present rank is \(n-3\), so that proposition cannot simply be invoked. No unconditional splitting theorem for the present rank was established in this branch. The unrestricted Calabi–Yau threefold boundedness problem therefore remains beyond this conditional reduction.
+Kanemitsu's Proposition 4.2 establishes the missing nefness for his rank-\(n-2\) Mukai pairs using a comparison theorem. The present rank is \(n-3\), so that proposition cannot simply be invoked. The subsequent [minimal-lift comparison note](ample-bundle-minimal-lift-comparison.md) supplies a separate argument for \(n\geq10\), and closes Hodge boundedness for this projective-space ample-zero-locus subclass. The unrestricted Calabi–Yau threefold boundedness problem remains outside that subclass conclusion.

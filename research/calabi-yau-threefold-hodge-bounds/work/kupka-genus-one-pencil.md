@@ -237,7 +237,7 @@ d\in\{1,2\},\qquad E\cdot\ell=2-d.
 \tag{17}
 \]
 
-In the bisection case every component of \(E\) is vertical for the ruling; in the section case its horizontal part has total degree one, counting coefficients. These are restrictions, not exclusions. The rational cohomology proof of (7) does not extend to \(q(T)=1\), because the \(H^1\) term in (5) can obstruct the additional section.
+In the bisection case every component of \(E\) is vertical for the ruling; in the section case its horizontal part has total degree one, counting coefficients. These are restrictions at this stage. The subsequent [ruled Kupka bisection exclusion](kupka-bisection-exclusion.md) eliminates the zero-restriction bisection by a surface contraction argument and extension of the normal Bott connection, leaving only the section case. The rational cohomology proof of (7) does not extend to \(q(T)=1\), because the \(H^1\) term in (5) can obstruct the additional section.
 
 ## Scope
 
