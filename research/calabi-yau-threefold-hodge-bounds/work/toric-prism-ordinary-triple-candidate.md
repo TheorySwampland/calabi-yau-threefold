@@ -2,6 +2,8 @@
 
 ## Status
 
+Update, 2026-10-16: the specific fan and global smoothness gaps recorded below are completed in [the transition proof](toric-prism-ordinary-triple-transition.md), with an exact [coherent fan certificate](toric-prism-coherent-fan.md). That construction remains pending separate independent review. The rest of this note preserves the original twenty-fifth-batch candidate and its then-open qualifications.
+
 This is a concrete candidate for a compact projective Calabi–Yau transition with exactly one singularity analytically equivalent to
 
 \[

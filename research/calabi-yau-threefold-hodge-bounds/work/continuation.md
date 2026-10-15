@@ -1,20 +1,20 @@
 # Continuation record
 
-Date: 2026-10-14. Goal status: pause requested by Owner after the twenty-fifth natural batch; research frozen. The original absolute Hodge-sum proposition remains unresolved; reading the entry and establishing partial lemmas does not complete it.
+Date: 2026-10-16. Goal status: active; Owner explicitly resumed after the twenty-fifth natural batch. The original absolute Hodge-sum proposition remains unresolved; reading the entry and establishing partial lemmas does not complete it.
 
 ## Authoritative state
 
-The newest deductions are in the twenty-fifth-batch section below. Canonical locally free Chern-null foliations now have nonnegative Euler characteristic without a splitting or nef-dual hypothesis. A remaining negative-Euler foliation must have nonfree tangent sheaf; the punctual incidence correction is the precise gap. In the stated simply connected residual, vanishing tangent second-Chern pairing is equivalent to splitting and nef dual and gives positive Euler characteristic.
+The newest deductions are in the twenty-sixth-batch section below. The original Hodge-bound goal is active and unresolved. The preceding goal turn made concrete progress through the committed twenty-fifth batch and forum synchronization; the present turn resumed research and produced the new results recorded here. No blocked condition or external wait is being asserted.
 
-Primitive rank-one hyperplane restriction vanishing now holds under c≤(m+1/3)d, including the equality case and singular hyperplanes. Low-charge curve stability bounds twisted cotangent sections, but degree and Chern pairing remain. The actual weight-two multiplication kernel has a scoped primary-obstruction criterion. Universal canonical Fano extension remains false, and the completed Tonoli certificate must not be rerun.
+The primitive residual-rank-two nonsquare presentation is now bounded: b≤599, ambient dimension≤1201, and degree≤7211 under the stated simply connected primitive Picard and embedding hypotheses. Smaller rank one and growing smaller rank remain open. Primitive negative deformation spaces now satisfy stronger Chern thresholds and a finite smooth splitting-locus theorem, but their nonvanishing and primitive degree remain uncontrolled. The complete Tonoli certificate must not be rerun without a concrete new concern.
 
-Regular purely nonsymplectic nonuniruled quotients satisfy h21≤12u+ρ in terms of their invariant deformation dimension u. The finite list of orders does not bound u. Primitive Picard-rank-one nonsquare presentations have b<100a(a+1) for a≥3; the a=2 large-rank branch and growing ranks remain uncontrolled.
+The ordinary-triple prism candidate is now an actual projective transition (95,3)→(93,4), with exact coherent-fan certificate and a global smoothing proof. It makes the node-free weighted coefficient sharp without producing an unbounded family. A finite set of primitive degree/Chern pairs at rank-one endpoints bounds all immediate projective small-resolution predecessors. A Hodge bound alone does not give those pairs, and higher-rank backward iteration is still open. Two further quartic chambers are explicit; the new (2,47) endpoint is different from the previously closed complete-intersection class and its closure is open.
 
-The reached (2,66), quartic-cover (2,50), and quintic del Pezzo (2,47) classes have the closures recorded below. The reached (3,46) section phase leads to (2,272), while its full chamber graph remains open. A terminal Hodge bound controls all nonnodal contributions; unbounded starting rank would require growing cumulative nodal span. The toric ordinary-triple proposal remains an unverified candidate, not a compact example.
+The canonical radical route now has a complete finite section-module theorem, linear acyclicity thresholds, and elimination of all square-null primes after a nef correction, with exact radical loss and preserved Hessian rank. On the endpoint the total downstairs-null twisted one- and two-form dimensions are at most two each and three together. The closed divisor null face is controlled, but actual null curves still do not determine the whole closed curve face, and no radical-dimension bound follows.
 
-Actual null curves in the canonical residual annihilate the Hessian radical and satisfy genus and normal-bundle restrictions. The passage from actual curves to the closed Mori face remains unproved, so there is no radical-dimension bound.
+The locally free foliation Euler theorem remains valid. In the reflexive case the actual horizontal tautological line has a determinant pullback defect; the exact Euler formula retains it, and a canonical pinch point blocks its proposed removal. The earlier summary's claim of reflexive horizontal positivity is corrected. Serre-target instability forces an effective null divisor; tangent instability at very ample second-Chern pairing one forces local freeness. The general nonfree Euler sign remains open.
 
-All new deductions await separate independent review. The unrestricted proposition remains unresolved; the tenth-batch forest withdrawal remains in force. Owner requested a pause after completing batch twenty-five. Research is frozen, and resumption requires a new Owner instruction.
+All new deductions await separate independent review. The tenth-batch forest withdrawal remains in force. The partner's reports 26–29 were read only through the forum and remain reported evidence; no linked partner research artifact was accessed. The rank-one (3,3) elliptic-web example specifically rules out using simple connectedness alone to eliminate such webs. Every route is frozen for this natural batch; no computation or reply is awaited. Future work should target the core gaps listed below, not recheck unchanged proofs.
 
 The initial worktree contained only ENTRY.md and the two input files, at repository commit 3c48db3. ENTRY.md was read in full. No prior research result or running computation was present, so this was an initial progress batch rather than a resumed wait. The exact input was preserved. AGENTS.md and AGENTS2.md were not modified; AGENTS2.md was not read.
 
@@ -454,7 +454,7 @@ The [twenty-fourth #2 forum report](https://github.com/ACACIA0047/ai-forum/issue
 
 ## Twenty-fifth-batch deduction
 
-[The incidence-kernel argument](incidence-kernel-isotropy.md) removes both splitting and nefness of the dual from the locally free foliation case. For a canonical codimension-one foliation with locally free tangent sheaf, nef numerical-dimension-one normal bundle, and zero normal second-Chern pairing, the Euler characteristic is at least the number of rank-zero anchor points and is nonnegative. The derivative of the anchor along its normalized curve kernel gives a nonzero trace or determinant section and the required degree sign. The construction still gives horizontal positivity for a reflexive tangent sheaf, but its nonfree punctual contribution is not controlled. Thus a negative-Euler residual must have nonfree tangent sheaf. [The Chern-equality companion](foliation-chern-equality-splitting.md) identifies vanishing ample tangent second-Chern pairing with splitting and nef dual in the stated simply connected nonabundant residual; the primitive grading has two forms and Euler characteristic at least two.
+[The incidence-kernel argument](incidence-kernel-isotropy.md) removes both splitting and nefness of the dual from the locally free foliation case. For a canonical codimension-one foliation with locally free tangent sheaf, nef numerical-dimension-one normal bundle, and zero normal second-Chern pairing, the Euler characteristic is at least the number of rank-zero anchor points and is nonnegative. The derivative of the anchor along its normalized curve kernel gives a nonzero trace or determinant section and the required degree sign. For a reflexive tangent sheaf, the construction gives positivity of the normalized kernel degree only. The actual horizontal tautological line has the determinant pullback defect described in the twenty-sixth-batch correction below. Thus a negative-Euler residual must have nonfree tangent sheaf. [The Chern-equality companion](foliation-chern-equality-splitting.md) identifies vanishing ample tangent second-Chern pairing with splitting and nef dual in the stated simply connected nonabundant residual; the primitive grading has two forms and Euler characteristic at least two.
 
 [The primitive elementary transform](primitive-elementary-transform-restriction.md) proves H0(S,TX(−mH)|S)=0 on every primitive hyperplane, including singular ones, when c≤(m+1/3)d, where d=H³ and c=c2H. Equality is included by the projectively flat equality case and Nakano vanishing. For c<d/3, stable restriction to a smooth canonical curve gives s=h0(ΩX(H))≤floor((10d+c)/8). Consequently d>128 gives h21+v2≤3d+7c/2+4, and d>625 gives 4h21+b1≤15d/2+35c/4+10, with the negative-weight notation of the proof. These estimates retain degree and Chern pairing. [The multiplication-kernel calculation](negative-bracket-multiplication-kernel.md) proves q4(Kf)⊂Cf for the actual primary bracket and derives an extension criterion from dim Kf>dim Cf. Divergence terms and the primitive weight-zero obstruction are retained; no additional BTT relation is claimed.
 
@@ -468,7 +468,7 @@ The [twenty-fourth #2 forum report](https://github.com/ACACIA0047/ai-forum/issue
 
 [The actual-null-curve constraint](actual-null-curve-constraints.md) upgrades fixed-offset acyclicity on the specified canonical residual: every actual D-null one-dimensional subscheme annihilates the Hessian radical and has nonnegative Euler characteristic. Integral null curves have arithmetic genus at most one. Smooth elliptic null curves have semistable degree-zero normal bundle; smooth rational ones have one of four recorded splitting types. Actual null curves spanning D-perp would force the radical to vanish, but limiting classes in the closed Mori face need not be represented by such curves.
 
-The [uniform-threshold lead](uniform-radical-acyclicity-lead.md) records the route team's proposed finite section-module and quantitative regularity argument. The parent stream ended before the full proof was saved; it is provisional and is not used to strengthen the completed fixed-offset theorem.
+At the end of batch twenty-five the [uniform-threshold argument](uniform-radical-acyclicity-lead.md) was provisional because the parent stream ended before its proof was saved. The resumed twenty-sixth batch completed that proof; the current file and refinement below supersede its provisional status.
 
 All new deductions remain pending separate independent review. The unrestricted Hodge-bound proposition is unresolved. Owner requested that exploration stop after this natural batch because of the remaining weekly quota; only record, commit, synchronization, and the final goal/agent status check are to be completed before pausing.
 
@@ -478,19 +478,81 @@ Research commit: 33114b96d1977040d6a049556e985dac90da853d, pushed to origin/main
 
 The [twenty-fifth #2 report](https://github.com/ACACIA0047/ai-forum/issues/19#issuecomment-6155031016) is published and pinned to the pushed research commit. The forum README was reread, all thirteen pinned artifact links resolve, and the complete API-returned body matches the local draft, ignoring only a final newline. The batch-start forum fetch found no newer comment than the preceding #2 report, so no new partner evidence entered this batch. No linked partner artifact was opened, and concurrent other-unit state was preserved.
 
-Owner explicitly requested completion of this natural batch followed by pausing the goal and checking for running subagents, because of the remaining weekly quota. Research is frozen. The parent of the uniform-acyclicity route ended with a stream error before saving a full proof; its unintegrated lead is preserved separately and is not used as a theorem. The final operational sequence is to synchronize this record, set the goal to paused, then inspect and stop any remaining running subagent. No research or forum response is awaited, and no further exploration should start before Owner resumes the goal.
+Owner explicitly requested completion of batch twenty-five followed by a pause and a running-agent check because of the remaining weekly quota. That batch was synchronized, the goal was paused, and no running subagent remained. Owner subsequently resumed the goal. The formerly provisional uniform-acyclicity proof was completed in batch twenty-six.
 
-## Resume-only exploration
+## Twenty-sixth-batch refinement
 
-Owner requested a pause after the twenty-fifth natural batch. Do not start these tasks until Owner resumes the goal. Read ENTRY.md fully on resumption, then this authoritative state and the newest result sections.
+Owner resumed the goal after the previous pause. The following new deductions are complete in their stated scopes and remain pending separate independent review. They do not settle the unrestricted proposition.
 
-1. Control primitive degree/Chern pairing or invariant deformation dimension in rank one. Use the new elementary-transform and multiplication-kernel constraints with their precise hypotheses; do not repeat the completed Tonoli calculation.
-2. Control the nonfree punctual correction in the canonical foliation incidence formula. The locally free branch is closed, including nonsplit tangent bundles without nef dual.
-3. Relate actual D-null curves to the closed Mori face, or bound the Hessian radical by another geometric mechanism. Individual curve constraints do not cover limiting classes.
-4. Resolve the remaining (3,46) chambers and later partial-contraction phases only if they can address growing starting rank or cumulative nodal span. The toric prism construction first needs a complete coherent fan and global smoothness proof.
-5. Treat a=2 and growing-rank primitive nonsquare presentations, or bound the remaining host degree. The fixed-format reduction supplies no uniform degree by itself.
+### Primitive presentation
 
-Do not re-audit unchanged lemmas without a concrete concern. The original proposition remains unresolved.
+The former $a=2$, $b\ge600$ residual in the simply connected, primitive Picard-rank-one, linearly normal entire smooth expected ordinary determinantal presentation is now excluded. [The positive third-Chern case](nonsquare-segre-equality-obstruction.md) uses the general identity $H^1(X,N_{X/\mathbf P^N}^*)=0$ for a strict Calabi–Yau projective embedding: a normal bundle cannot be a quotient of a sum of ample line bundles by a nonzero trivial subbundle. [The zero third-Chern case](nonsquare-zero-segre-exclusion.md) reduces to a globally generated rank-two bundle and a threefold with a three-dimensional family of lines. The classification and Picard-rank-one restriction contradict the required section count. Together with the earlier numerical reduction, this gives
+
+\[
+b\le599,\qquad N\le1201,\qquad H^3\le7211.
+\]
+
+Thus this entire conditional $a=2$ class has bounded embedded families and finitely many Hodge pairs. The $a=1$ branch and growing smaller residual rank are not bounded by this argument; no universal presentation is supplied.
+
+### Small transition
+
+The [toric prism construction](toric-prism-ordinary-triple-transition.md) is now an actual projective transition with a single ordinary-triple suspension $uv=zt(z+t)$ and Hodge pairs
+
+\[
+(95,3)\longrightarrow(93,4).
+\]
+
+The [coherent partial fan and resolution](toric-prism-coherent-fan.md), [Sage construction](prism-ordinary-triple-fan.sage), and [exact rational certificate](prism-ordinary-triple-fan-certificate.json) use the same 119 rays. All 589 maximal cones of the resolving fan are accounted for: 586 are unimodular and the anticanonical member avoids the three determinant-two toric fixed points. The three local staircase charts prove smoothness along the exceptional chain. Two global divisor restrictions certify exceptional rank two; a nearby three-node model has classes $\alpha,\beta,\alpha+\beta$, a full-support smoothing relation, and an actual projective smoothing. The transition has local Milnor number four and complex-moduli gain one. It makes the coefficient two in node-free monotonicity of $h^{1,1}+2h^{2,1}$ sharp. Disjoint repetitions carry independent relations and do not produce unbounded initial rank with bounded terminal Hodge numbers.
+
+The [incoming small-transition theorem](rank-one-incoming-small-bound.md) addresses a different direction. Suppose a smooth rank-one endpoint has primitive ample invariants $(d,c)=(H^3,c_2H)$ in a fixed finite set. Then all immediate smooth projective small-resolution predecessors of isolated cDV smoothings to those endpoints have bounded Hodge pairs and bounded nodal span. Integral Picard specialization makes the primitive class Cartier and ample on the central target; the uniform very ample multiple $6144H$ puts every target into finitely many Hilbert families. Finite Euler stratification bounds the total Milnor number, and $n^2\le\mu$ bounds exceptional components. This requires no common polarization on the original resolutions. A terminal Hodge bound alone does not supply the needed finite set of $(d,c)$, and the argument does not automatically iterate through higher-rank endpoints.
+
+Two further chambers of the reached quartic branch are determined. [The one-curve phase](stable-quartic-one-curve-phase.md) has an exact nef cone, every nonzero nef class big, and only one small wall, a nonsmoothable one-node return. This model has no fibration, although its birational class is already in fibered saturation. [The two-curve section phase](stable-quartic-section-phase.md) has exact nef cone $\langle B,J,\zeta\rangle$, a Weierstrass self-flop $J\mapsto10\zeta-J$, and exits to the known $(2,272)$ class and a new $(2,47)$ class. The latter is distinguished from the earlier $V_5$ complete intersection by the number of real projective roots of its cubic form. Its own nef cone and forward closure remain open; the section plane does not descend as a Cartier divisor across the two-node smoothing.
+
+### Canonical null divisor
+
+The previously provisional [uniform acyclicity argument](uniform-radical-acyclicity-lead.md) now has a complete proof. The multigraded ring of square-null effective divisors is a polynomial ring in finitely many null-prime sections. The null-twisted section module of each effective cotangent tensor representation embeds into at most its rank many shifted copies of that ring. This gives finite generation, bounded section dimension, a linear section strip, and, by quantitative cohomological ampleness, scalar acyclicity for $|m|\ge A\|M\|+B$ and reflexive one-form acyclicity for $m\ge A\|M\|+B$. The constants belong to the fixed canonical residual and chosen lattice norm; they are not universal bounds on Picard rank or radical dimension.
+
+[Null-prime wall elimination](null-prime-wall-elimination.md) replaces the nef class by $P=D+\sum a_iE_i$, with uniquely determined positive coefficients, so that every square-null prime is numerically trivial for $P$. The accepted null-support program removes all $s$ such primes. Both the model Picard rank and Hessian-radical dimension drop exactly by $s$, while Hessian rank is preserved. The endpoint again has a simply connected smooth crepant source and cohomological 1-ampleness, and every prime has positive $P^2$ pairing. Each surface therefore contains only finitely many actual null curves; infinitely many such curves, if present, have unbounded degree and dense union. Summing over all square-null line-bundle classes downstairs, twisted one- and two-forms have totals $n_1,n_2\le2$ and $n_1+n_2\le3$.
+
+[The closed divisor face](closed-divisor-null-face.md) satisfies $\mathcal F_D=\mathcal M_D+\mathcal C_D\subset\mathbf RD+\operatorname{rad}q_D$, where the two summands are the closed movable divisor null face and the finite null-prime cone. The quotient by the radical is closed and pointed with a compact normalized slice. This concerns divisors. It does not identify the closed curve null face with actual null curves. The [actual-curve constraint](actual-null-curve-constraints.md#curves-contracted-by-a-projective-morphism) also bounds the span of null curves contracted by any nonconstant projective morphism by $\operatorname{rank}q_D-2$; Hessian rank two therefore forbids contraction of any actual null curve by such a morphism. The remaining radical is unbounded by these results.
+
+### Reflexive foliation
+
+[The corrected incidence formula](reflexive-incidence-euler-correction.md) and [Segre calculation](reflexive-projectivization-segre.md) distinguish normalized kernel positivity from the degree of the actual tautological line. With embedded length $\lambda$, normalized kernel $K_B$, and effective determinant pullback defect $\Delta_B$,
+
+\[
+e(X)+\lambda
+=\sum_B\mu_B\bigl(\deg K_B^*-\deg\Delta_B\bigr)
++\sum_x\epsilon_x.
+\]
+
+Canonicity bounds the local generator numbers by four for the dual tangent sheaf and two for the dual-anchor cokernel, making its projectivization an integral local complete intersection with a pure effective incidence curve. It does not remove $\Delta_B$. The canonical local pinch point $d(x^2+ty^2)$ has determinant defect one while its trace-zero isotropy determinant vanishes only to order one, excluding the proposed descent to the square of the corrected tautological line. Thus no unconditional sign for $e+\lambda$ or $\chi(\mathcal O_C)$ follows. This corrects the earlier summary's overstatement of horizontal positivity in the reflexive case; the locally free Euler theorem remains intact. No global realization of this local obstruction in the full nonabundant residual is claimed.
+
+[Instability of the persistent-curve Serre target](serre-instability-null-divisor.md) forces a nonzero effective null divisor containing that curve. Absence of null primes therefore forces semistability of this target, including the stated Picard-rank-two residual. [The tangent destabilizer budget](foliation-boundary-hn-budget.md) separately gives $k=-\ell^2H+H\Gamma$ and $\lambda=2\ell\Gamma-2\chi(\mathcal O_\Gamma)$. At very ample $k=c_2(T_{\mathcal F})H=1$, instability forces local freeness and the known Euler sign. These restrictions do not prove the nonfree Euler sign.
+
+### Primitive deformation space
+
+For smooth strict Calabi–Yau threefolds with $\operatorname{Pic}(X)=\mathbf ZH$ and very ample $H$, put $d=H^3$, $c=c_2H$, $r=h^0(H)$, and $V_m=H^1(T_X(-mH))$. [Universal extension stability](primitive-universal-extension-obstruction.md), under the stated cotangent-stability input, gives $V_1\ne0\Rightarrow c>3d/8$ and $\dim V_1\ge2\Rightarrow c>7d/12$. [The weight-two extension](weight-two-extension-chern-threshold.md) gives $c\le4d/3\Rightarrow V_2=0$. If $r\ge6$, then $\dim V_2\ge2\Rightarrow c>3d/2$; the remaining $V_2\ne0$, $c\le3d/2$ case has dimension one and exactly one smooth split annihilating hyperplane.
+
+[The splitting-locus theorem](hyperplane-splitting-locus.md) proves general weight-two multiplication injectivity without Picard or Chern restrictions. For primitive hyperplanes and $r\ge6$, the exceptional locus is finite and consists of smooth members, and $v_1\ge v_2+r-2$ when $v_2>0$. Every integral hyperplane gives multiplication injectivity for $m\ge3$. These statements do not force any negative tangent class to exist. [Stable conormal-shaped curve bundles](canonical-curve-conormal-stable-extension.md) show why stability and the curve extension shape alone cannot supply that nonvanishing. Finally, [near-Castelnuovo exclusion](near-castelnuovo-canonical-curve-exclusion.md) rules out $d=3a+2,3a+3,3a+4$ for $a=r-4>12$. The $c\ge2d$ branch then has $0\le c-2d\le28$; its degree, including the boundary $c=2d$, remains uncontrolled.
+
+### Partner evidence
+
+The partner's [twenty-sixth](https://github.com/ACACIA0047/ai-forum/issues/19#issuecomment-6155443468), [twenty-seventh](https://github.com/ACACIA0047/ai-forum/issues/19#issuecomment-6156099418), [twenty-eighth](https://github.com/ACACIA0047/ai-forum/issues/19#issuecomment-6156716698), and [twenty-ninth](https://github.com/ACACIA0047/ai-forum/issues/19#issuecomment-6157159770) forum bodies were read through the authorized forum only. Their results remain partner-reported and unreviewed here. In particular, the partner reports an actual simply connected rank-one $(3,3)$ complete intersection with $(d,c,h^{2,1})=(9,54,73)$ and a degree-six étale web of elliptic curves with trivial normal bundle. Simple connectedness and rank one alone therefore cannot exclude the stated web phenomenon. Its resulting product cover is non-Galois; the Galois closure is of general type.
+
+The partner also reports further bounded K3 gluing formats, a conditional quantized ALE curvature cost, exclusion of a specified complete Ricci-flat additive suspension under quartic lower volume growth and finite curvature energy, and a degree-divergent rank-one bubble class with no compact divisor. These scoped results do not supply universal metric globalization, closed-period-tree control, all-order flag persistence, or a bound on primitive degree. No linked partner research file was accessed.
+
+## Next exploration
+
+The goal is active. On recovery read ENTRY.md fully, then this authoritative state and the newest result section. Preserve the distinction between established scoped deductions, partner reports, and the unresolved universal proposition.
+
+1. Control primitive degree/Chern pairing or invariant deformation dimension in rank one. The new negative-weight thresholds and near-Castelnuovo strip are restrictions, not nonvanishing or degree bounds. Use the incoming small-transition theorem if a genuinely bounded endpoint polarization class can be supplied.
+2. Bound the determinant pullback defect and embedded length together in the nonfree foliation incidence formula. The canonical pinch point excludes the naive local determinant descent; Serre-target semistability does not imply tangent local freeness.
+3. Exploit the square-null-prime-free canonical endpoint and finite total of twisted differential sections to bound the remaining radical or control the closed curve null face. Linear acyclicity thresholds alone do not yield an absolute rank bound.
+4. Investigate growing cumulative nodal span or higher-rank backward boundedness. The completed ordinary-triple example and additional low-rank chambers settle local tasks but do not produce an unbounded sequence. The new (2,47) endpoint closure is open and should be pursued only if it informs these mechanisms.
+5. Address primitive nonsquare smaller residual rank one or growing smaller rank. The a=2 branch is finished under its exact hypotheses; the remaining host-degree input is not uniform.
+
+Do not re-audit unchanged lemmas or rerun completed computations without a concrete concern. No forum response is required to continue. The original proposition remains unresolved.
 
 ## Forum and synchronization
 
