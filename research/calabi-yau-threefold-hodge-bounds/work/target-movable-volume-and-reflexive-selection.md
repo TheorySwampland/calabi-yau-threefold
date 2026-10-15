@@ -1,5 +1,7 @@
 # The target movable spectrum and reflexive selection
 
+Batch-thirty-seven boundary: [a different explicit divisorial transition](divisorial-decic-movable-volume-jump.md) has complete optimized movable spectra with minima eight to one. Its contraction is divisorial and its source has no small contraction or alternate flop chamber. Thus unrestricted transition monotonicity is false, while this note’s small-transition spectrum question remains open.
+
 Batch-thirty-six obstruction: [the entire rounded section ring](weighted-decic-rounded-section-ring.md) is C[r,q,p] on an actual smooth CY flop model of the weighted decic. Its rational pullback is f*L+(E19+E22)/2, so every coefficientwise dominated integral divisor is non-big on every higher resolution. This rules out higher-degree coefficientwise selection for that rational class, while unrelated cube-one movable classes and the possible optimized pair (2,1) remain open.
 
 Research date: 2026-10-16. Status: new toric constructions and a global selection lemma, pending independent mathematical review. The compact transition and its specified index-three class are accepted from [prepared-repair-hodge-counterexample.md](prepared-repair-hodge-counterexample.md) and [prepared-hyperconifold-polarization-index.md](prepared-hyperconifold-polarization-index.md).

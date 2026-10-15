@@ -2,9 +2,9 @@
 
 ## Status
 
-This note treats finite rank-six quadric vertices whose Plücker coordinates are the maximal minors of a two-by-four matrix with projectively full-rank initial rows. It computes the local spinor defect and the complete exceptional charge, including the first six-generated zero-Jacobian example. Combined with the global spinor inequality and the [finite-center numerical envelope](finite-center-numerical-envelope-bound.md), the computation gives a qualitative degree bound for a mixture of these vertices and arbitrary finite complete-intersection vertices, provided the projection image has dimension three.
+This note treats finite rank-six quadric vertices whose Plücker coordinates are the maximal minors of a two-by-four matrix with projectively full-rank initial rows. It computes the local spinor defect and the complete exceptional charge, including the first six-generated zero-Jacobian example. Combined with the global spinor inequality and the [finite-center numerical envelope](finite-center-numerical-envelope-bound.md), the computation gives a qualitative degree bound for a mixture of these vertices and arbitrary finite complete-intersection vertices. The subsequent [primitive finite-base projection theorem](finite-base-primitive-projection-dimension.md) supplies the required three-dimensional image automatically.
 
-These are new deductions pending independent mathematical review. The three-dimensional image is an explicit hypothesis. The note does not classify all zero-Jacobian ideals, and the constant below is not a bound for the unrestricted Calabi–Yau class.
+These are new deductions pending independent mathematical review. The note does not classify all zero-Jacobian ideals, and the constant below is not a bound for the unrestricted Calabi–Yau class.
 
 ## Setting
 
@@ -15,7 +15,7 @@ I\mathcal O_Y=\mathcal O_Y(-D),\qquad
 L=\pi^*H-D,\qquad f:Y\to T\subset Q^4.
 $$
 
-Assume $\dim T=3$. Thus $T\in|\mathcal O_{Q^4}(A)|$ with $A\ge2$, and
+The [primitive finite-base projection theorem](finite-base-primitive-projection-dimension.md) gives $\dim T=3$. Thus $T\in|\mathcal O_{Q^4}(A)|$ with $A\ge2$, and
 
 $$
 V=L^3=2Ae\ge4,\qquad e=[\mathbb C(X):\mathbb C(T)].
@@ -235,4 +235,4 @@ The finite calculations for $3\le n\le8$ in `tmp/batch36-determinantal-family.m2
 
 ## Remaining direction
 
-The useful next local target is a bound for the nonplane part of the exceptional charge in terms of the spinor excess, allowing arbitrary finite Plücker ideals. The homogeneous initial-row theorem supplies one concrete case and the family (16) distinguishes this target from a false total-multiplicity bound. Establishing three-dimensional projection for every remaining finite vertex, treating positive-dimensional vertices, and obtaining a suitable low-rank quadric remain separate global problems.
+The useful next local target is a bound for the nonplane part of the exceptional charge in terms of the spinor excess, allowing arbitrary finite Plücker ideals. The homogeneous initial-row theorem supplies one concrete case and the family (16) distinguishes this target from a false total-multiplicity bound. The projection-dimension issue is settled by the subsequent finite-base theorem. Treating positive-dimensional vertices and obtaining a suitable low-rank quadric remain separate global problems.

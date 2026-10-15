@@ -4,7 +4,15 @@ The task instruction is [ENTRY.md](ENTRY.md), which must be read in full when re
 
 * [Current result](output/result.md): strongest supported conclusions and remaining obstruction.
 * [Continuation record](work/continuation.md): research direction, status, and next action.
-* [Arbitrary finite-vertex linkage](work/arbitrary-finite-vertex-spinor-linkage-bound.md): linked CM spinor curves give moving volume at most forty-eight and at most twenty-two non-CI vertices when the image is three-dimensional.
+* [Primitive finite-base projection](work/finite-base-primitive-projection-dimension.md): every finite-base subsystem of dimension at least four has three-dimensional image when Pic(X)=ZH and H is very ample.
+* [Artinian linkage and nonplane truncation](work/artinian-linkage-nonplane-truncation.md): the linked intersection is Gorenstein; at most eleven zero-Jacobian non-CI vertices remain, with charge reduced to a strict valuation bound.
+* [Low-degree anticanonical escape](work/low-degree-anticanonical-filtration-escape.md): relative-nef single point primes of cube one through four escape even when nonnormal, with the node and global hypotheses explicit.
+* [Rational normalization smoothing sign](work/rational-normalization-smoothing-sign.md): rational normalized crossing components force nonnegative gain on every smoothing branch; a split-residual double-cover branch is strictly positive.
+* [Divisorial decic movable-volume jump](work/divisorial-decic-movable-volume-jump.md): a full-spectrum divisorial transition has optimized minima eight to one; small-transition monotonicity remains open.
+* [Null tensor conversion](work/null-tensor-form-conversion.md): a higher null-twisted tensor forces an ordinary form on a smooth or locally factorial endpoint, but fixed-representation Euler characteristics still vanish.
+* [Two-collar abelian model](work/two-collar-abelian-model-and-quotient-obstruction.md): bounded potentials coexist with nonalgebraic recurrent orbits; a genuine irregularity-zero finite abelian quotient has a complementary rigidity obstruction.
+* [Intrinsic stellar-chain integration](work/stellar-chain-intrinsic-integration.md): all 3k new-vertex directions integrate in a flat partial smoothing with sixty-one components, and the first-step primary quadrics are complete.
+* [Arbitrary finite-vertex linkage](work/arbitrary-finite-vertex-spinor-linkage-bound.md): linked CM spinor curves give moving volume at most forty-eight and at most twenty-two non-CI vertices, with image dimension now automatic.
 * [Determinantal zero-Jacobian vertex](work/determinantal-zero-jacobian-vertex-bound.md): projectively full-rank initial rows give exact local defects and nonplane charge at most 133, hence a qualitative degree bound.
 * [Persistent point and curve target](work/persistent-point-curve-obstruction.md): a globally persistent nonterminal degree-five point obstructs smoothing every crepant partial model with at most one-dimensional fibre there.
 * [Smoothable rational tree](work/rational-tree-double-cover-smoothing.md): a compact rational-star double cover actually smooths and has positive gain on every smoothing component.

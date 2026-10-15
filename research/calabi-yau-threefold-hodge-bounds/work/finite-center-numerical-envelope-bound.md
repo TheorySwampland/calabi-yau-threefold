@@ -1,6 +1,6 @@
 # Finite-center numerical envelope bound
 
-Batch-thirty-six advance: [the arbitrary finite-vertex linkage theorem](arbitrary-finite-vertex-spinor-linkage-bound.md) supplies moving volume at most forty-eight for every finite vertex with three-dimensional image in the stated Chern range. Its non-CI intersection budget is twenty-two. The [initial-row determinantal calculation](determinantal-zero-jacobian-vertex-bound.md) supplies nonplane charge at most 133 for its mixed CI/determinantal subclass, giving C(48,133). Only the general nonplane-charge and remaining image-dimension inputs are still missing in this finite-center route.
+Batch-thirty-seven advance: the [primitive finite-base projection theorem](finite-base-primitive-projection-dimension.md) supplies three-dimensional image for every finite vertex in this setting. The [arbitrary finite-vertex linkage theorem](arbitrary-finite-vertex-spinor-linkage-bound.md) therefore gives moving volume at most forty-eight and non-CI intersection budget twenty-two in the stated Chern range. The [initial-row determinantal calculation](determinantal-zero-jacobian-vertex-bound.md) supplies nonplane charge at most 133 for its mixed CI/determinantal subclass, giving C(48,133). The remaining finite-center input is a general nonplane-charge bound.
 
 This note removes the remaining smooth-section and rational-singularity hypotheses from the plane-envelope mechanism. It proves a global degree bound for an arbitrary finite rank-six center once the moving volume and the nonplane exceptional charge are bounded. In combination with the new complete-intersection spinor calculation, it covers finite local complete intersections with zero Jacobian as well as positive Jacobian. It does not prove the original absolute Hodge-number bound. The new deduction awaits separate independent review.
 
@@ -47,7 +47,7 @@ $$
 
 imply $d\le C(V_0,B_0)$ for an absolute finite constant depending only on these two constants. No local complete-intersection condition, positive Jacobian, rational singularity of $Y$, or normality of $T$ is needed for this implication.
 
-The three-dimensional-image hypothesis is explicit. This theorem does not itself supply (3) for arbitrary finite ideals.
+The three-dimensional-image statement now follows from the [primitive finite-base projection theorem](finite-base-primitive-projection-dimension.md). This numerical-envelope argument does not itself supply the bounds (3) for arbitrary finite ideals.
 
 ## Geometry of the plane image
 
@@ -272,4 +272,4 @@ For a finite local complete-intersection vertex, its ordinary blowup fiber is a 
 
 The accepted very-ample estimate $h^{1,1}(X)+h^{2,1}(X)\le38H^3$ consequently gives a uniform Hodge-sum bound $38C(48,0)$ in this same conditional branch.
 
-For a general finite zero-Jacobian non-complete-intersection ideal with three-dimensional projection image, the new linkage theorem now bounds the moving volume. A general nonplane-charge bound is still needed; the all-six-generator surface-image possibility remains a separate issue. Positive-dimensional vertices and the existence of a suitable rank-six quadric remain separate tasks. These residual problems, and the other endpoint routes, prevent a conclusion about the original universal Hodge-sum proposition.
+For a general finite zero-Jacobian non-complete-intersection ideal, the linkage theorem bounds the moving volume and the subsequent primitive projection theorem supplies three-dimensional image. A general nonplane-charge bound is still needed. Positive-dimensional vertices and the existence of a suitable rank-six quadric remain separate tasks. These residual problems, and the other endpoint routes, prevent a conclusion about the original universal Hodge-sum proposition.

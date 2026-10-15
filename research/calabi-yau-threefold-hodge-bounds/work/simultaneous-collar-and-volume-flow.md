@@ -1,5 +1,7 @@
 # Simultaneous collar and volume flow
 
+Batch-thirty-seven comparison: [the explicit abelian model and quotient theorem](two-collar-abelian-model-and-quotient-obstruction.md) realize compact recurrent orbits even with locally Lipschitz potentials for every positive current. Its flow is already global, its cone is transcendental and q=3. An actual finite volume-preserving abelian-threefold quotient with q=0 and no square-null prime is instead rigid for an invariant rank-two class. Neither model supplies the endpoint’s missing smoothness or global structure.
+
 This batch36 note derives a common complete holomorphic flow from two isotropic collar structures and the Calabi–Yau volume form. It also derives a new obstruction on their joint transverse period group. The extra smoothness hypothesis remains explicit: the two chosen rational boundary classes each have at least two distinct smooth semipositive representatives. No implication from zero Lelong numbers or current nonrigidity to this hypothesis is asserted.
 
 The arguments below are complete deductions from the accepted endpoint and collar inputs, pending independent review. They do not yield a bound on the Lorentz radical.

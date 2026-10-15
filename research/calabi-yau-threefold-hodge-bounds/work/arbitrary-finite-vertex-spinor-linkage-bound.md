@@ -4,7 +4,7 @@
 
 This note removes the complete-intersection and positive-Jacobian assumptions from the spinor-defect calculation. The new local identity expresses Samuel multiplicity minus the two spinor defects as twice an intersection length of linked Cohen–Macaulay curves. The global curve argument works with a torsion-free dualizing sheaf and does not require a Gorenstein curve.
 
-For a three-dimensional projection image, these results give moving volume at most \(48\), total local intersection length at most \(22\), and at most \(22\) non-complete-intersection vertices. The projection-dimension hypothesis is retained explicitly. No bound for the nonplanar exceptional charge of a completely arbitrary local ideal is claimed.
+These results give moving volume at most \(48\), total local intersection length at most \(22\), and at most \(22\) non-complete-intersection vertices. The subsequent [primitive finite-base projection theorem](finite-base-primitive-projection-dimension.md) proves that the image is automatically three-dimensional under the setting below, including when every vertex needs six generators. No bound for the nonplanar exceptional charge of a completely arbitrary local ideal is claimed.
 
 These are new research deductions pending independent mathematical review. The established four-section lemma on the smooth projection resolution is used as an input; unchanged proofs are not re-audited.
 
@@ -33,7 +33,7 @@ L=\pi^*H-D,\qquad f:Y\longrightarrow Q^4=\operatorname{Gr}(2,4).
 \tag{3}
 \]
 
-For the global bound, assume
+By the [primitive finite-base projection theorem](finite-base-primitive-projection-dimension.md), the global projection satisfies
 
 \[
 \dim T=3,\qquad T=f(Y)\in|\mathcal O_{Q^4}(A)|,
@@ -495,11 +495,11 @@ m_p=0\iff I_p\text{ is a complete intersection},
 \tag{34}
 \]
 
-## Projection-dimension limitation
+## Projection dimension
 
-The three-dimensional image in (4) has not been proved for every finite ideal. There is a useful sufficient condition: if even one vertex ideal needs at most five minimal generators, the reduced exceptional fiber at that point maps into a hyperplane of \(\mathbb P^5\). Its image has dimension two, because the analytic spread of a primary ideal in dimension three is three. If \(\dim T=2\), this exceptional image would equal \(T\), contradicting its nondegeneracy. An empty base scheme also gives \(\dim T=3\), since the defining line bundle is ample.
+An elementary sufficient condition is that even one vertex ideal needs at most five minimal generators. Its reduced exceptional fibre maps into a hyperplane of \(\mathbb P^5\) and has image dimension two. A two-dimensional \(T\) would then be degenerate. An empty base scheme also gives \(\dim T=3\), since the defining line bundle is ample.
 
-Thus the unresolved image-dimension case requires a nonempty base scheme with six minimal generators at every vertex. A nonplanar exceptional surface can span all of \(\mathbb P^5\), so the hyperplane argument cannot be silently extended to that case. The numerical conclusions (8) and (34) retain hypothesis (4).
+The subsequent [finite-base theorem](finite-base-primitive-projection-dimension.md) handles the remaining six-generator case by a different argument. A hypothetical surface image has a rational resolution with a unimodular divisor lattice. Pushing divisors back to \(X\) produces an integral nef square-zero class whose null curves are precisely the exceptional curves, while an effective positive multiple has positive hyperplane intersection. This is impossible. Thus (4), and consequently (8) and (34), hold for every finite vertex scheme in the stated setting.
 
 ## Remaining charge problem
 
@@ -512,4 +512,4 @@ m_p=\ell\bigl(R/(I_{C_\alpha,p}+I_{C_\beta,p})\bigr).
 
 It has a total budget of \(22\) in the stated global range. This suggests a precise next question: can the nonplanar part of the Samuel charge be bounded by a function of these intersection lengths, using the linkage ideals or their conductor, while allowing the planar charge to grow?
 
-The companion determinantal exploration provides local families with fixed \(m_p\) and unbounded total Samuel multiplicity, so a bound for the entire \(\mu_p\) is not the appropriate target. The desired estimate concerns only exceptional components whose images are not planes. No such general estimate is proved in this note. If it is obtained, the numerical envelope would finish the degree bound for the three-dimensional-image case; the six-generator surface-image case would still need a separate argument.
+The companion determinantal exploration provides local families with fixed \(m_p\) and unbounded total Samuel multiplicity, so a bound for the entire \(\mu_p\) is not the appropriate target. The desired estimate concerns only exceptional components whose images are not planes. No such general estimate is proved in this note. If it is obtained, the numerical envelope and the subsequent projection-dimension theorem would finish the degree bound for every finite vertex scheme in this rank-six setting.

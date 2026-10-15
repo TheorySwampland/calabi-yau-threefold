@@ -1,5 +1,7 @@
 # Strict Chern selection and the degree-five obstruction
 
+Batch-thirty-seven advance: [the anticanonical-filtration theorem](low-degree-anticanonical-filtration-escape.md) gives an actual projective transition for a unique point prime with −E relatively nef, cube one through four and only disjoint ordinary nodes elsewhere, without normality or primitivity. It also records a contained (−3)-curve mechanism showing that unit flop intersection does not guarantee a normal surface transform. Global reachability and weak or nonnormal degree five remain open.
+
 Batch-thirty-five refinement: in the smooth degree-five plus disjoint-node scope, [the rank-defect escape theorem](degree-five-pencil-small-escape.md) now supplies an actual transition whenever W is not full. The remaining selected-prime case includes the maximal-rank surface block and the unresolved bridge from a numerical prime to a smooth del Pezzo surface.
 
 Date: 2026-10-16. Status: new strengthening with proof, followed by a specialization of an existing compact example; not independently reviewed. The unrestricted Hodge bound and the existence of a global escape remain unresolved.

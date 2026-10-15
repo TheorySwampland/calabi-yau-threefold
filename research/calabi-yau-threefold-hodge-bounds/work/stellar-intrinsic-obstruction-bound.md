@@ -1,5 +1,7 @@
 # Intrinsic obstruction bound for the first stellar subdivision
 
+Batch-thirty-seven advance: [the intrinsic chain calculation](stellar-chain-intrinsic-integration.md) proves that these 240 quadrics exhaust the complete primary obstruction map, sufficient for a second-order lift; all 1,275 Taylor syzygies are included. The bound h21≤73 is unchanged. The same note integrates all new-vertex directions along the growing chain, but its general fibre still has sixty-one components.
+
 Date: 2026-10-16. Status: new intrinsic deformation calculation and conditional Hodge bound, pending independent mathematical review. The result applies to every smoothing component of the exact Stanley–Reisner scheme below. It neither constructs a smooth fiber nor proves nonsmoothability.
 
 ## Result
