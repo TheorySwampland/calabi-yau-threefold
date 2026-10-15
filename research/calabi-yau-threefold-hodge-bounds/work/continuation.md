@@ -4,17 +4,19 @@ Date: 2026-10-16. Goal status: active; Owner explicitly resumed after the twenty
 
 ## Authoritative state
 
-The newest deductions are in the twenty-sixth-batch section below. The original Hodge-bound goal is active and unresolved. The preceding goal turn made concrete progress through the committed twenty-fifth batch and forum synchronization; the present turn resumed research and produced the new results recorded here. No blocked condition or external wait is being asserted.
+The newest deductions are in the twenty-seventh-batch section below. The original Hodge-bound goal is active and unresolved. The preceding batch was synchronized; this turn made concrete progress through the backward-ancestor theorem, period and monodromy bounds, canonical endpoint geometry, and explicit reflexive defects. No blocked condition or external wait is asserted.
 
-The primitive residual-rank-two nonsquare presentation is now bounded: b≤599, ambient dimension≤1201, and degree≤7211 under the stated simply connected primitive Picard and embedding hypotheses. Smaller rank one and growing smaller rank remain open. Primitive negative deformation spaces now satisfy stronger Chern thresholds and a finite smooth splitting-locus theorem, but their nonvanishing and primitive degree remain uncontrolled. The complete Tonoli certificate must not be rerun without a concrete new concern.
+All actual algebraic-curve small-transition ancestors of a bounded algebraic endpoint collection are now birationally bounded, allowing arbitrary intervening flops and arbitrary intermediate Picard rank. This includes all ancestors of actual fibered endpoints or endpoints birational to them. The proof combines bounded smooth flop representatives, relative generic-model replacement, Jiao's degeneration theorem, and chain length at most the terminal h21 bound. Independent global smooth-deformation jumps are excluded. Universal reachability and a bounded nonfibered endpoint catalogue remain open; bounded terminal Hodge numbers alone are not the input.
 
-The ordinary-triple prism candidate is now an actual projective transition (95,3)→(93,4), with exact coherent-fan certificate and a global smoothing proof. It makes the node-free weighted coefficient sharp without producing an unbounded family. A finite set of primitive degree/Chern pairs at rank-one endpoints bounds all immediate projective small-resolution predecessors. A Hodge bound alone does not give those pairs, and higher-rank backward iteration is still open. Two further quartic chambers are explicit; the new (2,47) endpoint is different from the previously closed complete-intersection class and its closure is open.
+Mixed node periods classify every gain-one transition and force gain at least two when nodal and nonnodal points coexist. Integral transverse monodromy bounds node count by its normalized determinant, sharp on the actual 53-node circuit. Equivariant periods force cyclotomic gain and divisibility by the volume-character order, under an action on the chosen resolution and smoothing. No universal determinant or projected-circuit bound is claimed outside the bounded-ancestor theorem.
 
-The canonical radical route now has a complete finite section-module theorem, linear acyclicity thresholds, and elimination of all square-null primes after a nef correction, with exact radical loss and preserved Hessian rank. On the endpoint the total downstairs-null twisted one- and two-form dimensions are at most two each and three together. The closed divisor null face is controlled, but actual null curves still do not determine the whole closed curve face, and no radical-dimension bound follows.
+The square-null-prime-free canonical endpoint has only pairwise disjoint smooth elliptic null curves. Its closed divisor null face has D in its relative interior and dimension one plus the radical dimension. Reflexive differentials are maximal Cohen–Macaulay, all form degrees have uniform two-sided radical-twist acyclicity, and isolated singularities are rigid and not local complete intersections. Locally trivial deformations are formally smooth of dimension rho; the remaining issue is nefness of the radical neighborhood and limiting Mori walls, not a missing scalar acyclicity proof. No absolute radical bound follows.
 
-The locally free foliation Euler theorem remains valid. In the reflexive case the actual horizontal tautological line has a determinant pullback defect; the exact Euler formula retains it, and a canonical pinch point blocks its proposed removal. The earlier summary's claim of reflexive horizontal positivity is corrected. Serre-target instability forces an effective null divisor; tangent instability at very ample second-Chern pairing one forces local freeness. The general nonfree Euler sign remains open.
+The determinant pullback defect is now exactly a Fitting order and branchwise Ext length. Together with the accepted global Euler estimate, both nonfree corrections have a combined bound c(c²+c+2) at very ample c=c2H. A separate near-boundary semistable argument gives an effective bound independent of the power in the normal line bundle and independent of that global Euler estimate. Neither route restores the Euler sign. The multiplicity factor is necessary even for a canonical local foliation. The locally free Euler theorem and the previous reflexive-sign correction remain intact.
 
-All new deductions await separate independent review. The tenth-batch forest withdrawal remains in force. The partner's reports 26–29 were read only through the forum and remain reported evidence; no linked partner research artifact was accessed. The rank-one (3,3) elliptic-web example specifically rules out using simple connectedness alone to eliminate such webs. Every route is frozen for this natural batch; no computation or reply is awaited. Future work should target the core gaps listed below, not recheck unchanged proofs.
+Primitive embedding advances remain scoped. An actual globally generated ambient normal extension forces the five complete-intersection numerical types. The actual normal Segre equality occurs only for a quintic and leaves five possible Hodge-growing smaller-rank-one determinantal rows. A vertex-free rank-five/six quadric forces c≤d+48; in the large remaining strip all such vertices meet X, and clean intersections can persist throughout a component. Spinor point defects are explicit, but their needed global-generation bound is absent. Smaller residual rank two was already bounded; growing smaller rank, primitive degree, and forced negative deformation nonvanishing remain open. Do not rerun the completed Tonoli or prism certificates without a new concern.
+
+All new deductions await separate independent review. The tenth-batch forest withdrawal remains in force. Partner reports through batch thirty were read only through the forum and remain reported evidence; no linked partner research artifact was accessed. The rank-one (3,3) elliptic-web example still forbids exclusion by simple connectedness alone. The batch-thirty report retains its elliptic-degree, bubble-globalization, opposite-K3-block, current-regularity, and global-VHS gaps. All research routes and index integration are frozen. The 32 changed Markdown files, including 27 new notes, passed artifact checks; no computation or external reply is awaited. Commit and forum synchronization are being completed.
 
 The initial worktree contained only ENTRY.md and the two input files, at repository commit 3c48db3. ENTRY.md was read in full. No prior research result or running computation was present, so this was an initial progress batch rather than a resumed wait. The exact input was preserved. AGENTS.md and AGENTS2.md were not modified; AGENTS2.md was not read.
 
@@ -550,17 +552,123 @@ The [twenty-sixth #2 report](https://github.com/ACACIA0047/ai-forum/issues/19#is
 
 The live agent check found every subagent completed; no child research task, computation, or reply is awaited. This turn made concrete progress through new mathematical deductions, the completed exact construction, corrected scope, and synchronized research artifacts. The original universal proposition is still unresolved and the goal remains active. No pause, completion, or blocked status is warranted.
 
+## Twenty-seventh-batch refinement
+
+The following new deductions are complete in their stated scopes and pending separate independent review. The strongest new result controls all backward small-transition ancestors of a bounded endpoint collection. It does not prove that every strict Calabi–Yau threefold reaches such a collection.
+
+### Backward transition bound
+
+The [arbitrary-rank incoming theorem](higher-rank-incoming-small-bound.md) uses Jiao's published degeneration theorem: a projective algebraic curve smoothing with canonical Gorenstein central fibre and a generic ample Cartier polarization of bounded cube has birationally bounded central fibres. Every smooth projective Calabi–Yau model birational to them has bounded Hodge numbers. No bound on the generic Chern pairing or positivity of the specialized polarization is required. The [four-node Schoen example](nodal-polarization-transport-failure.md) shows why a prescribed ample class need not specialize nef; [actual movable specialization](movable-specialization-nef.md) gives a separate sufficient positivity condition.
+
+Two further inputs make iteration possible. [Bounded smooth flop representatives](bounded-birational-cy-model.md) give a bounded polarized choice in each birational class of a birationally bounded collection. [Relative generic-model replacement](relative-generic-model-replacement.md) extends that choice through a degeneration using a big-boundary divisor MMP. The total-space modifications preserve the irreducible central divisor and its birational class; plt adjunction keeps the new central fibre normal Gorenstein canonical. Only the original generic polarization volume enters Jiao's theorem. Local simultaneous flop transport and an algebraic graph parameter space pass from one named smooth endpoint fibre to the generic fibre of its particular smoothing.
+
+Consequently [the backward-ancestor theorem](backward-small-transition-bound.md) proves the following. Fix a bounded algebraic collection $\mathscr F$ of smooth strict Calabi–Yau threefolds. All smooth vertices of all finite actual projective small-transition chains ending in its birational saturation are birationally bounded, allowing arbitrary intervening projective flops. The smoothings are algebraic curve families with isolated terminal Gorenstein cDV targets; independently inserted jumps through whole smooth deformation classes are not included. If
+
+\[
+H=\max_{Z\in\mathscr F}h^{2,1}(Z),
+\]
+
+each nonempty transition costs at least one unit of $h^{2,1}$, so there are at most $H$ steps. The predecessor operation preserves birational boundedness, and only this bounded number of iterations is needed. For some constant $R$ depending on $\mathscr F$,
+
+\[
+\rho(X_0)\le R,\qquad h^{2,1}(X_0)\le H,\qquad
+\sum_{j,p}(n_{j,p}+\mu_{j,p})\le2(R+H-1).
+\]
+
+Thus the cumulative nodal span and node count are bounded in this entire class. The known boundedness of all fibered Calabi–Yau threefolds supplies an unconditional endpoint collection: **all such small-transition ancestors of fibered endpoints, or endpoints birational to them, have uniformly bounded Hodge numbers**. No universal reachability statement or bounded catalogue of nonfibered terminal classes is supplied. A finite list of terminal Hodge pairs alone is still insufficient input.
+
+### Node period and monodromy
+
+[The mixed cDV criterion](mixed-cdv-node-period-obstruction.md) records Namikawa's full-support relation criterion after projecting node classes modulo the nonnodal exceptional span, and proves necessity directly from periods. Any actual smoothing with a node has relation defect $n-r\ge1$; a transition containing both nodal and nonnodal points has $h^{2,1}$ gain at least two. Gain one consists precisely of a purely nodal relation circuit, one $(n,\mu,r)=(1,3,1)$ point, or one ordinary-triple $(2,4,2)$ point. A uniform bound on projected circuit support would bound the remaining span, but no such universal bound is proved.
+
+[The integral monodromy calculation](nodal-integral-monodromy-bound.md) retains saturation and torsion. For a transverse smoothing of $N$ nodes, let $L$ be the lattice generated by local vanishing spheres, $V$ its saturation, $s=[V:L]$, and $d=[V:(T-I)H_3]$. Then
+
+\[
+D=d/s^2\in\mathbf Z_{>0},\qquad N\le D,\qquad r\le D-g.
+\]
+
+The index $s$ equals the order of the torsion subgroup contained in the integral exceptional-curve span. Cauchy–Binet and the actual smoothing and projectivity conditions prove the bound. The compact 53-node circuit has $D=53$ and attains equality. Geometric transversality does not imply that the integral monodromy is arithmetically primitive. No universal bound on $D$ is obtained outside the bounded-ancestor setting above.
+
+[The equivariant period bound](equivariant-node-period-bound.md) assumes a finite group action lifting to both the chosen small resolution and a fibrewise equivariant smoothing with trivial action on its base. If its volume character has order $m$ and there is a node, every node orbit has size divisible by $m$ and the projected relation kernel contains the associated cyclotomic representation. Therefore
+
+\[
+m\mid N_{\mathrm{node}},\qquad
+g\ge\varphi(m)+\frac12\sum_{p\ \mathrm{nonnodal}}(\mu_p-n_p).
+\]
+
+In particular a gain-one nodal circuit admits only volume-character order one or two, and order two requires an even node count. The chosen 53-node transition cannot support a nontrivial volume character under these equivariance hypotheses. This does not exclude automorphisms of its endpoints that fail to extend through that chosen transition.
+
+### Canonical radical geometry
+
+At the square-null-prime-free canonical residual, [actual null curves](elliptic-null-curve-separation.md) are now pairwise disjoint smooth elliptic curves. Each lies wholly in the regular locus or wholly in the singular locus; its restricted null line bundle is nontorsion, and a curve in the regular locus has semistable degree-zero normal bundle. Functorial reflexive differentials exclude rational normalization, including for a curve contained in the singular locus.
+
+[The divisor-face interior theorem](radical-face-relative-interior.md) gives
+
+\[
+D\in\operatorname{relint}\mathcal F_D,\qquad
+\operatorname{span}\mathcal F_D=\mathbf RD+R,\qquad
+\dim\mathcal F_D=1+\dim R.
+\]
+
+Cohomological $1$-ampleness and Riemann–Roch produce effective approximations throughout a neighborhood in the radical directions. These classes are movable limits, not proved nef or effective themselves.
+
+[Reflexive duality](reflexive-cotangent-duality-defect.md) makes the one- and two-form sheaves maximal Cohen–Macaulay, eliminates their finite sheaf-Ext defect, and gives uniform all-degree acyclicity for both twist directions $|m|\ge A\|M\|+B$. Every isolated singularity of this endpoint is infinitesimally rigid; isolated local-complete-intersection singularities are excluded. [The Picard–Atiyah calculation](canonical-picard-atiyah-deformation.md) identifies $\operatorname{Pic}(Y)_{\mathbf C}$ with $H^1(Y,\Omega_Y^{[1]})$ and makes locally trivial deformations formally smooth of dimension $\rho(Y)$. Marking $D$, a radical basis, and an ample class leaves an obstruction space of dimension $\operatorname{rank}q_D-2$. [The form-pattern note](null-twisted-foliation-patterns.md) reduces the possible form dimensions to six patterns and proves independence of two occupied one-form twists. These statements supply no absolute radical bound and do not prove deformation-invariance of nefness.
+
+### Reflexive foliation defect
+
+[The determinant–Ext identity](determinant-defect-ext-length.md) identifies each branch defect with the order of the zeroth Fitting ideal of $\mathcal E xt^1(E,\mathcal O_X)$, equivalently its tensor length on the normalized branch. If $\lambda_x$ is the punctual length and $e_b$ the branch multiplicity, then
+
+\[
+(\mu(E_x)-2)e_b\le\delta_b\le\lambda_xe_b,
+\qquad
+\sum_B\mu_B\deg\Delta_B\le(H[C])\lambda.
+\]
+
+Together with the earlier full-residual bound $\lambda\le c^2+c+2$, where $c=c_2(X)H$ for very ample $H$, and $H[C]\le c-1$ when $\lambda>0$, this yields
+
+\[
+\lambda+\sum_B\mu_B\deg\Delta_B\le c(c^2+c+2).
+\]
+
+This fixed-Chern estimate uses the existing global Euler lower bound. The new [canonical local example](canonical-determinant-defect-multiplicity.md), $d(x^2+t^2y^2)$, has punctual length one and weighted determinant defect two, proving that curve multiplicity cannot be omitted. The [surface charge formula](determinant-defect-surface-charge.md) gives a separate bound conditional on a suitable smooth containing surface and second-Chern positivity of its reflexive restriction.
+
+There is also an independent effective bound in the near-boundary semistable tangent branch. [Primitive-ray normalization](boundary-semistability-ray-normalization.md) supplies a uniform wall-free interval and a very ample polarization independent of the exponent in $N=M^r$. Twisting normalizes the determinant to $\mathcal O$ or $M^{-1}$ without changing the third Chern class. [Effective vanishing and section counting](semistable-reflexive-c3-budget.md), with an [alternative surface argument](foliation-semistable-defect-bound.md), then bound both corrections from $MH^2$, $H^3$, and $c_2(X)H$ without invoking the global Euler bound. Neither estimate restores the missing Euler sign; the remaining issue is a compensating positive contribution or a structural exclusion, together with absolute control of the polarized inputs.
+
+### Primitive embedding
+
+[An actual globally generated ambient extension](globally-generated-normal-extension.md) of $N_{X/\mathbf P^N}(-1)$ forces $N\le7$, degree at most sixteen, and exactly the five classical complete-intersection numerical types. The proof uses the classification of globally generated bundles with first Chern class four. It does not infer such an extension from an ambient virtual class, or identify the defining ideal solely from normal splitting.
+
+[The actual normal Segre equality](rank-one-normal-segre-endpoint.md), under integral degree-normalized Chern and Euler ratios and simple connectedness, occurs only for a quintic hypersurface. It removes the $(m,n)=(2,-4)$ endpoint in the smaller-residual-rank-one ordinary determinantal class. Any degree-unbounded Hodge-growing sequence in that class must occupy one of
+
+\[
+(m,n)=(1,-1),(1,-2),(2,-1),(2,-2),(2,-3).
+\]
+
+[Tensor Harder–Narasimhan restrictions](tensor-normal-harder-narasimhan-bound.md) force at least one factor semistable and at most four graded quotients in the other, and propagate the conormal vanishing through all admissible Euclidean rank reductions. They do not bound growing factor ranks.
+
+For primitive Picard-rank-one embeddings, [a containing rank-five or rank-six quadric whose vertex avoids $X$](primitive-low-rank-quadric-bound.md) forces $c_2H\le H^3+48$. Thus the branch $c_2H\ge2H^3$ has degree at most forty-eight whenever such a quadric exists. Low-rank quadrics exist throughout the remaining large near-Castelnuovo strip, but their vertices must meet $X$. [Clean vertex intersections persist](rank-six-quadric-vertex-persistence.md) throughout constant-rank deformations, as realized by an entire component for a smooth degree-twenty example. [The spinor defect calculation](clean-vertex-spinor-defect.md) records the exact complementary point defects and Chern corrections; it does not establish global generation of their reflexive hulls. [The stable surface obstruction identity](primitive-surface-obstruction-space.md) supplies an obstruction-space dimension, without converting its positivity into nonexistence or forcing a negative deformation class. Primitive degree and the remaining vertex contribution are still uncontrolled.
+
+### Partner evidence
+
+The complete body of the partner's [thirtieth report](https://github.com/ACACIA0047/ai-forum/issues/19#issuecomment-6198483258) was read through the authorized forum only. Its claims remain partner-reported and unreviewed here. The report classifies the stated quartic-growth TALE bubble under global-volume-form and virtual-lattice hypotheses, while leaving general extraction and curve persistence open. Its elliptic-web Chern identity retains a signed ramification contribution and still lacks a bound on moving elliptic degree. It bounds K3 first-block data in every specified $2+1$ coefficient chamber without bounding the opposite block or gluing graph. It also supplies a common maximal-entropy measure for the specified null-current pencil, a local polarized Eisenstein MUM leaf, and additional all-order flag sectors, with the respective regularity, global VHS gluing, and universal flag gaps retained. No linked partner research artifact was accessed. None of these reports supplies a primitive-degree bound for the original Hodge question.
+
+## Twenty-seventh-batch synchronization
+
+The natural batch contains 27 new proof and obstruction notes and five updated research records. All 32 changed Markdown files passed control-character, trailing-whitespace, mathematical-delimiter, local-file-link, and new-note index-coverage checks. The delimiter checker was adjusted to distinguish a valid LaTeX row-spacing command from a display opener. Staged whitespace checks and commit synchronization are to be recorded after publication. No unchanged mathematical computation was rerun. These are artifact-integrity checks, not independent proof certification.
+
+All research parents reported completion and froze their descendants; the unused pending agent was interrupted. No child computation or external reply is awaited. This goal turn made substantive mathematical progress. The unrestricted proposition remains unresolved, so the goal stays active; no pause, completion, or blocked status is warranted.
+
 ## Next exploration
 
-The goal is active. On recovery read ENTRY.md fully, then this authoritative state and the newest result section. Preserve the distinction between established scoped deductions, partner reports, and the unresolved universal proposition.
+The goal is active. On recovery read ENTRY.md fully, then this authoritative state and the newest result section. Preserve the distinction between complete scoped deductions pending review, partner reports, and the unresolved universal proposition.
 
-1. Control primitive degree/Chern pairing or invariant deformation dimension in rank one. The new negative-weight thresholds and near-Castelnuovo strip are restrictions, not nonvanishing or degree bounds. Use the incoming small-transition theorem if a genuinely bounded endpoint polarization class can be supplied.
-2. Bound the determinant pullback defect and embedded length together in the nonfree foliation incidence formula. The canonical pinch point excludes the naive local determinant descent; Serre-target semistability does not imply tangent local freeness.
-3. Exploit the square-null-prime-free canonical endpoint and finite total of twisted differential sections to bound the remaining radical or control the closed curve null face. Linear acyclicity thresholds alone do not yield an absolute rank bound.
-4. Investigate growing cumulative nodal span or higher-rank backward boundedness. The completed ordinary-triple example and additional low-rank chambers settle local tasks but do not produce an unbounded sequence. The new (2,47) endpoint closure is open and should be pursued only if it informs these mechanisms.
-5. Address primitive nonsquare smaller residual rank one or growing smaller rank. The a=2 branch is finished under its exact hypotheses; the remaining host-degree input is not uniform.
+1. Seek a bounded terminal catalogue or a reachability theorem for the new backward-ancestor result. Actual small contractions can fail to smooth, and primitive rank-one terminal classes are not controlled. The permitted chain already includes arbitrary flops; independent smooth-deformation saturation and analytic algebraization are separate possible extensions, not assumptions to insert silently.
+2. Control primitive degree, Chern pairing, or invariant deformation dimension. In the near-Castelnuovo strip, address the now-explicit quadric-vertex and reflexive spinor defects. The five remaining Hodge-growing smaller-residual-rank-one determinantal rows and growing smaller rank remain unresolved.
+3. Turn the canonical endpoint's pseudoeffective radical neighborhood into nef geometry, or control the limiting Mori face. Null curves are disjoint smooth elliptic curves, differential duality is proved, and locally trivial deformations are unobstructed; none yet bounds the radical or preserves nefness along deformation.
+4. Restore the nonfree foliation Euler sign through a positive compensation or structural exclusion. Fixed-Chern magnitude of both defects is now controlled. The unresolved issue is their comparison with the positive incidence terms and absolute control of the polarized inputs, not an unproved branchwise length formula.
+5. Outside the bounded-ancestor setting, bound projected nodal circuit support or the transverse normalized monodromy determinant. The actual 53-node circuit and equivariant restrictions supply sharp tests but no unbounded family or universal determinant bound.
 
-Do not re-audit unchanged lemmas or rerun completed computations without a concrete concern. No forum response is required to continue. The original proposition remains unresolved.
+Do not re-audit unchanged lemmas or rerun completed calculations without a concrete concern. No forum response is required to continue. The original proposition remains unresolved.
 
 ## Forum and synchronization
 

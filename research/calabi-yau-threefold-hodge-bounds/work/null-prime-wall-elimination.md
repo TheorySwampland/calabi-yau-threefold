@@ -348,7 +348,13 @@ $$
 
 Indeed, every $(L')^2$-null prime $T_j$ upstairs is $g'$-exceptional: a prime dominating $F\subset Y'$ has square degree $(D')^2F>0$. The exceptional-prime lattice meets $g'^*\operatorname{Pic}(Y')$ only in zero. To see this at the level needed here, a linear equivalence $g'^*B\sim\sum_j n_jT_j$ pushes forward to $B\sim0$; independence of the exceptional prime classes then forces all $n_j=0$. Consequently each shift of the null-prime polynomial ring in the module embedding contributes at most one one-dimensional graded piece on the pulled-back lattice. This proves (24).
 
-The same determinant construction can start with the generic span of just these pulled-back twists. If that span has dimension $r_E$, its $r_E$ wedge coordinates give the sharper bound by $r_E$ in (24). Conversely the dimension of a generic span is at most the total dimension of the spaces supplying its generators. Thus this total is exactly $r_E$.
+For the generic-rank equality, repeat the determinant construction using only sections with pulled-back degrees $g'^*B$, $B\in\Gamma'$. Let their generic span have dimension $r_E$, choose a homogeneous generic basis of degrees $g'^*B_1,\ldots,g'^*B_{r_E}$, and denote its full wedge divisor by $A_0$. Semipositivity makes $A_0$ square-null, hence exceptional. The $i$-th omitted-basis wedge coordinate of a section of degree $g'^*B$ lies in
+
+$$
+H^0\bigl(X',\mathcal O_{X'}(A_0+g'^*(B-B_i))\bigr).
+$$
+
+If this coordinate is nonzero, its effective divisor is square-null and exceptional. Independence of the pullback and exceptional divisor spaces therefore gives $B=B_i$; numerical equivalence suffices here because $\operatorname{Pic}(Y')$ injects into the torsion-free Picard group of $X'$. For $B=B_i$, null-divisor rigidity makes the coordinate space one-dimensional. Thus the entire direct sum over pulled-back degrees injects into $\mathbf C^{r_E}$. Its total dimension is at most $r_E$, while the dimension of its generic span is at most that total dimension. Hence the total is exactly $r_E$.
 
 For differential forms define
 
