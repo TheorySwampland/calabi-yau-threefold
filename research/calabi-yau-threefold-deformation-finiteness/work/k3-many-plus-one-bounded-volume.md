@@ -180,3 +180,7 @@ T_i^3\longrightarrow+\infty.
 \]
 
 Thus the bounded-volume phenomenon in the [higher-rank numerical model](k3-higher-rank-bounded-volume-model.md) does not itself obstruct deformation finiteness for actual many-plus-one central fibers. The remaining geometric problem is precisely the branch with unbounded ample-lift volume; controlling its negative normal class through a terminal minimal-model program still requires further arguments.
+
+## Thirty-fifth-batch continuation
+
+The [nonpositive-center theorem](k3-many-plus-one-nonpositive-finiteness.md) now closes the complementary unbounded-lift-volume branch when the reduced first center sum satisfies \(A^2\le0\), the normal has \(n^2<0\), and the stated restriction classes are independent. Fixed bounded local data are retained. A fixed-fiber argument preserves the actual first ample lifts and the opposite numerical square bound; the section filtration produces pseudoeffective \(-n\). The [root-mass theorem](k3-nef-part-root-mass.md) contradicts the bound \(t\le27/4<7\). In particular, the specified actual strict Picard-one many-plus-one format with both center sums of nonpositive square is deformation finite. This does not construct such a degeneration for an arbitrary Calabi–Yau threefold.

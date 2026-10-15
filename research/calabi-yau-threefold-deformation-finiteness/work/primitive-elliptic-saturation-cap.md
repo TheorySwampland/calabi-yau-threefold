@@ -244,3 +244,7 @@ Consequently a shrinking complete nonflat bubble in this primitive sequence cann
 The local lemma proves smooth flatness at noncollapsed points of the vanishing-energy complement. It does not assemble those neighborhoods into a compact flat orbifold, control their global holonomy, or bound the diameter and topology of the intervening collapsed region.
 
 The actual saturation problem is therefore narrower but still open. If the Euler number is nonzero, the sequence must carry its Euler charge in the collapsed curvature region described above. If the Euler number is zero, (14) gives no forced curvature maximum. Neither alternative has yet been excluded by finite fundamental group, the integral polarization and the cost twelve.
+
+## Thirty-fifth-batch continuation
+
+The [integral cap calculation](primitive-elliptic-cap-chern-torsion.md) forces the cap restriction of \(c_2\) to have order divisible by \(h/\gcd(h,12)\). At saturation \(h=16\), this order is divisible by four even when the ambient fourth cohomology is torsion free. Under the additional simply connected and ambient torsion-free hypotheses, the necessary cap group is \(H^4(C;\mathbf Z)\simeq\mathbf Z/32\oplus(\mathbf Z/2)^2\), and \(c_2|_C\) has order four. Integral spin divisibility is compatible with this group. These are necessary constraints on an actual cap, not a flat-cap existence theorem or an energy lower bound.

@@ -245,3 +245,7 @@ F=h(yB)|_A-\frac{\rho}{r}h(xz_1)|_A,
 \]
 
 Here \(|_A\) means the full accepted chart substitution, including \(u=a=c=0\) and \(E=C^2/B\). The intrinsic restriction is the class of \(F e_q+G e_g\) in (2). Evaluating (20) only at \(z_0=1,z_1=r,B=\rho/2\), with the remaining original coordinates zero, gives the two constant tests. Equation (14) shows why the full module reduction retains information that these two evaluations lose.
+
+## Thirty-fifth-batch continuation
+
+The [nonzero-chi local normal form](flag-coupled-union-chi-local-opening.md) admits explicit smooth integral affine openings. The global localization has a four-head companion formula, so these local directions are not determined by one raw coefficient. Nevertheless the [full attachment relations](flag-coupled-union-attachment-syzygies.md) rule out the xB and B-squared yC coefficients even with all companions permitted. The AB candidate survives those relations and eleven exhibited identities in the [b-path calculation](flag-coupled-union-chi-b-path.md); this is only a partial cochain. Another full syzygy kills the relevant z18-squared source coefficient. The global deformation image remains unresolved.

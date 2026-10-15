@@ -220,3 +220,7 @@ For fixed bounded local families, the [many-plus-one bounded-volume theorem](k3-
 Consequently, in this branch the first Fano is a genus-two or genus-three index-one Fano. This reduction does not distinguish rational and irrational limiting nef rays, and it does not assert that either remaining degree actually admits unbounded gluing or infinitely many smoothing deformation classes.
 
 The unresolved issue is now the actual geometry in these two degrees, together with the opposite Fano restrictions. The numerical upper bound \(t\le27/4\) is proved; a universal contrary lower bound such as \(t\ge7\) under the remaining hypotheses has not been proved here.
+
+## Thirty-fifth-batch continuation
+
+The residual first volumes two and four are now excluded in the stated many-plus-one escape problem by the [root-mass theorem](k3-nef-part-root-mass.md): if \(J\) is integral ample, \(N=P+R\) is integral pseudoeffective with \(P^2=0\), and \(J+N\) is reduced, then a negative-part coefficient sum \(t<7\) implies \((J+N)^2\ge J^2>0\). Its proof separately treats [integral coefficients](k3-integral-root-mass.md), [fractional negative part](k3-fractional-root-mass.md), and nonzero nef part, including elliptic fibrations without a section. The [actual gluing theorem](k3-many-plus-one-nonpositive-finiteness.md) supplies these hypotheses from unbounded lift volume and combines the contradiction with bounded-volume finiteness.

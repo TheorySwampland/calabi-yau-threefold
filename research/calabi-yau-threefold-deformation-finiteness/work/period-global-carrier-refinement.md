@@ -129,3 +129,7 @@ Combining this with the [double-four exclusion](period-double-four-bridge-exclus
 \]
 
 These are branches outside the original MUM's maximal cluster of exact finite-order edges. The new [TC3 exclusion](period-tc2-positive-mum.md#consequence-for-the-remaining-branch) and [unsplit H6 attachment exclusion](period-six-carrier-attachment-exclusion.md) give additional local restrictions on marked cuts, but do not identify those cuts with the branches in (10). In particular, the unsplit H6 theorem does not classify the H6 side's own further subdivision. No global parameter bound or geometric CY realization follows from this remaining list.
+
+## Thirty-fifth-batch continuation
+
+The [finite MUM cluster](period-mum-finite-cluster-constant.md) is now entirely constant. The [four-plus-five theorem](period-c4-c5-chain-exclusion.md) excludes every subdivision of the remaining C4+C5 configuration using actual central signed Jordan types and the complete small-child table. Thus the [global reduction](period-single-carrier-global-reduction.md) leaves one positive C5–C8 branch in exactly eight positions relative to the constant MUM cluster; a positive branch may still contain several positive components. A separate [six-carrier reduction](period-six-root-reduction.md) treats subdivisions of the specified actual C6 cut and leaves a zero-root-to-C5 attachment. No global parameter bound or common limiting collar frame is inferred.

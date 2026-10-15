@@ -174,3 +174,7 @@ The remaining geometric argument must handle the numerical-dimension-one branch,
 ## Thirty-fourth-batch continuation
 
 For the specified actual many-plus-one format with bounded local Gram data, the [compatible-polarization construction](k3-many-plus-one-bounded-volume.md) closes the bounded-lift-volume branch using the [bounded SNC gluing criterion](k3-bounded-volume-gluing.md). On a branch where the section filtration supplies pseudoeffective \(N=-n\), a reduced first center sum of nonpositive square forces the first Fano to have index one and volume two or four by the [new degree lemma](k3-pseudoeffective-normal-degree.md). This conclusion allows a nonzero nef part and rational boundary. A [local Fano example](k3-local-pseudoeffective-normal-example.md) shows why the opposite single-center constraint matters. The two remaining degrees and unrestricted degeneration existence are not resolved.
+
+## Thirty-fifth-batch continuation
+
+The [many-plus-one nonpositive-center theorem](k3-many-plus-one-nonpositive-finiteness.md) closes the previous volumes-two-and-four residual under its explicit local-family, center, normal-square and restriction-independence hypotheses. The root threshold is \(t=7\), whereas an opposite single smooth center gives \(t\le27/4\). Both the bounded-volume and unbounded-volume branches are therefore finite in this format. Arbitrary opposite center configurations and universal existence of suitable degenerations remain outside the result; the unresolved MMP transport statement is not needed for this closure.
