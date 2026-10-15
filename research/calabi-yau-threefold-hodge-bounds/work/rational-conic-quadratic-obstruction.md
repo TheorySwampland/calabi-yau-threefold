@@ -151,4 +151,3 @@ A separate global argument can supply the missing step. Suppose that:
 Choose a normal coordinate \(u\) with \(S=\{u=0\}\). Every defining equation vanishes on \(S\), and its normal derivative also vanishes throughout \(S\). Hence every equation is divisible by \(u^2\). Formula (4) shows that some equation has nonzero \(u^2\) coefficient at the origin. That equation is \(u^2\) times a unit. Consequently the defining ideal is exactly \((u^2)\), and the reduced germ is \(S\).
 
 The persistence, tangent-dimension, and embedded-divisor hypotheses in this last argument are separate global inputs. The present note supplies the required nonzero quadratic coefficient, including its independence from locally trivial first-order gluing.
-
