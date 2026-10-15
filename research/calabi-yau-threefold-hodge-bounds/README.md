@@ -495,3 +495,42 @@ The following results and obstruction records remain pending separate review.
 * [Rational boundary ray of the Lorentz face](work/rational-boundary-rays-of-lorentz-face.md): Radical dimension at least four gives a rational nef boundary ray by Meyer's theorem, hence a noneffective Chern-null Cartier class of numerical dimension one; abundance and a radical-rank bound remain open.
 * [Real hyperplane one-ampleness](work/real-hyperplane-one-ampleness.md): A nef real class whose square is positive on every prime surface restricts amply to a very general hyperplane and is cohomologically one-ample, including irrational classes.
 * [Type-II smoothing depth](work/type-ii-smoothing-depth.md): Every primitive type-II smoothing has nonnegative complex-moduli gain, with strict gain in the stated branches and an exact homological criterion for the remaining possible zero-gain cases.
+
+## Twenty-ninth batch
+
+The following results and obstruction records remain pending separate review.
+
+### Rank-one presentation
+
+* [Ambient extension obstruction](work/rank-one-ambient-extension-obstruction.md): A local-to-global Ext class exactly obstructs a section-bundle extension for the fixed cokernel; the natural incidence bundle is nonample, and identity stabilization can destroy Cayley anticanonical nefness.
+* [Ramification cohomology gap](work/rank-one-ramification-cohomology-gap.md): The retained relative-cotangent vanishings follow from Picard rank one, while cusp and conductor positivity give no degree bound in the five remaining branches.
+* [Section algebra lifting gap](work/rank-one-section-algebra-lifting-gap.md): The full section ring has an exact free Gorenstein description over four projection parameters; both residual Hilbert vectors have unbounded Artinian realizations, but their trivial projective lifts are nowhere smooth.
+
+### Quadric vertex
+
+* [Curvilinear spinor identity](work/curvilinear-vertex-spinor-identity.md): Finite curvilinear rank-six vertex schemes satisfy length-sensitive spinor identities and $0<d-\operatorname{length}(Z)\le48$ when $c_2H\ge2d$; multiplicities remain uncontrolled by this calculation.
+* [Curvilinear divisor index](work/curvilinear-vertex-divisor-index.md): A Cartier multiple of an image plane bounds each vertex multiplicity by its local index times ramification degree; canonical intersections of two quadrics admit the uniform multiple sixty.
+* [Normal curvilinear projection bound](work/curvilinear-normal-image-degree-bound.md): A finite curvilinear rank-six vertex scheme with normal projected image gives $d\le2{,}870{,}526{,}000$ when $c_2H\ge2d$; global canonicality of the image is not assumed.
+* [Ordinary rank-five vertex bound](work/rank-five-ordinary-vertex-bound.md): Finite vertex intersections locally defined by $(z,x^2,xy,y^2)$ give $d\le92$ and at most twenty-two support points when $c_2H\ge2d$.
+
+### Divisorial transition
+
+* [Degree-seven type-III obstruction](work/degree-seven-type-iii-obstruction.md): A normal primitive rational type-III contraction of degree seven has deformation germ $\operatorname{Def}(X)\times\operatorname{Specan}\mathbf C[u]/(u^2)$, excluding every smoothing component.
+* [One-fibre conic local model](work/rational-conic-one-fibre-local-model.md): The unique degenerate conic fibre gives the exact germ $xy-tz^2=0$, its deformation sheaf, and the tangent direct images used in the degree-seven argument.
+* [Conic quadratic obstruction](work/rational-conic-quadratic-obstruction.md): Every nonzero torsion deformation direction has a nonvanishing quadratic principal-part obstruction that locally trivial gluing cannot cancel.
+* [Type-II local Picard extension](work/type-ii-zero-gain-picard-extension.md): The local divisor-extension defect equals $b_2(E)-1-b_2(F)$; zero gain forces extension after a multiple, without automatically lifting a chosen small modification.
+* [Nonnormal degree-seven component](work/nonnormal-degree-seven-component.md): A zero-gain component must have specified integral Milnor homology and meet the resolution-deformation locus properly; its existence or exclusion remains open.
+* [Singular normal type-II candidate](work/singular-normal-type-ii-zero-gain.md): The degree-six and degree-seven zero-gain candidates have an exact topological list; the degree-seven local model retains an abstract deformation direction missed by embedded deformations.
+
+### Small transition
+
+* [Nodal matroid geometric factorization](work/nodal-matroid-geometric-factorization.md): Every matroid block is realized by an actual projective nodal transition in any block order, preserving its normalized determinant and the endpoint's deformation class; connected circuit size remains unbounded by the argument.
+* [Integral Picard transport](work/integral-picard-small-smoothing.md): An actual projective small smoothing preserves the full integral Picard group, cube, and Chern pairing without an index loss; a compact Schoen example still has a volume jump.
+* [Rational nef transport](work/rational-nef-smoothing-transport.md): Positivity repair preserves the rational cube and Chern pairing, while a Cartier multiple $m$ gives $\mu_{\mathrm{mov}}(X)\le m^3\mu_{\mathrm{mov}}(Z)$; no uniform index bound is supplied.
+* [Positivity repair index](work/small-smoothing-positivity-index.md): A noncompact relative Francia-flop model gives degree $1/2$ on a proper curve after positivity repair, showing that integral transport alone does not ensure an integral repaired class.
+
+### Lorentz face
+
+* [Closed Mori projection](work/closed-mori-lorentz-projection.md): The closed Mori and movable-curve cones project onto the full Lorentz cone, and the entire closed $D$-null face annihilates its radical space.
+* [Semipositive lift rank bound](work/semipositive-lift-lorentz-rank.md): A simultaneous linear lift of the whole face to smooth semipositive forms forces radical dimension at most three; constructing that lift remains open.
+* [Isolated rigidity and Euler characteristic](work/isolated-rigidity-hodge-euler.md): Endpoint rigidity and ADE product charts give $e(Y)=0$ and $b_3(Y)=2\rho(Y)+2$ without quotient classification; the Euler change on the crepant source remains unresolved.

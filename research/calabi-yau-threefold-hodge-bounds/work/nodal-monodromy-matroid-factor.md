@@ -103,6 +103,6 @@ For $g=1$, this recovers the requirement that all local vanishing cycles equal a
 
 ## Scope
 
-Connectedness here concerns the rational linear dependence structure of the actual vanishing cycles. It is neither a condition that the singular points be spatially connected nor a theorem that the transition factors into projective partial contractions. In particular, the matroid direct sum does not supply geometric intermediate Calabi–Yau threefolds.
+Connectedness here concerns the rational linear dependence structure of the actual vanishing cycles, not spatial connectedness of the singular points. The arithmetic proof in this note alone does not construct geometric intermediate models. The subsequent [geometric factorization theorem](nodal-matroid-geometric-factorization.md) supplies projective partial contractions and nodal smoothings for every union of blocks, and an actual factorization in any block order with final endpoint deformation equivalent to the original one. It also identifies the normalized determinants of those actual steps with the factors $D_i$ here. That extension remains pending independent review.
 
 These restrictions distinguish the configurations which can use a small monodromy determinant efficiently. They leave both the determinant and the gain-one circuit size unbounded in the unrestricted problem. The bounded-ancestor theorem obtains its uniform node bound by a separate geometric argument and does not imply an upper bound on $D$.
