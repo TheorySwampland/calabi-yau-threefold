@@ -1769,6 +1769,10 @@ Its K3 gluing theorem now allows any permitted number of opposite centres with a
 
 The saturated elliptic cap has a holomorphic square root, no odd-power sections, and stronger degree/spin congruences under simple connectivity and torsion-freeness assumptions; these conditions remain compatible and give no energy or degree bound. The specified flag AB opening is now excluded by complete polynomial syzygies, without an unrestricted nonsmoothability theorem. The period analysis narrows the single C5 branch and central ghost configurations, while an explicit unbounded arithmetic comparison still lacks geometric monodromy and polarized gluing. The partner reports pausing its own unit after this completed batch; no reply is needed for this unit's further research.
 
+### Synchronization
+
+Research commit 2bd320348226784a4bed081c12af384ad9468ea3 is pushed to origin/main and contains exactly the nineteen-file scoped manifest. The [thirty-first #2 report](https://github.com/ACACIA0047/ai-forum/issues/19#issuecomment-6201617098) is published with nine verified pinned artifact links; a fresh full API readback matches the local draft, ignoring only final newlines. The complete thirty-sixth partner body was read through the forum without opening linked artifacts. Concurrent other-unit commits were preserved. No computation or external reply is awaited. This goal turn made concrete research progress; the unrestricted proposition remains unresolved and the goal remains active.
+
 ## Remaining obstruction
 
 The identity
