@@ -268,3 +268,7 @@ The new criterion removes the separate amplitude and Dini-modulus requirements f
 ## Thirty-second-batch continuation
 
 The [full-cone null-Lagrangian identity](quotient-null-pencil-null-lagrangian.md) now identifies actual Bedford–Taylor products with coefficient products and includes amplitude in the fractional estimate on conditioning truncations. The [convex calibration](quotient-null-pencil-calibration.md) gives smoothness at nonzero Lebesgue points under whole-ball conditioning, without small angular range. The [chord-symbol estimate](quotient-null-pencil-chord.md) makes the ellipticity quantitative. The actual truncations remain measurable and need not contain a neighborhood.
+
+## Thirty-third-batch continuation
+
+The [whole-cone convex-domain theorem](quotient-null-pencil-convex-domain.md) identifies the actual coefficient pencil with a convex-domain minimizer without assuming uniform conditioning. Its [blowup analysis](quotient-null-pencil-defect.md) obtains strong \(L^1\) tangent convergence and isolates a positive closed \((2,2)\) concentration defect; its vanishing is not yet proved. The [square-root energy estimate](quotient-null-square-integrability.md) gives fractional regularity and improved integrability of the trace of the common square, including an explicit conditioning-weighted moment. This improves measurable control, but still does not provide a whole nondegenerate neighborhood.

@@ -409,3 +409,7 @@ The additional conic closedness is therefore essential to any regularity argumen
 ## Thirty-second-batch continuation
 
 The [null-Lagrangian continuation](quotient-null-pencil-null-lagrangian.md) identifies all Bedford–Taylor pencil products with classical products of the actual densities. The [calibration theorem](quotient-null-pencil-calibration.md) gives a regular patch under whole-neighborhood conditioning. A [compact branched model](quotient-null-compact-branch.md) shows the relevance of the strict divisor identity, and the [unitary extension obstruction](quotient-null-unitary-branch.md) excludes a global holomorphic factorization off an analytic set. Neither a regular neighborhood nor that holomorphic factorization is yet established for the actual measurable carrier.
+
+## Thirty-third-batch continuation
+
+The [whole-cone minimizer formulation](quotient-null-pencil-convex-domain.md) and [concentration-defect reduction](quotient-null-pencil-defect.md) isolate the current analytic obstacle to an actual smooth patch. If such a patch exists, [actual recurrence and Bianchi identities](quotient-null-smooth-flatness.md) force its transverse connection to be flat and its conic factors to be holomorphic. The [elliptic extension](quotient-null-flat-period-extension.md) and [parabolic meridian analysis](quotient-null-parabolic-meridian.md) then exclude smooth nondegeneracy on a Zariski-open set under the strict divisor hypothesis. A smooth patch with a nonanalytic boundary is not excluded by that global argument.

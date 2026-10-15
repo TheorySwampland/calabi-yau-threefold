@@ -335,3 +335,7 @@ A sufficient next input is therefore precise: produce an open neighborhood carry
 ## Thirty-second-batch continuation
 
 The [compactness continuation](quotient-null-pesin-compactness.md) reduces unbounded ambient derivatives to null entire curves. In the actual strict-divisor residual, surface closure is excluded, while isolated rational curves and Zariski-dense images remain. The [compact branched comparison](quotient-null-compact-branch.md) realizes biregular mixing on a strict CY but fails the actual divisor identity. The [unitary branch obstruction](quotient-null-unitary-branch.md) excludes global holomorphic factorization off an analytic set, including irrational phases; such factorization has not yet been obtained from the measurable pencil.
+
+## Thirty-third-batch continuation
+
+The [smooth-patch recurrence theorem](quotient-null-smooth-flatness.md) now uses the actual invariant finite-volume measure, full group action and transverse Bianchi identity to force flatness on every smooth nondegenerate patch. This gives holomorphic conic factors there; it does not manufacture the patch from Pesin slices. The [flat-period extension](quotient-null-flat-period-extension.md) and [parabolic-meridian theorem](quotient-null-parabolic-meridian.md) rule out a globally smooth nondegenerate Zariski-open locus in the strict-divisor residual. The remaining extension issue concerns a potentially nonanalytic bad set.
