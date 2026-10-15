@@ -248,3 +248,7 @@ The actual saturation problem is therefore narrower but still open. If the Euler
 ## Thirty-fifth-batch continuation
 
 The [integral cap calculation](primitive-elliptic-cap-chern-torsion.md) forces the cap restriction of \(c_2\) to have order divisible by \(h/\gcd(h,12)\). At saturation \(h=16\), this order is divisible by four even when the ambient fourth cohomology is torsion free. Under the additional simply connected and ambient torsion-free hypotheses, the necessary cap group is \(H^4(C;\mathbf Z)\simeq\mathbf Z/32\oplus(\mathbf Z/2)^2\), and \(c_2|_C\) has order four. Integral spin divisibility is compatible with this group. These are necessary constraints on an actual cap, not a flat-cap existence theorem or an energy lower bound.
+
+## Thirty-sixth-batch continuation
+
+With simply connected ambient space, torsion-free fourth cohomology and the saturated embedded core, the [cap-root theorem](primitive-elliptic-cap-root.md) gives a positive holomorphic line bundle \(A\) on the cap with \(A^2=H|_C\), forces \(24\mid H^3\), and proves that every odd power of \(A\) has no holomorphic section. The proof extends sections of globally defined bundles across the strongly 2-complete core, but does not extend \(A\) itself. The [spin index](primitive-elliptic-cap-spin-index.md) sharpens the arithmetic to \(H^3\equiv0\pmod{48}\) when the residual boundary two-torsion parameter is zero, and \(H^3\equiv24\pmod{48}\) otherwise. These compatible parity restrictions do not yet give a cap energy gap or a degree bound.

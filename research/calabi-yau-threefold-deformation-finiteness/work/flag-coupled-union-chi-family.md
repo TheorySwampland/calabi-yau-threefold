@@ -172,3 +172,7 @@ No old 6821-pair certificate, old support scan, full new global decomposition, o
 ## Thirty-fifth-batch continuation
 
 At nonzero chi, further chi variation is locally trivial in the exact T1 module, although the original direction is nontrivial at chi zero. [Explicit local openings](flag-coupled-union-chi-local-opening.md) smooth the affine germ. Full [attachment syzygies](flag-coupled-union-attachment-syzygies.md), with arbitrary other-head companions, force the xB and B-squared coefficients in the yC head to vanish. An AB opening escapes these two constraints and admits a [partial companion cochain](flag-coupled-union-chi-b-path.md), but no full global Hom class or smoothing has been constructed. The [mixed chi-C calculation](flag-coupled-union-chiC-mixed-cancellation.md) does not cancel the older chi-E obstruction.
+
+## Thirty-sixth-batch continuation
+
+The [full AB obstruction](flag-coupled-union-ab-obstruction36.md) now eliminates the previous partial companion candidate. Four polynomial syzygies over the entire five-parameter base force the AB coefficient of the yC head to vanish for every global Hom class, allowing all 266 quadratic companions and using no parameter division. Its localized value is intrinsic modulo ambient derivations, and the specified affine smoothing direction has nonzero value. Thus that first-order local opening does not extend globally. The full localized deformation image and unrestricted higher-order smoothing remain open.

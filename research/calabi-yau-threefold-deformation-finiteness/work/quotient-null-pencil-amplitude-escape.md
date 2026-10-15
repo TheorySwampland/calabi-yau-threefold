@@ -201,3 +201,7 @@ For a smooth or holomorphic comparison whose rank-drop set is a proper analytic 
 Bounded-amplitude sequences cannot carry the normalized defect. A possible defect in the actual unconditioned argument must therefore evade every uniform amplitude bound, and positivity and closedness give the uniform growth estimate (10). The original determinant density and Hölder-potential estimates do not yet control that escape after division by the small excess.
 
 The compact-hole uniqueness theorem supplies a propagation mechanism once a smooth comparison is available. It does not create the first smooth patch. The actual vanishing of the defect and the initial open-patch problem remain unresolved.
+
+## Thirty-sixth-batch continuation
+
+The bounded-amplitude hypothesis is no longer needed to remove concentration along the actual fractional-rate blowups: [the zero-defect theorem](quotient-null-actual-zero-defect.md) proves strong local L1 convergence of their normalized quadratic currents. The actual rescaled Hölder seminorm may diverge; only its logarithm relative to the small excess is controlled. This supersedes amplitude escape as the remaining defect mechanism in that actual sequence class. It does not yet turn the sequential convergence into uniform excess decay or produce an open smooth patch.

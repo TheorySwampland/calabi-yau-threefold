@@ -189,3 +189,7 @@ z_{18}\mathfrak b=
 \]
 
 The coordinates \(z_0,\ldots,z_{17}\) still act by zero. Thus the prior central coordinate table and its character-wise zero-image result cannot simply be reused, even though the local germ and the four-head conormal formula persist. The new result here is the single unrestricted compatibility constraint (2).
+
+## Thirty-sixth-batch continuation
+
+The partial cochain in this note is not a global Hom class. The [new four-syzygy identity](flag-coupled-union-ab-obstruction36.md) includes the missing endpoint relation and forces its AB source coefficient to vanish over the unspecialized parameter ring. Its proposed nonzero endpoint companion fails that relation. This closes this particular candidate while preserving the earlier identities as a record of why a partial compatibility check was insufficient; it does not prove that every local smoothing direction is globally obstructed.
