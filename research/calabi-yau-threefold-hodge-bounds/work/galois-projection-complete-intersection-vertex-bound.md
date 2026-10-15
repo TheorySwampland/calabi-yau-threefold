@@ -2,6 +2,8 @@
 
 Date: 2026-10-16. Status: new deduction, pending separate review. The new ingredient is global: a deck transformation of a Galois projection extends to an automorphism of the primitive Picard-rank-one Calabi–Yau threefold and preserves the vertex ideal. This controls multiplicities that a general local finite cover does not control.
 
+Batch-thirty-three update: [the nongalois correspondence theorem](nongalois-projection-correspondence-vertex-bound.md) removes the Galois hypothesis from the main degree bound below. Two-sided negativity gives equality of pulled-back base divisors and constant valuation/ramification ratio. The normal-image and complete-intersection vertex hypotheses remain; the local countermodel and singularity calculations below are unchanged.
+
 ## Result
 
 Let $X$ be a smooth strict complex projective Calabi–Yau threefold, with $\operatorname{Pic}(X)=\mathbf ZH$ and $H$ primitive and very ample. Use the complete embedding by $|H|$, and suppose a containing rank-six quadric has finite vertex intersection $Z$. Assume that every nonempty local vertex ideal has the form

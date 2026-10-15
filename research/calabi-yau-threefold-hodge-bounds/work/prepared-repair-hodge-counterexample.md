@@ -2,6 +2,8 @@
 
 Research date: 2026-10-16. Status: new compact construction, pending independent mathematical review. The construction combines a known bicubic quotient family with an explicitly checked change of toric triangulation. It concerns the repair of a specified ample class; it does not assert anything about a class attaining the minimum movable volume.
 
+Batch-thirty-three update: [the specified polarization refinement](prepared-hyperconifold-polarization-index.md) constructs an actual ample generic Cartier class in this compact family whose repaired class has exact numerical index three. A proper curve detects degree 1/3, and finite preparation does not remove it. The original Cartier choice below and the extraction-count counterexample remain unchanged; the new choice does not settle optimized movable volume.
+
 ## Result
 
 There is an actual projective small transition

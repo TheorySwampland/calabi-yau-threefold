@@ -2,6 +2,8 @@
 
 Date: 2026-10-16, batch 30. Status: new analytic deductions from the accepted Lorentz-face and numerical-dimension-one current results, pending separate independent review. The earlier simultaneous smooth positive lift is not assumed. No arbitrary nef abundance theorem is used.
 
+Batch-thirty-three update: [the minimal-current and essential-set obstruction](minimal-current-and-essential-set-obstruction.md) proves that nonrigidity persists even among currents with minimal singularities; the Lorentz interior has a continuum of independent zero-Lelong minimal currents when radical rank is at least four. Separately, two smooth semipositive representatives of a rational null class force a Zariski-dense Koike essential set at the noneffective endpoint. Neither premise supplies finite compatibility.
+
 Batch-thirty-two update: [the harmonic representative obstruction](directional-chern-weil-and-harmonic-obstruction.md) proves that a nonzero square-zero semipositive harmonic form on a compact Ricci-flat Kähler manifold is parallel. Such a form is impossible on the simply connected source, so harmonic representatives cannot supply the boundary-positive compatibility used here. The conditional current theorem itself is unchanged.
 
 ## Result and exact hypothesis

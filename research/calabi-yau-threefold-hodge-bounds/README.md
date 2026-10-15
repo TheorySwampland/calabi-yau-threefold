@@ -611,3 +611,27 @@ The following deductions and constructions remain pending separate review. The u
 
 * [Null-form Koszul and isolated defect](work/null-form-koszul-isolated-defect.md): Any occupied twisted one-form or two-form branch excludes isolated endpoint singularities and has zero smooth-source Euler characteristic; the positive-defect residual is form-free.
 * [Directional Chern–Weil and harmonic obstruction](work/directional-chern-weil-and-harmonic-obstruction.md): Directional curvature has an exact projection formula, while square-zero semipositive harmonic forms are parallel and hence impossible on the simply connected source.
+
+## Thirty-third batch
+
+The following deductions remain pending separate review. The unrestricted Hodge-bound proposition remains unresolved.
+
+### Divisorial transition and movable cone
+
+* [Uniform intersecting curve contraction](work/uniform-an-common-contraction.md): Every smoothing of a uniform split \(A_n\) curve contraction is classified by its genus; genus one is deformation-neutral and higher genus has gain at least \(n^2\).
+* [Strict exceptional Chern selection](work/strict-chern-exceptional-prime.md): A positive local Chern-ratio maximum selects \(c_2E>0\); a point-exceptional prime reaches cube at most five through intersection-one flops, while a compact nonprimitive example obstructs automatic global smoothing.
+
+### Smoothing transport
+
+* [Exact hyperconifold polarization index](work/prepared-hyperconifold-polarization-index.md): A specified ample class in the compact Hodge-gain-one transition has exact numerical repair index three, detected by a proper curve and preserved after finite preparation.
+
+### Primitive embedding
+
+* [Nongalois projection correspondence](work/nongalois-projection-correspondence-vertex-bound.md): Two-sided negativity removes the Galois hypothesis from the normal-image complete-intersection vertex degree bound.
+* [Reducible smoothing class group](work/reducible-smoothing-class-group.md): The exact vertical lattice forces every smoothing total space of the primitive reducible fibers to be non-\(\mathbf Q\)-factorial, while its remaining class-group quotient measures generic Picard rank and polarization index.
+* [First-stellar smoothing obstruction](work/stellar-unprojection-smoothing-obstruction.md): The center-preserving nodal unprojection bridge and a concrete degree-sixty-eight toric lift are obstructed, without excluding another smoothing component of the same Stanley–Reisner fiber.
+
+### Canonical null divisor
+
+* [Elliptic zero twist](work/elliptic-zero-twist-torsion.md): A smooth elliptic zero forces torsion of the restricted twist; on a smooth endpoint with zero radical, only \((n_1,n_2)=(0,0),(0,1)\) remain.
+* [Minimal current and essential set](work/minimal-current-and-essential-set-obstruction.md): Minimal singularities preserve continuum-sized current ambiguity; a rational null class with two smooth semipositive representatives must have a Zariski-dense essential set at the noneffective endpoint.

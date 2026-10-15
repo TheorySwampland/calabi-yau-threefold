@@ -2,6 +2,8 @@
 
 Date: 2026-10-16. Status: new conditional theorem and global necessary condition, with proof; not independently reviewed. This note does not prove the unrestricted Hodge bound or the existence of a transition.
 
+Batch-thirty-three update: [strict exceptional Chern selection](strict-chern-exceptional-prime.md) strengthens the nonnegative pairing below to c2E>0 at any positive local maximum. A neutral elliptic scroll cannot be the selected prime. For a single point-exceptional prime with initial chi(O_E)=1, ordinary directed flops have intersection one and end with cube between one and five. A compact nonprimitive degree-five target is nevertheless globally nonsmoothable; the fibred example does not disprove the compact big-movable escape sought here.
+
 The question is whether a threefold can remain blocked on every flop model when every small contraction consists of independent ordinary nodes. The result below selects a contraction globally, rather than analyzing the flop cube above a previously chosen target. It also identifies two precise places where primitive-contraction constraints do not yet close the argument: a movable class of volume zero that is not nef on a finite model, and an exceptional prime with nonnegative Chern pairing. Calling that prime nonprimitive requires the additional exclusion of neutral smoothings specified below.
 
 ## Hypothesis

@@ -2,6 +2,8 @@
 
 Status: a new construction with a complete argument, pending separate review. This note concerns the seed \(C_8*C_8\) in [the Stanley–Reisner lift construction](rank-one-smoothable-stanley-reisner-lift.md). It does not assert a smoothing of its iterated stellar subdivisions.
 
+Batch-thirty-three update: [the total-space class group](reducible-smoothing-class-group.md) identifies the quotient beyond the vertical lattice as (Z/2)^2 for this smoothing. [The first-stellar obstruction](stellar-unprojection-smoothing-obstruction.md) explains why the seed square root cannot pass through an ordinary nodal unprojection bridge with the required degree-four del Pezzo center, and why a concrete degree-sixty-eight toric lift is nonsmoothable. Other subdivision smoothing components remain open.
+
 ## Result
 
 Let \(C_8\) denote the boundary complex of an octagon, on eight vertices, and set

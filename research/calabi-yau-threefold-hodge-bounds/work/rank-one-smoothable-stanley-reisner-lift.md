@@ -2,6 +2,8 @@
 
 Date: 2026-10-16. Status: new construction and deduction, pending independent mathematical review. The construction gives reduced singular projective threefolds and smoothable Artinian reductions for unbounded parameters in both remaining standard Hilbert-vector rows. It does not give a smooth Calabi–Yau threefold or a counterexample to the Hodge-bound proposition.
 
+Batch-thirty-three update: [the smoothing class-group theorem](reducible-smoothing-class-group.md) shows that every smoothing total space retaining an exact reducible fiber here is non-Q-factorial, even after finite curve base change. Its quotient modulo the vertical lattice measures generic Picard rank and polarization index. [The first-stellar study](stellar-unprojection-smoothing-obstruction.md) obstructs a nodal center-preserving bridge and one concrete toric lift, without excluding other smoothings of the same Stanley–Reisner scheme.
+
 ## Result
 
 The Hilbert vectors

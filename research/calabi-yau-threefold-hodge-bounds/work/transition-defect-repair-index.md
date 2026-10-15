@@ -2,6 +2,8 @@
 
 Research date: 2026-10-16. Status: new quantitative transport theorem, pending independent mathematical review. The number of crepant exceptional divisors needed by the relative polarization repair is bounded by the original transition's Picard loss. Picard loss zero gives deformation/flop equivalence; Picard loss one gives a Cartier multiple of two, with a description of the possible fractional cases.
 
+Batch-thirty-three update: [the compact exact-index calculation](prepared-hyperconifold-polarization-index.md) gives numerical repair index three at Picard loss two and Hodge gain one. Thus the index-two conclusion for loss one cannot be reformulated with gain one. The Picard-loss bound below remains valid; a general gain-dependent index bound or optimized class selection remains open.
+
 Batch-thirty-two update: [a compact prepared three-node transition](prepared-repair-hodge-counterexample.md) has Picard loss two, Hodge gain one, and a specified ample polarization forcing two crepant repair divisors, even after finite curve preparation. Thus the possible strengthening r≤Hodge gain is false for arbitrary specified prepared classes. The r≤δ theorem below is sharp in that example; its repaired class is Cartier, so optimized movable-volume or index bounds are not disproved.
 
 ## Result

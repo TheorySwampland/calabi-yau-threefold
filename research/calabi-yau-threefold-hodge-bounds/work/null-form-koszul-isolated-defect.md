@@ -2,6 +2,8 @@
 
 Date: 2026-10-16. Status: new exploration deduction, pending separate independent review. The argument uses a reflexive Koszul complex and the completed endpoint vanishing theorem. It does not impose local freeness on the reflexive differential sheaves, and it keeps the ordinary image ideal of the contraction map.
 
+Batch-thirty-three update: [the elliptic zero-twist theorem](elliptic-zero-twist-torsion.md) forces the twist restricted to every smooth-locus elliptic zero curve to be torsion. A nonzero radical restriction must cancel a positive multiple of D there. On a smooth endpoint with zero radical, the forms have no zero, Bott excludes one-forms and only (n1,n2)=(0,0),(0,1) remain. ADE-locus zeros and the form-free branch remain open.
+
 ## Statement
 
 Let $g:X\to Y$ be the canonical endpoint of [null-prime wall elimination](null-prime-wall-elimination.md). Thus $X$ is a smooth simply connected projective Calabi–Yau threefold, $Y$ is projective, $\mathbf Q$-factorial and canonical, $g$ is crepant, and $K_Y\sim0$. The nef Cartier class $D$ satisfies
