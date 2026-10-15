@@ -1391,7 +1391,7 @@ The main new input is that **deformation and birational saturation preserve bira
 
 \[
 g=h^{2,1}(Z)-h^{2,1}(X)
-=\rho(X)-\rho(Z)+2(q-1+N)
+=\rho(Z)-\rho(X)+2(q-1+N)
 \ge2q-3+2N.
 \]
 

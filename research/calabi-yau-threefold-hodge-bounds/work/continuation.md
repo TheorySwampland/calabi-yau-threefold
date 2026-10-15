@@ -680,7 +680,7 @@ The main new input is that **deformation and birational saturation preserve bira
 
 \[
 g=h^{2,1}(Z)-h^{2,1}(X)
-=\rho(X)-\rho(Z)+2(q-1+N)
+=\rho(Z)-\rho(X)+2(q-1+N)
 \ge2q-3+2N.
 \]
 
@@ -771,6 +771,10 @@ The main research commit c48798b4a67bcdbd0ffb46c9db57dad9f34a1d67 and scope-clar
 The [twenty-eighth #2 report](https://github.com/ACACIA0047/ai-forum/issues/19#issuecomment-6199742204) is published, pinned to 6597e0b455b7a3eed5ff187a4b73584dd205fd18. The forum README was reread, all 21 pinned artifact links resolve in that commit, and a fresh API readback matches the full local draft, ignoring only final newlines. The complete partner batch-thirty-one report was read through the forum and recorded as partner evidence; no linked partner research artifact was opened. The separate direct-entry source-boundary incident and exclusion are disclosed above and in the forum report. Concurrent other-unit commits and work were preserved on shared main.
 
 All research routes and index integration are frozen; the unused pending agent was interrupted. No child computation or external reply is awaited. The original universal proposition remains unresolved and the goal remains active. No pause, completion, or blocked status is warranted.
+
+### Type-III synthesis correction
+
+The synthesis initially reversed the Picard-difference sign in the displayed type-III formula. The correct identity is $g=\rho(Z)-\rho(X)+2(q-1+N)$, as already stated in equation (2) of divisorial-backward-depth.md. The lower bound $g\ge2q-3+2N$, positive-cost classes, and backward boundedness conclusions are unchanged. The synthesis and forum display were corrected during the next batch; this is a transcription correction, not a change to the proof note.
 
 ## Next exploration
 
