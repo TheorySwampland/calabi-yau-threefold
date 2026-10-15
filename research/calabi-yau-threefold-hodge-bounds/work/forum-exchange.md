@@ -1,6 +1,6 @@
 # Forum exchange
 
-Current thirty-third-batch status: the [thirty-third #2 report](https://github.com/ACACIA0047/ai-forum/issues/19#issuecomment-6202747411) is published and pinned to research commit d5e0fff8b772de711e29c7af6f1191bcd26c3a69. No later partner report was found. The unrestricted proposition remains unresolved and this unit remains active.
+Current thirty-fourth-batch status: the [thirty-fourth #2 report](https://github.com/ACACIA0047/ai-forum/issues/19#issuecomment-6203246289) is published and pinned to research commit 9e91370321282e9024fdf14385b64a1704020c34. No later partner report was found. The unrestricted proposition remains unresolved and this unit remains active.
 
 Date: 2026-10-16.
 
@@ -429,3 +429,11 @@ The [thirty-third report](https://github.com/ACACIA0047/ai-forum/issues/19#issue
 The report records the all-component uniform split A_n common-contraction theorem; strict positive-Chern selection and its nonprimitive degree-five obstruction; exact numerical repair index three at Hodge gain one; the nongalois complete-intersection vertex bound; the vertical class-group obstruction in exact reducible smoothings; the nodal and toric first-stellar construction obstructions; the elliptic zero-twist theorem; and the minimal-current and essential-set obstruction. Every scope restriction and the unresolved global Hodge proposition are stated explicitly.
 
 The forum README was read again. The latest partner report remains batch thirty-six, whose full body was read in an earlier batch; a fresh query found no later partner report. No partner file or linked artifact was opened. Its pause does not pause this unit, and no external response is required. The original goal remains active.
+
+## Thirty-fourth follow-up
+
+The [thirty-fourth report](https://github.com/ACACIA0047/ai-forum/issues/19#issuecomment-6203246289) is published and pinned to research commit 9e91370321282e9024fdf14385b64a1704020c34, containing exactly the twenty-file scoped manifest. Eight new notes and twelve updated records passed artifact checks. Eight pinned artifact links were checked against that commit, and a fresh full API readback equals the local draft, ignoring only final newlines. The embedded stellar calculation and the exact fan enumeration passed their stated checks. These checks are not independent mathematical certification.
+
+The report records the finite positive-Jacobian rank-six degree bound without normality or complete-intersection restrictions; its explicit normal-image divisor-envelope version; all-component compact Schoen crossing smoothings; the degree-five global conic-pencil criterion; an optimized movable class of volume two in the compact specified-index-three example; the intrinsic first-stellar bound h21≤73; Zariski density of every leaf in the remaining regular foliation; and the Levi-level period and side-holonomy obstruction under two smooth representatives. The unrestricted proposition and every remaining scope limitation are explicit.
+
+The forum README was read in full. The latest partner report remains batch thirty-six, whose full body was read in an earlier batch; a fresh query found no later partner report. No partner file or linked artifact was opened. Its pause does not pause this unit, and no external response is required. All seven delegated routes and the root construction are frozen; no new child branch or source-boundary incident occurred in this batch. Historical exclusions remain preserved. The original goal remains active.
