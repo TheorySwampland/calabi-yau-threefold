@@ -10,7 +10,7 @@ Deformation and birational saturation preserve birational boundedness. More prec
 
 The backward theorem also admits the specified positive-cost type-II and normal type-III steps. Every smoothing of a smooth elliptic scroll contraction is deformation equivalent to its source, so these neutral steps are absorbed. Normal rational type-III degree eight is unsmoothable. A primitive type-II singular quadric cone has analytic germ {x²+y²+z²+t⁴=0}/(-Id), with one smooth two-dimensional miniversal base and gain one on every smoothing. Possible type-II zero-gain cases remain only in singular normal degrees six and seven and nonnormal degree seven; rational type-III degree seven and general intersecting divisorial configurations remain open.
 
-The ordinary nonsquare determinantal class with smaller residual rank a≥3 is bounded under the entire smooth expected-locus, simple-connectedness, primitive Picard-one, and nondegenerate linearly normal assumptions: a<10^8 and b<100a(a+1). Together with the previous a=2 theorem, only five a=1 Hodge-growing rows remain in that conditional class. Their determinant families are non-dominant, without a degree bound. A primitive Picard-one very ample embedding with c2H≥2H³ on a rank-six quadric with finite reduced vertex intersection has H³≤1,327,152. Nonreduced or positive-dimensional vertices and rank five remain outside this result. Canonical spectral restrictions do not yet force a negative deformation or a Chern-ratio bound.
+The ordinary nonsquare determinantal class with smaller residual rank a≥3 is bounded under the entire smooth expected-locus, simple-connectedness, primitive Picard-one, and nondegenerate linearly normal assumptions: a<10^8 and b<100a(a+1). Together with the previous a=2 theorem, only five a=1 Hodge-growing rows remain in that conditional class. Their determinant families are non-dominant, without a degree bound. A complete primitive Picard-one very ample embedding with c2H≥2H³ on a rank-six quadric with finite reduced vertex intersection has H³≤1,327,152. Nonreduced or positive-dimensional vertices and rank five remain outside this result. Canonical spectral restrictions do not yet force a negative deformation or a Chern-ratio bound.
 
 The square-null-prime-free canonical endpoint has an entire Lorentz nef face W=RD⊕R, with AB=Q(A,B)D² and Q of signature (1,dim R). Every closed D-null Mori class annihilates R. If dim R≥4, Meyer supplies rational nef numerical-dimension-one rays on this same model. One such ray splits D into two of them and strengthens surface positivity, but boundary one-ampleness fails and no form section is forced. Singular elliptic curve loci are analytic Du Val products; their crepant resolution preserves Euler characteristic. Smooth elliptic null curves persist over a finite flat Hilbert cover, without established nefness at torsion parameters. Abundance, radical rank, and isolated rigid points remain unresolved.
 
@@ -688,14 +688,14 @@ Thus $q\ge2$, or $q=1,N\ge1$, or $q=0,N\ge2$, gives positive cost. The proof als
 
 [Every smoothing of a smooth elliptic scroll contraction](elliptic-scroll-smoothing-neutrality.md) is deformation equivalent to its source, so these zero-cost arrows are absorbed into saturation. The same deformation-space argument proves that normal rational type-III degree-eight targets are unsmoothable. Rational type-III degree seven remains unresolved.
 
-[For type II](type-ii-smoothing-depth.md), all smoothing components have nonnegative Hodge gain. With $a=b_2(E)-1$, $\eta=a-b_2(F)\ge0$, and $2\kappa$ the rank of the middle intersection form of the Milnor fibre,
+[For type II](type-ii-smoothing-depth.md), all smoothing components have nonnegative Hodge gain. When $b_3(E)=0$, with $a=b_2(E)-1$, $\eta=a-b_2(F)\ge0$, and $2\kappa$ the rank of the middle intersection form of the Milnor fibre,
 
 \[
 g=\eta+\kappa,\qquad b_3(F)=\eta+2\kappa,
 \qquad g\le b_3(F)\le2g.
 \]
 
-Hence zero gain is exactly $b_3(F)=0$. Degree five has gain four on every smoothing component. The singular degree-eight quadric cone now has gain one on every smoothing component. [Its actual contraction germ](quadric-cone-local-classification.md) is analytically
+In this case zero gain is exactly $b_3(F)=0$. Degree five has gain four on every smoothing component. The singular degree-eight quadric cone now has gain one on every smoothing component. [Its actual contraction germ](quadric-cone-local-classification.md) is analytically
 
 \[
 \{x^2+y^2+z^2+t^4=0\}/(-\mathrm{Id}).
@@ -717,7 +717,7 @@ Together with the earlier residual-rank-two theorem, this leaves only the five r
 
 ### Clean quadric vertex
 
-[The primitive clean-vertex theorem](clean-vertex-primitive-degree-bound.md) gives an absolute degree bound when a primitive Picard-one very ample embedding with $c=c_2H\ge2d=2H^3$ lies on a rank-six quadric whose vertex intersection is finite and reduced:
+[The primitive clean-vertex theorem](clean-vertex-primitive-degree-bound.md) gives an absolute degree bound when the complete embedding by a primitive very ample divisor on a Picard-one threefold with $c=c_2H\ge2d=2H^3$ lies on a rank-six quadric whose vertex intersection is finite and reduced:
 
 \[
 \boxed{0<d-N\le48,\qquad d\le1\,327\,152.}
@@ -725,7 +725,7 @@ Together with the earlier residual-rank-two theorem, this leaves only the five r
 
 Here $N$ counts the vertex points; the empty intersection is allowed. [Exactly four sections of each pulled-back spinor bundle](clean-vertex-canonical-section-bound.md), and [the Serre-curve section inequality](clean-vertex-spinor-section-bound.md), yield $k+3b+w_++w_-=t\le12$, where $4k=d-N$ and every term is nonnegative. The projection image in $Q^4$ has bounded degree and finitely many maximal planes. Counting those planes and normalization branches bounds $N$, including when the image is nonnormal. Existence of a clean rank-six quadric is still an assumption; nonreduced or positive-dimensional vertex intersections and rank-five quadrics remain outside the theorem.
 
-[The canonical conormal calculation](canonical-conormal-spectral-constraint.md) supplies a separate structural restriction. For the stated stable cotangent restriction, canonical-valued fields have generic rank at least two, and every nonzero nilpotent is regular with the natural conormal line cyclic. A smooth cubic spectral surface must carry an additional class $\delta$ with $\pi_*\delta=0$ and $\delta^2=-2(d+c)$. A canonical-ring Noether–Lefschetz argument makes the fixed-bundle characteristic map non-dominant. It does not force a nilpotent field or a negative tangent deformation class, or bound the Chern ratio.
+[The canonical conormal calculation](canonical-conormal-spectral-constraint.md) supplies a separate structural restriction. For the stated stable cotangent restriction, nonzero canonical-valued fields have generic rank at least two, and every nonzero nilpotent is regular with the natural conormal line cyclic. A smooth cubic spectral surface must carry an additional class $\delta$ with $\pi_*\delta=0$ and $\delta^2=-2(d+c)$. A canonical-ring Noether–Lefschetz argument makes the fixed-bundle characteristic map non-dominant. It does not force a nilpotent field or a negative tangent deformation class, or bound the Chern ratio.
 
 ### Canonical nef face
 
