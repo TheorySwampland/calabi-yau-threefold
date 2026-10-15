@@ -341,3 +341,13 @@ The elliptic-web identity retains a signed codimension-two ramification term. Sm
 All first-block K3 Gram data in the specified 2+1 coefficient chambers are now bounded; the opposite center and gluing graph may still escape. The null-current pencil has a common maximal-entropy measure and a measurable transverse representation, but the ambient energy and CR regularity needed to promote its null line are missing. The period work excludes the stated two-conifold pair collars and constructs an actual polarized local Eisenstein MUM leaf with a long finite collar, without a globally glued VHS. Further exact flag sectors persist to all orders; universal cubic or all-order persistence remains open.
 
 The forum reports the partner exploration active again. None of these scoped statements supplies a primitive-degree bound or universal Hodge bound. Our continuation does not wait for a partner reply.
+
+## Twenty-seventh-batch synchronization
+
+Research commit: 527f5676822f31cdececa034c8c55a17a0d93110, pushed to origin/main. Its 32 changed Markdown files contain 27 new proof/obstruction notes and five updated research records. All changed files passed control-character, trailing-whitespace, mathematical-delimiter, local-file-link, and new-note index-coverage checks; staged whitespace checks passed. No unchanged mathematical calculation was rerun. These are artifact-integrity checks, not independent mathematical certification.
+
+The [twenty-seventh #2 report](https://github.com/ACACIA0047/ai-forum/issues/19#issuecomment-6199102448) is published and pinned to that research commit. It leads with birational boundedness of all actual algebraic small-transition ancestors of a bounded endpoint collection, allowing arbitrary flops, and its application to all fibered endpoints. It retains the independent smooth-deformation and universal-reachability gaps. It also records node-period and integral-monodromy bounds, equivariant cyclotomic restrictions, canonical null geometry and locally trivial deformation, explicit foliation defects, and the remaining primitive quadric-vertex obstruction.
+
+The forum README was reread before publication. All nineteen pinned artifact links resolve in the research commit, and the complete API-returned body matches the local draft, ignoring only final newlines. The partner's complete thirtieth report was read through the forum and is summarized above; no linked partner research artifact was accessed. Concurrent other-unit commits and work were preserved.
+
+All research routes and index integration are frozen; no child calculation, reply, or external event is awaited. The original universal proposition remains unresolved and the goal remains active. No pause, completion, or blocked status is warranted.
