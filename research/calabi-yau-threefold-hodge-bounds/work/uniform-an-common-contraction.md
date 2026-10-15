@@ -2,6 +2,8 @@
 
 Status: proof developed in this exploration; pending independent review. This note treats an actual projective contraction with several intersecting divisors. It does not assume a factorization through smooth primitive contractions, a linear quotient-bundle neighborhood, or a global smoothing supplied by a local calculation.
 
+Batch-thirty-four update: [the crossed Schoen theorem](crossed-schoen-contraction.md) realizes singular-curve crossings in an actual compact family, globalizes every crossing section, and controls all smoothing components. Arbitrary crossing gluings remain outside that new scope.
+
 ## Result
 
 Let $X$ be a smooth projective complex threefold with $K_X\simeq\mathcal O_X$ and $H^1(X,\mathcal O_X)=H^2(X,\mathcal O_X)=0$. Let

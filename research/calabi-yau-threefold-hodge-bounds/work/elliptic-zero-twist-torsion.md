@@ -2,6 +2,8 @@
 
 Date: 2026-10-16. Status: new exploration deduction, pending separate independent review. The local result applies to an elliptic curve in a smooth threefold. Its endpoint application concerns zero curves in the smooth locus; no extension across an ADE ambient singular curve is assumed.
 
+Batch-thirty-four update: [the remaining regular-foliation theorem](regular-null-foliation-dense-leaf.md) proves that every leaf in the smooth zero-radical occupied branch is Zariski dense and determines the transverse normal splitting of every actual null curve.
+
 ## Local statement
 
 Let $C$ be a smooth elliptic curve in a smooth complex threefold $U$. Suppose its conormal bundle $V=N^*_{C/U}$ is semistable of degree zero and

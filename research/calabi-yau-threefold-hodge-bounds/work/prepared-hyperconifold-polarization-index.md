@@ -2,6 +2,8 @@
 
 Research date: 2026-10-16. Status: new scoped deduction, pending independent mathematical review. This note uses the compact model already constructed in [prepared-repair-hodge-counterexample.md](prepared-repair-hodge-counterexample.md), without changing that construction. A global Weil divisor and a proper curve now detect an actual denominator in its numerical pullback.
 
+Batch-thirty-four update: [the optimized compact class](compact-repair-movable-volume-two.md) gives an integral movable class of volume two in the same compact example. The exact index three for the specified class below remains valid; the new class uses a different global projection.
+
 ## Result
 
 The projective small transition from the preceding construction,

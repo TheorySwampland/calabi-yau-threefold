@@ -9,6 +9,8 @@ Two obstructions sharpen the nonharmonic current route:
 
 The first statement shows that minimal singularities do not remove the compatibility obstruction. The second identifies an arithmetic route to a genuine fibration and the precise kind of nonalgebraic set that can prevent it. No harmonic semipositivity is assumed.
 
+Batch-thirty-four update: [the Levi-level period theorem](levi-level-period-and-flat-holonomy.md) shows, under the same extra smooth-representative hypothesis, that both complementary sides cannot have vanishing first real cohomology or finite compatible holonomy at a noneffective endpoint.
+
 ## Setting
 
 The endpoint supplies a smooth simply connected projective crepant source \(X\), a canonical model \(g\colon X\to Y\), and the pulled-back rational subspace

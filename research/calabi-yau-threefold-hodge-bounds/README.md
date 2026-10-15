@@ -635,3 +635,24 @@ The following deductions remain pending separate review. The unrestricted Hodge-
 
 * [Elliptic zero twist](work/elliptic-zero-twist-torsion.md): A smooth elliptic zero forces torsion of the restricted twist; on a smooth endpoint with zero radical, only \((n_1,n_2)=(0,0),(0,1)\) remain.
 * [Minimal current and essential set](work/minimal-current-and-essential-set-obstruction.md): Minimal singularities preserve continuum-sized current ambiguity; a rational null class with two smooth semipositive representatives must have a Zariski-dense essential set at the noneffective endpoint.
+
+## Thirty-fourth batch
+
+The following deductions remain pending separate review. The unrestricted Hodge-bound proposition remains unresolved.
+
+### Primitive embedding
+
+* [Normal-image product envelope](work/normal-target-product-vertex-envelope-bound.md): A negative-definite plane matrix gives an explicit degree bound for every finite positive-Jacobian product vertex with normal image.
+* [Nonnormal projection bound](work/nonnormal-projection-vertex-bound.md): Stratified normalization and surface resolution remove normality, completing the entire finite positive-Jacobian rank-six degree branch under the stated primitive polarization and Chern inequality.
+* [Intrinsic stellar obstruction](work/stellar-intrinsic-obstruction-bound.md): Primary quadratic obstructions and an exact graph matching prove h21≤73 for every smooth Calabi–Yau smoothing of the first cross-edge subdivision.
+
+### Transition and movable class
+
+* [Compact crossed Schoen contraction](work/crossed-schoen-contraction.md): All crossing directions globalize in an actual compact family; every smoothing has Hodge pair (19,19), with a nodal positive-cost step and a neutral elliptic remainder.
+* [Degree-five global pencil obstruction](work/degree-five-global-pencil-obstruction.md): Five conic-pencil classes and nodal unit vectors give a global smoothability criterion; a blocked pencil produces an actual birational curve-contraction factor.
+* [Optimized compact movable volume](work/compact-repair-movable-volume-two.md): An exact compatible fan projection gives a smooth Calabi–Yau model mapping with degree two to P³, so the compact index-three example nevertheless has an integral movable class of volume two.
+
+### Canonical null divisor
+
+* [Dense regular leaf](work/regular-null-foliation-dense-leaf.md): Every leaf in the remaining occupied smooth zero-radical branch is Zariski dense; actual null elliptic curves have an exact transverse normal splitting.
+* [Levi level period and holonomy](work/levi-level-period-and-flat-holonomy.md): Under two smooth semipositive representatives, trivial side cohomology or finite compatible side holonomy forces semiampleness; a noneffective endpoint therefore has dense level leaves and infinite side holonomy.

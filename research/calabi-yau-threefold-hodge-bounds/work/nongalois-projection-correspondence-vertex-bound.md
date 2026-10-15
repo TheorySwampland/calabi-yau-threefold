@@ -1,5 +1,7 @@
 # Nongalois projection correspondence and complete-intersection vertex bound
 
+Batch-thirty-four update: [the product-envelope theorem](normal-target-product-vertex-envelope-bound.md) removes the complete-intersection restriction, and [the normalized-surface theorem](nonnormal-projection-vertex-bound.md) removes normality. The correspondence identity below remains a stronger structural statement in its original scope.
+
 ## Status
 
 This is a new research note, pending independent mathematical review. It removes the Galois hypothesis from the normal-image, complete-intersection vertex theorem of [the preceding note](galois-projection-complete-intersection-vertex-bound.md). It leaves that note unchanged.

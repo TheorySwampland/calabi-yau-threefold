@@ -4,6 +4,8 @@ Date: 2026-10-16. Status: new strengthening with proof, followed by a specializa
 
 The [Chern selection argument](chern-movable-escape.md) can be strengthened from a nonnegative exceptional Chern pairing to a strictly positive one. Thus a neutral elliptic scroll cannot itself be the exceptional prime selected at a positive maximum. When the contraction has one exceptional prime mapping to a point, the directed ordinary flops satisfy an additional integer rigidity: every intersection is one, and the final cube lies between one and five. A compact Weierstrass example attains the upper endpoint while its Picard-one target remains globally nonsmoothable. Its contraction has relative Picard number five, so this does not conflict with primitive contraction theorems.
 
+Batch-thirty-four update: [the degree-five pencil criterion](degree-five-global-pencil-obstruction.md) resolves the global smoothing test in the smooth del Pezzo plus disjoint-node scope. A blocked conic pencil gives an actual birational factor; compactness has not yet excluded it.
+
 ## Setting
 
 Let \(X_i\) be marked smooth projective Calabi–Yau threefolds related by flops, with their divisor spaces identified by strict transform. On the big movable cone put

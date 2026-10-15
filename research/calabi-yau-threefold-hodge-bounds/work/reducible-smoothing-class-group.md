@@ -2,6 +2,8 @@
 
 Date: 2026-10-16. Status: new structural deduction and application, pending independent mathematical review. The result explains which divisor classes can fail to specialize as line bundles in the Stanley–Reisner construction. It gives neither an unbounded smooth family nor a bound on its Hodge numbers.
 
+Batch-thirty-four update: [the intrinsic stellar calculation](stellar-intrinsic-obstruction-bound.md) gives h21≤73 for every smooth Calabi–Yau smoothing of the first positive subdivision. This does not determine the generic Picard quotient studied below.
+
 ## Result
 
 Let \(R=\mathbf C[[t]]\), with fraction field \(K\), and let

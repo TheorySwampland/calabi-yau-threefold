@@ -2,6 +2,8 @@
 
 Date: 2026-10-16. Status: new geometric deductions with explicit proofs, pending independent mathematical review. Two concrete constructions are obstructed: a nodal unprojection starting from the known divisible-polarization smoothing, and a particular integral toric lift of the first positive stellar subdivision. Neither obstruction excludes another smoothing component of the Stanley–Reisner scheme.
 
+Batch-thirty-four update: [the intrinsic obstruction calculation](stellar-intrinsic-obstruction-bound.md) now bounds h21 by seventy-three on every smooth Calabi–Yau smoothing component of this exact first subdivision. Actual smoothability remains open.
+
 ## Result
 
 Let

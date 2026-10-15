@@ -4,6 +4,8 @@ Date: 2026-10-16. Status: new deduction, pending separate review. This note exte
 
 Batch-thirty-two update: [the Galois projection theorem](galois-projection-complete-intersection-vertex-bound.md) bounds the original degree in the additional finite complete-intersection suspension, normal-image, global Galois scope. A local degree-two countermodel shows that finite degree alone does not control individual valuation orders. The general planar-product defect bound below remains unchanged.
 
+Batch-thirty-four update: [the normal-image envelope](normal-target-product-vertex-envelope-bound.md) and [its nonnormal extension](nonnormal-projection-vertex-bound.md) now bound the original degree for every finite positive-Jacobian rank-six vertex under the stated primitive Picard-one and Chern hypotheses. The product defects are no longer uncontrolled in this global scope.
+
 ## Result
 
 Let $X$ be a smooth strict complex projective Calabi–Yau threefold, with $\operatorname{Pic}(X)=\mathbf ZH$ and $H$ primitive and very ample. Embed $X$ by the complete linear system $|H|$. Suppose a containing rank-six quadric has finite vertex intersection $Z$, and suppose the differentials of its six transverse linear forms have positive rank on $T_pX$ at every $p\in Z$. The empty vertex intersection is allowed. Put
