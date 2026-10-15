@@ -1,5 +1,7 @@
 # A global pencil obstruction at a degree-five point
 
+Batch-thirty-five advance: [the four-section small escape](degree-five-pencil-small-escape.md) turns any restriction-rank defect δ=5+N−dimW into an actual factor transition of gain δ, even when a pencil lifts. No escape forces full restriction rank and a relative-rank-five surface block after nodal coloop removal. The point-smoothing criterion below remains unchanged.
+
 Date: 2026-10-16. Status: new conditional theorem and derivation, pending independent mathematical review. The restriction criterion below is for a smooth degree-five del Pezzo exceptional divisor, with ordinary nodes allowed at other points. It does not classify a nonnormal or merely weak del Pezzo endpoint of the strict Chern argument.
 
 The [strict Chern selection theorem](strict-chern-exceptional-prime.md) leaves a point-exceptional prime of cube between one and five in its specified single-prime branch. For a smooth del Pezzo endpoint, the obstruction can be made substantially more precise than “the contraction is nonprimitive.” At degree five it is detected by five particular classes in the image of the global restriction map. Each obstruction class also produces an actual birational factor contracting the surface to a curve. None of these statements identifies that curve contraction with a fibration of the entire threefold.

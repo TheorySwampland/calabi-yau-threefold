@@ -1,5 +1,7 @@
 # Crossed Schoen contraction
 
+Batch-thirty-five extension: [the intrinsic nodal A1 theorem](nodal-a1-curve-intrinsic-cost.md) treats arbitrary nonlinear overlap and twisting with xy=z²w² crossings. It proves the intrinsic T1 extension, a crepant partial resolution with two nodes per crossing, and the Euler/gain formula on every actual smoothing; arithmetic genus at least two forces positive gain. Unlike the special Schoen theorem below, it does not supply global smoothing existence or settle the low-genus equality case.
+
 Status: proof developed in this exploration; pending independent review. The construction below realizes the crossing $xy=z^2w^2$ inside a compact projective Calabi–Yau contraction. It determines the full deformation germ of the compact target, including the globalization of each point-supported deformation direction. The theorem concerns this fiber-product family, not an arbitrary analytic gluing of crossing germs.
 
 ## Result

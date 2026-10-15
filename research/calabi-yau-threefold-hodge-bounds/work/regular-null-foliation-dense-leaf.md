@@ -1,5 +1,7 @@
 # Dense leaf of the remaining regular foliation
 
+Batch-thirty-five closure: [the Atiyah-square obstruction](regular-foliation-atiyah-square-obstruction.md) excludes this regular occupied branch on the smooth zero-radical endpoint. The conditional geometric deductions below remain valid; the new contradiction uses scalar acyclicity and the conormal determinant, without additional leaf or holonomy hypotheses.
+
 Date: 2026-10-16. Status: new exploration deduction, pending separate independent review. The accepted smooth-endpoint reduction is an input. The new result excludes every proper positive-dimensional algebraic invariant subvariety, rather than proving an abundance theorem.
 
 ## Setting and result

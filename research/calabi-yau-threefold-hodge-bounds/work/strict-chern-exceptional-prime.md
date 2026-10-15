@@ -1,5 +1,7 @@
 # Strict Chern selection and the degree-five obstruction
 
+Batch-thirty-five refinement: in the smooth degree-five plus disjoint-node scope, [the rank-defect escape theorem](degree-five-pencil-small-escape.md) now supplies an actual transition whenever W is not full. The remaining selected-prime case includes the maximal-rank surface block and the unresolved bridge from a numerical prime to a smooth del Pezzo surface.
+
 Date: 2026-10-16. Status: new strengthening with proof, followed by a specialization of an existing compact example; not independently reviewed. The unrestricted Hodge bound and the existence of a global escape remain unresolved.
 
 The [Chern selection argument](chern-movable-escape.md) can be strengthened from a nonnegative exceptional Chern pairing to a strictly positive one. Thus a neutral elliptic scroll cannot itself be the exceptional prime selected at a positive maximum. When the contraction has one exceptional prime mapping to a point, the directed ordinary flops satisfy an additional integer rigidity: every intersection is one, and the final cube lies between one and five. A compact Weierstrass example attains the upper endpoint while its Picard-one target remains globally nonsmoothable. Its contraction has relative Picard number five, so this does not conflict with primitive contraction theorems.

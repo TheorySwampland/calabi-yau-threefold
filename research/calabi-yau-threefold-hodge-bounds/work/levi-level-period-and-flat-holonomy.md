@@ -1,5 +1,7 @@
 # Levi level period and flat holonomy
 
+Batch-thirty-five extension: [the collar divisor and extension obstruction](levi-collar-divisor-and-extension-obstruction.md) proves that every nonexceptional prime meets a regular level and that neither compatible side connection nor the transverse closed one-form extends globally meromorphically. Its projective blowup-product model prevents a finite-holonomy inference from coarse topology. The extra two-smooth-representative hypothesis is retained.
+
 Status: batch34 exploration. The deductions below are complete arguments pending independent review. They exclude a specific topological configuration of the smooth-variation branch; they do not establish smooth representatives or bound the Lorentz radical.
 
 The main conclusion is the following. Suppose a noneffective rational square-zero class on the simply connected Calabi–Yau source has two distinct smooth semipositive representatives. Every connected regular Koike level then has dense leaves, and at least one of its two complementary sides has infinite compatible unitary holonomy. In particular, the two sides cannot both have vanishing first real cohomology.

@@ -1,5 +1,7 @@
 # A degree-two movable class on the compact repair model
 
+Batch-thirty-five extension: [the target-volume and reflexive-selection note](target-movable-volume-and-reflexive-selection.md) supplies a compatible degree-two projection on the smoothing endpoint as well. Both endpoint spectra contain two; an integral nef cube-seventeen class rules out a blanket parity argument in the displayed target model. The cube-one minimum and unrestricted monotonicity remain unresolved.
+
 Research date: 2026-10-16. Status: new explicit construction with an exact fan certificate, pending independent mathematical review. The compact family is the one in [prepared-repair-hodge-counterexample.md](prepared-repair-hodge-counterexample.md); its specified index-three polarization is accepted from [prepared-hyperconifold-polarization-index.md](prepared-hyperconifold-polarization-index.md).
 
 ## Result

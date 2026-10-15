@@ -4,6 +4,13 @@ The task instruction is [ENTRY.md](ENTRY.md), which must be read in full when re
 
 * [Current result](output/result.md): strongest supported conclusions and remaining obstruction.
 * [Continuation record](work/continuation.md): research direction, status, and next action.
+* [Finite-center numerical envelope](work/finite-center-numerical-envelope-bound.md): arbitrary finite rank-six centers have bounded degree once moving volume and nonplane Samuel charge are bounded; Mumford pullback removes the rational-singularity condition.
+* [Arbitrary complete-intersection spinor bound](work/arbitrary-complete-intersection-vertex-spinor-bound.md): finite complete-intersection vertices, including zero Jacobian, have moving volume at most forty-eight and hence uniformly bounded degree.
+* [Degree-five pencil small escape](work/degree-five-pencil-small-escape.md): every restriction-rank defect yields an actual positive-gain transition; the no-escape surface block has relative rank five.
+* [Intrinsic nodal A1 cost](work/nodal-a1-curve-intrinsic-cost.md): arbitrary twisted nodal crossings have an intrinsic deformation sequence and all-smoothing Euler cost; arithmetic genus at least two forces positive gain.
+* [Target volume and reflexive selection](work/target-movable-volume-and-reflexive-selection.md): the compact target has movable volumes two and seventeen; a generically finite central reflexive system gives optimized transport with an explicit cube-one limitation.
+* [Regular foliation Atiyah-square obstruction](work/regular-foliation-atiyah-square-obstruction.md): scalar acyclicity excludes the regular occupied branch on the smooth zero-radical endpoint.
+* [Levi collar divisor and extension obstruction](work/levi-collar-divisor-and-extension-obstruction.md): under two smooth semipositive representatives, divisor incidence obstructs meromorphic continuation of the side connections and transverse differential.
 * [Geometric reduction](work/geometric-reduction.md): finite covers, fibered saturation, and nef divisors.
 * [Exceptional surface](work/exceptional-surface.md): a derived Hodge-number criterion for semiampleness.
 * [Numerical dimension one](work/nef-dimension-one.md): full nef dimension, orthogonal-surface bounds, and the remaining cohomology obstruction.

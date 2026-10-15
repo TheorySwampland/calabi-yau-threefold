@@ -1,5 +1,7 @@
 # Spinor bound at a finite vertex with nonzero Jacobian
 
+Batch-thirty-five extension: [the complete-intersection theorem](arbitrary-complete-intersection-vertex-spinor-bound.md) now proves the spinor and moving-volume bounds for every finite local complete intersection, with no Jacobian hypothesis. Its all-plane exceptional image combines with [the numerical envelope](finite-center-numerical-envelope-bound.md) to bound the original degree without target normality.
+
 Date: 2026-10-16. Status: new deduction, pending separate review. This note extends the moving-degree calculation beyond curvilinear vertices. It does not bound the original degree or assert the existence of a suitable quadric.
 
 Batch-thirty-two update: [the Galois projection theorem](galois-projection-complete-intersection-vertex-bound.md) bounds the original degree in the additional finite complete-intersection suspension, normal-image, global Galois scope. A local degree-two countermodel shows that finite degree alone does not control individual valuation orders. The general planar-product defect bound below remains unchanged.

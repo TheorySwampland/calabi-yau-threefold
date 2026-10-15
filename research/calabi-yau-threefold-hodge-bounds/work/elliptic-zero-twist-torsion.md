@@ -1,5 +1,7 @@
 # Torsion twist on an elliptic zero curve
 
+Batch-thirty-five closure: [the Atiyah-square theorem](regular-foliation-atiyah-square-obstruction.md) excludes the remaining regular pattern (n1,n2)=(0,1) on the smooth R=0 endpoint. Only the form-free pattern (0,0) remains there. ADE ambient singular curves and general radical rank are outside that new theorem.
+
 Date: 2026-10-16. Status: new exploration deduction, pending separate independent review. The local result applies to an elliptic curve in a smooth threefold. Its endpoint application concerns zero curves in the smooth locus; no extension across an ADE ambient singular curve is assumed.
 
 Batch-thirty-four update: [the remaining regular-foliation theorem](regular-null-foliation-dense-leaf.md) proves that every leaf in the smooth zero-radical occupied branch is Zariski dense and determines the transverse normal splitting of every actual null curve.

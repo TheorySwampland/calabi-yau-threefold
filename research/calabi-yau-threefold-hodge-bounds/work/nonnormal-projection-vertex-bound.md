@@ -1,5 +1,7 @@
 # Finite positive-Jacobian vertex without a normal-image hypothesis
 
+Batch-thirty-five extension: [the arbitrary-center numerical envelope](finite-center-numerical-envelope-bound.md) removes the rational-singularity and Q-Cartier-curve devices from the global proof. Together with [the arbitrary complete-intersection spinor theorem](arbitrary-complete-intersection-vertex-spinor-bound.md), it also bounds every finite complete-intersection rank-six vertex with zero Jacobian in the same Chern range. General zero-Jacobian non-complete-intersection local estimates remain open.
+
 Date: 2026-10-16. Status: new exploration deduction, pending separate independent review. The result is an absolute qualitative degree bound for the stated rank-six branch. It removes the normal-image hypothesis from the earlier vertex bounds; it does not treat a zero-Jacobian or positive-dimensional vertex intersection.
 
 ## Result
