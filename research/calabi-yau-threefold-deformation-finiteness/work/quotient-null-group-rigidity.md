@@ -22,7 +22,7 @@ The first formula suppresses the coordinate differentials of the corresponding r
 \]
 The set \(E\) has positive smooth Calabi–Yau volume and is invariant modulo null sets under the chosen countable non-elementary group \(G\).
 
-Accept additionally the [current entropy conclusion](quotient-null-entropy-rigidity-interface.md): the probability measure
+Accept additionally the [current entropy conclusion](quotient-null-volume-entropy.md): the probability measure
 \[
 \nu=\frac{\mathbf1_E\mu}{\mu(E)}
 \tag{3}

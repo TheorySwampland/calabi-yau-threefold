@@ -225,3 +225,5 @@ The complementary case \(\beta\ge\alpha\) with the same first-side inequality \(
 \]
 
 with no restriction on the relative size of \(\alpha,\beta\), the center genera, or the total-center squares. The remaining coefficient range is \(a\le b_1\).
+
+In that remaining range, the subsequent [opposite-center bound](k3-fixed-first-opposite-degree.md) completes boundedness of both local Gram matrices. The [isotropic argument](k3-isotropic-sequential-gluing.md) and [negative-normal reduction](k3-negative-normal-gluing-reduction.md) bound the mixed graph except for a precise negative-normal branch with \(Hn<0\), irrational perpendicular null rays and a special binary-cubic factorization. Its first intermediate blowup must be Fano. These later results extend the covered subclass without asserting the unrestricted two-plus-one theorem.

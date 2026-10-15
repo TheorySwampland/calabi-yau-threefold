@@ -4,7 +4,7 @@ Date: 2026-10-16. Status: a new estimate for the actual absolutely continuous Gr
 
 ## Setting
 
-Assume that the continuous potential quotient is a point, and use the accepted absolute-continuity and conic classification in [quotient-null-pencil-ellipticity.md](quotient-null-pencil-ellipticity.md). Work in a holomorphic coordinate ball with the constant Kähler form
+Assume that the continuous potential quotient is a point, and use the accepted absolute-continuity and conic classification in [quotient-null-full-pencil.md](quotient-null-full-pencil.md). Work in a holomorphic coordinate ball with the constant Kähler form
 \[
 h_0=i\sum_{k=1}^3dz_k\wedge d\bar z_k,
 \qquad dV_0=h_0^3/6.
