@@ -1,5 +1,7 @@
 # The target movable spectrum and reflexive selection
 
+Batch-thirty-six obstruction: [the entire rounded section ring](weighted-decic-rounded-section-ring.md) is C[r,q,p] on an actual smooth CY flop model of the weighted decic. Its rational pullback is f*L+(E19+E22)/2, so every coefficientwise dominated integral divisor is non-big on every higher resolution. This rules out higher-degree coefficientwise selection for that rational class, while unrelated cube-one movable classes and the possible optimized pair (2,1) remain open.
+
 Research date: 2026-10-16. Status: new toric constructions and a global selection lemma, pending independent mathematical review. The compact transition and its specified index-three class are accepted from [prepared-repair-hodge-counterexample.md](prepared-repair-hodge-counterexample.md) and [prepared-hyperconifold-polarization-index.md](prepared-hyperconifold-polarization-index.md).
 
 ## Result

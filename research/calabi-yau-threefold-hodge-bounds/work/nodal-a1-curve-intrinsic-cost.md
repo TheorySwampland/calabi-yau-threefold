@@ -1,5 +1,7 @@
 # Intrinsic deformation and cost for a nodal A1 curve
 
+Batch-thirty-six construction: [a rational-star double cover](rational-tree-double-cover-smoothing.md) gives an actual compact p_a=0, four-node smoothing with resolution Hodge pair (7,39). Every smoothing has ℓ+G=6 and G=ρ(Z)−1≥1. This disproves general rational-tree nonsmoothability and first-order leaf pruning, without resolving the remaining low-genus sign problem.
+
 Status: new argument, pending independent review. The sheaf calculation, canonical partial resolution, and conditional-on-existence Euler and gain statements below have complete arguments. Existence of an arbitrary global smoothing, and the neutral classification in arithmetic genus at most one, remain unresolved here.
 
 ## Setting

@@ -1,5 +1,7 @@
 # Obstruction to the first stellar smoothing route
 
+Batch-thirty-six exhaustion: [the reflexive-octagon calculation](stellar-reflexive-octagon-exhaustion.md) treats all three eight-boundary-point reflexive polygons and all 576 endpoint choices. Every one of the 64 valid first-stellar lifts has the same pure rational A1 obstruction, and both specified second-edge subdivisions fail convexity. This exhausts that toric construction class without proving intrinsic nonsmoothability of the Stanley–Reisner fibre.
+
 Date: 2026-10-16. Status: new geometric deductions with explicit proofs, pending independent mathematical review. Two concrete constructions are obstructed: a nodal unprojection starting from the known divisible-polarization smoothing, and a particular integral toric lift of the first positive stellar subdivision. Neither obstruction excludes another smoothing component of the Stanley–Reisner scheme.
 
 Batch-thirty-four update: [the intrinsic obstruction calculation](stellar-intrinsic-obstruction-bound.md) now bounds h21 by seventy-three on every smooth Calabi–Yau smoothing component of this exact first subdivision. Actual smoothability remains open.

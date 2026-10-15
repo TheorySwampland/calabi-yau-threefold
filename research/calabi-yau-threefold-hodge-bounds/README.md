@@ -4,6 +4,14 @@ The task instruction is [ENTRY.md](ENTRY.md), which must be read in full when re
 
 * [Current result](output/result.md): strongest supported conclusions and remaining obstruction.
 * [Continuation record](work/continuation.md): research direction, status, and next action.
+* [Arbitrary finite-vertex linkage](work/arbitrary-finite-vertex-spinor-linkage-bound.md): linked CM spinor curves give moving volume at most forty-eight and at most twenty-two non-CI vertices when the image is three-dimensional.
+* [Determinantal zero-Jacobian vertex](work/determinantal-zero-jacobian-vertex-bound.md): projectively full-rank initial rows give exact local defects and nonplane charge at most 133, hence a qualitative degree bound.
+* [Persistent point and curve target](work/persistent-point-curve-obstruction.md): a globally persistent nonterminal degree-five point obstructs smoothing every crepant partial model with at most one-dimensional fibre there.
+* [Smoothable rational tree](work/rational-tree-double-cover-smoothing.md): a compact rational-star double cover actually smooths and has positive gain on every smoothing component.
+* [Weighted-decic rounded section ring](work/weighted-decic-rounded-section-ring.md): on a smooth CY model, the entire rounded ring is C[r,q,p], so no dominated integral divisor is big on any higher resolution.
+* [ADE curve torsion twist](work/ade-curve-twist-torsion.md): occupied twists restrict torsion to ambient ADE elliptic curves; zero radical leaves only the form-free endpoint.
+* [Simultaneous collar and volume flow](work/simultaneous-collar-and-volume-flow.md): two smooth isotropic collar structures give a complete common local flow and nondiscrete joint periods, with smoothness and extension gaps explicit.
+* [Reflexive octagon exhaustion](work/stellar-reflexive-octagon-exhaustion.md): all 64 valid lifts among 576 reflexive-octagon choices are nonsmoothable, and both prescribed next-edge subdivisions fail convexity.
 * [Finite-center numerical envelope](work/finite-center-numerical-envelope-bound.md): arbitrary finite rank-six centers have bounded degree once moving volume and nonplane Samuel charge are bounded; Mumford pullback removes the rational-singularity condition.
 * [Arbitrary complete-intersection spinor bound](work/arbitrary-complete-intersection-vertex-spinor-bound.md): finite complete-intersection vertices, including zero Jacobian, have moving volume at most forty-eight and hence uniformly bounded degree.
 * [Degree-five pencil small escape](work/degree-five-pencil-small-escape.md): every restriction-rank defect yields an actual positive-gain transition; the no-escape surface block has relative rank five.

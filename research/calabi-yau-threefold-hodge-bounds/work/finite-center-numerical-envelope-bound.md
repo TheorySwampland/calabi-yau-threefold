@@ -1,5 +1,7 @@
 # Finite-center numerical envelope bound
 
+Batch-thirty-six advance: [the arbitrary finite-vertex linkage theorem](arbitrary-finite-vertex-spinor-linkage-bound.md) supplies moving volume at most forty-eight for every finite vertex with three-dimensional image in the stated Chern range. Its non-CI intersection budget is twenty-two. The [initial-row determinantal calculation](determinantal-zero-jacobian-vertex-bound.md) supplies nonplane charge at most 133 for its mixed CI/determinantal subclass, giving C(48,133). Only the general nonplane-charge and remaining image-dimension inputs are still missing in this finite-center route.
+
 This note removes the remaining smooth-section and rational-singularity hypotheses from the plane-envelope mechanism. It proves a global degree bound for an arbitrary finite rank-six center once the moving volume and the nonplane exceptional charge are bounded. In combination with the new complete-intersection spinor calculation, it covers finite local complete intersections with zero Jacobian as well as positive Jacobian. It does not prove the original absolute Hodge-number bound. The new deduction awaits separate independent review.
 
 ## Statement
@@ -270,4 +272,4 @@ For a finite local complete-intersection vertex, its ordinary blowup fiber is a 
 
 The accepted very-ample estimate $h^{1,1}(X)+h^{2,1}(X)\le38H^3$ consequently gives a uniform Hodge-sum bound $38C(48,0)$ in this same conditional branch.
 
-For a general finite zero-Jacobian non-complete-intersection ideal, one still needs a bound for the moving volume and the nonplane charge, as well as a three-dimensional projection image. Positive-dimensional vertices and the existence of a suitable rank-six quadric remain separate tasks. These residual problems, and the other endpoint routes, prevent a conclusion about the original universal Hodge-sum proposition.
+For a general finite zero-Jacobian non-complete-intersection ideal with three-dimensional projection image, the new linkage theorem now bounds the moving volume. A general nonplane-charge bound is still needed; the all-six-generator surface-image possibility remains a separate issue. Positive-dimensional vertices and the existence of a suitable rank-six quadric remain separate tasks. These residual problems, and the other endpoint routes, prevent a conclusion about the original universal Hodge-sum proposition.

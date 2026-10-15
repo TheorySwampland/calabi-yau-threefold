@@ -1,5 +1,7 @@
 # Levi collar, divisor incidence, and extension obstruction
 
+Batch-thirty-six advance: [simultaneous collars and the volume flow](simultaneous-collar-and-volume-flow.md), under the explicit smooth-representative hypothesis for two distinct isotropic classes, give a complete common holomorphic C-action preserving every positive current in the Lorentz cone. The joint period group is nondiscrete and the overlap is not holomorphically convex. No global extension or radical bound follows.
+
 This batch35 exploration keeps the extra hypothesis that a rational isotropic boundary class has at least two smooth semipositive representatives. It does not infer this hypothesis from zero Lelong numbers, nefness, or nonrigidity of positive currents. The collar construction and its period criterion from the preceding batch are used as accepted inputs, without a new audit.
 
 The new endpoint deduction is that every regular collar level meets every nonexceptional prime divisor. Consequently neither of its two compatible side flat connections can extend to a global meromorphic connection. Its nonzero closed holomorphic transverse one-form also cannot extend meromorphically. Separately, projectivity, simple connectedness, rationality of the square-zero class, and a Zariski-dense essential set do not force discrete transverse periods: a classical nine-point blow-up gives a countermodel, including a threefold version with a vanishing second-Chern pairing.

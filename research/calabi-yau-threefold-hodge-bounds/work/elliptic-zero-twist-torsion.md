@@ -1,5 +1,7 @@
 # Torsion twist on an elliptic zero curve
 
+Batch-thirty-six extension: [the ADE curve theorem](ade-curve-twist-torsion.md) applies the formal version of the elliptic zero-twist argument on a finite étale elliptic uniformization of the canonical stratum. It proves torsion of the occupied twist along ambient ADE curves and closes the occupied zero-radical endpoint across those curves. The form-free endpoint remains open.
+
 Batch-thirty-five closure: [the Atiyah-square theorem](regular-foliation-atiyah-square-obstruction.md) excludes the remaining regular pattern (n1,n2)=(0,1) on the smooth R=0 endpoint. Only the form-free pattern (0,0) remains there. ADE ambient singular curves and general radical rank are outside that new theorem.
 
 Date: 2026-10-16. Status: new exploration deduction, pending separate independent review. The local result applies to an elliptic curve in a smooth threefold. Its endpoint application concerns zero curves in the smooth locus; no extension across an ADE ambient singular curve is assumed.

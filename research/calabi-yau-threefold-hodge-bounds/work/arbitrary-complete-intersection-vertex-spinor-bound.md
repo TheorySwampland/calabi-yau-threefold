@@ -1,5 +1,7 @@
 # Spinor bound for an arbitrary finite complete-intersection vertex
 
+Batch-thirty-six extension: [general spinor linkage](arbitrary-finite-vertex-spinor-linkage-bound.md) proves the moving-volume bound for arbitrary finite vertices with three-dimensional image, identifies the excess as twice a local curve-intersection length, and detects complete intersections by zero excess. The complete-intersection degree conclusion below remains unchanged; [a determinantal zero-Jacobian subclass](determinantal-zero-jacobian-vertex-bound.md) now also has a bounded nonplane charge.
+
 ## Status
 
 This note removes the positive-Jacobian hypothesis from the finite complete-intersection vertex calculation. The three local generators may all have order at least two. The resulting moving-volume bound combines with [the finite-center numerical envelope](finite-center-numerical-envelope-bound.md) to give qualitative degree boundedness for every finite complete-intersection rank-six vertex scheme in the stated primitive Picard-one and Chern range, without a normality assumption on the projection image.

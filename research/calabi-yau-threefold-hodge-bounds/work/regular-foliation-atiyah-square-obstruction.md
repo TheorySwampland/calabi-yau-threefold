@@ -1,5 +1,7 @@
 # Atiyah square obstruction to the remaining regular foliation
 
+Batch-thirty-six extension: [the ADE curve torsion theorem](ade-curve-twist-torsion.md) excludes every ambient singular curve in an occupied zero-radical branch. Together with the isolated-point exclusion, this reduces that branch to the smooth theorem below. Thus R=0 leaves only the form-free pattern even when the original endpoint has ADE curves; no automatic singular Atiyah lift is assumed.
+
 Date: 2026-10-16. Status: new exploration theorem, pending separate independent review. This closes the occupied-form branch on the smooth endpoint with zero Hessian radical, using the accepted regularity reduction. It does not treat an ADE ambient singular curve or the form-free endpoint.
 
 ## Theorem

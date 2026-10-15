@@ -1,5 +1,7 @@
 # A small escape from a lifted degree-five pencil
 
+Batch-thirty-six closure: [the persistent-point obstruction](persistent-point-curve-obstruction.md) proves that the full-rank nonprimitive rank-four curve target has no projective smoothing. More generally this holds for every crepant partial model over the fixed degree-five point target whose fibre there has dimension at most one. It does not exclude factors retaining the discrepancy-zero divisor or prove a global compact-big escape.
+
 Date: 2026-10-16. Status: new deduction from the completed degree-five restriction criterion and the nodal-coloop theorem; pending independent mathematical review. The new mechanism is a four-curve small contraction supplied by a lifted conic pencil. It applies to a smooth degree-five del Pezzo exceptional surface, not to an arbitrary prime with the same Euler characteristic and cube.
 
 ## Result
