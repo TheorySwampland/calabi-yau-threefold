@@ -310,3 +310,7 @@ C_3^2=g+2B-K\ge-2,
 \]
 
 These restrictions and (19) are necessary, not sufficient, for actual gluing. In particular this note produces no geometric example in the residual branch. A remaining argument must exclude its irrational cubic factorization, exploit actual ample-cone geometry beyond the conditions used here, or exhibit realizable data that survive those conditions.
+
+## Thirty-second-batch continuation
+
+The residual identified here is now excluded by [negative-normal gluing finiteness](k3-negative-normal-gluing-finiteness.md). The [fixed-fiber construction](k3-fixed-fiber-nef-limit.md), [anticanonical section bound](k3-anticanonical-section-volume.md) and [Mori argument](k3-irrational-boundary-mori-obstruction.md) close the specified smooth-initial-K3 two-plus-one format. A separate [finite factorization certificate](k3-irrational-factorization-certificate.md) excludes the same irrational alternative in the geometrically bounded arithmetic list. Larger intersecting-center formats remain outside this result.

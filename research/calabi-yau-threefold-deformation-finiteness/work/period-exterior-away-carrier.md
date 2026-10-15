@@ -208,3 +208,7 @@ The [new certificate](period-exterior-away-carrier.py) checks (2), (7)–(9), th
 ```sh
 uv run --no-project --with sympy python research/calabi-yau-threefold-deformation-finiteness/work/period-exterior-away-carrier.py
 ```
+
+## Thirty-second-batch continuation
+
+The carrier restrictions in this note are now completed by the [four-conifold exclusion](period-exterior-four-conifold-exclusion.md), [mixed complement exclusion](period-exterior-tc3-complement-exclusion.md) and [finite-node argument](period-exterior-finite-node-exclusion.md). The latter uses an [actual finite-neck image theorem](period-finite-neck-image.md), not only limiting finite monodromy. Consequently the fixed crossing exterior and all further stable subdivisions have zero positive outer energy along an unbounded parameter. The [quadratic refinement](period-exterior-quadratic-filter.md) supplies a supplementary parity filter. This is not an exclusion of every ten-point stable tree.

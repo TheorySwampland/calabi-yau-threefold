@@ -405,3 +405,7 @@ V=i\,dz_2\wedge d\bar z_2,
 are closed uniformly laminar currents with traces and mixed-product trace equivalent to volume, even when \(f\) is a bounded measurable function with no continuous representative. This two-current example does not satisfy the extra closed off-diagonal conic identity. Its role is only to show that the existing QC/Fubini and measure-equivalence conclusions alone do not supply continuity.
 
 The additional conic closedness is therefore essential to any regularity argument. The conditional theorem isolates one sufficient geometric input: holomorphic extension of two transverse Green hyperplane fields. No such extension, no small essential oscillation estimate, and no positive uniform density bound has yet been deduced from the accepted measured graph approximation.
+
+## Thirty-second-batch continuation
+
+The [null-Lagrangian continuation](quotient-null-pencil-null-lagrangian.md) identifies all Bedford–Taylor pencil products with classical products of the actual densities. The [calibration theorem](quotient-null-pencil-calibration.md) gives a regular patch under whole-neighborhood conditioning. A [compact branched model](quotient-null-compact-branch.md) shows the relevance of the strict divisor identity, and the [unitary extension obstruction](quotient-null-unitary-branch.md) excludes a global holomorphic factorization off an analytic set. Neither a regular neighborhood nor that holomorphic factorization is yet established for the actual measurable carrier.

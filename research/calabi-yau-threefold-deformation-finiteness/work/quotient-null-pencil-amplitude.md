@@ -264,3 +264,7 @@ The unconditional estimate (4), and its Morrey refinement (8), apply to the actu
 The [weighted fractional shape estimate](quotient-null-pencil-besov.md) gives genuine additional control of \(F\), but it does not establish (18). Small mean oscillation at a Lebesgue point, fractional regularity on a measurable truncation, or continuity on a Lusin compact set does not give a small essential angular range throughout a neighborhood.
 
 The new criterion removes the separate amplitude and Dini-modulus requirements from that neighborhood problem. In particular, a continuous normalized nondegenerate full pencil on a whole ball, with only an \(L^1\) nonnegative amplitude, now gives a smooth nonempty patch by shrinking around a support point until (18) holds. What is still missing for the actual Green pencil is such a whole-neighborhood angular condition, or another mechanism that produces it.
+
+## Thirty-second-batch continuation
+
+The [full-cone null-Lagrangian identity](quotient-null-pencil-null-lagrangian.md) now identifies actual Bedford–Taylor products with coefficient products and includes amplitude in the fractional estimate on conditioning truncations. The [convex calibration](quotient-null-pencil-calibration.md) gives smoothness at nonzero Lebesgue points under whole-ball conditioning, without small angular range. The [chord-symbol estimate](quotient-null-pencil-chord.md) makes the ellipticity quantitative. The actual truncations remain measurable and need not contain a neighborhood.

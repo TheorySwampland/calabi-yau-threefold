@@ -154,3 +154,7 @@ uv run --with sympy python research/calabi-yau-threefold-deformation-finiteness/
 ~~~
 
 The executed certificate completed in about two seconds and saved the full tail tables and all reported counts to <code>temp/section-ring/coupled-union-cubic-departure.json</code>. The verification concerns this new Artin family; no previously accepted family certificate was rerun.
+
+## Thirty-second-batch continuation
+
+The Artin family has now been extended to a [free polynomial family](flag-coupled-unsquared-finite-base.md). Its [completed retained-quotient locus](flag-coupled-union-formal-departure.md) is exactly \(rst=0\), so an actual diagonal polynomial arc loses the union at cubic order. The [departure geometry](flag-coupled-union-departure-geometry.md) identifies a cubic-cone/endpoint merger into a smooth quartic scroll, while proving that the whole fiber still has at least five components and is singular. This upgrades the reduced-base and formal-arc scope of the present example without providing a full smoothing.
