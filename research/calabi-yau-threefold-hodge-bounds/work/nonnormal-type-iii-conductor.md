@@ -2,6 +2,8 @@
 
 Date: 2026-10-16. Status: new exploration result, pending independent mathematical review. The conductor formula, the Euler formula on every smoothing component, and elliptic neutrality are proved below. Smoothability of the rational nonnormal degree-seven case remains open here.
 
+Batch-thirty-one update: [the formal neighbourhood obstruction](rational-nonnormal-type-iii-obstruction.md) closes the rational nonnormal degree-seven residual below: its miniversal formal base is C[[A,B,p,q]]/(A²,B²,pA+qB), and every reduced deformation retains a singular curve. It has no projective smoothing on any component. The conductor and elliptic-neutrality results here therefore complete the primitive type-III positive-cost/neutral dichotomy.
+
 ## Result
 
 Let $f:X\to Y$ be a primitive type-III contraction from a smooth projective strict Calabi–Yau threefold, with nonnormal irreducible exceptional divisor $E$ and image curve $C$. Write

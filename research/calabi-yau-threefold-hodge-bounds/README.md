@@ -561,3 +561,27 @@ The following results and obstruction records remain pending separate review. Th
 
 * [Finite current compatibility](work/finite-current-compatibility-rank.md): Compatible positive currents for a specified finite boundary set, or uniqueness of one interior positive current, force radical rank at most three; neither sufficient hypothesis is established at the endpoint.
 * [Projective crepant rigidity](work/projective-crepant-rigidity-euler.md): Isolated rigid canonical Gorenstein threefold germs with smooth projective crepant resolutions have $e(F)-1=2r$, where $r$ counts exceptional surface components; the stated canonical endpoint consequently has nonnegative source Euler characteristic.
+
+## Thirty-first batch
+
+The following deductions remain pending separate review. The unrestricted Hodge-bound proposition remains unresolved.
+
+### Transition and transport
+
+* [Transition-defect repair index](work/transition-defect-repair-index.md): The actual extraction count is at most the Picard loss; loss one gives Cartier multiple two and backward movable-volume factor eight, while loss zero is absorbed by deformation/flop saturation.
+* [Nodal coloop and flop obstruction](work/nodal-coloop-flop-obstruction.md): Deleting precisely the nodal coloops gives the maximal smoothable partial contraction over a fixed small target; an actual fifty-one-node example has \(2^{51}\) relative flop models without a nontrivial smoothable relative contraction.
+
+### Divisorial transition
+
+* [Degree-six type-II miniversal deformation](work/degree-six-type-ii-miniversal.md): All five singular normal degree-six exceptional surfaces have exactly two reduced smoothing components, with complex-moduli gains one and two.
+* [Degree-six computation](work/degree-six-miniversal.m2) and [exact certificate](work/degree-six-miniversal-certificate.txt): Five full tangent/obstruction computations and polynomial lifts certify the two-component bases, without a weight truncation.
+* [Rational nonnormal type-III obstruction](work/rational-nonnormal-type-iii-obstruction.md): The full formal base \(\mathbf C[[A,B,p,q]]/(A^2,B^2,pA+qB)\) retains a singular curve on every reduced deformation, excluding every projective smoothing of this degree-seven case.
+
+### Primitive embedding
+
+* [Nonzero-Jacobian vertex spinor bound](work/nonzero-jacobian-vertex-spinor-bound.md): Planar-product ideals give exact complementary spinor defects, moving degree at most forty-eight, and mixed multiplicity at most twenty-two; the total vertex contribution and original degree remain unbounded by these estimates.
+* [Minimal-degree host exclusion](work/rank-one-minimal-degree-host-exclusion.md): Every standard graded lift in the two remaining primitive Picard-one Hilbert-vector classes is defined by quadrics and cubics; explicit new Artinian families meet this condition at unbounded embedding dimension, with smooth lifts still unknown.
+
+### Null current
+
+* [Algebraic kernel closure](work/algebraic-kernel-closure-and-current-rigidity.md): A real divisor class on an abelian threefold has complex null-kernel closure, giving a nonrigidity-to-fibration criterion; a transcendental Lorentz model shows the limitation of positivity alone.

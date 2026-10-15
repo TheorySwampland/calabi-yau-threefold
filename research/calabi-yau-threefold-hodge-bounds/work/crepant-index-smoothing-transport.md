@@ -2,6 +2,8 @@
 
 Research date: 2026-10-16. Status: new quantitative consequence of a threefold Cartier-index theorem, pending independent mathematical review. This note strengthens the rational transport result with an explicit bound in the source Picard rank. It also isolates why the same bound is false for arbitrary rational ample classes with the prescribed numerical pair.
 
+Batch-thirty-one update: [the transition-defect theorem](transition-defect-repair-index.md) improves the extraction bound to r≤ρ(X)−ρ(Z) and proves that Picard loss one requires a Cartier multiple of at most two, giving movable-volume factor eight. Picard-preserving canonical transitions in the stated smooth-model scope are absorbed by deformation/flop saturation. The source-rank index bound and comparison examples below remain valid.
+
 ## Result
 
 Use the notation of [rational-nef-smoothing-transport.md](rational-nef-smoothing-transport.md). Thus an actual projective analytic or algebraic transition

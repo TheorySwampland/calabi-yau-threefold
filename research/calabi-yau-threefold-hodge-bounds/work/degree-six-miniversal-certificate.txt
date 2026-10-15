@@ -1,0 +1,314 @@
+(Macaulay2, 1.26.06)
+(VersalDeformations, 4.0)
+(FULL MINIVERSAL MODEL, A1 with three lines)
+COHEN-MACAULAY GORENSTEIN RESOLUTION VERIFIED
+(T1 dimension and weights, 4, {{-4}, {-3}, {-3}, {-2}})
+(T2 dimension and weights, 2, {{-7}, {-7}})
+Calculating first order relations
+Calculating standard expressions for obstructions
+Starting lifting
+Order 2
+Order 3
+Order 4
+Order 5
+Solution is polynomial
+(Lifting list lengths, 6, 6, 4, 4)
+(BASE VARIABLES x,y,z, {0, 1, 2})
+F0
+(shape, 1, 9)
+{{t101*t110+t001*t111+t010*t111+t111^3,t011*t110-t010*t111,t011*t101-t001*t111,t001*t110-t000*t111,t010*t101-t000*t111,t001*t011+t010*t011+t000*t111+t011*t111^2,t010^2+t000*t011+t000*t110+t010*t111^2,t001*t010-t000*t011,t001^2+t000*t011+t000*t101+t001*t111^2}}
+CENTRAL_SYZYGY
+(shape, 9, 16)
+{{0,t011,0,t010,0,0,t001,0,0,0,t000,0,0,0,0,0},{t101,0,t010+t111^2,0,t001,0,0,0,t000,0,0,0,0,0,0,0},{-t110,-t110,0,0,0,t010,0,t001+t111^2,0,0,0,t000,0,0,0,0},{-t111,-t111,t011,0,-t011,0,-t101,0,-t010,t010,t001+t010+t111^2,-t001-t010-t111^2,-t001-t010-t111^2,t001+t010+t111^2,t000,-t000},{t111,0,0,-t110,0,-t011,0,t011,0,0,0,t010+t111^2,t001+t010+t111^2,-t010-t111^2,0,t000},{0,-t111,-t110,0,0,0,0,-t101,0,t010,0,0,0,t001,t000,0},{0,0,t111,-t111,0,0,0,0,0,-t011,0,-t101,-t101,t101,-t001,t001},{0,0,0,-t111,t111,t111,-t111,0,t110,-t011-t110,-t110,t110,-t101+t110,-t011-t110,t010+t111^2,t001-t010},{0,0,0,0,0,0,-t111,t111,0,0,-t110,t110,t110,-t011-t110,0,-t010}}
+T1_BASIS
+(shape, 9, 4)
+{{-t111,-t101,-t110,t001+t010+t111^2},{0,-t011,t011+t110,-t010},{-t111,t011+t101,-t011,-t001},{t110,-t001,-t010-t111^2,-t000},{0,-t001-t111^2,-t010,-t000},{-t011,t001+t111^2,t010+t111^2,t000},{-2*t010,t110*t111,0,0},{t010,0,0,0},{t111^2,0,t101*t111,0}}
+T2_BASIS
+(shape, 16, 2)
+{{t111,0},{0,-t111},{-t011-t110,0},{0,-t110},{t011,0},{0,0},{0,-t101},{0,0},{t010,0},{0,0},{0,t001+t010+t111^2},{0,0},{0,0},{0,0},{0,0},{0,0}}
+OBSTRUCTION_BASIS_CHANGE
+(shape, 2, 2)
+{{1,0},{0,1}}
+QUADRATIC_CLASS_IDENTITY
+(shape, 16, 1)
+{{0},{0},{0},{0},{0},{0},{0},{0},{0},{0},{0},{0},{0},{0},{0},{0}}
+F_TOTAL
+(shape, 1, 9)
+{{-t_1*t_4-(1/2)*t_4^3-t111*t_1-(1/2)*t111*t_4^2-t101*t_2-t110*t_3+(t001+t010+t111^2)*t_4+t101*t110+t001*t111+t010*t111+t111^3,-t011*t_2+(t011+t110)*t_3-t010*t_4+t011*t110-t010*t111,-t_1*t_4-(1/2)*t_4^3-t111*t_1-(1/2)*t111*t_4^2+(t011+t101)*t_2-t011*t_3-t001*t_4+t011*t101-t001*t111,t_1*t_2-(1/2)*t_2*t_4^2-t111*t_3*t_4+t110*t_1+(1/2)*t110*t_4^2-t001*t_2+(-t010-t111^2)*t_3-t000*t_4+t001*t110-t000*t111,t_1*t_2+(1/2)*t_2*t_4^2-t_3*t_4^2-t111*t_3*t_4+(-t001-t111^2)*t_2-t010*t_3-t000*t_4+t010*t101-t000*t111,-t_1*t_2-(1/2)*t_2*t_4^2+t111*t_3*t_4-t011*t_1-(1/2)*t011*t_4^2+(t001+t111^2)*t_2+(t010+t111^2)*t_3+t000*t_4+t001*t011+t010*t011+t000*t111+t011*t111^2,t_2^2*t_4-t111*t_2^2-t110*t_2*t_4+(t011+t110)*t_3*t_4-2*t010*t_1-t010*t_4^2+t110*t111*t_2+t010^2+t000*t011+t000*t110+t010*t111^2,-t_2*t_3*t_4+t111*t_2*t_3-t011*t_3*t_4+t010*t_1+(1/2)*t010*t_4^2+t001*t010-t000*t011,-t_1^2+t_3^2*t_4-t_1*t_4^2-(1/4)*t_4^4-t111*t_3^2+t011*t_3*t_4+t111^2*t_1+(1/2)*t111^2*t_4^2+t101*t111*t_3+t001^2+t000*t011+t000*t101+t001*t111^2}}
+R_TOTAL
+(shape, 9, 16)
+{{t_2-t_3,t_2+t011,0,t010,0,0,t_1+(1/2)*t_4^2+t001,0,0,0,t111*t_3+t000,-t_2*t_4+t_3*t_4+t111*t_2-t111*t_3,-t_2*t_4+t_3*t_4+t111*t_2-t111*t_3,t_2*t_4-t_3*t_4-t111*t_2+t111*t_3,0,0},{t_2-t_3+t101,t_2,-2*t_1-t_4^2+t010+t111^2,0,t_1+(1/2)*t_4^2+t001,0,0,0,t_3*t_4+t000,-t_2*t_4+t111*t_2,0,0,0,0,0,0},{t_2-t_3-t110,t_2-t110,0,0,0,t010,0,-t_1-(1/2)*t_4^2+t001+t111^2,0,0,0,t_3*t_4+t000,0,-t_3*t_4+t111*t_3,0,0},{-t_4-t111,-t_4-t111,t_2+t011,-t_2,-t_3-t011,0,t_3-t101,0,-t010,t010,-t_1-(1/2)*t_4^2+t001+t010+t111^2,t_1+(1/2)*t_4^2-t001-t010-t111^2,t_1+(1/2)*t_4^2-t001-t010-t111^2,-t_1-(1/2)*t_4^2+t001+t010+t111^2,-t_2*t_4+t_3*t_4+t111*t_2+t000,t_2*t_4-t_3*t_4-t111*t_2-t000},{t_4+t111,0,0,t_2-t110,0,-t_2-t011,-t_3,t_3+t011,0,0,0,-2*t_1-t_4^2+t010+t111^2,-t_1-(1/2)*t_4^2+t001+t010+t111^2,2*t_1+t_4^2-t010-t111^2,0,t111*t_3+t000},{0,-t_4-t111,t_2-t110,0,-t_3,-t_2,0,t_3-t101,0,t010,0,0,0,t_1+(1/2)*t_4^2+t001,t_3*t_4+t000,0},{0,0,t_4+t111,-t_4-t111,0,0,0,0,-t_3,-t011,t_3,-t101,-t101,t101,-t_1-(1/2)*t_4^2-t001,t_1+(1/2)*t_4^2+t001},{0,0,0,-t_4-t111,t_4+t111,t_4+t111,-t_4-t111,0,-t_2+t110,-t011-t110,t_2+t_3-t110,-t_3+t110,-t101+t110,-t011-t110,-2*t_1-t_4^2+t010+t111^2,t_1+(1/2)*t_4^2+t001-t010},{0,0,0,0,0,0,-t_4-t111,t_4+t111,0,0,t_2-t110,-t_2+t110,t110,-t011-t110,0,-t010}}
+G_TOTAL
+(shape, 2, 1)
+{{2*t_1*t_2-2*t_1*t_3},{-2*t_1*t_2}}
+C_TOTAL
+(shape, 16, 2)
+{{t_4+t111,0},{0,-t_4-t111},{-t011-t110,0},{0,-t110},{t011,0},{0,0},{0,-t101},{0,0},{t010,0},{0,0},{0,-t_1-(1/2)*t_4^2+t001+t010+t111^2},{0,0},{0,0},{0,0},{0,-t_2*t_4+t_3*t_4+t111*t_2-t111*t_3},{0,t_2*t_4-t_3*t_4-t111*t_2+t111*t_3}}
+(FULL MODEL ASSERTIONS PASSED, A1 with three lines)
+(FULL MINIVERSAL MODEL, A2)
+COHEN-MACAULAY GORENSTEIN RESOLUTION VERIFIED
+(T1 dimension and weights, 5, {{-6}, {-5}, {-2}, {-4}, {-3}})
+(T2 dimension and weights, 2, {{-10}, {-9}})
+Calculating first order relations
+Calculating standard expressions for obstructions
+Starting lifting
+Order 2
+Order 3
+Order 4
+Order 5
+Solution is polynomial
+(Lifting list lengths, 6, 6, 4, 4)
+(BASE VARIABLES x,y,z, {3, 0, 1})
+F0
+(shape, 1, 9)
+{{e*f-d*g,b*f-a*g,a*d+d*e-f^3-a*g,a*e+e^2-b*g-f^2*g,b*d+e^2-b*g-f^2*g,a^2-e^2+c*f+b*g+f^2*g,c*d-b*e+a*f^2-c*g,a*b+b*e+c*g,b^2+c*e+a*f*g}}
+CENTRAL_SYZYGY
+(shape, 9, 16)
+{{e,a,f^2,b,0,0,c,0,0,0,0,0,0,0,0,0},{d-g,-d,0,-e,e,a+e,0,f^2,0,b,0,c,f*g,d*f,e*f,0},{g,0,e,0,a,0,0,b,0,0,c,0,0,0,0,0},{0,-f,-d+g,-g,-d+g,g,a-e,0,-e,-a+e,f^2,-b,b,b+f^2,0,c+f*g},{-f,f,-g,g,0,0,0,0,a+e,0,0,0,0,-b-f^2,-c,0},{0,0,0,0,-d+g,g,-e,0,0,e,f^2,-b,0,0,0,f*g},{0,0,0,0,f,0,g,g,g,0,-a-e,0,0,-e,b,0},{0,0,0,0,0,-f,g,-d+g,-d+g,0,-e,a,-e,-e,-f^2,b},{0,0,0,0,0,0,0,0,0,-f,0,0,g,d,e,-a-e}}
+T1_BASIS
+(shape, 9, 5)
+{{0,0,0,-2*g,e},{f,0,0,-a-e,b},{2*f,d,d*f,e,-2*f^2},{g,e,d*g,-b,-f*g},{d+g,e,d*g,-f^2,-f*g},{-g,a-e,a*f-d*g,2*b,c+f*g},{-2*a-e,-b,-a*g,f*g,a*f},{a+e,b,a*g,c-f*g,0},{0,0,0,0,0}}
+T2_BASIS
+(shape, 16, 2)
+{{0,-d+g},{f,d},{d-g,0},{g,e},{-d,0},{0,0},{-a-e,-b},{-e,0},{0,f^2},{0,0},{b+f^2,0},{0,0},{0,0},{0,-d*f},{0,a*f},{0,0}}
+OBSTRUCTION_BASIS_CHANGE
+(shape, 2, 2)
+{{1,0},{0,1}}
+QUADRATIC_CLASS_IDENTITY
+(shape, 16, 1)
+{{0},{0},{0},{0},{0},{0},{0},{0},{0},{0},{0},{0},{0},{0},{0},{0}}
+F_TOTAL
+(shape, 1, 9)
+{{-t_4^2-2*g*t_4+e*t_5+e*f-d*g,t_1*t_5-(1/2)*t_3*t_4*t_5+f*t_1-(1/2)*f*t_3*t_4+(-a-e)*t_4+b*t_5+b*f-a*g,t_2*t_4+2*t_1*t_5+t_3*t_4*t_5+2*f*t_1+f*t_3*t_4-f*t_5^2+d*t_2+d*t_3*t_5+e*t_4-2*f^2*t_5+d*f*t_3+a*d+d*e-f^3-a*g,t_1*t_4+(1/2)*t_3*t_4^2+g*t_1+(3/2)*g*t_3*t_4+e*t_2-b*t_4-f*g*t_5+d*g*t_3+a*e+e^2-b*g-f^2*g,2*t_1*t_4+t_3*t_4^2-f*t_4*t_5+(d+g)*t_1+((1/2)*d+(3/2)*g)*t_3*t_4+e*t_2-f^2*t_4-f*g*t_5+d*g*t_3+b*d+e^2-b*g-f^2*g,-2*t_1*t_4-g*t_1-(3/2)*g*t_3*t_4+(a-e)*t_2+a*t_3*t_5+2*b*t_4+(c+f*g)*t_5+(a*f-d*g)*t_3+a^2-e^2+c*f+b*g+f^2*g,-t_1*t_2+f*t_4^2+(-2*a-e)*t_1+(-a-(1/2)*e)*t_3*t_4-b*t_2+f*g*t_4+a*f*t_5-a*g*t_3+c*d-b*e+a*f^2-c*g,t_1*t_2+(a+e)*t_1+((1/2)*a+(1/2)*e)*t_3*t_4+b*t_2+(c-f*g)*t_4+a*g*t_3+a*b+b*e+c*g,-t_1^2-(1/4)*t_3^2*t_4^2+b^2+c*e+a*f*g}}
+R_TOTAL
+(shape, 9, 16)
+{{t_2+e,a,-2*t_1-t_3*t_4+f*t_5-d*t_3+f^2,t_1-(1/2)*t_3*t_4+b,t_3*t_4,t_3*t_4,a*t_3+c,f*t_4,f*t_4,-a*t_3,-t_1*t_3-(1/2)*t_3^2*t_4+t_2*t_5+(a+e)*t_5-b*t_3,0,0,a*t_5,t_2*t_4-t_3*t_4*t_5+f*t_3*t_4+(a+e)*t_4,0},{d-g,-t_4-d,0,-e,t_2+e,t_2+a+e,0,-2*t_1-t_3*t_4+f*t_5-d*t_3+f^2,0,-t_1+(1/2)*t_3*t_4+b,-t_2*t_3-t_4*t_5-f*t_4-g*t_5,a*t_3+c,f*g,-t_4*t_5-d*t_5+d*f,-t_4^2-t_2*t_5+f*t_2-g*t_4+(-a-e)*t_5+e*f,0},{t_4+g,-t_4,e,0,a,0,0,t_1-(1/2)*t_3*t_4+b,0,0,g*t_5+c,0,0,-t_4*t_5+f*t_4,g*t_4,0},{0,-t_5-f,-d+g,-t_4-g,-d+g,2*t_4+g,a-e,0,-t_2-e,-a+e,-2*t_1-t_3*t_4-t_5^2+f^2,-t_1+(1/2)*t_3*t_4-b,t_1+(1/2)*t_3*t_4+g*t_3+b,-t_1-(1/2)*t_3*t_4-t_5^2+b+f^2,-3*t_4*t_5-g*t_5,c+f*g},{-t_5-f,t_5+f,-t_4-g,g,t_4,0,0,0,t_2+a+e,0,-g*t_3,0,-g*t_3,t_1+(1/2)*t_3*t_4+t_5^2-b-f^2,-c,0},{0,0,0,0,-d+g,t_4+g,-e,0,0,e,-2*t_1-t_3*t_4+f*t_5-g*t_3+f^2,-t_1+(1/2)*t_3*t_4-b,0,0,-t_4*t_5-g*t_5,f*g},{0,0,0,0,t_5+f,0,g,t_4+g,t_4+g,0,-t_2-t_3*t_5-f*t_3-a-e,0,0,-e,t_1+(1/2)*t_3*t_4+g*t_3+b,-g*t_3},{0,0,0,0,0,-t_5-f,t_4+g,-d+g,-d+g,0,-t_2-e,a,-e,-e,2*t_1+t_3*t_4+t_5^2+g*t_3-f^2,-t_1-(1/2)*t_3*t_4-g*t_3+b},{0,0,0,0,0,0,0,0,0,-t_5-f,0,t_4,t_4+g,t_4+d,t_2+e,-t_2-a-e}}
+G_TOTAL
+(shape, 2, 1)
+{{2*t_1*t_4},{t_2*t_4}}
+C_TOTAL
+(shape, 16, 2)
+{{0,-d+g},{t_5+f,t_4+d},{d-g,0},{t_4+g,e},{-t_4-d,(1/2)*t_3*t_5+(1/2)*f*t_3},{0,(1/2)*t_3*t_5+(1/2)*f*t_3},{-a-e,-t_1-b},{-e,(1/2)*t_3*t_4+(1/2)*d*t_3},{0,-(1/2)*t_3*t_4+f*t_5-(1/2)*d*t_3+f^2},{-(1/2)*t_3*t_5-(1/2)*f*t_3,0},{-t_1-(1/2)*t_3*t_4+t_5^2+2*f*t_5-g*t_3+b+f^2,-(1/2)*t_3^2*t_5+t_4*t_5-(1/2)*f*t_3^2+f*t_4+g*t_5+(-(1/2)*a-e)*t_3},{(1/2)*t_3*t_4,-(1/2)*a*t_3},{-(1/2)*t_3*t_4-(1/2)*g*t_3,-(1/2)*e*t_3},{-(1/2)*t_3*t_4+t_5^2+f*t_5-(1/2)*d*t_3,t_4*t_5-f*t_4+d*t_5-d*f},{-(1/4)*t_2*t_3+t_4*t_5-(1/2)*e*t_3,(1/4)*t_3^2*t_4+t_4^2-(1/2)*t_3*t_5^2+g*t_4+(-(1/2)*b+(1/2)*f^2)*t_3+a*f},{(1/4)*t_2*t_3+((1/2)*a+(1/2)*e)*t_3,-(1/4)*t_3^2*t_4+(1/2)*b*t_3}}
+(FULL MODEL ASSERTIONS PASSED, A2)
+(POSITIVE CONE CONSTRUCTION, A1 with four lines)
+Calculating first order relations
+Calculating standard expressions for obstructions
+Starting lifting
+Order 2
+Order 3
+Solution is polynomial
+CONE_F0
+(shape, 1, 9)
+{{e*f-d*g,d*f-c*g,b*f-a*g,e^2-b*g,d*e-a*g,c*e-a*f,d^2-a*f,b*d-a*e,b*c-a*d}}
+CONE_CENTRAL_SYZYGY
+(shape, 9, 16)
+{{e,0,d,c,b,0,a,0,0,0,0,0,0,0,0,0},{0,e,0,-d,0,0,0,0,0,b,0,a,0,0,0,0},{-g,0,0,0,-e,0,-d,-d,0,-d,-d,-c,-c,-a,0,0},{-f,0,0,0,0,d,0,0,a,0,c,0,0,0,0,0},{g,-f,-f,0,0,-e,0,d,-b,0,0,0,c,a,0,0},{0,g,0,-f,0,0,0,0,0,0,-e,0,-d,-b,-b,-a},{0,0,g,f,0,0,0,-e,0,0,0,0,0,0,b,a},{0,0,0,0,g,g,f,f,e,0,f,0,0,0,-d,-c},{0,0,0,0,0,0,0,0,0,g,g,f,f,e,e,d}}
+POSITIVE_T1_BASIS
+(shape, 9, 1)
+{{0},{0},{0},{a*c*f},{c^2*d},{c^3},{c^3},{0},{0}}
+POSITIVE_F_TOTAL
+(shape, 1, 9)
+{{e*f-d*g,d*f-c*g,b*f-a*g,-c^4*t_1^2+a*c*f*t_1+e^2-b*g,c^2*d*t_1+d*e-a*g,c^3*t_1+c*e-a*f,c^3*t_1+d^2-a*f,b*d-a*e,b*c-a*d}}
+POSITIVE_R_TOTAL
+(shape, 9, 16)
+{{c^2*t_1+e,0,d,c,b,0,a,0,0,0,0,0,0,0,0,0},{0,c^2*t_1+e,c^2*t_1,-d,0,-a*c*t_1,0,0,0,b,0,a,0,0,0,0},{-g,0,0,0,-e,0,-d,-d,0,-d,-d,-c,-c,-a,0,0},{-f,0,0,0,0,d,0,0,a,0,c,0,0,0,0,0},{g,-f,-f,0,0,c^2*t_1-e,0,d,-b,0,0,0,c,a,0,0},{-c*f*t_1,g,0,-f,0,0,0,c^2*t_1,a*c*t_1,0,c^2*t_1-e,0,-d,-b,-b,-a},{0,0,g,f,0,0,0,-c^2*t_1-e,0,0,0,0,0,0,b,a},{0,0,0,0,g,g,f,f,c^2*t_1+e,0,f,0,0,0,-d,-c},{0,0,0,0,0,0,0,0,0,g,g,f,f,c^2*t_1+e,e,d}}
+SPECIALIZED_MODEL
+(shape, 1, 9)
+{{e*f-d*g,d*f-c*g,b*f-a*g,-c^4+a*c*f+e^2-b*g,c^2*d+d*e-a*g,c^3+c*e-a*f,c^3+d^2-a*f,b*d-a*e,b*c-a*d}}
+(POSITIVE CONSTRUCTION ASSERTIONS PASSED, A1 with four lines)
+(FULL MINIVERSAL MODEL, A1 with four lines)
+COHEN-MACAULAY GORENSTEIN RESOLUTION VERIFIED
+(T1 dimension and weights, 4, {{-4}, {-3}, {-3}, {-2}})
+(T2 dimension and weights, 2, {{-7}, {-6}})
+Calculating first order relations
+Calculating standard expressions for obstructions
+Starting lifting
+Order 2
+Order 3
+Order 4
+Order 5
+Solution is polynomial
+(Lifting list lengths, 6, 6, 4, 4)
+(BASE VARIABLES x,y,z, {1, 0, 2})
+F0
+(shape, 1, 9)
+{{e*f-d*g,d*f-c*g,b*f-a*g,-c^4+e^2+a*c*f-b*g,c^2*d+d*e-a*g,c^3+c*e-a*f,c^3+d^2-a*f,b*d-a*e,b*c-a*d}}
+CENTRAL_SYZYGY
+(shape, 9, 16)
+{{-c,0,0,0,-d,d,a,0,0,0,0,0,-c^2-e,b,0,0},{d,0,a,0,e,c^2,0,b,0,0,0,0,0,0,0,0},{0,c,-c,0,0,0,-d,-d,0,-d,a,a,g,-e,0,-c^2},{0,0,0,0,0,0,0,0,c,c,0,0,f,0,a,d},{0,-c,0,0,0,-f,0,0,-d,0,-a,-a,-g,0,-b,c^2-e},{f,d,0,-a,g,0,0,0,-e,c^2-e,0,b,c*f,0,a*c,0},{-f,0,0,a,-g,g,0,0,c^2+e,0,b,0,0,0,0,0},{0,0,0,-c,0,0,f,0,0,f,-d,0,0,g,c^2+e,g},{0,-f,f,d,0,0,0,g,g,g,-c^2,-c^2-e,0,0,0,c*f}}
+T1_BASIS
+(shape, 9, 4)
+{{f,0,g,-c*f},{0,f,0,g},{0,0,c^2+e,0},{2*c^2,2*c*d,0,0},{-d,c^2,0,0},{-c,-d,0,-c^2-e},{-2*c,0,-d,0},{-a,0,0,a*c},{0,-a,a,-b}}
+T2_BASIS
+(shape, 16, 2)
+{{0,-f},{0,0},{c,-d},{0,0},{0,-g},{f,0},{d,c^2},{d,-e},{0,0},{0,0},{0,0},{0,0},{-g,-c*f},{e,c*d},{0,0},{0,0}}
+OBSTRUCTION_BASIS_CHANGE
+(shape, 2, 2)
+{{1,0},{0,1}}
+QUADRATIC_CLASS_IDENTITY
+(shape, 16, 1)
+{{0},{0},{0},{0},{0},{0},{0},{0},{0},{0},{0},{0},{0},{0},{0},{0}}
+F_TOTAL
+(shape, 1, 9)
+{{f*t_1+f*t_4^2+g*t_3-c*f*t_4+e*f-d*g,f*t_2+g*t_4+d*f-c*g,2*t_1*t_2-t_1*t_3-t_3*t_4^2+(c^2+e)*t_3+b*f-a*g,-t_1^2+2*t_2^2*t_4-2*t_1*t_4^2-t_4^4+c*t_2^2-c*t_2*t_3+2*d*t_2*t_4+2*c^2*t_1+2*c^2*t_4^2+2*c*d*t_2-c^4+e^2+a*c*f-b*g,-2*t_2*t_4^2+c*t_2*t_4-d*t_1-d*t_4^2+c^2*t_2+c^2*d+d*e-a*g,t_1*t_4+t_4^3-c*t_1-c*t_4^2-d*t_2+(-c^2-e)*t_4+c^3+c*e-a*f,2*t_1*t_4+2*t_4^3-2*c*t_1-3*c*t_4^2-d*t_3+c^3+d^2-a*f,-a*t_1-a*t_4^2+a*c*t_4+b*d-a*e,-a*t_2+a*t_3-b*t_4+b*c-a*d}}
+R_TOTAL
+(shape, 9, 16)
+{{t_4-c,0,0,0,-t_2-d,d,a,0,0,0,0,0,t_1+t_4^2-c^2-e,b,0,0},{-t_3+d,0,a,0,t_1+t_4^2-c*t_4+e,-2*t_1-2*t_4^2+c*t_4+c^2,0,b,0,0,0,0,-2*t_2*t_4-c*t_2,a*t_4,0,a*t_4},{0,-t_4+c,t_4-c,0,0,0,-d,-t_2-d,0,-d,a,a,g,-t_1-e,0,t_4^2-c^2},{0,0,0,0,0,0,0,0,-t_4+c,-t_4+c,0,0,f,t_3,a,d},{0,t_4-c,0,0,0,-f,t_3,t_3,-t_2+t_3-d,-t_2+t_3,-a,-a,-g,0,-b,-t_1-t_4^2+c^2-e},{f,-t_3+d,t_3,-a,g,0,0,0,t_1+t_4^2-c*t_4-e,-t_1-t_4^2+c^2-e,0,b,c*f,t_3*t_4+c*t_3,a*c,2*t_2*t_4+t_3*t_4+c*t_2+c*t_3},{-f,t_2,0,a,-g,g,0,0,-t_1-t_4^2+c^2+e,0,b,0,0,0,0,-2*t_2*t_4-2*c*t_2},{0,0,0,t_4-c,0,0,f,0,0,f,t_3-d,t_2,0,g,-t_1-t_4^2+c^2+e,g},{0,-f,f,d,0,0,0,g,g,g,2*t_1+2*t_4^2-c*t_4-c^2,t_1+t_4^2-c^2-e,0,f*t_4,2*t_2*t_4+c*t_2,f*t_4+c*f}}
+G_TOTAL
+(shape, 2, 1)
+{{2*t_1*t_2},{-t_2*t_3}}
+C_TOTAL
+(shape, 16, 2)
+{{0,-f},{0,0},{-t_4+c,-d},{0,0},{0,-g},{f,0},{d,-2*t_4^2+c*t_4+c^2},{t_2-(1/2)*t_3+d,-t_4^2+c*t_4-e},{0,-2*t_4^2+2*c*t_4},{0,-2*t_4^2+2*c*t_4},{0,0},{0,0},{-g,-c*f},{t_1+e,2*t_2*t_4+c*t_2-c*t_3+d*t_4+c*d},{0,2*a*t_4},{-t_4^2+c*t_4,d*t_4}}
+(FULL MODEL ASSERTIONS PASSED, A1 with four lines)
+(POSITIVE CONE CONSTRUCTION, 2A1)
+Calculating first order relations
+Calculating standard expressions for obstructions
+Starting lifting
+Order 2
+Order 3
+Order 4
+Solution is polynomial
+CONE_F0
+(shape, 1, 9)
+{{f^2-d*g,e*f-c*g,c*f-a*g,e^2-b*g,d*e-a*g,c*e-b*f,c*d-a*f,b*d-a*e,c^2-a*e}}
+CONE_CENTRAL_SYZYGY
+(shape, 9, 16)
+{{e,0,0,c,0,a,0,b,0,0,0,0,0,0,0,0},{-f,e,b,0,d,0,0,0,0,0,c,a,0,0,0,0},{-g,0,0,-f,0,-d,0,-e,0,0,-e,-c,-c,-b,-b,-a},{0,-f,-c,0,0,0,d,0,0,0,0,0,0,a,0,0},{g,0,0,0,-f,0,-e,0,0,0,0,0,c,0,b,a},{0,g,e,0,0,0,0,f,d,a,0,0,0,-c,-c,0},{0,0,0,g,g,f,0,0,-e,-b,0,0,-e,0,0,-c},{0,0,0,0,0,0,g,g,f,c,0,0,0,0,-e,0},{0,0,0,0,0,0,0,0,0,0,g,f,f,e,e,d}}
+POSITIVE_T1_BASIS
+(shape, 9, 2)
+{{0,b^2*g},{0,0},{0,b^2*e},{-a^2*e,0},{0,0},{-a^2*c,0},{0,0},{a^3,0},{0,b^3}}
+POSITIVE_F_TOTAL
+(shape, 1, 9)
+{{a^4*b*t_1^2*t_2-a^2*b*e*t_1*t_2+b^2*g*t_2+f^2-d*g,e*f-c*g,-a^2*b^2*t_1*t_2+b^2*e*t_2+c*f-a*g,-a^2*e*t_1+e^2-b*g,d*e-a*g,-a^2*c*t_1+c*e-b*f,c*d-a*f,a^3*t_1+b*d-a*e,b^3*t_2+c^2-a*e}}
+POSITIVE_R_TOTAL
+(shape, 9, 16)
+{{e,0,0,c,0,a,0,b,0,0,0,0,0,0,0,0},{-f,-a^2*t_1+e,b,b^2*t_2,d,0,0,0,0,0,c,a,0,0,0,0},{-g,0,0,-f,0,-d,0,a^2*t_1-e,0,0,-e,-c,-c,-b,-b,-a},{a^2*b*t_1*t_2,-f,-c,0,0,0,d,b^2*t_2,0,0,b^2*t_2,0,0,a,0,0},{g,0,0,0,-f,b^2*t_2,a^2*t_1-e,0,0,0,0,0,c,0,b,a},{0,g,e,a^2*b*t_1*t_2,0,0,0,f,d,a,0,b^2*t_2,b^2*t_2,-c,-c,0},{0,0,0,g,g,f,0,0,a^2*t_1-e,-b,0,0,-e,0,0,-c},{0,0,0,0,0,-a^2*b*t_1*t_2,g,g,f,c,0,0,0,0,-e,-b^2*t_2},{0,0,0,0,0,0,0,0,0,0,g,f,f,-a^2*t_1+e,-a^2*t_1+e,d}}
+SPECIALIZED_MODEL
+(shape, 1, 9)
+{{a^4*b-a^2*b*e+b^2*g+f^2-d*g,e*f-c*g,-a^2*b^2+b^2*e+c*f-a*g,-a^2*e+e^2-b*g,d*e-a*g,-a^2*c+c*e-b*f,c*d-a*f,a^3+b*d-a*e,b^3+c^2-a*e}}
+(POSITIVE CONSTRUCTION ASSERTIONS PASSED, 2A1)
+(FULL MINIVERSAL MODEL, 2A1)
+COHEN-MACAULAY GORENSTEIN RESOLUTION VERIFIED
+(T1 dimension and weights, 5, {{-4}, {-4}, {-3}, {-2}, {-2}})
+(T2 dimension and weights, 2, {{-8}, {-7}})
+Calculating first order relations
+Calculating standard expressions for obstructions
+Starting lifting
+Order 2
+Order 3
+Order 4
+Order 5
+Solution is polynomial
+(Lifting list lengths, 6, 6, 4, 4)
+(BASE VARIABLES x,y,z, {1, 0, 2})
+F0
+(shape, 1, 9)
+{{a^4*b-a^2*b*e+f^2+b^2*g-d*g,e*f-c*g,-a^2*b^2+b^2*e+c*f-a*g,-a^2*e+e^2-b*g,d*e-a*g,-a^2*c+c*e-b*f,c*d-a*f,a^3+b*d-a*e,b^3+c^2-a*e}}
+CENTRAL_SYZYGY
+(shape, 9, 16)
+{{0,0,0,0,0,0,0,0,b,0,-a,0,0,c,0,e},{0,0,0,0,b,a,a,a,0,0,0,c,-a^2+e,b^2-d,d,-f},{0,0,a,b,0,0,0,-c,a^2-e,0,d,-e,0,-f,0,-g},{0,a,0,-a,-c,0,0,0,b^2-d,d,0,b^2,-f,0,0,a^2*b},{0,-b,-a,0,0,-c,-c,0,-a^2+e,a^2-e,-b^2,0,0,f,-f,g},{a,0,0,c,e,0,d,b^2,f,0,0,0,g,a^2*b,0,0},{-b,0,c,0,0,e,a^2,0,0,0,-f,0,0,0,g,0},{c,e,b^2,0,0,0,f,0,0,g,a^2*b,0,0,0,0,0},{0,0,-d,a^2-e,0,0,0,f,0,0,0,g,0,0,0,0}}
+T1_BASIS
+(shape, 9, 5)
+{{a*d,b*e,a*b*c,0,0},{0,-2*f,a*b^2,0,0},{a^2-e,-b^2,f,g,a^2*b-b*e},{0,2*a^2-3*e,-a*c,0,g},{-e,-2*d,f,g,-b*e},{0,-c,-a^2,0,f},{-c,0,-b^2+d,f,-b*c},{-b,a,c,-a^2+e,-b^2-d},{-b,2*a,c,e,-2*b^2}}
+T2_BASIS
+(shape, 16, 2)
+{{0,a},{0,c},{-a,0},{-b,0},{0,0},{0,-b^2},{0,-b^2+d},{c,0},{0,0},{0,f},{0,b*c},{e,0},{0,0},{0,0},{0,a^2*b-b*e},{0,0}}
+OBSTRUCTION_BASIS_CHANGE
+(shape, 2, 2)
+{{1,0},{0,1}}
+QUADRATIC_CLASS_IDENTITY
+(shape, 16, 1)
+{{0},{0},{0},{0},{0},{0},{0},{0},{0},{0},{0},{0},{0},{0},{0},{0}}
+F_TOTAL
+(shape, 1, 9)
+{{-t_1^2*t_4-a*t_1^2-b*t_2^2-2*b*t_2*t_4^2-b*t_4^4-b*t_1*t_4*t_5+d*t_1*t_4-a*b*t_1*t_5+b*c*t_3*t_4+a*d*t_1+b*e*t_2+b*e*t_4^2+a*b*c*t_3+a^4*b-a^2*b*e+f^2+b^2*g-d*g,-t_1*t_3*t_4-a*t_1*t_3-b*t_3*t_4*t_5+b^2*t_3*t_4-a*b*t_3*t_5-2*f*t_2-2*f*t_4^2+a*b^2*t_3+e*f-c*g,2*t_1*t_2+t_1*t_4^2+b*t_2*t_5+b*t_4^2*t_5+(a^2-e)*t_1-b^2*t_2-b^2*t_4^2+f*t_3+g*t_4+(a^2*b-b*e)*t_5-a^2*b^2+b^2*e+c*f-a*g,2*t_2^2-t_3^2*t_4+4*t_2*t_4^2+2*t_4^4-a*t_3^2-c*t_3*t_4+(2*a^2-3*e)*t_2+(2*a^2-3*e)*t_4^2-a*c*t_3+g*t_5-a^2*e+e^2-b*g,2*t_1*t_2+2*t_1*t_4^2+2*b*t_2*t_5+2*b*t_4^2*t_5-e*t_1-2*d*t_2-2*d*t_4^2+f*t_3+g*t_4-b*e*t_5+d*e-a*g,t_3*t_4^2-c*t_2-c*t_4^2-a^2*t_3+f*t_5-a^2*c+c*e-b*f,-c*t_1+(-b^2+d)*t_3+f*t_4-b*c*t_5+c*d-a*f,-t_2*t_4-t_4^3+t_1*t_5-b*t_1+a*t_2+a*t_4^2+b*t_5^2+c*t_3+(-a^2+e)*t_4+(-b^2-d)*t_5+a^3+b*d-a*e,-2*t_2*t_4-2*t_4^3+t_1*t_5-b*t_1+2*a*t_2+2*a*t_4^2+b*t_5^2+c*t_3+e*t_4-2*b^2*t_5+b^3+c^2-a*e}}
+R_TOTAL
+(shape, 9, 16)
+{{0,0,0,0,0,0,0,0,-t_5+b,0,t_4-a,0,0,c,t_3,-2*t_2-2*t_4^2+e},{0,0,0,0,-t_5+b,-t_4+a,-t_4+a,-t_4+a,0,t_3,0,t_3+c,-t_2-t_4^2-a^2+e,b^2-d,-t_1-b*t_5+d,-f},{0,0,-t_4+a,-t_5+b,0,t_3,0,-c,t_2+t_4^2+a^2-e,0,-t_1-t_5^2+d,2*t_2+2*t_4^2-e,-2*t_3*t_4,-f,0,-g},{0,-t_4+a,0,t_4-a,-c,0,0,0,b^2-d,-t_1-b*t_5+d,0,-t_1-b*t_5+b^2,-f,0,0,-b*t_2-b*t_4^2+a^2*b},{0,t_5-b,t_4-a,0,0,-t_3-c,-c,0,-t_2-t_4^2-a^2+e,t_2+t_4^2+a^2-e,t_1+t_5^2-b^2,0,t_3*t_4-a*t_3,f,-f,-t_1*t_4-a*t_1+g},{-t_4+a,-t_3,0,t_3+c,-2*t_2-2*t_4^2+e,0,-t_1-b*t_5+d,-t_1-b*t_5+b^2,f,0,c*t_5,0,g,-b*t_2-b*t_4^2+a^2*b,0,-2*b*t_3*t_4},{t_5-b,0,c,0,0,-2*t_2-2*t_4^2+e,-t_2-t_4^2+a^2,0,-t_3*t_4-a*t_3,t_3*t_4+a*t_3,-f,0,c*t_3,-t_1*t_4-a*t_1,g,b*t_3*t_5-b^2*t_3},{t_3+c,-2*t_2-2*t_4^2+e,-t_1-b*t_5+b^2,0,0,0,f,0,-t_1*t_4-a*t_1,g,-2*t_2*t_5-2*t_4^2*t_5-b*t_2-b*t_4^2+e*t_5+a^2*b,0,-t_1*t_3-b*t_3*t_5+b^2*t_3,b*t_3*t_4+a*b*t_3,-b*t_3*t_4-a*b*t_3,b*t_3^2+b*c*t_3},{-t_3,0,t_1+b*t_5-d,t_2+t_4^2+a^2-e,-t_3*t_4-a*t_3,0,0,f,0,0,t_2*t_5+t_4^2*t_5+(a^2-e)*t_5,g,t_1*t_3+b*t_3*t_5-d*t_3,-b*t_3*t_4-a*b*t_3,0,-b*t_3^2}}
+G_TOTAL
+(shape, 2, 1)
+{{t_1*t_2},{t_2*t_3}}
+C_TOTAL
+(shape, 16, 2)
+{{0,-t_4+a},{0,c},{t_4-a,0},{t_5-b,0},{0,0},{0,b*t_5-b^2},{0,-b^2+d},{c,0},{0,0},{0,f},{t_5^2-b*t_5,c*t_5+b*c},{-2*t_2-2*t_4^2+e,0},{2*t_3*t_4,0},{0,0},{0,b*t_2+b*t_4^2+a^2*b-b*e},{0,-2*b*t_3*t_4}}
+(FULL MODEL ASSERTIONS PASSED, 2A1)
+(POSITIVE CONE CONSTRUCTION, A2+A1)
+Calculating first order relations
+Calculating standard expressions for obstructions
+Starting lifting
+Order 2
+Order 3
+Order 4
+Solution is polynomial
+CONE_F0
+(shape, 1, 9)
+{{f^2-c*g,e*f-b*g,e^2-a*g,d*e-c*f,c*e-b*f,b*e-a*f,c^2-b*d,b*c-a*d,b^2-a*c}}
+CONE_CENTRAL_SYZYGY
+(shape, 9, 16)
+{{e,0,a,0,c,0,0,b,0,0,0,0,0,0,0,0},{-f,e,0,a,-d,0,c,0,0,0,0,b,0,0,0,0},{0,-f,-c,-b,0,0,-d,-d,0,0,0,-c,0,0,0,0},{0,0,0,0,f,c,e,e,b,0,a,0,0,0,0,0},{g,0,e,0,0,-d,0,f,0,c,0,e,b,a,0,0},{0,g,f,e,0,0,0,0,-d,-d,-c,0,-c,-b,0,0},{0,0,0,0,g,f,0,0,0,-e,0,0,0,0,b,a},{0,0,0,0,0,0,g,g,f,f,e,0,0,0,-c,-b},{0,0,0,0,0,0,0,0,0,0,0,g,f,e,d,c}}
+POSITIVE_T1_BASIS
+(shape, 9, 3)
+{{d^3,0,0},{c*d^2,0,0},{b*d^2,0,0},{0,-g^3,-f*g^2},{0,0,0},{0,0,0},{0,f*g^2,c*g^2},{0,e*g^2,b*g^2},{0,0,0}}
+POSITIVE_F_TOTAL
+(shape, 1, 9)
+{{d^3*t_1+f^2-c*g,d^2*g^2*t_1*t_3+c*d^2*t_1+e*f-b*g,b*d^2*t_1+e^2-a*g,-g^3*t_2-f*g^2*t_3+d*e-c*f,-d^2*g^2*t_1*t_2+c*e-b*f,-d^4*g*t_1^2*t_2-d^2*e*g*t_1*t_3+b*e-a*f,f*g^2*t_2+c*g^2*t_3+c^2-b*d,-d^2*g^3*t_1*t_3^2+d^2*f*g*t_1*t_2-c*d^2*g*t_1*t_3+e*g^2*t_2+b*g^2*t_3+b*c-a*d,d^2*e*g*t_1*t_2-b*d^2*g*t_1*t_3+b^2-a*c}}
+POSITIVE_R_TOTAL
+(shape, 9, 16)
+{{e,d*g^2*t_1*t_2,a,0,g^2*t_3+c,-g^2*t_2,0,b,-d^2*g*t_1*t_2,-d^2*g*t_1*t_2,-d*g^3*t_1*t_2*t_3-c*d*g*t_1*t_2,0,d*g^3*t_1*t_2*t_3,0,0,d*g^3*t_1*t_2^2},{-f,e,d^2*g*t_1*t_3,a,-d,0,g^2*t_3+c,g^2*t_3,-g^2*t_2,0,0,b,-d^2*g*t_1*t_2,0,0,0},{0,-f,-c,d^2*g*t_1*t_3-b,0,0,-d,-d,0,0,-g^2*t_2,-c,0,-d^2*g*t_1*t_2,0,0},{-d^2*t_1,-c*d*t_1,0,0,f,c,e,e,-d^2*g*t_1*t_3+b,-d^2*g*t_1*t_3,-d*f*g*t_1*t_2+a,0,-c*d*g*t_1*t_3,0,-d^2*g*t_1*t_2,-c*d*g*t_1*t_2},{g,0,e,0,0,-d,0,f,0,g^2*t_3+c,0,e,b,a,g^2*t_2,0},{0,g,f,e,0,0,0,0,-d,-d,-g^2*t_3-c,0,-c,-b,0,g^2*t_2},{0,-d*f*t_1,0,0,g,f,-d^2*t_1,0,0,-e,-d*g^2*t_1*t_2,0,-d*f*g*t_1*t_3,0,-d^2*g*t_1*t_3+b,-d*f*g*t_1*t_2+a},{0,0,d^2*t_1,0,0,0,g,g,f,f,e,0,0,0,-c,-b},{0,0,0,d^2*t_1,0,0,0,0,0,0,0,g,f,e,d,g^2*t_3+c}}
+SPECIALIZED_MODEL
+(shape, 1, 9)
+{{d^3+f^2-c*g,c*d^2+e*f-b*g,b*d^2+e^2-a*g,-g^3+d*e-c*f,-d^2*g^2+c*e-b*f,-d^4*g+b*e-a*f,f*g^2+c^2-b*d,d^2*f*g+e*g^2+b*c-a*d,d^2*e*g+b^2-a*c}}
+(POSITIVE CONSTRUCTION ASSERTIONS PASSED, A2+A1)
+(FULL MINIVERSAL MODEL, A2+A1)
+COHEN-MACAULAY GORENSTEIN RESOLUTION VERIFIED
+(T1 dimension and weights, 6, {{-18}, {-16}, {-15}, {-6}, {-9}, {-8}})
+(T2 dimension and weights, 2, {{-34}, {-31}})
+Calculating first order relations
+Calculating standard expressions for obstructions
+Starting lifting
+Order 2
+Order 3
+Order 4
+Order 5
+Order 6
+Solution is polynomial
+(Lifting list lengths, 7, 7, 5, 5)
+(BASE VARIABLES x,y,z, {1, 0, 2})
+F0
+(shape, 1, 9)
+{{d^3+f^2-c*g,c*d^2+e*f-b*g,b*d^2+e^2-a*g,d*e-c*f-g^3,c*e-b*f-d^2*g^2,b*e-a*f-d^4*g,c^2-b*d+f*g^2,b*c-a*d+d^2*f*g+e*g^2,b^2-a*c+d^2*e*g}}
+CENTRAL_SYZYGY
+(shape, 9, 16)
+{{c,g^2,e,b,0,0,d^2*g,0,0,a,0,0,0,0,0,0},{-d,0,-f,-c,c,-g^2,0,e,0,0,b,d^2*g,0,0,a,0},{0,0,0,0,-d,0,0,-f,0,-c,-c,0,-g^2,0,-b,-d^2*g},{f,-c,-d^2,0,e,b,0,0,d^2*g,0,0,0,a,0,0,0},{0,d,g,f,0,-c,-c,-d^2,-g^2,e,e,-b,-b,-d^2*g,0,a},{0,0,0,0,0,0,d,g,0,f,0,c,0,g^2,e,-b},{g,-f,0,d^2,-d^2,e,e,0,-b,0,0,0,0,a,0,0},{0,0,0,0,g,0,-f,0,c,d^2,0,0,e,-b,0,0},{0,0,0,0,0,0,0,0,-d,0,g,-f,-f,c,d^2,e}}
+T1_BASIS
+(shape, 9, 6)
+{{0,d,0,0,c,-d^2},{0,c,-d^2,-d^2*g,b,0},{-d*f,b,-c*d,-c*d*g,a,0},{-g,0,f,f*g,2*g^2,-e},{-d^2,-g^2,0,0,d^2*g,0},{-c*d,-2*d^2*g,d*g^2,d*g^3,0,0},{f,0,-c,-c*g,-f*g,b},{e,f*g,-b,-b*g,-e*g,a},{d*g^2,e*g,d*f*g,d*f*g^2,0,0}}
+T2_BASIS
+(shape, 16, 2)
+{{0,d},{-d,0},{-g,f},{-f,c},{f,0},{c,g^2},{0,g^2},{0,0},{0,-f*g},{-e,b},{0,0},{0,0},{b,d^2*g},{d^2*g,e*g},{0,0},{0,0}}
+OBSTRUCTION_BASIS_CHANGE
+(shape, 2, 2)
+{{1,0},{0,1}}
+QUADRATIC_CLASS_IDENTITY
+(shape, 16, 1)
+{{0},{0},{0},{0},{0},{0},{0},{0},{0},{0},{0},{0},{0},{0},{0},{0}}
+F_TOTAL
+(shape, 1, 9)
+{{-t_2*t_6+t_6^3+d*t_2-d*t_6^2+c*t_5-d^2*t_6+d^3+f^2-c*g,t_2*t_4*t_5+t_3*t_6^2-t_4*t_5*t_6^2-g*t_2*t_4+g*t_4*t_6^2+c*t_2-c*t_6^2-d^2*t_3+d^2*t_4*t_5+b*t_5-d^2*g*t_4+c*d^2+e*f-b*g,t_3^2*t_6-2*t_3*t_4*t_5*t_6+t_4^2*t_5^2*t_6+d*t_3^2-2*d*t_3*t_4*t_5+d*t_4^2*t_5^2+2*g*t_3*t_4*t_6-2*g*t_4^2*t_5*t_6-f*t_1*t_6-c*t_3*t_6+c*t_4*t_5*t_6+2*d*g*t_3*t_4-2*d*g*t_4^2*t_5+g^2*t_4^2*t_6-d*f*t_1+b*t_2-b*t_6^2-c*d*t_3+c*d*t_4*t_5-c*g*t_4*t_6+d*g^2*t_4^2+a*t_5-c*d*g*t_4+b*d^2+e^2-a*g,t_1*t_5-g*t_1-g*t_5^2+f*t_3-f*t_4*t_5+2*g^2*t_5-e*t_6+f*g*t_4+d*e-c*f-g^3,t_1*t_6^2+g*t_2*t_5-g*t_5*t_6^2-d^2*t_1-g^2*t_2+g^2*t_6^2+d^2*g*t_5+c*e-b*f-d^2*g^2,t_1*t_3*t_6-t_1*t_4*t_5*t_6+d*t_1*t_3-d*t_1*t_4*t_5-g*t_2^2+g*t_1*t_4*t_6-g*t_3*t_5*t_6+g*t_4*t_5^2*t_6+2*g*t_2*t_6^2-g*t_6^4-c*t_1*t_6+d*g*t_1*t_4-d*g*t_3*t_5+d*g*t_4*t_5^2+g^2*t_3*t_6-2*g^2*t_4*t_5*t_6+e*t_2*t_4-c*d*t_1-2*d^2*g*t_2+2*d^2*g*t_6^2+d*g^2*t_3-2*d*g^2*t_4*t_5+g^3*t_4*t_6+d*g^3*t_4+b*e-a*f-d^4*g,f*t_1-c*t_3+c*t_4*t_5-f*g*t_5+b*t_6-c*g*t_4+c^2-b*d+f*g^2,t_2*t_4^2*t_5-g*t_2*t_4^2+c*t_2*t_4+e*t_1+f*g*t_2-f*g*t_6^2-b*t_3+b*t_4*t_5-e*g*t_5+a*t_6-b*g*t_4+b*c-a*d+d^2*f*g+e*g^2,t_1^2*t_6+d*t_1^2-g*t_1*t_5*t_6-d*g*t_1*t_5+g^2*t_1*t_6+f*g*t_3*t_6-f*g*t_4*t_5*t_6+b*t_2*t_4+d*g^2*t_1+e*g*t_2-e*g*t_6^2+d*f*g*t_3-d*f*g*t_4*t_5+f*g^2*t_4*t_6+d*f*g^2*t_4+b^2-a*c+d^2*e*g}}
+R_TOTAL
+(shape, 9, 16)
+{{-t_3+t_4*t_5-g*t_4+c,t_1-g*t_5+g^2,e,b,0,0,g*t_2-g*t_6^2+d^2*g,-t_1*t_6-d*t_1,0,a,0,g*t_3*t_6-g*t_4*t_5*t_6+d*g*t_3-d*g*t_4*t_5+g^2*t_4*t_6+d*g^2*t_4,g*t_3*t_6-g*t_4*t_5*t_6+d*g*t_3-d*g*t_4*t_5+g^2*t_4*t_6+d*g^2*t_4,0,-t_1^2+g*t_1*t_5-g^2*t_1,g*t_3^2-2*g*t_3*t_4*t_5+g*t_4^2*t_5^2+2*g^2*t_3*t_4-2*g^2*t_4^2*t_5-c*g*t_3+c*g*t_4*t_5+g^3*t_4^2-c*g^2*t_4},{t_6-d,0,-f,-c,-t_3+t_4*t_5-g*t_4+c,-t_1+g*t_5-g^2,0,e,0,-t_2*t_4,b,g*t_2-g*t_6^2+d^2*g,0,0,a,-2*g*t_3*t_6+2*g*t_4*t_5*t_6-2*g^2*t_4*t_6},{0,0,0,0,t_6-d,0,0,-f,0,-c,-c,0,-t_1+g*t_5-g^2,0,-t_2*t_4-b,-g*t_2+g*t_6^2-d^2*g},{f,-c,-t_2+t_6^2-d^2,0,e,b,-t_2*t_4,t_3*t_6-t_4*t_5*t_6+d*t_3-d*t_4*t_5+g*t_4*t_6+d*g*t_4,g*t_2-g*t_6^2+d^2*g,0,t_1*t_6+d*t_1,0,a,g*t_3*t_6-g*t_4*t_5*t_6+d*g*t_3-d*g*t_4*t_5+g^2*t_4*t_6+d*g^2*t_4,c*t_1,-f*g*t_3+f*g*t_4*t_5-f*g^2*t_4},{0,-t_6+d,-t_5+g,f,0,t_3-t_4*t_5+g*t_4-c,t_3-t_4*t_5+g*t_4-c,-t_2+t_6^2-d^2,-t_1+g*t_5-g^2,e,e,-t_2*t_4-b,-t_2*t_4-b,-g*t_2+g*t_6^2-d^2*g,2*t_1*t_6,a},{0,0,0,0,0,0,-t_6+d,-t_5+g,0,f,0,c,t_3-t_4*t_5+g*t_4,t_1-g*t_5+g^2,e,-b},{-t_5+g,-f,0,t_2-t_6^2+d^2,-t_2+t_6^2-d^2,e,e,0,-t_2*t_4-b,-t_3*t_6+t_4*t_5*t_6-d*t_3+d*t_4*t_5-g*t_4*t_6-d*g*t_4,-t_3*t_6+t_4*t_5*t_6-d*t_3+d*t_4*t_5-g*t_4*t_6-d*g*t_4,t_1*t_6+d*t_1,0,a,f*t_1,g*t_3*t_5-g*t_4*t_5^2-g^2*t_3+2*g^2*t_4*t_5-g^3*t_4},{0,0,0,0,-t_5+g,0,-f,0,c,t_2-t_6^2+d^2,0,0,e,-b,-t_3*t_6+t_4*t_5*t_6-d*t_3+d*t_4*t_5-g*t_4*t_6-d*g*t_4,-t_1*t_6-d*t_1},{0,0,0,0,0,0,0,0,t_6-d,0,-t_5+g,-f,-f,-t_3+t_4*t_5-g*t_4+c,t_2-t_6^2+d^2,e}}
+G_TOTAL
+(shape, 2, 1)
+{{t_1*t_2},{t_2*t_3}}
+C_TOTAL
+(shape, 16, 2)
+{{0,-t_6+d},{t_6-d,0},{t_5-g,f},{-f,c},{f,t_4*t_5-g*t_4},{t_4*t_5-g*t_4+c,-g*t_5+g^2},{t_4*t_5-g*t_4,-g*t_5+f*t_4+g^2},{0,0},{f*t_4,-c*t_4-f*g},{-e,t_4*t_6^2-d^2*t_4+b},{0,0},{t_4*t_6^2-d^2*t_4,0},{t_4*t_6^2-d^2*t_4+b,g*t_2-g*t_6^2-e*t_4+d^2*g},{g*t_2-g*t_6^2-e*t_4+d^2*g,b*t_4+e*g},{-2*t_1*t_6-f*t_4*t_6-d*f*t_4,t_3*t_4*t_6-t_4^2*t_5*t_6+d*t_3*t_4-d*t_4^2*t_5+g*t_4^2*t_6+d*g*t_4^2},{t_4^2*t_5*t_6+d*t_4^2*t_5-g*t_4^2*t_6+c*t_4*t_6-d*g*t_4^2+c*d*t_4,2*g*t_3*t_6-2*g*t_4*t_5*t_6+2*g^2*t_4*t_6}}
+(FULL MODEL ASSERTIONS PASSED, A2+A1)
+A1 FOUR-LINE C-CHART VERIFIED: D^2-A*F+s=0
+2A1 A-CHART VERIFIED: C^2-B*D+s*(B^3-1)=0
+2A1 B-CHART VERIFIED: C^2-A*E+s=0
+A2+A1 D-CHART VERIFIED: F^2-C*G+s=0
+A2+A1 G-CHART VERIFIED: D*E-F^3-s*(D^3*F+1)=0
+ALL FIVE MODEL AND BLOWUP CHART ASSERTIONS PASSED

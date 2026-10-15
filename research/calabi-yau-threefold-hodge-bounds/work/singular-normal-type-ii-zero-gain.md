@@ -2,6 +2,8 @@
 
 Research date: 2026-10-16. Status: new deductions and a scoped local model, pending independent mathematical review. This note concerns only singular normal degree-six and degree-seven exceptional del Pezzo surfaces. It does not prove positivity for every smoothing component. The established boundary calculation is in [type-ii-smoothing-depth.md](type-ii-smoothing-depth.md); the singular degree-eight case is treated separately there.
 
+Batch-thirty-one update: [the full degree-six calculation](degree-six-type-ii-miniversal.md) treats all five singular normal degree-six surfaces. Each has exactly two reduced smoothing components, with gains one and two; together with the degree-seven calculation this closes the normal residual list below. Nonnormal degree seven remains separate and unresolved.
+
 Batch-thirty update: [the full degree-seven miniversal calculation](degree-seven-type-ii-miniversal.md) resolves the missing abstract direction below. Its analytic base is $\mathbf C\{u,v,w\}/(uv,v^2)$, and every normal degree-seven type-II smoothing has gain one. The degree-six residual list remains open; the degree-seven discussion below records the input and earlier gap.
 
 ## Exact residual list

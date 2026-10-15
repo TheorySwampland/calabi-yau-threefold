@@ -2,6 +2,8 @@
 
 Research date: 2026-10-16. Status: new numerical consequence of the relative minimal-model construction, pending independent mathematical review. This note tracks the polarization after positivity repair. It separates preservation of a rational numerical pair from the additional integrality needed to bound the minimum movable volume explicitly.
 
+Batch-thirty-one update: [transition-defect repair](transition-defect-repair-index.md) bounds the actual integralizing index by B(ρ(X)−ρ(Z)), and by two when that difference is one. Actual primitive small-step chains have backward factor at most 8^h21(endpoint). General factor-one transport and primitive factorization of arbitrary faces remain open.
+
 Batch-thirty update: [the crepant extraction index theorem](crepant-index-smoothing-transport.md) bounds the actual repaired class by a Cartier multiple at most $B(\rho(X)-1)$, with $B(0)=1$ and $B(r)=18^{2^r}/3$ for $r\ge1$. Fixed target numerical data therefore give a uniform, non-effective repair-index bound. The numerical transport proved here is unchanged; an explicit source-rank bound and factor-one monotonicity remain open.
 
 ## Result
