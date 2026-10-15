@@ -1,6 +1,8 @@
 # Finiteness in the convex two-plus-one chamber
 
-Date: 2026-10-14. Status: proved deformation finiteness in the specified coefficient chamber, by combining the new local-data bound with the graph argument below. The general two-plus-one format outside this chamber remains open. This result has not received an independent review.
+Date: 2026-10-14. Status: proved deformation finiteness in the specified coefficient chamber, by combining the new local-data bound with the graph argument below. The general two-plus-one format outside the completed chambers remains open. This result has not received an independent review.
+
+Continuation, 2026-10-16: [the residual opposite-Fano theorem](k3-residual-opposite-fano.md) closes every \(\beta\ge\alpha\) chamber, including \(a\le b_1\). The [late-center pencil limit](k3-late-center-pencil-limit.md) and [line-section exclusion](k3-line-section-endpoint.md) bound the entire first-block weighted Gram matrix also in the remaining chamber. Opposite-center and graph escape with fixed first-block data there are still open.
 
 ## Result and input
 

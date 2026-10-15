@@ -4,6 +4,8 @@ Date: 2026-10-14. Status: complete targeted image calculation and vanishing of t
 
 ## Result
 
+Continuation, 2026-10-16: [the cubic source](flag-coupled-union-cubic-source.md) is now defined intrinsically modulo products with quadratic base equations. New [kappa](flag-coupled-kappa-cubic.md) and [chi–beta](flag-coupled-chi-beta-cubic.md) products still preserve the union, and [an exact free family](flag-coupled-union-formal-locus.md) includes forced quadratic heads and a cubic companion. These do not replace the present universal second-order theorem by a universal cubic or all-order result.
+
 Let \(R\) be the integrated ring at \(t=1\), and let
 
 \[

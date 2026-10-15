@@ -4,6 +4,8 @@ Date: 2026-10-14. This gives a uniform analytic estimate for actual horizontal C
 
 ## Annulus statement
 
+Continuation, 2026-10-16: [the outer-arrow estimate](period-indefinite-outer-decay.md) gives exponential decay of the outer Higgs arrow itself. The corresponding semidefinite estimate requires information beyond a finite annulus; [two original infinite conifold cusps](period-two-cusp-disk-anchor.md) supply it for their terminal branch. A regular MUM collar instead has an [actual three-cusp polynomial model](period-mum-eisenstein-leaf.md).
+
 Let
 
 \[

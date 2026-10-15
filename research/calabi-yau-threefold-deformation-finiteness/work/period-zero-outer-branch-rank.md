@@ -2,6 +2,8 @@
 
 Date: 2026-10-14. This note classifies the span dimensions of a branch containing two, three, or four original conifolds in the constant six-puncture representation. It proves that every dependent triple is an undecomposable rank-one anchor, even after arbitrary internal changes of marking. For a four-conifold branch it identifies the exact rank-two node and the radical position that permits its complete disappearance under semisimplification. That last position is a remaining alternative. A separate [exact braid certificate](period-null-radical-braid.md) realizes it as a topological cut; neither note asserts an actual polarized degeneration.
 
+Continuation, 2026-10-16: [the two-cusp anchor](period-two-cusp-disk-anchor.md) controls a terminal semidefinite pair branch, while [the Eisenstein construction](period-mum-eisenstein-leaf.md) realizes the exact terminal MUM triple with all three original cusps infinite and arbitrary finite collar length. The latter is a local polarized model; [full-tree gluing](period-contact-gluing-scope.md) remains unproved.
+
 Throughout, the five original conifolds are positive primitive unit transvections
 
 \[

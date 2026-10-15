@@ -6,6 +6,8 @@ Later development (2026-10-14): the [Hamiltonian suspension](primitive-elliptic-
 
 ## Model and conclusion
 
+Continuation, 2026-10-16: [the TALE classification](primitive-tale-closed-quotient.md) now derives this finite product model from quartic TALE geometry, virtual lattice fundamental group, a global parallel volume form and the original compact-support obstruction. Its period-form argument does not assume compact elliptic curves in advance. Extracting such geometry and carrying its curves to compact approximants remain separate steps.
+
 Let \(Y\) be a nonflat hyperkähler ALE four-manifold, with a chosen parallel complex structure \(I\), Kähler form \(\omega_Y\), and parallel holomorphic two-form \(\Omega_Y\). Let \(E\) be a flat elliptic curve with holomorphic one-form \(\eta\). Suppose a finite effective group \(G\) acts diagonally on \(Y\times E\) by holomorphic isometries, acts freely on the product, and preserves \(\Omega_Y\wedge\eta\). Assume
 
 \[

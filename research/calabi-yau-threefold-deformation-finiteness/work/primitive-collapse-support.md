@@ -2,7 +2,11 @@
 
 Date: 2026-10-14. Status: a proved obstruction for any smooth Kähler bubble of the stated sequence, together with its consequences for a specified end topology and for proper crepant resolutions. No classification of all complete finite-energy bubbles is asserted.
 
+Continuation, 2026-10-16: [the TALE growth bound](primitive-tale-growth-bound.md) constructs a linear-growth Kähler primitive from the support obstruction for a regular circle or ALE end. Ricci-flat TALE decay then makes its curvature energy finite and forces flatness. Thus a nonflat primitive TALE bubble has tangent-cone dimension at most four; existence of such a TALE limit is still a separate question.
+
 ## Main conclusion
+
+At tangent-cone dimension four, [period-form rigidity](primitive-tale-period-rigidity.md) and [phase descent](primitive-tale-closed-quotient.md) now classify the nonflat quartic TALE branch with virtual lattice fundamental group and global parallel volume form. The compact-support vanishing is used on the original manifold, never assumed on its finite cover. This is conditional end classification, not general bubble extraction.
 
 Let \(X_i\) be compact Kähler threefolds with
 

@@ -4,6 +4,8 @@ Date: 2026-10-14. Status: a new consequence of quantitative hypersurface approxi
 
 ## Setting
 
+Continuation, 2026-10-16: [the full-pencil theorem](quotient-null-full-pencil.md) removes the scalar pencil alternative and identifies one common positive-volume carrier. It yields a [measurable coframe](quotient-null-ac-coframe.md), a [weighted fractional shape estimate](quotient-null-pencil-besov.md), and a [common absolutely continuous maximal-entropy measure](quotient-null-volume-entropy.md). Neighborhood regularity and canonical-square identification remain unproved.
+
 Use the accepted residual threefold, a smooth positive volume measure \(\mu\), and a fixed Kähler form \(h\). Absolute continuity of an order-zero current means absolute continuity of its coefficient measures, equivalently its positive trace measure, relative to \(\mu\). Singularity has the corresponding meaning. These properties are independent of the choice of smooth positive volume and Kähler trace.
 
 For an actual Green current \(U\), retain the accepted inputs

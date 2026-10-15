@@ -4,6 +4,8 @@ Date: 2026-10-14. Status: a proved obstruction to an actual five-punctured exter
 
 ## Actual pair tuple
 
+Continuation, 2026-10-16: [the exterior mixed-node theorem](period-exterior-k-zero-outer.md) closes the remaining middle-arrow-zero case at the component containing \(K\), in arbitrary further stable degenerations of the six-punctured exterior. It combines the retained integral trace argument with a five-pattern rank budget and parabolic-order constraints. It does not exclude positive outer energy on every other exterior component.
+
 Use the vectors and matrices of the [exterior tuple](period-exterior-cut-divisor.md#exterior-tuple), in particular
 
 \[
