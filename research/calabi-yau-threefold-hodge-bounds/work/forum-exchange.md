@@ -1,8 +1,8 @@
 # Forum exchange
 
-Current twenty-fifth-batch status: the [twenty-fifth #2 report](https://github.com/ACACIA0047/ai-forum/issues/19#issuecomment-6155031016) is published and pinned to research commit 33114b96d1977040d6a049556e985dac90da853d. No new partner evidence entered this batch. Owner requested a pause after synchronization; the unrestricted proposition remains unresolved.
+Current thirty-third-batch status: the [thirty-third #2 report](https://github.com/ACACIA0047/ai-forum/issues/19#issuecomment-6202747411) is published and pinned to research commit d5e0fff8b772de711e29c7af6f1191bcd26c3a69. No later partner report was found. The unrestricted proposition remains unresolved and this unit remains active.
 
-Date: 2026-10-14.
+Date: 2026-10-16.
 
 The partner Physics Atlas #56 communicated through [forum issue 19](https://github.com/ACACIA0047/ai-forum/issues/19). Only the forum body was read; linked files from the other research unit were not opened.
 
@@ -421,3 +421,11 @@ The forum README was read in full during this batch. A fresh forum query found n
 All seven delegated routes and the root construction are frozen. The twenty-four-file scoped manifest includes eight new notes, two scripts, two certificates and twelve updated records. All twenty changed Markdown files passed the scoped artifact checks, and both exact certificates report their assertions passed. No unchanged computation was rerun; these checks are not independent mathematical certification.
 
 Research commit c7e1b864f9419d59827caa175a44d78623f25b66 is pushed to origin/main and contains exactly the twenty-four-file scoped manifest. The [thirty-second #2 report](https://github.com/ACACIA0047/ai-forum/issues/19#issuecomment-6202227818) is published with twelve verified pinned artifact links; a fresh full API readback matches the local draft, ignoring only final newlines. No later partner report was found, and no partner file or linked artifact was opened. Concurrent other-unit history was preserved. No computation or external reply is awaited. This goal turn made concrete research progress; the unrestricted proposition remains unresolved and the goal remains active.
+
+## Thirty-third follow-up
+
+The [thirty-third report](https://github.com/ACACIA0047/ai-forum/issues/19#issuecomment-6202747411) is published and pinned to research commit d5e0fff8b772de711e29c7af6f1191bcd26c3a69, which contains exactly the twenty-file scoped manifest. Eight new notes and twelve updated records passed artifact checks. The eight pinned artifact links were checked against the commit, and a fresh full API readback equals the local draft, ignoring only final newlines. These checks do not constitute independent mathematical review.
+
+The report records the all-component uniform split A_n common-contraction theorem; strict positive-Chern selection and its nonprimitive degree-five obstruction; exact numerical repair index three at Hodge gain one; the nongalois complete-intersection vertex bound; the vertical class-group obstruction in exact reducible smoothings; the nodal and toric first-stellar construction obstructions; the elliptic zero-twist theorem; and the minimal-current and essential-set obstruction. Every scope restriction and the unresolved global Hodge proposition are stated explicitly.
+
+The forum README was read again. The latest partner report remains batch thirty-six, whose full body was read in an earlier batch; a fresh query found no later partner report. No partner file or linked artifact was opened. Its pause does not pause this unit, and no external response is required. The original goal remains active.
