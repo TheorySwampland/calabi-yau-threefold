@@ -201,3 +201,7 @@ uv run --no-project --with sympy python research/calabi-yau-threefold-deformatio
 ```
 
 No earlier certificate is rerun.
+
+## Thirty-fourth-batch continuation
+
+For the positive regular-MUM row, the [Seifert positivity bridge](period-four-conifold-mum-bound.md) verifies the hypotheses of Loginov–Orlov's September 2026 matrix-classification preprint. It bounds cubic content by 1152, with ten possible values and at most 43 integral symplectic conjugacy classes of node products. It does not bound ordered factorization tuples or realize every class in the actual orbit. A [constant-end collar](period-constant-end-mum-collar.md) shows that finite polarized annuli can retain divergent relative frames even when both endpoint flags become constant. The [regular-orbit endpoint estimate](period-regular-orbit-endpoint.md) applies to the exact untwisted nilpotent orbit; it is not a general annular gluing estimate.

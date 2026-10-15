@@ -93,3 +93,7 @@ M2 --script research/calabi-yau-threefold-deformation-finiteness/work/flag-coupl
 ~~~
 
 The new computations passed. Their records are <code>temp/section-ring/coupled-union-r0-mixed.json</code>, <code>coupled-union-r0-family.json</code>, and <code>coupled-union-r0-chart-result.txt</code>. Input-plumbing changes were syntax-checked without repeating the passed numerical work. No additional higher-order search is part of this result.
+
+## Thirty-fourth-batch continuation
+
+The [R1 extension](flag-coupled-union-r1-extension.md) is formally trivial at the triple germ. Its [complete local T1 presentation](flag-coupled-union-triple-germ.md) instead displays actual affine smoothings, including one with zero constant terms; testing constant coefficients therefore cannot decide smoothing. A new [free five-parameter chi family](flag-coupled-union-chi-family.md), starting with \(xz_1\mapsto Ez_0\), integrates a nonzero T1 class at the four-parameter fiber and merges two of its branches. Its exact relative critical-pair certificate checks 850 newly affected pairs. The whole fiber still has at least seven components, and another crossing persists. The [sparse ambient opening tests](flag-coupled-union-generic-opening.md) are inconclusive; they neither give a global smoothing nor prove that the local smoothing directions are obstructed.
