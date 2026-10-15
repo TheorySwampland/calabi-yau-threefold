@@ -174,3 +174,7 @@ This proves a bound for the entire backward small-transition closure of a bounde
 It does not prove such reachability for all Calabi–Yau threefolds, nor provide a bounded terminal catalogue for the unrestricted problem. The endpoint assumption is bounded algebraic models, not merely finitely many endpoint Hodge pairs.
 
 Unrestricted independent smooth deformation between stages is a separate enlargement: birational boundedness of a collection is not, by the arguments here, proved to imply birational boundedness of its entire smooth deformation saturation. Similarly, arbitrary analytic smoothing germs require the corresponding algebraization step. These enlargements are not included in the theorem above.
+
+## Saturated extension
+
+The twenty-eighth-batch [deformation-saturated backward theorem](deformation-saturated-backward-bound.md) supplies both enlargements left open by the proof above: arbitrary independent smooth deformations and actual projective analytic disc smoothings. It includes endpoints in the full fibered saturation. The [divisorial extension](divisorial-backward-depth.md) additionally admits its stated positive-cost steps and absorbs every smooth elliptic-scroll arrow. The preceding proof and its original scope are retained; universal reachability and a bounded terminal catalogue remain open. These extensions are new deductions pending separate review.
