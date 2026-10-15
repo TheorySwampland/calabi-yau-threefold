@@ -2,6 +2,8 @@
 
 Research date: 2026-10-16. Status: new deductions and a scoped local model, pending independent mathematical review. This note concerns only singular normal degree-six and degree-seven exceptional del Pezzo surfaces. It does not prove positivity for every smoothing component. The established boundary calculation is in [type-ii-smoothing-depth.md](type-ii-smoothing-depth.md); the singular degree-eight case is treated separately there.
 
+Batch-thirty update: [the full degree-seven miniversal calculation](degree-seven-type-ii-miniversal.md) resolves the missing abstract direction below. Its analytic base is $\mathbf C\{u,v,w\}/(uv,v^2)$, and every normal degree-seven type-II smoothing has gain one. The degree-six residual list remains open; the degree-seven discussion below records the input and earlier gap.
+
 ## Exact residual list
 
 Let \(X\to Y\rightsquigarrow X_t\) be an actual primitive projective type-II transition, let \(E\subset X\) be its singular normal rational exceptional surface, and let \(F\) denote the chosen local Milnor fiber. Put

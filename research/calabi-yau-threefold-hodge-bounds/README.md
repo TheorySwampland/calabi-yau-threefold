@@ -534,3 +534,30 @@ The following results and obstruction records remain pending separate review.
 * [Closed Mori projection](work/closed-mori-lorentz-projection.md): The closed Mori and movable-curve cones project onto the full Lorentz cone, and the entire closed $D$-null face annihilates its radical space.
 * [Semipositive lift rank bound](work/semipositive-lift-lorentz-rank.md): A simultaneous linear lift of the whole face to smooth semipositive forms forces radical dimension at most three; constructing that lift remains open.
 * [Isolated rigidity and Euler characteristic](work/isolated-rigidity-hodge-euler.md): Endpoint rigidity and ADE product charts give $e(Y)=0$ and $b_3(Y)=2\rho(Y)+2$ without quotient classification; the Euler change on the crepant source remains unresolved.
+
+## Thirtieth batch
+
+The following results and obstruction records remain pending separate review. The unrestricted Hodge-bound problem remains unresolved.
+
+### Rank-one presentation
+
+* [Apolar block lifting obstruction](work/rank-one-apolar-block-lifting-obstruction.md): A quartic-generator syzygy constraint excludes integral graded lifts by four regular linear parameters for both explicit growing block families; other algebras with the same Hilbert vectors and all five rank-one branches remain open.
+
+### Quadric vertex
+
+* [Nonnormal curvilinear projection bound](work/curvilinear-nonnormal-image-boundedness.md): The primitive very ample rank-one class with $c_2H\ge2H^3$ and a finite curvilinear rank-six vertex intersection has bounded degree without normality of the projection image; the resolution constant is not numerically evaluated.
+
+### Divisorial transition
+
+* [Degree-seven type-II miniversal deformation](work/degree-seven-type-ii-miniversal.md): Every singular normal degree-seven primitive projective type-II smoothing has complex-moduli gain one; the full miniversal base $\mathbf C\{u,v,w\}/(uv,v^2)$ has one reduced smoothing component.
+* [Miniversal computation](work/degree-seven-miniversal.m2) and [exact certificate](work/degree-seven-miniversal-certificate.txt): The characteristic-zero calculation records the complete tangent and obstruction spaces, polynomial deformation identity, and reduced embedded family.
+* [Nonnormal type-III conductor](work/nonnormal-type-iii-conductor.md): Exact conductor and all-component Euler formulas give positive gain when the normalization-cover genus exceeds the base genus and deformation equivalence in the étale elliptic case; rational nonnormal degree-seven smoothability remains open.
+
+### Smoothing transport
+
+* [Crepant smoothing index](work/crepant-index-smoothing-transport.md): The actual integral Weil class in positivity repair has an explicit Cartier-index bound in the source Picard rank, giving a movable-volume comparison; arbitrary rational ample classes with fixed cube and Chern pairing can have unbounded index.
+
+### Lorentz face
+
+* [Finite current compatibility](work/finite-current-compatibility-rank.md): Compatible positive currents for a specified finite boundary set, or uniqueness of one interior positive current, force radical rank at most three; neither sufficient hypothesis is established at the endpoint.
+* [Projective crepant rigidity](work/projective-crepant-rigidity-euler.md): Isolated rigid canonical Gorenstein threefold germs with smooth projective crepant resolutions have $e(F)-1=2r$, where $r$ counts exceptional surface components; the stated canonical endpoint consequently has nonnegative source Euler characteristic.

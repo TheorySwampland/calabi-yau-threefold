@@ -2,6 +2,8 @@
 
 Research date: 2026-10-16. Status: new derivation and synthesis, pending independent mathematical review. This note extends the backward method in [backward-small-transition-bound.md](backward-small-transition-bound.md) to a specified divisorial class. It does not assert boundedness for unrestricted divisorial ancestors.
 
+Batch-thirty update: [the nonnormal conductor theorem](nonnormal-type-iii-conductor.md) extends the all-component Euler calculation to nonnormal primitive type-III divisors. Higher normalization genus gives positive gain and the étale elliptic case has all-component deformation neutrality; rational nonnormal degree seven remains open. [The degree-seven type-II calculation](degree-seven-type-ii-miniversal.md) also gives gain one on every normal degree-seven smoothing. These enlarge the specified positive-cost/neutral arrows without proving unrestricted divisorial ancestor boundedness.
+
 ## Result
 
 Let

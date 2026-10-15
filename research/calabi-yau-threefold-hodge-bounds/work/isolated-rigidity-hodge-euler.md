@@ -1,6 +1,8 @@
 # Isolated rigidity and the ordinary Euler characteristic
 
-Date: 2026-10-16. Status: a new deduction from the accepted endpoint rigidity and ADE product theorem, using local Hodge theory; pending separate independent review. The local Euler sign remains a separate question.
+Date: 2026-10-16. Status: a new deduction from the accepted endpoint rigidity and ADE product theorem, using local Hodge theory; pending separate independent review. Local Euler control requires the additional deformation argument linked below.
+
+Batch-thirty update: [projective crepant rigidity](projective-crepant-rigidity-euler.md) supplies the additional deformation argument missing below. For smooth projective crepant resolutions it kills the supported third-cohomology term, including non-SNC fibres, and gives local defect $2r$ and endpoint $e(X)=2\sum_p r_p\ge0$. The logarithmic calculation here remains valid; its last section records the earlier gap, now closed under those projective crepant hypotheses.
 
 ## Result
 

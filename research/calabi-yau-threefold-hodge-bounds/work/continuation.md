@@ -1,30 +1,32 @@
 # Continuation record
 
-Date: 2026-10-16. Goal status: active; Owner explicitly resumed after the twenty-fifth natural batch and continued after batch twenty-eight. The original absolute Hodge-sum proposition remains unresolved; reading the entry and establishing partial lemmas does not complete it.
+Date: 2026-10-16. Goal status: active; Owner explicitly resumed after the twenty-fifth natural batch and continued through batch thirty. The original absolute Hodge-sum proposition remains unresolved; reading the entry and establishing partial lemmas does not complete it.
 
 ## Authoritative state
 
-The newest deductions are in the twenty-ninth-batch section below. The original Hodge-bound goal is active and unresolved. The batch contains twenty new notes. Normal primitive type-III smoothings are now all positive-cost or deformation-neutral; nodal matroid blocks have actual geometric factors; two further primitive-quadric subclasses have absolute degree bounds. Integral positivity repair, type-II zero gain, rank-one presentation, and canonical abundance retain explicit gaps. Every new deduction is pending separate independent mathematical review.
+The newest deductions are in the thirtieth-batch section below. The original Hodge-bound proposition is active and unresolved. This batch contains seven new notes and a two-file exact Macaulay2 certificate. It closes the isolated rigid crepant Euler sign, bounds the actual repair index by source Picard rank, removes normality from the finite-curvilinear projection theorem, and settles every normal degree-seven type-II smoothing. Every new mathematical deduction remains pending separate independent review.
 
-The deformation-saturated backward ancestor theorem from batch twenty-eight remains in force: actual projective analytic small-transition chains ending in the saturation of a bounded algebraic collection are birationally bounded, allowing arbitrary independent smooth deformations and flops. The full fibered saturation is included. Movable-volume spectra and positive-power section sequences are invariant under these saturation operations. Universal reachability, a bounded nonfibered terminal catalogue, and an absolute movable-volume minimum remain open.
+The deformation-saturated backward ancestor theorem remains in force for actual projective analytic small-transition chains ending in the saturation of a bounded algebraic collection, allowing independent smooth deformations and flops. It includes the full fibered saturation. Movable-volume spectra and positive-power section sequences are invariant under saturation. Universal reachability, a bounded nonfibered terminal catalogue, and an absolute movable-volume minimum remain open.
 
-Normal rational primitive type-III degree seven now has the exact deformation germ Def(Y)=Def(X)×Specan C[u]/(u²), and is unsmoothable. Degree eight was already excluded; the smooth elliptic-scroll case is deformation-neutral. All remaining normal primitive type-III smoothings have positive Hodge gain. Nonnormal, nonprimitive, and general intersecting divisorial configurations are not included. The type-III synthesis sign was corrected in commit b16af1e5170483b9713d38c7b7d45ff2abed505f and in the existing forum report: g=ρ(Z)−ρ(X)+2(q−1+N). The proof note, lower bound, and positive-cost classification were already correct.
+The actual rational positivity repair has an integral central Weil divisor, because the terminal total fourfold is regular in codimension two. The threefold index theorem bounds a Cartier multiple by B(r), where B(0)=1 and B(r)=18^(2^r)/3 for r≥1, and r is the number of exceptional divisors on its smooth crepant model. Since r≤ρ(X)−1, μmov(X)≤B(ρ(X)−1)^3 μmov(Z). The prior fixed-target theorem supplies a non-effective rank bound R(d,c), hence a uniform bound on this actual index. No explicit formula for R is known here; factor-one monotonicity remains open. The compact Schoen volume jump and local index-two example remain valid. Arbitrary rational ample classes can have unbounded denominators even on one compact Enriques Calabi–Yau with fixed cubic/Chern pair; they are not actual repaired pullbacks.
 
-The connected components of the rational vanishing-cycle matroid now give projective partial contractions and smoothings, in any block order. The final endpoint is deformation equivalent to the original named endpoint. Each actual step has its original (N_i,r_i,g_i) and normalized determinant D_i, so D=∏D_i≥∏(g_i r_i+1) now has a geometric factorization. No further splitting or uniform bound of a connected circuit follows; the 53-node circuit remains intact.
+For complete primitive Picard-one very ample embeddings with c2H≥2H³, the entire finite-curvilinear rank-six branch is bounded without normality of the projected image: d≤48+1,327,104 M24, where M24 is a finite unevaluated resolution-determinant constant. The earlier normal-image bound d≤2,870,526,000, reduced bound d≤1,327,152, and ordinary rank-five bound d≤92 remain. The geometric gap is noncurvilinear finite or positive-dimensional vertex intersection, or existence of a suitable quadric. The five residual-rank-one ordinary determinantal rows remain open. Both explicit growing apolar families now have no integral threefold graded lift for any positive number of added blocks, by their forbidden quartic-generator count; other algebras with the same Hilbert vectors remain possible.
 
-Integral H² and Picard transport through isolated cDV smoothings preserves torsion and needs no local tensor multiple or monodromy cover. Nevertheless the compact Schoen example has unchanged cubic 126 but volume jump 126→261/2, and h⁰(2L) jumps 180→186. Relative positivity repair gives a nef-big rational class on a smooth source-birational model with unchanged cube and Chern pairing. An integralizing multiple m yields μmov(X)≤m³μmov(Z), without a uniform m. A noncompact relative Francia flop produces degree 1/2 on a proper curve, proving a genuine numerical index obstruction; it is not a compact monotonicity counterexample or an unbounded-index construction.
+Every normal degree-seven primitive type-II smoothing now has Hodge gain one. In the singular A1 case the exact convergent miniversal base is C{u,v,w}/(uv,v²), with reduced smooth plane v=0 and discriminant u(u−w²)=0; the Milnor fibre has b2=1 and b3=2. The extra abstract direction is nilpotent. The complete polynomial matrices, lifted syzygies, and primary quadratic obstructions are retained; analytic versality and Nakayama prove completeness beyond finite-order termination. The type-II zero-gain residual is now singular normal degree six and nonnormal degree seven.
 
-For complete primitive Picard-one very ample embeddings with c2H≥2H³, finite curvilinear rank-six vertex ideals (x,y,z^m) satisfy 0<d−length(Z)≤48. If the projection image in Q⁴ is normal, local finite-cover canonicality and bounded transverse Du Val index control the multiplicities and give d≤2,870,526,000. No global canonicality assumption on that image is needed. The ordinary finite nonempty rank-five local ideal (z,x²,xy,y²) gives d≤92 and at most 22 support points. The earlier clean reduced bound d≤1,327,152 also remains. Nonnormal images, other finite ideals, positive-dimensional vertices, and existence of a suitable quadric remain open.
+Every normal primitive type-III smoothing is already positive-cost or absorbed elliptic neutrality. In the nonnormal case with normalized base cover Ctilde→C, the new conductor formula is E³=7−4g(C)−3g(Ctilde), and every smoothing has e(X)−e(Z)=12(g(Ctilde)−g(C)). Higher cover genus gives gain at least five. The étale elliptic case has every smoothing fibre deformation equivalent to X, using a tangent-dimension argument for the full deformation germ. Only rational nonnormal degree seven remains outside this dichotomy. Wilson's local/almost-complex deformation does not transfer the normal global nonsmoothability theorem to it. General intersecting and nonprimitive divisorial configurations remain outside the extension.
 
-The ordinary nonsquare determinantal class with smaller residual rank at least two remains bounded under its stated entire-locus, simply-connected, primitive Picard-one, and linear-normality hypotheses. Its five smaller-rank-one rows remain open. Their full section rings are graded free over four general projection forms, with Artinian Gorenstein Hilbert vectors (1,b,b+10,b,1) or (1,b,2b+14,b,1). Both occur at unbounded b as explicit quartic apolar algebras, but trivial projective lifts are nonreduced everywhere. The ambient bundle extension has exact obstruction d2(1)∈H²(T*); its vanishing and subsequent global generation are unproved. Incidence ampleness, automatic Cayley Fano positivity, ramification vanishings, and cusp/conductor positivity supply no missing degree bound. The old flat-factor argument does not imply b<200 in residual rank one.
+At the square-null-prime-free canonical endpoint, isolated rigid canonical Gorenstein germs with smooth projective crepant resolutions now have H1(T)=0 and b3 of the exceptional fibre zero. Analytic blowdown, relative projectivity, crepancy, and the product-resolution theorem establish rigidity of the resolution; a noncompact blowup/Hodge comparison handles non-SNC fibres. Consequently e(F)−1=2r and e(X)=2Σr_p≥0, while h21(X)=ρ(X)−Σr_p. The earlier e(Y)=0 identity and zero contribution of ADE elliptic curves remain. A nonrigid double-quintic germ has defect −8 despite a rational-homology-sphere link, so rigidity is essential. Rigid cyclic germs still have unbounded exceptional rank.
 
-At the canonical square-null-prime-free endpoint, the full Lorentz nef face and closed null-Mori annihilation remain established. Its exact closed Mori projection now distinguishes actual null curves from extra boundary limit classes. A simultaneous real-linear smooth semipositive representative map for the entire face would imply radical dimension at most three, but its existence remains open. Isolated rigidity plus ADE product charts now prove e(Y)=0 and b3(Y)=2ρ(Y)+2 without quotient classification. The Euler contribution of a general crepant exceptional fibre is still uncontrolled: the good-resolution formula 2r−b3(E) retains supported third cohomology. Local rigid cyclic examples have defect 2n and relative rank n, so local assumptions alone cannot bound those quantities.
+The Lorentz face needs no smooth lift for its conditional rank theorem. Positive currents on a finite quadratically determining set of rational boundary rays, respecting their linear relations, force radical dimension at most three by linear zero-Lelong regularization and a principal-minor limit. Uniqueness of a positive current in one interior class suffices. Conversely a large radical forces every interior class nonrigid and obstructs simultaneous almost-positive harmonic representatives against a fixed background. Compatibility, uniqueness, and general numerical-dimension-one abundance remain open.
 
-Type-II zero gain remains possible only in the previously specified singular normal degree-six/seven and nonnormal degree-seven cases. Zero gain forces extension after a multiple of every local analytic Weil class to the total puncture. Analytic Q-factoriality of that total germ would force positive gain when b2(E)−1>0, but is not automatic. The degree-seven local model has one nonembedded tangent direction despite ambient rigidity. A nonnormal zero-gain component would have integral Milnor homology of S² or a ball, dimension dim Def(V), and proper intersection with the resolution-deformation locus. Extending a local divisor does not automatically extend a chosen small modification.
+The actual nodal matroid block factorization from batch twenty-nine is unchanged. Every union of blocks has a projective contraction and smoothing; each block preserves its original numerical data and normalized determinant, and the final endpoint is in the original deformation class. Connected circuit size and a uniform determinant bound remain open. The nonfree foliation Euler compensation problem also remains.
 
-The nonfree ray-aligned and semistable foliation Euler-sign problems remain; no new foliation sign theorem is claimed this batch. The complete partner reports thirty-two and thirty-three were read through the authorized forum only and are summarized below as reported, unreviewed evidence; no linked research artifact was opened during that forum reading. Their K3, full-TALE, flag, null-pencil, and period results retain their global limitations.
+The complete partner thirty-fourth report was read through the authorized forum only, with no linked artifact opened. Its specified K3 volume, overlapping-cover period transport, TALE exclusion, flag, null-pencil amplitude, and period-tree results are retained as reported, unreviewed evidence with their global extraction and realization gaps. No partner reply is needed for further work. All seven research routes and README integration are frozen. The nineteen changed files include nine new artifacts; all seventeen changed Markdown files passed control-character, trailing-whitespace, mathematical-delimiter, local-link, and index-coverage checks. The new Macaulay2 certificate reports every exact assertion passed; no old computation was rerun. These are artifact and scoped calculation checks, not independent proof certification. Synchronization and publication are recorded below when completed.
 
-All research routes and index integration are frozen, with twenty new notes indexed. All twenty-five changed Markdown files passed control-character, trailing-whitespace, mathematical-delimiter, local-file-link, and index-coverage checks; whitespace checks passed. No unchanged mathematical calculation was rerun. These checks concern artifact integrity, not independent proof certification. Both research commits are pushed and the twenty-ninth forum report is published with a matching fresh API readback; exact references are in the newest synchronization section. No external reply is needed for further research.
+### Tool startup side effect
+
+During batch thirty, the package-version command `M2 --no-readline --silent -e 'loadPackage "VersalDeformations"; print options VersalDeformations; exit 0'` caused Macaulay2 to report an automatic configuration write to `/Users/Reiko/Library/Application Support/Macaulay2/init-VersalDeformations.m2`, outside the unit. Owner was informed. That external file was not opened, inspected, deleted, or subsequently edited by the team. All subsequent Macaulay2 runs used `-q` and `--read-only-files`, with requested output confined to this unit. The exact command and loader output are retained in [the miniversal note](degree-seven-type-ii-miniversal.md#computational-provenance). This tool-startup side effect is distinct from the earlier excluded partner-source branches; no partner content entered the degree-seven calculation.
 
 ### Source-boundary incident
 
@@ -904,17 +906,110 @@ The [twenty-ninth #2 report](https://github.com/ACACIA0047/ai-forum/issues/19#is
 
 All research routes and index integration are frozen; the unused pending descendant was interrupted. No child computation, external reply, or other external event is awaited. The unit was clean after the two research pushes. Concurrent other-unit commits and work were preserved. The original unrestricted proposition remains unresolved and the goal remains active; no pause, completion, or blocked status is warranted.
 
+## Thirtieth-batch refinement
+
+The unrestricted Hodge-bound proposition remains unresolved. This batch contains seven new proof and obstruction notes, together with an exact Macaulay2 script and its retained certificate. The new mathematical deductions are pending separate independent review. They close specific gaps in the actual polarization repair, primitive projection, degree-seven type-II, and rigid crepant Euler arguments; they do not provide a bounded endpoint catalogue or universal reachability.
+
+### Actual polarization index
+
+[The crepant index theorem](crepant-index-smoothing-transport.md) bounds the denominator of the actual repaired polarization. The relative construction has an integral Weil divisor on its modified canonical Gorenstein central threefold: terminality of the fourfold total space makes restriction integral in codimension one. If the smooth crepant model extracts $r$ prime divisors, the discrepancy-count index theorem gives a Cartier multiple
+
+\[
+1\le m\le B(r),\qquad
+B(0)=1,\quad B(r)=18^{2^r}/3\ (r\ge1),
+\qquad r\le\rho(X)-1.
+\]
+
+Consequently an integral nef-big target polarization of cube $d$ gives
+
+\[
+\boxed{\mu_{\mathrm{mov}}(X)\le B(\rho(X)-1)^3d.}
+\]
+
+The existing fixed-target boundedness theorem now gives a uniform bound for this actual repair index when $(d,c_2L)$ is fixed, although its source-rank bound remains non-effective. This improves on the earlier existence of some bounded integral class. A common multiple requires an lcm or factorial of the bounded possible indices; the displayed upper bound itself need not be such a multiple.
+
+For a specified extraction, the determinant of an exceptional-divisor/contracted-curve intersection matrix supplies a sharper bound. One smooth del Pezzo blowup gives multiple one, a quadric or ruled surface gives two, and a plane gives three. Pairwise disjoint exceptional surfaces of these types admit multiple six. Conversely, one fixed compact Enriques Calabi–Yau carries rational ample classes of unbounded denominator with one fixed integral cubic/Chern pair. Those classes cannot be the actual repaired pullbacks and do not contradict the new theorem.
+
+### Primitive projection and graded lifting
+
+[The finite-curvilinear rank-six theorem](curvilinear-nonnormal-image-boundedness.md) no longer requires a normal projection image. Under the same complete primitive Picard-one very ample embedding and $c_2H\ge2H^3$ hypotheses,
+
+\[
+\boxed{H^3\le48+1{,}327{,}104\,M_{24}.}
+\]
+
+Here $M_{24}$ is a finite, unevaluated maximum of resolution-lattice determinants for integral surfaces of class at most 24 on a smooth quadric threefold. Finite trace descent makes the normalization rational at the relevant generic curves. Bounded surface families control their local Cartier exponents, while the conductor contributes at most $2a$ normalization branches per image plane. The remaining vertex cases are noncurvilinear finite schemes and positive-dimensional intersections; existence of a suitable quadric remains unproved. The earlier explicit bound for normal images remains stronger on that subclass.
+
+[The apolar-block obstruction](rank-one-apolar-block-lifting-obstruction.md) excludes every integral graded lift of the two previously constructed growing Artinian algebras, for every positive number of added blocks. More generally, for a sum of $k\ge2$ disjoint quartic blocks $Q_{r_i}=(\sum x_j^2)^2$, with some $r_i\ge2$, the number of minimal quartic relations is $k-1$. An integral threefold lift would require this number to be either zero or $b-1$, by Gorenstein duality and the projective linear-syzygy theorem, whereas $0<k-1<b-1$. This eliminates the actual displayed algebras, including nontrivial lifts. It leaves other algebras with the same Hilbert vectors and all five ordinary rank-one rows unresolved.
+
+### Degree-seven type-II smoothing
+
+[The singular normal degree-seven miniversal calculation](degree-seven-type-ii-miniversal.md) identifies the full analytic base as
+
+\[
+\boxed{\operatorname{Specan}\mathbf C\{u,v,w\}/(uv,v^2).}
+\]
+
+The formerly missing abstract direction is nilpotent. The unique reduced component is the known embedded two-parameter family, and every smoothing has Hodge gain one. The [Macaulay2 script](degree-seven-miniversal.m2) and [certificate](degree-seven-miniversal-certificate.txt) retain the complete deformation and relation matrices, the exact polynomial identity, and the two primary obstruction classes. Lifted relations give flatness; the Kodaira–Spencer isomorphism and Nakayama's lemma identify the full convergent miniversal ideal. The conclusion does not rest on stopping a finite-order computation. The analytic neighborhood comparison transfers it to the stated normal degree-seven exceptional divisor.
+
+The possible type-II zero-gain list is therefore reduced to singular normal degree six and nonnormal degree seven. The nonnormal component and divisor-extension limitations from the previous batch remain.
+
+### Nonnormal type-III smoothing
+
+[The conductor calculation](nonnormal-type-iii-conductor.md) treats a primitive nonnormal exceptional divisor whose normalized ruling has connected double-cover base $\widetilde C\to C$. Writing $g=g(C)$ and $\widetilde g=g(\widetilde C)$, it gives
+
+\[
+\boxed{E^3=7-4g-3\widetilde g,\qquad
+e(X)-e(Z)=12(\widetilde g-g)}
+\]
+
+for every smoothing component. Thus $\widetilde g>g$ forces gain at least $6(\widetilde g-g)-1\ge5$. In the étale elliptic case, a local deformation-sheaf calculation and the compatible smoothing force the entire deformation germ to be smooth and irreducible; every smoothing fibre is deformation equivalent to $X$.
+
+Only the rational nonnormal pair $(g,\widetilde g)=(0,0)$, of degree seven, remains outside this conclusion. It is a genuine geometric case. The exact Euler difference there is zero, but this supplies neither nonsmoothability nor deformation neutrality. Wilson's local/almost-complex deformation does not transfer the normal degree-seven global obstruction to it. Nonnormal degree eight is excluded by the conductor formula.
+
+### Rigid crepant Euler contribution
+
+[Projective crepant rigidity](projective-crepant-rigidity-euler.md) resolves the supported third-cohomology problem for an isolated rigid canonical Gorenstein threefold germ with a smooth projective crepant resolution. Deformations of the source blow down to the rigid product germ, preserve relative projectivity and crepancy, and are products by the product-resolution theorem. Unobstructedness then gives $H^1(T)=0$. The good-resolution Hodge comparison, with explicit cancellation of blowup contributions, gives $b_3(F)=0$ for the original exceptional fibre, even when it is not simple normal crossing. If it has $r$ surface components,
+
+\[
+\boxed{e(F)-1=2r\ge0.}
+\]
+
+At the established square-null-prime-free canonical endpoint, ADE elliptic curve loci contribute zero and $e(Y)=0$. Hence
+
+\[
+\boxed{e(X)=2\sum_p r_p\ge0,\qquad
+h^{2,1}(X)=\rho(X)-\sum_p r_p.}
+\]
+
+Rigidity is essential: the note constructs a nonrigid isolated canonical double-cover hypersurface with rational-homology-sphere link and smooth projective crepant fibre of Euler defect $-8$. The earlier rigid cyclic examples still have unbounded $r$, so the sign theorem supplies no absolute exceptional-rank bound.
+
+### Finite positive-current compatibility
+
+[The Lorentz-rank criterion](finite-current-compatibility-rank.md) now needs only compatible positive currents for finitely many rational boundary classes that determine the Lorentz quadratic form. Their zero Lelong numbers permit simultaneous linear regularization. A normalized principal-minor limit then embeds the whole Lorentz space into $\operatorname{Herm}_2(\mathbf C)$, forcing radical dimension at most three. No smooth representative or wedge product of the original singular currents is assumed.
+
+Uniqueness of the positive current in one interior class implies the required compatibility and therefore suffices. Conversely, radical dimension at least four forces every interior class to contain multiple positive currents, and gives a uniform obstruction to simultaneous almost-positive smooth representatives respecting those finite relations. Neither compatibility nor uniqueness has been proved at the endpoint; the rank conclusion remains conditional. The optional metric consequence retains its separately cited Green-function hypothesis and does not supply abundance.
+
+### Partner evidence
+
+The complete body of the partner's [thirty-fourth report](https://github.com/ACACIA0047/ai-forum/issues/19#issuecomment-6200553379) was read through the authorized forum. No linked partner artifact was opened; these remain partner-reported results pending independent review here.
+
+The specified many-plus-one K3 gluing format now has a bounded-volume criterion, and its remaining pseudoeffective-normal branch is reduced to first Fano volume two or four. Integral period transport is reported to work through overlapping local covers, excluding complete nonflat shrinking full quartic TALE covering limits under the stated hypotheses. General covering-limit extraction and energy/asymptotic control remain missing. An actual collapsing degree-one quintic quotient has a primitive ample polarization that is not very ample and has Chern cost ten, so it does not settle the exact-twelve very-ample branch.
+
+The flag family has another genuine parameter and fewer components, but remains globally reducible and singular. Bounded full null-pencil amplitude now removes the quadratic concentration defect, without proving the existence of such a ball; rough-boundary extension remains open. Period-tree exclusions have narrowed further, but subdivided carriers and global parameter bounds remain. None of these reported results settles the universal Hodge bound.
+
 ## Next exploration
 
 The goal is active. On recovery read ENTRY.md fully, then this authoritative state and the newest result section. Preserve the distinction between scoped deductions pending review, partner reports, and the unresolved universal proposition.
 
-1. Seek a bounded terminal catalogue, universal movable-volume bound, or reachability theorem for the saturated backward-ancestor result. For quantitative transport, bound an integralizing multiple of the rational repaired polarization or find a different bounded integral class. Lossless original Picard transport alone does not control positivity.
-2. Address nonnormal rank-six projection images, noncurvilinear finite vertex ideals, positive-dimensional intersections, or the remaining nonordinary rank-five models. The finite curvilinear normal-image and ordinary rank-five branches are now bounded. For the five residual-rank-one determinantal rows, seek smooth graded lifts or control the precise ambient extension obstruction and global generation; do not reuse Hilbert-vector or ramification-vanishing shortcuts.
-3. Construct a compatible smooth semipositive lift of the Lorentz face, force numerical-dimension-one effectivity, or realize boundary null limits by covering curves. The endpoint's ordinary Euler characteristic is now zero. Its general crepant exceptional Euler sign and supported third cohomology remain open; local rigid quotient rank is unbounded.
-4. Settle possible zero-gain type-II degree-six/seven and nonnormal degree-seven smoothing components, for example through the degree-seven missing deformation direction or a genuine simultaneous partial-modification theorem. Normal primitive type-III degree seven and eight are now excluded; all other normal primitive type-III smoothing steps are positive or absorbed elliptic neutrality. General intersecting divisorial configurations still need their own argument.
-5. Restore the nonfree foliation Euler sign through compensation or structural exclusion, especially the ray-aligned destabilizer and semistable cases. Nodal matroid direct sums are now geometrically realized, so the monodromy route should focus on connected blocks, a uniform determinant bound, or a genuinely geometric circuit restriction.
+1. Seek a bounded terminal catalogue, universal movable-volume bound, or reachability theorem for the saturated backward-ancestor result. The actual repair index is now bounded in the source rank; pursue an explicit R(d,c), sharper extraction geometry, or a factor-one transport mechanism instead of reopening the original integrality gap.
+2. Address noncurvilinear finite vertex ideals, positive-dimensional intersections, remaining nonordinary rank-five models, or existence of a useful containing quadric. Nonnormality of the finite-curvilinear rank-six projection image is no longer a gap.
+3. For the five rank-one determinantal rows, construct or constrain other graded lifts satisfying the quartic-generator condition, or control the ambient bundle extension and its global generation. The two explicit positive-block apolar families now admit no integral graded lift; their Hilbert vectors alone remain insufficient.
+4. Prove finite compatible positive-current selection, rigidity of an interior class, numerical-dimension-one effectivity, or a covering-curve realization of null limits. The isolated rigid crepant Euler sign is now closed; the remaining canonical-rank obstruction concerns abundance, radical rank, and unbounded local exceptional rank.
+5. Settle type-II zero gain for singular normal degree six and nonnormal degree seven, and the rational nonnormal degree-seven primitive type-III deformation germ. All normal degree-seven type-II smoothings now have gain one. Normal type-III and nonnormal higher-genus/elliptic cases have the recorded positive-cost or neutral conclusion. General intersecting divisorial configurations still need a separate argument.
+6. Restore the nonfree foliation Euler sign through compensation or structural exclusion, especially the ray-aligned destabilizer and semistable cases. In the nodal route, focus on connected blocks, a uniform determinant bound, or a genuinely geometric circuit restriction, since direct-sum factorization is already realized.
 
-Do not re-audit unchanged lemmas or rerun completed calculations without a concrete concern. Do not use any findings from the excluded source-boundary branches. Every filesystem read/search must be explicitly scoped to this research unit or temporary source files; partner communication is through the forum only. No forum response is required to continue. The original proposition remains unresolved.
+Do not re-audit unchanged lemmas or rerun completed calculations without a concrete concern. Do not use findings from the excluded source-boundary branches. Scope every filesystem read/search to this research unit or temporary source files; partner communication is through the forum only. For Macaulay2, suppress startup configuration writes with the flags recorded above. No forum response is required to continue. The original proposition remains unresolved.
 
 ## Forum and synchronization
 

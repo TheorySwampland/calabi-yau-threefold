@@ -2,6 +2,8 @@
 
 Date: 2026-10-16. Status: new deduction for the finite-curvilinear rank-six projection branch, pending independent review.
 
+Batch-thirty update: [the nonnormal-image theorem](curvilinear-nonnormal-image-boundedness.md) removes normality of the projected image using a finite, unevaluated resolution-determinant constant. The explicit numerical bound here remains valid and sharper on the normal-image subclass. Noncurvilinear or positive-dimensional vertex intersections remain open.
+
 ## Statement
 
 Let $X$ be a smooth strict Calabi–Yau threefold with $\operatorname{Pic}(X)=\mathbf ZH$, where $H$ is primitive and very ample. Put

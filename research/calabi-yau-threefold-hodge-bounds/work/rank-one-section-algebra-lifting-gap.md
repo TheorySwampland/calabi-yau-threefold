@@ -2,6 +2,8 @@
 
 Status: 2026-10-16. New reduction and explicit algebraic examples, pending separate review. The result identifies a smooth lifting problem for the remaining rank-one branches; it supplies neither a degree bound nor smooth unbounded examples.
 
+Batch-thirty update: [the apolar-block syzygy obstruction](rank-one-apolar-block-lifting-obstruction.md) proves that every positive-block member of both explicit growing algebras below has no integral threefold graded lift by four regular linear parameters. Other algebras with the same Hilbert vectors, and the five rank-one branches themselves, remain unresolved.
+
 ## Reduction
 
 Let \(X\) be a smooth strict complex projective Calabi–Yau threefold and \(H\) a very ample line bundle. Use the complete embedding, and put
