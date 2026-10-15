@@ -2,6 +2,8 @@
 
 Date: 2026-10-16. Status: exploration deduction, pending separate independent review. The deformation argument below is new input beyond the logarithmic vanishing in [the preceding local Hodge calculation](isolated-rigidity-hodge-euler.md). The exceptional fibre is not assumed to have simple normal crossings.
 
+Batch-thirty-two update: [the reflexive Koszul theorem](null-form-koszul-isolated-defect.md) shows that any occupied twisted one-form or two-form branch at the stated square-null-prime-free endpoint excludes every isolated singular point. Thus the sum of local ranks below vanishes in those branches, and positive isolated Euler compensation is confined to the form-free branch.
+
 ## Statement
 
 Let $(V,v)$ be an isolated canonical Gorenstein complex threefold germ with $T^1_{V,v}=0$. Suppose that

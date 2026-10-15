@@ -585,3 +585,29 @@ The following deductions remain pending separate review. The unrestricted Hodge-
 ### Null current
 
 * [Algebraic kernel closure](work/algebraic-kernel-closure-and-current-rigidity.md): A real divisor class on an abelian threefold has complex null-kernel closure, giving a nonrigidity-to-fibration criterion; a transcendental Lorentz model shows the limitation of positivity alone.
+
+## Thirty-second batch
+
+The following deductions and constructions remain pending separate review. The unrestricted Hodge-bound proposition remains unresolved.
+
+### Divisorial transition
+
+* [Nonnormal degree-seven type-II miniversal deformation](work/nonnormal-seven-type-ii-miniversal.md): Both nonnormal surface types have a unique reduced smoothing component and gain one, completing strict positivity for every actual primitive type-II smoothing.
+* [Nonnormal miniversal computation](work/nonnormal-seven-miniversal.m2) and [exact certificate](work/nonnormal-seven-miniversal-certificate.txt): Full cone tangent modules, isolated tangent and obstruction calculations, polynomial relation identities, and reduced-base certificates support the arbitrary-germ argument.
+
+### Small transition and movable cone
+
+* [Prepared-repair Hodge counterexample](work/prepared-repair-hodge-counterexample.md): A compact three-node transition gains one complex modulus while a specified ample polarization forces two crepant repair divisors; the repaired class itself remains Cartier.
+* [Global Chern selection](work/chern-movable-escape.md): A concave Chern function selects a Picard-one birational target under compactness of the big movable cone; independent nodes, nonnegative exceptional Chern pairing, or a zero-volume limit remain as alternatives.
+
+### Primitive embedding
+
+* [Galois projection vertex bound](work/galois-projection-complete-intersection-vertex-bound.md): A normal projection image and global Galois action bound degree for finite complete-intersection suspension vertices; a local double-cover example shows why arbitrary finite maps do not suffice.
+* [Smoothable Stanley–Reisner lift](work/rank-one-smoothable-stanley-reisner-lift.md): Both residual Hilbert-vector rows have unbounded reduced primitive projective lifts with embedded smoothable Artinian reductions, without unbounded smooth threefolds.
+* [Stanley–Reisner computation](work/stanley-reisner-smoothable-reduction.py) and [exact certificate](work/stanley-reisner-smoothable-reduction-certificate.txt): Thirty-six finite stages and their rational point smoothings are checked, with the unbounded claim proved separately by stellar subdivision.
+* [Actual octagon-join smoothing](work/stanley-reisner-quotient-smoothing.md): The exact seed smooths to a free involution quotient with Hodge pair (1,33), but its degree-sixty-four polarization is twice a primitive class.
+
+### Canonical null divisor
+
+* [Null-form Koszul and isolated defect](work/null-form-koszul-isolated-defect.md): Any occupied twisted one-form or two-form branch excludes isolated endpoint singularities and has zero smooth-source Euler characteristic; the positive-defect residual is form-free.
+* [Directional Chern–Weil and harmonic obstruction](work/directional-chern-weil-and-harmonic-obstruction.md): Directional curvature has an exact projection formula, while square-zero semipositive harmonic forms are parallel and hence impossible on the simply connected source.

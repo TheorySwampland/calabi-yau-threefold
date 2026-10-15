@@ -2,6 +2,8 @@
 
 Date: 2026-10-16. Status: new exploration deduction, pending separate independent review. This note studies the remaining reachability problem; it does not revisit the completed Euler argument. A finite collection of flop chambers does not by itself force a smoothable contraction. The precise residual configuration consists of independent ordinary curves, and it occurs with relative rank fifty-one on an actual fibre product.
 
+Batch-thirty-two update: [global Chern selection](chern-movable-escape.md) gives a Picard-one birational target when all nonzero closed movable classes are big. Under the independent-node hypothesis, its alternatives are a target with exactly ρ−1 nodes or an exceptional prime with nonnegative Chern pairing; failure of compactness leaves a possibly unattained zero-volume movable class. Neutral elliptic contractions prevent an unconditional primitive-negativity argument.
+
 ## Statement
 
 Let $f:X\to Y$ be a projective small contraction from a smooth projective strict Calabi–Yau threefold. Its singular target has isolated cDV points. Write $C_1,\ldots,C_a$ for the exceptional curves over nodes and $E_1,\ldots,E_b$ for all exceptional components over nonnodes. Set

@@ -2,6 +2,8 @@
 
 Date: 2026-10-16, batch 30. Status: new analytic deductions from the accepted Lorentz-face and numerical-dimension-one current results, pending separate independent review. The earlier simultaneous smooth positive lift is not assumed. No arbitrary nef abundance theorem is used.
 
+Batch-thirty-two update: [the harmonic representative obstruction](directional-chern-weil-and-harmonic-obstruction.md) proves that a nonzero square-zero semipositive harmonic form on a compact Ricci-flat Kähler manifold is parallel. Such a form is impossible on the simply connected source, so harmonic representatives cannot supply the boundary-positive compatibility used here. The conditional current theorem itself is unchanged.
+
 ## Result and exact hypothesis
 
 Let $g:X\to Y$ be the smooth crepant source of the canonical endpoint. Identify the space $W$ of [The radical nef face is a Lorentz cone](lorentz-radical-nef-face.md) with its pullback to $H^{1,1}(X,\mathbf R)$. It has dimension $r+1$, a rational form $Q$ of signature $(1,r)$, and

@@ -2,6 +2,8 @@
 
 Research date: 2026-10-16. Status: new deductions, pending independent mathematical review. This note takes the all-component gain formula in [type-ii-smoothing-depth.md](type-ii-smoothing-depth.md) as input and investigates only its nonnormal degree-seven residual. It does not establish a zero-gain smoothing or exclude one.
 
+Batch-thirty-two update: [the full analytic miniversal calculation](nonnormal-seven-type-ii-miniversal.md) closes the question left open here. Both arbitrary nonnormal degree-seven germs have a unique reduced smoothing component, with gain one. The necessary conditions below remain valid, but the possible zero-gain component is now excluded.
+
 ## Result
 
 Let \(X\to Z\rightsquigarrow Y\) be an actual primitive projective type-II transition, with nonnormal exceptional divisor \(E\). Write \(V\to (Z,p)\) for its resolved analytic germ, \(F\) for the chosen Milnor fiber, and

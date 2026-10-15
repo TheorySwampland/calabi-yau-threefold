@@ -2,6 +2,8 @@
 
 Research date: 2026-10-16. Status: new deductions, pending independent mathematical review. This note concerns actual primitive projective type-II transitions and arbitrary smoothing components. It sharpens the component distinction in [primitive-transition.md](primitive-transition.md) and isolates the remaining issue for [backward-small-transition-bound.md](backward-small-transition-bound.md).
 
+Batch-thirty-two update: [the complete nonnormal degree-seven calculation](nonnormal-seven-type-ii-miniversal.md) gives a unique reduced smoothing component and gain one for both nonnormal surface types. Together with the completed normal cases, every actual primitive type-II smoothing has strictly positive complex-moduli gain. The residual lists below record the earlier stage of the argument.
+
 ## Result
 
 Let

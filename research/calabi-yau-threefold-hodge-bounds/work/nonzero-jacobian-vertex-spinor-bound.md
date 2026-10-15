@@ -2,6 +2,8 @@
 
 Date: 2026-10-16. Status: new deduction, pending separate review. This note extends the moving-degree calculation beyond curvilinear vertices. It does not bound the original degree or assert the existence of a suitable quadric.
 
+Batch-thirty-two update: [the Galois projection theorem](galois-projection-complete-intersection-vertex-bound.md) bounds the original degree in the additional finite complete-intersection suspension, normal-image, global Galois scope. A local degree-two countermodel shows that finite degree alone does not control individual valuation orders. The general planar-product defect bound below remains unchanged.
+
 ## Result
 
 Let $X$ be a smooth strict complex projective Calabi–Yau threefold, with $\operatorname{Pic}(X)=\mathbf ZH$ and $H$ primitive and very ample. Embed $X$ by the complete linear system $|H|$. Suppose a containing rank-six quadric has finite vertex intersection $Z$, and suppose the differentials of its six transverse linear forms have positive rank on $T_pX$ at every $p\in Z$. The empty vertex intersection is allowed. Put
