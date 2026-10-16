@@ -1,5 +1,7 @@
 # Strict Chern selection and the degree-five obstruction
 
+Batch-thirty-nine advance: [the connected one-defect escape](connected-conductor-one-defect-escape.md) closes the last nonnormal degree-five case r=N+3. Together with the preceding conductor analysis, every nonnormal anticanonical degree-five model in the relative-nef single-prime/independent-node configuration escapes. Normal weak degree five, the distinct smooth maximal-rank block and global production of that configuration remain open.
+
 Batch-thirty-eight advance: [the nonnormal degree-five analysis](degree-five-conductor-flop-escape.md) constructs actual projective escape for the two-branch conductor type and for the connected type at full total restriction rank. Exactly two anticanonical nodes occur; no escape leaves the connected type with a one-dimensional restriction defect. Normal weak degree five and global production of the relative-nef geometry remain open.
 
 Batch-thirty-seven advance: [the anticanonical-filtration theorem](low-degree-anticanonical-filtration-escape.md) gives an actual projective transition for a unique point prime with −E relatively nef, cube one through four and only disjoint ordinary nodes elsewhere, without normality or primitivity. It also records a contained (−3)-curve mechanism showing that unit flop intersection does not guarantee a normal surface transform. Global reachability and weak or nonnormal degree five remain open.

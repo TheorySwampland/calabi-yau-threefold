@@ -1,5 +1,7 @@
 # Converting a null twisted tensor into a differential form
 
+Batch-thirty-nine extension: [the Weil-form boundary theorem](weil-form-boundary-twist.md#tensor-and-tangent-consequence) removes the Cartier-determinant restriction on the Q-factorial canonical endpoint. At zero radical all null Weil-twisted ordinary forms vanish, so T_Y is strictly D²-stable and every finite-SL₃ tensor with nontrivial null Cartier twist is excluded. No tensor-production mechanism or exclusion of the form-free endpoint is supplied.
+
 Date: 2026-10-16. Status: new exploration criterion, pending separate independent review. The conversion theorem assumes that the threefold is smooth or locally factorial. The canonical endpoint is only known to be $\mathbf Q$-factorial, so this extra hypothesis is substantive. The note does not prove that any required tensor exists and does not exclude the remaining form-free endpoint.
 
 ## The conversion criterion

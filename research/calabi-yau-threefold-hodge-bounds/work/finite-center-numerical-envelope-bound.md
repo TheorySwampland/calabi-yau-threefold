@@ -1,5 +1,7 @@
 # Finite-center numerical envelope bound
 
+Batch-thirty-nine application: the [split-product theorem](split-product-vertex-valuation-bound.md) gives total nonplane charge 91,125 even with two nonfree hulls. The [reduced initial-base theorem](reduced-initial-base-spinor-charge-bound.md) gives 1728 and permits mixtures with free-hull and split-product vertices under the same C(48,91,125) envelope. Ordinary order alone, now bounded by twenty-one, does not control deep nonplane charge.
+
 Batch-thirty-eight application: [the free-hull valuation bound](free-spinor-nonplane-valuation-bound.md) gives nonplane charge at most 91,125; [ordinary basepoint-free initial systems](ordinary-initial-spinor-charge-bound.md) give at most 1728 even when both hulls are nonfree. Their mixture is bounded by C(48,91,125). Two nonfree hulls with residual ordinary exceptional base points remain outside these local theorems.
 
 Batch-thirty-seven advance: the [primitive finite-base projection theorem](finite-base-primitive-projection-dimension.md) supplies three-dimensional image for every finite vertex in this setting. The [arbitrary finite-vertex linkage theorem](arbitrary-finite-vertex-spinor-linkage-bound.md) therefore gives moving volume at most forty-eight and non-CI intersection budget twenty-two in the stated Chern range. The [initial-row determinantal calculation](determinantal-zero-jacobian-vertex-bound.md) supplies nonplane charge at most 133 for its mixed CI/determinantal subclass, giving C(48,133). The remaining finite-center input is a general nonplane-charge bound.

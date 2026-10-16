@@ -4,6 +4,15 @@ The task instruction is [ENTRY.md](ENTRY.md), which must be read in full when re
 
 * [Current result](output/result.md): strongest supported conclusions and remaining obstruction.
 * [Continuation record](work/continuation.md): research direction, status, and next action.
+* [Split-product vertex valuation](work/split-product-vertex-valuation-bound.md): two nonfree hulls in a split-product presentation still give nonplane normalized order at most 2m and total charge 91,125, with unbounded planar tails allowed.
+* [Reduced initial-base spinor charge](work/reduced-initial-base-spinor-charge-bound.md): finite reduced initial base schemes leave only the first exceptional divisor nonplane, with charge h(h²−b), m≥2h−2 and total 1728.
+* [Linked curve order](work/linked-curve-order-bound.md): an unconditional conductor-idempotent bound gives ordinary vertex order at most twenty-one; a strict-CI linked subcurve gives the stronger sum-of-orders inequality.
+* [Connected conductor one-defect escape](work/connected-conductor-one-defect-escape.md): the last nonnormal degree-five branch has an actual projective smoothing factor through a node circuit or a connected nonordinary pair.
+* [Elliptic-tail crossing complete intersection](work/elliptic-tail-crossing-complete-intersection.md): an actual (4,54)→(3,55) transition has a regular fifty-five-dimensional deformation germ and gain one on every smoothing.
+* [Cube-one Schoen flop and section ring](work/cube-one-schoen-flop-and-section-ring.md): one flop gives full movable minimum one with a (6,6) ring and fixed first-system surfaces; finite first base scheme instead forces the full decic ring.
+* [Stellar four-component integration](work/stellar-four-component-integration.md): a flat A^(12+3k) family integrates all old and new directions into four generic integral components; each whole common-line germ is locally smoothable.
+* [Weil-form boundary twist](work/weil-form-boundary-twist.md): all occupied null Weil forms have nonzero numerical-dimension-one boundary twist, closing the non-Cartier tensor and stability gap at zero radical.
+* [Collar excision and determinant cohomology](work/collar-excision-and-determinant-cohomology.md): under collar and global-extension hypotheses, compact support gives H²(Y,G)≠0 for the actual reflexive tangent line and forces a boundary determinant.
 * [Free-spinor nonplane valuation](work/free-spinor-nonplane-valuation-bound.md): one free local hull gives v(I)/v(m)≤2m and total nonplane charge at most 91,125, without an initial-form restriction.
 * [Ordinary initial spinor charge](work/ordinary-initial-spinor-charge-bound.md): basepoint-free leading forms give m≥2h−2 and charge at most 1728 even with two nonfree hulls; an explicit m=2 example makes that distinction necessary.
 * [Degree-five nonnormal escape](work/degree-five-conductor-flop-escape.md): the two-branch conductor type and full-rank connected type have actual projective escapes; only the connected one-defect nonnormal branch remains.

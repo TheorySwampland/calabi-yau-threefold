@@ -1,5 +1,7 @@
 # A small decic transition with its full movable spectrum
 
+Batch-thirty-nine extension: [the full section-ring theorem](cube-one-schoen-flop-and-section-ring.md#the-finite-base-case-forces-a-decic-ring) upgrades the finite-base cube-one criterion below to a canonical decic presentation. The same note constructs a compact Schoen cube-one class with two fixed first-system surfaces and a (6,6) weighted ring, showing exactly why the finite-base assumption is extra.
+
 ## Result and scope
 
 There is an explicit projective **small** transition

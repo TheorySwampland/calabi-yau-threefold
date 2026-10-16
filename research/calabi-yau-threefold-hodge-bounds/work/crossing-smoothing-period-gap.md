@@ -1,5 +1,7 @@
 # A period gap for an actual crossing smoothing
 
+Batch-thirty-nine construction: [an elliptic-tail crossing](elliptic-tail-crossing-complete-intersection.md) actually realizes (4,54)→(3,55), with p_a=q=1. The new trace-splitting tangent ceiling is attained at fifty-five, so every smoothing of this particular target has gain one. It does not exclude neutrality for every elliptic-normalization tree.
+
 ## Result and scope
 
 Let

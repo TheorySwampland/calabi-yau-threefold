@@ -1,5 +1,7 @@
 # The target movable spectrum and reflexive selection
 
+Batch-thirty-nine advance: [a generic Schoen section flop](cube-one-schoen-flop-and-section-ring.md) proves full movable minimum one and computes the entire (6,6) weighted section ring. Its first system has two fixed surfaces. Under finite first base scheme, the same note proves the full canonical decic ring. Neither result identifies the minimum on the older (20,20)→(18,21) pair or settles arbitrary small-transition monotonicity.
+
 Batch-thirty-eight comparison: [two full-spectrum small transitions](small-decic-full-movable-spectrum.md) have minima 1→1 and 2→2 and Hodge-twin sources (2,86). The cube-one source class in the first is unique. A finite-base cube-one criterion gives h0=3, c2L=34 and a genus-two fibration after one point blowup. This does not settle the older (20,20)→(18,21) pair or general small monotonicity.
 
 Batch-thirty-seven boundary: [a different explicit divisorial transition](divisorial-decic-movable-volume-jump.md) has complete optimized movable spectra with minima eight to one. Its contraction is divisorial and its source has no small contraction or alternate flop chamber. Thus unrestricted transition monotonicity is false, while this note’s small-transition spectrum question remains open.

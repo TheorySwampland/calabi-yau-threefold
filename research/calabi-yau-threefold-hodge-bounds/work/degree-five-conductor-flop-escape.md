@@ -1,5 +1,7 @@
 # Degree-five conductor flop escape
 
+Batch-thirty-nine completion of the nonnormal branch: [the connected one-defect theorem](connected-conductor-one-defect-escape.md) constructs an actual projective smoothing factor also when r=N+3, by a three-node circuit or a connected nonordinary pair after conductor and line flops. Thus the remaining connected case identified below is now closed within the same hypotheses. Normal weak degree five and global reachability remain open.
+
 The nonnormal degree-five endpoint admits a more precise geometric reduction than its Pfaffian presentation alone suggests. Under the relative-nef single point-prime hypotheses, an ordinary anticanonical small factor has exactly two exceptional curves on the surface. One conductor type always escapes after projective flops. The other escapes when the total restriction map has full rank.
 
 The remaining nonnormal possibility has a connected double-cover conductor and exactly one missing restriction direction. Normal weak degree-five surfaces remain outside this result. The deductions below are new research arguments pending separate mathematical review.

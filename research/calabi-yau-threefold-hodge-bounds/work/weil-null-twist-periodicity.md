@@ -1,5 +1,7 @@
 # Periodicity for a Weil null twist
 
+Batch-thirty-nine advance: [the Weil-form boundary theorem](weil-form-boundary-twist.md) extends differential periodicity and proves that every occupied null Weil form lies on a nonzero numerical-dimension-one boundary ray. Local cyclic covers, full-scheme Koszul and elliptic torsion remove the interior nilpotent-residue obstacle. At zero radical the non-Cartier determinant gap in tangent stability and tensor conversion is closed; form-free existence and boundary twists remain open.
+
 Date: 2026-10-16. Status: new exploration argument, pending separate independent review. The main theorem extends scalar acyclicity to the actual non-Cartier divisorial sheaves on the canonical endpoint. Its proof retains the singular Riemann–Roch contribution and also covers nonquotient isolated singularities. A further consequence excludes a regular rank-one foliation on the canonical stack, when that stack is smooth. An explicit crepant quotient germ identifies why the existing isolated-point argument for Cartier forms does not extend to Weil twists.
 
 ## Result

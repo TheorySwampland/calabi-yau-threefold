@@ -1,5 +1,7 @@
 # Collar extension and analytic metric obstruction
 
+Batch-thirty-nine strengthening: [collar excision and determinant cohomology](collar-excision-and-determinant-cohomology.md) remove the entire exceptional locus and lift the nonzero localized product through H²(Y,G). Thus the actual null tangent line has nonvanishing degree-two cohomology and a nonzero numerical-dimension-one boundary determinant, without a Cartier or quotient assumption. The original collars and full global extension remain extra hypotheses.
+
 Date: 2026-10-16. Status: new deductions with complete arguments below, pending independent review. The general endpoint and its radical rank remain unresolved.
 
 ## Setting and conclusion

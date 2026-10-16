@@ -1,5 +1,7 @@
 # Artinian linkage and nonplane truncation
 
+Batch-thirty-nine advance: the [linked curve order theorem](linked-curve-order-bound.md) proves ord(I_C∩I_D)≤λ+1 and ordinary vertex order at most twenty-one in the global budget. If one linked subcurve is a strict complete intersection, including every planar subcurve, it proves m≥ord(a)+ord(b)−2. These are ordinary-order statements and do not complete the arbitrary deep nonplane valuation estimate.
+
 ## Status
 
 This note extracts three further consequences of the [finite-vertex spinor linkage identity](arbitrary-finite-vertex-spinor-linkage-bound.md): the local intersection algebra is Artin Gorenstein; intersection length one forces a nonzero Jacobian; and a strict bound on the normalized orders of the nonplane Rees valuations gives an explicit finite-jet bound for their Samuel charge.

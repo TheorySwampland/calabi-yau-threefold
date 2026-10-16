@@ -1,5 +1,7 @@
 # Spinor linkage at an arbitrary finite rank-six vertex
 
+Batch-thirty-nine advance: [split-product vertices](split-product-vertex-valuation-bound.md), including two nonfree hulls, and [finite reduced initial base schemes](reduced-initial-base-spinor-charge-bound.md) join the free-hull bounded subclass; mixtures retain C(48,91,125). The [conductor-idempotent theorem](linked-curve-order-bound.md) gives ordinary order at most twenty-one unconditionally. Deep nonplane charge remains open in the two-nonfree, nonsplit case with nonreduced or positive-dimensional initial base scheme.
+
 Batch-thirty-eight advance: [one free hull](free-spinor-nonplane-valuation-bound.md) gives v(I)/v(m)≤2m and total nonplane charge at most 91,125. The complementary [ordinary-initial theorem](ordinary-initial-spinor-charge-bound.md) gives m≥2h−2 without a free hull and permits the same global bound for mixtures. The remaining finite local case has two nonfree hulls and residual base points on the ordinary exceptional plane.
 
 ## Status

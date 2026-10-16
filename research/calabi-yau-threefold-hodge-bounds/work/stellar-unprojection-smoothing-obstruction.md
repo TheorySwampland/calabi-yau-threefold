@@ -1,5 +1,7 @@
 # Obstruction to the first stellar smoothing route
 
+Batch-thirty-nine advance: [the intrinsic four-component family](stellar-four-component-integration.md) integrates all twelve old and 3k new vertex directions. Its generic fibre has four integral components, so the earlier sixty-component fixed complement is removed. The whole common-line germs are locally smoothable degenerate cusps for every k; componentwise Q-Gorenstein obstruction does not obstruct them. Global smoothing, irreducibility and Hodge invariants remain open. Excluded construction findings remain unused.
+
 Batch-thirty-eight advance: [the clean intrinsic cubic calculation](stellar-cubic-obstruction-bound.md) improves the conditional bound for a smoothing of exact Γ1 to h21≤69. It does not obstruct the all-new-vertex partial family, remove its sixty fixed components or establish a bound for all longer chains. Excluded construction findings and the excluded temporary computation were not used.
 
 Batch-thirty-seven advance: [an intrinsic all-order partial smoothing](stellar-chain-intrinsic-integration.md) integrates all 3k new-vertex directions of the repeated chain and smooths its new-vertex open region. Its general fibre retains sixty-one irreducible components, so it does not settle actual smoothability. The first-step primary quadratic system is also proved complete; higher obstruction remains separate.

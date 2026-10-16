@@ -1,5 +1,7 @@
 # Ordinary initial spinor charge
 
+Batch-thirty-nine extension: [finite reduced initial base schemes](reduced-initial-base-spinor-charge-bound.md) are now allowed. Residual ideals after the first blowup are parameter ideals, all later Rees images are planar, and the first nonplane charge is h(h²−b). The m≥2h−2 inequality and total charge 1728 persist. Nonreduced initial base schemes require another argument.
+
 ## Status
 
 This note bounds the exceptional charge when the leading Plücker forms have no common zero on the ordinary exceptional plane. It allows both local spinor hulls to be nonfree and allows arbitrary higher-order terms. Its argument uses the delta invariant of linked curve germs and graded duality, rather than a free two-by-four matrix presentation.
