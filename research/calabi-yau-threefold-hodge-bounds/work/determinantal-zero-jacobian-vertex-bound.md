@@ -1,5 +1,7 @@
 # Determinantal zero-Jacobian vertex bound
 
+Batch-thirty-eight extension: [the free-spinor valuation theorem](free-spinor-nonplane-valuation-bound.md) removes the initial-row hypothesis for the qualitative bound, allowing arbitrary two-by-four presentations and arbitrarily deep Rees valuations. It gives the larger general constant C(48,91,125); this note retains its sharper C(48,133) in the initial-row subclass. A new weighted family has nonplane charge m(m+1).
+
 ## Status
 
 This note treats finite rank-six quadric vertices whose Plücker coordinates are the maximal minors of a two-by-four matrix with projectively full-rank initial rows. It computes the local spinor defect and the complete exceptional charge, including the first six-generated zero-Jacobian example. Combined with the global spinor inequality and the [finite-center numerical envelope](finite-center-numerical-envelope-bound.md), the computation gives a qualitative degree bound for a mixture of these vertices and arbitrary finite complete-intersection vertices. The subsequent [primitive finite-base projection theorem](finite-base-primitive-projection-dimension.md) supplies the required three-dimensional image automatically.

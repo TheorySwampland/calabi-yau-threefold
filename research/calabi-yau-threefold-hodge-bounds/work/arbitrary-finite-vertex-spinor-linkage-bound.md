@@ -1,5 +1,7 @@
 # Spinor linkage at an arbitrary finite rank-six vertex
 
+Batch-thirty-eight advance: [one free hull](free-spinor-nonplane-valuation-bound.md) gives v(I)/v(m)≤2m and total nonplane charge at most 91,125. The complementary [ordinary-initial theorem](ordinary-initial-spinor-charge-bound.md) gives m≥2h−2 without a free hull and permits the same global bound for mixtures. The remaining finite local case has two nonfree hulls and residual base points on the ordinary exceptional plane.
+
 ## Status
 
 This note removes the complete-intersection and positive-Jacobian assumptions from the spinor-defect calculation. The new local identity expresses Samuel multiplicity minus the two spinor defects as twice an intersection length of linked Cohen–Macaulay curves. The global curve argument works with a torsion-free dualizing sheaf and does not require a Gorenstein curve.

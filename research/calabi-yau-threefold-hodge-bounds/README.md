@@ -4,6 +4,14 @@ The task instruction is [ENTRY.md](ENTRY.md), which must be read in full when re
 
 * [Current result](output/result.md): strongest supported conclusions and remaining obstruction.
 * [Continuation record](work/continuation.md): research direction, status, and next action.
+* [Free-spinor nonplane valuation](work/free-spinor-nonplane-valuation-bound.md): one free local hull gives v(I)/v(m)≤2m and total nonplane charge at most 91,125, without an initial-form restriction.
+* [Ordinary initial spinor charge](work/ordinary-initial-spinor-charge-bound.md): basepoint-free leading forms give m≥2h−2 and charge at most 1728 even with two nonfree hulls; an explicit m=2 example makes that distinction necessary.
+* [Degree-five nonnormal escape](work/degree-five-conductor-flop-escape.md): the two-branch conductor type and full-rank connected type have actual projective escapes; only the connected one-defect nonnormal branch remains.
+* [Crossing smoothing period gap](work/crossing-smoothing-period-gap.md): first-nonzero-order volume periods give G≥max(1−q,2p_a−3), strict for rational normalization and nonnegative throughout the exact A1 crossing scope.
+* [Small decic full movable spectrum](work/small-decic-full-movable-spectrum.md): two actual small transitions have complete spectra and Hodge-twin sources with different minima; a finite-base cube-one class gives a genus-two fibration after blowing up one point.
+* [Weil null-twist periodicity](work/weil-null-twist-periodicity.md): actual non-Cartier positive-ray twists are fully acyclic with singular corrections retained, while explicit quotient germs realize the remaining pairing and divergence obstruction.
+* [Collar extension and analytic metric](work/collar-extension-and-analytic-metric-obstruction.md): extension of the full common projective line, or one real-analytic interior metric, contradicts smooth strict stability under the collar assumptions.
+* [Stellar cubic obstruction](work/stellar-cubic-obstruction-bound.md): thirty-two genuine cubic initial equations improve the exact first-subdivision smoothing bound to h21≤69; actual smoothability remains open.
 * [Primitive finite-base projection](work/finite-base-primitive-projection-dimension.md): every finite-base subsystem of dimension at least four has three-dimensional image when Pic(X)=ZH and H is very ample.
 * [Artinian linkage and nonplane truncation](work/artinian-linkage-nonplane-truncation.md): the linked intersection is Gorenstein; at most eleven zero-Jacobian non-CI vertices remain, with charge reduced to a strict valuation bound.
 * [Low-degree anticanonical escape](work/low-degree-anticanonical-filtration-escape.md): relative-nef single point primes of cube one through four escape even when nonnormal, with the node and global hypotheses explicit.

@@ -1,5 +1,7 @@
 # Intrinsic deformation and cost for a nodal A1 curve
 
+Batch-thirty-eight advance: [the first-nonzero-order period theorem](crossing-smoothing-period-gap.md) proves G≥max{1−q,2p_a−3} on every actual smoothing in this exact A1 crossing scope. Rational normalization is strictly positive, q=1 is nonnegative, and equality requires p_a=q=1. A rational tree now has loss ℓ≤2δ−3. Extra point pieces and more general enhancement remain separate.
+
 Batch-thirty-seven advance: [the rational-normalization support theorem](rational-normalization-smoothing-sign.md) proves G≥0 on every actual smoothing branch when all normalized curve components are rational, under this note’s no-extra-piece assumptions. Rational trees therefore satisfy ℓ≤2δ−2. Exact neutrality and an elliptic normalized component remain open; a new split-residual double-cover branch is strictly positive by an extra Picard class.
 
 Batch-thirty-six construction: [a rational-star double cover](rational-tree-double-cover-smoothing.md) gives an actual compact p_a=0, four-node smoothing with resolution Hodge pair (7,39). Every smoothing has ℓ+G=6 and G=ρ(Z)−1≥1. This disproves general rational-tree nonsmoothability and first-order leaf pruning, without resolving the remaining low-genus sign problem.

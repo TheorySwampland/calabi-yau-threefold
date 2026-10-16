@@ -1,5 +1,7 @@
 # Torsion twist along an ADE elliptic curve
 
+Batch-thirty-eight advance: [the Weil periodicity theorem](weil-null-twist-periodicity.md) extends scalar acyclicity to every actual positive-ray Q-Cartier Weil twist rB~tD, retaining singular RR corrections. Quotient-stack regular foliations are excluded, but a nonzero full-scheme divergence residue remains; explicit μ3 models invalidate the Cartier isolated-point pairing argument for opposite Weil twists.
+
 Batch-thirty-seven advance: [the null tensor conversion criterion](null-tensor-form-conversion.md) turns any finite SL3 tensor with a nontrivial Cartier null twist into an ordinary one-form or two-form on a smooth or locally factorial endpoint. It produces no tensor: on the smooth form-free residual every fixed tensor Euler polynomial vanishes. The merely Q-factorial determinant gap remains explicit.
 
 Date: 2026-10-16. Status: new exploration theorem, pending separate independent review. This extends the elliptic zero-twist restriction across the ambient ADE singular curve and, together with the accepted smooth Atiyah-square theorem, excludes the occupied-form branch when the Hessian radical is zero. It does not exclude the form-free endpoint.

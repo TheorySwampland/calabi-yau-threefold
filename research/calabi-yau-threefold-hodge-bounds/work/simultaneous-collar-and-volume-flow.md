@@ -1,5 +1,7 @@
 # Simultaneous collar and volume flow
 
+Batch-thirty-eight advance: [the collar extension theorem](collar-extension-and-analytic-metric-obstruction.md) turns extension of the common projective line on the full active support into a D²-degree-zero tangent subsheaf. One real-analytic semipositive interior metric forces such extension and contradicts smooth strict stability. Neither that analytic metric nor the original smooth-collar hypothesis has been obtained.
+
 Batch-thirty-seven comparison: [the explicit abelian model and quotient theorem](two-collar-abelian-model-and-quotient-obstruction.md) realize compact recurrent orbits even with locally Lipschitz potentials for every positive current. Its flow is already global, its cone is transcendental and q=3. An actual finite volume-preserving abelian-threefold quotient with q=0 and no square-null prime is instead rigid for an invariant rank-two class. Neither model supplies the endpoint’s missing smoothness or global structure.
 
 This batch36 note derives a common complete holomorphic flow from two isotropic collar structures and the Calabi–Yau volume form. It also derives a new obstruction on their joint transverse period group. The extra smoothness hypothesis remains explicit: the two chosen rational boundary classes each have at least two distinct smooth semipositive representatives. No implication from zero Lelong numbers or current nonrigidity to this hypothesis is asserted.

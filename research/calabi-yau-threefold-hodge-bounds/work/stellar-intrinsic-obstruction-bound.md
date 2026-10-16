@@ -1,5 +1,7 @@
 # Intrinsic obstruction bound for the first stellar subdivision
 
+Batch-thirty-eight improvement: [a fresh third-order syzygy argument](stellar-cubic-obstruction-bound.md) gives thirty-two genuine cubic initial monomials. An augmented matching lowers the intrinsic tangent-cone bound to 85 and the conditional smooth-fibre bound for exact Γ1 to h21≤69. This supersedes the numerical bound 73 below without changing the accepted primary calculation.
+
 Batch-thirty-seven advance: [the intrinsic chain calculation](stellar-chain-intrinsic-integration.md) proves that these 240 quadrics exhaust the complete primary obstruction map, sufficient for a second-order lift; all 1,275 Taylor syzygies are included. The bound h21≤73 is unchanged. The same note integrates all new-vertex directions along the growing chain, but its general fibre still has sixty-one components.
 
 Date: 2026-10-16. Status: new intrinsic deformation calculation and conditional Hodge bound, pending independent mathematical review. The result applies to every smoothing component of the exact Stanley–Reisner scheme below. It neither constructs a smooth fiber nor proves nonsmoothability.
