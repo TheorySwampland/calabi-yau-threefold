@@ -1,5 +1,7 @@
 # Degree bound for a smooth curve vertex
 
+Batch-forty-two extension: the [integral lci theorem](integral-lci-curve-vertex-degree-bound.md) allows singular reduced integral curves with the same degree bound 123. The [global-section theorem](global-section-quadric-regeneration.md) extends this bound to rank-five starting quadrics and constructs finite rank-six vertices whenever an extra hull section exists. The separate [small-section bound](small-section-curve-vertex-bound.md) treats arbitrary reduced lci curves, including reducible and disconnected ones, with d≤147+24q.
+
 ## Result and correction
 
 Let X be a smooth strict projective Calabi–Yau threefold with Pic(X)=ZH, where H is primitive and very ample. Suppose a rank-six quadric contains its complete embedding and its entire scheme-theoretic vertex intersection is one nonempty smooth connected curve C. If c₂(X)H≥2H³, then

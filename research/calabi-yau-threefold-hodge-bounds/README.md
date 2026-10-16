@@ -4,6 +4,15 @@ The task instruction is [ENTRY.md](ENTRY.md), which must be read in full when re
 
 * [Current result](output/result.md): strongest supported conclusions and remaining obstruction.
 * [Continuation record](work/continuation.md): research direction, status, and next action.
+* [Integral lci curve vertex](work/integral-lci-curve-vertex-degree-bound.md): the entire reduced integral lci curve, including singular curves, retains degree at most 123; reducible multiplication defects are explicit.
+* [Small-section curve vertex](work/small-section-curve-vertex-bound.md): arbitrary reduced lci curves obey d≤147+24q; one four-section hull gives d≤147 even for disconnected support.
+* [Global section quadric regeneration](work/global-section-quadric-regeneration.md): five sections create actual rank-six quadrics, remove every movable curve and extend the integral bound to rank five.
+* [Weak pencil reflection](work/weak-pencil-reflection-escape.md): every lifted pencil in the remaining weak degree-five rows gives an actual small transition after at most one root flop.
+* [Projective bundle elliptic-tree exclusion](work/elliptic-tree-exclusion-projective-three-space-bundle.md): no exact neutral crossed elliptic tree occurs in an integral anticanonical hypersurface in any smooth projective three-space bundle over a curve.
+* [Godeaux cube-one quotient](work/godeaux-cube-one-quintic-quotient.md): the classical free quintic quotient realizes the one-section row with its full invariant ring and movable-volume spectrum.
+* [Integral short stellar chain](work/stellar-integral-short-chain-family.md): exact families for m=2,3,4,5 have integral Gorenstein fibres of degrees 68,72,76,80, with explicitly persistent singular vertices.
+* [Zero-Lelong foliation canonicity](work/zero-lelong-foliation-canonicity.md): occupied endpoint foliations are canonical and the total vector dimension is at most one, across all actual degrees.
+* [Collar adiabatic curvature](work/collar-adiabatic-curvature.md): HYM energy gives quantitative leafwise curvature and conormal variation estimates, with the transverse extension gap retained.
 * [Linked curve nonplane valuation](work/linked-curve-nonplane-valuation-bound.md): horizontal strict Serre branches give the unrestricted bound 2m, closing every finite rank-six vertex; a free hull improves the coefficient to one.
 * [Two-kernel nonplane valuation](work/two-kernel-nonplane-valuation-bound.md): an intrinsic proof with arbitrary reflexive-hull generators gives the same universal finite-vertex bound.
 * [Smooth curve vertex degree](work/smooth-curve-vertex-degree-bound.md): the entire smooth connected curve base has automatic projection and section properties, degree at most 123 and Hodge sum at most 4674.

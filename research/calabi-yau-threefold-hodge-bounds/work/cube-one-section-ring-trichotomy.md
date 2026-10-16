@@ -1,5 +1,7 @@
 # A section-ring trichotomy for nef cube one
 
+Batch-forty-two realization: the [classical quintic C₅ quotient](godeaux-cube-one-quintic-quotient.md) supplies an actual h⁰=1 example, with smooth Godeaux first divisor, Hodge pair (1,21), complete invariant section ring and full spectrum minimum one. This resolves existence of the row; general classification remains open.
+
 ## Result and scope
 
 Let \(W\) be a smooth projective complex strict Calabi–Yau threefold: \(K_W\simeq\mathcal O_W\) and \(H^1(W,\mathcal O_W)=H^2(W,\mathcal O_W)=0\). Let \(H\) be an integral nef line bundle with \(H^3=1\). Write \(g:W\to Y\) for its ample-model contraction and \(H=g^*A\), with \(A\) ample Cartier. Then

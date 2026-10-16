@@ -1,5 +1,7 @@
 # An ambient normal-bundle obstruction to neutral crossings
 
+Batch-forty-two extension: the [projective-bundle theorem](elliptic-tree-exclusion-projective-three-space-bundle.md) excludes every exact crossed elliptic tree in an integral anticanonical hypersurface in any smooth projective three-space bundle over a curve, including the non-nef splitting cases. Every actual exact-scope smoothing in that ambient class has gain at least one.
+
 ## Result and scope
 
 Consider an actual projective strict Calabi–Yau transition

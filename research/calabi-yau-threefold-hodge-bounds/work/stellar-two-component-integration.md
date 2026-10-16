@@ -1,5 +1,7 @@
 # Two-component integration of the stellar chain
 
+Batch-forty-two extension: the [short-chain integral family](stellar-integral-short-chain-family.md) merges the last two components for m=2,3,4,5. All nonzero fibres are integral Gorenstein threefolds of degrees 68,72,76,80 with trivial dualizing sheaf, but their endpoint vertices remain singular. This is not an all-length integration or a smooth Calabi–Yau family.
+
 Date: 2026-10-16. Status: explicit all-order global family for every chain length, pending independent mathematical review.
 
 ## Result

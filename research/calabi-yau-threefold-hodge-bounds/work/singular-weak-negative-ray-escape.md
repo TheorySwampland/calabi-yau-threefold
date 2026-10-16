@@ -1,5 +1,7 @@
 # Singular weak negative-ray escape
 
+Batch-forty-two advance: the [weak-pencil reflection theorem](weak-pencil-reflection-escape.md) closes every lifted-pencil branch of the remaining smooth weak A₁ and 2A₁ rows. At most one anticanonical root flop is needed. A remaining transition-free row must lack all five numerical pencil vectors in its actual restriction image; root flops only permute that absence.
+
 A singular normal rational weak del Pezzo divisor on a smooth projective Calabi–Yau threefold forces an actual extremal transition after finitely many ordinary flops. No surjectivity of the restriction map is needed. The contractions are selected from the actual threefold cone by their negative intersection with the divisor.
 
 For the degree-five configuration, this closes every remaining row in which the upstairs surface is singular. Only the smooth weak \(A_1\) and \(2A_1\) configurations retain a restriction-defect problem.

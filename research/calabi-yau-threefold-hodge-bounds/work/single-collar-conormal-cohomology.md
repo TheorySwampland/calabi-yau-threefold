@@ -1,5 +1,7 @@
 # Single-collar conormal cohomology
 
+Batch-forty-two analytic input: the [adiabatic HYM estimate](collar-adiabatic-curvature.md) gives leafwise curvature L² square O(t), conormal second fundamental L² square O(t^{1/2}) and leafwise quotient curvature L¹ norm O(t^{1/2}). The norms use varying bundle metrics. Transverse and gauge control are missing, so these estimates do not yet supply the global extension excluded below.
+
 ## Status
 
 This is a new batch-41 deduction, with a complete argument below, pending independent review. It uses the accepted endpoint geometry, occupied-null-form classification, collar excision, and boundary scalar acyclicity as inputs; it does not re-audit those inputs.

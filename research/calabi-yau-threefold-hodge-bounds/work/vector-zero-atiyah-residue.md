@@ -1,5 +1,7 @@
 # A vector zero scheme carries divisor classes
 
+Batch-forty-two advance: [zero-Lelong canonicity](zero-lelong-foliation-canonicity.md) makes every occupied endpoint foliation canonical. An ample Atiyah lift forces each vector to vanish along every preserved elliptic curve, excluding two independent vectors even in different actual Weil degrees. The total vector dimension is at most one; the full nilpotent residue below remains unresolved.
+
 Date: 2026-10-16. Status: new exploration deduction, pending separate independent review. The main argument excludes every regular occupied vector field and records the cohomological obstruction on its full zero scheme. The final pencil consequence concerns two vectors in the same actual Weil degree; numerical proportionality alone is not substituted for that hypothesis.
 
 ## Result

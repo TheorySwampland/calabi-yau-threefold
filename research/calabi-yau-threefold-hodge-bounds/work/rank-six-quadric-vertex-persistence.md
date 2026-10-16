@@ -1,5 +1,7 @@
 # Persistence of a rank-six quadric vertex intersection
 
+Batch-forty-two advance: [global section regeneration](global-section-quadric-regeneration.md) proves that five sections of a no-subpencil hull produce a genuine rank-six quadric. Its surviving curve support is exactly the full evaluation fixed curve. The Grassmannian example below realizes a rank-five elliptic quartic changing to a rank-six four-point vertex; this does not make the final vertex empty.
+
 Date: 2026-10-16. Status: new deduction with a complete local argument and an explicit example; pending independent review. This note isolates an obstruction to the rank-six-quadric route. It does not establish or disprove the desired uniform bound.
 
 ## Local statement
