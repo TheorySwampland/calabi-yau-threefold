@@ -1,5 +1,7 @@
 # Structure of an occupied Weil boundary ray
 
+Batch-forty-one advance: the [vector-zero Atiyah map](vector-zero-atiyah-residue.md) excludes every regular occupied vector. Every such vector has an elliptic zero curve, and its full stack coefficient scheme carries at least ceil(ρ(Y)/2) twisted sections. Two vectors in the same actual Weil degree force a common zero curve and a noncanonical induced foliation. The occupied-ray and form-production problems remain open.
+
 Date: 2026-10-16. Status: new exploration deduction, pending separate independent review. This note combines the accepted boundary location theorem with a new mixed-twist Koszul argument. It uses the concurrent [actual-Weil boundary acyclicity theorem](weil-boundary-acyclicity-and-collar-obstruction.md) only where explicitly indicated. No foliation canonicity or global cover trivializing a non-torsion twist is assumed.
 
 ## Result

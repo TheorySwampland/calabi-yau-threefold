@@ -1,5 +1,7 @@
 # Normal weak full-restriction escape
 
+Batch-forty-one advance: [actual negative rays](singular-weak-negative-ray-escape.md) remove the full-restriction hypothesis whenever the upstairs weak del Pezzo surface is singular, and even remove the need for an initial point contraction. All degree-five t=m−k>0 rows escape. The remaining smooth weak rows and the distinct smooth ample full-rank block are listed there.
+
 A normal weak degree-five endpoint with full restriction rank also escapes, unless it is already a smooth ample del Pezzo surface. The proof lifts a surface Mori program to projective threefold contractions. An ordinary flop in that program can only blow down a curve in the smooth locus of the surface, so any existing ADE singularity survives until a smoothable primitive endpoint is reached.
 
 This eliminates every anticanonical \(A_4\) model automatically. The remaining singular normal models have root rank at most three and a strict restriction defect. The earlier persistent block for a smooth degree-five surface with maximal restriction rank remains separate.

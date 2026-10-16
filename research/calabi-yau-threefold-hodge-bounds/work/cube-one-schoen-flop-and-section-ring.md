@@ -1,5 +1,7 @@
 # A cube-one Schoen flop and its section ring
 
+Batch-forty-one generalization: the [nef cube-one trichotomy](cube-one-section-ring-trichotomy.md) proves that two first sections always give the entire weighted (6,6) ring, without a Schoen hypothesis, and three first sections automatically give one reduced smooth base point and the decic ring. A third possible one-section row has a Godeaux-type integral Gorenstein divisor; its existence is not asserted.
+
 Batch-forty extension: [projective semistable Schoen resolutions](reducible-schoen-cube-one-small-transport.md) also have full movable minimum one, including reducible and common singular fibres. A klt contraction replaces the old supporting-divisor argument, and compatible partial nodal contractions and their smoothings preserve minimum one. The old compact pair is excluded from direct identification with this fibre-product class by Euler number.
 
 ## Result and scope

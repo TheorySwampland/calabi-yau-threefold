@@ -4,9 +4,9 @@
 
 This note begins a positive-dimensional vertex calculation. If the six nonvertex coordinates of a rank-six quadric cut out one smooth connected curve scheme-theoretically, the two spinor extensions are vector bundles, and their canonical cokernels are complementary line bundles on that curve. This gives an exact Euler formula which differs from the finite-vertex formula.
 
-There is also a conditional numerical alternative. If the canonical image sheaves have exactly their four canonical global sections and \(c_2(X)H\ge2H^3\), then either the exceptional surface has moving degree at most twenty-six, or the projection has moving volume at most fifty-two and the base curve has genus at most twelve. These two bounds are alternatives, not simultaneous bounds for all such vertices. The four-section condition is an explicit extra assumption here. The finite-base proof does not automatically supply it for a curve base.
+The numerical calculation below first records an alternative: under \(c_2(X)H\ge2H^3\), either the exceptional moving degree is at most twenty-six, or the moving volume is at most fifty-two and the curve genus is at most twelve. The [subsequent degree theorem](smooth-curve-vertex-degree-bound.md) proves that the projection is automatically three-dimensional and that both canonical image sheaves have exactly four sections. It combines these alternative bounds with stability and mixed intersections to obtain \(H^3\le123\). The former claim that the four-section argument required finite indeterminacy was too restrictive and is corrected there.
 
-These are new deductions pending independent review. No bound for the original degree or the unrestricted Hodge sum is claimed.
+These are new deductions pending independent review. The follow-up gives an original-degree bound in this smooth connected curve-base scope; the unrestricted Hodge-sum proposition remains open.
 
 ## Setting
 
@@ -26,7 +26,7 @@ The ordinary blowup \(\pi:Y=\operatorname{Bl}_C X\to X\) is smooth. Let \(Z\) be
 L=\pi^*H-Z.
 \]
 
-The six sections generate \(L\), giving \(f:Y\to Q^4=\operatorname{Gr}(2,4)\). Assume that its image has dimension three. This is another explicit hypothesis: the established projection-dimension theorem in the finite-base setting is not used for a curve base.
+The six sections generate \(L\), giving \(f:Y\to Q^4=\operatorname{Gr}(2,4)\). The image is three-dimensional by the new ruling argument in [the degree theorem](smooth-curve-vertex-degree-bound.md#the-image-cannot-be-a-surface). The finite-base projection theorem is not being transferred to a curve center.
 
 Let \(E,F\) be the reflexive extensions of the two spinor pullbacks from \(X\setminus C\), with determinants \(H\), and let \(E',F'\) be the images of their four canonical sections.
 
@@ -141,14 +141,14 @@ V=2ke\ge4.
 
 ## Conditional numerical alternative
 
-For this section assume, additionally,
+For this section impose the Chern inequality and use the four-section conclusion supplied by [the degree theorem](smooth-curve-vertex-degree-bound.md#stability-and-the-four-sections):
 
 \[
 c\ge2d,\qquad h^0(X,E')=h^0(X,F')=4.
 \tag{11}
 \]
 
-No global section of \(E^*\) or \(F^*\) exists: the canonical kernel inclusion would turn it into a fixed nonzero vector, putting the Grassmannian image into a spinor plane, contrary to its dimension. The first cohomology of \(E^*,F^*\) vanishes by (4), the four-section assumption and \(H^1(\mathcal O_X)=0\). Thus \(H^2(E)=H^2(F)=0\) by Serre duality, and \(H^3(E)=H^3(F)=0\) as well. In particular
+No global section of \(E^*\) or \(F^*\) exists: the canonical kernel inclusion would turn it into a fixed nonzero vector, putting the Grassmannian image into a spinor plane, contrary to its dimension. The first cohomology of \(E^*,F^*\) vanishes by (4), the four-section conclusion and \(H^1(\mathcal O_X)=0\). Thus \(H^2(E)=H^2(F)=0\) by Serre duality, and \(H^3(E)=H^3(F)=0\) as well. In particular
 
 \[
 \chi(E)+\chi(F)
@@ -202,10 +202,10 @@ Substitution into (9) proves
 
 The constants in (15) and (16) concern different alternatives. A large-genus curve can remain in (15), where its adjoint bundle \(2H|_C-K_C\) has degree at most twenty-six. In (16), the exceptional-surface degree is not bounded by this argument.
 
-## Remaining gap
+## Subsequent degree bound and scope
 
-The local normal form, the complementary cokernels, and identities (5)–(10) are unconditional within the smooth connected curve-base and three-dimensional-image setting. The numerical alternative requires the additional four-section condition (11).
+The local normal form, complementary cokernels and identities (5)–(10) remain valid. The follow-up [degree theorem](smooth-curve-vertex-degree-bound.md) supplies three-dimensional image and the four canonical sections without extra assumptions. It also shows that both spinor hulls are H-slope-stable. Bogomolov's inequality and the nef mixed-intersection inequality then combine the two alternatives into the uniform bound H³≤123.
 
-The finite-base four-section argument must not be transferred silently. Its ruled-image alternative excludes a rational pencil whose distinct fibre divisors can meet only at finitely many base points. A curve base permits their intersection along that curve, so that particular Picard-one contradiction no longer applies. Establishing canonical-section completeness in the present setting, or controlling its failure, is a new global issue.
+The earlier explanation that the primitive ruling argument needs distinct fibre divisors to meet only at finitely many points was incorrect. The actual argument uses a hyperplane section containing two generic fibre divisors; primitivity excludes their sum regardless of their intersection along a curve. The follow-up states this correction explicitly and retains the valid defect formulas.
 
-Even with (11), this note has not bounded \(V\) and \(b_Z\) simultaneously. The finite-center numerical envelope also cannot simply be applied to a curve center. Nonreduced curve bases, multiple components and residual isolated points require further defect terms. No new computation was used, and no unchanged calculation was rerun.
+Nonreduced curve bases, singular or multiple components and residual isolated points still require further defect terms. The finite-center envelope is not applied to this curve center. No new computation was used, and no unchanged calculation was rerun.

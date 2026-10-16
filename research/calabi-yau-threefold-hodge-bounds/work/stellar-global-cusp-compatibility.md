@@ -1,5 +1,7 @@
 # Global cusp compatibility and a three-component integration
 
+Batch-forty-one integration: an [explicit further family](stellar-two-component-integration.md) merges the degree-12 and degree-4m components for every m≥2, leaving exactly two integral components of degrees 48 and 12+4m. It has the same squarefree initial ideal. The general former L₀₀ germ becomes a locally smoothable hypersurface, but its global smoothing remains open.
+
 Date: 2026-10-16. Status: exact global flat family and a proved second-order compatibility equation, pending independent mathematical review.
 
 ## Result

@@ -1,5 +1,7 @@
 # Finite-center numerical envelope bound
 
+Batch-forty-one application: the [unrestricted finite-vertex theorem](linked-curve-nonplane-valuation-bound.md) now supplies total nonplane charge at most 91,125 for every finite vertex in the accepted rank-six setting, so this envelope gives H³≤C(48,91,125) without a local generator hypothesis. The separate [smooth connected curve theorem](smooth-curve-vertex-degree-bound.md) gives H³≤123 by stability and mixed Hodge index, rather than by this finite-center envelope.
+
 Batch-forty application: [a three-generator spinor hull](three-generator-spinor-valuation-bound.md) suffices for total nonplane charge 91,125, without an initial-base hypothesis. Mixtures with finite reduced initial bases retain C(48,91,125). The new [smooth curve-base identities](smooth-vertex-curve-spinor-defect.md) are outside this finite-center envelope and do not yet bound the original degree.
 
 Batch-thirty-nine application: the [split-product theorem](split-product-vertex-valuation-bound.md) gives total nonplane charge 91,125 even with two nonfree hulls. The [reduced initial-base theorem](reduced-initial-base-spinor-charge-bound.md) gives 1728 and permits mixtures with free-hull and split-product vertices under the same C(48,91,125) envelope. Ordinary order alone, now bounded by twenty-one, does not control deep nonplane charge.

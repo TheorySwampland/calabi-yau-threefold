@@ -1,5 +1,7 @@
 # Weil boundary acyclicity and collar obstruction
 
+Batch-forty-one consequences: the [vector-zero Atiyah map](vector-zero-atiyah-residue.md) uses scalar acyclicity to exclude regular occupied vectors. The [single-collar conormal theorem](single-collar-conormal-cohomology.md) uses a degree-one compact-support class to forbid a global conormal extension from one boundary collar; under two smooth representatives it also excludes a real-analytic semipositive representative of that boundary class. A second smooth boundary class is not needed.
+
 ## Result
 
 On the accepted canonical endpoint, let \(B\) be an integral \(\mathbb Q\)-Cartier Weil divisor whose numerical class is a nonzero isotropic boundary point of the nef Lorentz cone. Then

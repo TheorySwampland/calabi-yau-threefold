@@ -1,5 +1,7 @@
 # A deformation-branch obstruction to neutral elliptic trees
 
+Batch-forty-one geometric restriction: the [ambient normal quotient](neutral-crossing-ambient-normal-obstruction.md) excludes neutrality for nef-normal regular embeddings and for Gross’s standard obstructed scroll. A rational leaf requires a negative normal quotient; in an anticanonical hypersurface its degree is exactly −2. The abstract reducible-base possibility below remains open in other ambients.
+
 ## Result and scope
 
 Consider an actual projective strict Calabi–Yau transition

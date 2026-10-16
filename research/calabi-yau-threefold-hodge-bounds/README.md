@@ -4,8 +4,17 @@ The task instruction is [ENTRY.md](ENTRY.md), which must be read in full when re
 
 * [Current result](output/result.md): strongest supported conclusions and remaining obstruction.
 * [Continuation record](work/continuation.md): research direction, status, and next action.
+* [Linked curve nonplane valuation](work/linked-curve-nonplane-valuation-bound.md): horizontal strict Serre branches give the unrestricted bound 2m, closing every finite rank-six vertex; a free hull improves the coefficient to one.
+* [Two-kernel nonplane valuation](work/two-kernel-nonplane-valuation-bound.md): an intrinsic proof with arbitrary reflexive-hull generators gives the same universal finite-vertex bound.
+* [Smooth curve vertex degree](work/smooth-curve-vertex-degree-bound.md): the entire smooth connected curve base has automatic projection and section properties, degree at most 123 and Hodge sum at most 4674.
+* [Singular weak negative ray](work/singular-weak-negative-ray-escape.md): any singular normal rational weak del Pezzo prime forces a projective transition without a restriction-rank hypothesis.
+* [Neutral crossing ambient obstruction](work/neutral-crossing-ambient-normal-obstruction.md): nef normal bundles and the standard obstructed scroll exclude every neutral exact crossed elliptic tree.
+* [Cube-one section-ring trichotomy](work/cube-one-section-ring-trichotomy.md): every nef cube-one class has one, two or three first sections; the latter two cases determine the entire weighted ring.
+* [Stellar two-component integration](work/stellar-two-component-integration.md): an exact all-length flat family has two integral components and a locally smoothable hypersurface along the general common line.
+* [Vector zero Atiyah residue](work/vector-zero-atiyah-residue.md): every occupied vector has elliptic zeros carrying divisor classes; same-degree pencils force a common noncanonical zero curve.
+* [Single collar conormal cohomology](work/single-collar-conormal-cohomology.md): one boundary collar forbids global conormal extension and, under smooth nonrigidity, a real-analytic semipositive representative.
 * [Three generator spinor valuation](work/three-generator-spinor-valuation-bound.md): either hull with at most three generators gives the nonplane bound 2m and total charge 91,125; a nonsplit family has actual deep Veronese charge.
-* [Smooth vertex curve spinor defect](work/smooth-vertex-curve-spinor-defect.md): complementary curve cokernels give exact moving identities and, under an extra four-section hypothesis, separate bounds on volume or exceptional moving degree.
+* [Smooth vertex curve spinor defect](work/smooth-vertex-curve-spinor-defect.md): complementary curve cokernels give exact moving identities; the linked follow-up corrects the earlier four-section caveat and bounds the original degree.
 * [Normal weak full-restriction escape](work/normal-weak-full-restriction-escape.md): normal singular degree five escapes at full restriction rank; the A4 row is eliminated automatically.
 * [Elliptic-tree deformation branch](work/elliptic-tree-deformation-branch-obstruction.md): neutrality forces a reducible deformation germ; a single tail has a precise regular/obstructed gain dichotomy.
 * [Reducible Schoen cube-one transport](work/reducible-schoen-cube-one-small-transport.md): semistable fibre-product resolutions and compatible small smoothings have full minimum one, including (83,2)→(31,3).
