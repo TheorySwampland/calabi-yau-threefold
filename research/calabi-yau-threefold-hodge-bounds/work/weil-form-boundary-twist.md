@@ -1,5 +1,7 @@
 # A Weil form forces a boundary twist
 
+Batch-forty extension: [boundary scalar acyclicity](weil-boundary-acyclicity-and-collar-obstruction.md) holds for every actual nonzero isotropic Weil twist. The [boundary form structure](boundary-weil-form-structure.md) puts every occupied degree on one ray, bounds the one-form space by one, forces its invariant elliptic zero scheme and controls isolated cyclic indices. Boundary exclusion and form-free tensor production remain open.
+
 Date: 2026-10-16. Status: new exploration theorem, pending separate independent review. The proof extends the finite-section and Koszul arguments to genuine Weil twists. At an isolated singular point, a unit twisted pairing forces the local cyclic index cover of the twist to be smooth. This supplies the quotient charts needed for the final formal-neighbourhood and Atiyah argument; quotient singularities are not assumed at the outset.
 
 ## Result

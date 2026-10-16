@@ -2,7 +2,9 @@
 
 ## Status
 
-This note gives an unconditional bound for the ordinary order of a reduced curve ideal in terms of the length of a partition intersection. For a complete-intersection curve, it also proves the stronger sum-of-orders bound when one of the two subcurves is a complete intersection with a regular sequence of initial forms. This includes every subcurve contained in a smooth surface, without a reduced-tangent-cone hypothesis.
+This note proves that every partition of a reduced complete-intersection curve germ in a smooth threefold satisfies \(m\ge2\operatorname{ord}(I_C\cap I_D)-2\), where \(m\) is its intersection length. No hypothesis on either tangent cone is required. The proof combines ordinary orders of the two curve ideals, a small Hilbert-function bound, and the Artin Gorenstein property of their intersection algebra. In the global spinor-linkage budget, every non-complete-intersection vertex consequently has ordinary order at most twelve.
+
+For a reduced curve that is not a complete intersection, the weaker bound \(\operatorname{ord}(I_C\cap I_D)\le\lambda+1\) holds, where \(\lambda\) is the Loewy length of the intersection algebra. The stronger sum-of-orders inequality holds when one subcurve is a complete intersection with a regular sequence of initial forms; this includes every subcurve contained in a smooth surface.
 
 The unrestricted sum-of-orders inequality remains open in this exploration. None of the results below bounds the normalized order of an arbitrary deep Rees valuation. These are new research deductions pending independent mathematical review. The Artin Gorenstein property and the spinor-linkage setting are taken from [Artinian linkage and nonplane truncation](artinian-linkage-nonplane-truncation.md).
 
@@ -221,52 +223,169 @@ yu-xv=xz^N-y^4
 
 has order four with coefficients of order one. Every other pair of coefficients differs by a multiple of \((v,-u)\), whose entries have order at least two, so those linear coefficient terms cannot be removed. The initial forms \(x^2,xy\) fail to be a regular sequence. This is an obstruction to this proof, not a counterexample to the proposed general inequality.
 
-## Complete-intersection consequence
+## Arbitrary complete-intersection partition
 
-There is a modest unconditional refinement of (3) when \(W\) is a complete intersection:
+**Theorem.** If \(W\) is a reduced complete-intersection curve as in (9), then
 
 \[
-\boxed{
-h\le
-\begin{cases}
-1,&m=1,\\
-2,&m=2,\\
-m-1,&m\ge3.
-\end{cases}}
+\boxed{m\ge2h-2,\qquad
+h\le\left\lfloor\frac m2\right\rfloor+1.}
 \tag{22}
 \]
 
-Indeed, if \(\operatorname{edim}B\le2\), then \(K\) contains an element with a nonzero linear part. Because \(K=I_C+I_D\), at least one of \(I_C,I_D\) contains such an element. That subcurve lies in a smooth surface, so (12) gives \(h\le\lfloor m/2\rfloor+1\), which implies (22) in this case.
+Neither linked subcurve has to be a complete intersection, and none of the three tangent cones has to be reduced or Cohen–Macaulay.
 
-If \(\operatorname{edim}B=3\), its Hilbert function has initial entries \(1,3\), and a nonzero piece in every degree up to \(\lambda-1\). Thus \(m\ge\lambda+2\), and (3) gives \(h\le m-1\). This case requires \(m\ge4\), so the first two cases of (22) are already covered. The accepted Artin Gorenstein property in fact excludes length four with embedding dimension three, but that extra fact is not needed for (22).
-
-## Spinor application and remaining gap
-
-Return to the accepted spinor-linkage setting, with vertex ideal \(I\), linked union ideal \(J=(a,b)\subset I\), and local intersection length \(m>0\). If \(h_I=\operatorname{ord}_{\mathfrak n}I\), then \(h_I\le h\), and hence
+**Proof.** Interchange \(C,D\) so that
 
 \[
-h_I\le m+1
+r=\operatorname{ord}I_C\le s=\operatorname{ord}I_D.
 \tag{23}
 \]
 
-always, with the sharper case distinction (22). Under the global intersection budget \(\sum m_p\le22\), every non-complete-intersection vertex therefore has
+Choose elements of orders \(r,s\) in the two ideals. Their product belongs to \(I_CI_D\subset I_C\cap I_D=J\) and has order \(r+s\), since the associated graded ring of \(R\) is a polynomial domain. Thus
 
 \[
-\boxed{\operatorname{ord}_{\mathfrak n_p}I_p\le21.}
+h\le r+s.
 \tag{24}
 \]
 
-If one linked subcurve satisfies (11), the stronger bound is \(h_I\le\lfloor m/2\rfloor+1\), hence at most twelve under that budget. The corresponding local statement applies with arbitrary higher-order terms and arbitrary tangent behavior of the complete-intersection union.
+The algebra \(B\) is Artin Gorenstein by [geometric-linkage duality](artinian-linkage-nonplane-truncation.md#gorenstein-intersection-algebra). In particular, its socle has dimension one. The proof below uses this property, rather than assuming symmetry of its local Hilbert function.
 
-These conclusions concern the first ordinary order only. A Rees valuation above an infinitely near base point can have \(v(I)/v(\mathfrak n)\) much larger than \(\operatorname{ord}_{\mathfrak n}I\). Thus (24) does not establish the nonplane charge estimate proposed in the truncation note, and it does not bound the full vertex multiplicity. The still stronger unrestricted assertion
+If \(r=1\), the curve \(C\) lies in a smooth surface. The strict complete-intersection theorem (12) applies and gives \(m\ge\operatorname{ord}a+\operatorname{ord}b-2\ge2h-2\). Assume henceforth \(r\ge2\).
+
+Put \(A_C=R/I_C\), write \(\mathfrak m_C\) for its maximal ideal, and let
+
+\[
+H_C(n)=\dim_{\mathbb C}\mathfrak m_C^n/\mathfrak m_C^{n+1}.
+\tag{25}
+\]
+
+We first record two lower bounds for this Hilbert function. The curve ring \(A_C\) is one-dimensional Cohen–Macaulay. A sufficiently general linear form \(\ell\) is a parameter and a minimal reduction of \(\mathfrak m_C\). Hence its multiplicity satisfies
+
+\[
+e(A_C)=\ell_R R/(I_C,\ell)
+\ge\ell_{\mathbb C[[u,v]]}\mathbb C[[u,v]]/(u,v)^r
+=\binom{r+1}{2}.
+\tag{26}
+\]
+
+Here the inequality follows by reducing \(I_C\subset\mathfrak n^r\) modulo the linear form: its image in the regular two-dimensional quotient is contained in the \(r\)-th power of the maximal ideal. Also \(H_C(n)=\binom{n+2}{2}\) for \(0\le n<r\), and \(H_C(n)\) is eventually equal to \(e(A_C)\).
+
+For any standard graded algebra, Macaulay's growth theorem implies that
+
+\[
+H(n)\le n\quad\Longrightarrow\quad
+H(n+1)\le H(n),\qquad n\ge1.
+\tag{27}
+\]
+
+Indeed, if \(k=H(n)\le n\), its degree-\(n\) binomial expansion is the sum of \(k\) terms \(\binom jj\), so its Macaulay successor is again \(k\); the case \(k=0\) is immediate. Repeating the argument shows that all later values remain at most \(k\). This is only the growth theorem, as stated for example in [Chiantini–Migliore, Theorem 2.4(i)](https://arxiv.org/pdf/1403.1409#page=3), and does not require Gotzmann's persistence hypothesis or a Cohen–Macaulay associated graded ring.
+
+Applying (27) to \(\operatorname{gr}_{\mathfrak m_C}A_C\), its eventual value (26) gives
+
+\[
+\begin{aligned}
+r=2&\quad\Longrightarrow\quad H_C(n)\ge3\quad(n\ge1),\\
+r\ge3&\quad\Longrightarrow\quad H_C(n)\ge4\quad(n\ge2).
+\end{aligned}
+\tag{28}
+\]
+
+For the first assertion, \(H_C(1)=3\), and any later value at most two would force the eventual value to be at most two. For the second, \(H_C(2)=6\), and a value at most three in degree at least three would contradict \(e(A_C)\ge6\).
+
+Because \(I_D\subset\mathfrak n^s\), the quotient map \(A_C\to B\) gives
+
+\[
+B/\mathfrak m_B^s\simeq A_C/\mathfrak m_C^s.
+\tag{29}
+\]
+
+Consequently the two Hilbert functions agree in degrees \(0,\ldots,s-1\). If \(H_C(s-1)>1\), the maximal ideal power \(\mathfrak m_B^s\) cannot be zero: otherwise \(\mathfrak m_B^{s-1}\) would be a subspace of the socle of dimension greater than one. Thus, whenever this last Hilbert value exceeds one,
+
+\[
+m\ge\sum_{n=0}^{s-1}H_C(n)+1.
+\tag{30}
+\]
+
+If \(r=2\) and \(s\ge3\), equations (28)–(30) yield
+
+\[
+m\ge1+3(s-1)+1=3s-1
+\ge2(r+s)-2\ge2h-2.
+\tag{31}
+\]
+
+If \(s\ge r\ge3\), the full polynomial pieces below degree \(r\), followed by (28), instead give
+
+\[
+m\ge\binom{r+2}{3}+4(s-r)+1\ge2(r+s)-2\ge2h-2.
+\tag{32}
+\]
+
+For the middle inequality, the difference is
+
+\[
+\binom{r+2}{3}+2s-6r+3
+\ge\binom{r+2}{3}-4r+3>0\qquad(r\ge3).
+\tag{33}
+\]
+
+The final expression is one at \(r=3\), and its increment when \(r\) increases by one is \(\binom{r+2}{2}-4>0\).
+
+It remains to treat \(r=s=2\). Then \(K\subset\mathfrak n^2\), so \(B\) has embedding dimension three. An Artin Gorenstein algebra of embedding dimension three has length at least five: length four would force its square of the maximal ideal to vanish and give a three-dimensional socle. Since \(h\le4\) by (24), only \(h=4,m=5\) could violate (22).
+
+Suppose this last case occurs. The Hilbert function of \(B\) is necessarily \((1,3,1)\): its maximal ideal square has length one, and its cube is zero by Nakayama's lemma. In \(S=\mathbb C[x,y,z]\), let
+
+\[
+U=(I_C+\mathfrak n^3)/\mathfrak n^3\subset S_2,
+\qquad
+V=(I_D+\mathfrak n^3)/\mathfrak n^3\subset S_2.
+\tag{34}
+\]
+
+The degree-two part of the initial ideal of \(K\) is \(U+V\) and has dimension five. Hence \(\dim U+\dim V\ge5\). The span \(UV\subset S_4\) of products has
+
+\[
+\dim UV\ge\dim U+\dim V-1\ge4.
+\tag{35}
+\]
+
+For an elementary proof of the first inequality, choose bases of \(U,V\) with distinct leading monomials, in increasing monomial order. If the leading exponent lists are \(\alpha_1<\cdots<\alpha_u\) and \(\beta_1<\cdots<\beta_v\), the products with leading exponents
+
+\[
+\alpha_1+\beta_1<\cdots<\alpha_1+\beta_v
+<\alpha_2+\beta_v<\cdots<\alpha_u+\beta_v
+\]
+
+are linearly independent. There are \(u+v-1\) of them.
+
+On the other hand, \(I_CI_D\subset J\) implies \(UV\subset(J+\mathfrak n^5)/\mathfrak n^5\). As \(J=(a,b)\subset\mathfrak n^4\), this degree-four space is spanned by the degree-four parts of its two generators and has dimension at most two. This contradicts (35), excludes the last case, and proves (22). \(\square\)
+
+## Spinor application and remaining gap
+
+Return to the accepted spinor-linkage setting, with vertex ideal \(I\), linked union ideal \(J=(a,b)\subset I\), and local intersection length \(m>0\). If \(h_I=\operatorname{ord}_{\mathfrak n}I\), then \(h_I\le h\). The theorem therefore gives, without a tangent-cone hypothesis,
+
+\[
+h_I\le\left\lfloor\frac m2\right\rfloor+1.
+\tag{36}
+\]
+
+Under the global intersection budget \(\sum m_p\le22\), every non-complete-intersection vertex consequently has
+
+\[
+\boxed{\operatorname{ord}_{\mathfrak n_p}I_p\le12.}
+\tag{37}
+\]
+
+These conclusions concern the first ordinary order only. A Rees valuation above an infinitely near base point can have \(v(I)/v(\mathfrak n)\) much larger than \(\operatorname{ord}_{\mathfrak n}I\). Thus (37) does not establish the nonplane charge estimate proposed in the truncation note, and it does not bound the full vertex multiplicity. The still stronger unrestricted assertion
 
 \[
 \ell R/(I_C+I_D)\ge\operatorname{ord}a+\operatorname{ord}b-2
-\tag{25}
+\tag{38}
 \]
 
 has neither been proved nor disproved here when both subcurves evade the strict complete-intersection hypothesis. The nonreduced tangent-cone cancellation in (20)–(21) identifies one place where the present determinant proof stops.
 
 ## Provenance
 
-The unconditional bound (3) is an elementary argument with the conductor of the component partition, linear monomial syzygies, and normalized branch valuations. The stronger result (12) was developed in a collaborating calculation of filtered linkage. The examples (8) and (20)–(21) are direct symbolic identities. No computer-algebra output or classification theorem is needed for these proofs. Exploratory literature searches on linked ideals, fiber products, and connected sums did not supply the unrestricted inequality (25), and no such literature claim is being made.
+The unconditional bound (3) is an elementary argument with the conductor of the component partition, linear monomial syzygies, and normalized branch valuations. The sum-of-orders result (12) was developed in a collaborating calculation of filtered linkage. The unrestricted complete-intersection theorem (22) uses multiplicity of a general linear section, the elementary consequence (27) of Macaulay's growth theorem, the Artin Gorenstein socle, and a product-space dimension estimate. These deductions do not use a classification theorem or computer-algebra output. The examples (8) and (20)–(21) are direct symbolic identities. Exploratory literature searches on linked ideals, fiber products, and connected sums did not supply the unrestricted sum-of-orders inequality (38), and no such literature claim is being made.

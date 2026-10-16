@@ -1,5 +1,7 @@
 # Four-component integration of the stellar chain
 
+Batch-forty advance: [the global cusp compatibility calculation](stellar-global-cusp-compatibility.md) integrates a compatible pair of transverse directions and merges two of the four components into one, giving degrees 48,12,4(k+1). The exact two-weight obstruction and flat family do not establish unrestricted global smoothability.
+
 Date: 2026-10-16. Status: new explicit intrinsic flat family and local boundary model, pending independent mathematical review.
 
 ## Result

@@ -1,5 +1,7 @@
 # A cube-one Schoen flop and its section ring
 
+Batch-forty extension: [projective semistable Schoen resolutions](reducible-schoen-cube-one-small-transport.md) also have full movable minimum one, including reducible and common singular fibres. A klt contraction replaces the old supporting-divisor argument, and compatible partial nodal contractions and their smoothings preserve minimum one. The old compact pair is excluded from direct identification with this fibre-product class by Euler number.
+
 ## Result and scope
 
 Let \(X=B_1\times_{\mathbb P^1}B_2\) be a general smooth Schoen threefold. Assume that the rational elliptic surfaces have sections, only irreducible nodal singular fibres, and disjoint discriminant sets. A single projective ordinary flop produces a smooth Calabi–Yau model \(X^+\) with an integral nef line bundle \(L\) satisfying

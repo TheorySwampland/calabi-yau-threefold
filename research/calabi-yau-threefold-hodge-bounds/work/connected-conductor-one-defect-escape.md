@@ -1,5 +1,7 @@
 # Connected-conductor one-defect escape
 
+Batch-forty companion: [normal weak full restriction](normal-weak-full-restriction-escape.md) gives actual escape for singular normal degree-five models at full rank and eliminates A4 automatically. The nonnormal theorem below is unchanged. Remaining normal rank-defect rows and the smooth full-rank block are listed in the new note.
+
 The last nonnormal degree-five restriction defect also admits an actual projective small transition. The missing direction can be retained as one explicit numerical relation throughout the flops. Its coefficients either expose a connected small fibre immediately, or make three disjoint ordinary curves a basis of the relative cone. Flopping one of those three curves then exposes a connected pair.
 
 Together with the two branches already settled in [the conductor-flop note](degree-five-conductor-flop-escape.md), this removes the nonnormal anticanonical model from the relative-nef single-prime obstruction. The normal weak degree-five branch and the global production of the required contraction remain open. These are new research deductions pending separate mathematical review.

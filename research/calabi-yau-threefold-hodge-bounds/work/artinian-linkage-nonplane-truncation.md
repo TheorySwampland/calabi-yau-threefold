@@ -1,5 +1,7 @@
 # Artinian linkage and nonplane truncation
 
+Batch-forty advance: [every reduced CI partition](linked-curve-order-bound.md#arbitrary-complete-intersection-partition) now satisfies m≥2h−2, with no tangent-cone condition, so ordinary vertex order is at most twelve. The [three-generator theorem](three-generator-spinor-valuation-bound.md) separately controls deep nonplane valuations when either hull has at most three generators. The general unequal-order inequality and the both-hulls-at-least-four case remain open.
+
 Batch-thirty-nine advance: the [linked curve order theorem](linked-curve-order-bound.md) proves ord(I_C∩I_D)≤λ+1 and ordinary vertex order at most twenty-one in the global budget. If one linked subcurve is a strict complete intersection, including every planar subcurve, it proves m≥ord(a)+ord(b)−2. These are ordinary-order statements and do not complete the arbitrary deep nonplane valuation estimate.
 
 ## Status

@@ -1,5 +1,7 @@
 # An elliptic tail with positive gain on every smoothing branch
 
+Batch-forty extension: [general elliptic trees](elliptic-tree-deformation-branch-obstruction.md) have neutrality only on a reducible reduced deformation base. For one rational tail, smoothability forces tangent dimension d+1 and a surjective local smoothing map; regularity gives gain one, obstruction gives neutrality with a distinct smoothing component. The regular example below is unchanged.
+
 ## Result and scope
 
 There is an actual projective strict Calabi–Yau transition

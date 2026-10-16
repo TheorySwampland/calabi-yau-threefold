@@ -1,5 +1,7 @@
 # Collar excision and determinant cohomology
 
+Batch-forty completion of the determinant obstruction: [actual boundary Weil twists are fully acyclic](weil-boundary-acyclicity-and-collar-obstruction.md). This contradicts the nonzero H²(Y,G) constructed below for every remaining boundary determinant. Consequently the common collar line cannot extend globally on all active overlaps, even for non-Cartier G and nonquotient isolated points. The smooth-collar hypothesis remains extra.
+
 ## Status
 
 This is a new conditional deduction in batch thirty-nine. The arguments below are complete as written and await independent review. They do not supply smooth representatives or extend a local foliation.
