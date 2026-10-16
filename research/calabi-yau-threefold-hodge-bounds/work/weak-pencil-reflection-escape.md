@@ -1,5 +1,7 @@
 # Weak pencil reflection escape
 
+Batch-forty-three local advance: [the weak-point deformation note](weak-point-pfaffian-smoothing-topology.md) records the actual local Pfaffian deformation structure and the conditional gain of a full smoothing. The absent-five-pencil branch below still requires a global smoothing implication; local smoothability or an unobstructed deformation base alone does not supply it.
+
 For a smooth weak degree-five exceptional surface of anticanonical type \(A_1\) or \(2A_1\), a lifted pencil still produces an actual small transition. The useful supporting divisor may become nef only after flopping an anticanonical node. Its restriction changes by the root reflection, which permutes the five pencil classes.
 
 This handles every lifted-pencil branch of the remaining restriction-defect configurations. The branch in which none of the five pencil vectors belongs to the actual restriction image remains open.

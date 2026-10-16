@@ -4,6 +4,15 @@ The task instruction is [ENTRY.md](ENTRY.md), which must be read in full when re
 
 * [Current result](output/result.md): strongest supported conclusions and remaining obstruction.
 * [Continuation record](work/continuation.md): research direction, status, and next action.
+* [Hyperplane spinor rank-six production](work/hyperplane-spinor-rank-six-production.md): c₂H−H³>48 guarantees genuine rank six without a vertex hypothesis, and a smooth (2,4) example makes the threshold sharp.
+* [Nonreduced lci curve descent](work/nonreduced-lci-vertex-cycle-descent.md): an entire lci vertex above the four-section bound admits strict weighted curve-cycle descent, including nilpotent structure.
+* [Stationary non-lci evaluation](work/stationary-three-generator-curve-evaluation.md): five no-subpencil sections can have full colength six while every optimal four-section choice has colength seven.
+* [Weak point deformation](work/weak-point-pfaffian-smoothing-topology.md): the actual weak degree-five point has the local deformation and conditional smoothing invariants recorded in the note.
+* [Elliptic quartic point-blowup obstruction](work/elliptic-quartic-point-blowup-obstruction.md): global quintic equations exclude a low-degree elliptic branch attached once in a finite point blowup of projective four-space.
+* [Cube-one character descent](work/cube-one-character-descent-hyperconifold.md): character cancellation transports a one-section cube-one class to a simply connected hyperconifold resolution with full minimum one.
+* [Stellar endpoint local ring](work/stellar-endpoint-local-ring.md): the degree-68 fibre has an explicit endpoint ring and an entire singular line with a degree-five genus-one transverse tangent cone.
+* [Canonical elliptic vector linearization](work/canonical-vector-elliptic-linearization.md): normal derivative isolates the possible nilpotent residue, and mixed numerical twists agree up to actual torsion.
+* [Collar Chern restriction](work/collar-chern-restriction.md): the HYM estimates force vanishing rational c₂ restriction and first Pontryagin class on every active compact collar level.
 * [Integral lci curve vertex](work/integral-lci-curve-vertex-degree-bound.md): the entire reduced integral lci curve, including singular curves, retains degree at most 123; reducible multiplication defects are explicit.
 * [Small-section curve vertex](work/small-section-curve-vertex-bound.md): arbitrary reduced lci curves obey d≤147+24q; one four-section hull gives d≤147 even for disconnected support.
 * [Global section quadric regeneration](work/global-section-quadric-regeneration.md): five sections create actual rank-six quadrics, remove every movable curve and extend the integral bound to rank five.

@@ -1,5 +1,7 @@
 # Excluding neutral crossing trees in projective-three-space bundles
 
+Batch-forty-three different ambient: the [point-blowup obstruction](elliptic-quartic-point-blowup-obstruction.md) excludes a smooth degree-at-most-four elliptic branch attached once in an integral anticanonical target in a finite distinct-point blowup of ℙ⁴. Higher valences and higher-degree or singular elliptic images remain open.
+
 ## Result and scope
 
 Let

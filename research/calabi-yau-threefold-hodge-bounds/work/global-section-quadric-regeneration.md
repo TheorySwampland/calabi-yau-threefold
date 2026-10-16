@@ -1,5 +1,7 @@
 # Global section quadric regeneration
 
+Batch-forty-three completion: the [hyperplane spinor theorem](hyperplane-spinor-rank-six-production.md) guarantees genuine rank six whenever c₂H−H³>48, with no vertex condition. Its general surface estimate treats both four-section hulls even with arbitrary curve/point defects. The [nonreduced lci descent](nonreduced-lci-vertex-cycle-descent.md) lowers weighted curve degree, while the [stationary non-lci example](stationary-three-generator-curve-evaluation.md) shows why that descent does not automatically iterate.
+
 Date: 2026-10-16. Status: new deductions pending independent mathematical review. This note constructs new rank-six quadrics from full spinor section spaces. It also removes the rank-five qualification from the integral lci curve-vertex degree bound. It does not prove that every low-rank quadric can be replaced by one with a finite vertex.
 
 ## Result

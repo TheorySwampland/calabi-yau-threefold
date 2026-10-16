@@ -1,5 +1,7 @@
 # Zero Lelong number and occupied foliation canonicity
 
+Batch-forty-three consequence: [elliptic normal linearization](canonical-vector-elliptic-linearization.md) forces the restricted vector twist to have order at most two and confines possible nilpotent residue to rank-one normal-derivative components. In the mixed configuration A≡B and A−B is torsion. The remaining configurations are not excluded.
+
 Date: 2026-10-16. Status: new exploration deduction, pending separate independent review. This note uses the accepted zero-Lelong theorem as an input and proves a new discrepancy criterion. Combined with an Atiyah lifting argument on elliptic curves, the criterion excludes two occupied vectors of arbitrary actual Weil degrees.
 
 ## Result

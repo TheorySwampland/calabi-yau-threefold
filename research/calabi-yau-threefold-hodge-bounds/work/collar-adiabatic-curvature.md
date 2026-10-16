@@ -1,5 +1,7 @@
 # Collar adiabatic curvature
 
+Batch-forty-three topological consequence: the [collar Chern restriction theorem](collar-chern-restriction.md) uses these estimates to prove c₂(X)|_H=p₁(TH)=0 over ℚ and ℝ on each active compact collar level. The argument removes uncontrolled transverse curvature by wedging with dh; it does not require metric or gauge convergence or give global extension.
+
 ## Status
 
 This batch-42 note gives a new quantitative consequence of a smooth representative of a boundary class, and a stronger consequence on a localized holomorphic collar. The arguments are complete below, pending independent review. Accepted endpoint and collar inputs are not re-audited.

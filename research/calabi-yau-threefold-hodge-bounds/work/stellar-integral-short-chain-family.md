@@ -1,5 +1,7 @@
 # Integral short-chain family
 
+Batch-forty-three local description: the [degree-68 endpoint ring](stellar-endpoint-local-ring.md) shows that an entire line, not just its endpoints, remains singular. Its generic transverse full tangent cone is a degree-five genus-one cycle of a conic and three lines. Exact local equations are recorded, but smoothability is still undecided.
+
 Date: 2026-10-16. Status: exact global families with integral nonzero fibers, pending independent mathematical review.
 
 ## Result

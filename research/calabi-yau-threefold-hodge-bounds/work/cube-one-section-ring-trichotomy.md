@@ -1,5 +1,7 @@
 # A section-ring trichotomy for nef cube one
 
+Batch-forty-three transport: [character descent through a hyperconifold](cube-one-character-descent-hyperconifold.md) realizes the h⁰=1 row on a simply connected (5,20) threefold with torsion-free Picard group and full movable minimum one. The inherited Cartier class is selected by a simultaneous stabilizer-character condition; this does not classify every one-section model.
+
 Batch-forty-two realization: the [classical quintic C₅ quotient](godeaux-cube-one-quintic-quotient.md) supplies an actual h⁰=1 example, with smooth Godeaux first divisor, Hodge pair (1,21), complete invariant section ring and full spectrum minimum one. This resolves existence of the row; general classification remains open.
 
 ## Result and scope

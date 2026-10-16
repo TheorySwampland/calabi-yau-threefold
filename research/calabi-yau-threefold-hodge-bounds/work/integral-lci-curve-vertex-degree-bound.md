@@ -1,5 +1,7 @@
 # Integral lci curve vertex degree bound
 
+Batch-forty-three extension: [nonreduced lci structure and descent](nonreduced-lci-vertex-cycle-descent.md) retain the scheme-theoretic identities without reducedness and produce a strictly smaller weighted vertex cycle above d+3s=48. The new vertex need not remain lci; this does not prove a bound for every nonreduced curve.
+
 ## Result
 
 Let \(X\) be a smooth strict projective Calabi–Yau threefold with \(\operatorname{Pic}(X)=\mathbb Z[H]\), where \(H\) is primitive and very ample. Suppose its complete embedding lies on a rank-six quadric and the entire scheme-theoretic vertex intersection is a nonempty reduced integral locally complete-intersection curve \(C\). If \(c_2(X)H\ge2H^3\), then
