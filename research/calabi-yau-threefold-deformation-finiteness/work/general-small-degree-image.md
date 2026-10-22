@@ -2,6 +2,8 @@
 
 Date: 2026-10-23. Status: a derived general image-degree inequality and unconditional bounds for primitive maps of degree at least five. Independent review remains pending. The unrestricted deformation-finiteness problem remains unresolved.
 
+Subsequent update: the [moving-degree and surface-contraction argument](general-low-degree-pencil.md) strengthens the image bound in the Calabi–Yau setting to \(a\ge2s-28\). It bounds degree four as well, with \(H^3\le336-2c-3\ell\), and gives \(c+2\ell\le168\) in degree three. The theorem below remains valid in its broader \(q=0\) setting without \(K_X\sim0\).
+
 The [small-degree hull argument](general-small-degree-hull.md) has a direct three-dimensional version. When the source dominates the variety of small degree, irregularity zero passes to its resolution immediately. This removes the need to construct a containing fourfold and bounds the degree-five and degree-six primitive-map branches themselves.
 
 ## Image-deficit theorem

@@ -4,6 +4,8 @@ Date: 2026-10-23.
 
 Status: derived results, subject to independent mathematical review. The established flop, boundedness, numerical semiampleness, and local-cone inputs of the preceding notes are used without a new audit. The unrestricted finiteness target remains unresolved.
 
+Subsequent update: [rational-span volume selection](general-boundary-volume-selection.md) extends the bounded-polarization argument to inward simultaneous approximation. Under finite birational group, bounded-volume approximants force an identically zero Chern functional when the minimal rational span meets the movable interior. Cubic-field directions give a rank-three criterion; higher-rank common-scale decay is obstructed by a quadratic volume lower bound.
+
 ## Result
 
 There are three advances beyond the [actual-wall formula and local fibration theorem](general-chern-chamber-selection.md).

@@ -2,6 +2,8 @@
 
 Date: 2026-10-23. Status: a derived volume theorem from a pencil on the resolution of a general primitive section, valid for every generically finite complete primitive map. The argument permits a nonnormal section and a pencil that does not descend through its conductor. Existence of a uniformly bounded-genus pencil remains unproved, and unrestricted deformation finiteness remains unresolved.
 
+Subsequent update: retaining the moving degree in the mixed-intersection proof gives the [image-pencil bound](general-low-degree-pencil.md) \(a<8b\). Combined with a surface contraction argument it yields \(a\ge2s-28\), bounds map degree at least four, and gives a total base defect at most 84 in degree three. The [nonfree involution theorem](general-primitive-section-pencil.md) gives the sharper defect bound 20 in degree two. The ambient identities below apply to both newly controlled budgets.
+
 Let \(X\) belong to the strict smooth projective Calabi–Yau threefold class of the [input](../input/56-calabi-yau-threefold-deformation-finiteness.md), with \(\rho(X)=1\). Let \(H\) generate its integral numerical divisor lattice and be ample. Put
 
 \[

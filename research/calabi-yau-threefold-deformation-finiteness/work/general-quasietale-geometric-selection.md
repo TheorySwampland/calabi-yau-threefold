@@ -2,6 +2,8 @@
 
 Date: 2026-10-23. Status: a uniform bound on finite étale covers of the quotient section and resolution, a ramification identity from the self-dual Ulrich sheaf, and an improved conditional primitive-volume bound. Independent review remains pending. The unrestricted deformation-finiteness question remains unresolved.
 
+Subsequent update: [the Ulrich Chow calculation](general-ulrich-pencil-realization.md) identifies finite-center corank with restricted module length and bounds the resulting rational projection degree by matrix rank. General triple-section degenerations have rank at least \(2s-2\) in the residual range, and full symmetric monodromy obstructs selecting a small subset of their diagonal summands. A special geometric configuration is still needed to realize a bounded pencil.
+
 These arguments use the actual smooth cover and its canonical surface sections. They apply across the residual Chern-pairing range; they do not assume that a quadratic hull exists for every higher quadratic deficit.
 
 ## Setting

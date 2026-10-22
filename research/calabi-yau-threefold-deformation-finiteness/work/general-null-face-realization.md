@@ -2,6 +2,8 @@
 
 Date: 2026-10-23. Status: derived finite-support, rational-selection, and birational-reduction results; independent mathematical review remains pending. The unrestricted deformation-finiteness problem remains unresolved.
 
+Subsequent update: [the canonical-target comparison](general-canonical-null-selection.md) proves that the surviving negative-Chern prime in the transverse \(\nu=2\) branch is fully null for the nef class. It therefore strengthens rational selection when no such prime exists. An explicit projective canonical target also has a movable Cartier class of Chern degree \(-16\) and primes with degrees unbounded below, so the smooth Chern induction cannot be extended to its entire movable cone. The singular-curve annihilator remains a narrower open continuation.
+
 ## Result
 
 Let \(X\) be a smooth projective strict Calabi–Yau threefold, and write

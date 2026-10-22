@@ -2,6 +2,8 @@
 
 Date: 2026-10-23. Status: a derived rank-one estimate, including a normalization version for an integral semi-log-canonical section. Independent review remains pending. The unrestricted deformation-finiteness question remains unresolved.
 
+Subsequent update: the [moving-degree form of the Gram argument](general-low-degree-pencil.md#a-moving-degree-inequality) proves \(M^3<8(M|_{D'}\cdot Q)\) before any genus substitution. A pencil of hyperplane degree \(b\) on a general image surface consequently gives \(\deg V<8b\), with the cover degree cancelling. Surface contraction then bounds all map degrees at least four. This strengthens the numerical selector without assuming new pencils exist.
+
 Let \(X\) be a smooth connected complex projective threefold, let \(\rho(X)=1\), and let \(H\) be an ample Cartier divisor whose numerical class generates the integral numerical divisor lattice. Put \(d=H^3\). Primitivity is essential to the stability argument below. The kernel construction itself does not require \(K_X=0\).
 
 ## Stable kernel
@@ -209,4 +211,4 @@ In particular \(g\ge2\). This estimate requires no absolute bound on the base de
 \tag{22}
 \]
 
-A bounded-genus fibration on the resolution of a general primitive section therefore gives a uniform volume bound, for every generically finite complete map and without freeness or conductor descent. Existence of that fibration remains the required geometric input. Separately, the complete-image theorem already bounds all map degrees at least five without that input, giving \(H^3\le246\) in the nonfree degree-five case and \(H^3\le84\) in the nonfree degree-six case. The remaining unbounded primitive-map degree is at most four. None of these arguments establishes a universal primitive volume bound or the original deformation-finiteness proposition.
+A bounded-genus fibration on the resolution of a general primitive section therefore gives a uniform volume bound, for every generically finite complete map and without freeness or conductor descent. Existence of that fibration remains the required geometric input. Separately, the complete-image theorem already bounds all map degrees at least five without that input, giving \(H^3\le246\) in the nonfree degree-five case and \(H^3\le84\) in the nonfree degree-six case. The later moving-degree argument further reduces the remaining unbounded primitive-map degree to at most three. None of these arguments establishes a universal primitive volume bound or the original deformation-finiteness proposition.

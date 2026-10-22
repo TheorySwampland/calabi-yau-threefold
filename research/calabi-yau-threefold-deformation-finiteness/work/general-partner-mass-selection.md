@@ -1,5 +1,7 @@
 # Geometric obstruction to partner mass descent
 
+Subsequent update: [generic family mass descent](general-family-mass-descent.md) proves uniqueness of a simple middle object for a very general common-heart HN cut with fixed factors. Surface-source spherical twists cannot delete their own stable heads, and actual curve-ideal equivalences give explicit Ext cancellation and an intersection-length bound. These refinements leave the global optimized-mass selector open.
+
 ## Scope
 
 The optimized point-image height in [general-partner-conjugacy-bound.md](general-partner-conjugacy-bound.md) has an attained minimum and finite sublevel sets under the stated full-support and mass–Hom hypotheses. The missing assertion remains a uniform upper bound over the geometric Fourier–Mukai partners of a fixed strict Calabi–Yau threefold. This note does not establish that bound or construct partners with divergent optimized height.
