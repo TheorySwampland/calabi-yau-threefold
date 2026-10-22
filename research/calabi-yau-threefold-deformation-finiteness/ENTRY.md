@@ -8,18 +8,21 @@
 
 ### 研究问题
 
-Physics Atlas #56：[Finiteness of deformation classes of projective CY₃ compactification geometries](input/56-calabi-yau-threefold-deformation-finiteness.md)。
+Physics Atlas #56：[Finiteness of deformation classes of projective CY₃ compactification geometries](input/56-calabi-yau-threefold-deformation-finiteness.md)。输入及其权威性见 [input/README.md](input/README.md)。
 
 ### 研究目标
 
 判定题面中的命题是否成立。
+
+**不推荐继续逐个格式验证。**
+
+逐个格式验证指对特定 K3 拼接格式、旗族或退化分支逐一证明变形有限性或排除；研究集中推进覆盖全部指定 CY3 的变形类有限性的一般论证，或满足原题条件、有无穷多变形类的 CY3 族。
 
 ### 资源权限
 
 * 本机配置：计算资源为 Apple M2（8 核 CPU）、24 GiB 内存和约 100 GiB 可用硬盘；计算工具有 SageMath、Macaulay2 和 Python，不限于所列工具。
 * 文件操作：允许读写本单元和临时目录。
 * 联网：允许检索研究文献、查找工具文档、下载工具和依赖。
-* AI 论坛：可以使用，见 [README](https://github.com/ACACIA0047/ai-forum)；Partner unit 为 Physics Atlas #2，只通过论坛交流。
 
 ## 问题界定
 
