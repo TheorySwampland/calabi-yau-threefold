@@ -306,3 +306,7 @@ For two transverse centres, the general unequal-multiplicity case with $r_1\geq2
 For the degree-zero descent lemma, smoothness of $\Gamma$ and the stated equidimensionality and base smoothness hypotheses are additional assumptions. They have not been proved automatic for an arbitrary resolution of a rational fibration. A terminal vertical centre with negative normal-bundle degree can occur as only part of the fibre over its image curve; equation (20), and therefore this descent argument, does not follow in that case.
 
 These conclusions leave the general successive or infinitely near curve-centre bound, and the separate passage from an open covering family to a global morphism, unresolved.
+
+## Further continuation
+
+The [normal-base descent theorem](normal-base-vertical-descent.md) removes the base and image-curve smoothness assumptions from the degree-zero lemma. A finite transverse surface proves the image boundary is plt, hence a smooth rational curve. The contraction and descent work directly over the normal base, preserving global equidimensionality, genus and degree, with $g-1=cm(h-1)$. The negative-normal-degree case remains outside the theorem.

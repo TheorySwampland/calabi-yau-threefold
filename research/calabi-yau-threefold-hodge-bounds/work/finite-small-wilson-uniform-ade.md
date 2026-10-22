@@ -230,3 +230,7 @@ This strengthens the elliptic part of the terminal class in [positive-genus-rank
 ## Follow-up
 
 The [global disconnected extension](finite-small-wilson-deformation-neutrality.md) now removes the connectedness restriction from the all-smoothing conclusion. A root-local-system Gysin calculation and a filtered transverse-deformation calculation bound the full tangent dimension by the dimension of the existing natural component, making the entire target deformation germ smooth and irreducible. All sufficiently small smoothings of the simultaneous contraction preserve both source Hodge numbers.
+
+## Further continuation
+
+This geometry also supports the [full finite-small Chern budget](finite-small-wilson-chern-budget.md), including diagram monodromy and nonnormal roots. The root rank is at most $4c_2H/3$ for integral ample $H$, or $4c_2H/9$ for very ample $H$. The [generic-root-free theorem](generic-root-free-representative.md) separately removes all actual positive-genus SQM-conic roots at a very general deformation representative, without lowering its Picard rank.

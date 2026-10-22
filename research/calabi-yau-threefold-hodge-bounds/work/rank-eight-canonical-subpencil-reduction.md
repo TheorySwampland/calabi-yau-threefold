@@ -175,3 +175,7 @@ in that same no-low-rank branch. No local bound on $\lambda$ is assumed in deriv
 The argument uses a saturated line subsheaf on a smooth product surface and the exact determinant $K_S$. A divisorially corrected bundle with determinant $K_S-D$ does not satisfy the self-duality in (2), so the theorem is not transferred to that case without a new cohomological argument. It does apply after a qualifying triality descent has replaced a clean curve by the finite lci points covered above.
 
 The conclusion is a general reduction of the small-ruling branch to actual lower-rank relations. The rank-five alternative, arbitrary vertices of those new relations, and the possibility that both ruling degrees grow linearly with $d$ remain open. Neither primitive birationality nor the new linear bound has yet forced the tangent-selection hypothesis or a halfspinor evaluation-escape section. Thus this note supplies no unrestricted upper bound for the ruling degrees or for the Hodge sum.
+
+## Further continuation
+
+The [divisorial correction theorem](rank-eight-divisorial-subpencil-reduction.md) now treats determinant $K_S-D$, with an explicit curve-cohomology correction bounded by the total degree of $D$. Degree at most two permits correction fourteen even for nonreduced support. The products are multiplied by the defining section of $D$ before lifting to the original ambient polarization; a smooth product surface remains required.

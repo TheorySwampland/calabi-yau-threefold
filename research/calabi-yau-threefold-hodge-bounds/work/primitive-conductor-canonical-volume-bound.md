@@ -107,3 +107,7 @@ $$
 The function on the left is increasing for $0\le e<d/2$. If $e\ge3$, it is at least $3-9/d>5/2$ because $d\ge730>18$. This proves (3). Substituting $e=1,2$ in (2), and using the integral congruence $c-2d\in4\mathbf Z$, gives the stated bounds $24$ and $8$.
 
 For comparison, the existence of any conductor component of degree greater than two forces $e\ge3$ and hence $c\le2d-8$ in this degree range. The multi-sheeted branch therefore remains only on that side of the Chern inequality. Order-one base curves, isolated base points, and noncanonical normal singularities are not controlled by (3); nor is the thickness of the full base ideal bounded by the degree of its reduced conductor.
+
+## Further continuation
+
+The [Castelnuovo follow-up](primitive-castelnuovo-pencil-descent.md) strengthens the range $d\ge730,c\ge2d$: the canonical resolution is regular, a normal section is Du Val, and $c-2d\le32$. Conductor degree one sharpens this to sixteen; degree two forces $c=2d$, canonical-volume deficit eight and a precise reduced isotropic boundary. A free genus-at-most-four pencil is excluded by bounded-degree conductor descent and extension to the threefold.

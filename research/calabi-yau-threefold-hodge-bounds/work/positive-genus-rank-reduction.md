@@ -100,3 +100,7 @@ What remains is a bound for the terminal class, or a further rank-lowering mecha
 ## Finite-small follow-up
 
 The [uniform-ADE theorem](finite-small-wilson-uniform-ade.md) and [global deformation-neutrality theorem](finite-small-wilson-deformation-neutrality.md) now treat every finite-small simultaneous contraction: its image curves are disjoint smooth elliptic curves with uniform ADE type, and all sufficiently small smoothing components preserve both Hodge numbers. Thus choosing an alternative component at this contraction does not produce a rank-lowering smooth endpoint. The terminal root-free or elliptic class and its unrestricted rank remain open.
+
+## Further continuation
+
+The [generic-root-free representative theorem](generic-root-free-representative.md) now lets the terminal chain end in $\mathcal R_0$, with no positive-genus conic roots on any flop model of that selected fibre. The final smooth deformation preserves rank and both Hodge numbers, so the original Hodge-monotone inequality and transition-count bound are unchanged. Roots may return at special representatives in the same terminal deformation class.

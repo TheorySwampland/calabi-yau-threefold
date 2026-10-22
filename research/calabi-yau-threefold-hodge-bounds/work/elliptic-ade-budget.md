@@ -144,3 +144,7 @@ c\geq\frac94N,
 \]
 
 which proves (1). The result controls independent numerical rank for the specified intersecting elliptic configurations. Monodromy, nonnormal components, singular ruling fibres, and intersections supported over special base points remain outside this statement.
+
+## Further continuation
+
+The [full finite-small extension](finite-small-wilson-chern-budget.md) now proves the same very-ample constant for every finite-small configuration. Uniform geometry removes special-point enhancements; the elliptic monodromy image is cyclic of order at most three, and the split formal cover retains the required degree charges for all folded and nonnormal cases. An integral ample polarization gives the weaker general constant $4/3$.

@@ -210,3 +210,7 @@ The theorem separates every pair of distinct points in $U_3$. Hence the complete
 The [minimum-volume replacement](section-preserving-volume-replacement.md) already removes every fixed divisor from a high-volume selected system. The present result additionally removes every higher-degree or lower-dimensional complete-map alternative once $v_X\ge730$, at arbitrary Picard rank. The no-fibration hypothesis is a legitimate reduction because the fibred birational saturation is already bounded in the accepted input.
 
 The surviving selector is therefore an actual integral nef big divisor of minimum positive movable volume, with no fixed divisor and a birational complete map. The argument leaves its possible base curves and the singularities of the projective image uncontrolled. It neither makes the map a proper morphism nor supplies a uniformly bounded positive integral movable volume in this degree-one branch. Those are the remaining implications needed to reach the unrestricted Hodge conclusion by this route.
+
+## Further continuation
+
+The [degree-one normalization theorem](degree-one-normalization-base-obstruction.md) now makes this remaining base issue explicit: freeness is equivalent to equality of the normalized first-image and full section rings in degree four. A nonfree first image extracts a divisor carrying positive canonical order, and its smaller hyperplane cube is therefore not an eligible crepant minimum-volume replacement. Freeness cannot be repaired by another smooth nef flop trace.
