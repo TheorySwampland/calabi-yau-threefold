@@ -2,6 +2,8 @@
 
 Date: 2026-10-22. Status: application of classical basepoint-freeness and surface inequalities, with a correction to the numerical frontier of the preceding batch. No novelty is claimed for the Chern bound. The effect on the new jet route is a research deduction, pending separate review.
 
+Current strengthening, 2026-10-22: [the stable-section argument](primitive-stable-section-exceptional-surface.md) proves $c_2(X)L\le10L^3+24$ for every ample Cartier divisor, including cube one and without a freeness or Picard-rank hypothesis. The exclusions proved below remain valid; their older coefficient is no longer the strongest arbitrary-ample estimate.
+
 ## Result
 
 Let $X$ be a target threefold and let $L$ be any ample Cartier divisor. Put

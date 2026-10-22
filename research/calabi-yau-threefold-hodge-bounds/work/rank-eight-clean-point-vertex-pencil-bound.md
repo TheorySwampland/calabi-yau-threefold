@@ -2,6 +2,8 @@
 
 Research date: 2026-10-22. Status: new deduction, pending separate mathematical review. This note extends the [vertex-free pencil bound](rank-eight-ruling-pencil-extension-bound.md) to a rank-eight coordinate system whose entire base scheme consists of reduced isolated points. The local halfspinor singularity contributes one unit to a surface Chern number and exactly one unit to the five-section cokernel, so the number of vertices requires no separate bound.
 
+The separate [clean curve theorem](rank-eight-clean-curve-vertex-correction.md) treats a smooth connected curve base; its class with $HC\le2$ and a blowup embedded in $Q^6$ has a uniform Hodge bound. The [complete-base thickness theorem](rank-eight-complete-base-thickness-bound.md) allows arbitrary curve multiplicities only with additional hypotheses: the coordinate base is the birational complete system's base, it is locally a complete intersection, a smooth product surface exists, and every reduced component has degree at most two. Its bound still depends on the ruling charge $a$. Neither curve theorem asserts an extension to arbitrary nonreduced isolated point bases.
+
 ## Result
 
 Let $X$ be a smooth connected projective threefold. Suppose eight independent sections of an ample line bundle $H$ satisfy a nondegenerate quadratic relation and have base scheme

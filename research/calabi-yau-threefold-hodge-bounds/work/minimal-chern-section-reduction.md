@@ -1,0 +1,151 @@
+# Section geometry of a minimal Chern class
+
+Date: 2026-10-22. Status: new deductions from the accepted smooth movable termination, Chern envelope, prime-divisor floor and nef-volume equality criterion. Unchanged inputs are used without a new audit. The result supplies uniform bounded-volume branches for an actual Chern-minimizing divisor, but does not bound its Chern degree in the remaining branch.
+
+## Result
+
+Work in the residual class of smooth strict projective Calabi–Yau threefolds with $\rho>36$ and with no fibred smooth flop model. Write
+
+$$
+\kappa(D)=\min_j c_2(X_j)D_j
+$$
+
+for the intrinsic Chern value on an integral closed movable class. Every nonzero such class has a big nef endpoint and a positive even value of $\kappa$. Let
+
+$$
+m=\min\{\kappa(D):0\ne D\in\overline{\operatorname{Mov}}^1(X)\cap N^1(X)_{\mathbf Z}\}>0,
+\tag{1}
+$$
+
+and choose a smooth nef endpoint $Y$ and an integral nef big divisor $L$ realizing $c_2(Y)L=m$. The argument also applies if the minimum is taken over an enlarged collection allowing smooth deformation, provided the selected class still belongs to the stated residual case.
+
+The complete system of $L$ has the following alternatives.
+
+* If $h^0(Y,L)=1$, then $L^3\le5$.
+* If $|L|$ has no fixed divisor and is composed with a pencil, then $h^0(Y,L)=2$ and $L^3\le11$.
+* If $|L|$ has a nonzero fixed divisor and $h^0(Y,L)\ge2$, some fixed prime $E$ has $c_2(Y)E\in\{-6,-4,-2\}$.
+* Otherwise $|L|$ has no fixed divisor and its rational map has image of dimension at least two.
+
+The first two alternatives give the existing bounded-volume, hence birational and Hodge-bounded, branch. More generally, $h^0(Y,L)\le2$ already implies $L^3\le11$, whether or not the system has a fixed part. The last two alternatives are the remaining geometric issue; the result does not assert that either is impossible.
+
+## Accepted input and arithmetic minimum
+
+The rational closed-movable realization theorem in [small-wall-nef-trace-production.md](small-wall-nef-trace-production.md) supplies a smooth nef endpoint. In the present nonfibred residual, its nonzero integral nef class is big: otherwise accepted semiampleness would produce a fibration. Its Chern value is positive, since a big Chern-null nef class belongs to the classified branch with $\rho\le36$, as recorded in [integral-movable-chern-selection.md](integral-movable-chern-selection.md#no-movable-differences-in-the-high-rank-residual).
+
+Riemann–Roch makes every integral Chern degree even. Therefore the nonempty set in (1) consists of positive even integers and has an attained minimum. The envelope is homogeneous and concave, hence superadditive, and its value agrees with $c_2(Y)$ exactly on the nef cone of $Y$ by [chern-envelope-rational-fan.md](chern-envelope-rational-fan.md).
+
+In particular, a minimizing class is an atom of the actual integral movable semigroup: if $L=A+B$ with both $A$ and $B$ nonzero integral closed movable, then
+
+$$
+m=\kappa(L)\ge\kappa(A)+\kappa(B)\ge2m,
+$$
+
+a contradiction. It is therefore primitive. On any rational nef cone containing it, this is the corresponding Hilbert-basis obstruction to additive decomposition. This observation gives no upper bound on the degree of the atom.
+
+Nef-big vanishing and Riemann–Roch give the stronger section identity
+
+$$
+12h^0(Y,L)=2L^3+m.
+\tag{2}
+$$
+
+Thus the cubic congruence is $L^3\equiv-m/2\pmod6$, but the actual number of sections matters beyond that congruence. If $h^0(Y,L)\le r$, then $m\ge2$ gives
+
+$$
+L^3\le6r-1.
+\tag{3}
+$$
+
+In particular, $h^0=1$ gives $L^3\le5$, and $h^0\le2$ gives $L^3\le11$. These uniform integral volume bounds imply birational and Hodge boundedness by [movable-volume-saturation.md](movable-volume-saturation.md). They do not require a nonpositive cube on the starting model.
+
+## A fixed divisor forces a negative-Chern prime
+
+Suppose $h^0(Y,L)\ge2$, and write the complete linear system as
+
+$$
+|L|=|M|+N,
+\tag{4}
+$$
+
+where $N$ is its effective fixed divisor and $|M|$ has no fixed divisor. The class $M$ is nonzero, integral and movable: the complete system has at least two sections, so it cannot have zero moving part. Multiplication by the fixed section identifies $H^0(Y,M)$ with $H^0(Y,L)$.
+
+By global minimality and the envelope inequality,
+
+$$
+c_2(Y)M\ge\kappa(M)\ge m,
+\qquad
+c_2(Y)N=m-c_2(Y)M\le0.
+\tag{5}
+$$
+
+Assume every prime component of $N$ has nonnegative Chern degree. Equation (5) forces
+
+$$
+c_2(Y)N=0,
+\qquad
+c_2(Y)M=\kappa(M)=m.
+\tag{6}
+$$
+
+The exact envelope equality criterion now makes $M$ nef on this same $Y$. It is big in the residual case. Apply nef-big vanishing and Riemann–Roch separately to $M$ and $L$. Their equal section counts and equal Chern degrees yield
+
+$$
+M^3=L^3.
+\tag{7}
+$$
+
+This equality is a consequence of (6) and the section identity; removing the fixed part of a degree-one system does not preserve asymptotic volume in general.
+
+Since $L-M=N$ is effective, volume monotonicity and (7) show that the volume is constant on the segment from $M$ to $L$. Both endpoints are nef and big. The equality case of nef-volume concavity, used in [chern-movable-escape.md](chern-movable-escape.md), implies that they are numerically proportional. Their equal cubes then give $M\equiv L$. A nonzero effective divisor cannot be numerically trivial, since its intersection with the square of an ample divisor is positive. Hence $N=0$.
+
+Consequently, a nonzero fixed part must contain a prime with negative Chern degree. The accepted [prime-divisor Chern floor](pseudoeffective-chern-flop-bound.md#the-prime-divisor-chern-floor) and parity give
+
+$$
+\boxed{N\ne0\Longrightarrow
+\text{some prime }E\subset\operatorname{Supp}N
+\text{ has }c_2(Y)E\in\{-6,-4,-2\}.}
+\tag{8}
+$$
+
+Such an $E$ is not a closed movable class, because the Chern functional is nonnegative on that cone. In particular, it has no movable multiple. Equation (8) selects an actual nonmovable prime from the minimal system; it does not turn that prime into the desired movable selector.
+
+If the Chern functional is nonnegative on the entire pseudoeffective cone, this fixed-part alternative is excluded. A sufficient condition is divisibility greater than six on $Y$, by the accepted prime-floor argument. The intrinsic minimum $m$ itself is not that divisibility, so the condition cannot be inferred merely from $m>6$.
+
+## A complete pencil has bounded volume
+
+Assume now that $|L|$ has no fixed divisor and its rational map has one-dimensional image. Resolve the base ideal and take Stein factorization. This gives a smooth model $W$ and a morphism with connected fibres $f:W\to C$ to a smooth curve. The moving part of the pulled-back complete system is $f^*A$ for a line bundle $A$ on $C$.
+
+Since $H^1(W,\mathcal O_W)=H^1(Y,\mathcal O_Y)=0$, pullback from $C$ shows that $C\simeq\mathbf P^1$. Write $A\simeq\mathcal O_{\mathbf P^1}(a)$ with $a\ge1$. Completeness and connected fibres give
+
+$$
+h^0(Y,L)=h^0(\mathbf P^1,\mathcal O(a))=a+1.
+\tag{9}
+$$
+
+Pushforward of a general fibre defines a nonzero integral movable class $F$ on $Y$. There is no fixed divisor on $Y$, so the fixed divisor introduced by resolving the base ideal pushes forward to zero. Consequently
+
+$$
+L\sim aF.
+\tag{10}
+$$
+
+Homogeneity and global Chern minimality give
+
+$$
+m=\kappa(L)=a\kappa(F)\ge am.
+$$
+
+Thus $a=1$, equation (9) gives $h^0(Y,L)=2$, and (2) becomes
+
+$$
+\boxed{2L^3+m=24,\qquad L^3\le11.}
+\tag{11}
+$$
+
+This argument does not claim that the rational pencil is a morphism on a smooth Calabi–Yau flop model. The bounded-volume conclusion follows directly from the complete system and its integral fibre class.
+
+## Remaining geometric requirement
+
+Global positive Chern minimization gives a primitive semigroup atom, but the cubic Riemann–Roch congruence does not bound its section count. The complete system improves the reduction: a small section count or a fixed-divisor-free pencil gives an absolute volume bound, while a fixed divisor forces one of the three possible negative prime Chern degrees in (8).
+
+The unresolved case therefore requires either controlling the interaction of that negative-Chern fixed prime with the moving part, or proving a section or volume bound for a Chern-minimizing class whose complete system has no fixed divisor and maps to a surface or a threefold. High Picard rank and finite Hilbert bases on rational test cones supply no such bound in the arguments above. No uniform selector, high-rank exclusion, or counterexample to the original Hodge statement is obtained.

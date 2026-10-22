@@ -2,6 +2,8 @@
 
 Research date: 2026-10-22. Status: new deduction, pending separate mathematical review. The halfspinor construction is accepted from [the preceding note](rank-eight-halfspinor-reduction.md). This note identifies the exact residual zero-cycle in a smooth product surface meeting a curve vertex properly. The vertex defect cancels against the canonical four-section cokernel, but leaves a complete-intersection length that local algebra does not bound.
 
+For a product surface containing the curve vertex, the [clean curve correction](rank-eight-clean-curve-vertex-correction.md) supplies a divisorial formula and bounds the class with a smooth connected base curve $C$, $HC\le2$, and a blowup embedded in $Q^6$. The [thickness extension](rank-eight-complete-base-thickness-bound.md) additionally requires equality with the birational complete system's base, a locally complete intersection base, a smooth product surface, and degree at most two for every reduced component. It removes multiplicities while retaining dependence on the ruling charge $a$; it does not bound the unrestricted residual length studied here.
+
 ## Hypothesis
 
 Let $X$ be a smooth projective threefold with the rank-eight halfspinor construction, and let $H$ be ample. Write $E,F$ for its reflexive halfspinor hulls, with

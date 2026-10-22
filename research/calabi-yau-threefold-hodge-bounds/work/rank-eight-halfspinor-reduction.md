@@ -6,6 +6,8 @@ Continuation: the [pencil extension theorem](rank-eight-ruling-pencil-extension-
 
 For an arbitrary number of reduced isolated coordinate base points, the [clean point-vertex bound](rank-eight-clean-point-vertex-pencil-bound.md) proves the same pencil alternative in terms of the moving ruling degrees. Its local Clifford calculation cancels the point contribution without requiring a bound on the number of vertices. Nonreduced point vertices and general curve vertices remain outside that extension.
 
+The [clean curve correction](rank-eight-clean-curve-vertex-correction.md) now bounds the entire class whose coordinate base is a smooth connected curve $C$ with $HC\le2$ and whose blowup embeds in $Q^6$. The separate [complete-base thickness bound](rank-eight-complete-base-thickness-bound.md) removes arbitrary curve multiplicities under additional hypotheses: the coordinate base equals the birational complete system's base, it is locally a complete intersection, a smooth product surface exists, and each reduced component has degree at most two. That bound still depends on the moving ruling charge $a$; none of these extra hypotheses follows from the general halfspinor construction below.
+
 ## Result
 
 Let $X$ be a smooth strict projective Calabi–Yau threefold with

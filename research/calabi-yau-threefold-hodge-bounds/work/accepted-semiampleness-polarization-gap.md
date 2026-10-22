@@ -379,4 +379,6 @@ The accepted result supplies semiampleness, and [the covering-degree follow-up](
 
 The second route is now complete for [actual Galois normalized evaluations](galois-covering-genus-bound.md) that are quasi-finite along complete general fibres of bounded genus $2\leq g\leq G$: $e\leq4(g-1)$ and $L^3\leq1728(g-1)^3$. An arbitrary family still requires control of unramified-sheet intersections or exceptional evaluation; taking a Galois closure does not preserve the required genus and quasi-finiteness hypotheses.
 
+For the separate nonfibred residual with $\rho>36$, [minimal-chern-section-reduction.md](minimal-chern-section-reduction.md) gives bounded-volume branches for an actual global intrinsic-Chern minimizer: one section yields volume at most five, and a complete pencil without fixed divisors yields volume at most eleven. With at least two sections, a fixed part forces an actual negative-Chern prime. A system without fixed divisors whose image has dimension at least two remains untreated; this reduction supplies neither the general polarization bound nor the rank-one bound sought here.
+
 These are separate inputs. Effective birationality, actual semiampleness of a chosen ample divisor, and Picard rank one do not supply them through the bounded-curve inequality alone.

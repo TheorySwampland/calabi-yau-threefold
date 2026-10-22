@@ -249,7 +249,7 @@ Using (18), (20), $a\geq1$ and $r\leq g-1$,
 \tag{21}
 \]
 
-This proves (17). It bounds an entire birational-evaluation class, with an arbitrary number of blown-up points. It does not treat blowups along curves, infinitely near points, additional vertical exceptional modifications, or a fibration that only exists over an open subset of the blowup.
+This proves (17) for the stated distinct-point class. [The iterated-blowup extension](iterated-blowup-covering-genus-bound.md) proves the same bound for arbitrary ordinary point blowups, including infinitely near centres and vertical point modifications. It also bounds disjoint smooth curve centres followed by point blowups over $\mathbf P^2$, or over a normal base when a horizontal point exceptional divisor remains; one smooth curve centre followed by points is bounded over any normal projective base. All these results require $q$ on the entire projective blowup. Multiple curve centres without a retained horizontal point over an arbitrary normal base, general later curve centres, and extension from an open family remain unresolved.
 
 ## A cusp leaves the unramified term
 
