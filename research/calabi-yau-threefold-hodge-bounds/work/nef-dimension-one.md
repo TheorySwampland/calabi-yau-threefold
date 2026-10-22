@@ -4,6 +4,8 @@ Date: 2026-10-12.
 
 Status: derived restrictions and an explicit remaining obstruction. This note does not prove semiampleness from negative topological Euler characteristic in numerical dimension one. The unrestricted Hodge bound remains unresolved.
 
+Update, 2026-10-22: [the newly accepted numerical-semiampleness input](accepted-semiampleness-branch-closure.md) makes every rational nef divisor in the target q=0 Calabi–Yau setting semiample. Nonsemiample residual cases discussed here are now excluded under that input; the earlier derivations are retained as historical conditional results. Cover, Hodge-transfer and other deductions that do not assume nonabundance remain in force.
+
 ## Result
 
 Let $X$ be a smooth simply connected complex projective threefold with $K_X\simeq\mathcal O_X$. Let $D$ be a rational nef divisor with $\nu(D)=1$, and replace it by a Cartier multiple when necessary. Write $\rho=h^{1,1}(X)$ and $e=e(X)=2(\rho-h^{2,1}(X))$.

@@ -2,8 +2,15 @@
 
 The task instruction is [ENTRY.md](ENTRY.md), which must be read in full when resuming. The fixed mathematical target is [Physics Atlas #2](input/02-calabi-yau-threefold-hodge-bounds.md).
 
+Current update, 2026-10-22: the original proposition remains unresolved. The newly accepted inputs close every rational-nef nonabundance branch, including the canonical endpoint and its foliation/collar subproblems. Historical claims below that those branches remain open are superseded by the current result and continuation record. Research now concentrates on a general uniform bound or an actual unbounded sequence; the AI forum is closed and there is no partner unit.
+
 * [Current result](output/result.md): strongest supported conclusions and remaining obstruction.
 * [Continuation record](work/continuation.md): research direction, status, and next action.
+* [Accepted semiampleness and branch closure](work/accepted-semiampleness-branch-closure.md): every rational nef divisor on a projective klt $K$-trivial variety with $q=0$ is semiample; every nonzero nonbig one places a target threefold in the bounded fibered class.
+* [Accepted semiampleness and cone alternative](work/accepted-semiampleness-cone-reduction.md): for nonfibered $\rho\ge19$, finite small contractions, rational polyhedral nef cone and positivity of the cube on every nonzero real nef class are equivalent.
+* [Accepted MMP and nef trace](work/accepted-mmp-transition-reduction.md): a rational divisor with a nef lift reaches a semiample divisor by smooth flops; nonbig trace gives a fibered model, while effective nonbig support in a nonfibered class is independent and contractible.
+* [Accepted semiampleness and polarization](work/accepted-semiampleness-polarization-gap.md): a general genus bound follows from excessive rank-one jet multiplicity; an exact Chern trigger reaches genus two, while the elliptic dimension-count trigger is excluded by an existing Chern bound.
+* [Elliptic covering and degree–volume](work/elliptic-cover-degree-volume.md): a published bounded rank-one family excludes the implication from low-degree elliptic covering to a fibration; evaluation multiplicity is an additional geometric issue.
 * [Hyperplane spinor rank-six production](work/hyperplane-spinor-rank-six-production.md): c₂H−H³>48 guarantees genuine rank six without a vertex hypothesis, and a smooth (2,4) example makes the threshold sharp.
 * [Nonreduced lci curve descent](work/nonreduced-lci-vertex-cycle-descent.md): an entire lci vertex above the four-section bound admits strict weighted curve-cycle descent, including nilpotent structure.
 * [Stationary non-lci evaluation](work/stationary-three-generator-curve-evaluation.md): five no-subpencil sections can have full colength six while every optimal four-section choice has colength seven.

@@ -4,6 +4,8 @@ Date: 2026-10-12.
 
 Status: rigorous deductions from the cited literature; no proof or counterexample to the unrestricted proposition is obtained here. The term “target threefold” below means exactly the smooth connected complex projective threefold in the input, with trivial canonical bundle and vanishing $H^1(\mathcal O_X),H^2(\mathcal O_X)$; it does not impose simple connectedness.
 
+Update, 2026-10-22: [the newly accepted numerical-semiampleness input](accepted-semiampleness-branch-closure.md) makes every rational nef divisor in the target q=0 Calabi–Yau setting semiample. Nonsemiample residual cases discussed here are now excluded under that input; the earlier derivations are retained as historical conditional results. Cover, Hodge-transfer and other deductions that do not assume nonabundance remain in force.
+
 ## Result
 
 Write $s(X)=h^{1,1}(X)+h^{2,1}(X)$. The target proposition is equivalent to a uniform bound for **simply connected** target threefolds. More precisely:

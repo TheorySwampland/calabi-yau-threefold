@@ -2,6 +2,8 @@
 
 Date: 2026-10-14. Status: new deduction; separation and factorization checked independently, geometric application pending independent review.
 
+Update, 2026-10-22: [the newly accepted numerical-semiampleness input](accepted-semiampleness-branch-closure.md) makes every rational nef divisor in the target q=0 Calabi–Yau setting semiample. Nonsemiample residual cases discussed here are now excluded under that input; the earlier derivations are retained as historical conditional results. Cover, Hodge-transfer and other deductions that do not assume nonabundance remain in force.
+
 ## Hypothesis
 
 Let $Y$ be a normal projective $\mathbb Q$-factorial canonical threefold with $K_Y\sim0$ and $q(Y)=0$. Assume that there is a projective crepant morphism

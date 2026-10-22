@@ -4,6 +4,8 @@ Date: 2026-10-12.
 
 Status: a derived result from the stated literature inputs, with proof below. It does not settle the unrestricted Hodge bound. It strengthens the numerical-dimension-two discussion in [geometric-reduction.md](geometric-reduction.md).
 
+Update, 2026-10-22: [the newly accepted numerical-semiampleness input](accepted-semiampleness-branch-closure.md) makes every rational nef divisor in the target q=0 Calabi–Yau setting semiample. Nonsemiample residual cases discussed here are now excluded under that input; the earlier derivations are retained as historical conditional results. Cover, Hodge-transfer and other deductions that do not assume nonabundance remain in force.
+
 ## Main deduction
 
 Let $X$ be a smooth simply connected complex projective threefold with $K_X\simeq\mathcal O_X$. Suppose $X$ has a rational nef divisor $D$ with $\nu(D)=2$. Then
