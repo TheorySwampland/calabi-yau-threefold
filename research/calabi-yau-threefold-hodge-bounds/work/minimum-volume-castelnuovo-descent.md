@@ -258,3 +258,7 @@ The primitive surface restrictions now apply to the unrestricted high-volume min
 ## Conductor consequence
 
 The intrinsic [semismooth conductor obstruction](semismooth-conductor-exclusion.md) applies to (6), (11) and the proved regularity. Thus a nonnormal stable ample-model section in the range $c\ge2V$ must have at least one non-semismooth conductor point. Isolated normalization singularities elsewhere do not evade the obstruction. The precise different and normalization-defect budget in that note remains to be bounded.
+
+## Current follow-up
+
+The [moving-image refinement](canonical-image-base-defect-bound.md) bounds the first-image loss by $9-j$, the fourth-degree normalization defect by $99-10j$, and positive-degree base support by the same volume loss. The conductor-degree-two row has exactly one simple canonical base point and no fixed canonical curve. The [conductor normality theorem](primitive-conductor-normality.md) further shows that a nonnormal ample-model section must meet the ambient singular locus; in smooth primitive rank one, all nonnormal rows are excluded. Its nef-big ordinary-crossing extension also handles canonical-degree-zero conductor components when the only conductor singularities are double/triple crossings and pinch points. General degenerate cusps and singular-ambient points remain distinct issues.

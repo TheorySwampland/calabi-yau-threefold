@@ -167,3 +167,7 @@ The theorem gives no persistence obstruction to removing all actual positive-gen
 * The final deformation in (10) preserves both Hodge numbers. It is not an additional rank drop and does not subtract the intersection-cohomology contributions of a finite-small contraction.
 
 The remaining target can therefore be represented by a threefold with no positive-genus conic roots on any flop model, while its entire deformation-and-flop class retains the terminal elliptic-only contraction restriction. A uniform Hodge bound for that residual class is still required.
+
+## Current follow-up
+
+The [birational-persistence follow-up](root-free-birational-persistence.md) strengthens the choice to a dense analytic open region, using Lutz's locally finite root-locus arrangement. Prescribed birational actions survive after taking powers, including positive first dynamical degree. Root absence therefore does not imply finitely many ordinary small chambers or a rational nonbig movable boundary.

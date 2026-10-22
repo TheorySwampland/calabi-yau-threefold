@@ -230,3 +230,7 @@ Equation (12) records exactly where a non-semismooth survivor must differ from t
 ## Arbitrary-rank application
 
 The [minimum-volume Castelnuovo theorem](minimum-volume-castelnuovo-descent.md) supplies (1) on the stable Cartier ample-model section of every nonfibred high-volume minimum selector with $c_2L\ge2L^3$, at arbitrary Picard rank. The intrinsic exclusion and correction budget above therefore apply there as well. The ambient normal-line calculation is separate and is used only where its smooth-threefold hypothesis holds.
+
+## Current follow-up
+
+The [hypersurface and ambient-normal-bundle follow-up](primitive-conductor-normality.md) excludes all nonnormal stable sections satisfying the cohomological equalities when the whole conductor lies in a smooth $K$-trivial ambient neighbourhood. Thus primitive high-Chern general sections are normal Du Val. A further nef-big version allows all null conductor components and pinch points, provided the conductor has only ordinary double/triple crossings and pinches; its exact identity is $B^2=4e+r/2+6\ell$. Singular ambient points and general degenerate-cusp corrections are not covered by that extension.

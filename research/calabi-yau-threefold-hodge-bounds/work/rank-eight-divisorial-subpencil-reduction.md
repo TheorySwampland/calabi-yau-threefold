@@ -254,3 +254,7 @@ No equality between the coordinate base and the complete base is required for th
 In particular, the [total conductor-degree bound](primitive-conductor-canonical-volume-bound.md) in the range $c_2(X)H\ge2H^3$ does not by itself verify these hypotheses. Its conductor belongs to a possibly nonnormal stable section. If an actual complete base curve has order two, every member of $|H|$ is singular along that curve, so a smooth product surface in $|H|$ cannot be assumed. Moving to a resolution also changes the available section space; newly constructed products there cannot be lifted to $H^0(X,H)$ without proving descent. The present theorem retains those distinctions.
 
 The divisorial cohomology correction is now bounded for bounded $HD$. It leaves the existence of the required smooth-product construction, vertices of the new lower-rank relation, and the possibility of ruling charges growing with $r$ unresolved. No unrestricted Hodge bound is claimed.
+
+## Current follow-up
+
+The [resolved-product theorem](rank-eight-resolved-canonical-product.md) removes the smoothness assumption on the original product surface when the coordinate and complete base ideals have the same integral closure. On the common resolution, the discrepancy divisor is the full canonical fixed part, forcing $H^0(V(D))=H^0(V)$ exactly. The remaining intersection correction is at most twenty in the high-Chern range, and all resulting determinant products lift to the original polarization. Complete-base reduction and a small ruling degree are still required.

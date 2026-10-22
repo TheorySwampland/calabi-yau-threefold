@@ -250,3 +250,7 @@ For the telescoping genus identity, the degree-zero hypothesis gives $K_W\cdot C
 Thus this negative term can be removed geometrically over an arbitrary normal base. The result can be applied repeatedly whenever a terminal vertical centre of normal-bundle degree zero appears: each step removes one blowup and preserves globality, equidimensionality, general genus, and image degree.
 
 A terminal vertical curve with $b>0$ always has $\deg N_{C/W}\leq0$, by the existing inequality $DE^2\leq0$. The zero-degree case is now removable. The strictly negative degree case remains different: the exceptional surface can be only part of the fibre over its image curve, so (6), the finite surface argument, and the ensuing contraction need not hold. This note makes no descent claim in that case and does not remove the separate requirement that the original covering family extend to a global equidimensional morphism.
+
+## Current follow-up
+
+The [negative-degree follow-up](negative-normal-degree-fibre-cost.md) isolates the correction when $\deg N_{C/W}<0$: it is the weighted number of rational $(-1)$-tails outside the terminal exceptional surface. For a Calabi–Yau target these sweep earlier vertical exceptional divisors. A uniform auxiliary construction proves that genus, smooth base, fixed polarization and terminal ruled geometry alone cannot bound the negative degree. The additional Calabi–Yau exceptional-divisor structure must be controlled.

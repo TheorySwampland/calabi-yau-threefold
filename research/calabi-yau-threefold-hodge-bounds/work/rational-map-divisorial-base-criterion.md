@@ -215,3 +215,7 @@ When $Y$ is rationally connected and $\delta\le M$, apply the accepted morphism 
 For an uniruled target, the established rational-image reduction makes it rationally connected when $\pi_1(X)$ is finite. When $\pi_1(X)$ is infinite, the independent bound $h^{1,1}(X)+h^{2,1}(X)\le22$ applies. This gives precisely the uniruled-target Hodge conclusion stated above; no additional movable-volume assertion for that entire infinite-fundamental-group class is required.
 
 The condition is stronger than having base curves or isolated base points. Either kind of base locus can produce an exceptional divisor with two-dimensional image, violating (1). The result does not cover all bounded-degree rational maps or all bounded-irrationality classes. The exact remaining obstruction in the norm method is now narrower: the log-discrepancy lower bound survives universally, while effectiveness and source-divisor extraction require separate geometric control.
+
+## Current follow-up
+
+The [cubic exceptional-image contraction](cubic-rational-map-exceptional-contraction.md) allows a class with extracted divisors by changing the target. An actual normalized-source morphism $Z\to X$, effective norm boundary and saturated extraction produce a finite degree-three morphism from the original $X$ to a contracted normal rationally connected target. The fibre-cycle proof retains zero-coefficient branch divisors. Mixed exceptional/nonexceptional sheets and general existence of $Z\to X$ remain outside the result.

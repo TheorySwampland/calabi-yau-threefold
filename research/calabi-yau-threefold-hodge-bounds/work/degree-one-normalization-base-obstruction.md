@@ -232,3 +232,7 @@ The smaller hyperplane degree of that image is therefore unavailable to minimum-
 ## Castelnuovo consequence
 
 The [arbitrary-rank Castelnuovo synthesis](minimum-volume-castelnuovo-descent.md) now uses this Cartier ample model to prove $c_2L\le2L^3+32$ for a nef big fixed-divisor-free birational system with $L^3\ge730$ outside the fibred smooth-birational class. In the high-Chern range it also gives regular canonical resolution and the conductor refinements. It does not remove the normalized-ring defect established here.
+
+## Current follow-up
+
+The [canonical-image follow-up](canonical-image-base-defect-bound.md) bounds both defects in the nonfibred high-Chern selector range: with $j=(c_2L-2L^3)/4$, the first-image volume loss is at most $9-j$ and $\dim(R_4/B_4)\le99-10j$. It also bounds positive-degree base support and surviving discrepancy-image degree. These bounds do not force the quotient to vanish or make the first-image polarization an eligible minimum-volume replacement.

@@ -278,3 +278,7 @@ For nonnormal sections, only total conductor degree one or the much narrower deg
 ## Further consequence
 
 The [semismooth conductor obstruction](semismooth-conductor-exclusion.md) now excludes every nonnormal survivor which is semismooth along its whole conductor, even if its normalization has isolated singularities elsewhere. The exact local correction budget is recorded there. The [Cartier ample-model transfer](minimum-volume-castelnuovo-descent.md) also removes Picard rank one for the corresponding nonfibred birational nef system.
+
+## Current follow-up
+
+The [conductor normality theorem](primitive-conductor-normality.md) now excludes both nonnormal rows in the primitive high-Chern setting of this note. A general section is normal Du Val and its canonical volume is exactly $d$. The row calculations remain useful on singular ample models at arbitrary rank, where [the moving-image refinement](canonical-image-base-defect-bound.md) forces one simple canonical base point in the conductor-degree-two row. No absolute bound for the surviving regular canonical interval is obtained.
