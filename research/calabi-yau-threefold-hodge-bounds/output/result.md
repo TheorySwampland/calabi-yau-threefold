@@ -16,35 +16,56 @@ The current literature input remains consistent with the supplied open status. [
 
 ## Accepted-input update
 
-The October 3 numerical-semiampleness theorem is an accepted input under [the input register](../input/README.md). On every target threefold, and more generally every projective klt variety with $K\equiv0$ and $q=0$, numerical semiampleness upgrades to actual semiampleness: the difference of the rational Cartier divisors is torsion after clearing denominators. Consequently
+The accepted October 3 numerical-semiampleness theorem makes every rational nef divisor on a projective klt variety with $K\equiv0$ and $q=0$ actually semiample: the numerical difference is torsion after clearing denominators. Thus every nonzero rational nef class of numerical dimension one or two, on a target threefold or its crepant contraction, places the smooth source in the bounded fibered class. This closes the historical nonabundant foliation, canonical radical, nilpotent-residue and collar branches, including their form-free cases. See [the conversion and branch closure](../work/accepted-semiampleness-branch-closure.md).
+
+The new [Chern-controlled flop theorem](../work/small-wall-nef-trace-production.md) removes the finite-nef-certificate assumption on a smooth threefold. Every rational class $D$ in the closed movable cone reaches a nef, hence semiample, smooth flop model after at most
 
 $$
-\boxed{D\in\operatorname{Nef}(X)\cap N^1(X)_{\mathbf Q},\quad
-D\ne0,\quad D^3=0
-\quad\Longrightarrow\quad X\text{ is fibered},\quad s(X)\le B_{\mathrm{fib}}.}
+\left\lfloor\frac{c_2(X)(qD)}2\right\rfloor
 $$
 
-Both numerical dimensions one and two are included, with no Picard-rank, Chern-pairing or Euler-sign condition. The assertion also applies to a rational nef divisor on a crepant contraction of $X$. The earlier nonsemiample foliation, canonical endpoint, Lorentz-radical, nilpotent-residue and collar branches are therefore **closed under the new accepted input**. Their historical calculations remain recorded below; statements there that call those branches unresolved are superseded by this update. See [the complete conversion and branch closure](../work/accepted-semiampleness-branch-closure.md).
+strictly $D$-negative primitive flops, where $qD$ is Cartier. The integral Chern pairing drops by at least two per step and stays nonnegative. Consequently all rational closed movable classes have effective movable multiples and finite higher nef certificates. The [earlier generalized-MMP argument](../work/accepted-mmp-transition-reduction.md) is strengthened by this specifically three-dimensional argument; no arbitrary-flop termination is asserted.
 
-For a nonfibered fixed threefold with $\rho\ge19$, the new input and the existing divisorial-finiteness argument yield
+For every real closed movable class,
 
 $$
-\boxed{\text{finitely many primitive small contractions}
-\iff\operatorname{Nef}(X)\text{ is rational polyhedral}
-\iff\text{every nonzero real nef class is big}.}
+\boxed{c_2(X)D\ge0,\qquad
+0\le\operatorname{vol}(D)-D^3\le\frac{(c_2(X)D)^3}{8}.}
 $$
 
-Every nonbig nef ray is irrational and has infinitely many small-contraction walls in each neighborhood, without a Chern-positivity condition. This also simplifies the already established implication $\rho>40$ and no small contraction $\Rightarrow$ fibration. See [the cone theorem and exact dependencies](../work/accepted-semiampleness-cone-reduction.md).
+The volume equals the original cube exactly on the nef cone. In particular the Chern-null movable face is already nef. A nonnef movable approximation on the original cubic $D^3=0$ is big after its negative flops, so arithmetic approximation on that cubic alone does not produce a fibration. There is a weaker sufficient selection target for the original problem: a nonzero integral closed movable $D$ with $D^3\le0$ and $c_2(X)D\le C$, uniformly in $X$, would give either a fibered model or a nef big model of volume at most $C^3/8$. Existing movable-volume boundedness would then bound the Hodge numbers. Producing such classes with bounded integral Chern degree remains open.
 
-The accepted generalized MMP gives a further precise extension: if a rational divisor $D$ is the trace of a nef rational divisor on any projective higher model, then a finite smooth flop sequence makes $D$ semiample. These rational nef traces are exactly the rational classes with an effective complete movable multiple, and exactly the union of the rational nef cones of smooth flop models. A numerically nonzero **nonbig trace** therefore produces a fibered smooth model. The nonbigness of an upper divisor alone does not suffice. In the nonfibered birational class, every effective nonbig rational divisor instead has Iitaka dimension zero, and its $p$ components are independent and removable by a crepant program with Picard loss exactly $p\le\rho(X)-1$. See [the nef-trace theorem and ordinary-boundary reduction](../work/accepted-mmp-transition-reduction.md).
+The [pseudoeffective extension](../work/pseudoeffective-chern-flop-bound.md) proves $c_2E\ge-6$ for every prime divisor on a smooth Calabi–Yau threefold. If $D$ is merely rational pseudoeffective and $s_\sigma(D)$ is the sum of the coefficients of its divisorial Zariski negative part, its strict negative smooth flop steps number at most $\lfloor(qc_2D+6q s_\sigma(D))/2\rfloor$. The coefficient sum is invariant under these strict transforms and need not be rational. A remaining negative contraction can be divisorial, supported on that negative part. This is not nef termination on a singular canonical target: pullback classes can change by crepant exceptional corrections during lower flops.
 
-The accepted moving-jet lemmas also yield a positive rank-one reduction. For a primitive ample $L$, write $d=L^3$ and let $\mu(L;x)$ be the supremum of $\operatorname{ord}_x(s)/k$ over sections of $kL$ at a very general point. If $d>8$ and $\mu>4d^{1/3}$, there is a covering family of curves of geometric genus between one and nine and $L$-degree at most $\lfloor4d^{1/3}\rfloor$. If $\mu>7d^{1/3}$, there is a covering elliptic family of degree strictly below $d^{1/3}$. Dimension counting forces only $\mu\ge d^{1/3}$, and a covering family has not been converted to a fibration. The same note proves the exact normalization identity $q(X)=\lceil a(X)^{1/3}\rceil$ for the least ample Cartier cube $a(X)$ and least denominator $q(X)$ of an ample rational class of cube at most one; thus bounded-volume rescaling alone leaves the integral-scale problem intact. See [the jet dichotomy and polarization gap](../work/accepted-semiampleness-polarization-gap.md).
+[Maximal nonbig support](../work/nonbig-support-terminal-reduction.md) gives an optimal canonical reduction outside the birational fibered class. Let $p(X)$ be the largest support size of an effective nonbig rational divisor, including zero. A smooth flop model has a crepant morphism to a Q-factorial canonical $Y$ with
 
-More generally, for $d\ge G\ge1$, the threshold $\mu>(1+6/G^{1/3})d^{1/3}$ forces covering curves of geometric genus at most $G$ and degree below $G^{2/3}d^{1/3}$. The exact Riemann–Roch trigger is $c_2L>2m(m+1)(m+2)-2d$, with $m=\lfloor(1+6/G^{1/3})d^{1/3}\rfloor+1$. For genus two its leading ratio is about $380.645$, which is not excluded for large $d$ by $c_2L\le640d$; no realization is asserted. The analogous elliptic trigger exceeds $684d$ and is therefore vacuous under that existing bound. Unexpectedly large multiplicity itself is not excluded by this dimension-count limitation.
+$$
+\rho(Y)=\rho(X)-p(X),\qquad 0\le p(X)\le\rho(X)-1,
+$$
 
-A published Lazić–Peternell family already has primitive $L^3=10$ and covering elliptic curves of degree two, while Picard rank one excludes a fibered model throughout the relevant saturation. Thus $(L\cdot C)^3<L^3$ alone cannot close the elliptic branch. A two-dimensional elliptic covering subfamily has normalized evaluation degree at least two in rank one; proving one-member incidence for a jet-produced family would be extra information. See [the precise source obstruction and incidence deduction](../work/elliptic-cover-degree-volume.md).
+and every nonzero effective real divisor on $Y$ is big. This rank is minimal among the canonical models with smooth projective crepant source. The actual effective and movable cones equal the big cone together with zero, and no later small model admits a crepant divisorial contraction. An effective facet suffices to reach rank one; terminal crepant models cannot lower the original rank. A rational nonzero pseudoeffective boundary on a singular endpoint would require infinitely many marked nef chambers and an irrational exceptional coefficient in its divisorial Zariski decomposition after pullback. Smooth saturation alone does not establish rationality of those coefficients.
 
-The earlier sections and batch reports below retain the sequence of deductions before these inputs were authorized. The current unresolved target is the class outside the fibered saturation, with no rational nef nonbig divisor on any smooth model; the [remaining obstruction](#remaining-obstruction) and [continuation record](../work/continuation.md) specify the current research direction.
+The [rank-one incidence theorem](../work/jet-center-incidence.md) now proves
+
+$$
+\boxed{\mu(L;x)\le7(L^3)^{1/3}}
+$$
+
+for the normalized section multiplicity at a very general point. Multiplicity propagates along complete normalized members of a covering family, and three links suffice when evaluation is quasi-finite along those members. The elliptic family produced by a violation of the displayed bound has étale evaluation there, giving a contradiction. This argument allows multiple incident curves and does not turn arbitrary elliptic covering into a fibration. It also gives $L^3\le27(L\cdot C)^3$ for any elliptic covering family. The [published degree–volume obstruction](../work/elliptic-cover-degree-volume.md) remains valid for the stronger, false coefficient-one inequality.
+
+A violation of the lower genus-two threshold from [the moving-jet note](../work/accepted-semiampleness-polarization-gap.md) now requires a horizontal exceptional divisor in the normalized universal evaluation. Its weighted intersection with a general genus-two fiber is at most two. A point-image component consumes the entire Jacobian budget, with coefficient two and intersection one. This restricts the actual high-jet geometry but does not produce such sections or bound the exceptional center.
+
+There is also a necessary correction to the preceding numerical direction. Classical basepoint-freeness and Noether's surface inequality give
+
+$$
+\boxed{c_2(X)L\le36L^3+12\qquad(L\text{ ample},\ L^3>1).}
+$$
+
+This excludes every genus-$G$ Riemann–Roch trigger recorded in the prior batch with $G\le46$, including the genus-two trigger previously compatible with the weaker $640L^3$ estimate. The exact trigger formulas and the geometric implications from actual sections remain correct; the low-genus dimension counts cannot occur. See [the smooth-section argument and exact comparison](../work/smooth-section-chern-jet-exclusion.md).
+
+The earlier [nef-cone alternative](../work/accepted-semiampleness-cone-reduction.md) remains in force: on a fixed nonfibered threefold with $\rho\ge19$, finite primitive small contractions, a rational polyhedral nef cone, and positivity of the cube on every nonzero real nef class are equivalent. Every nonbig nef ray has infinitely many small walls in each neighborhood. This simplifies the already established $\rho>40$ and no small contraction $\Rightarrow$ fibration implication.
+
+All new deductions remain pending separate independent review. The historical sections below preserve previous work; their superseded open-branch statements do not override this update. The current [remaining obstruction](#remaining-obstruction) and [continuation record](../work/continuation.md) retain the original universal target.
 
 ## Geometric reduction
 
@@ -2824,20 +2845,12 @@ At fixed very ample second-Chern pairing, all primitive type-II divisors and the
 
 ## Remaining obstruction
 
-The original proposition is unresolved. Under the accepted inputs, an unbounded sequence may still be taken simply connected and outside the smooth-deformation and smooth-CY-birational saturation of the bounded fibered class. On every such smooth model, all nonzero rational nef classes are big. The same is true of rational nef classes on every crepant contraction. The earlier nonsemiample rational-divisor obstruction is no longer active.
+The original proposition is unresolved. A counterexample sequence may still be taken simply connected and outside the smooth-deformation and smooth-CY-birational saturation of the bounded fibered class. Every nonzero rational closed movable class on every such smooth model is now known to be big; supplying a finite higher nef certificate is no longer a separate issue.
 
-The identity
+The most concrete new sufficient target is to select a nonzero integral closed movable $D$ with nonpositive original cube and uniformly bounded $c_2D$. The Chern-controlled flop theorem would then bound its eventual nef volume, or produce a fibration. Arithmetic approximation alone supplies neither membership in the movable cone nor bounded integral Chern degree. Small-wall accumulation at irrational rays remains a geometric obstruction.
 
-$$
-s(X)=2\rho(X)-\frac{e(X)}2
-$$
+Maximal nonbig support removes all crepant divisorial directions and produces an optimal canonical endpoint, but its rank need not be one. Its noneffective boundary and accumulating marked chambers remain uncontrolled. Smooth rational movable saturation does not automatically extend to that singular endpoint: exceptional pullback corrections can change under canonical flops, and rationality of the exceptional Zariski coefficients has not been established.
 
-still leaves two independent requirements: control of Picard rank and a lower bound for the Euler characteristic at bounded rank. For rho>40, the known unit deduction forces a small contraction outside the fibered class. The new cone theorem separates the fixed-model possibilities into a finite nonempty small-wall collection with every real nef class big, and infinite small-wall accumulation at irrational nef null rays. Neither alternative alone supplies a smoothing or a uniform bound on the independent ray span.
+At bounded Picard rank, especially rank one, the identity $s=2\rho-e/2$ still requires a lower Euler bound. The new scalar multiplicity estimate scales with $(L^3)^{1/3}$ and does not bound $L^3$. The residual genus-two high-jet configuration has a small horizontal Jacobian budget, but the geometry of its exceptional evaluation center is not bounded. The recent low-genus Riemann–Roch production route is closed by the smooth-section Chern estimate and should not be resumed.
 
-The MMP bridge now suffices whenever a nonzero nonbig rational divisor admits nef data on a higher model. It does not prove that arbitrary rational classes in the closed movable cone admit such data, or that every residual variety has such a class. The accepted MMP theorem gives a terminating choice for specified rational generalized-pair data; it does not give a uniform number of operations, termination of arbitrary changes of data, or a topology-changing smoothing.
-
-Rank one remains a separate obstacle: all nonzero nef classes are already ample, while their primitive volumes and Chern pairings are not uniformly bounded by the new input. The fixed-data moving-jet proof and bounded-volume rescaling do not furnish a uniform integral denominator. The existing primitive-embedding inequalities and general transition arguments remain available, but no universal presentation or bounded endpoint catalogue has been established.
-
-The jet route gives a conditional covering family of bounded geometric genus, including a genus-two consequence under the exact Chern threshold. It still needs a boundedness theorem for those families or a further incidence constraint on the jet construction. The published low-degree elliptic family excludes the shortcut from its degree–volume inequality to a fibration, and the elliptic Riemann–Roch threshold is already ruled out by the existing Chern bound.
-
-The immediate priority is therefore a general mechanism that produces a rational nonbig nef lift, a controlled transition into a bounded endpoint collection, or a uniform polarization/Euler estimate on the surviving class. No actual unbounded sequence has been constructed. See the [current continuation record](../work/continuation.md) and the five research notes linked above. The goal remains active.
+Existing backward-transition and bounded-volume results remain available once their geometric inputs are produced. No universal bounded endpoint collection, absolute primitive-volume bound, or actual unbounded-Hodge sequence has been obtained. The [continuation record](../work/continuation.md) identifies the next general targets. The goal remains active.

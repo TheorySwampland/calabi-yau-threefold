@@ -2,6 +2,8 @@
 
 Date: 2026-10-22. Status: complete deductions from the accepted numerical-semiampleness input and elementary intersection theory, pending independent review. The new positive deduction is a rank-one dichotomy between a scalar jet bound and a covering family of curves of bounded geometric genus. No uniform Hodge bound or unbounded-Hodge sequence is obtained.
 
+Continuation update: [multiplicity propagation](jet-center-incidence.md) now excludes the elliptic alternative arising from excessive jets and proves the unconditional scalar bound $\mu(L;x)\le7(L^3)^{1/3}$. Independently, [the smooth-section Chern bound](smooth-section-chern-jet-exclusion.md) gives $c_2L\le36L^3+12$ for $L^3>1$, excluding all low-genus Riemann–Roch triggers below, including the formerly numerically compatible genus-two trigger. The geometric implications from actual sections remain valid.
+
 ## Input and scope
 
 The authoritative convention in [input/README.md](../input/README.md) permits direct use of *Numerical Semiampleness of Nef Adjoint Divisors*, 2026-10-03, at source commit `1581d4cbdd69a0faf34b2089614fe2a814316a6a`. Its main theorem and Calabi–Yau corollary are in [the introduction](../input/openai/numerical-semiampleness/sections/introduction.tex), with LaTeX labels `thm:main` and `cor:cy`. Every nef rational Cartier divisor on a projective klt pair with numerically trivial log canonical class has a semiample numerical representative.
@@ -146,7 +148,7 @@ Indeed, choose $\delta>2(d/G)^{1/3}$ and $\tau_0>v$ sufficiently close to these 
 
 ## Why a covering elliptic family is not yet a fibration
 
-The remaining alternative in (3) cannot simply be assigned to the already bounded fibered class. Lazić–Peternell, [*Maps from K-trivial varieties and connectedness problems*, Annales Henri Lebesgue 3 (2020), 473–500](https://www.numdam.org/articles/10.5802/ahl.38/), obtain uniruled divisors and rational-curve consequences from elliptic covering under their hypotheses. The existence of a covering elliptic family alone is not being cited as a fibration theorem here. In particular, the note makes no inference from an uniruled divisor to an effective nonbig nef divisor on a rank-one threefold.
+The elliptic family in (3) cannot simply be assigned to the already bounded fibered class. Lazić–Peternell, [*Maps from K-trivial varieties and connectedness problems*, Annales Henri Lebesgue 3 (2020), 473–500](https://www.numdam.org/articles/10.5802/ahl.38/), obtain uniruled divisors and rational-curve consequences from elliptic covering under their hypotheses. The subsequent [chain argument](jet-center-incidence.md) instead excludes this particular high-jet family by propagating multiplicity along three links. Other elliptic covering families remain possible; no fibration is inferred from covering alone.
 
 There is also a separate multiplicity gap. Riemann–Roch and Kodaira vanishing give
 
@@ -265,7 +267,7 @@ For the genus-two trigger, the leading ratio is
 \tag{7g}
 \]
 
-Thus, for primitive ample $L$ with $d\geq2$, (7d) with $\alpha=\alpha_2$ forces a covering family of geometric genus one or two and degree $L\cdot C<2^{2/3}d^{1/3}$. This is the strongest genus conclusion here whose Riemann–Roch trigger is compatible, for sufficiently large $d$, with the available universal Chern inequality. Compatibility is only numerical; existence of a threefold meeting the trigger is not asserted.
+Thus, for primitive ample $L$ with $d\geq2$, (7d) with $\alpha=\alpha_2$ formally forces a covering family of geometric genus one or two and degree $L\cdot C<2^{2/3}d^{1/3}$. It was numerically compatible with the weaker inequality (7h) used in this batch. The subsequent [smooth-section estimate](smooth-section-chern-jet-exclusion.md) gives $c\le36d+12$ and excludes this trigger, as well as every genus-$G$ trigger with $G\le46$ in its stated range. No realization is possible under these stronger constraints.
 
 That universal inequality follows immediately from the existing [polarized jet-Chern estimate](polarized-bound.md), which gives $c_2(X)\cdot H\leq10H^3$ for a very ample $H$. Since $8L$ is very ample by the input recorded in [integral-small-transition.md](integral-small-transition.md),
 
@@ -276,7 +278,7 @@ That universal inequality follows immediately from the existing [polarized jet-C
 
 In contrast, $T_{7,1}(d)>684d$. Therefore the elliptic trigger obtained from (7d) is vacuous in the target class; higher powers do not repair it by (7e). This does not make the geometric elliptic alternative (3) vacuous: an actual section may have unexpectedly large multiplicity without its existence being forced by this dimension count.
 
-If $L$ itself is very ample, the stronger bound $c\leq10d$ makes even the genus-nine trigger vacuous, since $T_{4,1}(d)>126d$. The new finite-power consequence concerns a primitive ample generator that need not be very ample. It cannot be transplanted to a retained very ample hyperplane class while ignoring this restriction.
+If $L$ itself is very ample, the bound $c\leq10d$ already makes the genus-nine trigger vacuous, since $T_{4,1}(d)>126d$. The subsequent smooth-section estimate excludes it even for an ample generator that is not very ample. The exact formulas (7a)–(7g) remain correct sufficient conditions; the stated low-genus conditions cannot actually hold on the target class.
 
 ## The bounded-curve mechanism and its scale
 
@@ -369,8 +371,8 @@ This sufficient hypothesis is stronger than Hodge boundedness; no equivalence wi
 
 The accepted result supplies semiampleness and the new proposition supplies a useful classification of possible low-dimensional jet centers in rank one. Neither supplies one of the following missing links:
 
-* A reason that primitive volume escape makes the second-Chern-to-volume ratio large enough for the useful Riemann–Roch trigger, or a different mechanism forcing normalized multiplicities above the threshold in (2) or (3).
-* A structural or Hodge bound for the actual covering families produced by (2) or (3), without silently replacing covering by fibering.
+* A geometric production mechanism for useful lower-threshold jet centers; the Riemann–Roch coefficient alone cannot meet the low-genus thresholds, and the elliptic high-jet alternative is now excluded.
+* A structural or Hodge bound for the residual genus-two exceptional evaluation described in [the incidence follow-up](jet-center-incidence.md), without replacing covering by fibering.
 * A uniformly bounded normalized Cartier denominator, or a direct upper bound for a small positive second-Chern pairing as discussed in [rank-one-energy.md](rank-one-energy.md).
 
 These are separate inputs. Effective birationality, actual semiampleness of a chosen ample divisor, and Picard rank one do not supply them through the bounded-curve inequality alone.

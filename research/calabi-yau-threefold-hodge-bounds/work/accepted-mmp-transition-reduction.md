@@ -2,6 +2,8 @@
 
 Date: 2026-10-22. Status: new deduction from the accepted input, pending independent review. The three supplied papers are used under the authority specified in [input/README.md](../input/README.md), without independently auditing their proofs. No universal Hodge bound or transition reachability theorem is established here.
 
+Continuation update: [Chern-controlled flop descent](small-wall-nef-trace-production.md) now extends the smooth rational cone equality below to every rational point of the closed movable cone. The finite-nef-certificate gap described in the original argument is therefore closed on smooth threefolds. [Maximal nonbig support](nonbig-support-terminal-reduction.md) also gives an optimal canonical endpoint for the ordinary-boundary reduction.
+
 ## Result
 
 Let $X$ be a smooth strict projective Calabi–Yau threefold in the input class. A rational Cartier divisor $D$ is a **nef trace** if there is a projective birational morphism $p:U\to X$ and a nef rational Cartier divisor $P$ on $U$ with $p_*P=D$. The higher model may be replaced by a smooth projective resolution, pulling back $P$.
@@ -96,7 +98,7 @@ The nef cones in the middle line are transported to $N^1(X)_{\mathbf Q}$ by stri
 
 For numerical classes, the $H^1(\mathcal O_X)=0$ observation makes the choice of rational line-bundle representative harmless after taking a multiple. These are rational cones, not asserted to be closed. The first set is closed under addition by pulling two nef certificates to one common resolution and adding them.
 
-In particular, the accepted input does **not** by itself identify (1) with all rational points of the **closed** movable cone. A rational movable limit would still need a nef certificate on one finite higher model, or an effective movable multiple. Interchanging this missing realization statement with termination would erase the main hypothesis used above.
+The generalized-MMP argument above alone does not identify (1) with all rational points of the closed movable cone. The subsequent [smooth threefold Chern argument](small-wall-nef-trace-production.md) supplies the missing step: the integral Chern pairing decreases at every strictly negative flop and is nonnegative on the closed movable cone. Thus (1) now equals all rational closed movable classes on the smooth target. This does not assert the same saturation on arbitrary singular canonical models.
 
 ## Residual geometric criterion
 
@@ -137,4 +139,4 @@ $$
 
 not an absolute bound for its length, endpoint polarization, Picard number or third Betti number.
 
-The strongest new bridge here is (1) and its nonbig-trace fibration criterion. A universal proof still needs to produce such data when needed, control the residual class where all nonzero rational nef traces are big, or establish actual transition reachability into a bounded endpoint collection. The accepted input resolves the abundance step for the supplied nef data; it does not resolve those global existence and boundedness quantifiers.
+The bridge here is (1) and its nonbig-trace fibration criterion, now strengthened by smooth closed-movable saturation. A universal proof still needs to produce a nonzero rational nonbig movable class when needed, select an integral movable class of nonpositive original cube and uniformly bounded Chern degree as in the follow-up, or establish actual transition reachability into a bounded endpoint collection. These global selection and boundedness quantifiers remain unresolved.

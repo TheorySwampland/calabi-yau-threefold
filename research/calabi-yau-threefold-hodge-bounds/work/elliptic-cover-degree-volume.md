@@ -2,6 +2,8 @@
 
 Date: 2026-10-22. Status: a source-based obstruction to an overly strong continuation of [accepted-semiampleness-polarization-gap.md](accepted-semiampleness-polarization-gap.md). No new isolated construction or Hodge-number calculation is made. The short evaluation-degree deduction below is pending independent review.
 
+Continuation update: [three-link multiplicity propagation](jet-center-incidence.md) now excludes the high-jet elliptic alternative without unique incidence and proves $\mu(L;x)\le7(L^3)^{1/3}$. The published family below still rules out the coefficient-one degree–volume inequality; the valid general bound is $L^3\le27(L\cdot C)^3$ in this rank-one threefold setting.
+
 ## Result
 
 Let $L$ be the primitive ample numerical generator on a smooth strict projective Calabi–Yau threefold with $\rho(X)=1$. An algebraic covering family of curves of geometric genus one can satisfy
@@ -71,6 +73,6 @@ In particular, an additional argument that the *jet-produced* family has exactly
 
 ## Consequence for the jet route
 
-The previous jet deduction remains intact: normalized multiplicity greater than $7(L^3)^{1/3}$ forces an elliptic covering family satisfying (1). The implication cannot be completed by asserting that every such cover is impossible or fibred. The family must be constrained using additional properties of how it arises from the jet kernel, or the whole multiple-evaluation class must be bounded by a separate theorem.
+The previous jet deduction remains intact: normalized multiplicity greater than $7(L^3)^{1/3}$ forces an elliptic covering family satisfying (1). The subsequent [propagation theorem](jet-center-incidence.md) now excludes this particular family through its interaction with the high-multiplicity section. It does not assert that every low-degree elliptic cover is impossible or fibred, and does not require one-member incidence.
 
-Even eliminating this elliptic alternative would yield a scalar multiplicity upper bound at the stated scale. As explained in [accepted-semiampleness-polarization-gap.md](accepted-semiampleness-polarization-gap.md), a further mechanism is still needed to turn that scalar bound into a uniform primitive-volume bound or the requested Hodge-sum bound.
+The resulting scalar multiplicity bound still has the scale $(L^3)^{1/3}$. As explained in [accepted-semiampleness-polarization-gap.md](accepted-semiampleness-polarization-gap.md), a further mechanism is needed to turn it into a uniform primitive-volume bound or the requested Hodge-sum bound.
