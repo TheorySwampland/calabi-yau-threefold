@@ -247,3 +247,7 @@ $$
 Thus the complete multiple embedding already has rank-three product relations. Primitivity arguments that exclude every rank-at-most-four quadric, or that infer stability solely from determinant $H$, cannot be transferred to it. Formula (17) repairs the terminal surface inequality while leaving these earlier production and subpencil issues explicit.
 
 The next unresolved polarization step is therefore to control the special low-degree curve locus and the singular projective model of the now birational primitive system, or to produce an appropriate dual span on a smooth multiple surface with its full numerical and Picard hypotheses.
+
+## Follow-up
+
+The [minimum-volume version](minimum-volume-birationality.md) now removes Picard rank one for the actual minimum positive integral movable-volume class in a nonfibred smooth birational class. Mixed-intersection minimality and bigness of every nonzero movable class replace the two rank-one steps; a bounded-Chow argument supplies one common open set for the same threshold 730.

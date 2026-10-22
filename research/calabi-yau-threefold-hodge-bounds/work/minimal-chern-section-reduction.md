@@ -153,3 +153,7 @@ The follow-up [nef-big-pencil-map-bound.md](nef-big-pencil-map-bound.md) narrows
 [negative-chern-prime-short-path.md](negative-chern-prime-short-path.md) restricts a negative prime to four numerical triples and at most two flops before primitive divisorial contraction. These steps can preserve the nef minimizer except for the single tuple $(E\eta,L\eta,N,K)=(-2,1,1,1)$ from the nonnormal cube-one prime. A primitive type-II prime of degree seven or eight cannot alone support the entire fixed divisor, at any multiplicity; one fixed plane instead gives the actual exchange $(L^3,m)\mapsto(L^3-1,m+2)$.
 
 Multiple fixed supports, higher plane multiplicity, rational type-III endpoints and the nonnormal cube-one exception remain alongside the map cases just specified. No absolute integral selector, high-rank exclusion, or counterexample to the original Hodge statement is obtained.
+
+## Follow-up
+
+For the sufficient bounded-volume objective, [section-preserving volume replacement](section-preserving-volume-replacement.md) now permits a different selector: the minimum positive integral movable volume. Its complete system has no fixed divisor above volume six, with no restriction on the removed fixed support. Removing that support increases the Chern pairing, so this does not solve the intrinsic Chern-minimum problem considered here.

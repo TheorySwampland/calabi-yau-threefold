@@ -268,3 +268,7 @@ Equation (1) then yields $V\le119$, proving (3). This argument needs no smooth m
 For the fixed-divisor-free Chern-minimizing system of [minimal-chern-section-reduction.md](minimal-chern-section-reduction.md), the map analysis now gives actual uniform bounded-volume or fibred branches beyond the complete-pencil case. A putative unbounded nonfibred sequence must retain either a surface image whose general divisor cannot be used as a smooth canonical section, or a generically finite complete map of degree at most six.
 
 The first residual branch requires control of the singular section and its discrepancies, or a substitute for the surface-pencil construction. The second requires information beyond the degree lower bound for its image. Neither gap is a consequence of the earlier Hilbert-basis or intrinsic-Chern finiteness statements, and no unrestricted Hodge bound is asserted.
+
+## Follow-up
+
+The [canonical-section extension](canonical-section-pencil-descent.md) now allows a normal Du Val general member, with volume bound 83 for positive Chern pairing and 84 when zero pairing is allowed. It also proves rational connectedness of large-section images in degrees four through six; the [bounded-degree morphism theorem](bounded-degree-rationally-connected-map.md) closes those branches when the system is globally generated. The [minimum-volume selector](section-preserving-volume-replacement.md) has no fixed divisor above volume six.

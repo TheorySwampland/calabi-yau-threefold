@@ -297,3 +297,7 @@ The remaining obstruction is now at the generic point of the marked base curve i
 The two finite maps $T\to B^\nu$ and $T\to Y_0^\nu$ encode different identifications: the first arises at the marked base section, while the second governs the rational image away from it. Bounded degrees alone do not supply a common nonconstant quotient. Even the two degree-two subfields $\mathbf C(t^2)$ and $\mathbf C((t-1)^2)$ of $\mathbf C(t)$ have intersection $\mathbf C$: a function in the intersection is invariant under both reflections and hence under a nontrivial translation, which no nonconstant rational function is. This is a function-field obstruction to a descent inference, not a Calabi–Yau example.
 
 The next needed input is therefore geometric compatibility of these identifications and the conductor scheme, or a direct bound that uses the uniformly bounded coefficients and degrees without requiring descent. The normalization fibration and its general smooth fibre must not be substituted for a fibration of $P$ or of $X$.
+
+## Follow-up
+
+The [canonical-volume inequality](primitive-conductor-canonical-volume-bound.md) now excludes every high-degree conductor component when $c_2L\ge2L^3$ and $L^3\ge730$: the total reduced conductor degree is at most two. A surviving high-degree multisheeted branch must have $c_2L\le2L^3-8$. Its compatibility in that remaining range is still open.

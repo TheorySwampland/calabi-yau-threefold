@@ -307,3 +307,7 @@ This is a conditional extension of the degree calculation, not an unconditional 
 ## Remaining restriction
 
 The arbitrary-normal-base and multiple-disjoint-centre obstruction is removed in the global-fibration setting. The proof uses the actual ruled exceptional surfaces and the absence of mixed products between distinct curve centres. It does not apply those calculations to later intersecting or infinitely near curve centres. It also supplies no theorem extending an arbitrary open bounded-genus covering family to the required global morphism. These remain separate obstacles to an unrestricted genus-to-volume or Hodge bound.
+
+## Follow-up
+
+The [successive-centre follow-up](successive-curve-genus-reduction.md) bounds several two-transverse-centre configurations and provides a degree-zero-normal-bundle descent after a base contraction under explicit equidimensionality and smoothness assumptions. It preserves genus and covering degree. The general unequal-multiplicity or negative-normal-degree successive case is not closed.

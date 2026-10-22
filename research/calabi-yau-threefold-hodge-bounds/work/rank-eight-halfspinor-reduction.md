@@ -438,3 +438,7 @@ The parameter-bundle Chern calculation by itself stops at quotient rank six. For
 is everywhere injective, because its Hom bundle is globally generated and the rank-drop locus has expected codimension seven on a sixfold. Thus arbitrary $m$ admit formal rank-six quotients of exactly the shape in (19). The boundary exclusion uses the additional Calabi–Yau multiplication map and its very general surface, beyond these parameter-bundle Chern classes.
 
 The section theorem makes a large halfspinor section space useful: it either regenerates a genuine rank-six relation or satisfies (1). The later pencil extension theorem bounds the Hodge sum of every smooth six-quadric embedding, so this embedded class no longer depends on resolving the arbitrary rank-six vertex problem. Selecting a useful projection in the general rank-eight situation, controlling non-embedding projections, and closing the existing arbitrary rank-six vertex branch remain open steps. The absolute Hodge-sum proposition remains unresolved.
+
+## Follow-up
+
+The [canonical-subpencil refinement](rank-eight-canonical-subpencil-reduction.md) gives an actual rank-five-or-six relation whenever a qualifying smooth-product ruling degree is less than $h^0(H)-2$. In the absence of every rank-at-most-six relation, both ruling degrees therefore grow linearly with the cube. This statement allows the rank-five alternative and does not require a projection embedding.

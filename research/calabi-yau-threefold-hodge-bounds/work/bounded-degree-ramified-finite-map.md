@@ -125,3 +125,7 @@ The statement applies to any finite map from the Calabi–Yau model satisfying i
 It does not settle the original rank-eight selection problem. A rank-eight relation alone has not bounded its covering degree. The [fixed-target construction](universal-finite-quadric-map.md) admits finite maps of unbounded degree even with a fixed normal nondegenerate image. Nor does the proof cover $R_p=0$: then (1) gives $K_Y\sim_{\mathbf Q}0$, and the Fano step is unavailable.
 
 Finally, bounded degree of irrationality supplies a rational map, not the finite map from $X$ required here. On a resolution $\mu:W\to X$, the source has $K_W=K_{W/X}$ rather than trivial canonical class. The equality used in the Fano step becomes $p^*(-K_Y)=R_p-K_W$, whose right-hand side need not be an ample effective divisor. The lemma therefore does not replace a bound on the base-locus or discrepancy contribution of a rational projection.
+
+## Follow-up
+
+The [bounded-degree rationally connected morphism theorem](bounded-degree-rationally-connected-map.md) now removes the Picard-rank-one restriction from the Hodge conclusion and permits proper generically finite morphisms. Its norm-boundary proof handles all rationally connected targets, including zero divisorial ramification, and extends to uniruled targets. Nonzero divisorial ramification forces such uniruledness. The original BAB proof remains an independent rank-one argument.
