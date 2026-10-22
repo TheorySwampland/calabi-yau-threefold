@@ -4,6 +4,8 @@ Date: 2026-10-23.
 
 Status: derived results for the present exploration, subject to independent mathematical review. The general deformation-finiteness problem remains open in this unit. This note uses the accepted numerical semiampleness input only in the effectivity corollary; the Chern descent and finite-chamber statements do not require that input.
 
+Subsequent update: the [fibration-face theorem](general-chern-chamber-selection.md) constructs absolute rational polyhedral neighborhoods at every real ample pullback from a lower-dimensional contraction whose fibrewise birational group is finite. It controls approaching chambers as well as incident ones. Under finite absolute birational group, accumulation is therefore restricted to irrational nonbig directions outside all such contraction faces. That note also identifies precisely when the Chern infimum over models is attained for a real movable class.
+
 ## Result
 
 Let \(Z\) be a smooth projective strict Calabi–Yau threefold. Identify divisor spaces of its smooth marked birational models by strict transform, and write \(c_X(D)=c_2(X)\cdot D_X\).

@@ -2,7 +2,7 @@
 
 Date: 2026-10-22. Status: new general restrictions on complete quasi-étale polarization maps, exact double-cover identities, and a bounded equality branch. Independent review remains pending. The unrestricted deformation-finiteness question remains unresolved.
 
-Subsequent update: the [quadratic-deficit and Ulrich-sheaf argument](general-quasietale-deficit.md) proves \(H^3\le54\) when \(c_2H=36\), and \(H^3\le56\) when \(c_2H=32\), for primitive rank-one complete quasi-étale double maps. Together with the equality case here, a hypothetical unbounded double-map sequence therefore has \(c_2H\le28\). The anti-invariant degree-two system also induces a birational map on the crepant quotient resolution; its volume is not yet uniformly bounded.
+Subsequent update: the [quadratic-deficit and Ulrich-sheaf argument](general-quasietale-deficit.md) proves \(H^3\le54\) when \(c_2H=36\), and \(H^3\le56\) when \(c_2H=32\), for primitive rank-one complete quasi-étale double maps. The [uniform small-degree hull theorem](general-small-degree-hull.md) adds \(H^3\le112\) when \(c_2H=28\), leaving \(c_2H\le24\) in an unbounded sequence. The anti-invariant degree-two system induces a birational map on the crepant quotient resolution. Its positivity also gives a [bounded-genus pencil transfer](general-ulrich-volume-selection.md) without an exceptional-verticality hypothesis; uniform pencil existence and volume remain unproved.
 
 Let \(X\) be a smooth strict projective Calabi–Yau threefold, let \(H\) be ample and globally generated, and factor its complete morphism through the normalization of its image:
 

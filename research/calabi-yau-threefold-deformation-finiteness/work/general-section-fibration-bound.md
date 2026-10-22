@@ -162,7 +162,7 @@ If \(\rho(X)=1\), the theorem therefore gives
 \tag{9}
 \]
 
-For example, a genus-three pencil satisfying this verticality condition would give \(H^3\le80\). The condition cannot be omitted: if an exceptional curve over a quotient singularity is horizontal, a general fiber can meet the branch divisor of the resolved double cover, adding ramification to its genus.
+For example, a genus-three pencil satisfying this verticality condition would give \(H^3\le80\). The condition is needed for this particular unbranched estimate: a horizontal exceptional curve can add ramification. The later [Ulrich genus-transfer theorem](general-ulrich-volume-selection.md#genus-transfer) controls that contribution and proves the general bound \(g_{\mathrm{up}}\le6h-5\), with no verticality assumption. Consequently \(H^3\le4(6h-5)(6h-6)\) in rank one for any such rational pencil on the resolved quotient section.
 
 This implication requires an actual rational pencil on the target section. Numerical proximity to Castelnuovo's genus bound alone has not been shown to supply one. In particular, the older discussion in [Reid, *Problems on pencils of small genus*, §4](https://mreid.warwick.ac.uk/surf/more/atoms.pdf#page=14) presents broad low-slope pencil assertions as conjectural expectations, not a theorem that can be invoked for every remaining section.
 

@@ -2,6 +2,8 @@
 
 Date: 2026-10-23. Status: two new bounded Chern-pairing branches, a general obstruction to small quadratic-deficit hulls, and a birational map supplied by the anti-invariant section algebra. Independent review remains pending. The unrestricted deformation-finiteness question is unresolved.
 
+Subsequent update: the [uniform hull theorem](general-small-degree-hull.md) handles any integral fourfold hull of bounded degree excess, without normality or Cohen–Macaulay assumptions. Combined with the precise range of Park's hull-existence theorem, it gives \(c_2H=28\Rightarrow H^3\le112\), leaving \(c_2H\le24\) in an unbounded sequence. The [Ulrich genus-transfer theorem](general-ulrich-volume-selection.md) bounds the genus of a lifted pencil by \(6g-5\), even with horizontal exceptional curves. The broader hull-existence and low-genus-pencil problems remain open here.
+
 Retain the complete quasi-étale double-cover setting of [the preceding note](general-quasietale-complete-map.md):
 
 \[
