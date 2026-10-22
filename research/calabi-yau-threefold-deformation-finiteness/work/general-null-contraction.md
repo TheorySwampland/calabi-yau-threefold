@@ -170,7 +170,7 @@ h^0(Z,mF)=m+1,\qquad h^2(Z,mF)=m-1,
 \tag{12}
 \]
 
-Here \(F^2=0\) and \(c_2(Z)F=24>0\). Thus the proposed estimate \(h^2(mF)=o(m)\) fails even for a genuine semiample K3-fibration class with positive Chern pairing. This does not disprove real-ray nonvanishing with positive Chern pairing; it rules out that particular shortcut from Riemann–Roch to sections. The stronger Diophantine restriction on the minimal rational span, including exclusion of every big movable class, is proved in [the rational-envelope note](general-rational-envelope.md).
+Here \(F^2=0\) and \(c_2(Z)F=24>0\). Thus the proposed estimate \(h^2(mF)=o(m)\) fails even for a genuine semiample K3-fibration class with positive Chern pairing. It rules out that shortcut from Riemann–Roch to sections. The subsequent [surface-restriction theorem](general-null-envelope-geometry.md) proves rationality for every real square-zero nef ray with positive Chern pairing by constructing a different vanishing sequence under the contrary irrationality hypothesis. The [section-growth and rational-envelope argument](general-rational-envelope.md) is a key input to that theorem.
 
 ## Consequence for the unresolved bridge
 

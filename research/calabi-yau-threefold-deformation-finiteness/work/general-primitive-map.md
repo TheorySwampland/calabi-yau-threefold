@@ -2,6 +2,8 @@
 
 Date: 2026-10-22. Status: new algebraic boundedness theorem for ramified finite covers of bounded degree, and a boundedness consequence for a structural branch of the primitive rank-one problem. Independent review remains pending. The unrestricted deformation-finiteness question remains unresolved.
 
+Subsequent update: the [primitive base-locus theorem](general-primitive-base-locus.md) bounds complete systems with image of dimension at most two by \(H^3\le24\), without freeness. The [quasi-étale section-algebra theorem](general-quasietale-complete-map.md) bounds the double-map equality branch \(c_2H=40\) by \(H^3\le28\), leaving \(c_2H\le36\) in a hypothetical unbounded double-map sequence. The [rational-cover note](general-rational-cover.md) identifies the obstruction to applying the finite-source theorem to genuinely nonfree systems.
+
 The class is exactly the smooth strict projective Calabi–Yau threefold class of the [input](../input/56-calabi-yau-threefold-deformation-finiteness.md). Write
 
 \[

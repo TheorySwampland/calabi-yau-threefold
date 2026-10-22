@@ -1,6 +1,6 @@
 # The rational envelope of a square-zero nef class
 
-Date: 2026-10-22. Status: derived section-growth theorem and strengthened restriction on the positive-Chern residual; independent review remains pending. General real-ray nonvanishing and deformation finiteness remain unresolved.
+Date: 2026-10-22. Status: derived section-growth theorem and strengthened restriction on the positive-Chern residual; independent review remains pending. The subsequent [surface-restriction argument](general-null-envelope-geometry.md) resolves the positive-Chern square-zero branch: its ray is rational and defines a K3 fibration under the accepted semiampleness input. The intermediate obstructions below are retained as the route to that theorem. General deformation finiteness remains unresolved.
 
 ## Result
 
@@ -368,4 +368,4 @@ h^2(X,D_j)\le h^0\bigl(X,\Omega_X^1(D_j)\bigr)=o(t_j),
 
 contradicting (14). Such a sequence of metrics would force a rational fibration ray, but numerical approximation alone provides neither their semipositivity nor the condition on their multiplier ideals.
 
-Neither (24) nor the cohomology identity (14) proves that an irrational positive-Chern residual class cannot exist. An arbitrary absolute-error approximant can fail even to be pseudoeffective. The established progress consists of the section-growth implication, the exclusion of every big movable class from the rational envelope, and the precise smaller intersection and cohomological behavior in which a hypothetical irrational ray must lie.
+Neither (24) nor the cohomology identity (14) alone excludes an irrational positive-Chern residual class. An arbitrary absolute-error approximant can fail even to be pseudoeffective. The subsequent [surface-restriction theorem](general-null-envelope-geometry.md) constructs a selected sequence with nef big restriction to one ample surface and with ample sum with that surface. Surface vanishing gives the missing second-cohomology vanishing and completes the rationality argument using this note's section-growth theorem. It does not assert positivity or vanishing for arbitrary approximants.
