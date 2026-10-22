@@ -7,7 +7,7 @@ Date: 2026-10-22. Scope: the exact smooth projective strict Calabi–Yau threefo
 The accepted numerical semiampleness theorem closes the rational nef non-big case. It leaves two different cone problems, which should not be conflated:
 
 * On a nonfibered threefold, a nonzero nef class of cube zero must span an irrational ray. If no such real class exists, the nef cone is rational polyhedral and the threefold contracts crepantly to a Picard-number-one canonical Calabi–Yau threefold.
-* An infinite collection of smooth minimal models in one birational class must approach the non-big boundary of the closed movable cone. A boundary class need not be nef on any model. If it is rational and effective movable, it does become nef after finitely many flops and gives a fibration. A rational point of the closure is not automatically effective movable.
+* An infinite collection of smooth minimal models in one birational class must approach the non-big boundary of the closed movable cone. The later [Chern-height descent](general-exceptional-selection.md#rational-boundary-descent) makes every rational boundary class nef after finitely many flops, without assuming effectivity; accepted semiampleness then gives a fibration. An irrational boundary class need not be nef on a known model.
 
 These statements leave both the uniform bound across distinct birational classes and the possible non-big accumulation within a birational class unresolved. In particular, the first alternative already includes every Picard-number-one example, whose primitive ample degree is still unbounded by any result obtained here.
 
@@ -81,9 +81,9 @@ More concretely, from infinitely many distinct chambers choose one ample ray in 
 
 It is incorrect to replace the last condition by \(\alpha^3=0\) on the initial model. Across a flop the strict-transform cubic changes, even though volume is preserved.
 
-If this \(\alpha\) is rational and belongs to \(\operatorname{Mov}^{e}(X)\), Theorem 2.3 produces a finite sequence of directed flops to a model \(X'\) where \(\alpha'\) is nef. Flops from a smooth Calabi–Yau threefold in dimension three preserve smoothness; see [Wilson, §1](https://arxiv.org/html/1706.01268v8#S1). An effective real representation of the rational class uses finitely many integral prime-divisor classes, so its coefficients can be chosen rational by rational linear algebra. Numerical effectivity can then be replaced by rational linear effectivity because \(\operatorname{Pic}^0=0\) and the numerical kernel is torsion. Semiampleness of \(\alpha'\) gives a fibration on \(X'\), since \(\operatorname{vol}_{X'}(\alpha')=0\).
+If this \(\alpha\) is rational, the later [Chern-height descent](general-exceptional-selection.md#rational-boundary-descent) produces a finite sequence of directed flops to a smooth model \(X'\) where \(\alpha'\) is nef. An integral multiple has nonnegative integral Chern height on every model, and each negative flop lowers that height by at least two. No initial effectivity is needed. Semiampleness of \(\alpha'\) gives a fibration on \(X'\), since \(\operatorname{vol}_{X'}(\alpha')=0\).
 
-Accordingly, in a birational class containing no fibered smooth model, every nonzero non-big movable boundary class must either span an irrational ray or fail to lie in the effective movable cone. The latter is an actual nonvanishing gap: rationality alone does not permit applying either the directed-flop theorem or the accepted semiampleness theorem to a class that is not known nef on a model.
+Accordingly, in a birational class containing no fibered smooth model, every nonzero non-big movable boundary class must span an irrational ray. The earlier rational nonvanishing gap is removed. Irrational positive Chern height still gives no discrete descent bound; zero Chern height already forces nefness, by the same later theorem. None of these statements makes a fibration invariant under arbitrary flops.
 
 ## Remaining global task
 

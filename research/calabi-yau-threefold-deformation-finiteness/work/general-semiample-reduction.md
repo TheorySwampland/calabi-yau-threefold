@@ -120,7 +120,7 @@ More generally, on any smooth projective birational model \(X'\in\mathcal C\), e
 \tag{7}
 \]
 
-The new descent uses only small Wilson reflections arising from deformation; replacing them by arbitrary flops would invalidate cubic preservation. Finiteness of arbitrary birational saturations still needs separate control of minimal models. Nor may one replace the nef cone by the closed movable cone and apply numerical semiampleness: a rational class in the latter need not already be nef on a known model, and its effectivity and chamber membership are additional issues.
+The reflection descent uses only small Wilson reflections arising from deformation; replacing them by arbitrary flops would invalidate cubic preservation. Finiteness of arbitrary birational saturations still needs separate control of minimal models. A later [Chern-height descent](general-exceptional-selection.md#rational-boundary-descent) proves that every rational closed movable class reaches a nef class on a smooth model, without first assuming effectivity. Accepted semiampleness then supplies a moving multiple. This removes the rational nonvanishing gap, but neither preserves the original cubic across flops nor bounds the number of smooth models.
 
 Rank one remains wholly in \(\mathcal N\), because every nonzero nef class is ample and has positive cube. The previously established [rank-one reduction](numerical-route.md#rank-one-reduction) therefore remains an unavoidable test: one must bound the primitive ample cube, or construct actual examples with unbounded primitive cube. Semiampleness holds there automatically and contributes no numerical upper bound.
 

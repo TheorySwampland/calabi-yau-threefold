@@ -314,7 +314,7 @@ with the global reduction inequalities in (21). This strengthens a bare statemen
 
 There are substantive limits to (14). If the image of \(G_Z\) is finite and \(\dim V>1\), take any dual boundary functional and minimize it over the finite orbit of \(H\); the resulting marked functional is reduced on the boundary. Thus no certificate (14) can exist. More generally, if \(C^*\) has a nonzero rational boundary functional, integrality makes its positive values on \(G_ZH\) attain a minimum, and again some group translate is a reduced boundary functional. The criterion therefore does not settle the finite-group or rational-boundary case.
 
-The accepted semiampleness theorem acts on rational nef divisors. The limit \(A_\infty\) in (22) need not be rational or nef on any fixed model. Even if it is rational, membership in the closed movable cone alone has not supplied a moving multiple here. If one separately realizes it as a nonzero rational nef nonbig class on a smooth model, the accepted input gives a fibration on that model; control of all horizontal flops is still a separate issue. No such rational realization is assumed in (22).
+The limit \(A_\infty\) in (22) need not be rational or nef on any fixed model. The later [Chern-height descent](general-exceptional-selection.md#rational-boundary-descent) now shows that, if it is rational, membership in the closed movable cone suffices to reach a nef class on a smooth model, without assuming effectivity. The accepted semiampleness input then supplies a moving multiple and a fibration there. Control of all horizontal flops remains separate, and no rationality of \(A_\infty\) is asserted in (22).
 
 ## A fixed-seed obstruction for arbitrary marking
 
