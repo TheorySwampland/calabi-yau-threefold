@@ -200,6 +200,8 @@ The ramification in (12) includes branching introduced above the formerly unrami
 
 The theorem applies to an actual Galois evaluation in the stated geometric form. It does not promote an arbitrary covering family to that form.
 
+For simply connected $X$, [the branch-monodromy extension](branch-monodromy-genus-bound.md) obtains the same genus-to-volume bound from any nontrivial Galois intermediate extension, and hence from nilpotent monodromy. It also shows that a reduced branch divisor which is simple normal crossing outside finitely many points makes the original evaluation abelian Galois. These criteria retain quasi-finiteness along the complete general fibre; they leave nonregular primitive monodromy and curves of non-simple-normal-crossing branch points as possible obstructions, so they do not settle the unrestricted problem.
+
 ## Relation to the remaining jet route
 
 For a fixed integer $G\geq2$, the accepted moving-kernel calculation can produce curves of genus at most $G$ from an actual section with normalized multiplicity exceeding $(1+6/G^{1/3})d^{1/3}$, when $d\geq G$; see [the genus-$G$ deduction](accepted-semiampleness-polarization-gap.md). If $d>1728(G-1)^3$, no such produced family can simultaneously have a Galois evaluation and quasi-finiteness along the complete general fibre.

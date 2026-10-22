@@ -124,6 +124,8 @@ A regular automorphism of infinite order and spectral radius one instead gives t
 
 For this face-shape sector, [Szendrői, Corollary 4.5](https://people.maths.ox.ac.uk/szendroi/finite_JLMS.pdf#page=10) further implies that, on the fixed $X$, only finitely many integral ample classes have cube at most any prescribed constant. Therefore **every** sequence of distinct integral ample classes on that fixed model has cubes tending to infinity, even if their Chern degrees are fixed. This upgrades the particular ample-translate recurrence in [integral-movable-chern-selection.md](integral-movable-chern-selection.md) to arbitrary ample sequences in the present sector. It does not assert finiteness for nonnef movable classes or for varying threefolds.
 
+The follow-up [chern-null-face-singular-quadric.md](chern-null-face-singular-quadric.md) constrains this face when **all its classes are nonbig**: a span of dimension $d\ge2$ forces a singular quadric of dimension $d-2$ in the actual intersection cubic. In the nonfibred class, the rational Chern hyperplane also gives $d\le\rho-2$ for $\rho\ge2$, with $d=0$ at rank one. Hence the residual with $\rho\le3$ has finite regular automorphism group; infinite regular automorphism group in that rank range lies in the fibred or classified big-Chern-null bounded branch.
+
 ## Remaining geometric production
 
 The theorem supplies an actual integral nonbig movable divisor whenever an infinite unipotent numerical birational symmetry is present. The result requires no bound on $c_2(X)L$, because exact nonbigness already leads to the uniformly bounded fibred class.

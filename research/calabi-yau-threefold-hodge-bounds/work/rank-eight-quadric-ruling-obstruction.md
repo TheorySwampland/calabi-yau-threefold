@@ -4,6 +4,8 @@ Research date: 2026-10-22. Status: new deductions, pending separate mathematical
 
 The result does not bound every primitive polarization or settle the unrestricted proposition. The Euler inequalities and the birational quotient theorem used below are accepted inputs from this unit.
 
+Continuation: the [halfspinor reduction](rank-eight-halfspinor-reduction.md) proves that, when $\operatorname{Pic}(X)=\mathbf ZH$ with $H$ primitive, every smooth six-quadric embedding of degree greater than $169$ produces a genuine rank-six relation. Its Noether–Lefschetz surface argument eliminates the provisional ruling-degree-twelve branch in the absence of such a relation. The calculations below retain their broader scope without a Picard-rank or primitivity assumption.
+
 ## Quadratic relation
 
 Let $X$ be a smooth strict projective Calabi–Yau threefold and $H$ a very ample divisor. Write
@@ -129,6 +131,8 @@ Here $c=0$ is already impossible by (11) and $e=0$. Thus, if $d>169$ and $c/d\le
 \]
 
 Neither (10) nor (13) controls $b$.
+
+The exact branch (13) also satisfies $c^2\le1920d$. Indeed [Kanazawa, Theorem 5.3](https://arxiv.org/html/2609.17513v2#S5.SS2) gives $e\ge40d[(1-c/(10d))^{3/2}-1]$. The elementary inequality $(1-x)^{3/2}\ge1-\tfrac32x+\tfrac38x^2$ for $0\le x\le1$, together with $c\le10d$, yields $e+6c\ge3c^2/(20d)$. Substituting (13) proves the claim. It forces $c/d\to0$ along an unbounded-degree sequence in this branch, but does not bound $c$ or the Hodge sum. In primitive Picard rank one, the separate halfspinor argument cited above gives the stronger reduction to a genuine rank-six relation.
 
 ## High power obstruction
 
