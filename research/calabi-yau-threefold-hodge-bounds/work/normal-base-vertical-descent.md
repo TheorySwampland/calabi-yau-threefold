@@ -254,3 +254,7 @@ A terminal vertical curve with $b>0$ always has $\deg N_{C/W}\leq0$, by the exis
 ## Current follow-up
 
 The [negative-degree follow-up](negative-normal-degree-fibre-cost.md) isolates the correction when $\deg N_{C/W}<0$: it is the weighted number of rational $(-1)$-tails outside the terminal exceptional surface. For a Calabi–Yau target these sweep earlier vertical exceptional divisors. A uniform auxiliary construction proves that genus, smooth base, fixed polarization and terminal ruled geometry alone cannot bound the negative degree. The additional Calabi–Yau exceptional-divisor structure must be controlled.
+
+## Further geometric refinement
+
+The [vertical-tail follow-up](cy-vertical-tail-contraction.md) supplies a Calabi–Yau-specific modification before this degree-zero descent. Under simple incidence, removal of an old point-image tail preserves a terminal blowup presentation and increases its normal degree by two. If that degree reaches zero, the present theorem applies on the modified presentation. Rational-curve-image tails and multiple-incidence nonnormality remain separate obstructions; the original normal degree is not replaced silently by the modified one.

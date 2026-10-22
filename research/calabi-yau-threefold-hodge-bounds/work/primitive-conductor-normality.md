@@ -276,3 +276,7 @@ $$
 If $e>0$, Hodge index again gives $d\le e$, while the positive canonical section in (2) gives $0\le AK_Z=d-2e$, a contradiction. If $e=0$, the nonzero effective divisor $B$ is orthogonal to the nef big class $A$, so Hodge index requires $B^2<0$, contradicting (15). This handles all canonical-degree-zero conductor components without counting them by degree. Once normality is known, (2) again makes the singularities Du Val.
 
 This extension includes pinch points; the equality $N=e$ is needed only in the special case $r=\ell=0$. General degenerate cusps remain outside this addendum: resolving their normalization changes the branch-normal map and introduces exceptional boundary meeting the strict conductor. The ramification-only wedge formula and $BC=0$ used in (15) are then unavailable. No sign for those additional terms is asserted here.
+
+## Further geometric refinement
+
+The [full nef-big extension](nef-big-conductor-normality.md) computes all remaining degenerate-cusp corrections. For the full boundary $\Gamma$ over the conductor, including its exceptional chains, the identity is $\Gamma^2=4e+r/2+6\ell+N_1\ge4e$. It proves normal Du Val sections for the high-Chern minimum selector at arbitrary Picard rank and descends normality to the singular ambient ample model. Thus singular-ambient conductor points and null conductor components no longer form a surviving branch in that selector setting.

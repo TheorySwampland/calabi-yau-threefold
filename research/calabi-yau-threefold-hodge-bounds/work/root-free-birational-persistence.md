@@ -125,3 +125,7 @@ There is therefore a concrete additional theorem that could make the terminal re
 > An infinite birational action or the relevant unbounded small-wall accumulation forces, somewhere in the full deformation-and-flop class, a positive-genus primitive contraction whose exceptional surface is not quasi-ruled elliptic.
 
 Such a converse would contradict terminality and reactivate the rank-reduction mechanism. The available Wilson–Lutz comparison runs in the other direction: it constructs generic birational actions from special roots, while retaining an independent $\operatorname{PsAut}$ factor. Neither that comparison nor root absence proves the converse. Establishing this converse, or obtaining direct control of the surviving small and rational divisorial walls, remains a substantive missing geometric step.
+
+## Further geometric refinement
+
+The [rigidity and wall-collision obstruction](rigidity-obstructs-wall-collision.md) disproves the unrestricted terminal-specific converse proposed above. Every rigid strict Calabi–Yau is root-free throughout its full smooth deformation/flop class. A published classified rigid fibred class nevertheless has primitive positive-entropy actions and infinitely many marked small-flop chambers, by an arithmetic orbit argument. Its isolated curves have unbounded degree in every fixed ample polarization, so fixed-Hilbert-polynomial properness cannot force a collision. A useful converse must exclude the already bounded fibred and birational Chern-contraction branches, or return them as an alternative.

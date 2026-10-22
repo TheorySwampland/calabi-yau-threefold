@@ -221,3 +221,7 @@ Thus (6) is an equality and $-n=2a$ is unbounded at fixed genus, fixed smooth ba
 The auxiliary construction excludes an unconditional genus-only bound for the negative normal degree from the global/equidimensional/terminal-ruled hypotheses. It also shows why the local quotient-order bound cannot repair the argument: those groups are trivial throughout the construction.
 
 For the actual Calabi–Yau problem, the additional restriction (9) remains available. An effective next step must control or eliminate the earlier vertical exceptional divisors carrying the rational $(-1)$-tails, while retaining the morphism to the original target or an equally strong way of controlling the image degree. Passing to a relatively minimal transverse surface without accounting for their correction is insufficient. The general negative-degree successive-centre bound is still unresolved.
+
+## Further geometric refinement
+
+The [Calabi–Yau tail contraction](cy-vertical-tail-contraction.md) runs smooth curve blowdowns over the normalized graph of the two maps. It removes all tails with point image on the original Calabi–Yau, and removes every tail under the stated nonrational-centre condition. An exact discrepancy/multiplicity ratio also gives a no-tail criterion on the original model. The terminal blowup survives specified simple incidences, with its normal bundle twisted by a point; multiple incidence can make its image nonnormal. These are changes of factorization, not retrospective bounds on the original negative normal degree.

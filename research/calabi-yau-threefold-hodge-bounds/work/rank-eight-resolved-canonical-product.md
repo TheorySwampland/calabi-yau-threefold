@@ -295,3 +295,7 @@ The complete-base reduction hypothesis has two roles: it makes the resolved pola
 For comparison, on an independently chosen stable surface, a general ruling avoids its two-dimensional resolved image. The four canonical kernel sections then have a presentation $0\to\mathcal O(-P)\to\mathcal O^4\to B_s\to0$. If $P$ is nef and big and the surface is regular, vanishing gives $h^0(B_s)=4$. One cannot insert the fifth section used above without first arranging the product incidence.
 
 The resolved product construction does arrange that incidence. It closes the local smoothness, conductor and exceptional-thickness issues under (2), and bounds their full cohomological cost. The remaining problems are to obtain a rank-eight relation satisfying (2), to force a sufficiently small ruling degree, and to control the new rank-five or rank-six relation if one is produced. No unrestricted Hodge bound follows from the present theorem alone.
+
+## Further geometric refinement
+
+The [low-rank follow-up](rank-six-complete-base-selection-obstruction.md) shows that complete-base reduction is impossible for every rank-five or rank-six relation of the large-volume high-Chern minimum selector. In general, such a reduced-base relation gives volume at most 168 or a rank-three/four relation; a minimum movable selector excludes the latter at any Picard rank. Rank-six components therefore have excess dimension or are generically nonreduced. This does not contradict the conditional rank-eight theorem: a newly produced lower-rank relation need not retain the original base reduction.

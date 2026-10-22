@@ -324,3 +324,7 @@ in the conductor-degree-two row. Equivalently, on the blowup of the unique point
 ## Remaining issue
 
 The base defect is now uniformly small even when the polarization volume is large. What remains unbounded by this argument is the ambient volume itself, the number of null base curves on a smooth crepant model, and the infinitesimal structure invisible to the normalized blowup degree. A bounded fourth-degree quotient and bounded positive base degree do not by themselves make that quotient vanish or produce a smaller integral movable class.
+
+## Further geometric refinement
+
+The [primary scroll exclusion](primary-canonical-image-scroll-exclusion.md) excludes additional low moving-image degrees without assuming a free canonical system, sharpening the image and fourth-degree defects. The [nef-big normality theorem](nef-big-conductor-normality.md) makes the actual and ample-model general sections Du Val at arbitrary Picard rank, so $\delta=0$ and the conductor-degree-two row above is no longer a surviving case. The [isolated-point cubic budget](isolated-base-point-cubic-budget.md) charges $a^3$ for an isolated point of base order $a$, and its fourth jets give a precise multipoint curve obstruction.

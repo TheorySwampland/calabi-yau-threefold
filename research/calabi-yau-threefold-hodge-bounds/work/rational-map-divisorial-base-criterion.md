@@ -219,3 +219,7 @@ The condition is stronger than having base curves or isolated base points. Eithe
 ## Current follow-up
 
 The [cubic exceptional-image contraction](cubic-rational-map-exceptional-contraction.md) allows a class with extracted divisors by changing the target. An actual normalized-source morphism $Z\to X$, effective norm boundary and saturated extraction produce a finite degree-three morphism from the original $X$ to a contracted normal rationally connected target. The fibre-cycle proof retains zero-coefficient branch divisors. Mixed exceptional/nonexceptional sheets and general existence of $Z\to X$ remain outside the result.
+
+## Further geometric refinement
+
+The [mixed cubic ruled-sheet theorem](mixed-cubic-ruled-sheet-contraction.md) handles an additional extraction pattern. With an actual $Z\to X$ and effective cubic norm boundary, pairwise disjoint smooth ruled source sheets over positive-genus curves admit a simultaneous crepant contraction. The two sheet rulings align, and fibre cycles on the contracted source remove every prime extracted over the original $X$. The criterion above then applies after changing the target. Birational ruledness alone, rational ruling bases and intersecting or nonnormal source sheets are not covered.

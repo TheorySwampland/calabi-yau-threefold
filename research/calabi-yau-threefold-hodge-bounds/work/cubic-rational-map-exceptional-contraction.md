@@ -236,3 +236,7 @@ and $p_g(U)=2+m\ge2$. In particular $\kappa(U)\ge1$, so this closure is not bira
 The theorem removes saturated exceptional ramification divisors by an actual contraction of the target, including branch divisors invisible in $\Gamma$. It never infers boundedness of covers from boundedness of $(Y,\Gamma)$. Boundedness is applied only after the finite morphism (1) from the original smooth Calabi–Yau has been constructed.
 
 The actual birational morphism $Z\to X$ and saturation remain hypotheses in the general cubic statement. Passing to another target model can change both its extracted divisors and the effectiveness of its norm boundary, so a model change is not assumed to preserve these conditions. Mixed exceptional/nonexceptional cubic fibres and arbitrary bounded-irrationality classes remain outside this result.
+
+## Further geometric refinement
+
+The [mixed-sheet follow-up](mixed-cubic-ruled-sheet-contraction.md) removes the mixed obstruction when its genuine source divisors are pairwise disjoint smooth projective-line bundles over curves of positive genus. A simultaneous crepant source contraction and birational uniqueness of those rulings reduce the mixed fibre-cycle images to curves; the resulting finite normalization extracts no prime over the original smooth source. Both mixed ramification orderings are covered. The actual normalized-source morphism and the smooth, disjoint ruled-sheet hypotheses remain explicit.

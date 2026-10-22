@@ -171,3 +171,7 @@ The remaining target can therefore be represented by a threefold with no positiv
 ## Current follow-up
 
 The [birational-persistence follow-up](root-free-birational-persistence.md) strengthens the choice to a dense analytic open region, using Lutz's locally finite root-locus arrangement. Prescribed birational actions survive after taking powers, including positive first dynamical degree. Root absence therefore does not imply finitely many ordinary small chambers or a rational nonbig movable boundary.
+
+## Further geometric refinement
+
+The [rigidity follow-up](rigidity-obstructs-wall-collision.md) strengthens the conclusion for every rigid strict Calabi–Yau: no big root occurs anywhere in its entire smooth deformation-and-flop saturation. This does not force finite marked chambers or finite dynamics; the published classified rigid fibred class supplies both failures. The residual rank question therefore needs more than root absence, even in the stronger all-deformation form.
