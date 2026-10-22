@@ -2,6 +2,8 @@
 
 Date: 2026-10-23. Status: new deduction from nef intersection theory and the bounded fourth-degree defect, pending separate mathematical review. The cost counts the actual order of every isolated base point. It does not count embedded points on a base curve or control the latter's infinitesimal structure.
 
+The [scheme-length follow-up](isolated-base-scheme-length-bound.md) sharpens the isolated-point count to total Hilbert–Samuel multiplicity and scheme length at most four in the same high-Chern selector branch. It also classifies the unique possible non-complete-intersection isolated base. The general order and discrepancy budgets below remain valid.
+
 ## General point budget
 
 Let $L$ be a nef and big line bundle on a smooth projective threefold $X$. Suppose its complete system has no fixed prime divisor and is birational. Let $d$ be its first-image degree, and put
