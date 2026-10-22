@@ -2,6 +2,8 @@
 
 Date: 2026-10-23. Status: a general genus-transfer theorem and its volume-or-fibration consequence. Independent review remains pending. The unrestricted deformation-finiteness question remains unresolved.
 
+Subsequent update: the [stable primitive kernel](general-primitive-pencil-bound.md) improves the rank-one primitive consequence to \(H^3\le48(G-1)\) for a genus-\(G\) quotient-section pencil. The [geometric selection note](general-quasietale-geometric-selection.md) additionally bounds finite étale covers of the quotient section and resolution when \(c_2H>0\), and expresses each finite projection's Jacobian by a nondegenerate quadratic form in anti-invariant sections. These results do not yet produce the pencil.
+
 The [anti-invariant Ulrich sheaf](general-quasietale-deficit.md#ulrich-sheaf-from-the-cover) supplies enough positivity to control the ramification of every pencil on a resolved quotient hyperplane. No verticality condition on the exceptional curves is needed. A uniform existence theorem for low-genus pencils is still missing.
 
 ## Setting

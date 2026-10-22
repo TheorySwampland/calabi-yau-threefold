@@ -2,6 +2,8 @@
 
 Date: 2026-10-23. Status: new bounds on the normalized base ideal and normalized conductor of a degree-six primitive map, an all-degree low-curve reduction for base points, and an actual obstruction to extracting a bounded polarization from pluricanonical sections of the finite Stein model. No uniform primitive-volume bound is proved.
 
+Subsequent update: the [complete-image degree theorem](general-small-degree-image.md) now gives \(H^3\le246\) for nonfree degree-five maps and \(H^3\le84\) for nonfree degree-six maps. The [conductor and pencil theorem](general-conductor-volume-selection.md) also bounds the actual nodal conductor's arithmetic genus and proves rationality of the normalization singularities. It uses the ambient fixed-part intersection identity to turn a genus-\(g\) pencil on a resolved general section into \(H^3\le72(g-1)+21\), in every generically finite primitive-map degree. The older normalized-curve estimates remain valid; arithmetic conductor data are no longer an uncontrolled step.
+
 Let \(X\) be a smooth strict projective Calabi–Yau threefold in the [input class](../input/56-calabi-yau-threefold-deformation-finiteness.md), with \(\rho(X)=1\), and let \(H\) be numerically primitive and ample. Suppose that its complete system is nonfree and generically finite. On the normalized graph \(\Gamma\), or a smooth resolution dominating it, write
 
 \[

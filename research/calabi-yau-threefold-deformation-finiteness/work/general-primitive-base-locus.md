@@ -2,6 +2,8 @@
 
 Date: 2026-10-22. Status: a derived boundedness theorem for the low-dimensional image of the complete primitive system; independent review remains pending. The unrestricted deformation-finiteness question is unresolved. No global generation of the primitive polarization is assumed in the theorem.
 
+Subsequent update: the [complete-image degree theorem](general-small-degree-image.md) bounds every generically finite primitive map of degree at least five, including nonfree systems. An unbounded sequence now has map degree at most four. In the three-dimensional-image case, the [ambient section theorem](general-conductor-volume-selection.md) also proves that a general section's normalization has rational singularities and preserves all canonical sections; this is an additional conclusion, not a normality assumption in the low-dimensional argument below.
+
 Let \(X\) belong to the smooth strict projective Calabi–Yau threefold class of the [input](../input/56-calabi-yau-threefold-deformation-finiteness.md), with \(\rho(X)=1\). Let \(H\) be an ample line bundle whose class generates the free part of \(\operatorname{Pic}(X)\). Primitivity always means this numerical primitivity; merely being indivisible as a tensor power in a Picard group with torsion would not suffice. Write
 
 \[

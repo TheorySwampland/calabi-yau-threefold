@@ -2,6 +2,8 @@
 
 Date: 2026-10-23. Status: a new boundedness argument for arbitrary point complexes, using explicitly identified stability inputs from July and August 2026. The new deduction awaits independent review. No global upper bound on the resulting categorical height, and no infinite family of partners, is obtained.
 
+Subsequent update: the [mass-selection obstruction](general-partner-mass-selection.md) proves that a Fourier–Mukai family cannot be assembled in \(K_0\) entirely from families varying over bases of dimension at most two. It also constructs unstable point images on a strict Calabi–Yau threefold whose stable HN factors are both nonrigid. These are not optimized mass minima; the example leaves the finite-sublevel theorem below intact while showing why rigid-factor descent alone cannot supply its missing global bound.
+
 ## Main result
 
 Fix a smooth projective strict Calabi–Yau threefold \(X\) and one numerical Bridgeland stability condition \(\sigma\) on \(D^b(X)\) satisfying:

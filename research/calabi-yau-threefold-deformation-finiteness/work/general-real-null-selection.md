@@ -2,6 +2,8 @@
 
 Date: 2026-10-23. Status: three conditional selection criteria and an actual obstruction to positive-current mass, with the deductions below; independent mathematical review remains pending. The unrestricted deformation-finiteness problem remains unresolved.
 
+Subsequent update: the [null-face realization theorem](general-null-face-realization.md) gives selection and contraction mechanisms without an automorphism hypothesis. Negative-Chern prime divisors are independent and finite; a transverse numerical-dimension-two rational envelope yields a rational null class or an actual divisorial contraction after at most two null flops. In numerical dimension one, saturation by null prime divisors yields a rational big null class. Tangent envelopes and continuation on canonical targets remain unresolved.
+
 ## Result
 
 Let \(X\) be a smooth projective complex threefold with \(K_X\simeq\mathcal O_X\) and \(H^1(X,\mathcal O_X)=H^2(X,\mathcal O_X)=0\). Write

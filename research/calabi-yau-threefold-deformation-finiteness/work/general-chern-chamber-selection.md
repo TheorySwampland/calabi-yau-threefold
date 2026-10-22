@@ -4,6 +4,8 @@ Date: 2026-10-23.
 
 Status: a derived local finiteness theorem, subject to independent mathematical review. It constructs the required polyhedral coverage near a geometric class of boundary points. It does not prove unrestricted model or deformation finiteness.
 
+Subsequent update: the [wall-attainment theorem](general-wall-attainment.md) extends this control to the entire closed nonbig face whenever it has a nonzero rational relative-interior point, under finite absolute birational group. It also excludes actually real-effective accumulation directions, proves a critical-volume-growth obstruction on rational two-planes, and gives a second wall-moment criterion for attainment. The unrestricted irrational noneffective residual remains.
+
 ## Result
 
 Let \(X\) be a smooth projective strict Calabi–Yau threefold and

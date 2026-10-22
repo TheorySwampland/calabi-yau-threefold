@@ -2,6 +2,8 @@
 
 Date: 2026-10-23. Status: a derived volume-or-fibration theorem using a published extension theorem. Independent review remains pending. The unrestricted deformation-finiteness question remains unresolved.
 
+Subsequent update: for a numerically primitive divisor in Picard rank one, the [stable-kernel argument](general-primitive-pencil-bound.md) gives the stronger bound \(H^3\le8(g-1)\). Combined with the [ambient conductor calculation](general-conductor-volume-selection.md), it also gives \(H^3\le72(g-1)+21\) for a genus-\(g\) pencil on the resolution of a general primitive section whose complete image is three-dimensional, allowing a nonfree system and a nonnormal section. The theorem below retains its separate advantage of applying in every Picard rank.
+
 Let \(X\) belong to the smooth strict projective Calabi–Yau threefold class of the [input](../input/56-calabi-yau-threefold-deformation-finiteness.md). Let \(D\subset X\) be a smooth connected ample divisor, and write \(d=D^3\).
 
 A rational pencil of genus \(g\) on \(D\) means a dominant rational map to a curve whose general fiber is geometrically connected and has genus \(g\) after resolving the map. Neither global generation of \(\mathcal O_X(D)\), primitivity, nor Picard number one is assumed.
