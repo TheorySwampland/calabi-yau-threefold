@@ -2,6 +2,8 @@
 
 Date: 2026-10-22. Status: new deduction, pending independent review. This extends [small-wall-nef-trace-production.md](small-wall-nef-trace-production.md) from closed movable divisors to arbitrary rational pseudoeffective divisors on smooth strict projective Calabi–Yau threefolds. It bounds the strictly negative smooth flop steps; it does not assert nef termination after divisorial contraction to a singular model.
 
+Current status: [canonical-boundary-rationality.md](canonical-boundary-rationality.md) extends this local smooth bound to a finite canonical divisor program. A common Cartier multiplier and the corrected quantity $c_2D+6s_\sigma(D)$ control exceptional repairs, prove rationality of the negative-part coefficients, and give nef/semiample endpoints for arbitrary rational pseudoeffective divisors in the smooth-crepant-model category. The transport distinction at the end of this note remains valid; its formerly open consequence is now resolved by that additional argument.
+
 ## Result
 
 Let $X$ be a smooth strict projective Calabi–Yau threefold and $D$ a rational pseudoeffective divisor. Write its divisorial Zariski decomposition as
@@ -155,7 +157,7 @@ $$
 
 The only obstruction to continuing by smooth negative flops is thus a genuine divisorial direction in the fixed negative support. When $N_\sigma(D)=0$, this is impossible and the earlier rational closed-movable nef-termination theorem is recovered.
 
-## Why singular pullback still needs another argument
+## Scope of the fixed-divisor transport argument
 
 The bound concerns strict transforms of **one fixed divisor** on smooth models. It does not automatically bound the pullbacks of changing divisors in a canonical small-flop program downstairs.
 
@@ -169,4 +171,4 @@ $$
 
 need not coincide. Their difference can be supported on the old crepant exceptional primes. Consequently their negative-part coefficients need not agree, and a fixed Cartier denominator for the first class need not clear the second class. In addition, the existing lifting construction directs its smooth flops by the trace of an ample divisor from the prescribed target; it does not prove that those flops are negative or trivial for the pullback of an arbitrary downstairs negative divisor.
 
-The precise existing [Chern transport theorem](canonical-small-flop-lifting.md#chern-null-divisor-transport) assumes that the divisor is trivial on the lower flop, which supplies descent from the common contraction target. A strictly negative lower divisor does not satisfy that hypothesis. Thus (2) gives a broader smooth directed-flop theorem, while the singular saturation and exceptional-coefficient issue in [nonbig-support-terminal-reduction.md](nonbig-support-terminal-reduction.md#irrational-exceptional-multiplicity-at-a-rational-boundary) remains open.
+The precise existing [Chern transport theorem](canonical-small-flop-lifting.md#chern-null-divisor-transport) assumes that the divisor is trivial on the lower flop, which supplies descent from the common contraction target. A strictly negative lower divisor does not satisfy that hypothesis. This explains the scope of (2), rather than a continuing obstruction: [canonical-boundary-rationality.md](canonical-boundary-rationality.md#repair-decreases-the-corrected-chern-quantity) now accounts for the effective repair separately, then directs the smooth lift by the repaired divisor. It closes the singular saturation and exceptional-coefficient issue without identifying the two changing pullbacks.

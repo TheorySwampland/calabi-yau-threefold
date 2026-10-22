@@ -2,6 +2,8 @@
 
 Date: 2026-10-22. Status: new deductions with full arguments below, pending independent review. The main result is a scalar section-multiplicity bound on every rank-one threefold in the target class, conditional only on the accepted moving-jet input already used in [accepted-semiampleness-polarization-gap.md](accepted-semiampleness-polarization-gap.md). No absolute primitive-volume or Hodge bound is obtained.
 
+Continuation update: [curve-center propagation](curve-center-multiplicity.md) now proves $\mu(L;x)\leq3e$ for every covering family of degree $e$, without a genus or quasi-finiteness assumption, and closes the genus-two exceptional alternative below. It improves the scalar estimate to $\mu\leq\max\{v+6,rv\}$, where $v=(L^3)^{1/3}$ and $r(r-1)^2=108$, $r>1$. The earlier propagation and conditional reduction remain valid.
+
 ## Result
 
 Let $X$ be a smooth projective strict Calabi–Yau threefold with $\rho(X)=1$. Let $L$ be its primitive ample numerical generator, and put $d=L^3$. At a very general point $x$ define
@@ -138,9 +140,9 @@ There is an elementary trapping property. If a complete integral curve $C$ passe
 
 Thus all low-degree covering members through a marked point can lie simultaneously in the full high-jet base locus. The accepted common-component construction and ordinary-power containment do not by themselves select a unique incident member. Its finite parameter extension may retain several such choices. The proof above avoids a uniqueness claim: it uses every available good member to propagate vanishing and the open-evaluation chain theorem to reach a dense set.
 
-## The genus-two exceptional locus
+## The genus-two reduction and follow-up
 
-The same propagation lemma also applies to normalized genus-two families. Quasi-finiteness along the complete general fibre is the missing geometric property there.
+The following intermediate reduction isolated the non-quasi-finite genus-two case. Its point and curve exceptional images have since both been excluded under the high-jet hypothesis by [curve-center-multiplicity.md](curve-center-multiplicity.md). The conditional Jacobian calculation is retained as part of that reduction.
 
 More precisely, assume $d\geq2$ and
 
@@ -187,8 +189,8 @@ The budget also distinguishes the dimension of its image. If an exceptional divi
 
 Consequently a horizontal divisor with point image has coefficient at least two. In the genus-two situation it must have coefficient exactly two and $D\cdot E=1$, and it consumes the whole horizontal Jacobian budget. There is then no other horizontal ramification component. A divisor with curve image has coefficient at least one, and all such contributions are constrained by (11). No classification of the corresponding valuations or assertion that they are ordinary blowups is made.
 
-No theorem excluding or bounding this exceptional configuration is established here. Equation (11) bounds its intersection with a member, not the geometry, number of components of special fibres, or global branch complexity over the parameter.
+The subsequent [point-image argument](genus-two-point-evaluation.md) and [curve-image argument](curve-center-multiplicity.md) exclude this configuration under (8)–(9), without classifying its valuations. Equation (11) remains a valid conditional intersection calculation; it is no longer an unresolved branch of the high-jet argument.
 
 ## Remaining scope
 
-The scalar estimate (1) is uniform only after division by $d^{1/3}$. The ordinary volume lower bound for $\mu$ has exactly the same scale, so these two inequalities leave $d$ unbounded. This progress closes the previously open elliptic step in the scalar-jet route and gives a sharply described genus-two obstruction. It does not establish the original uniform Hodge-sum assertion.
+Both the scalar estimate (1) and its [optimized follow-up](curve-center-multiplicity.md) are uniform only after division by $d^{1/3}$. The ordinary volume lower bound for $\mu$ has exactly the same scale, so these inequalities leave $d$ unbounded. The elliptic and genus-two high-jet alternatives are now closed; an absolute primitive-volume or Hodge-sum bound remains unproved.

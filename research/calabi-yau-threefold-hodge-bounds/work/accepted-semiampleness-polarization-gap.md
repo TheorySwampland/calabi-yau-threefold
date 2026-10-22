@@ -2,7 +2,7 @@
 
 Date: 2026-10-22. Status: complete deductions from the accepted numerical-semiampleness input and elementary intersection theory, pending independent review. The new positive deduction is a rank-one dichotomy between a scalar jet bound and a covering family of curves of bounded geometric genus. No uniform Hodge bound or unbounded-Hodge sequence is obtained.
 
-Continuation update: [multiplicity propagation](jet-center-incidence.md) now excludes the elliptic alternative arising from excessive jets and proves the unconditional scalar bound $\mu(L;x)\le7(L^3)^{1/3}$. Independently, [the smooth-section Chern bound](smooth-section-chern-jet-exclusion.md) gives $c_2L\le36L^3+12$ for $L^3>1$, excluding all low-genus Riemann–Roch triggers below, including the formerly numerically compatible genus-two trigger. The geometric implications from actual sections remain valid.
+Continuation update: [curve-center propagation](curve-center-multiplicity.md) now proves $\mu(L;x)\leq3e$ for every covering family of degree $e$, independently of genus, closing both the elliptic and genus-two high-jet alternatives. The optimized scalar bound is $\mu\leq\max\{v+6,rv\}$, with $v=(L^3)^{1/3}$ and $r(r-1)^2=108$, $r>1$. Independently, [the smooth-section Chern bound](smooth-section-chern-jet-exclusion.md) gives $c_2L\le36L^3+12$ for $L^3>1$, excluding all low-genus Riemann–Roch triggers below, including the formerly numerically compatible genus-two trigger. The earlier geometric implications and numerical derivations remain valid.
 
 ## Input and scope
 
@@ -369,10 +369,10 @@ This sufficient hypothesis is stronger than Hodge boundedness; no equivalence wi
 
 ## Next geometric input
 
-The accepted result supplies semiampleness and the new proposition supplies a useful classification of possible low-dimensional jet centers in rank one. Neither supplies one of the following missing links:
+The accepted result supplies semiampleness, and [the covering-degree follow-up](curve-center-multiplicity.md) closes the genus-two exceptional incidence problem. The remaining uniform input is one of the following:
 
-* A geometric production mechanism for useful lower-threshold jet centers; the Riemann–Roch coefficient alone cannot meet the low-genus thresholds, and the elliptic high-jet alternative is now excluded.
-* A structural or Hodge bound for the residual genus-two exceptional evaluation described in [the incidence follow-up](jet-center-incidence.md), without replacing covering by fibering.
+* A geometric production mechanism for useful lower-threshold jet centers; the Riemann–Roch coefficient alone cannot meet the low-genus thresholds, and both the elliptic and genus-two high-jet alternatives are now excluded.
+* A uniformly bounded degree for some covering family, which would give $L^3\leq27e^3$ by [the covering-degree estimate](curve-center-multiplicity.md), or a direct Hodge bound independent of that degree.
 * A uniformly bounded normalized Cartier denominator, or a direct upper bound for a small positive second-Chern pairing as discussed in [rank-one-energy.md](rank-one-energy.md).
 
 These are separate inputs. Effective birationality, actual semiampleness of a chosen ample divisor, and Picard rank one do not supply them through the bounded-curve inequality alone.
