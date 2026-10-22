@@ -375,4 +375,6 @@ The accepted result supplies semiampleness, and [the covering-degree follow-up](
 * A uniformly bounded degree for some covering family, which would give $L^3\leq27e^3$ by [the covering-degree estimate](curve-center-multiplicity.md), or a direct Hodge bound independent of that degree.
 * A uniformly bounded normalized Cartier denominator, or a direct upper bound for a small positive second-Chern pairing as discussed in [rank-one-energy.md](rank-one-energy.md).
 
+The second route is now complete for [actual Galois normalized evaluations](galois-covering-genus-bound.md) that are quasi-finite along complete general fibres of bounded genus $2\leq g\leq G$: $e\leq4(g-1)$ and $L^3\leq1728(g-1)^3$. An arbitrary family still requires control of unramified-sheet intersections or exceptional evaluation; taking a Galois closure does not preserve the required genus and quasi-finiteness hypotheses.
+
 These are separate inputs. Effective birationality, actual semiampleness of a chosen ample divisor, and Picard rank one do not supply them through the bounded-curve inequality alone.

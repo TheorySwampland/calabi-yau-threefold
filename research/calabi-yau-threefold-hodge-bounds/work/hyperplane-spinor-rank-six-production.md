@@ -2,6 +2,8 @@
 
 Date: 2026-10-16. Status: new deductions pending independent mathematical review. This note proves genuine rank-six production above a sharp Chern-number threshold, with no condition on the vertex scheme. It leaves the elimination or bounding of an arbitrary fixed vertex curve open.
 
+Continuation, 2026-10-22: [rank-eight-quadric-ruling-obstruction.md](rank-eight-quadric-ruling-obstruction.md) supplies a different general threshold, $c_2H\ge58$ and $h^0(H)\ge8$, for a relation of rank at most eight. Any rank-one target with Hodge sum greater than $1596$ satisfies those conditions for every very ample polarization. Exact rank and a clean vertex projection are not automatic; the follow-up controls specified six-quadric embeddings and proves that high powers cannot give such embeddings at all. The genuine rank-six result below retains its sharper, different hypothesis.
+
 ## Result
 
 Let \(X\) be a smooth strict projective Calabi–Yau threefold with

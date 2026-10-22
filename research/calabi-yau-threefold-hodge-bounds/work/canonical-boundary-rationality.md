@@ -2,6 +2,8 @@
 
 Date: 2026-10-22. Status: new deduction from the accepted input and the recorded threefold index and Chern bounds, pending independent review. This closes the singular pullback gap identified in [nonbig-support-terminal-reduction.md](nonbig-support-terminal-reduction.md) and [pseudoeffective-chern-flop-bound.md](pseudoeffective-chern-flop-bound.md). No universal Hodge bound is asserted.
 
+Continuation: [uniform-sigma-lattice-fan.md](uniform-sigma-lattice-fan.md) strengthens the common denominator below to discrete coefficient slopes and finite rational Zariski fans on rational polyhedral subcones. It also bounds the lower program length by $\lfloor Q(c_2(X)+8H^2)h^*D/2\rfloor$ for any integral ample $H$ on the smooth source, without computing the negative-part coefficients. This divisorial fan does not control all small nef chambers.
+
 ## Result
 
 Let $Y$ be a projective $\mathbf Q$-factorial canonical threefold with $K_Y\sim0$, and suppose it admits a projective crepant resolution
