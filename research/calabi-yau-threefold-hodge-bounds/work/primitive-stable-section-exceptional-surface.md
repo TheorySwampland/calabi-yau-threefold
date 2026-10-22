@@ -2,6 +2,8 @@
 
 Research date: 2026-10-22. Status: new deductions from effective nonvanishing, stable-surface inequalities, and the unit's primitive birationality theorem; complete arguments below, pending separate mathematical review. No absolute Hodge bound or globally free primitive polarization is obtained.
 
+Continuation: [the exceptional-normalization budget](exceptional-normalization-fibre-budget.md) bounds the total numerical weight of contracted prime divisors by four, so each has class $aL$ with $a\le4$, and there are at most four conductor components of degree greater than two. Their general contracted curves have arithmetic genus at most one. On the normalization fibration, the marked-section cover satisfies $2\le k\le11$ and the cover of the image curve has degree $\delta\le3a\le12$. The case $k=1$ is excluded: extension at the generic point of the marked base curve forces global descent and an impossible ambient pencil. The remaining obstruction is therefore full conductor compatibility already at that generic point, rather than an independent vertical or isolated indeterminacy problem.
+
 ## Result
 
 Let $X$ be a smooth strict projective Calabi–Yau threefold and let $L$ be an ample Cartier divisor. Put $d=L^3$ and $c=c_2(X)\cdot L$. Then

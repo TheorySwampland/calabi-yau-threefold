@@ -191,6 +191,8 @@ Thus both the Euler difference in (3) and the linear $c_2$ functional are insens
 
 The averaged divisor $A$ is ample on a generic deformation, so a uniform bound on its polarized Hilbert polynomial would be useful. The present construction supplies no uniform control of $A^3$ or $c_2(X)\cdot A$, however. Finite averaging is a contraction mechanism, not a bounded-polarization construction.
 
+[finite-small-wilson-smoothing-component.md](finite-small-wilson-smoothing-component.md) proves that the natural deformation image is a full smoothing component finitely covered by $\operatorname{Def}(X)$. Every smooth fibre on it preserves both Hodge numbers of $X$, restoring the $r,r$ missing from the target intersection cohomology. Thus this smoothing does not remove the root rank. The separate [positive-genus rank reduction](positive-genus-rank-reduction.md) applies to a non-quasi-ruled exceptional surface on an actual positive-genus contraction model; it retains the quasi-ruled elliptic case present here.
+
 ## A numerical limitation
 
 To distinguish the missing geometry from the identities already proved, for every positive integer $r$ consider the formal lattice with coordinates $(t,x_1,\ldots,x_r)$, cubic and linear form

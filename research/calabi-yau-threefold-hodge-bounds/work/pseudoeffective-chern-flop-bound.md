@@ -157,6 +157,8 @@ $$
 
 The only obstruction to continuing by smooth negative flops is thus a genuine divisorial direction in the fixed negative support. When $N_\sigma(D)=0$, this is impossible and the earlier rational closed-movable nef-termination theorem is recovered.
 
+The follow-up [negative-chern-prime-short-path.md](negative-chern-prime-short-path.md) makes the negative-prime case explicit: $(E^3,c_2E,\chi(\mathcal O_E))$ is one of $(9,-6,1)$, $(8,-4,1)$, $(7,-2,1)$ or $(1,-2,0)$, and at most two flops reach a primitive divisorial contraction. For an actual nef Chern minimizer $L$, the path can be chosen $L$-trivial except for the unique tuple $(E\eta,L\eta,N,K)=(-2,1,1,1)$ from the nonnormal cube-one case. The same note excludes an entire fixed divisor supported on one primitive type-II prime of degree seven or eight, with arbitrary multiplicity; it does not exclude multiple supports or the remaining type-III and plane cases.
+
 ## Scope of the fixed-divisor transport argument
 
 The bound concerns strict transforms of **one fixed divisor** on smooth models. It does not automatically bound the pullbacks of changing divisors in a canonical small-flop program downstairs.

@@ -399,6 +399,6 @@ the entire one-curve-then-point class satisfies $e\leq M(G)$ and $d\leq27M(G)^3$
 
 ## Remaining geometric restriction
 
-For several disjoint curve centres over an arbitrary normal base, with no retained horizontal point exceptional divisor, an uncontrolled base polarization remains. The integrality argument gives $b_i\leq A^2r_i/2$ for $r_i>0$. The rank-two argument that forced equidimensionality and $\rho(T)=1$ in the single-curve case no longer applies. Neither a bounded base polarization nor an alternative estimate for those multiple-curve configurations is established here.
+[The disjoint-curve extension](disjoint-curve-base-genus-bound.md) removes the remaining base restriction for any finite collection of pairwise disjoint smooth initial curve centres, followed by arbitrary ordinary point blowups, over any normal projective base. Fixed genus gives uniform degree, volume and Hodge bounds in this entire class; for genus two, $e\leq4$ and $d\leq1728$. The extension still requires a global $q$ on the entire projective blowup.
 
 Successive curve blowups can also create nonzero mixed exceptional intersections, unlike the disjoint curve centres and subsequent point blowups treated here. Neither these mixed contributions nor the extension of an open family to a global morphism are controlled by this note. The unrestricted covering-genus and Hodge bounds remain open.

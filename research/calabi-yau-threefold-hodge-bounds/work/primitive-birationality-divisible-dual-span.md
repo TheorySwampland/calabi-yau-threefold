@@ -4,6 +4,8 @@ Date: 2026-10-22. Status: new deductions from the unit's covering-degree theorem
 
 Continuation: [the stable-section argument](primitive-stable-section-exceptional-surface.md) proves $c_2(X)\cdot L\le10L^3+24$ for every ample $L$ on a smooth strict Calabi–Yau threefold, without a Picard-rank assumption. In the primitive rank-one range $L^3\ge730$, a conductor curve of a general member of $|L|$ whose own $L$-degree exceeds two forces a nonnormal prime divisor contracted onto a curve and swept by contracted curves of $L$-degree two. The inclusion $\operatorname{Bs}|L|\subset Z_2$ below is only pointwise: it does not imply that every base-curve component has degree at most two. Global freeness and control of base-scheme thickness remain open.
 
+The [normalization follow-up](exceptional-normalization-fibre-budget.md) now gives total contracted-divisor weight at most four, $a\le4$, and at most four high-degree conductor components. The associated curves have arithmetic genus at most one; the two normalization covering degrees satisfy $2\le k\le11$ and $\delta\le3a\le12$. Descent of the image map at the generic marked base point would force global descent and an ambient pencil, so the remaining obstruction is generic conductor compatibility. These bounds still do not make $|L|$ globally free or bound $L^3$.
+
 ## Result
 
 Let $X$ be a smooth strict projective Calabi–Yau threefold with $\rho(X)=1$, and let $L$ be an ample Cartier divisor whose numerical class is primitive. Put $d=L^3$. Then

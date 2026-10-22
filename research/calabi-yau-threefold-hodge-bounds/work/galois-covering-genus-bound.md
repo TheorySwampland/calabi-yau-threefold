@@ -204,7 +204,7 @@ For simply connected $X$, [the branch-monodromy extension](branch-monodromy-genu
 
 [The discrepancy extension](ramification-discrepancy-genus-bound.md) proves that quasi-finiteness along the complete general fibre is automatic in genus one. Without quasi-finiteness, a canonical half-branch pair $(X,\tfrac12B)$ preserves the branch inequality, while a canonical nontrivial Galois intermediate normalization gives the genus-to-volume bound directly.
 
-[The iterated-blowup extension](iterated-blowup-covering-genus-bound.md) proves $d\leq(g-1)^3$ for arbitrary ordinary point blowups, including infinitely near centres. It also bounds disjoint smooth curve centres followed by points over $\mathbf P^2$, or over a normal base with a retained horizontal point exceptional divisor; one smooth curve centre followed by points is bounded over any normal projective base. These statements require a global $q$ on the entire projective blowup. Multiple curve centres without such a horizontal point over an arbitrary normal base, general later curve centres, and extension from an open family remain unresolved.
+[The iterated-blowup extension](iterated-blowup-covering-genus-bound.md) proves $d\leq(g-1)^3$ for arbitrary ordinary point blowups, including infinitely near centres. [The disjoint-curve extension](disjoint-curve-base-genus-bound.md) gives a genus-dependent bound for any finite collection of pairwise disjoint smooth initial curve centres followed by arbitrary ordinary point blowups, over any normal projective base. These statements require a global $q$ on the entire projective blowup. General successive or intersecting curve centres, and extension from an open family to such a global $q$, remain unresolved.
 
 ## Relation to the remaining jet route
 

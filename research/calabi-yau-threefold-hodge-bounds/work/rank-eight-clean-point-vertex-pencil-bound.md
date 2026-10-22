@@ -4,6 +4,8 @@ Research date: 2026-10-22. Status: new deduction, pending separate mathematical 
 
 The separate [clean curve theorem](rank-eight-clean-curve-vertex-correction.md) treats a smooth connected curve base; its class with $HC\le2$ and a blowup embedded in $Q^6$ has a uniform Hodge bound. The [complete-base thickness theorem](rank-eight-complete-base-thickness-bound.md) allows arbitrary curve multiplicities only with additional hypotheses: the coordinate base is the birational complete system's base, it is locally a complete intersection, a smooth product surface exists, and every reduced component has degree at most two. Its bound still depends on the ruling charge $a$. Neither curve theorem asserts an extension to arbitrary nonreduced isolated point bases.
 
+The [finite lci point theorem](rank-eight-finite-lci-vertex-pencil-bound.md) now extends the pencil bound below to arbitrary point-scheme length, provided each local ideal is a regular sequence with a nonzero linear term. It includes the ideals $(x,y,z^m)$ produced by [triality descent](rank-eight-triality-vertex-descent.md), which replaces a clean curve by points of total length at most $HC$ under an additional halfspinor evaluation-escape condition. The [tangent criterion](rank-eight-tangent-base-selection.md) gives a different, conditional selection of the complete base under a generically reduced expected-dimension hypothesis. These mechanisms do not control the new ruling charge, and general fat-point ideals remain unresolved.
+
 ## Result
 
 Let $X$ be a smooth connected projective threefold. Suppose eight independent sections of an ample line bundle $H$ satisfy a nondegenerate quadratic relation and have base scheme
@@ -36,7 +38,7 @@ X\text{ admits a nonconstant morphism to }\mathbf P^1.}
 \tag{3}
 \]
 
-In particular, if $\rho(X)=1$, only the degree inequality occurs. Neither a Calabi--Yau assumption nor a bound on $N$ is needed. The hypothesis is that the coordinate ideal itself is the maximal ideal at every base point; a nonreduced isolated base scheme is not covered.
+In particular, if $\rho(X)=1$, only the degree inequality occurs. Neither a Calabi--Yau assumption nor a bound on $N$ is needed. The statement proved in this note assumes that the coordinate ideal itself is the maximal ideal at every base point; the finite lci extension cited above supplies the specified nonreduced case.
 
 ## Local normal form
 
@@ -151,4 +153,4 @@ d>(a+1)^2\quad\Longrightarrow\quad X\longrightarrow\mathbf P^1
 \text{ is nonconstant}.
 \]
 
-Exchanging the halfspinors gives the same implication with $b$. This proves (3). The conclusion leaves the moving ruling degrees uncontrolled in general; it supplies no unrestricted Hodge bound by itself. Curve vertices and nonreduced isolated coordinate ideals require different local estimates.
+Exchanging the halfspinors gives the same implication with $b$. This proves (3). The conclusion leaves the moving ruling degrees uncontrolled in general; it supplies no unrestricted Hodge bound by itself. The subsequent finite lci theorem preserves this same pencil bound for arbitrary point thickness with a nonzero linear term, but does not treat arbitrary non-lci bases or remove the linear-term hypothesis.
