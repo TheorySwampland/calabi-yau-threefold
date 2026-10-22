@@ -2,6 +2,10 @@
 
 Research date: 2026-10-22. Status: new deductions, pending separate mathematical review. This note treats arbitrary curve and point vertices of a rank-eight containing quadric. The main result is a global section bound for its two halfspinor hulls unless a genuine rank-six relation already exists. For a smooth six-quadric embedding, a parameter-bundle argument and a Noether–Lefschetz surface argument then show that degree greater than $169$ forces a genuine rank-six relation. This is a reduction to the existing rank-six vertex problem, not a proof of the unrestricted Hodge bound.
 
+Continuation: the [pencil extension theorem](rank-eight-ruling-pencil-extension-bound.md) supersedes the embedding branch of this reduction. Every smooth six-quadric embedding of a strict Calabi–Yau threefold now satisfies $h^{1,1}+h^{2,1}\le\max\{B_{\mathrm{fib}},6422\}$, without Picard-rank, primitivity or linear-normality restrictions; degree greater than $169$ forces a morphism to $\mathbf P^1$. The implication to a genuine rank-six relation below is therefore an intermediate result. The [surface residual-cycle formula](rank-eight-surface-residual-cycle.md) also identifies the precise additional length that remains uncontrolled at a general curve vertex.
+
+For an arbitrary number of reduced isolated coordinate base points, the [clean point-vertex bound](rank-eight-clean-point-vertex-pencil-bound.md) proves the same pencil alternative in terms of the moving ruling degrees. Its local Clifford calculation cancels the point contribution without requiring a bound on the number of vertices. Nonreduced point vertices and general curve vertices remain outside that extension.
+
 ## Result
 
 Let $X$ be a smooth strict projective Calabi–Yau threefold with
@@ -429,4 +433,4 @@ The parameter-bundle Chern calculation by itself stops at quotient rank six. For
 
 is everywhere injective, because its Hom bundle is globally generated and the rank-drop locus has expected codimension seven on a sixfold. Thus arbitrary $m$ admit formal rank-six quotients of exactly the shape in (19). The boundary exclusion uses the additional Calabi–Yau multiplication map and its very general surface, beyond these parameter-bundle Chern classes.
 
-The new theorem makes a large halfspinor section space useful: it either regenerates a genuine rank-six relation or satisfies (1). Every clean six-quadric embedding with $d>169$ has a genuine rank-six relation. Selecting a useful projection in the general rank-eight situation, controlling non-embedding projections, and closing the existing arbitrary rank-six vertex branch remain open steps. The absolute Hodge-sum proposition remains unresolved.
+The section theorem makes a large halfspinor section space useful: it either regenerates a genuine rank-six relation or satisfies (1). The later pencil extension theorem bounds the Hodge sum of every smooth six-quadric embedding, so this embedded class no longer depends on resolving the arbitrary rank-six vertex problem. Selecting a useful projection in the general rank-eight situation, controlling non-embedding projections, and closing the existing arbitrary rank-six vertex branch remain open steps. The absolute Hodge-sum proposition remains unresolved.

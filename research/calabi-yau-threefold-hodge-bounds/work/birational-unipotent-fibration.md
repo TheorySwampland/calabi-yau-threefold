@@ -130,6 +130,8 @@ The follow-up [chern-null-face-singular-quadric.md](chern-null-face-singular-qua
 
 The theorem supplies an actual integral nonbig movable divisor whenever an infinite unipotent numerical birational symmetry is present. The result requires no bound on $c_2(X)L$, because exact nonbigness already leads to the uniformly bounded fibred class.
 
+[wilson-affine-pair-fibration.md](wilson-affine-pair-fibration.md) extends this production mechanism: an actual big-Wilson root pair with cross-intersection product four gives an explicit integral nonbig movable divisor on the central model, while an infinite small Wilson group gives an integral nef zero-cube divisor on a very general deformation, including its positive-entropy case. Both branches have uniformly bounded Hodge numbers through fibred saturation. High Picard rank has not been shown to force either hypothesis.
+
 What remains unproved is that high Picard rank or infinitely many small walls supplies such a symmetry, or any other polynomially growing integral orbit whose leading term can be used in (3). Wall accumulation by itself is not a birational self-map, and infinitely many marked flop chambers need not include repeated isomorphism classes. Even when a birational self-map exists, a positive spectral radius can produce irrational leading eigenvectors instead of the integral nilpotent leading term used here.
 
 Thus the residual group action has a sharper form: its infinite-order elements must have spectral radius greater than one, and a nonfibred model with at most one Chern-null nef direction has finite regular automorphism group. These conclusions neither bound Picard rank nor settle the independent bounded-rank deformation-dimension problem.
