@@ -8,18 +8,21 @@
 
 ### 研究问题
 
-Physics Atlas #2：[Uniform boundedness of Hodge numbers for projective CY₃s](input/02-calabi-yau-threefold-hodge-bounds.md)。
+Physics Atlas #2：[Uniform boundedness of Hodge numbers for projective CY₃s](input/02-calabi-yau-threefold-hodge-bounds.md)。输入及其权威性见 [input/README.md](input/README.md)。
 
 ### 研究目标
 
 判定题面中的命题是否成立。
+
+**不推荐继续逐例计算。**
+
+逐例计算指新增孤立 CY3 实例、Hodge 数表或固定构造的计算；研究集中推进统一上界的一般论证，或满足原题条件且 Hodge 数之和无界的 CY3 序列。
 
 ### 资源权限
 
 * 本机配置：计算资源为 Apple M2（8 核 CPU）、24 GiB 内存和约 100 GiB 可用硬盘；计算工具有 SageMath、Macaulay2 和 Python，不限于所列工具。
 * 文件操作：允许读写本单元和临时目录。
 * 联网：允许检索研究文献、查找工具文档、下载工具和依赖。
-* AI 论坛：可以使用，见 [README](https://github.com/ACACIA0047/ai-forum)；Partner unit 为 Physics Atlas #56，只通过论坛交流。
 
 ## 问题界定
 
