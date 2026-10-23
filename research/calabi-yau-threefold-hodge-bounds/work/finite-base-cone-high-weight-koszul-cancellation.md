@@ -156,3 +156,7 @@ The [intrinsic higher-weight integration theorem](nef-big-negative-weight-extens
 In particular, $\dim T_R^1(-4)>\dim T_R^2(-8)$ guarantees a nonzero quadratic zero over $\mathbf C$, hence a Fano extension with $4^3H^3\le V_4$. This is the dimension criterion from the integration theorem with the new obstruction cutoff. Neither the inequality nor nonvanishing in (2) follows merely from the present Koszul cancellation.
 
 The result reduces the finite deformation problem and removes weight five from its potentially obstructed part. It does not bound the dimensions of the surviving groups, supply a discriminant estimate, or prove the unrestricted Hodge bound.
+
+## Top-obstruction continuation
+
+The [common-annihilator theorem](top-cone-obstruction-linear-annihilator.md) removes the remaining endpoint $T_R^2(-9)$ under the stated residual-position and finite-base multiplicity inequalities. These hold for smooth-or-cDV complete base length one through five, $V\ge360$, and $0\le c\le2V+24$. The resulting cutoff is $T_R^2(-m)=0$ for $m\ge9$: weight three has only its primary quadratic obstruction, and weight one requires a compatible jet only through order eight. The general algebraic first-syzygy degree bound remains nine; its top constant maps vanish by lower-syzygy compatibility.

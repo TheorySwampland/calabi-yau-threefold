@@ -139,3 +139,9 @@ The upper bound $r\le V/3+2$ verifies the second inequality directly; $V\ge366$ 
 In the finite-base branch, the obstruction cutoff $T_R^2(-m)=0$ for $m\ge10$ means that a weight-minus-four primary quadratic zero integrates. The quartic cyclotomic theorem then forces its constant quartic component to vanish under the Chern ceiling. Injectivity (2) leaves only the zero vector. The dimension inequality in (4) follows from the height bound for homogeneous quadratic equations over $\mathbf C$.
 
 Together with the weight-minus-five vanishing in the multiplicity note, this removes all unobstructed negative directions of weight at most minus four in the stated range. Weights minus one through minus three, and the general Hodge bound, remain unresolved.
+
+## Lower-weight continuation
+
+The [cubic residue theorem](cubic-cone-tangent-parameter-residue.md) proves that an actual weight-minus-three conormal map vanishing on equations through degree five is zero. Its quartic linear and quintic quadratic residues, modulo cubic-generator translations, remain. Independently, the [top obstruction theorem](top-cone-obstruction-linear-annihilator.md) gives $T_R^2(-9)=0$ in the stated high-volume finite-base scope. Weight three therefore has only a primary quadratic obstruction, while the present weight-four obstruction result is unchanged.
+
+The [exact degree-eight syzygy count](finite-base-degree-eight-syzygy-count.md) gives the further bound $\dim T_R^1(-4)\le\dim T_R^2(-8)\le\beta^2(\delta_2-1)$. It is at most 225 in the additional high-Chern range and zero when $\beta=\delta_2=1$. Its residual-position and volume hypotheses remain explicit.

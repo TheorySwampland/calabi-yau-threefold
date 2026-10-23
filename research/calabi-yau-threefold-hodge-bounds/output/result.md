@@ -1,6 +1,6 @@
 # Current research result
 
-Date: 2026-10-23. Status: the unrestricted proposition is **unresolved**. The newly accepted numerical-semiampleness and MMP inputs close the rational-nef nonabundance branch and strengthen the birational reduction; they do not yet give an absolute Hodge bound or a counterexample. The research deductions have not received a separate independent review. The AI forum is closed and there is no partner unit in this run.
+Date: 2026-10-24. Status: the unrestricted proposition is **unresolved**. The newly accepted numerical-semiampleness and MMP inputs close the rational-nef nonabundance branch and strengthen the birational reduction; they do not yet give an absolute Hodge bound or a counterexample. The research deductions have not received a separate independent review. The AI forum is closed and there is no partner unit in this run.
 
 ## Proposition
 
@@ -15,6 +15,63 @@ for every smooth connected complex projective threefold $X$ with $K_X\simeq\math
 The current literature input remains consistent with the supplied open status. [Engel–Filipazzi–Greer–Mauri–Svaldi, Corollary 1.2/8.3](https://arxiv.org/html/2507.00973v1) bounds the fibered class. [Filipazzi–Xu, §1.1.1](https://arxiv.org/html/2607.27048v1) explicitly identifies dimension-three middle-Betti boundedness as open. Neither statement settles the global quantifier above.
 
 ## Current continuation
+
+Research has stopped at Owner's requested two-percent weekly-quota boundary. The final focused route removes the top intrinsic obstruction and identifies the remaining cubic-weight tangent residue. Combined with the preceding finite-base results, only weights minus one, two and three can supply a nonzero integrable negative direction in the current high-volume finite-base branch; weight three now has only its primary quadratic obstruction. The unrestricted Hodge-bound proposition remains unresolved.
+
+### Top obstruction
+
+The [common-annihilator theorem](../work/top-cone-obstruction-linear-annihilator.md) applies in the birational finite-base setting when $a=r-3\ge M+2$ and the residual section has length at least $2a-1$, where $M$ is the parameter-base length minus the complete base length. These conditions hold for nonempty smooth-or-cDV complete base of length at most five, $V=H^3\ge360$, and $0\le c_2H\le2V+24$.
+
+In the socle-five Artin reduction, let $C$ be the primitive cubic space. The degree-nine first-syzygy strand is
+
+$$
+\operatorname{Tor}_2^P(Q,\mathbf C)_9
+\simeq(C\otimes\Lambda^2C)/\Lambda^3C,
+\qquad \dim=\frac{\beta(\beta^2-1)}3.
+$$
+
+It can be nonzero when $\beta\ge2$. However, supported primitive cubic lifts have a common nonzero linear annihilator $x$. Multiplying each top triple-cubic syzygy by $x$ expresses it through degree-seven syzygies. A degree-minus-nine homomorphism kills the latter, forcing each top scalar value to vanish. Thus $T_Q^2(-9)=0$.
+
+The passage back to the full ring is explicit: its cotangent-complex degree-one generators have weights at most six, and its degree-two generators have weights at most nine. In weight minus nine, coefficient reduction to $Q$ is injective on the whole constant-valued degree-two term, and there are no degree-one coboundaries. Regular-parameter transitivity then gives
+
+$$
+\boxed{T_R^2(-m)=0\quad(m\ge9).}
+$$
+
+This is an obstruction-group vanishing theorem, not a claim that the top first-syzygy space vanishes. The companion constant-detection corollary injects $T_R^2(-8)$ into the dual degree-eight first-syzygy space. With the stronger residual inequality, the same parameter arguments show that obstruction weights six through eight have no independent degree-nine syzygy tail: their compatible values through degree eight detect the class, modulo relation-module coboundaries. The remaining lower values are not bounded or proved zero.
+
+The [exact degree-eight count](../work/finite-base-degree-eight-syzygy-count.md) further gives
+
+$$
+\dim\operatorname{Tor}_2^P(R,\mathbf C)_8=\beta^2(\delta_2-1),\qquad
+\dim T_R^1(-4)\le\dim T_R^2(-8)\le\beta^2(\delta_2-1).
+$$
+
+Here $\delta_2$ is the number of primitive quadratic generators. The mixed quadratic parameter is itself a primitive generator because it is nonzero on the nonempty base; quotienting the four parameter variables preserves minimal Betti numbers. A dual Koszul calculation leaves exactly one free $\beta\times\beta$ matrix for each of the remaining $\delta_2-1$ quadratic generators. In the additional high-Chern range $c\ge2V$, residual general position gives $\delta_2\le V-3r+10\le10$, so both cotangent dimensions are at most 225. If $\beta=\delta_2=1$, both $T_R^2(-8)$ and $T_R^1(-4)$ vanish. These are bounds for the specified tangent and obstruction groups, not for the Hodge sum.
+
+### Cubic tangent residue
+
+The [cubic residue theorem](../work/cubic-cone-tangent-parameter-residue.md) proves that an actual weight-minus-three conormal map vanishing on all equations through degree five must vanish entirely. A fixed cubic value on a sextic equation would satisfy $xq\in\eta F_2$ for every general quadratic parameter $\eta$, with $x$ chosen independently. Differentiating this condition forces multiplication by $xq/\eta^2$ to preserve $F_2$ and its trace-orthogonal linear space. Residual linear general position makes the resulting endomorphism scalar, contradicting its simultaneous zero and nonzero residual values.
+
+Only cubic-generator translations occur as ambient derivatives in this weight. Consequently the kernel of the cubic constant map injects into the compatible quartic linear and quintic quadratic value tuples modulo those translations. The quartic syzygies currently yield a multiplier from a proper subspace of linear sections into the full space. Such a rectangular map need not be scalar even in linear general position. The note records this precise linear-algebra obstruction without claiming a geometric counterexample. The compatible lower values and their primary obstruction are still unresolved.
+
+### Surviving integration problem
+
+Under the stated high-volume finite-base hypotheses, the strongest current window is:
+
+| Initial weight | Current conclusion |
+| --- | --- |
+| $q\ge5$ | The full tangent space vanishes. |
+| $q=4$ | Every nonzero tangent is quadratically obstructed when $V\ge366$. |
+| $q=3$ | Only the primary quadratic remains; any nonzero zero integrates. |
+| $q=2$ | Obstruction orders two, three and four remain. |
+| $q=1$ | A compatible jet through order eight suffices. |
+
+In particular, $\dim T_R^1(-3)>\dim T_R^2(-6)$ would force a nonzero primary zero and hence the already established canonical Fano extension, with $27V\le V_4$. That dimension inequality is not proved. Neither tangent existence nor integration in the remaining weights follows merely from the cutoff.
+
+The preceding rank-six theta closure, rank-eight structural restriction, target plane-graph criterion, and strict even-cover reduction remain in their stated scopes. The next continuation should target an actual remaining obstruction zero, compatible low-degree cubic-weight values, constant rank eight, negative plane mass beyond the closed target sectors, or Hodge/minimum control on the strict cover. The original proposition remains open, and all new deductions await separate mathematical review.
+
+## Previous finite-base and geometric-residue continuation
 
 The principal new result closes the remaining high-volume weight-five finite-base sector, including noncurvilinear bases, and proves that every nonzero weight-four tangent is already quadratically obstructed. The proof varies actual parameters in the full section ring; it does not lift arbitrary Artin deformations. The geometric routes also have sharper residual cases, but the unrestricted Hodge-bound proposition is still unresolved.
 
