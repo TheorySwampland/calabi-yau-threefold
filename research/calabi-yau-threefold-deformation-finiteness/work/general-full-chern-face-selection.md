@@ -2,6 +2,8 @@
 
 Date: 2026-10-23. Status: derived nullity and product-structure theorem for the full Chern-zero face, with an independent integral section-growth estimate. These new arguments remain subject to mathematical review. The unrestricted deformation-finiteness problem remains unresolved.
 
+Subsequent update: [selection from an attained Chern curve ray](general-proportional-square-selection.md) constructs a rational nef divisor once the real nef reduction has dimension two, even if its map is only rational. The remaining numerical-dimension-two classes then all have nef dimension three. In a rank-two tangent envelope with nonzero Euler characteristic, [the twisted-differential argument](general-irrational-euler-selection.md) reaches a fibration or an attained canonical reduction. [Canonical face descent](general-canonical-face-descent.md) retains the additional curve constraints created by intervening flops.
+
 ## Result
 
 Let \(X\) be a smooth projective strict Calabi–Yau threefold, and put

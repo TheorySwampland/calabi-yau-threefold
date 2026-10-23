@@ -2,6 +2,8 @@
 
 Date: 2026-10-23. Status: a simultaneous projective smoothing theorem including elliptic fixed components, an intrinsic polarization on the resulting endpoint, and a restriction on alternative divisorial contractions in the rational branch. These are new deductions; independent review remains pending. Neither endpoint selection nor unrestricted deformation finiteness is proved.
 
+The [intrinsic-endpoint continuation](general-intrinsic-quotient-endpoint.md) excludes primitive divisorial contractions in rank at least three, forces a small contraction when the residual quadratic form is rationally isotropic, and records integral quotient-ancestry restrictions. It does not bound the supporting polarization or remove the single-node smoothing exception.
+
 ## Setup
 
 Use the residual symplectic double-map setup of [the persistent involution note](general-persistent-involution-selection.md#setup-and-result). Thus \(X\) is a smooth strict projective Calabi–Yau threefold with \(\rho(X)=1\), \(H\) is numerically primitive and ample, and the complete rational map of \(H\) has degree two. Its regular symplectic deck involution \(\sigma\) fixes disjoint smooth curves \(C_i\). Write

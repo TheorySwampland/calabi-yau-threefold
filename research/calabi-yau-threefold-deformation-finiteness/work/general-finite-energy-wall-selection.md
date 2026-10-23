@@ -4,6 +4,8 @@ Date: 2026-10-23.
 
 Status: a formal obstruction to numerical boundary selection, with a complete construction below. It is not a Calabi–Yau construction and does not decide deformation finiteness. Independent mathematical review remains pending.
 
+Subsequent update: [the global cone theorem](general-global-chamber-selection.md) proves a mixed inequality against the entire pseudoeffective cone. It rules out using the full Chern-positive cone constructed here as a geometric pseudoeffective or movable cone, even after adding marked models. A narrower compatible cone remains possible; the sector construction itself and its stated numerical properties are unchanged.
+
 ## Result
 
 The [preceding Hodge argument](general-cubic-wall-attainment.md) isolates finite full second wall energy as one remaining case. The earlier [rank-four lattice example](general-zero-envelope-attainment.md#a-higher-rank-lattice-obstruction) satisfied Chern transport and positivity but did not have an intersection cubic. The construction here adds an integral cubic on every chamber, exact cubic flop transport, all line-bundle Riemann–Roch congruences, and the full Hodge signature at every point of the approaching ray.

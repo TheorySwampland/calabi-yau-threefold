@@ -2,6 +2,8 @@
 
 Date: 2026-10-23. Status: a new exact constraint imposed by sphericality on the higher-rank inverse-tail bundle, together with an exclusion for extensions inherited from an ambient fourfold. The deductions are pending independent review. They do not give a rank bound, establish existence of the residual global HN family, or settle deformation finiteness.
 
+The [symmetric-tail continuation](general-symmetric-tail-geometry.md) makes the excess determinant vanish quadratically along the evaluation defect, describes the rank-\(u+1\) case by a Cohen–Macaulay curve, and excludes proper partial spherical twists. Normality of the excess divisor would improve the rank inequality, but remains an additional hypothesis.
+
 The [global fixed-tail reduction](general-global-factor-determinant.md) leaves a spherical object with two cohomology sheaves. Its transverse bundle cannot be selected using global generation and its ordinary cohomology alone. Sphericality imposes an additional bilinear map on its space of global sections, whose kernel and cokernel are precisely the bundle's deformation and obstruction spaces.
 
 ## Setup

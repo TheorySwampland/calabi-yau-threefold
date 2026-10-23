@@ -2,6 +2,8 @@
 
 Date: 2026-10-23. Status: derived pseudoeffective selection criterion and rank-two intersection dichotomy; independent review remains pending. Neither the remaining scalar case nor unrestricted deformation finiteness is resolved.
 
+Subsequent update: [Euler selection](general-irrational-euler-selection.md) supplies a rational pseudoeffective direction, hence the nef endpoint here, when \(c_3(X)\ne0\) and the real class restricts amply to a smooth ample surface. In the no-negative-prime proportional-square branch, the covering-curve and null-prime alternatives remove that restriction at the cost of allowing an attained crepant divisorial contraction after at most three flops.
+
 ## Result
 
 Let \(X\) be a smooth strict projective Calabi–Yau threefold, let \(0\ne\alpha\) be real nef with \(c_2(X)\alpha=0\), and let \(W\) be its minimal rational linear envelope.

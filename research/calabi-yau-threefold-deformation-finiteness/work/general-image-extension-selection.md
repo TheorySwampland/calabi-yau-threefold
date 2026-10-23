@@ -2,6 +2,8 @@
 
 Date: 2026-10-23. Status: a derived finite-realization theorem for complete primitive maps, and algebraic boundedness of the entire degree-three branch. The argument uses the whole image and numerical primitivity, rather than classifying possible rational hyperplane surfaces. Independent review remains pending. Degree one and degree two still obstruct the unrestricted deformation-finiteness conclusion.
 
+The [canonical-surface continuation](general-birational-primitive-selection.md) gives a uniform finite-order algebraization criterion for a homogeneous canonical-ring extension: length \(65\) in general and length \(7\) for a projectively normal canonical embedding. Smoothness of the resulting affine chart is a separate condition, and the coefficient spaces remain unbounded with surface volume.
+
 Let \(X\) be a smooth strict projective Calabi–Yau threefold with \(\rho(X)=1\), and let \(H\) be numerically primitive and ample. Suppose its complete map is generically finite. Use the notation
 
 \[
