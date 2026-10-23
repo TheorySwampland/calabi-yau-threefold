@@ -127,3 +127,7 @@ Apply the isolated-finite-component lemma from [the torsion-length note](endpoin
 ## Remaining issue
 
 The local alternatives are now precise: the quadratic equations either cut $Z$ generically reduced, or leave exactly one infinitesimal transverse direction with an unspecified nilpotence order. This local structure can coexist with disjoint curve components in the three-hyperplane quadratic section. Neither their exclusion, a positive-dimensional quadratic component through $\Gamma_Z$, nor the higher Castelnuovo case $m_0=5$ is proved here.
+
+## Unconditional isolation follow-up
+
+The [quadratic component theorem](endpoint-quadratic-component-isolation.md) now proves that $Z$ is a three-dimensional quadratic component without the finite-small-section hypothesis; it also treats every free high-Chern first image. Consequently the [torsion-length bound](endpoint-quadratic-torsion-length.md) applies to every general four-linear endpoint reduction, with lower bound $m(3b+6)$. The generic curvilinear description and the absence of an upper multiplicity bound remain unchanged. A separate [normal-map vanishing](endpoint-negative-cubic-normal-vanishing.md) rules out a trivial global cubic conormal quotient, but does not force multiplicity one.

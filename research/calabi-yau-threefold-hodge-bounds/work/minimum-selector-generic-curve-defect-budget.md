@@ -51,7 +51,7 @@ $$
 
 If both hulls are locally free, then $N=0$ and $d\le48$. Thus a general entire pure lci curve base has bounded original volume, recovering the component conclusion of [the lci descent note](minimum-selector-lci-cycle-descent.md). More generally, any unbounded sequence satisfying the present generic-curve hypothesis must have point-supported reflexive singularity charge $N$ growing with $d$, within a difference of forty-eight.
 
-There is a second sufficient condition for $d\le48$: both canonical cokernels $E/E'$ and $F/F'$ have no nonzero zero-dimensional subsheaf. This condition allows singular hulls; its proof appears in the final section.
+An equivalent sufficient condition for $d\le48$ is that both canonical cokernels $E/E'$ and $F/F'$ have no nonzero zero-dimensional subsheaf. The [exact point-torsion identity](minimum-selector-mixed-linkage-budget.md#point-torsion-identity) shows that this condition forces both hulls to be locally free. The bound is also proved directly in the final section below.
 
 The bound on $s$ does not count $H$-null curve components. An auxiliary ample divisor, used below only for the strict descent, detects those components as well.
 

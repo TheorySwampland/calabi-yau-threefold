@@ -239,3 +239,7 @@ Since $h^{1,1}(X)=1$ and $H^2(X,\mathbf Z)$ has no torsion, the exponential sequ
 The new usable reduction is (1): one finite conormal-syzygy condition supplies all the required higher negative-weight obstruction vanishings. The degree-$21$ calculation demonstrates that the criterion applies to a primitive, simply connected, Picard-rank-one family outside the complete-intersection case, and (10) supplies its nonzero first-order class explicitly. The example already has a geometric Fano extension; it tests the criterion rather than proving a new extension classification.
 
 No implication from Picard rank one, simple connectivity, primitivity, projective normality, or the Betti table of $S/I$ alone to (1) is proved. No counterexample to such an implication is asserted. In particular, this note does not close the arbitrary Calabi–Yau threefold presentation problem.
+
+## Full-depth degree follow-up
+
+The [conormal depth bound](conormal-depth-degree-bound.md) shows that the full Cohen–Macaulay conormal hypothesis already forces codimension at most thirty-four and degree at most 228 for a projectively normal smooth strict Calabi–Yau threefold. It needs no negative tangent direction. The weaker selected-degree syzygy condition in this note remains distinct and is not proved by that bound.

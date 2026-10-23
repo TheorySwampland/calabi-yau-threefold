@@ -340,3 +340,5 @@ $$
 Hence $r\le2$ forces $H^3\le12$. The actual-minimum branch of volume $H^3\ge13$ therefore always satisfies (28); the smaller-volume branch already belongs to the unit's bounded-volume reduction.
 
 The separate [locally trivial weight cutoff](nef-big-locally-trivial-weight-cutoff.md) gives effective vanishing for $H^1(Y,T_Y(-mA))$, including the uniform $m\ge7$ cutoff in its stated large-volume actual-minimum range. Equation (28) establishes eventual vanishing of the whole smooth-source group. A uniform explicit onset for that latter statement requires control of the curve-supported Leray term as well; it does not follow merely by identifying the point-supported tail with zero.
+
+The subsequent [uniform vanishing theorem](nef-big-negative-weight-uniform-vanishing.md) supplies that control through [the exact semismall cotangent direct image](semismall-cotangent-direct-image.md). On the generic representative with $q(\widetilde E)\le1$, it proves whole-group vanishing for every $m\ge7$ when $V\ge137$ and $c\le2V+24$.

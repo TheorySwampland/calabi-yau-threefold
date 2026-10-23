@@ -16,6 +16,90 @@ The current literature input remains consistent with the supplied open status. [
 
 ## Current continuation
 
+This batch closes the high-weight smooth-source vanishing gap, removes the exceptional curve-genus contribution on a period-general representative, and constructs a null-base transition with uniformly controlled Hodge cost. It also isolates the actual first image as a quadratic component in every free high-Chern row. The unrestricted Hodge-sum proposition remains unresolved. The deductions below are pending separate mathematical review.
+
+Write $V=H^3$, $c=c_2(X)H$ and $r=h^0(X,H)=(2V+c)/12$ for a nef integral minimum positive movable-volume selector on a smooth strict Calabi–Yau threefold without a fibred smooth flop model. Earlier work gives actual Cartier descent $H=f^*A$, no point-contracted divisor for $r\ge3$, positive prime degree at least $r-3$, and total transverse ADE rank at most five when $V\ge730$ and $c\le2V+24$. These statements do not bound the residual Picard rank or isolated small fibres.
+
+The [generic-period theorem](../work/generic-period-orthogonality-and-semismall-genus.md) chooses a smooth representative with no nonzero rational class in $H^{2,1}\oplus H^{1,2}$. A nonzero flat rational class cannot pair identically to zero with the holomorphic volume form: its first derivatives span $H^{2,1}$, and complex conjugation would make the class orthogonal to all of $H^3$. Avoiding countably many proper period loci gives the assertion; it survives smooth flops. Choose a fresh minimum after this deformation. The [semismall Hodge decomposition](../work/minimum-selector-semismall-hodge-transfer.md) then makes every exceptional component-cover curve rational and gives
+
+$$
+\boxed{h^{2,1}(X)=ih^{2,1}(Y),\qquad
+h^{1,1}(X)=ih^{1,1}(Y)+e,\qquad e\le5.}
+$$
+
+Here $e$ counts exceptional prime divisors, and $ih^{p,q}$ denotes intersection-Hodge numbers. The component covers have total ramification degree at most four. Unramified special fibres, singular points of image curves and isolated small fibres remain inside the uncontrolled intersection cohomology of $Y$. For arbitrary representatives with four transverse $A_1$ centres, a separate [joint defect budget](../work/four-a1-centre-defect-budget.md) bounds the sum of normalization genus, normalization defect and restricted complete-base length by sixteen.
+
+The [semismall cotangent formula](../work/semismall-cotangent-direct-image.md) identifies the exact curve quotient
+
+$$
+R^1f_*T_X\simeq\bigoplus_E\nu_{E*}\omega_{C_E}\oplus P,
+\qquad\dim\operatorname{Supp}P\le0.
+$$
+
+It includes diagram monodromy, ramification, nonnormal exceptional primes and special fibres. The [uniform vanishing theorem](../work/nef-big-negative-weight-uniform-vanishing.md) combines this formula with the actual HN annihilator to prove
+
+$$
+\boxed{H^1(X,T_X(-mH))=0\qquad(m\ge7)}
+$$
+
+when $V\ge137$, $c\le2V+24$ and all exceptional resolutions have irregularity at most one, in particular on the period-general representative. The HN quotient is generically nonzero on each annihilator component, so its Leray image cannot be confined to the point sheaf $P$. This closes the entire high-weight contribution, beyond the preceding locally trivial and eventual vanishings. Only weights minus one through minus six remain. On arbitrary representatives in the high-volume range, the [root-cycle estimate](../work/exceptional-annihilator-finite-thickening.md) gives a common annihilator $4E_{\mathrm{red}}$, with total divisor coefficient at most fourteen.
+
+Smooth-source vanishing does not imply that a singular target has no local deformation directions. In the specified smooth primitive $A_1$ conic-bundle case, the [discriminant calculation](../work/a1-discriminant-negative-weight-local-term.md) gives
+
+$$
+0\longrightarrow\mathcal T\longrightarrow\mathcal T_Y^1
+\longrightarrow i_*K_\Gamma^{\otimes2}(\Delta)\longrightarrow0,
+\qquad\ell(\mathcal T)=\deg\Delta.
+$$
+
+Thus the eventual dimension of $H^0(\mathcal T_Y^1(-mA))$ is $\deg\Delta$, which the generic ADE-rank budget does not control. Only the kernel of its local-to-global boundary lifts to global deformations. No unbounded global family or cone deformation space is inferred from this local calculation.
+
+For a globally small ample-model contraction with finite complete base and high-Chern defect $\beta\le5-j$, the [controlled-rank transition](../work/null-base-controlled-rank-transition.md) now allows arbitrary base thickness. Directed flops produce a projective face whose numerical span is exactly the span of the selected nonnodal base fibres. Auxiliary fibres may also be contracted, but cannot increase that rank. The resulting smoothing yields a smooth endpoint $X'$ with
+
+$$
+\boxed{S(X)\le S(X')+2,\qquad
+\#\{\text{remaining base curves}\}\le2,
+\qquad S=h^{1,1}+h^{2,1}.}
+$$
+
+Every remaining base curve is an ordinary disjoint $(-1,-1)$ curve. The endpoint retains a globally small Cartier ample model, with only nodes among its singular base points. The transition preserves $(H^3,c_2H,h^0H)$; it does not assert preservation of minimum volume. The [section-atomicity transport](../work/section-atomicity-deformation-transport.md) preserves the condition that every two-section pencil has base dimension at most one, absence of rank-at-most-four relations, and birationality of the complete map in the high-volume range. These are sufficient to retain several prime-degree and contraction estimates without transporting the stronger movable-minimum inequality.
+
+The [small thick-base classification](../work/thick-base-flat-persistence-classification.md) adds that a persistent finite flat base of length at most five in a unit smoothing has a planar total curve of multiplicity at most two, and its central ideal is generated by three parameters. A non-parameter central base must lose length. Every nearby survivor is parameter-ideal. Global Koszul trace duality makes $H^0(2H)$ surject onto every parameter component of the complete base; if all base components have that form then $|2H|$ is free. The same trace argument proves that $|3H|$ is free for any finite complete base when $H^3>1$, without a parameter-ideal hypothesis. Thick degree-one bases can still persist; doubling or tripling does not supply volume descent.
+
+On the free high-Chern rank-six route, genuine relation existence is already established. For a general relation with generically lci curve base, let $s$ be its $H$-degree, $N=c_3(E)+c_3(F)$ the reflexive spinor point charge, $M$ the resolved moving divisor, and $m_{\mathrm{base}}$ the mutual contact length of compatible Serre curves at the coordinate base. The [mixed linkage budget](../work/minimum-selector-mixed-linkage-budget.md) proves
+
+$$
+\boxed{M^3+2m_{\mathrm{base}}\le V-s-N\le48-4s.}
+$$
+
+Hence the moving cube is at most forty-eight and the contact length at most twenty-two. Residual duality gives an additional pointwise identity that separates curve-centred charge from reflexive point charge. Using the residual curve, rather than the opposite Serre curve alone, also repairs the local valuation estimate. The resulting bounds are
+
+$$
+\boxed{b_C\le44-4s,\qquad
+\mu_{P,\mathrm{np}}\le(45-4s)^3\le91125,\qquad
+\mu_{\mathrm{np}}\le91169.}
+$$
+
+Here $b_C$ is total curve-centred exceptional charge and $\mu_{P,\mathrm{np}}$ is the point-centred nonplane part. The unbounded residual charge is therefore confined to point-centred plane images. The finite-base numerical envelope does not yet apply: a plane can also have a curve-centred inverse divisor, and curve-centred divisors with line image can create a nonfinite sliced map. These features obstruct the old negative-definite target matrix argument. If the general base curves cover $X$, the earlier covering-degree theorem gives $V\le35937$; above that bound their union lies in a proper closed locus. For general bases, the [paired evaluation theorem](../work/minimum-selector-paired-curve-evaluation.md) proves that full spinor evaluation preserves both canonical residue ranks. A residue rank of one on the opposite side forces equality of the local evaluation modules. Every surviving proper enlargement needs at least five module generators and raises the cokernel type from two to at least three; those non-lci possibilities are not excluded.
+
+The [quadratic component theorem](../work/endpoint-quadratic-component-isolation.md) now applies to every free high-Chern row, without projective normality of the first image. A nondegenerate fourfold in its quadratic hull would have degree at most $b+10-j$ by its quadratic Hilbert function, and the resulting scroll supplies a forbidden rank-at-most-four relation. Higher-dimensional nondegenerate components are also excluded. Thus the first image itself is a three-dimensional component of its quadratic hull.
+
+At the standard graded endpoint, with Hilbert numerator $(1,b,b+4,b,1)$, the [torsion theorem](../work/endpoint-quadratic-torsion-length.md) consequently holds for every general four-linear Artinian reduction: if $m$ is the generic quadratic thickening multiplicity, its unsaturated quadratic ring has irrelevant torsion length at least $m(3b+6)$. No finite-small-hull assumption remains. A new [negative cubic normal vanishing](../work/endpoint-negative-cubic-normal-vanishing.md) proves $\operatorname{Hom}_S(I,R)_{-3}=0$: any such constant cubic direction would integrate explicitly to a regular cubic factor, contradicting the Hilbert numerator at a cube root of unity. A [theta-pencil construction](../work/endpoint-theta-pencil-rank-eight-family.md) also forces a linear family of rank-at-most-eight quadrics of dimension at least $\lceil b/2\rceil-2$, with a common four-section finite lci base of length at least $2b$. These restrictions do not bound $b$, the thickening multiplicity or the full torsion length.
+
+For the very ample extension route, the [Euler-action criterion](../work/euler-action-higher-negative-obstruction.md) controls the first surviving higher obstruction through actual gauge covariance. Put $B_k=H^1(\Omega_X^1(kH))$ and $V_i=H^1(T_X(-iH))$. At a suitable general ordinary polarized point, if $V_i=0$ for $i\ge2$, $V_1\ne0$, and
+
+$$
+B_k=R_1B_{k-1}+R_kB_0\qquad(k=2,3),
+$$
+
+every $V_1$ direction integrates to an actual normal-$H$ Fano extension. Degree-four generation is automatic from $V_2=0$. The two displayed generation conditions and the existence of a direction remain unproved in general. The [Lefschetz-pencil bound](../work/lefschetz-pencil-obstruction-generator-bound.md) separately gives $\dim(B_4/R_1B_3)<\dim V_2$ whenever $V_3=0$ and $V_2\ne0$. Thus just the degree-three generation condition forces an actual normal-$2H$ Fano extension in that case, at a suitable cohomology base-change point. It does not assert that every weight-minus-two direction integrates. A separate [conormal depth theorem](../work/conormal-depth-degree-bound.md) bounds degree by $228$ whenever a projectively normal embedding has Cohen–Macaulay conormal module; this is a conditional bounded sector, not a universal depth theorem.
+
+The next substantial targets are the residual intersection cohomology and special-fibre complexity of the semismall model; low-weight nonvanishing and integration; the mixed-plane numerical envelope or generically non-lci rank-six structure; and geometric endpoint lifting despite the forced torsion. The globally small nonfree branch has a controlled transition, but the remaining ordinary base curves and parameter thick bases are not removed. No absolute volume/rank bound or unbounded-Hodge sequence has been obtained.
+
+## Previous rank-six and exceptional-rank batch
+
+This historical batch is strengthened above: the uniform whole-group cutoff, controlled transition cost, and unconditional quadratic-component isolation are now established in their stated scopes. Its earlier open-gap wording is retained as a record.
+
 The current batch guarantees an actual rank-six relation, controls the divisorial part of the minimum selector's ample-model contraction, and extends the negative-tangent argument to nef-big polarizations. It also supplies genuine global base-removal directions in a specified reduced hypersurface case. The original unrestricted Hodge-sum proposition remains unresolved, and every new deduction is pending separate mathematical review.
 
 Write $V=H^3$, $c=c_2(X)H$, and $r=h^0(X,H)=(2V+c)/12$ for an integral nef minimum positive closed-movable-volume selector on a smooth strict Calabi–Yau threefold with no fibred smooth flop model. Its full-ring contraction has actual Cartier descent $H=f^*A$. The [prime-degree theorem](../work/minimum-selector-positive-prime-degree.md) proves

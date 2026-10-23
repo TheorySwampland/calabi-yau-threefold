@@ -165,3 +165,27 @@ The general obstruction now demands torsion whose total length grows at least li
 ## Component and graded follow-up
 
 The [curvilinear component theorem](endpoint-quadratic-curvilinear-component.md) shows that the endpoint's generic quadratic thickening is $\mathbf C(Z)[\epsilon]/(\epsilon^m)$ for some $m\ge1$. Retaining that multiplicity sharpens the lower bound to $m(3b+6)$. The [separator filtration](endpoint-quadratic-separator-filtration.md) identifies the graded pieces carrying the reduced degree contribution and the other torsion; it does not force high-degree torsion or bound its total length above. If there are exactly three minimal cubics, the separate [component-degree inequality](endpoint-three-cubic-component-degree.md) gives $27\deg U\le3b+6$ for every degenerate fourfold component. None of these conclusions assumes that the cubic count is automatically three.
+
+## Unconditional endpoint application
+
+The subsequent [component-isolation theorem](endpoint-quadratic-component-isolation.md) proves that $Z$ is a three-dimensional irreducible component of $Q(Z)$ without a hypothesis on the dimension or degree of the other components. Consequently, for **every general ordered four-linear-parameter reduction** in (3),
+
+$$
+\boxed{\operatorname{length}H^0_{B_+}(B)\ge m(3b+6),}
+\tag{17}
+$$
+
+where $m$ is the generic curvilinear multiplicity along $Z$. The projective scheme $\operatorname{Proj}B$ may be empty, finite, or positive-dimensional.
+
+Indeed, the proof after (14) only uses that $Z$ is an irreducible component. Three general hyperplanes isolate the finite scheme of length $m\deg Z$ supported on its general point section. The isolated-component lemma imposes no dimension restriction on the complementary scheme $Y$: saturated coordinate rings still admit a general regular linear form, and the same finite-length kernel/cokernel argument applies. If $Y$ is empty, the saturated intermediate ring is simply the coordinate ring of that finite scheme and its general linear quotient has length $m\deg Z$ directly. Thus no finiteness assumption on the final quadratic hull is needed for (17).
+
+The same argument removes the finite-small-hull hypothesis from the exact [separator filtration](endpoint-quadratic-separator-filtration.md). This extension does not bound the three factors of that filtration above.
+
+The component-isolation theorem also applies to every free high-Chern minimum-selector first image $Z_1$, of degree $V=L^3$. If $T_1$ is its quadratic ring, the same isolated-support-point argument gives
+
+$$
+\operatorname{length}H^0\bigl(T_1/(\ell_1,\ell_2,\ell_3,\ell_4)T_1\bigr)\ge V
+\tag{18}
+$$
+
+for four general ambient linear forms. Neither Gorensteinness nor regularity of the first-image ring is needed for this inequality: the three-hyperplane section isolates at least $V$ support points of its three-dimensional component, and the graded lemma applies to the quadratic ring directly. The endpoint's stronger $mV$ formulation uses the separately proved curvilinear multiplicity statement.
