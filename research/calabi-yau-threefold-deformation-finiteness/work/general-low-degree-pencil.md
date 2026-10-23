@@ -2,6 +2,8 @@
 
 Date: 2026-10-23. Status: a derived strengthening of the complete-image bound, an unconditional bound for map degree at least four, and further reduction of the nonfree degree-three branch. Independent review remains pending. The original unrestricted deformation-finiteness proposition remains unresolved.
 
+Subsequent update: the [finite-realization theorem](general-image-extension-selection.md) uses the bounded exceptional-image degree and primitivity to bound the entire degree-three branch, including rational image hyperplane surfaces. The [cyclic trace theorem](general-cyclic-primitive-map.md) supplies the complementary explicit bound for cyclic triple maps without fixed divisors. Thus an unbounded primitive rank-one sequence must have map degree one or two; the rational-surface example below remains an obstruction to the surface-pencil method, rather than an unresolved degree-three branch.
+
 Let \(X\) be a smooth strict projective Calabi–Yau threefold with \(\rho(X)=1\), and let \(H\) generate the integral numerical divisor lattice and be ample. Assume that its complete map is generically finite:
 
 \[
@@ -311,6 +313,6 @@ The same argument applies whenever a projection of an image model exhibits such 
 
 ## Remaining selection
 
-The active primitive residual now consists of degree one, degree two, and a degree-three branch with bounded Chern pairing and bounded total base-volume defect. For a degree-three unbounded sequence, the image hyperplane surface must be rational. The [nonfree double-map analysis](general-primitive-section-pencil.md) treats the separate involution and canonical-image constraints in degree two.
+The arguments above originally left a degree-three branch with bounded Chern pairing, bounded total base-volume defect and rational image hyperplane surfaces. The later [finite-realization theorem](general-image-extension-selection.md) bounds that entire branch. The active primitive residual now consists of degree one and degree two. The [nonfree double-map analysis](general-primitive-section-pencil.md) treats the separate involution and canonical-image constraints in degree two.
 
 The new surface contraction argument controls degree four without enumerating construction formats. The rational comparison explains why the numerical surface argument alone does not settle degree three; the nef-divisor lemma excludes a genuine class of its possible threefold extensions. A further input must cover arbitrary extensions, use their complete section algebra, or exploit the bounded base ideal of the Calabi–Yau source.

@@ -4,6 +4,8 @@ Date: 2026-10-23.
 
 Status: derived results, subject to independent mathematical review. The accepted actual-wall identities, nef Chern estimate and boundedness bridge are used unchanged. The general finiteness problem remains unresolved.
 
+Subsequent update: the [anisotropic boundary theorem](general-anisotropic-boundary-selection.md) characterizes nef attainment by finite inward Chern slope and third-volume-difference regularity, with weaker sufficient thresholds for algebraic directions. Its separate sublinear-volume construction proves zero Chern infimum for quadratic growth in every algebraic rational rank when the minimal span contains an ample class. That conclusion is weaker than the no-flop model selected below from bounded volume and does not imply attainment.
+
 ## Result
 
 The bounded-polarization argument has a stronger endpoint than nef attainment.

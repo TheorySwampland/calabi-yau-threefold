@@ -1,5 +1,7 @@
 # Rigidity and obstruction in family mass descent
 
+Subsequent update: the [stable-factor reconstruction theorem](general-partner-factor-reconstruction.md) gives an actual equivalence, and hence strict mass descent, for a global injective stable factor family with nonzero three-form and minimal self-Ext dimension outside codimension two. It bypasses the spherical counit estimate under those hypotheses. Global extension, injectivity and divisorial or generic excess deformation remain open; the obstructions below continue to apply to arbitrary factors and twists.
+
 ## Result
 
 The new general result is that a generic HN gluing inside one heart has no extension modulus: fixing its two sides determines the simple middle object uniquely. A second result obstructs spherical-functor descent: a spherical functor from a surface to a Calabi–Yau threefold has a twist fixing every image of a source point, so no power of that twist deletes such a stable HN head. Finally, actual curve-ideal equivalences show how pairwise Ext orthogonality can be lost by a factor and restored by the unique extension.

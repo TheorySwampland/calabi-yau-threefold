@@ -2,6 +2,8 @@
 
 Date: 2026-10-23. Status: derived Chern comparison, strengthened numerical-dimension-two selection criterion, and a complete projective obstruction to unrestricted canonical Chern descent; independent mathematical review remains pending. General deformation finiteness remains unresolved.
 
+Subsequent update: the [canonical annihilator theorem and example](general-canonical-annihilator-selection.md) show that singular-curve annihilation does not preserve movable crepant pullback, even for an isolated canonical singularity: the exceptional asymptotic multiplicity can equal one half. A finite quasi-étale cover admitting a small smooth crepant resolution does give constrained positivity and a nef Chern-zero endpoint. General positivity on the annihilator remains open.
+
 ## Result
 
 For a projective canonical threefold \(Y\) with a smooth crepant Calabi–Yau resolution \(f:X\to Y\), the resolution pairing
