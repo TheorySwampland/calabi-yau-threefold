@@ -2,6 +2,8 @@
 
 Date: 2026-10-23. Status: a new structure theorem for excess deformation of a volume-carrying stable family, an explicit determinant criterion for equivalence-producing descent, and a local categorical obstruction to removing the excess by HN rigidity alone. The unrestricted deformation-finiteness problem remains unresolved. The new deductions await independent review.
 
+Subsequent update: [global fixed-tail descent](general-global-factor-determinant.md) proves everywhere extension rigidity and injectivity for a global common-heart two-stable-factor HN family. A generically line-like normalized inverse tail forces an actual inverse line-bundle spherical twist, using effective determinants of opposite signs. For a spherical fixed tail, Picard rank one and numerical stability also exclude a rank-one residual bundle. Higher-rank residual bundles and the other global HN cases remain.
+
 The [factor reconstruction theorem](general-partner-factor-reconstruction.md) left a divisorial excess-self-Ext locus as one obstruction. Such excess is now represented by a single self-dual torsion sheaf, and its determinant is effective. A nonpositive determinant degree removes it. For a fixed tail of an equivalence kernel, the determinant can be computed from one inverse-image object. A two-vertex three-Calabi–Yau category shows that a nonzero volume form, unique HN gluing and point-like middle objects do not by themselves eliminate divisorial excess.
 
 ## The excess sheaf

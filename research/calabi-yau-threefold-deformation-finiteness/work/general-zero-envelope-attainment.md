@@ -4,6 +4,8 @@ Date: 2026-10-23.
 
 Status: new two-plane attainment theorem and an explicit limitation of its higher-rank extension, subject to independent mathematical review. The original deformation-finiteness proposition remains unresolved.
 
+Subsequent update: [the cubic Hodge bound](general-cubic-wall-attainment.md) confines divergent second wall energy to one numerical curve direction. Its transverse finite-energy hyperplane supports the movable cone; under finite birational group, its entire contact face contains no nonzero actually effective real class. This uses the full ambient intersection form, but still leaves finite-energy nonattainment and the remaining longitudinal divergence open.
+
 ## Result
 
 Let \(Z\) be a smooth strict projective Calabi–Yau threefold, let \(H\) be an ample integral divisor, and let \(D\ne0\) be a closed movable class. Suppose that \(D,H\) lie in a rational two-dimensional divisor subspace. Use the actual negative wall set \(J_D\) and its positive integral weights \(w_\beta,W_\beta\) from [the actual-wall theorem](general-chern-chamber-selection.md#an-envelope-from-actual-flop-lines).

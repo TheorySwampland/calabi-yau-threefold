@@ -2,6 +2,8 @@
 
 Date: 2026-10-23. Status: exact algebraic obstruction, not a Calabi–Yau counterexample. The geometric tangent-envelope branch remains open.
 
+Subsequent update: [an actual tangent envelope](general-tangent-envelope-geometry.md) realizes a norm cubic and a single irrational pseudoeffective ray inside the minimal rational envelope of a numerical-dimension-two Chern-null class on a smooth strict Calabi–Yau threefold. The global Chern-null face still has rational big classes. The [square-zero companion](general-square-zero-envelope-selection.md) gives the analogous obstruction in numerical dimension one.
+
 ## Setting
 
 Let \(\alpha\ne0\) be a real nef Chern-zero class of numerical dimension two, and let \(W\) be its minimal rational linear envelope. The tangent case left in [the null-face analysis](general-null-face-realization.md) is

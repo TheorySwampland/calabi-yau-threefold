@@ -2,6 +2,8 @@
 
 Date: 2026-10-23. Status: new rational-selection theorem obtained by retaining a small exceptional fixed part and using integral curve degrees. It closes the transverse numerical-dimension-two branch and removes the negative-prime hypothesis from the earlier positive-quadratic numerical-dimension-one criterion. These deductions await independent mathematical review. General deformation finiteness remains unresolved.
 
+Subsequent update: actual [square-zero](general-square-zero-envelope-selection.md) and [numerical-dimension-two tangent](general-tangent-envelope-geometry.md) classes on a smooth strict Calabi–Yau threefold have no nonzero rational pseudoeffective class in their minimal rational envelope. Thus the effective-approximation hypothesis below cannot hold universally. Both examples have rational nef big Chern-zero classes elsewhere in the full face; general selection must allow leaving the original envelope.
+
 ## Result
 
 Let \(X\) be a smooth strict projective Calabi–Yau threefold, let \(0\ne\alpha\) be nef with \(c_2(X)\alpha=0\), and let \(W\subset N^1(X)_{\mathbb R}\) be the smallest rational linear space containing \(\alpha\). Define

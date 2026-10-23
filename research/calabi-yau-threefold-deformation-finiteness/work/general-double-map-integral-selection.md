@@ -2,6 +2,8 @@
 
 Date: 2026-10-23. Status: a finite-module restriction on the free double-map residual, an explicit smoothability obstruction to a purely Artin-algebra argument, and a local deformation reduction for both free and nonfree maps. These deductions await independent review. No uniform hull theorem or bound for the remaining double-map branch is asserted.
 
+Subsequent update: [quotient smoothing](general-persistent-involution-selection.md) transfers the double-map volume problem to birational primitive volume when every fixed curve has genus at least two. The smoothing preserves integral \(H^2\), hence divisibility of descended Cartier polarizations. The free case transfers directly; the nonfree case uses the descent of \(2H\) and a Chern-degree bound. Fixed rational or elliptic components remain outside this reduction, and the transition does not identify the source's smooth deformation class.
+
 ## Section module of the free quotient
 
 Use the setup of the [complete quasi-étale double-map calculation](general-quasietale-deficit.md). Thus \(X\) is a smooth strict projective Calabi–Yau threefold of Picard rank one, \(H\) is numerically primitive, ample and globally generated, and its complete map has degree two. Write
