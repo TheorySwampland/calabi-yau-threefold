@@ -281,6 +281,8 @@ Thus a directed canonical flop can have an unfavorable intrinsic local Chern cha
 
 ## The conditional orbifold route
 
+The subsequent [complete-intersection wall theorem](general-joint-chern-cost-selection.md) extends the positive-cost calculation to arbitrarily many coordinate and equation weights, including a finite nonreduced neutral fixed scheme. Smallness and the full Jacobian rank force a positive aggregate difference of squared weights. A proper virtual-localization hypothesis identifies its residue with the actual orbifold change. The theorem does not establish that every canonical wall has this presentation or preserves quotient singularities.
+
 Suppose a rational effective movable divisor \(D\) on a projective canonical Calabi–Yau threefold admits a finite directed MMP to a nef divisor, with all intermediate varieties having quotient singularities and every contracted germ governed by (16). Then summing the strictly positive costs (19), and using nef orbifold Chern nonnegativity at the endpoint, gives
 
 \[

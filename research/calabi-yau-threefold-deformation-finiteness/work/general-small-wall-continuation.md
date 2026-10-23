@@ -419,6 +419,8 @@ In the all-elliptic branch \(M_0\) is the original quotient resolution. In the m
 
 ## Remaining selection problem
 
+The subsequent [source-curve theorem](general-node-source-selection.md) constructs the embedded pure Cohen–Macaulay lift in the all-elliptic smooth-deformation branch, including nonreduced Hilbert limits and vertical exceptional fibers. It proves \(r\ge2\alpha+4\Rightarrow a\le4\alpha\) for actual smooth rational curves. With the original first-wall bounds, a blocked two-node face requires \(\delta\le3a/10\). The one-node case, mixed ancestry and the comparison between the two selectors remain unresolved.
+
 The new fixed-coordinate nearest-face construction makes actual progress beyond a relation between different walls: an eligible coordinate section yields a rational big small contraction, and relative rank at least three yields a full projective smoothing preserving the intrinsic ample ray and strictly decreasing \(J\).
 
 It remains to force an eligible section and to exclude, or otherwise bypass, its residual one-node or independent two-node configurations. The ancestry section ceiling enlarges the available movable systems but does not prevent concentration of elliptic degree in components too large for the known subset systems. The source-curve lemma supplies a volume bound only after the indicated lift is constructed.

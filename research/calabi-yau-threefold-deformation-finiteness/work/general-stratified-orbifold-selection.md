@@ -344,6 +344,8 @@ Finally, suppose some local stabilizer contains a nonidentity scalar \(h=\zeta I
 
 ## Remaining boundary
 
+The subsequent [representation-index theorem](general-representation-orbifold-selection.md) extends fixed-degree selection to every algebraic tangent representation. Four actual bundle indices detect any local stabilizer element with no eigenvalue one, by a sum of nonnegative squared determinants. A finite list of symmetric indices together with one rank-fifteen Schur index tests vanishing of every representation index. An actual even-sign quotient of three elliptic curves shows that total vanishing can coexist with point strata; their local representations are then orthogonal. This refines the undetected branch below without supplying its missing global geometry.
+
 The nonzero-orbifold-Euler result now permits all quotient strata in dimension three, and the fixed symmetric Euler detector covers an additional branch where the cubic vanishes on the rational envelope. Neither criterion supplies the ample-section hypothesis in every case.
 
 The uncovered Euler-zero branch has either a nonzero restricted cubic on \(W\), or vanishing of every symmetric Euler detector. Formula (32) makes the latter a finite condition on the actual stabilizer data, but does not show that it forces a product cover or a rational nef class. Singular-curve contributions cannot be replaced by the smooth resolution's Euler number. A nonquotient canonical point has no smooth canonical orbifold chart, so the projective-bundle and inertia arguments here do not apply to it. Finally, all statements begin with a nef class: the unique irrational movable ray obtained by the preceding radical reduction still requires an attainment theorem before these selectors can be used.

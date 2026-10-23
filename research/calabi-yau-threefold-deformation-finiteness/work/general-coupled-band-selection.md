@@ -236,6 +236,8 @@ Thus among all \(T_B^nT_{\mathcal O_Y}^{-1}E_y\), only \(P_y\) and \(T_B^{-1}P_y
 
 ## What the coupled construction does not bound
 
+The subsequent [alternating-twist theorem](general-coupled-orbit-selection.md) identifies the composed family with the full inverse twist by the fixed sphere when \(\operatorname{End}(V)=\mathbb C\). It also computes the higher evaluation terms omitted by the original coupled map. Vanishing of the fixed lower-band kernel gives actual strict mass descent from the first inverse-line family when \(w>u\), but neither that vanishing nor descent below the optimized original family is proved.
+
 Equations (12)–(17) provide a fixed geometric cone relating two genuine equivalence moves, and identify it as spherical in the simple-bundle branch. They do not justify discarding the higher-phase cokernel in (7), replacing a mass triangle inequality by an equality, or comparing \(m(C)\) directly with \(w\,m(B)\) merely from the epimorphism in the rotated heart. The kernel in (6) can contribute central-charge cancellation.
 
 The exact orbit profiles reduce infinitely many powers of these specific twists to finitely many first-step candidates. They also show why the established phase compression does not iterate into an automatic decreasing-mass algorithm. Arbitrary alternating words change the relevant HN structure and are not covered by (21), (23), or (26).
