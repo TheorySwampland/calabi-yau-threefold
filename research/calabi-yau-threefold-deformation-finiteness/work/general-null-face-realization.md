@@ -4,6 +4,8 @@ Date: 2026-10-23. Status: derived finite-support, rational-selection, and birati
 
 Subsequent update: [the canonical-target comparison](general-canonical-null-selection.md) proves that the surviving negative-Chern prime in the transverse \(\nu=2\) branch is fully null for the nef class. It therefore strengthens rational selection when no such prime exists. An explicit projective canonical target also has a movable Cartier class of Chern degree \(-16\) and primes with degrees unbounded below, so the smooth Chern induction cannot be extended to its entire movable cone. The singular-curve annihilator remains a narrower open continuation.
 
+Further update: [small-fixed-part rational selection](general-exceptional-chern-correction.md) closes the transverse numerical-dimension-two branch directly on the smooth source. It also removes the negative-prime hypothesis from the positive-quadratic square-zero criterion below. Integral Chern-zero classes with a sufficiently small fixed part on fixed support are nef. The tangent envelope and square-zero case without a positive quadratic direction remain outside these conclusions.
+
 ## Result
 
 Let \(X\) be a smooth projective strict Calabi–Yau threefold, and write

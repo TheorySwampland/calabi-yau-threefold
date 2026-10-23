@@ -4,6 +4,8 @@ Date: 2026-10-23.
 
 Status: new deductions from the established actual-wall formulas, subject to independent mathematical review. The unrestricted deformation-finiteness proposition remains unresolved.
 
+Subsequent update: [zero-envelope attainment on a rational two-plane](general-zero-envelope-attainment.md) uses the integral Chern lattice to show that zero Chern infimum and a finite first mixed wall moment force attainment. This supplies a weaker moment hypothesis in that special setting. It does not establish the needed moment bound at arbitrary irrational contacts or local finiteness of all approaching chambers.
+
 The preceding [boundary-volume argument](general-boundary-volume-selection.md) cannot produce bounded polarizations by common-scale approximation in rational rank at least four: its required volume decay contradicts the quadratic lower bound. A different selection mechanism uses the discrete wall contribution to derivatives, without constructing inward lattice approximants. Finite inward slope of the Chern envelope, or a finite lower third difference of volume, is exactly equivalent to smooth nef attainment. Algebraic directions admit weaker sufficient regularity thresholds controlled by their rational rank and by an anisotropic product of wall coordinates.
 
 ## Result

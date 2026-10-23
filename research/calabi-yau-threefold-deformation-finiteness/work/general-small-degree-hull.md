@@ -2,6 +2,8 @@
 
 Date: 2026-10-23. Status: a uniform projective-geometric bound, a stronger Cohen–Macaulay variant, and a further consequence for complete quasi-étale double maps. These deductions await independent review. Existence of the required hull is not asserted for every quadratic deficit, and unrestricted deformation finiteness remains unresolved.
 
+Subsequent update: [integral section algebra and deformation](general-double-map-integral-selection.md) bounds the free residual normalization module by six quadratic generators, and proves that all Perazzo obstruction algebras below are smoothable. Artin smoothability therefore does not supply the missing hull. Double maps with nontrivial deck action on third cohomology can instead leave degree two under deformation; cohomologically trivial involutions remain possible.
+
 ## Uniform hull theorem
 
 Let \(X\) be a smooth projective threefold with \(q(X)=0\) and \(\rho(X)=1\). Let \(H\) be an ample line bundle generating the free numerical Picard lattice. Suppose its complete rational map has three-dimensional image

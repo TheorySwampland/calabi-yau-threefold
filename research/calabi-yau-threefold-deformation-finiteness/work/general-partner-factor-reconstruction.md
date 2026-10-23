@@ -2,6 +2,8 @@
 
 Date: 2026-10-23. Status: a new sufficient reconstruction theorem for global stable factor families, with an equivalence-producing mass reduction. Its hypotheses do not follow for every Harder–Narasimhan factor, and no global optimized-mass bound or infinite partner collection is obtained. The new deductions await independent review.
 
+Subsequent update: [the factor-deformation determinant theorem](general-factor-deformation-selection.md) represents generically vanishing excess by a self-dual torsion sheaf of pure codimension one. Its effective determinant has nonpositive ample degree only when the excess vanishes, giving a numerical criterion for the reconstruction below. A local three-Calabi–Yau model retains divisorial excess despite unique HN gluing and an orthogonal point-like middle family; the necessary global determinant control remains open.
+
 The [three-form obstruction](general-partner-mass-selection.md#a-factor-must-retain-three-dimensional-variation) forces at least one sufficiently well-defined factor family to retain three-dimensional variation. The theorem below reconstructs an actual equivalence when that variation has the minimum possible deformation dimension away from a subset of codimension at least two. Pairwise Ext orthogonality is a conclusion. A factor that fails reconstruction must therefore have excess deformation along a divisor, have excess deformation generically, or fail the stated global or injectivity hypothesis.
 
 ## Reconstruction theorem
