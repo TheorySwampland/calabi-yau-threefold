@@ -4,6 +4,8 @@ Date: 2026-10-23. Status: new rational-selection theorem obtained by retaining a
 
 Subsequent update: actual [square-zero](general-square-zero-envelope-selection.md) and [numerical-dimension-two tangent](general-tangent-envelope-geometry.md) classes on a smooth strict Calabi–Yau threefold have no nonzero rational pseudoeffective class in their minimal rational envelope. Thus the effective-approximation hypothesis below cannot hold universally. Both examples have rational nef big Chern-zero classes elsewhere in the full face; general selection must allow leaving the original envelope.
 
+The later [pseudoeffective extension](general-rank-two-null-selection.md#small-fixed-part-for-a-pseudoeffective-integral-class) removes rational effectivity from the small-fixed-part lemma while retaining its numerical inequality. In a two-dimensional minimal envelope, one nonzero rational pseudoeffective class then suffices for rational nef selection. The [full-face theorem](general-full-chern-face-selection.md) treats negative-Chern primes and the remaining global square-ray geometry directly.
+
 ## Result
 
 Let \(X\) be a smooth strict projective Calabi–Yau threefold, let \(0\ne\alpha\) be nef with \(c_2(X)\alpha=0\), and let \(W\subset N^1(X)_{\mathbb R}\) be the smallest rational linear space containing \(\alpha\). Define

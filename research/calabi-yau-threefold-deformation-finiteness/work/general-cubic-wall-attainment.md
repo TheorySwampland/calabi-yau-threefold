@@ -4,6 +4,8 @@ Date: 2026-10-23.
 
 Status: new geometric bounds and a restriction on the entire accumulation face, derived from the established actual-wall identities and local chamber theorem. Independent mathematical review remains pending. The unrestricted deformation-finiteness problem remains unresolved.
 
+Subsequent update: the [finite-energy cubic construction](general-finite-energy-wall-selection.md) has integral cubic and Chern transport, all line-bundle Riemann–Roch congruences, full Hodge signature along its approaching sector, and finite second energy, but its zero Chern infimum is unattained. It is a formal model without global effective or nef chamber geometry. Thus the finite-energy branch needs further geometric input beyond these numerical constraints.
+
 ## Result
 
 Fix a smooth strict projective Calabi–Yau threefold \(Z\), an integral ample class \(H\), and a nonzero nonbig class \(D\in\overline{\operatorname{Mov}}(Z)\). For its actual negative walls set

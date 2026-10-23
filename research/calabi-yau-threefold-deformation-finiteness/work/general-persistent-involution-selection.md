@@ -2,6 +2,8 @@
 
 Date: 2026-10-23. Status: a new local-to-global smoothing theorem and a reduction of the double-map volume problem to the birational primitive-volume problem when every fixed curve has genus at least two. The reduction covers the free branch directly and the nonfree branch outside an already bounded range. Independent review remains pending. Fixed components of genus zero or one remain outside this smoothing argument, and unrestricted deformation finiteness is unresolved.
 
+Subsequent update: the [low-genus quotient theorem](general-low-genus-quotient-selection.md) smooths every quotient with only positive-genus fixed components, including elliptic ones. Each elliptic component adds one Picard class to the endpoint. The primitive ample quotient ray is intrinsic to its cubic and Chern data, so unpolarized finiteness of these endpoints would bound the source volume. Their additional Chern-zero classes are not nef. Rational components and endpoint selection remain separate problems.
+
 ## Setup and result
 
 Let \(X\) be a smooth strict projective Calabi–Yau threefold with \(\rho(X)=1\), and let \(H\) be a numerically primitive ample line bundle whose complete rational map has degree two. Work in the residual branch where the regular deck involution \(\sigma\) is symplectic and has no fixed divisor. Its fixed locus is a nonempty disjoint union of smooth curves

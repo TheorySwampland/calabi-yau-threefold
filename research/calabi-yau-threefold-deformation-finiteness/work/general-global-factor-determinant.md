@@ -4,6 +4,8 @@ Date: 2026-10-23. Status: a global rigidity and injectivity theorem for a two-fa
 
 The [effective excess determinant](general-factor-deformation-selection.md) becomes decisive when the inverse image of the fixed HN tail is generically a line bundle in the required shift. The tail morphism produces a second effective determinant of the opposite sign. Projectivity then removes both divisors, and identifies the head family with an actual equivalence. In this setting global injectivity also follows from the HN family itself.
 
+Subsequent update: the [inverse-tail bundle theorem](general-inverse-tail-bundle-selection.md) identifies the transverse map with evaluation of a symmetric section tensor whose kernel is the bundle's deformation space. A generically minimal head therefore requires \(\operatorname{ext}^1(V,V)\le h^0(V)-\operatorname{rk}V\); equality makes the excess divisor twice an evaluation divisor. An actual quintic bundle satisfies the earlier cohomology conditions but has a nonspherical extension, so those conditions alone do not describe the residual HN geometry.
+
 ## Global setup
 
 Let \(X,Y\) be strict smooth connected projective Calabi–Yau threefolds, and let

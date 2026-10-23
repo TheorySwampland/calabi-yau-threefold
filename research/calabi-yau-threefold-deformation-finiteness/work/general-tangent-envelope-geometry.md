@@ -2,6 +2,8 @@
 
 Date: 2026-10-23. Status: explicit geometric counterexample to rational selection inside the minimal rational envelope, together with a sharp distinction between rank two and rank three in the abelian model. The general deformation-finiteness problem remains unresolved.
 
+Subsequent update: the [general rank-two theorem](general-rank-two-null-selection.md) gives a rational-square versus quadratic-conjugate dichotomy outside the abelian model. One rational pseudoeffective direction suffices for selection. The nonscalar branch, if realized, has only its irrational nef ray in the whole envelope's pseudoeffective cone; no such rank-two geometric example is asserted here.
+
 ## Result
 
 There is a smooth strict projective Calabi–Yau threefold \(X\) and a real nef class \(\alpha\) such that
