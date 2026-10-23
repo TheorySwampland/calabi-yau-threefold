@@ -332,3 +332,7 @@ $$
 Thus a finite persistent base in the unbounded branch must remain thick to second order even in the combined relation and source space. This does not eliminate the thick family. For a general positive-dimensional coordinate base, the earlier rank-at-most-two alternative remains separate.
 
 Equation (2) closes every finite rank-six vertex in the free selector once its projection is generically finite. An unbounded finite-base survivor would have to exploit a rational surface projection, six minimal zero-Jacobian generators at every point, and the failure of the integral lattice reduction, with (26) and (28) imposing additional structure. Positive-dimensional coordinate bases remain a separate branch. The original unrestricted Hodge-sum proposition is unresolved.
+
+## Current closure
+
+The [finite surface-projection theorem](minimum-selector-finite-surface-projection.md) removes that remaining finite-base alternative. Its new identity is $P_0=sA$ and $H^3=sA^2$, where $s$ is the integral degree of $H$ on a general fibre. Surface adjunction and movable-volume equality produce a torsion-twisted holomorphic two-form, giving $h^{1,1}(X)+h^{2,1}(X)\le42$. Thus every finite rank-six coordinate base in the present free-selector scope is uniformly Hodge bounded, either by the three-dimensional projection envelope or directly by this surface theorem. In a putative unbounded-Hodge sequence, every such rank-six base must eventually be positive-dimensional; persistent finite zero-Jacobian vertices no longer form an uncontrolled Hodge branch.

@@ -16,6 +16,60 @@ The current literature input remains consistent with the supplied open status. [
 
 ## Current continuation
 
+The finite-base projection gap is now closed, and the endpoint, null-base and Chern-poor mechanisms have sharper restrictions. All new deductions remain pending separate independent review. The unrestricted Hodge-sum proposition remains unresolved.
+
+The [finite surface-projection theorem](../work/minimum-selector-finite-surface-projection.md) applies to an integral nef minimum-volume selector $H$ on a nonfibred smooth strict Calabi–Yau threefold whenever a six-section subsystem has finite base and surface image. On a resolved rational surface model with hyperplane class $A$, it proves
+
+$$
+\boxed{f_*((\pi^*H)^2)=sA,\qquad H^3=sA^2,\qquad
+h^{1,1}(X)+h^{2,1}(X)\le42.}
+$$
+
+Here $s$ is the positive integral $H$-degree of a general projection fibre. The minimum makes every nonzero semiample integral surface class cost at least $A^2$. Cotangent semistability gives $AK_S\le0$, and surface adjunction forces equality. Equality in the movable-volume inequality then makes the differential determinant numerically trivial. Its torsion cover has a nonzero holomorphic two-form, so Beauville decomposition gives the displayed Hodge bound. The argument allows a nonnormal image and zero differential at every finite base point. Combined with the previous three-dimensional projection envelope, every finite rank-six coordinate base in the free high-Chern selector branch is uniformly Hodge bounded. Positive-dimensional coordinate bases remain.
+
+At the standard graded endpoint, the [saturation theorem](../work/endpoint-quadratic-saturation-obstruction.md) says that a nonempty finite quadratic scheme of a general four-linear Artinian reduction, of length $s$ with $3s\le4b-5$, must have nonzero irrelevant torsion in its unsaturated quadratic ring. Positive depth would lift through the general parameters and make the full quadratic hull Cohen–Macaulay and pure, contradicting the fourfold-host bound. This excludes every $b+4$-term power-sum quartic with coefficient points in linear general position as a general endpoint reduction, including the previously constructed strong-Lefschetz family.
+
+The [component theorem](../work/endpoint-quadratic-component-span.md) adds two restrictions on integral fourfolds $U$ in the full endpoint quadratic hull:
+
+$$
+\boxed{
+\begin{aligned}
+U\text{ degenerate},\ \langle U\rangle=\mathbf P^r
+&\Longrightarrow 3r<b+11,\\
+U\text{ nondegenerate},\ k=\deg U
+&\Longrightarrow 5k>6b-6.
+\end{aligned}}
+$$
+
+The first is a dimension argument for rank-at-most-four quadrics in a span ideal. For the second, the [small-degree scroll lemma](../work/small-degree-fourfold-scroll-model.md) produces a projective-three-space scroll over a low-genus curve. A base pencil then supplies too many rank-at-most-four quadrics for the endpoint relation space to avoid. Every degenerate component meets $Z$ in dimension at most one, because a prime surface of $Z$ spans at least $\mathbf P^{b+2}$. A general double-hyperplane curve therefore misses those extraneous surface sections. No connectedness consequence is asserted.
+
+The remaining algebraic condition is nonvacuous. An explicit [quartic torsion family](../work/endpoint-quadratic-torsion-family.md) exists for every $b\ge6$, with endpoint Hilbert vector, strong Lefschetz, quadratic/cubic generation, quadratic hull consisting of $b-2$ reduced points, and saturation-defect Hilbert vector $(0,2,6,4,1)$. Thus even a defect of total dimension thirteen does not bound Artinian embedding dimension. No geometric realization as a general endpoint reduction is claimed. The remaining small-span components and geometric lifting remain genuine issues.
+
+The [null-rank obstruction](../work/null-base-rank-and-persistence-obstruction.md) shows that the existing local budgets cannot bound pure null rank. The family $xy=\prod_{i=1}^{n+1}(z-\lambda_i t)$ has a smooth small crepant resolution with $n$ independent ordinary rational curves, while the pulled-back maximal ideal is a reduced lci chain with charge two, $Z^2=-2$ and no residual point base. It is projective over an affine germ and does not realize a complete global minimum selector. For an actual maximal-ideal complete base point, the new persistence criterion solves four independent section jets and leaves the hypersurface equation and excess section evaluations. A nonzero integrable global obstruction removes the base point; nonvanishing of that obstruction is still unproved.
+
+In the rational ruled alternative $P=F+dE/2$, $d=1,3$, the [normality obstruction](../work/ruled-rounding-normality-obstruction.md) gives
+
+$$
+\boxed{
+d=3\Longrightarrow q(F)=p_a(F\cap E)=2u+4,\quad F\text{ nonnormal};
+\qquad
+d=1\Longrightarrow F^3\le-1,\quad c_2P\ge12,\quad V\le12u.
+}
+$$
+
+The second implication uses all-multiple rigidity. The first excludes arbitrary normal surface singularities by a ruling and Hurwitz argument; it does not assume a bound on the normalization's irregularity. Neither implication bounds the base degree $u$.
+
+For reduced three-prime support with two contracted primes, [sequential Weil pullback](../work/sequential-weil-pullback-fixed-support.md) gives a suitable smooth crepant source on which the surviving prime $F$ has no higher line-bundle cohomology, $H^1(\mathcal O_F)=H^2(\mathcal O_F)=0$, and $F^3\le9$. This removes the former rounding-vanishing gap. More generally its integral transform is $A=P-C$, with effective exceptional $C$, and the exact identity is
+
+$$
+\boxed{1=\frac{P^3}{6}+\frac{c_2P}{12}
++\frac{PC^2}{2}-\frac{C^3}{6}-\frac{c_2C}{12},\qquad PC^2\le0.}
+$$
+
+The exceptional cubic and Chern correction remains uncontrolled. The next targets are positive-dimensional rank-six bases, the surviving endpoint quadratic hull, a global null-base deformation or selector change, and the ruled/conductor or two-exceptional correction. The sectionless cotangent-line and nonlifting determinant alternatives also remain. No absolute volume or rank bound, and no unbounded-Hodge sequence, has been obtained.
+
+## Previous normalization and finite-base batch
+
 The new batch closes the unbounded-complexity possibility for the free selector's normalization defect and extends the finite-vertex and embedded-base arguments. All new deductions remain pending separate independent review; the original Hodge-sum proposition is unresolved.
 
 Let $L$ be a free high-Chern minimum selector with $V=L^3\ge730$, put $j=(c_2L-2V)/4$, $\varepsilon=6-j$, and write $Q=R(X,L)/\mathbf C[H^0(X,L)]$. The [bounded-module theorem](../work/free-selector-bounded-normalization-module.md) compresses $Q$ to at most $14\varepsilon$ generators over four linear projection parameters, with an absolute relation-degree bound. It gives finitely many possible defect Hilbert series, uniform regularity, and
