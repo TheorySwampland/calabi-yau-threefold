@@ -269,4 +269,6 @@ These sixty-four points are intersection or stabilizer-jump strata on singular c
 
 ## Remaining boundary
 
+The separate [nodal cotangent theorem](general-nodal-cotangent-selection.md) now handles a nonquotient branch: if a nodal target has a smooth small crepant resolution and negative virtual Euler number, the ample-section hypothesis gives a rational nef span in every rational rank. The sign is automatic when the smooth resolution has Euler characteristic zero and the target has a node. This argument uses the actual cotangent sheaf and canonical singularities of its projectivization, without an orbifold representation index or a cubic-zero hypothesis.
+
 The four-index criterion removes every quotient target with an isolated inertia element from the cubic-zero, ample-section residual. The finite test (16) describes exactly when all fixed tangent-representation Euler arguments fail. A nonzero restricted cubic, failure of the ample-section hypothesis, nonquotient singularities and nef attainment remain outside this extension. Local orthogonality and the Euler cancellations in (17) do not supply the missing global geometry.
