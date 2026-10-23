@@ -161,3 +161,7 @@ $$
 For every endpoint value $b\ge242$, this is smaller than $3b+6$. Hence that entire family fails the new necessary condition for general geometric lifting, even though it has the endpoint Hilbert vector, quadratic-and-cubic generation, strong Lefschetz, and nonzero saturation defect.
 
 The general obstruction now demands torsion whose total length grows at least linearly with $b$. No upper bound on that length for arbitrary quartic apolar algebras with Hilbert vector $(1,b,b+4,b,1)$ is established here. Proving such an upper bound, or using the geometric source to control where this forced torsion occurs, remains additional input. There is no claim that the finite-small-hull branch or the global Hodge-number problem is solved.
+
+## Component and graded follow-up
+
+The [curvilinear component theorem](endpoint-quadratic-curvilinear-component.md) shows that the endpoint's generic quadratic thickening is $\mathbf C(Z)[\epsilon]/(\epsilon^m)$ for some $m\ge1$. Retaining that multiplicity sharpens the lower bound to $m(3b+6)$. The [separator filtration](endpoint-quadratic-separator-filtration.md) identifies the graded pieces carrying the reduced degree contribution and the other torsion; it does not force high-degree torsion or bound its total length above. If there are exactly three minimal cubics, the separate [component-degree inequality](endpoint-three-cubic-component-degree.md) gives $27\deg U\le3b+6$ for every degenerate fourfold component. None of these conclusions assumes that the cubic count is automatically three.

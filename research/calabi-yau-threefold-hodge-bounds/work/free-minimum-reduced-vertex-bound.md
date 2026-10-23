@@ -307,3 +307,7 @@ The same local lemma explains a rank-five distinction: maximal total rank two gi
 ## Remaining issue
 
 The result supplies general arbitrary-rank bounds in two extra-base branches and identifies a precise lower-rank incidence obstruction beyond them. It does not force finite reduced rank-six vertices, eliminate the dominating rank-at-most-two incidence component in (23), or produce a rank-six family if every low-rank component consists generically of rank-five relations. A rank-five survivor may have zero-Jacobian points or positive-dimensional base. Nonfree complete selectors and the Chern-poor branch are separate. The universal Hodge-bound proposition remains unresolved.
+
+## Current relation-family reduction
+
+The [degree-divisibility argument](rank-six-relation-degree-divisibility.md) now guarantees a genuine rank-six family in the high-volume high-Chern selector range, so the former rank-five-only escape is closed. The [general lci descent](minimum-selector-lci-cycle-descent.md) excludes a general entire pure lci curve base above volume forty-eight, including disconnected, nonreduced and selector-null curves. With a merely generically lci curve base, the [generic defect budget](minimum-selector-generic-curve-defect-budget.md) instead bounds the curve degree by eleven and locates remaining volume growth in point-supported reflexive singularity charge and actual zero-dimensional torsion in the canonical cokernels. Generic non-lci curve structure and the unbounded point charge remain.

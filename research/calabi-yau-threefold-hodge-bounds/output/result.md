@@ -16,6 +16,96 @@ The current literature input remains consistent with the supplied open status. [
 
 ## Current continuation
 
+The current batch guarantees an actual rank-six relation, controls the divisorial part of the minimum selector's ample-model contraction, and extends the negative-tangent argument to nef-big polarizations. It also supplies genuine global base-removal directions in a specified reduced hypersurface case. The original unrestricted Hodge-sum proposition remains unresolved, and every new deduction is pending separate mathematical review.
+
+Write $V=H^3$, $c=c_2(X)H$, and $r=h^0(X,H)=(2V+c)/12$ for an integral nef minimum positive closed-movable-volume selector on a smooth strict Calabi–Yau threefold with no fibred smooth flop model. Its full-ring contraction has actual Cartier descent $H=f^*A$. The [prime-degree theorem](../work/minimum-selector-positive-prime-degree.md) proves
+
+$$
+\boxed{
+H^2E>0\Longrightarrow H^2E\ge r-3;
+\qquad r\ge3\Longrightarrow\dim f^{-1}(y)\le1;
+\qquad E\mapsto C\Longrightarrow A C\ge r-2.
+}
+$$
+
+These statements require neither freeness nor very ampleness. Restriction to a prime has at least $r-1$ independent sections, while a nef big surface line bundle has at most its square plus two sections. A prime mapped to a point would instead have at most one restricted section, contradicting minimum-volume atomicity. Thus there are no point-contracted divisors, although divisors over curves and isolated small fibres remain possible.
+
+The [orbifold Chern calculation](../work/minimum-selector-exceptional-curve-rank.md) combines this curve-degree floor with
+
+$$
+c=\widehat c_2(Y)A+
+\sum_C\left(N_C+1-\frac1{|G_C|}\right)AC,
+\qquad \widehat c_2(Y)A\ge0.
+$$
+
+Here $N_C$ is the geometric transverse ADE rank, before diagram folding. In the research range $V\ge730$ and $0\le c\le2V+24$ it follows that
+
+$$
+\boxed{\sum_C N_C\le5,\qquad
+\#\{C\}\le4,\qquad
+\#\{\text{exceptional prime divisors}\}\le5.}
+$$
+
+Special points on the singular curves do not enter the Chern intersection formula. Their complexity and the number of isolated small curves remain uncontrolled, as does the Picard rank of $Y$. The extreme four-curve case consists of four transverse $A_1$ blocks; its orbifold Chern degree is at most twenty-four and the sum of the normalization genera of these four curves is at most sixteen. No realization or classification of all targets is asserted.
+
+In the high-Chern range $c\ge2V$, the [degree-divisibility theorem](../work/rank-six-relation-degree-divisibility.md) closes the former possibility that every low-rank relation has rank five. If $j=(c-2V)/4$ and $\delta_2$ is the second multiplication defect, a genuine rank-six family exists with dimension at least
+
+$$
+\boxed{r+j+\delta_2-16.}
+$$
+
+The theorem already applies for $r\ge19$. An odd-rank symmetric form makes the hyperplane bundle a square on the constant-rank-five locus, so every dimension-$d$ cycle there has degree divisible by $2^d$. The rank-at-most-six determinantal degree has valuation $s_2(r-3)+s_2(r-2)+s_2(r-1)-5$, where $s_2$ is binary digit sum. The required divisibility fails. The argument handles excess intersection and nonreduced relation schemes and does not assume that a favorable base can be selected.
+
+For a free birational selector, the [lci cycle descent](../work/minimum-selector-lci-cycle-descent.md) then gives $V\le48$ whenever a relation component has general entire pure lci curve base. Reducible, disconnected, nonreduced and selector-null curves are included. An auxiliary ample divisor detects a strict regeneration decrease even on null curves, while generic flatness prevents that decrease at a general point of the same component. For an individual lci relation, the conclusion is a volume bound or a strict cycle decrease; regenerated bases need not stay lci.
+
+The [generic curve budget](../work/minimum-selector-generic-curve-defect-budget.md) allows arbitrary finite bad points when the curve base is generically lci. With spinor hulls $E,F$, put $N=c_3(E)+c_3(F)$, $s=H[\text{base curve}]$ and $B=h^1(E)+h^1(F)$. For some integer $\eta\ge0$,
+
+$$
+\boxed{
+V-N+3s+4j+4\eta+6B=48,
+\qquad s+j+\eta+2B\le11,
+\qquad4\le V-N\le48.
+}
+$$
+
+Every extra hull section maps into the zero-dimensional torsion of its canonical cokernel. If both such torsion subsheaves vanish, then $V\le48$. Thus an unbounded survivor in this generic-lci branch needs actual point charge and cokernel torsion growing with volume. Generic non-lci curve structure remains a separate possibility. The earlier arbitrary-base surface-image theorem and finite-base envelope still close their respective branches.
+
+The [nef-big HN theorem](../work/nef-big-negative-tangent-annihilator.md) supplies an actual annihilator divisor for a nonzero $H^1(X,T_X(-mH))$ class when $c<m^2V/4$. Its degree $e=H^2D$ satisfies $e<mV/2$ and $c\ge me-e^2/V$, but $e=0$ is now permitted. The prime-degree floor makes every such divisor exceptional for $m\ge7$, $V\ge137$ and $c\le2V+24$. Reflexive extension and cohomology on the isomorphism locus give the [uniform locally trivial cutoff](../work/nef-big-locally-trivial-weight-cutoff.md)
+
+$$
+\boxed{H^1(Y,T_Y(-mA))=0\qquad(m\ge7).}
+$$
+
+If $f$ is small, the entire smooth-source group also vanishes in that range. In general, the [local-tail theorem](../work/nef-big-negative-weight-local-tail.md) identifies the eventual group with the dual of $H^0(R^2f_*\Omega_X^1\otimes mA)$; the latter is a reduced skyscraper sheaf whose length is the sum of resolution irregularities of point-contracted surfaces. The actual minimum has no such surfaces, so its whole negative tangent group eventually vanishes. A uniform onset for classes supported on the remaining curve-exceptional divisors is not established. The ample-model sheaf-cohomology group is not the full cotangent-complex deformation space of a singular cone.
+
+For finite complete base schemes, [global first-order smoothing](../work/reduced-null-base-transition-reduction.md) now removes every reduced base point at a nonnodal isolated canonical hypersurface singularity. Friedman–Laza's construction supplies a unit local smoothing class inside an actual global tangent direction. Four independent section jets then exclude a nearby common zero. This closes the global persistence possibility for the previously recorded reduced $cA_n$ chains in that projective isolated-hypersurface scope.
+
+When the ample-model contraction is globally small and its finite base is reduced, a maximal smoothable partial contraction followed by smoothing leaves at most two ordinary $(-1,-1)$ base curves and preserves $(H^3,c_2H,h^0(H))$. It need not preserve minimum volume or the Hodge sum. Hodge loss is at most two if the contracted fibres are all over the base; that projective support condition is not automatic. A length-two local construction shows that thick bases can persist by ramification even under a unit smoothing direction. These two limitations remain essential.
+
+At the standard graded endpoint, the [tangent-space consequence](../work/endpoint-quadratic-curvilinear-component.md) makes the generic quadratic thickening along $Z$ curvilinear, of multiplicity $m\ge1$. In the finite small-hull branch this strengthens forced irrelevant torsion length to $m(3b+6)$. The [separator filtration](../work/endpoint-quadratic-separator-filtration.md) describes its graded degree contribution and the remaining modules but gives no upper bound. If there are exactly three minimal cubic generators, the [three-cubic intersection inequality](../work/endpoint-three-cubic-component-degree.md) gives
+
+$$
+\boxed{27\deg U\le3b+6,\qquad
+\dim\langle U\rangle\le\left\lfloor\frac{b+29}{9}\right\rfloor}
+$$
+
+for every degenerate fourfold $U$ in the quadratic hull. The cubic count is not asserted to equal three automatically, and general geometric lifting remains open.
+
+Finally, in the very ample extension route, [Picard marking](../work/picard-marked-negative-obstruction.md) preserves all cone deformation directions while replacing each obstruction space by $Q_k^*$, where $Q_k=B_k/(R_kB_0)$ and $B_k=H^1(\Omega_X^1(kH))$. At a general polarized point, [cohomology base change](../work/generic-moduli-primary-obstruction.md) kills mixed primary brackets with weight zero and makes the pure weight-minus-two target smaller still. In particular,
+
+$$
+\dim H^1(T_X(-2H))>
+\dim\frac{B_4}{R_2B_2+R_4B_0}
+$$
+
+produces an actual normal-$2H$ Fano extension. Neither a negative direction nor the required quotient bound is forced by the current argument. Higher weight-minus-one obstructions also remain.
+
+The principal remaining mechanisms are control of point charge or generic non-lci rank-six bases; actual endpoint lifting; a uniform cutoff and integration theorem through the remaining curve-exceptional locus; and thick-base removal or a transition supported over the base with controlled Hodge cost. Absolute volume and residual Picard rank remain unbounded by the available deductions. No unbounded-Hodge sequence has been constructed.
+
+## Previous ambient vanishing and curve-base batch
+
+The following is the preceding batch's record. Exact rank-six existence, the nef-big annihilator, and reduced nonnodal global base removal are strengthened above. The earlier conditional bounds and very ample vanishings remain available.
+
 This batch removes the coordinate-base restriction from the surface-projection bound, gives two stronger endpoint lifting obstructions, and closes the former negative-tangent escape alternatives for actual very ample minimum selectors. The unrestricted proposition remains unresolved. Every new deduction is pending separate mathematical review.
 
 The [surface-projection theorem](../work/minimum-selector-surface-projection-bound.md) applies to an integral nef divisor $H$ attaining the minimum positive integral closed-movable volume on a smooth strict Calabi–Yau threefold with no fibred smooth flop model. If any six-dimensional section subspace has surface image, then
