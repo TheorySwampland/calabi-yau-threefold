@@ -16,6 +16,43 @@ The current literature input remains consistent with the supplied open status. [
 
 ## Current continuation
 
+The new batch closes the unbounded-complexity possibility for the free selector's normalization defect and extends the finite-vertex and embedded-base arguments. All new deductions remain pending separate independent review; the original Hodge-sum proposition is unresolved.
+
+Let $L$ be a free high-Chern minimum selector with $V=L^3\ge730$, put $j=(c_2L-2V)/4$, $\varepsilon=6-j$, and write $Q=R(X,L)/\mathbf C[H^0(X,L)]$. The [bounded-module theorem](../work/free-selector-bounded-normalization-module.md) compresses $Q$ to at most $14\varepsilon$ generators over four linear projection parameters, with an absolute relation-degree bound. It gives finitely many possible defect Hilbert series, uniform regularity, and
+
+$$
+\boxed{\dim Q_m\le C(m+1)\quad(m\ge0)}
+$$
+
+for an absolute, unevaluated constant $C$. The annihilator support lies in a linear space of dimension at most $1012\varepsilon^2-1$. The first image itself has uniformly bounded regularity and ideal-generator degree. These conclusions bound the defect and its presentation, not the number of original section coordinates or the volume.
+
+The [fourfold-host theorem](../work/endpoint-lefschetz-and-quadratic-hull.md), valid in every such free row, says that an integral fourfold containing the first image in $\mathbf P^{b+3}$ has
+
+$$
+\boxed{\deg U\ge\left\lceil\frac{4b-4}{3}\right\rceil,\qquad b=h^0(L)-4.}
+$$
+
+At the standard graded endpoint, strong Lefschetz, Hilbert numerator $(1,b,b+4,b,1)$, quadratic-and-cubic generation and a reduced quadratic hull of length $b+4$ can coexist for arbitrarily large $b$ at the Artinian level. If that reduced hull occurs for a general four-linear reduction of an actual endpoint threefold, its lifted quadratic hull must have both three- and four-dimensional components. Neither a smooth geometric lift nor its impossibility is established.
+
+The [finite rank-six theorem](../work/free-selector-finite-vertex-bound.md) now applies to an arbitrary finite coordinate base, provided its projection image is three-dimensional, without very ampleness or a Picard-rank restriction. Its volume is at most the absolute finite envelope constant $C_{\mathrm{env}}(48,91125)$. One vertex with at most five minimal generators already forces three-dimensional image. Positive-Jacobian product vertices use the sharper [nonplane charge](../work/product-vertex-nonplane-charge-bound.md) $(M+1)^2\le529$; complete-intersection vertices have zero nonplane charge, even when their Jacobian vanishes.
+
+The finite-base remainder must therefore have a rational surface image and exactly six minimal zero-Jacobian generators at every vertex. In a persistent family above the envelope bound, all six coordinate equations vanish to second order along the general smooth support graph in the combined relation and source space. Positive-dimensional coordinate bases remain a separate issue, and no suitable finite-base relation is produced automatically.
+
+The [Du Val base-sheaf theorem](../work/du-val-embedded-base-length.md) closes the former singular-point embedded-torsion gap. If the complete base has a curve, its total zero-dimensional torsion, including isolated components, is at most three. The bound improves to two or one when the canonical fixed degree $K_SZ$ is one or two. The only extra exceptional fixed part beyond full reflexive pullback is a single ADE root cycle of square minus two. Together with the isolated-base theorem, total finite torsion is at most four throughout the nonfree high-Chern branch. Pure null curve support and its rank remain uncontrolled.
+
+The [small-support rounding theorem](../work/small-support-divisor-rounding.md) applies to any effective integral $B$ with $L^2B<V$ for a minimum nef selector. Every support prime is fixed in all positive multiples, nonbig, and crepantly contractible after flops. A big divisor on at most three primes has positive-part denominator at most $34992$. For two-prime support, rounding plus vanishing gives $V\le180$ for plane extraction and $V\le48$ for quadric extraction. Above those thresholds the surviving single extraction is a smooth ruled surface, with
+
+$$
+\boxed{1=\frac{P^3}{6}+\frac{c_2P}{12}-\frac u4,\qquad
+u\ge\frac{V-48}{12}.}
+$$
+
+Here $P$ is the nef positive part and $u$ its degree on the contracted base curve. A root-free representative makes that base rational, but does not bound $u$. A three-prime determinant can also retain two exceptional primes; its rounding correction is not controlled by the denominator alone.
+
+The principal remaining targets are the normal standard graded threefold, the finite rational-surface or positive-dimensional quadric projection, the pure null curve support, and the ruled or two-exceptional Chern-poor correction. The previously isolated finite torsion and normalization-module complexity no longer supply uncontrolled parameters, but an absolute volume/rank bound or an unbounded-Hodge sequence is still absent.
+
+## Previous free-selector batch
+
 The resumed batch gives five further general deductions, all pending separate independent mathematical review. It does not settle the unrestricted proposition.
 
 For the nonfibred minimum movable-volume selector with $V=L^3\ge730$ and $c=c_2(X)L\ge2V$, put $j=(c-2V)/4$. The established bound is $0\le j\le6$. When $|L|$ is free, write $R=\bigoplus_{m\ge0}H^0(X,mL)$ and $B=\mathbf C[R_1]$. The new [free section-algebra theorem](../work/free-endpoint-projective-normality.md) gives
