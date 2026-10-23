@@ -16,6 +16,140 @@ The current literature input remains consistent with the supplied open status. [
 
 ## Current continuation
 
+The normal canonical target sector of the free high-Chern, generically lci rank-six projection is now uniformly Hodge bounded. The new step bounds the negative mass of the canonical norm boundary using uniform Mori chamber data, rather than estimating the original selector volume. A general-pencil argument also closes generic curve-evaluation enlargement without an lci assumption. Full-cone weights are reduced further, and the theta and type-III routes have more precise residual cases. None of these branch results settles the unrestricted proposition.
+
+### Norm boundary and canonical target
+
+For a generically finite rational map $X\dashrightarrow T\subset\mathbf P^N$, let $Y$ be the normalization of $T$ and let $p:Z\to Y$ be its normalization in $\mathbf C(X)$. Write $e=\deg p$, $h=\nu^*\mathcal O_T(1)$, and use the source volume form to define
+
+$$
+\Gamma=\frac1e p_*(R_p-K_Z^\Omega),\qquad
+J=h^2\Gamma^-.
+$$
+
+The [negative-mass theorem](../work/norm-negative-mass-branch-bound.md) applies when a reduced surface union $B$ of bounded degree contains every image of a prime of $Z$ exceptional over $X$. Outside $B$, every branch coefficient in $\Gamma$ is at least $1/e$. On a general smooth double hyperplane section of $Y$, adjunction gives $-K_Yh^2\le2\deg T+2$, even when $T$ is nonnormal. Therefore the entire branch support is contained in $B'$ with
+
+$$
+\boxed{\deg B'\le\deg B+e(2\deg T+2+J).}
+$$
+
+The existing tame-cover compactification and birational Hodge injection then bound both Hodge numbers whenever $J$ is bounded. This includes effective norm boundaries for uniruled or nonnormal targets. It does not infer effectiveness from the norm identity.
+
+In the free birational minimum, high-Chern, generically lci rank-six branch, the existing constants are $\deg T\le48$, $e\le12$ and $\deg B\le118817$. The [Rees discrepancy estimate](../work/minimum-selector-exceptional-discrepancy-budget.md) proves
+
+$$
+A_X(F)\le\operatorname{codim}_X(\operatorname{centre}F)\,v_F(I).
+$$
+
+Curve-centred primes and point-centred nonplane primes have total canonical charge at most $273463$. Only planes carrying a point-centred inverse Rees prime can escape this budget. If $J_{\rm pp}$ is the negative norm mass on that plane union, then
+
+$$
+\boxed{\deg B_{\rm total}\le393456+eJ_{\rm pp}.}
+$$
+
+For normal targets, every effective integral sum of contained planes has exactly one section. The [fixed-target Cox argument](../work/fixed-target-cox-rigid-boundary-bound.md) makes large plane coefficients fixed factors after any bounded class shift. Disjointness of the positive and negative norm parts then bounds those coefficients on a fixed Mori dream target.
+
+The [uniform Mori chamber theorem](../work/uniform-mori-chamber-rigid-boundary-bound.md) supplies the family step using the new external input Choi–Li–Zhou, *Variation of cones of divisors in a family of varieties — Fano type case*, arXiv:2504.04109v7, dated 11 October 2026. Its stated family theorems give finitely many marked small $\mathbf Q$-factorial models and uniform linear divisorial fixed-part maps. On each model, $h^2$ is strictly positive on the effective cone, so bounded effective offsets form a compact set. An unbounded negative plane vector would converge to a nonzero rigid plane combination; its uniform fixed part would force the same plane into the positive norm divisor, contradicting disjoint support.
+
+For a normal canonical target $T=(2,A)\subset\mathbf P^5$, the cases $A=2,3$ are canonical Fano and satisfy this argument. If $A\ge4$, canonical adjunction makes a resolution nonuniruled, so the earlier branch-support theorem applies. Consequently, conditional on the new cited family input,
+
+$$
+\boxed{\text{every normal canonical target in this rank-six branch has uniformly Hodge-bounded source}.}
+$$
+
+The remaining target cases in that branch are uniruled nonnormal targets and uniruled normal non-klt targets. Gorensteinness makes klt equivalent to canonical here. The [unramified normal-closure theorem](../work/minimum-selector-unramified-normal-closure.md) separately removes the conjugate-divisor error when the normal closure is unramified over the source. The already closed Galois case includes degree two; the unresolved cover mechanism is nongalois ramification in the normal closure.
+
+### Generic curve and theta endpoint
+
+The [general-pencil cutoff](../work/general-pencil-curve-evaluation-cutoff.md) proves that every member of a general pencil has order at most two along any source curve, including contracted curves. At the finite exceptional target points this uses a Du Val section and its crepant pullback; along the remaining fibres it uses simple pencil ramification. A rank-two module with $m$ minimal generators over a regular local surface ring has determinant order at least $m-2$. The proper stationary enlargement requires at least five generators and is therefore excluded. Second-jet openness gives
+
+$$
+\boxed{\gamma=0\text{ on the relevant general rank-six component, including non-lci curve bases}.}
+$$
+
+This does not remove point-supported reflexive-hull defects or extend the integral Serre genus budget without its hypotheses. The generic evaluation gap is closed; the full non-lci numerical branch is not.
+
+At the standard theta endpoint, [residual birationality](../work/endpoint-theta-residual-birationality.md) holds for every gonality pencil. If $f$ is the residual fixed degree and $\varepsilon$ the stated section excess, then $f+\varepsilon\le3$. Coupling all theta families gives the [global Pfaffian completion](../work/endpoint-theta-global-pfaffian-completion.md): one skew matrix whose entries miss at most five ambient sections and whose positive common base cycle has degree at most three. General four-dimensional restrictions generate the whole entry ideal along the base curves. Extra points outside that original base are reduced and all contribute to one ruling; the other fixed hull has zero point charge there.
+
+Where the entire entry ideal is a pure height-two complete intersection, that fixed hull is locally free, including singular, nonreduced and null curves. The remaining charge is confined to the original non-lci, embedded or isolated entry base. The one-ruling statement belongs to this special Pfaffian family, while the general-pencil $\gamma=0$ statement belongs to a general relation component. Their conjunction still requires an openness or intrinsic-bundle argument.
+
+### Full cone and highest weight
+
+For the birational finite-base polarization, [weighted Koszul cancellation](../work/finite-base-cone-high-weight-koszul-cancellation.md) sharpens the section-ring bounds to relation degree at most six and first-syzygy degree at most nine. It gives
+
+$$
+\boxed{T_R^1(-m)=0\quad(m\ge7),\qquad
+T_R^2(-m)=0\quad(m\ge10).}
+$$
+
+A compatible weight-one jet through order nine algebraizes. Every weight-minus-five or weight-minus-six tangent integrates automatically; weight minus four has only a quadratic obstruction, weight minus three has orders two and three, weight minus two has orders two through four, and weight minus one has orders two through nine.
+
+The [cyclotomic restriction](../work/highest-cone-weight-cyclotomic-restriction.md) then excludes the entire weight-minus-six tangent space under $c=c_2H\le2V+24$, where $V=H^3$. A nonzero sextic constant tangent integrates with parameter $t$ of degree six and an exact relation $F_6=\lambda t$. Eliminating $t$ leaves generators of degree at most three, so the Hilbert numerator
+
+$$
+P_R(z)=1+(r-4)z+(V-2r+6)z^2+(r-4)z^3+z^4
+$$
+
+must be divisible by $\Phi_6$. This forces $V=r-1$ and $c=10V+12$, contradicting the ceiling and birationality. A nonzero constant tangent on a quintic relation similarly forces $(V,r,c)=(5,5,50)$, also excluded. Any remaining weight-minus-five tangent is supported on sextic relations with linear images.
+
+Three notes isolate why local base algebra alone does not force a surviving tangent: the [cusp lifting barrier](../work/finite-base-cusp-tangent-lifting-barrier.md), [indecomposable annihilator calculation](../work/indecomposable-annihilator-top-tangent-vanishing.md), and [socle-five syzygy barrier](../work/socle-five-high-syzygy-barrier.md). Lower relations and their syzygies can kill an apparent local constant deformation. Artinian tangent generation cannot be silently substituted for tangent generation in the normal geometric section ring.
+
+There is a sharper result for base length one. Under the exact cubic-quotient and residual linear-general-position hypotheses, with $d\ge2(r-3)-1$ and $r\ge5$, the [sextic equation count](../work/sextic-relation-count-and-single-base-tangent.md) is
+
+$$
+\beta_{1,6}(R)=\frac{\beta(\beta+1)}2,\qquad \beta=\operatorname{length}B.
+$$
+
+For $\beta=1$ there is a unique sextic relation. A tangent fixing all lower relations sends it to $\ell\in R_1$. If $\ell\ne0$, every syzygy coefficient annihilating $\ell$ vanishes because $R$ is a domain. Dividing the assignment by $\ell$ therefore gives a weight-minus-six tangent, already excluded. The quintic constant case is excluded separately by the cyclotomic restriction. Thus $T_R^1(-m)=0$ for all $m\ge5$ in this single-base branch under the Chern ceiling.
+
+For several cubic generators, the [linear sextic Artin example](../work/sextic-linear-tangent-artin-barrier.md) exhibits a flat weight-five deformation with no top tangent, despite the same socle and linear-annihilator conditions. It is an algebraic obstruction to that proof strategy, not a geometric counterexample. A separate [curvilinear local theorem](../work/curvilinear-base-parameter-square-zero.md) proves that the parameter-base ideal is square-zero and its length at most twice the complete base length at smooth or multiplicity-two hypersurface points. This verifies one annihilator hypothesis but does not produce a negative tangent.
+
+### Intrinsic obstruction and Euler criterion
+
+For the normal lci Calabi–Yau ample model, [Euler contraction](../work/euler-contraction-cone-obstruction-duality.md) kills the Atiyah connecting map in every nonzero weight and gives
+
+$$
+\boxed{T_R^1(-k)^*=H^2(Y,\Omega_Y^1(kA)),\qquad
+T_R^2(-k)^*=H^1(Y,\Omega_Y^1(kA)).}
+$$
+
+These are ordinary differentials. The [cotangent-defect theorem](../work/lci-cotangent-defect-and-cone-obstruction.md) identifies
+
+$$
+Q=\Omega_Y^{[1]}/\Omega_Y^1
+\simeq\mathcal Ext_Y^2(\mathcal T_Y^1/\operatorname{tors}_0,\mathcal O_Y).
+$$
+
+In the specified rational $A_1$ conic model, $Q=\mathcal O_C(2-N)$ for discriminant degree $N$. If no weight-minus-five Fano extension is possible, then
+
+$$
+N\le5(A\cdot C)+3+h^1(Y,\Omega_Y^{[1]}(5A)).
+$$
+
+The note also gives an explicit weight-minus-four quadratic-zero criterion. The reflexive cohomology terms and the global restriction maps remain uncontrolled; neither local lci structure nor Euler weights alone makes them vanish.
+
+In the separate very ample branch with only weight minus one left, the [quadratic-zero Euler criterion](../work/quadratic-zero-euler-rank-closure.md) removes the former requirement of degree-two generation in a specific rank range. Under its actual-family hypotheses, let the primary quadratic map have a common radical subbundle of codimension $r_0$, and let $g_3$ be the cubic generator dimension. Then
+
+$$
+\boxed{r_0+g_3\le2,\qquad v_1>r_0+g_3}
+$$
+
+forces an actual Fano extension. Twice differentiating Euler covariance bounds the quartic multiplication rank by $r_0+g_3$, while a nonzero quartic class has rank at least three. Geometric control of the primary common radical is still missing.
+
+### Primitive exceptional residue
+
+The [primitive-cube invariance theorem](../work/primitive-type-iii-cube-flop-invariance.md) shows that a fixed rational null prime has the same cube at every normal primitive exposure over the same ample model. A flop can lower the raw strict-transform cube while destroying primitivity; re-exposure restores the invariant. The [deformation-persistence theorem](../work/rational-null-prime-deformation-persistence.md) shows that the stated rational primitive contraction persists with unchanged degree under small smooth deformation. Thus those two operations cannot convert the same degree-seven/eight residue into a degree-at-most-six admissible step.
+
+The [numerical obstruction note](../work/residual-ruled-divisor-numerical-obstruction.md) further shows that subtraction supplies no moving system and addition supplies no new sections in the recorded residual range. An unbounded family of abstract numerical data satisfies the listed Riemann–Roch, Chern, ADE and minimum-cone constraints. It is not a Calabi–Yau family and does not disprove boundedness. The next transition argument must use new geometry or change the contraction itself.
+
+### Next direction
+
+The principal remaining targets are the uniruled nonnormal/non-klt coordinate image and its negative plane mass; the point-supported defect after general curve stationarity; actual low-weight tangent production and obstruction zeros; the original Pfaffian base defect and compatibility with general relation selection; and a genuinely different transition past the primitive exceptional residue. The previously established nonuniruled bound, high-minimum transport and finite-base quadratic freeness remain available. No unrestricted absolute Hodge bound or valid unbounded-Hodge sequence has been obtained.
+
+## Previous bounded-cover and minimum-transport batch
+
+The following record predates the current continuation. Its general uniruled-target, generic curve-evaluation and finite-base cone-weight limitations are superseded in precisely the scopes stated above.
+
 The nonuniruled target in the free high-Chern, generically lci rank-six projection branch is now uniformly Hodge bounded. Two other former gaps are closed in their stated scopes: a carried nonfibred minimum above forty-eight survives canonical smoothing, and a finite-base birational complete polarization has a free double. The full singular-cone obstruction problem also has a finite uniform weight range. These are branch results; the original unrestricted proposition remains unresolved.
 
 ### Nonuniruled projection

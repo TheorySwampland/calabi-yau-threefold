@@ -212,3 +212,9 @@ $$
 The available moving-degree bound controls $\widehat L^2D_{\sigma,\tau}^{\mathrm{div}}$, whereas (17) involves $A_\tau^2$. Replacing one by the other without an additional argument would erase the remaining issue.
 
 The deduction supplies bounded coefficients for mixed plane primes under the stated support hypothesis. Once the separate surface-slicing hypotheses are established, those primes can be moved to the bounded boundary in the plane-envelope matrix. This note does not establish finiteness near line-image points of the slice or an unconditional bound for the original volume $d$.
+
+## Subsequent reduction
+
+The [unramified normal-closure theorem](minimum-selector-unramified-normal-closure.md) removes the image-span hypothesis when the normal closure is unramified over $X$: the conjugate error (17) then vanishes. A surviving error requires a nongalois extension of degree at least three with divisorially ramified normal closure.
+
+For the Hodge-bound objective, the [exceptional discrepancy budget](minimum-selector-exceptional-discrepancy-budget.md) and [negative-mass branch theorem](norm-negative-mass-branch-bound.md) provide another route through bounded branch support. The [fixed-target Cox bound](fixed-target-cox-rigid-boundary-bound.md) and its [uniform Mori chamber extension](uniform-mori-chamber-rigid-boundary-bound.md), with the latter's explicit Choi–Li–Zhou v7 input, close all normal canonical targets under the stated rank-six source hypotheses. The remaining target cases are uniruled nonnormal targets and uniruled normal non-klt targets. This continuation does not supply an unconditional estimate for (17) or the original selector volume.

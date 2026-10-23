@@ -329,3 +329,9 @@ $$
 Thus actual zero-dimensional torsion in the canonical cokernels, rather than the existence of a singular curve alone, is necessary for the remaining growth.
 
 The original volume is not bounded by these identities, because $N$ may still grow with $d$. Nor does bounded $H$-degree control the number of $H$-null components. A further argument must control point singularities in the presence of this persistent curve, or treat relation components whose general base is generically non-lci. The finite-vertex envelope is not silently applied to a curve centre.
+
+## Extension beyond the generic lci hypothesis
+
+The [general-pencil curve-evaluation cutoff](general-pencil-curve-evaluation-cutoff.md) now proves $\gamma=0$ for a general three-dimensional-image relation in every relevant rank-six component reached by the theta fixed-compression family, even when its curve base is generically non-lci. A supporting general-pencil section gives order at most two along all source curves, including null fibres; second-jet openness carries this condition to the general component, where the paired evaluation theorem forces equality of both full and canonical generic evaluation modules.
+
+Consequently the extra sections in that broader scope are again detected only by point-supported canonical-cokernel torsion and reflexive-hull defects. The integral Serre-curve argument and the full numerical budget of this note still require their stated hypotheses: a rank-zero evaluation can retain curve components in a section's zero scheme. No automatic extension of those genus estimates, coordinate-base removal, or unrestricted volume bound is asserted.

@@ -156,3 +156,9 @@ $$
 ## Exact residual condition
 
 The linear-algebra reduction isolates a fixed compression and a common vertex curve; it does not exclude the positive-degree curve when $F\ne0$, nor a fixed contracted curve on the smooth source. The nonconstant-kernel case does provide a finite-base relation on $X$. The surviving fixed-compression alternatives, including the distinction between positive image degree and a null curve, are retained explicitly.
+
+## Continuation
+
+The [residual-birationality theorem](endpoint-theta-residual-birationality.md) now gives $\deg F+\varepsilon\le3$ for every gonality pencil, so every positive-image common curve above has degree at most three. When all theta stars have rank at most six and none supplies a finite-source-base relation, the [global Pfaffian completion](endpoint-theta-global-pfaffian-completion.md) couples them into one common entry base. A general four-plane restriction generates its full ideal at every generic source base-curve point, including null curves, and bounds its entire positive-degree cycle by three.
+
+The selected Pfaffian's additional isolated points contribute to one ruling only, and its fixed hull is locally free wherever the original full entry base is a pure lci curve. Contributions over the original non-lci, embedded, or isolated locus remain unresolved. The special Pfaffian family's chirality statement and the [curve-evaluation cutoff](general-pencil-curve-evaluation-cutoff.md)'s $\gamma=0$ for a general member of the whole relation component have different genericity scopes and are not automatically combined.

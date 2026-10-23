@@ -363,3 +363,9 @@ Every member has rank at most eight, and nonzero members have rank at least five
 ## Scope
 
 The calculation identifies the ruling charge relevant to a theta-generated rank-eight map, retains all finite-base multiplicities, and transfers the spinor pencil inequality to its actual nef-big smooth source. Its rank-seven extension proves the generic-rank-six-or-eight dichotomy (3c). It does not assert that the support map is an immersion or that a rank-eight member must occur. In the rank-eight alternative, the resulting inequality $V\le(k+1)^2$ is compatible with $V=3b+6$ and $k\le b+6$ for arbitrarily large $b$. An absolute bound still needs control of the rank-six alternative and an additional restriction in the rank-eight alternative.
+
+## Continuation
+
+The [residual-birationality theorem](endpoint-theta-residual-birationality.md) strengthens the fixed-divisor estimate to $f_T+\varepsilon\le3$ and $k+f_T+\varepsilon\le b+6$ for every gonality pencil. Thus the exact-base formula here gives $\xi\le3$ for a general rank-eight member, while the bound $V\le(k+1)^2$ still permits growing gonality.
+
+For the all-rank-six alternative, the [global Pfaffian completion](endpoint-theta-global-pfaffian-completion.md) bounds the selected positive-degree base cycle by three and makes all additional isolated points contribute to one ruling only. The fixed hull is locally free on the pure lci part of the original full entry base. This special-family chirality conclusion does not automatically combine with $\gamma=0$ from the [whole-component curve-evaluation cutoff](general-pencil-curve-evaluation-cutoff.md); charge over the original exceptional base locus remains unresolved.

@@ -191,3 +191,9 @@ For a system with base curves, resolving the rational map introduces a nonzero r
 ## Further continuation
 
 The [rational-map criterion](rational-map-divisorial-base-criterion.md) now extends the theorem exactly when every source-exceptional divisor on a resolution maps to a curve or point of the target. This is equivalent to a same-degree morphism after smooth flops. The norm discrepancy lower bound in fact survives for all rational maps as a sub-pair statement; boundary effectiveness and extracted divisor inequalities remain separate obstacles.
+
+## Subsequent projection consequence
+
+The [negative-mass branch theorem](norm-negative-mass-branch-bound.md) now gives a separate Hodge criterion for rational maps with bounded target degree, exceptional-image support and negative norm mass. In the free high-Chern generically lci rank-six setting, the [exceptional discrepancy budget](minimum-selector-exceptional-discrepancy-budget.md) reduces the missing mass to point-plane images. The [fixed-target Cox theorem](fixed-target-cox-rigid-boundary-bound.md) and [uniform Mori chamber theorem](uniform-mori-chamber-rigid-boundary-bound.md), using the latter's stated Choi–Li–Zhou v7 input, close all normal canonical targets in that setting. The remaining target cases there are uniruled nonnormal targets and uniruled normal non-klt targets.
+
+The [unramified normal-closure reduction](minimum-selector-unramified-normal-closure.md) further restricts the surviving conjugate-error case. These are additional projection results; they neither weaken the morphism hypothesis of the theorem above nor produce a universal bounded-degree morphism.

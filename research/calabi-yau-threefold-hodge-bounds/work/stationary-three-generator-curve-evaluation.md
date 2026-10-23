@@ -146,3 +146,9 @@ Taking the product with a formal smooth parameter \(z\) gives the same evaluatio
 Thus embedded points are not the only obstruction to iterating strict lci descent. A generically non-lci curve can already be stationary, while five sections, no subpencil and genuine rank-six determinant relations are all available.
 
 No primitive ample line bundle, projective Calabi–Yau threefold, complete embedding or global complementary spinor system has been constructed from this local model. Those global conditions may exclude it. The remaining research problem is to obtain such a global restriction or a descent invariant stronger than the minimum four-section curve length; local module enlargement and determinant independence alone do not supply it.
+
+## General-pencil restriction
+
+The later [general-pencil curve-evaluation cutoff](general-pencil-curve-evaluation-cutoff.md) supplies such a global restriction for rank-six components reached by a relation whose support contains a member of the chosen general pencil. Its coordinate ideal has order at most two along every curve, including null fibres, and this condition is open on the whole relation component. At a general relevant relation, paired evaluation and the determinant-order bound force both full spinor evaluations to equal their canonical images at every generic curve point, so $\gamma=0$ even for non-lci bases.
+
+The present order-three local model remains valid; it lies beyond that geometric cutoff. The new result leaves point-supported canonical-cokernel torsion and reflexive-hull defects, and does not remove the coordinate base or bound the volume in general.
