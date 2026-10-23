@@ -185,4 +185,20 @@ $$
 
 In particular, a uniform bound for $J_{\mathrm{pp}}$ would close the uniruled generically lci rank-six branch through the already proved tame-cover compactification and birational Hodge injection. The case $J_{\mathrm{pp}}=0$ is now included even when the norm subpair has a negative part elsewhere. The general case is not closed: the remaining uncontrolled quantity is precisely this negative norm mass on point-centered plane images, with the bounded contribution (4) retained.
 
-The subsequent [fixed-target Cox bound](fixed-target-cox-rigid-boundary-bound.md) bounds this mass on any fixed target with finitely generated Cox ring. The [uniform Mori chamber argument](uniform-mori-chamber-rigid-boundary-bound.md), using its explicitly stated Choi–Li–Zhou v7 family input, makes the bound uniform for normal canonical Fano targets of types $(2,2)$ and $(2,3)$. Combined with the nonuniruled-target theorem, this covers all normal canonical coordinate targets under the present source hypotheses. The still-uncontrolled target cases are uniruled nonnormal targets and uniruled normal non-klt targets.
+The subsequent [fixed-target Cox bound](fixed-target-cox-rigid-boundary-bound.md) bounds this mass on any fixed target with finitely generated Cox ring. The [uniform Mori chamber argument](uniform-mori-chamber-rigid-boundary-bound.md), using its explicitly stated Choi–Li–Zhou v7 family input, makes the bound uniform for normal canonical Fano targets of types $(2,2)$ and $(2,3)$. Combined with the nonuniruled-target theorem, this covers all normal canonical coordinate targets under the present source hypotheses. The following continuation records the enlarged source scope and the additional target reductions.
+
+## Gorenstein-center and target continuation
+
+The [Gorenstein Rees discrepancy theorem](gorenstein-rees-discrepancy-bound.md) proves the local inequality $A_R(v)\le c\,v(I)$ for a normal Gorenstein local ring, using the regular trace section of a finite flat parameter map. Thus the discrepancy argument also works on the crepant Gorenstein ample model $Z$ of the minimum selector. A divisor above a null curve on $X$ that contracts to a point of $Z$ uses the point-center estimate $3q_F$.
+
+For an actual genuine rank-six relation with three-dimensional image, positive-degree generically lci base curves and $\gamma=0$, arbitrary null-base structure is allowed. The extended estimates are $b_C\le44$, $\mu_{P,\mathrm{np}}\le182250$, safe canonical charge at most $546838$, and reduced exceptional surface support at most $209942$. Consequently the replacement for (18) in this broader setting is
+
+$$
+\deg B_{\mathrm{total}}\le757956+eJ_{\mathrm{pp}}.
+$$
+
+The free birational minimum-selector and high-Chern assumptions remain. The [completed theta witness transport](null-serre-curve-numerical-descent.md#witness-transport) supplies positive-degree generic lci, $\gamma=0$ and $s_\Delta\le2$ at a general point of every reached whole relation component when its endpoint relation has three-dimensional image. Its existence scope is the stated $j=6$ construction, not every high-Chern row.
+
+The [intrinsic quadric reduction](general-quadric-canonical-reduction.md) makes all normal $(2,2)$ targets canonical and shows that a noncanonical normal $(2,3)$ target has a non-klt curve. The [normal $\mathbf Q$-factorial target theorem](minimum-selector-q-factorial-target-bound.md) separately excludes every plane and closes that target sector by $J_{\mathrm{pp}}=0$, whether or not the target is klt. Thus a remaining normal target must be uniruled, non-klt and non-$\mathbf Q$-factorial with an actual point-plane image. In the Fano range only the $(2,3)$ case with a non-klt curve remains; normal noncanonical targets with $A\ge4$ are still possible here.
+
+For nonnormal targets, the [normalization conductor budget](minimum-selector-normalization-conductor-budget.md) bounds the weighted conductor degree by $1058$ and preserves plane-cone rigidity after normalization. It does not supply the missing coefficient bound on the point-plane part. The general uniruled nonnormal case remains outside these closures.

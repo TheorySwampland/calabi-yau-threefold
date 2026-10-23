@@ -148,4 +148,18 @@ Finiteness of that union does not bound its coefficients. Nor does the lower dis
 
 ## Canonical-target continuation
 
-The [exceptional-discrepancy budget](minimum-selector-exceptional-discrepancy-budget.md) bounds all curve-centred and point-nonplane negative contributions. The [uniform Mori chamber theorem](uniform-mori-chamber-rigid-boundary-bound.md) then controls the remaining plane coefficients for normal canonical Fano targets using the stated Choi–Li–Zhou family input. Combined with the existing nonuniruled theorem, this closes every normal canonical target under the rank-six source hypotheses above. The uniruled nonnormal and normal non-klt cases remain outside that result.
+The [exceptional-discrepancy budget](minimum-selector-exceptional-discrepancy-budget.md) bounds all curve-centred and point-nonplane negative contributions. The [uniform Mori chamber theorem](uniform-mori-chamber-rigid-boundary-bound.md) then controls the remaining plane coefficients for normal canonical Fano targets using the stated Choi–Li–Zhou family input. Combined with the existing nonuniruled theorem, this closes every normal canonical target under the rank-six source hypotheses above. The following continuation further narrows the omitted target sector and enlarges the allowed source base schemes.
+
+## Null-base and singular-target continuation
+
+The [Gorenstein Rees discrepancy extension](gorenstein-rees-discrepancy-bound.md) transfers the branch argument to an actual genuine rank-six relation with three-dimensional image when positive-degree base curves are generically lci and the generic evaluation excess is $\gamma=0$, allowing arbitrary null-base structure. Retain the free birational minimum-selector and high-Chern hypotheses. On the crepant ample model, the reduced exceptional surface support has degree at most $209942$, the safe canonical charge is at most $546838$, and
+
+$$
+\deg B_{\mathrm{total}}\le757956+eJ_{\mathrm{pp}},
+$$
+
+where point-centered plane images are classified by their centers on that ample model. The constants (15)–(18) remain the earlier, narrower generic-lci estimates. The [completed theta witness transport](null-serre-curve-numerical-descent.md#witness-transport) supplies positive-degree generic lci, $\gamma=0$ and $s_\Delta\le2$ on a general relation in every reached whole component when the endpoint construction has three-dimensional image. This witness assertion is at $j=6$ under that construction's hypotheses; it is not an existence statement in every high-Chern row.
+
+The [intrinsic quadric reduction](general-quadric-canonical-reduction.md) proves that every normal $(2,2)$ target is canonical, while a noncanonical normal $(2,3)$ target has a non-klt curve. Independently, the [normal $\mathbf Q$-factorial target theorem](minimum-selector-q-factorial-target-bound.md) excludes all planes and gives $J_{\mathrm{pp}}=0$, without a klt hypothesis. These target conclusions apply with the enlarged null-base hypotheses just stated. The remaining normal target sector is therefore uniruled, non-klt and non-$\mathbf Q$-factorial with an actual point-plane image; in the Fano range only a $(2,3)$ target with a non-klt curve remains. Normal noncanonical targets with $A\ge4$ are not excluded by the intrinsic reduction.
+
+For a nonnormal target, the [normalization conductor budget](minimum-selector-normalization-conductor-budget.md) gives conductor degree at most $1058$ and rigidity of the normalized plane cone. This supplies a bounded offset in the norm relation but does not bound $J_{\mathrm{pp}}$. No unconditional closure of that uniruled nonnormal sector is asserted.

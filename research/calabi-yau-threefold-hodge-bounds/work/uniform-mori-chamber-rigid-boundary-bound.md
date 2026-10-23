@@ -282,6 +282,18 @@ $$
 
 Thus $K_{\widehat T}$ is pseudoeffective and $\widehat T$ is nonuniruled by the accepted BDPP criterion. The [nonuniruled branch-support theorem](minimum-selector-nonuniruled-branch-support.md) supplies the full Hodge bound in this case. Its target-degree and projection-degree bounds remain the existing uniform bounds, so combining the two sectors gives one uniform Hodge constant.
 
-Canonicalness remains an additional assumption; it is not deduced from normality, uniruledness, or the signed norm boundary. Within the currently fixed generically lci rank-six hypotheses, the target singularity cases outside this corollary are nonnormal targets and normal non-klt targets. For these normal complete intersections, Gorensteinness makes klt equivalent to canonical because discrepancies are integral. No Fano-type or Cox-ring assertion for the omitted cases is being assumed.
+The later [intrinsic quadric reduction](general-quadric-canonical-reduction.md) proves canonicalness from normality when $A=2$ and shows that a noncanonical normal $(2,3)$ target has a non-klt curve. Canonicalness is still an additional assumption in the other normal cases of this corollary. For these normal complete intersections, Gorensteinness makes klt equivalent to canonical because discrepancies are integral. The independent [normal $\mathbf Q$-factorial target theorem](minimum-selector-q-factorial-target-bound.md) closes that sector by excluding all planes, without requiring a Fano-type or Cox-ring assertion for non-klt targets.
 
 Within this sector the coefficient bound uses the new Choi–Li–Zhou family input, the accepted plane-cone rigidity and nonplane discrepancy budget, and the compactness argument above. It does not establish a global selector-volume bound or solve the original Hodge-boundedness problem.
+
+## Null-base and remaining-target continuation
+
+The [Gorenstein Rees discrepancy extension](gorenstein-rees-discrepancy-bound.md) carries this chamber argument to actual genuine rank-six relations with three-dimensional image, generically lci positive-degree base curves and $\gamma=0$, allowing arbitrary null-base structure on a free birational minimum selector in the high-Chern range. The negative nonplane degree is then at most $546838/e$. Replace the compact offset in (25) by
+
+$$
+\ell(D)\le8+\frac{546838}{e}\le546846.
+$$
+
+The reduced exceptional surface support has degree at most $209942$, and the branch-support replacement is $757956+eJ_{\mathrm{pp}}$. The same finite-chamber argument bounds the plane part uniformly, so the normal canonical target conclusion persists with these larger constants. The [completed theta witness transport](null-serre-curve-numerical-descent.md#witness-transport) supplies the required positive-degree generic-lci and $\gamma=0$ conditions, together with $s_\Delta\le2$, on general relations in the whole components reached by the stated $j=6$ endpoint construction when its coordinate image is three-dimensional. No theta-witness existence in every high-Chern row is inferred.
+
+After the intrinsic and $\mathbf Q$-factorial target reductions cited above, the remaining normal sector is uniruled, non-klt and non-$\mathbf Q$-factorial with an actual point-plane image. In the Fano range this requires a $(2,3)$ target with a non-klt curve; normal noncanonical targets with $A\ge4$ remain outside the present theorem. For the nonnormal sector, the [normalization conductor budget](minimum-selector-normalization-conductor-budget.md) bounds the conductor degree by $1058$ and gives a bounded offset in the normalized norm relation. It does not furnish the finite chamber or fixed-part control needed to bound the remaining plane coefficients there.

@@ -82,4 +82,6 @@ $$
 
 This is the geometric square-zero hypothesis of that calculation. Under its residual general-position hypotheses, it supplies an indecomposable degree-two annihilator whenever the base length is at least two, or when the base length is one and the quadratic generator defect exceeds one. The conclusion is vanishing of the weight-minus-six tangent space under the stated algebraic criterion, rather than a construction of a nonzero class. The single-base, single-quadratic-generator residue remains separate.
 
+The [subsequent sextic-generation theorem](square-zero-base-sextic-tangent-generation.md) uses the same square-zero conclusion more strongly: for arbitrary positive base length under its residual position and degree hypotheses, every sextic-supported weight-minus-five class is a linear multiple of a weight-minus-six class. Combined with the minimum-selector Chern ceiling and the cyclotomic exclusion, it removes the entire weight-minus-five space for these curvilinear bases, including the single-base, single-quadratic-generator case. This stronger conclusion concerns the full normal section ring and uses its domain property.
+
 No claim is made for a noncurvilinear base scheme or for a hypersurface of multiplicity greater than two. In particular, the argument does not replace an arbitrary finite complete base by its curvilinear part.

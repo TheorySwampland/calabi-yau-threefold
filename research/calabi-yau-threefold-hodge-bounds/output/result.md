@@ -16,6 +16,82 @@ The current literature input remains consistent with the supplied open status. [
 
 ## Current continuation
 
+The all-rank-at-most-six standard theta endpoint is now uniformly Hodge bounded. The proof combines integral Stein descent with two actual section regenerations, so it does not combine genericity statements from incompatible relation families. Other new results extend the projection budget across arbitrary null base structure, shrink the target sector, and refine the intrinsic deformation and transition mechanisms. The unrestricted proposition remains open.
+
+### Theta endpoint and null curve
+
+For an actual rank-six relation whose positive-degree base curves are generically lci, [null Serre descent](../work/null-serre-curve-numerical-descent.md) preserves the full Serre curve's degree, arithmetic genus and section cohomology on an integral Stein curve. It permits arbitrary non-lci, nonreduced or mixed null components and gives $c_3(E)\ge3h^2(E)$ and the corresponding inequality for the other spinor hull. With the recorded generic evaluation condition $\gamma=0$, the moving cube is at most $48-4s$. The [nonplane charge theorem](../work/null-curve-nonplane-charge-bound.md) retains a favorable conductor correction and bounds nonplane charge by $182294$ and reduced exceptional-image degree by $209942$. Existence of a suitable relation is kept explicit; the standard $j=6$ theta endpoint supplies the witness.
+
+The [theta closure](../work/endpoint-theta-rank-six-closure.md) starts from the single completed spinor hull and regenerates twice using its full section spaces. Each resulting relation is actual, and its two-dimensional image case has the already established Hodge bound forty-two. In the three-dimensional case the Stein inequalities and Riemann–Roch force
+
+$$
+\boxed{k\le44,\qquad k\ge b+2\ge244,}
+$$
+
+a contradiction. Thus the entire all-rank-at-most-six alternative is closed, pending separate mathematical review. Rank eight remains.
+
+The accompanying [entry-scheme classification](../work/endpoint-theta-entry-plane-scheme.md) improves the positive base cycle to degree at most two and gives finite residual bounds. At smooth points the [planar hull theorem](../work/endpoint-theta-planar-hull-point-charge.md) bounds reflexive point charge by the intrinsic finite torsion; it does not bound arbitrary singular null points. If the entire entry base on the cDV model is finite, the [finite-entry theorem](../work/endpoint-finite-entry-base-volume-bound.md) gives length at most $81$, total Samuel multiplicity at most $972$, and $H^3\le3984$.
+
+### Remaining coordinate target
+
+The [Gorenstein Rees estimate](../work/gorenstein-rees-discrepancy-bound.md) extends the discrepancy bound to the singular cDV model. With the new null-curve constants, the complete branch support has degree at most
+
+$$
+\boxed{757956+eJ_{\rm pp},}
+$$
+
+where $J_{\rm pp}$ is the remaining negative norm mass on planes with point-centred inverse primes. Consequently the earlier nonuniruled, normal canonical and effective-norm-boundary closures extend to the new positive-degree generically lci scope with arbitrary null base structure.
+
+The [Q-factorial target theorem](../work/minimum-selector-q-factorial-target-bound.md) proves that every plane on a normal coordinate target is non-$\mathbf Q$-Cartier: Grothendieck–Lefschetz would otherwise make a positive multiple ample, contradicting plane rigidity. Thus every normal $\mathbf Q$-factorial target is plane-free and Hodge bounded under the stated source hypotheses, even if non-klt. The [quadric classification reduction](../work/general-quadric-canonical-reduction.md) additionally proves that normal $(2,2)$ targets in a smooth quadric are canonical, and that a non-klt normal $(2,3)$ target cannot have a finite nonempty non-klt locus.
+
+For nonnormal targets the [conductor theorem](../work/minimum-selector-normalization-conductor-budget.md) gives weighted conductor degree at most $2(A-1)^2\le1058$ and normalized plane rigidity. It closes the stated plane-supported conductor subcase, but it does not establish general shifted-module finite generation. The target remainder is uniruled nonnormal targets and uniruled normal non-klt, non-$\mathbf Q$-factorial targets; in degree $(2,3)$ the latter have a curve in the non-klt locus. The earlier normal canonical closure retains its stated external family input.
+
+### Finite-base relation and low weight
+
+Under the exact cubic quotient and residual general-position hypotheses, the [quintic count](../work/quintic-relation-count-from-residual-position.md) is $\beta_{1,5}=\beta(\delta_2-1)$. The [sextic-generation theorem](../work/square-zero-base-sextic-tangent-generation.md) uses varying global parameters and the normal-domain syzygies to prove
+
+$$
+\boxed{K_{-5}=R_1T_R^1(-6)}
+$$
+
+when the parameter-base ideal is square-zero, or when its total local annihilator-square intersection has dimension at most one. Together with the Chern ceiling this kills all weights at most minus five for every curvilinear complete base in the stated scope. It also applies to the covered noncurvilinear cases. A [length-five cDV calculation](../work/cdv-length-five-annihilator-intersection.md) proves that the required intersection can instead have dimension two for general parameters; it is a local obstruction to extending this proof, not a global Calabi–Yau counterexample. The [exact Macaulay2 script](../work/cdv-length-five-parameter.m2) is retained with the proof.
+
+For weight minus four, the [constant obstruction theorem](../work/quartic-cone-constant-obstruction.md) shows that every primary zero integrates, but any nonzero constant image on a quartic relation would force $\Phi_4\mid P_R$ and $c=4V+24$, contradicting $c\le2V+24$. Thus every primary zero lies in the constant-map kernel. If $\beta=\delta_2=1$ and the stated residual position holds, there are no quintic relations and a unique sextic; domain division then makes that kernel zero. In this case every nonzero weight-four tangent is quadratically obstructed. No general production of a low-weight tangent or obstruction zero is obtained.
+
+### Singular cotangent and primary obstruction
+
+The [orbifold Chern comparison](../work/cdv-cotangent-extension-orbifold-chern.md) for an ordinary-cotangent extension gives $\widehat c_2(E^{**})A\le c_2(X)H$ with an explicit nonnegative length defect. A complete [orbifold HN argument](../work/cdv-full-cone-negative-tangent-vanishing.md) now applies to every such extension, including locally nontrivial deformation classes. If every prime Weil divisor has degree at least $\delta$, then
+
+$$
+\boxed{c<m\delta-\delta^2/V\ \Longrightarrow\ T_R^1(-m)=0.}
+$$
+
+For the actual minimum, $\delta=(2V+c-36)/12$, $V\ge137$ and $c\le2V+24$ imply vanishing for every $m\ge7$ without a finite-base assumption. The [special-point duality theorem](../work/semismall-special-point-cotangent-duality.md) separately identifies the exact point correction and shows how the resolution tangent sheaf maps to the local deformation sheaf.
+
+For a complete very ample embedding, [conormal depth at least one](../work/conormal-torsion-degree-bound.md) already forces $h^0(H)\le44$ and $H^3\le264$, without projective normality. In general the missing depth manifests as cubic conormal torsion, equal to the cubic secant-variety ideal. This is distinct from the higher conormal local-cohomology group governing the [Jacobi differential action](../work/reflexive-differential-jacobi-syzygy.md). That action gives an actual linear syzygy among primary obstruction quadrics. If there are exactly $v_1$ independent equations and the syzygy is nonzero, a nonzero primary zero follows. The action's nonvanishing and subsequent integration remain open.
+
+### Null-prime transition and even scroll
+
+For an actual small smoothing, [Cartier specialization](../work/small-transition-null-prime-decrease.md) gives
+
+$$
+\boxed{e_{\rm new}\le e-\operatorname{rank}(E_j\cdot C_i).}
+$$
+
+A primitive small contraction meeting a null prime is therefore another Hodge-nondecreasing step when the recorded smoothing criterion holds; the nonsmoothable single ordinary node is excluded. This can remove degree-seven/eight residue without smoothing that divisor itself. Such a small contraction is not proved to exist in every residual configuration.
+
+An actual [nonprimitive conic smoothing](../work/nonprimitive-conic-smoothing-hodge-cost.md) costs at most four in Hodge sum, with the sharper bound $\Delta S\ge2\kappa-4$. Under the [specialization avoidance hypothesis](../work/nonprimitive-null-prime-specialization.md), its new null-prime count drops and at most five eligible steps cost at most twenty. The [restriction-lattice calculation](../work/residual-ruled-restriction-index.md) shows why ruling parity alone cannot force such a transition or bound its degree.
+
+If a normal primitive degree-eight null divisor has an actual square root in $\operatorname{Pic}(X)$, the [even-scroll construction](../work/even-scroll-cover-reduction.md) produces a smooth strict Calabi–Yau double cover with carried Chern pairing in $[0,36]$. The divisor is the original contraction's sole null prime and the cover's ample-model morphism is small. Euler parity excludes an irregular cover. The original Hodge sum is at most the cover's sum plus one, but the carried polarization is not proved to be its minimum, and the strict cover remains unbounded by this argument.
+
+### Remaining work and provenance
+
+The most direct open mechanisms are the rank-eight theta family, negative plane mass on the narrowed target sector, the length-five noncurvilinear sextic tangent and lower-weight obstruction, and existence of a transition changing the residual ample model. The conormal depth and Jacobi criteria are useful conditional alternatives; neither is an unconditional degree bound. No absolute Hodge bound or unbounded sequence is claimed.
+
+One delegated researcher accidentally consulted material in a neighboring research unit after a context reset. The exact access and correction are recorded in the [continuation provenance record](../work/continuation.md#current-source-boundary-incident). The quadric classification proof cites directly consulted publications and its prior in-scope argument, but contextual influence from the accidental search cannot be excluded. No neighboring-unit modification from that incident remains.
+
+## Previous canonical-target and high-weight continuation
+
 The normal canonical target sector of the free high-Chern, generically lci rank-six projection is now uniformly Hodge bounded. The new step bounds the negative mass of the canonical norm boundary using uniform Mori chamber data, rather than estimating the original selector volume. A general-pencil argument also closes generic curve-evaluation enlargement without an lci assumption. Full-cone weights are reduced further, and the theta and type-III routes have more precise residual cases. None of these branch results settles the unrestricted proposition.
 
 ### Norm boundary and canonical target
