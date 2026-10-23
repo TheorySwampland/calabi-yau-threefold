@@ -2,6 +2,8 @@
 
 Date: 2026-10-23. Status: an actual obstruction to movable pullback on the singular-curve annihilator, an exact exceptional asymptotic multiplicity, and a Chern-zero selection theorem under a finite-cover hypothesis. These deductions await independent mathematical review. The unrestricted deformation-finiteness question remains unresolved.
 
+Subsequent update: the [product-cover theorem](general-product-cover-selection.md) gives a rational semiample Chern-zero selector preserving all null curves when the target has a finite abelian or K3-product cover. Its small-resolution cover criterion also applies when the smooth small resolution acquires positive irregularity after a finite étale cover. The example below still prevents replacing this argument by a general movable-pullback assertion.
+
 ## Result
 
 The singular-curve annihilator does not suffice to preserve movability under a smooth crepant resolution. There is a projective strict canonical Calabi–Yau threefold \(Y\), smooth away from one point, a smooth projective crepant resolution \(f:X\to Y\), and a big movable rational Cartier divisor \(D\) such that

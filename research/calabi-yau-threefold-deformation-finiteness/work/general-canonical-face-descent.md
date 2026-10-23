@@ -2,7 +2,7 @@
 
 Date: 2026-10-23. Status: exact constrained-face descent, an actual example of strict face enlargement across a null-preserving flop sequence, and a one-flop Chern compensation lemma. New claims remain subject to mathematical review. General canonical-target positivity and deformation finiteness remain unresolved.
 
-The [mixed-budget continuation](general-constrained-canonical-selection.md) reduces a possible plane-compensation deficit, for a nef endpoint of numerical dimension at least two, to one weighted double-contact term. For single-curve contractions it must be an ordinary Atiyah flop, and the case occurring on an unchanged plane is excluded by a joining-line cost. A previously transformed exceptional surface remains unresolved.
+The [history continuation](general-exceptional-history-compensation.md) now excludes the ordinary double-contact deficit after any finite history of smooth single-curve flops, under its stated endpoint hypotheses. The [product-cover selector](general-product-cover-selection.md) separately preserves every null curve, so its rational class can be transported through the entire preceding null-flop sequence. A finite abelian or K3-product cover remains an explicit hypothesis of that selector.
 
 ## Result
 

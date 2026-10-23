@@ -4,6 +4,8 @@ Date: 2026-10-23.
 
 Status: a new global description and contraction of the effective divisorial part of the exposed radical face. It does not prove nef attainment or deformation finiteness. Independent mathematical review remains pending.
 
+Subsequent update: the [rational-displacement theorem](general-canonical-radical-selection.md) bounds rational directions in the span of the source radical movable face by \(\rho-r(D)\). In the one-prime, full-rational-rank reduction it makes the movable lift unique and linear. When the contraction source lies in the original smooth model system, boundary positive products transfer zero first volume slope to the canonical target. No target wall system or Hessian identification is asserted.
+
 ## Result
 
 Use the setup of [the global cone theorem](general-global-chamber-selection.md). Thus \(X\) is a smooth strict projective Calabi–Yau threefold, \(\operatorname{Bir}(X)\) is finite, and \(0\ne D\in K=\overline{\operatorname{Mov}}(X)\) is a nonbig contact with infinitely many negative walls, finite full second wall energy, and \(\operatorname{vol}(D+tH)=o(t)\). Write \(P=\overline{\operatorname{Eff}}(X)\) and

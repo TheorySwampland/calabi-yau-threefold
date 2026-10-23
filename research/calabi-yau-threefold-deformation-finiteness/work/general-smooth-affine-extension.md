@@ -2,6 +2,8 @@
 
 Date: 2026-10-23. Status: derived general selection criteria for the smooth affine chart in the [finite-order extension theorem](general-birational-primitive-selection.md), and an actual unbounded polarized comparison showing why the filling's Picard rank cannot be omitted. Independent mathematical review remains pending. No primitive rank-one volume bound or infinite sequence of Calabi–Yau deformation classes is obtained.
 
+Subsequent update: the [factorial affine calculation](general-factorial-affine-selection.md) disproves unconditional algebraic stable triviality of the affine tangent bundle even for an actual strict Calabi–Yau complement. An unbounded non-Calabi–Yau comparison passes the qualitative affine selectors but has positive volume-form order at infinity. The order-zero extension and its multiplication remain essential.
+
 ## Result
 
 Let \(S\) be a smooth connected projective surface with \(q(S)=0\) and ample \(K_S\). Start with a homogeneous flat extension of its full canonical ring to length \(65\), or to length \(7\) when the canonical embedding is projectively normal. Retain the algebraization from the preceding theorem:

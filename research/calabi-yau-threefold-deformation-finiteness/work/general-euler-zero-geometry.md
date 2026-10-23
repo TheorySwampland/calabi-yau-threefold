@@ -2,6 +2,8 @@
 
 Date: 2026-10-23. Status: two derived geometric criteria, with their additional hypotheses explicit; independent review remains pending. Neither a regular foliation nor a smooth Chern-zero prime is produced from the numerical assumptions alone. The unrestricted deformation-finiteness problem remains unresolved.
 
+Subsequent update: the [arbitrary-prime theorem](general-singular-null-prime-selection.md) removes the smoothness assumption on the Chern-zero prime, retaining the conductor and resolution terms. When its restriction is nonzero, it also excludes the negative-null-curve branch left in the surface argument below. Existence of a suitable prime or of a regular foliation remains unproved.
+
 ## Result
 
 Let \(X\) be a smooth strict projective Calabi–Yau threefold, with \(c_2(X)\ne0\). The Euler-zero remainder of [the twisted-differential argument](general-irrational-euler-selection.md) admits the following geometric endpoints.

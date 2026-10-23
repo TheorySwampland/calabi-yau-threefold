@@ -2,6 +2,8 @@
 
 Date: 2026-10-23. Status: derived mixed-intersection budget and a sharp reduction of a possible plane-compensation deficit to one ordinary Atiyah flop. The unchanged-plane case is excluded geometrically. New arguments remain subject to mathematical review; general constrained canonical positivity and deformation finiteness remain unresolved.
 
+Subsequent update: the [history-compensation theorem](general-exceptional-history-compensation.md) excludes the exceptional ordinary double contact after an arbitrary finite history of smooth single-curve flops. It also treats numerically semiample endpoints of dimension one; under the accepted numerical-semiampleness input, rational initial classes require no endpoint-dimension restriction. Multiple-curve steps and general exceptional configurations remain outside that theorem.
+
 ## Result
 
 Let \(X\) be a smooth strict projective Calabi–Yau threefold, let \(E\simeq\mathbb P^2\) have normal bundle \(\mathcal O_E(-3)\), and suppose a pseudoeffective class has divisorial Zariski decomposition

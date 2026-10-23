@@ -2,7 +2,7 @@
 
 Date: 2026-10-23. Status: derived rational-selection criterion and a common nef-dimension alternative for the proportional-square branch; independent review remains pending. The existence of a covering null-curve family is not proved, and unrestricted deformation finiteness remains open.
 
-The [symmetric Euler argument](general-symmetric-euler-selection.md) now reaches a fibration or an attained canonical contraction in the nonzero-Euler branch without a rational-rank bound. For Euler zero, [regular foliations and smooth Chern-zero primes](general-euler-zero-geometry.md) supply conditional geometric selectors; their existence is not automatic.
+The [symmetric Euler argument](general-symmetric-euler-selection.md) now reaches a fibration or an attained canonical contraction in the nonzero-Euler branch without a rational-rank bound. The [arbitrary-prime continuation](general-singular-null-prime-selection.md) supplies the same alternative from any Chern-zero prime, including a nonnormal one, without an Euler hypothesis. Such a prime and the separate [regular foliation](general-euler-zero-geometry.md) are not produced by the numerical assumptions alone.
 
 ## Result
 

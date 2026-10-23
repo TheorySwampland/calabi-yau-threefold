@@ -2,6 +2,8 @@
 
 Date: 2026-10-23. Status: an exact torsion criterion for a single exceptional curve, a Chern-divisibility constraint on returning flops, irreducibility of the cubic after one flop in rank at least four, and a surface inequality controlling actual wall degrees. A local symplectic quotient and a formal cone family identify the limits of parity and lattice-only selection. These deductions remain subject to independent review. The single-node exception and a uniform transition-volume bound remain unresolved.
 
+Subsequent update: the [global quotient theorem](general-global-quotient-curve-selection.md) derives simultaneous free control classes from the actual double cover, making the nef slice uniformly contain a fixed coordinate box. It gives the explicit containing-surface multiple \(4A\cdot C\) and a normalized invariant decreasing across nearest-wall smooth transitions, without a supporting-polarization denominator bound. The single-node and finite-terminal-class gaps remain.
+
 ## Setup
 
 Continue with the [intrinsic quotient endpoint](general-intrinsic-quotient-endpoint.md). Its smooth strict Calabi–Yau threefold \(M\) has a primitive ample class \(A\), integral classes \(D_1,\ldots,D_e\), and Picard rank \(r=e+1\). Put

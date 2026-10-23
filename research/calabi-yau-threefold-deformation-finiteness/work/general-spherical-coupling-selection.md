@@ -4,6 +4,8 @@ Date: 2026-10-23. Status: an exact adjoint-convolution formula for the head func
 
 The full Fourier kernel contains more structure than an arbitrary symmetric matrix. Its adjoint composite splits into the identity and a divisor-supported correction. This makes the head functor faithful and generating, although it is not fully faithful when the transverse bundle is nonzero. Actual equivalence descent can instead be tested using inverse spherical twists. The remaining mass inequality is explicit; neither the convolution formula nor local spherical dg relations force it.
 
+Subsequent update: the [global mass continuation](general-global-mass-selection.md) proves strict inverse-twist descent when the transverse bundle image is semistable and its mass is no larger than the tail's, including equality. It also obtains global phase restrictions, rigidity of the realized kernel, and a direct obstruction to a multiplicative Hom retraction. Semistability of that bundle and a uniform mass bound remain unproved.
+
 ## Setup and notation
 
 Retain the actual global HN setup of [the fixed-tail reduction](general-global-factor-determinant.md), including the same-heart condition, stable head at every parameter, spherical fixed tail, and generic minimum self-Ext for the head. Transport by the original equivalence and normalize its parameter line bundle. Thus
