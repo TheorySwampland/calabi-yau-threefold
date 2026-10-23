@@ -2,6 +2,8 @@
 
 Date: 2026-10-23. Status: an explicit failure mechanism for the proposed algebraic tangent-bundle bridge, including a counterexample inside the strict Calabi–Yau class and an unbounded family of factorial affine threefolds outside it. Independent mathematical review remains pending. No upper bound for the primitive Calabi–Yau cube and no infinite family of strict Calabi–Yau deformation classes is obtained.
 
+Subsequent update: [order-zero cover rigidity](general-zero-order-affine-selection.md) proves that a finite étale cover of the affine complement with another smooth Calabi–Yau ample-boundary completion must extend étale across the boundary. If the cover is factorial, a boundary \(S\sim mH\) forces \(m=1\), and the new degree is bounded by \(|\pi_1(X)|S^3\) for the fixed source. Unrelated primitive completions remain unbounded by this result.
+
 ## Result
 
 The [smooth affine extension construction](general-smooth-affine-extension.md) reduces a primitive Picard-rank-one compactification to a smooth factorial affine threefold, while retaining a pole filtration and a volume form of order zero at infinity. The present calculation separates the force of these requirements.

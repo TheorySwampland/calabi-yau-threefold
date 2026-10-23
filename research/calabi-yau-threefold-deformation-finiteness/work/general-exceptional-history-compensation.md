@@ -2,6 +2,8 @@
 
 Date: 2026-10-23. Status: derived plane compensation for an arbitrary finite directed history of smooth simple flops, with nef endpoint of numerical dimension at least two or on a numerically semiample ray. The accepted numerical-semiampleness input also gives the result for rational initial classes without an endpoint-dimension restriction. The argument closes the changed-surface double-contact case left in the preceding batch. New results remain subject to mathematical review; general canonical-target positivity and deformation finiteness remain unresolved.
 
+Subsequent update: [reducible-fiber compensation](general-canonical-compensation-selection.md) removes the single-curve restriction from every flop in the history. Restricted-root positivity forces the expensive term itself to be an isolated ordinary Atiyah curve. For rational effective initial classes, rationality of the negative part supplies a finite smooth history; this proves movable Chern nonnegativity for a target obtained by contracting one plane.
+
 ## Result
 
 Let \(X\) be a smooth strict projective Calabi–Yau threefold, and let \(E\simeq\mathbb P^2\) have normal bundle \(\mathcal O_E(-3)\). Suppose

@@ -2,6 +2,8 @@
 
 Date: 2026-10-23. Status: derived selector for every prime divisor in the Chern-zero face, including nonnormal primes; independent mathematical review remains pending. The argument retains the conductor and resolution corrections and controls them by surface geometry. It does not produce a Chern-zero prime from the remaining numerical assumptions, and unrestricted deformation finiteness remains unresolved.
 
+Subsequent update: the remaining [prime-free branch](general-prime-free-null-selection.md) has a uniform strict slope gap for all irreducible tangent tensor representations, persisting after every finite étale cover. In the Euler-zero case, an exact tautological threshold matches forced second-cohomology growth for displaced symmetric powers. These constraints do not produce the missing prime or foliation.
+
 ## Result
 
 Let \(X\) be a smooth strict projective Calabi–Yau threefold with \(c_2(X)\ne0\), and suppose that \(\alpha\) is nef of numerical dimension two with

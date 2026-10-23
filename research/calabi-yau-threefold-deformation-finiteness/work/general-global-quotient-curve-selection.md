@@ -2,6 +2,8 @@
 
 Date: 2026-10-23. Status: simultaneous free control polarizations inherited from the global double cover; explicit smooth containing surfaces for actual rational curves; a degree bound in a detected contraction branch; a prime-divisor multiplicity inequality; and a normalized transition invariant that removes the supporting-polarization denominator problem. These new deductions remain subject to independent review. A general exclusion of the single-node exception and a finite terminal class remain unproved.
 
+Subsequent update: [intrinsic transition selection](general-intrinsic-transition-selection.md) uses an actual movable inherited divisor with \(a/6<\delta_J\le s-2\) to select a big first small wall on the original endpoint. Its mixed and cubic flop budgets bound every actual first-wall curve by \((AC)^3\le(a-2\delta_J)^3/(6\delta_J-a)^2\). A suitable subset, smoothability of the selected single-node alternative, and bounded terminal numerical forms remain unproved.
+
 ## Scope and notation
 
 Work in the free complete quasi-étale double-map branch. Thus \(X\) is a smooth strict projective Calabi–Yau threefold with \(\rho(X)=1\), \(H\) is primitive, ample and globally generated, and its complete map has degree two. Let \(\sigma\) be the symplectic deck involution and \(f:X\to Y=X/\sigma\). Write

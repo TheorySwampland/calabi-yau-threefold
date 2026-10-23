@@ -4,6 +4,8 @@ Date: 2026-10-23.
 
 Status: a new finite-wall-support theorem for rational directions in the radical movable face, a rational-direction dimension bound, a unique linear movable lift in the one-divisor canonical reduction, and transfer of zero first volume slope through that lift. These results do not prove attainment or deformation finiteness. Independent mathematical review remains pending.
 
+Subsequent update: [the single movable-ray theorem](general-movable-lift-attainment.md) proves that the whole radical movable face is \(\mathbb R_{\ge0}D\), with no rational-rank assumption. This removes the one-exceptional-prime restriction from uniqueness of movable lifts. A common-resolution argument transfers zero first volume slope through the full finite divisorial reduction; target nef attainment remains open.
+
 ## Result
 
 Retain the smooth source-side setup of [the global cone theorem](general-global-chamber-selection.md). Let \(0\ne D\) be nonbig and closed movable, with finite full second negative-wall energy and

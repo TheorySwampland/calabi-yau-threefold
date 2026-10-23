@@ -4,6 +4,8 @@ Date: 2026-10-23. Status: a strict inverse-twist mass inequality when the transv
 
 The global family forces more than a numerical cone inequality. The normalized line-bundle image must have HN factors on both sides of the entire head-tail phase gap. If the transverse bundle image is semistable, the inverse-line-twist triangle has strictly smaller mass than the sum of its factors, so equality in the previous mass test already gives actual descent. The full convolution also shows why two proposed global shortcuts do not finish the argument: the realized kernel is rigid, and its Hom retraction cannot preserve products when the divisor correction is nonzero.
 
+Subsequent update: [full HN confinement](general-transverse-hn-selection.md) proves that every phase of the actual transverse bundle lies strictly in \((a-1,a)\). The strict inverse-twist comparison below therefore holds for every point without assuming that bundle semistable. An optimized residual still requires its mass to exceed the spherical tail's mass; phase descent alone does not prove termination.
+
 ## Setup
 
 Use the transported stability condition \(\tau\) on \(D^b(Y)\) and all hypotheses of [the actual spherical coupling](general-spherical-coupling-selection.md). In particular,

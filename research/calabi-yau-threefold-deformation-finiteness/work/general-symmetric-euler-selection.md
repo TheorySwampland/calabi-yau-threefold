@@ -2,6 +2,8 @@
 
 Date: 2026-10-23. Status: a new extension of the irrational Euler argument to arbitrary rational rank, using symmetric powers whose degree grows with the integral approximation parameter. The deductions remain subject to independent mathematical review. Canonical-target continuation and unrestricted deformation finiteness remain unresolved.
 
+Subsequent update: [orbifold Euler selection](general-orbifold-euler-selection.md) extends the argument to isolated quotient canonical targets with a smooth strict crepant resolution. Its degree choice \(m\asymp t^{3/4}\) removes tangency from the pseudoeffective-span step, and the smooth pullback selects nef classes retaining every null-curve constraint. The orbifold Euler condition is automatic for a target with exactly one nontrivial quotient point; ample restriction remains required.
+
 ## Result
 
 Let \(X\) be a smooth strict projective Calabi–Yau threefold. Let \(\alpha\) be nef of numerical dimension two, with \(c_2(X)\alpha=0\), and let \(W\) be its minimal rational linear envelope. Suppose

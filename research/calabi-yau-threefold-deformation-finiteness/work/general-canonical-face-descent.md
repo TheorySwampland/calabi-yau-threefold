@@ -4,6 +4,8 @@ Date: 2026-10-23. Status: exact constrained-face descent, an actual example of s
 
 The [history continuation](general-exceptional-history-compensation.md) now excludes the ordinary double-contact deficit after any finite history of smooth single-curve flops, under its stated endpoint hypotheses. The [product-cover selector](general-product-cover-selection.md) separately preserves every null curve, so its rational class can be transported through the entire preceding null-flop sequence. A finite abelian or K3-product cover remains an explicit hypothesis of that selector.
 
+Subsequent update: [general plane compensation](general-canonical-compensation-selection.md) allows reducible flopping fibers, obtains the directed history for rational effective initial classes, and proves Chern nonnegativity on the entire closed movable cone of a single-plane target. Separately, [orbifold Euler selection](general-orbifold-euler-selection.md) yields a rational nef selector preserving every null curve in its isolated-quotient branch. Multiple fixed exceptional components and general canonical continuation remain.
+
 ## Result
 
 Write \(F_X=\operatorname{Nef}(X)\cap c_2(X)^\perp\) for a smooth strict projective Calabi–Yau threefold. The [full-nullity theorem](general-full-chern-face-selection.md#every-negative-chern-prime-is-null) makes every negative-Chern prime trivial for the restriction of every class of \(F_X\). Its directed contraction can therefore preserve the whole face, rather than only one selected irrational class.
