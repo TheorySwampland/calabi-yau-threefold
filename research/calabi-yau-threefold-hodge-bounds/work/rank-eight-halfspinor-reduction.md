@@ -442,3 +442,7 @@ The section theorem makes a large halfspinor section space useful: it either reg
 ## Follow-up
 
 The [canonical-subpencil refinement](rank-eight-canonical-subpencil-reduction.md) gives an actual rank-five-or-six relation whenever a qualifying smooth-product ruling degree is less than $h^0(H)-2$. In the absence of every rank-at-most-six relation, both ruling degrees therefore grow linearly with the cube. This statement allows the rank-five alternative and does not require a projection embedding.
+
+## Actual theta-kernel continuation
+
+For the actual general theta star, the [fixed-kernel theorem](endpoint-theta-rank-eight-fixed-kernel.md) proves that the distinguished rank-three contraction hull is exactly $\operatorname{coker}[\mathcal O_X(-H)\to\mathcal O_X^4]$ and has four global sections. It also gives the exact halfspinor cohomology table when the full coordinate base is empty. The proposed fifth-kernel-section mechanism therefore requires additional geometry; variation of the theta parameter alone does not provide that section.

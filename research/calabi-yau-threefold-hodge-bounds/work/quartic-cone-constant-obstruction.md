@@ -169,3 +169,6 @@ $$
 $$
 
 Every nonzero weight-minus-four tangent is quadratically obstructed in this particular branch. The conclusion does not assert that the tangent space vanishes. It also does not apply when several quadratic or cubic generators leave several independent higher-equation values.
+
+
+The subsequent [finite-base quartic detection theorem](finite-base-quartic-tangent-detection.md) makes the constant map injective for arbitrary finite base schemes of length at most five at smooth or cDV points, under the stated birationality and Chern ceiling and with $V\ge366$. It first removes quintic linear values using cubic annihilators, then varies the quadratic parameter while keeping the annihilating linear section fixed to remove sextic quadratic values. Consequently the entire primary quadratic zero locus is $\{0\}$ in that range, and $\dim T_R^1(-4)\le\dim T_R^2(-8)$. This does not assert vanishing of the tangent group itself.

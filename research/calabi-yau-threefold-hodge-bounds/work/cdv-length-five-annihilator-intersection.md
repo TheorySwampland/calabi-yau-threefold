@@ -1,5 +1,7 @@
 # A length-five cDV annihilator intersection of dimension two
 
+Follow-up: the local dimension-two calculation below is unchanged, but [finite-base multiplicity vanishing](finite-base-multiplicity-sextic-vanishing.md) now removes its obstruction to the global weight-minus-five argument when sufficiently many linear sections are available. Here $M=15-5=10$, so $r\ge15$ and the stated residual-position condition suffice. Its uniform length-at-most-five corollary applies under the Chern ceiling for $V\ge360$.
+
 Date: 2026-10-23. Status: explicit local result with a proof for general parameter choices, supported by one exact computation. At an isolated cDV threefold point, a noncurvilinear quotient of length five can have $\dim(\operatorname{Ann}J\cap J^2)=2$ in its general three-parameter reduction. Thus a uniform bound of one does not follow from colength at most five and the smooth-or-cDV hypothesis alone. The corresponding bound of one is proved below for every noncurvilinear quotient of length three. No global Calabi–Yau realization or nonzero global cone tangent is claimed.
 
 ## The local result

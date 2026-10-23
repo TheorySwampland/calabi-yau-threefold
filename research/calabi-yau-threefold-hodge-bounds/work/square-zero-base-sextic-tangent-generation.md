@@ -1,5 +1,7 @@
 # Sextic tangent generation from a square-zero base
 
+Follow-up: [finite-base multiplicity vanishing](finite-base-multiplicity-sextic-vanishing.md) replaces the local defect bound by a global section-count condition. It proves full weight-minus-five vanishing for arbitrary finite base schemes of length at most five under the stated Chern ceiling and $V\ge360$, including noncurvilinear defect-two cases. The theorem below retains its own smaller-section scope.
+
 Date: 2026-10-23. Status: new full-section-ring generation theorem, pending separate mathematical review. A square-zero residual base ideal forces every weight-minus-five tangent class supported on sextic equations to be a linear multiple of a weight-minus-six class. The same conclusion holds when the total local annihilator-square intersection has dimension at most one. The proof uses varying global linear parameters and the domain property; neither follows from a single Artin reduction. In particular, the result covers a curvilinear base supported at smooth or cDV points, of any length allowed by the stated global hypotheses.
 
 ## Result

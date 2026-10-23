@@ -168,3 +168,7 @@ There is a limited consequence when $I_2$ contains no nonzero quadric of rank at
 The earlier Cohen–Macaulay conormal result gives the sharper degree bound $V\le228$ under depth four. The present result instead requires only depth at least one and forces the explicit torsion (13) throughout the larger-degree residual. In particular, depth at least two cannot be imported as an automatic consequence of the four-dimensional Gorenstein section ring.
 
 This torsion is not the obstruction quotient $C_2=B_2/(H^0(X,H)B_1+H^0(X,2H)B_0)$, where $B_k=H^1(X,\Omega_X^1(kH))$ and these products use the full section ring. The proof supplies no map from (13) that kills the actual primary quadratic, no normal-generation conclusion for the $B_k$, and no Fano extension. Its conclusion is the bounded-degree positive-depth branch and the quantified failure of that depth hypothesis outside it.
+
+## Secant-Hessian continuation
+
+The [normal Hessian theorem](secant-cubic-normal-hessian.md) shows that a secant cubic with everywhere nondegenerate transverse quadratic term forces $r=12$ and $V\le72$. For larger $r$, a generically nondegenerate normal Hessian has a discriminant divisor in $|(r-12)H|$; generic degeneracy is the other case. The accompanying [apolar construction](cubic-prolongation-rank-obstruction.md) keeps the Hilbert and polar-rank data at unbounded degree on nonreduced schemes. It is not a Calabi–Yau counterexample and does not identify its prolongation with finite conormal torsion.

@@ -16,6 +16,80 @@ The current literature input remains consistent with the supplied open status. [
 
 ## Current continuation
 
+The principal new result closes the remaining high-volume weight-five finite-base sector, including noncurvilinear bases, and proves that every nonzero weight-four tangent is already quadratically obstructed. The proof varies actual parameters in the full section ring; it does not lift arbitrary Artin deformations. The geometric routes also have sharper residual cases, but the unrestricted Hodge-bound proposition is still unresolved.
+
+### Full-cone low-weight reduction
+
+Let $R$ be the full section ring of the canonical ample model in the birational finite-base setting, let $r=h^0(H)$, and let $1\le\beta\le5$ be the complete base length. For the local base ideals define
+
+$$
+M=\sum_{p\in B}e(I_p)-\beta.
+$$
+
+At smooth or cDV points, Lech's inequality gives $M\le11\beta\le55$. The [finite-base multiplicity theorem](../work/finite-base-multiplicity-sextic-vanishing.md) uses this bound to represent primitive cubics by trace-zero functions supported on the parameter base. Their multiplication by linear forms has rank at most $M$. When $r-3\ge M+2$, they therefore have at least two independent linear annihilators. Residual linear general position permits at most one annihilator for a nonzero linear tangent value, so the sextic linear values vanish. The parameter-ideal case is handled by the actual domain syzygies and the already excluded weight-six class.
+
+Under $0\le c=c_2H\le2V+24$, with $V=H^3$, the resulting uniform conclusion is
+
+$$
+\boxed{V\ge360\quad\Longrightarrow\quad
+T_R^1(-m)=0\ \text{for every }m\ge5.}
+$$
+
+The birational, nonempty finite-base and smooth-or-cDV hypotheses remain explicit. The former length-five defect-two example remains correct. Its [stationary radical](../work/sextic-tangent-fixed-radical-and-stationary-base.md) shows that parameter rotation alone cannot close the old argument; the new multiplicity argument bypasses that obstruction.
+
+For weight four, [trace-zero cubic lifts supported on the base and one residual point](../work/cubic-annihilator-quintic-tangent-vanishing.md) remove every quintic linear value once the quartic constants vanish. A nonzero fixed quadratic value on a sextic is then excluded by [varying the quadratic parameter](../work/fixed-quadratic-value-parameter-exclusion.md). The linear annihilator is chosen before that parameter varies. On the residual points, the locus of parameters satisfying the required fixed multiplier equation has dimension at most $a=r-3$, whereas the available parameter space has dimension greater than $a$.
+
+The [combined detection theorem](../work/finite-base-quartic-tangent-detection.md) proves that the quartic constant-value map $c_4$ is injective when $a\ge M+3$ and the residual length is at least $2a+1$. The stated numerical hypotheses with $V\ge366$ imply these inequalities. The preceding cyclotomic obstruction says that a primary quadratic zero has zero quartic constants. Therefore
+
+$$
+\boxed{
+\kappa_2^{-1}(0)=\{0\}\subset T_R^1(-4),\qquad
+\dim T_R^1(-4)\le\dim T_R^2(-8).
+}
+$$
+
+This does not prove $T_R^1(-4)=0$. It proves that all its nonzero elements are obstructed at second order. In the existing high-volume finite-base branch, any nonzero integrable negative cone direction must consequently have weight minus one, two or three. Producing such a direction and solving its remaining obstruction equations is open.
+
+### Rank-eight theta residue
+
+The previously closed all-rank-at-most-six alternative remains closed. In the other alternative, the [general-star theorem](../work/endpoint-theta-general-star-rank-gap.md) excludes rank seven for every parameter after choosing the fixed residual section generally. The actual linear star has constant rank eight or a rank-at-most-six degeneration. It does not force the latter.
+
+The [fixed-kernel theorem](../work/endpoint-theta-rank-eight-fixed-kernel.md) identifies the distinguished contraction hull as $\operatorname{coker}[\mathcal O_X(-H)\to\mathcal O_X^4]$ and proves that it has exactly four global sections. One halfspinor has at most eleven sections on the constant-base open set, while the other may have many sections paired with large second cohomology. Hence the successful rank-six regeneration does not automatically furnish a fifth kernel section here.
+
+The [pair-separation calculation](../work/endpoint-theta-rank-eight-secant-condition.md) shows that the fixed four-section projection has degree $k$, the gonality. For two points in one fibre, the quadric relation makes the four new coordinate differences linearly dependent. At most three independent conditions remain. The three-dimensional fibre correspondence therefore prevents a simple four-condition avoidance argument from establishing a clean embedding. Control of this correspondence or an actual lower-rank degeneration is still needed.
+
+### Plane graph and secant cubic
+
+The [plane-graph norm criterion](../work/plane-intersection-graph-norm-bound.md) applies to a normal $(2,A)$ coordinate target when each negatively marked plane meets its singular locus only in finitely many points. If $G$ records which pairs of these planes meet in a line, then a general surface section has marked-line matrix $G-(A-1)I$. A bounded hypersurface replaces the bounded nonplane remainder of the signed norm relation. Effectivity then gives
+
+$$
+((A-1)I-G)n\le(C+24)\mathbf1.
+$$
+
+If $\rho(G)<A-1$, the inverse is nonnegative and uniformly bounds $n$. Maximum graph valence at most $A-2$ gives $n_i\le C+24$. Under the established null-base source hypotheses, $C=546838$ and at most $27648$ planes give a complete branch bound and hence a full Hodge bound. No target klt or Cox-generation assumption is needed. Singular curves on marked planes and the spectral boundary remain; the matrix inequality alone cannot control a null eigenvector at that boundary.
+
+For a complete very ample embedding, the [normal Hessian of a secant cubic](../work/secant-cubic-normal-hessian.md) has determinant in $|(r-12)H|$. An everywhere nondegenerate normal Hessian forces $r=12$ and $V\le72$. At larger rank a generically nondegenerate Hessian has a nonempty discriminant; generic degeneracy is the other case. Neither is excluded. A short [nonreduced apolar construction](../work/cubic-prolongation-rank-obstruction.md) shows that the Gorenstein Hilbert data, many cubic prolongations and absence of rank-at-most-four quadrics alone do not bound degree. It is not a Calabi–Yau counterexample and cannot replace the missing reduced geometry.
+
+### Strict even-scroll cover
+
+The cover arising from an actual Picard square root of a degree-eight null divisor retains a stronger prime-degree floor than previously used. Every prime Weil divisor on its ample model has degree at least $r-3$ inherited from the original minimum. The [full-cone HN criterion on the cover](../work/even-scroll-cover-negative-tangent-vanishing.md) therefore gives
+
+$$
+\boxed{T_{R^{\dagger}}^1(-m)=0\quad\text{for every }m\ge1}
+$$
+
+throughout the stated $V\ge730$ range. This concerns the carried cover polarization, without asserting that it is the cover's actual minimum.
+
+The [birationality theorem](../work/even-cover-birational-polarization.md) applies the inherited curve and surface degree bounds to show that its complete system is birational and has exactly one anti-invariant section. It cannot be very ample; if free, its first image is nonnormal in codimension one. The strict cover still has no established absolute Hodge bound.
+
+A [bounded-Chern constrained selector](../work/bounded-chern-volume-selector-fixed-prime.md) exists with Chern degree at most thirty-six. Removing its fixed part lowers volume by $\Delta$ and raises intrinsic Chern degree by exactly $2\Delta$. A whole fixed part supported on one negative prime of cube seven or eight is impossible, without primitive exposure. The two reduced one-prime residual cases exchange $(v,36)$ for $(v-1,38)$. Mixed fixed support, higher multiplicity and comparison with the unrestricted movable minimum remain open.
+
+### Remaining work
+
+The strongest remaining mechanisms are actual weight-minus-one, minus-two or minus-three cone integration in the finite-base branch; constant rank eight in the theta star; negative norm mass beyond the plane-graph and previously closed target sectors; and the strict even-cover or residual transition branch. The latest results close specified alternatives and identify failed mechanisms, but give neither a uniform Hodge bound for all strict projective Calabi–Yau threefolds nor an unbounded-Hodge sequence. All new research deductions remain pending separate review. The continuation record retains the earlier source-boundary incident and the Owner-requested quota stopping condition.
+
+## Previous theta-closure and intrinsic-vanishing continuation
+
 The all-rank-at-most-six standard theta endpoint is now uniformly Hodge bounded. The proof combines integral Stein descent with two actual section regenerations, so it does not combine genericity statements from incompatible relation families. Other new results extend the projection budget across arbitrary null base structure, shrink the target sector, and refine the intrinsic deformation and transition mechanisms. The unrestricted proposition remains open.
 
 ### Theta endpoint and null curve
