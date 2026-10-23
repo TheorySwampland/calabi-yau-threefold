@@ -229,6 +229,8 @@ In the generically minimally deforming branch, global sections of \(V\) generate
 
 ## Remaining inequality
 
+The subsequent [coupled-band theorem](general-coupled-band-selection.md) makes the universal tail map epimorphic in a rotated heart and identifies its fixed cokernel in the original heart. Actual section evaluation couples the inverse line and inverse tail twists through a fixed cone, spherical when \(V\) is simple. Exact mass profiles leave two candidates in each analyzed infinite twist orbit. They do not yet force mass descent or control arbitrary alternating words.
+
 The actual transverse HN filtration is now confined to one open unit interval, and strict mass comparison holds without an additional stability hypothesis on \(V\). This gives a whole-family inverse-twist phase descent and excludes \(m_\tau(V)\le m_\tau(B)\) at an optimized presentation.
 
 The unresolved branch has \(m_\tau(V)>m_\tau(B)\), with nonzero tail coupling already present in \(V_{\le\beta}\). No argument here reverses that mass inequality, bounds its excess uniformly, or produces a smaller coupled divisor cone. The strict phase decrease also does not by itself imply a mass decrease or termination of repeated equivalence moves. These are the remaining selection steps.

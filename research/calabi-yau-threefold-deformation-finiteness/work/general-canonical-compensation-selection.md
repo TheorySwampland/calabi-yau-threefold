@@ -264,6 +264,6 @@ Here \(C\) ranges over singular curves, \(G_C\) is the transverse finite surface
 \tag{25}
 \]
 
-The missing general statement is a way to obtain such a compatible endpoint contraction and prove the total inequality (25) from the preceding fixed-divisor history. Bounds obtained separately for individual exceptional primes can count the same image curve repeatedly, so they cannot simply be added. No general proof of (25), or replacement covering arbitrary multiple fixed primes, is claimed here.
+The subsequent [shared exceptional theorem](general-shared-exceptional-selection.md) constructs the compatible endpoint contraction for every finite fixed support with rational nef positive part, together with a smooth crepant model. This removes the existence assumption from the shared identity. The total inequality (25) remains unproved. Bounds obtained separately for individual exceptional primes can count the same image curve repeatedly, so they cannot simply be added. The continuation also proves positive orbifold cost for primitive four-weight walls and shows that intrinsic Chern degree need not decrease across such a wall.
 
 The new result therefore removes reducible flopping fibers as an obstacle to the single-plane argument and proves actual canonical movable positivity in that setting. Multiple fixed components, and general constrained rational selection on canonical targets, remain distinct unresolved steps.

@@ -290,6 +290,8 @@ Fixing their integral cubic and \(c_2\) does bound the terminal family: the comm
 
 ## Outcome
 
+The subsequent [small-face continuation](general-small-wall-continuation.md) makes a different selection inside an eligible coordinate section. Its nearest boundary has a common orbit center; relative Picard rank at least three gives a relation on every actual exceptional component and a projective smoothing preserving the intrinsic ample ray. A face with no smoothable sub-contraction has only one node or two independent reflected nodes. The cubic-root degree estimate below belongs to the original first-wall selection and does not automatically transfer to the new face. The continuation also proves an ancestry section ceiling and a conditional source-curve volume bound.
+
 The actual movable system in (3), when (6) holds, selects a big small-contraction wall on the original endpoint. Every actual irreducible component of a selected first primitive fiber satisfies (9), with the cubic-root estimate (11) in the stronger subset range; this includes the single-node exception. The argument remains valid even when every divisor in the system is singular.
 
 The reflection symmetry can be retained through the initial mixed positive-genus construction, but it does not establish a common-face relation among reflected exceptional curves.

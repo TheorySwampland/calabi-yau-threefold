@@ -265,6 +265,8 @@ Hence \(3\nmid r\) is a sufficient condition. A single-plane target simultaneous
 
 ## Remaining boundary
 
+The subsequent [stratified selection theorem](general-stratified-orbifold-selection.md) removes the isolated-singularity restriction. It annihilates every singular-curve degree, proves vanishing in every symmetric degree, and adds a finite symmetric-Euler detector when the rational-envelope cubic vanishes. In particular, nonempty isolated quotient targets in that cubic-zero branch no longer require an Euler hypothesis. The limitations below describe the scope of the present argument before that extension.
+
 The theorem covers isolated quotient targets with nonzero \(\eta_Y\) and an ample surface restriction. It does not establish those hypotheses for every canonical target. In particular, \(c_3(X)\ne0\) does not imply \(\eta_Y\ne0\), and singular curves introduce positive-dimensional inertia contributions that the point estimate (17) does not control.
 
 The separate [product-cover theorem](general-product-cover-selection.md) handles targets with the required abelian or K3–elliptic cover, including cases where \(\eta_Y=0\). A general cover theorem in the remaining Euler-zero situation, an extension to nonquotient singularities, and actual nef attainment after an infinite sequence of chambers remain open. The present result supplies a constrained rational endpoint in the stated branch; it does not close those alternatives or the deformation-finiteness problem.

@@ -232,6 +232,8 @@ Removing the boundary makes \(K_{Y_m\setminus D_m}\) trivial, but the pulled-bac
 
 ## Remaining limitation
 
+The subsequent [dominant-morphism theorem](general-primitive-affine-selection.md) removes the finite-cover hypothesis. Every dominant map between these ample-boundary complements satisfies \(eS^3\le D^3\), with equality exactly when it extends to a finite étale map of the completions. A factorial target gives the stronger defect \(D^3\ge(e+1)S^3\) for a nonproper map. This bounds all targets dominated by bounded source volumes, while leaving the source-selection problem open.
+
 The result bounds an entire cover construction from each fixed \(X\), and excludes all multiples \(mH\), \(m>1\), from producing factorial order-zero charts by this method. It does not bound \(|\pi_1(X)|S^3\) as \(X\) itself varies. It also does not show that arbitrary solutions of the canonical-ring multiplication equations are related by finite étale covers.
 
 The unresolved task remains to bound the primitive cube across unrelated smooth factorial solutions, or to construct an unbounded sequence of such solutions. Neither follows from the present extension theorem.
