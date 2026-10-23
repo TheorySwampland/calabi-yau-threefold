@@ -1,6 +1,6 @@
 # Section atomicity and deformation transport
 
-Date: 2026-10-23. Status: new deduction, pending separate mathematical review. The section exclusion used by a minimum selector is an open geometric property. It survives the controlled transition even when minimum movable volume is not known to survive. A degree comparison also preserves birationality of the first complete map in the relevant high-volume range.
+Date: 2026-10-23. Status: new deduction, pending separate mathematical review. The section exclusion used by a minimum selector is an open geometric property. Its transport is independent of minimum-volume transport. A degree comparison also preserves birationality of the first complete map in the relevant high-volume range. The subsequent reflexive-floor theorem now preserves a carried actual minimum above volume forty-eight, as recorded at the end of this note.
 
 ## The section condition
 
@@ -85,4 +85,19 @@ $$
 
 Several later arguments consequently survive without re-establishing minimum volume. The [positive-prime and fibre-dimension theorem](minimum-selector-positive-prime-degree.md) uses only (1), nefness and Riemann–Roch once section exclusion is available. So do the [exceptional-curve rank bound](minimum-selector-exceptional-curve-rank.md) and the degree-floor part of the [nef cutoff](nef-big-locally-trivial-weight-cutoff.md). Exact rank-six existence follows from the transported low-rank exclusion and the unchanged numerical data. Their other explicitly stated hypotheses must still be imposed.
 
-The mixed-intersection assertion that every nonzero integral movable class has $H^2$-degree at least $V$ is stronger and is not transported by this argument. Neither is minimum volume itself. The transition's Hodge-cost estimate comes from its controlled relative rank, not from openness. Thus this note preserves the geometric section properties needed by those listed arguments while retaining the precise distinction from a new minimum selector.
+Openness alone does not transport the mixed-intersection minimum inequality or minimum volume. The separate [reflexive-floor transport theorem](reflexive-floor-polarization-transport.md) now supplies that missing conclusion for the controlled transition: if the source has no fibred smooth birational model and $V=\mu_{\mathrm{mov}}(X)>48$, then the carried nef-big Cartier divisor satisfies
+
+$$
+\mu_{\mathrm{mov}}(X_t)=L_t^3=V.
+\tag{9}
+$$
+
+Indeed, the theorem gives $V\le\max\{48,\mu_{\mathrm{mov}}(X_t)\}$, while the carried divisor gives the reverse upper bound $\mu_{\mathrm{mov}}(X_t)\le V$. If the endpoint also has no fibred smooth birational model, every nonzero integral movable class there is big. Actual minimality therefore restores the usual mixed-volume inequality
+
+$$
+L_t^2D\ge V
+\quad\text{for every nonzero integral movable class }D.
+\tag{10}
+$$
+
+Thus the high-volume controlled endpoint retains both section atomicity and the actual minimum-selector inequality. The transition's Hodge-cost estimate still comes from its controlled relative rank, independently of openness or the minimum-volume comparison. A fibred endpoint belongs to the separately bounded fibred branch.

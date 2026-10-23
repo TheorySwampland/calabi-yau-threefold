@@ -195,3 +195,9 @@ This verifies the local vertex-base hypotheses appearing in [the rank-eight fini
 The established minimum-selector obstruction forbids rank at most four in $I_Z(2)$. The family (3) need not contain a form of that rank: lifting across two hyperplanes can add four to the rank. The present argument therefore forces a large family in the unresolved rank-five-through-eight range but gives neither a forbidden relation nor a fibration.
 
 The pencil degree in (2) still grows with $b$. These results do not classify the curve's Clifford dimension, bound $b$, or establish a uniform Hodge-number bound. Their additional input is actual halfcanonical curve geometry and regular extension to the threefold, rather than properties of an abstract Artinian algebra.
+
+## Continuation
+
+The [theta charge and selection theorem](endpoint-theta-rank-eight-charge.md) sharpens every fixed-$s$ family to generic rank six or eight. In rank eight it identifies the exact base $(s,t)_0$, computes the ruling charges, and transfers the finite-lci pencil bound to the smooth nef-big source, giving $V\le(k+1)^2$. The remaining upper bound on gonality still grows with $b$.
+
+The [rank-six common-vertex theorem](endpoint-theta-rank-six-common-vertex.md) reduces the rank-six alternative to a finite base on the smooth source, a fixed positive-image vertex curve, or a fixed contracted curve. The finite-base case is uniformly Hodge bounded. The positive-image curve is controlled by the residual series' fixed divisor, but neither that divisor nor the fixed null-curve alternative is excluded; finiteness on $Z$ alone is not substituted for finiteness on $X$.

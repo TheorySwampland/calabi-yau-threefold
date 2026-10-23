@@ -162,3 +162,7 @@ $$
 Otherwise the natural generically nonzero composition from the conormal sheaf to $\mathcal E\cong\mathcal O_Z(-3)$ would contradict (4). Thus the unique generic normal direction cannot arise from a global constant cubic normal map. This conclusion concerns the global reflexive quotient, not an arbitrary trivialization over the function field.
 
 The argument does not show that $\mathcal E(3)$ has a particular positivity class or a basepoint-free generating system. A nontrivial conormal quotient and higher-order obstruction can remain, so neither generic multiplicity one nor a bound on $b$ follows.
+
+## Continuation
+
+The [cubic conormal moving-part theorem](endpoint-cubic-conormal-moving-part.md) pulls the quotient to the smooth crepant source and proves that its cubic section system has a nontrivial big movable part $M$ with $\operatorname{vol}(M)\ge V$. It also retains the divisorial saturation defect $\Delta$: the quadratic image and its saturation carry different generation statements. No comparison $D\le H$ has been established, so these restrictions do not force generic multiplicity one or an upper volume bound.

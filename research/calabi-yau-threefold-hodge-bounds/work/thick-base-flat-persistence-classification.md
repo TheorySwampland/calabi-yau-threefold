@@ -275,3 +275,9 @@ If $Z_y$ is reduced of length one, the inequality $\operatorname{length}Z>1$ ens
 In either case, (13) lifts the resulting section to a global section of $3H$ nonvanishing at $y$. Outside $B$, the cube of a nonvanishing section of $H$ suffices. This proves (12), including when $B$ is thick or non-parameter.
 
 The finite-base hypothesis remains essential to this proof. Cubic freeness provides a generated polarization of volume $27H^3$; it neither lowers the original volume nor proves that the degree-one base is empty or that a minimum selector is preserved.
+
+## Birational strengthening
+
+The later [birational finite-base quadratic theorem](birational-finite-base-quadratic-freeness.md#result) removes the parameter-ideal restriction on quadratic separation when the complete first map is birational. Under the same Calabi–Yau vanishing hypotheses, it proves that $H^0(Y,2H)$ surjects onto the entire local parameter reduction supported on the finite base, hence onto $H^0(B,2H)$, and that $|2H|$ is free. Its additional global input is that the residual complementary linear section spans its ambient linear space, so detects every surviving degree-one section in the complete-intersection trace calculation.
+
+Under these birational finite-base hypotheses, the [full section ring is generated in degrees at most three](birational-finite-base-quadratic-freeness.md#generation-in-degree-at-most-three). In the high-Chern selector range, the exact cubic quotient is $R_3/(R_1R_2)\simeq H^0(B,3H)$. Thus the degree-one base can remain nonempty and is recorded by the cubic generators; quadratic freeness and low-degree ring generation alone neither remove that base nor bound $H^3$.

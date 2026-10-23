@@ -1,6 +1,6 @@
 # A controlled-rank transition for the null base
 
-Date: 2026-10-23. Status: new global construction, pending separate independent mathematical review. Allowing flops before the transition resolves the projective-face and Hodge-cost gap in [reduced-null-base-transition-reduction.md](reduced-null-base-transition-reduction.md). The construction also allows a thick complete base. It removes nonnodal base fibres, rather than claiming that their ramified point bases disappear.
+Date: 2026-10-23. Status: new global construction, pending separate independent mathematical review. Allowing flops before the transition resolves the projective-face and Hodge-cost gap in [reduced-null-base-transition-reduction.md](reduced-null-base-transition-reduction.md). The construction also allows a thick complete base. It removes nonnodal base fibres, rather than claiming that their ramified point bases disappear. The later reflexive-floor transport theorem also preserves the actual carried minimum when the source is nonfibred and that minimum exceeds forty-eight.
 
 ## Result
 
@@ -225,8 +225,35 @@ $$
 
 The target is terminal Gorenstein: the trivial canonical form descends through the small morphism, and discrepancies are computed over the smooth crepant source. Its complete base is finite, because the only base curves upstairs are contracted ordinary curves. Any singular point in this base is a node: its whole exceptional fibre is contained in the base upstairs, whose curve components are pairwise disjoint ordinary curves, and the fibre is connected. Thus no nonnodal base fibre reappears on this nearby ample model.
 
+## Preservation of a high-volume minimum
+
+Assume additionally that $X$ has no fibred smooth birational model and that the original polarization attains the actual positive integral movable-volume minimum,
+
+$$
+V=L^3=\mu_{\mathrm{mov}}(X)>48.
+\tag{18}
+$$
+
+Then the carried endpoint polarization is again an actual minimum:
+
+$$
+\boxed{(L')^3=\mu_{\mathrm{mov}}(X')=V.}
+\tag{19}
+$$
+
+Indeed, the [reflexive-floor transport theorem](reflexive-floor-polarization-transport.md#result) applies to the actual canonical projective smoothing in (3). It is independent of the relative Picard rank, so the possibly nonprimitive face in (11) introduces no additional hypothesis. Flops preserve the source minimum, and that theorem gives
+
+$$
+V\le\max\{48,\mu_{\mathrm{mov}}(X')\}.
+\tag{20}
+$$
+
+The nef-big Cartier line bundle $L'$ supplied by (4) gives the reverse bound $\mu_{\mathrm{mov}}(X')\le V$. Since $V>48$, equality follows. If $P=\varnothing$, the identity endpoint has the same conclusion without a transition.
+
+In particular the high-volume selector range $V\ge730$ retains its actual minimum through this controlled transition, not only its cubic, Chern pairing and section dimension. When the endpoint remains in the nonfibred sector, the minimum-selector mixed-intersection and divisor-section consequences can therefore be applied to $L'$ directly. If the endpoint has a fibred smooth birational model, its separate boundedness input and (6) already give the required comparison to the source.
+
 ## Endpoint scope
 
-This gives a reduction with a uniform additive Hodge cost from the globally small pure-null branch to a smooth endpoint whose complete system has at most two ordinary base curves and otherwise only isolated base points. The curves or points can carry nonreduced structure. The construction does not prove that this remaining system is free, and does not claim that $L'$ minimizes movable volume on $X'$.
+This gives a reduction with a uniform additive Hodge cost from the globally small pure-null branch to a smooth endpoint whose complete system has at most two ordinary base curves and otherwise only isolated base points. The curves or points can carry nonreduced structure. Under (18), the endpoint retains the actual minimum. The construction does not prove that its degree-one system is free.
 
-The [section-atomicity transport](section-atomicity-deformation-transport.md#controlled-transition-interface) separately carries useful complete-system consequences of the original minimum to this endpoint without asserting minimum-volume preservation. The original Hodge bound would follow from a uniform bound for these resulting endpoints; (6) is the explicit comparison needed to return to the source. Divisorial ample-model contractions and nonisolated singular targets remain outside the present theorem.
+The [section-atomicity transport](section-atomicity-deformation-transport.md#controlled-transition-interface) carries useful complete-system properties by an independent openness argument. On the Cartier ample model (17), the [finite-base quadratic theorem](birational-finite-base-quadratic-freeness.md#result) makes $|2H'_t|$ free, and hence makes $|2L'_t|$ free upstairs. A uniform bound for these resulting endpoints would give the original Hodge bound through (6). Divisorial ample-model contractions and nonisolated singular targets remain outside the present transition construction.

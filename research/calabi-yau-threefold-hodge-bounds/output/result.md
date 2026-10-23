@@ -16,6 +16,123 @@ The current literature input remains consistent with the supplied open status. [
 
 ## Current continuation
 
+The nonuniruled target in the free high-Chern, generically lci rank-six projection branch is now uniformly Hodge bounded. Two other former gaps are closed in their stated scopes: a carried nonfibred minimum above forty-eight survives canonical smoothing, and a finite-base birational complete polarization has a free double. The full singular-cone obstruction problem also has a finite uniform weight range. These are branch results; the original unrestricted proposition remains unresolved.
+
+### Nonuniruled projection
+
+Retain the mixed-linkage hypotheses: $H$ is a free birational minimum selector with $c_2H\ge2H^3$, and the general rank-six coordinate base is generically a length-two regular sequence along its curve components, with arbitrary finite bad structure. Its resolved projection has image $T\subset Q^4\subset\mathbf P^5$ and degree $e$, with $e\deg T\le48$ and $e\le12$.
+
+The [branch-support theorem](../work/minimum-selector-nonuniruled-branch-support.md) first proves that $T$ has only finitely many planes, regardless of uniruledness. Every inverse divisor of a plane must be coordinate-exceptional: a genuine divisor on $X$ would make three independent coordinate sections vanish along it, contradicting the minimum-selector exclusion. The two plane families on $Q^4$ are projective three-spaces, and Bézout gives at most $2\cdot24^3=27648$ contained planes. Together with the established nonplane charge, this gives a reduced exceptional-image surface union $B$ satisfying
+
+$$
+\boxed{\deg T\le48,\qquad \deg B\le118817,\qquad e\le12.}
+$$
+
+If $T$ is nonuniruled, the accepted minimal-model and abundance inputs supply a nonzero pluricanonical form on a resolution. Its pullback is a multiple of the nowhere-zero source volume form. At a ramified prime over the smooth target, the differential ramification formula then forces that prime to be exceptional over $X$, so its image lies in $B$. Purity gives a finite étale cover of $T_{\rm sm}\setminus B$ of degree at most twelve.
+
+The [tame-cover compactification theorem](../work/bounded-tame-cover-compactification.md) bounds the Betti numbers of a chosen smooth projective model of every such cover. Resolve the bounded base pair, use the finitely many transverse lattice extensions of index at most twelve, and apply a fixed projective toroidal resolution. Its fibre cohomology has uniformly bounded rank on each boundary stratum. Uniform cell decompositions and proper Leray bound the total cohomology, including arbitrary monodromy. No assertion about an algebraically bounded moduli space of all covers is needed.
+
+Finally, the [birational Hodge injection](../work/birational-calabi-yau-low-degree-hodge-injection.md) proves that for every smooth projective $K$-trivial $X$ and every smooth projective birational model $W$,
+
+$$
+\boxed{H^k(X,\mathbf Q)\text{ is a direct Hodge summand of }H^k(W,\mathbf Q)
+\qquad(k\le3).}
+$$
+
+On a common resolution, canonical-form positivity puts every divisor exceptional over $W$ among those exceptional over $X$. The graph-composition error is therefore supported in complex codimension at least two on $X$, where cohomology with support vanishes below degree four. This bounds both $h^{1,1}(X)$ and $h^{2,1}(X)$ in the stated nonuniruled projection branch, without a generic-period choice or a selector-volume bound.
+
+A separate [middle-Hodge theorem](../work/nonuniruled-projection-middle-hodge-bound.md) requires only bounded target degree, bounded map degree and the generic-period condition, with no branch-support control. The canonical index of a nonuniruled target divides the map degree, and its canonical cover has a holomorphic top form. The graph image then exhausts the generic source's third cohomology. This more general statement bounds $h^{2,1}$ alone.
+
+For the remaining uniruled projection, the [vertical-curve elimination](../work/mixed-envelope-vertical-curve-elimination.md) restores the sliced intersection argument after Stein factorization and Mumford pullback. At most $b_C+2s\le44$ geometric planes lie outside the source-null negative lattice. The [conjugate-plane comparison](../work/minimum-selector-conjugate-plane-reduction.md) bounds mixed-plane coefficients when every exceptional image spans at most $\mathbf P^3$. The remaining discrepancy comes from conjugate exceptional divisors becoming genuine source divisors over surface images spanning $\mathbf P^4$ or $\mathbf P^5$. Their bounded moving charge does not yet bound the required selector intersection.
+
+### Polarization and transition
+
+The [birational finite-base theorem](../work/birational-finite-base-quadratic-freeness.md) uses the residual general linear section and the Koszul trace pairing to separate the entire parameter reduction at every complete base point. Under its stated Calabi–Yau vanishing hypotheses,
+
+$$
+\boxed{|2H|\text{ is free},\qquad
+R(H)\text{ is generated in degrees at most three},\qquad
+|6H|\text{ is projectively normal}.}
+$$
+
+No parameter-ideal assumption on the original base is needed. With the residual degree and linear-general-position conditions, automatic in the high-Chern range, the cubic-generator quotient is exactly $H^0(B,3H)$ and has dimension $\ell(B)\le5$. The degree-one base can persist, and doubling multiplies the cube by eight.
+
+The [reflexive-floor transport theorem](../work/reflexive-floor-polarization-transport.md) applies to the established relative canonical repair of an actual smoothing. A rank-one reflexive sheaf specializes to a torsion-free sheaf injecting into the central Weil-divisor sheaf. Its degree-one sections therefore survive. Taking the integral moving part of the rounded nef pullback gives, for a nonfibred source,
+
+$$
+\boxed{\mu_X\le8\mu_Z,\qquad \mu_X\le\max\{48,\mu_Z\}.}
+$$
+
+If the target carries the source minimum cube $V>48$, it follows that $\mu_Z=V$. This closes the former minimum-transport qualification in the controlled null-base transition, including its nonprimitive contraction. In a nonfibred endpoint, the actual mixed-intersection minimum inequality is again available.
+
+The [cDV criterion](../work/minimum-selector-cdv-ample-model.md) makes the full-ring minimum model a local hypersurface everywhere once $h^0(H)\ge3$: every crepant valuation occurs on the smooth source, and no such divisor has a point centre. The [relative exposure theorem](../work/relative-null-prime-exposure-and-polarization.md) exposes any selected exceptional prime by flops over the same ample model. A subsequent actual smoothing carries the Cartier polarization and every Hilbert dimension.
+
+The [finite type-III program](../work/finite-minimum-type-iii-smoothing.md) allows normal rational exposed divisors with cube $d\le6$. Each admissible step removes at least one prime from the budget of five, retains the high minimum and satisfies
+
+$$
+\Delta h^{1,1}=-1,\qquad
+\Delta h^{2,1}=13-2d,\qquad
+\Delta(h^{1,1}+h^{2,1})=12-2d\ge0.
+$$
+
+Generic deformation cannot replenish the exceptional-prime budget. A maximal chain has at most five successful steps. Degree-seven/eight and nonnormal degree-seven residue can remain; the argument does not force a globally small endpoint.
+
+### Full cone and finite obstruction
+
+The [cone-source comparison](../work/semismall-cone-tangent-source-injection.md) identifies actual full-cone tangent cohomology with $\operatorname{Ext}^1_Y(L_Y,A^k)$ by depth-four restriction and the derived Atiyah sequence. It does not require the target to be lci. For a semismall crepant source whose exceptional resolutions have irregularity at most one, the geometric map
+
+$$
+H^1(X,T_X(-mH))\hookrightarrow T_R^1(-m)
+\qquad(m\ge1)
+$$
+
+is injective. The point part of its kernel is killed by eventual source vanishing, and its remaining curve part has negative canonical twist. This supplies actual cone tangents from the smooth-source groups, without identifying the two spaces.
+
+The [section-ring degree theorem](../work/section-ring-negative-cotangent-degree-bound.md) controls the full cone, including singular local terms. If $bA$ is generated, a Noether normalization has Artinian socle degree $4b$; its multiplication-table presentation and first syzygies give
+
+$$
+T_R^1(-m)=0\ (m>8b),\qquad T_R^2(-m)=0\ (m>12b).
+$$
+
+The universal choice $b=1536$ gives a uniform cutoff for every nef-big Cartier polarization in scope. For a birational complete system with finite base, the new quadratic separation supplies parameters of degrees $(1,1,1,2)$ and generators of degree at most three. This sharpens the result to
+
+$$
+\boxed{T_R^1(-m)=0\ (m\ge9),\qquad T_R^2(-m)=0\ (m\ge12).}
+$$
+
+A compatible weight-one jet through order eleven already extends and algebraizes. The [intrinsic integration theorem](../work/nef-big-negative-weight-extension-integration.md) turns a nonzero integrable class of weight $-q$ into a canonical Gorenstein Fano fourfold with normal bundle $qA$ and anticanonical volume $q^3H^3$. Thus weights minus six, minus seven and minus eight integrate automatically in this finite-base branch. Weights minus four and minus five have only their primary quadratic obstruction; a strict tangent-dimension excess over that obstruction space forces an actual extension. Weight minus three has orders two and three remaining, weight minus two has orders two through five, and weight minus one has orders two through eleven. Neither surviving dimensions nor a nonzero direction are forced in general.
+
+The raw smooth-source condition $H^1(\Omega_X^1(kH))=0$ for all $k\ge2$ cannot hold in the divisorial semismall case: its positive-twist direct-image tail grows along the exceptional curves. The finite intrinsic criterion avoids imposing that impossible hypothesis. For the specified primitive smooth rational $A_1$ conic contraction, the [weighted torsion calculation](../work/a1-weighted-torsion-quadratic-obstruction.md) gives a square-principal-part obstruction. If $N=\deg\Delta$ and $a=\deg(A|_\Gamma)$, any integrable weight-$-m$ tangent with nonzero local component requires $N\ge ma+2$. Local-to-global lifting is still required.
+
+### Low weight and endpoint
+
+In the very ample Chern-poor range $c<V$ with $V_2=0$, the [degree-three Lefschetz theorem](../work/degree-three-lefschetz-generator-bound.md) proves
+
+$$
+\dim(B_3/R_1B_2)\le\max\{v_1-1,0\}.
+$$
+
+A suitable surface net has only Du Val singularities; choosing its distinguished smooth member controls every nodal curve in the pencil. The [quartic theorem](../work/cubic-zero-quartic-obstruction.md) retains ordinary derivatives in the Euler gauge identity. Under degree-two generation and its family hypotheses, the quartic obstruction on the cubic zero locus has target dimension $d_4=0$ if the cubic generator dimension $g_3\le2$, and $d_4\le2g_3-1$ otherwise. The condition $v_1>g_3+d_4$ gives an actual Fano extension. In particular, the Chern-poor hypotheses and $1\le v_1\le3$ suffice when degree-two generation holds.
+
+That generation remains open. The [degree-two residue theorem](../work/degree-two-multiplication-residue.md) gives the quantitative bound
+
+$$
+\dim\frac{B_2}{R_1B_1+R_2B_0}
+\le h^{2,1}-2v_1+2h^0(H)-4,
+$$
+
+with a subtraction of five in place of four under its integral Picard-generator Chern-poor hypothesis. It identifies the remaining normal Kodaira–Spencer residue and strengthens the existing sufficient section-count criterion, without making the quotient vanish universally.
+
+At the standard quadratic endpoint, the [theta charge theorem](../work/endpoint-theta-rank-eight-charge.md) rules out generic rank seven: the theta family has generic rank six or eight. A rank-eight member has exact common divisor $(s,t)_0$ on the canonical curve and gives $V\le(k+1)^2$ in terms of its gonality. The [rank-six selection](../work/endpoint-theta-rank-six-common-vertex.md) uses a locally linearly dependent operator-space theorem to produce either a finite-source-base member, already uniformly Hodge bounded, or a common positive-degree or contracted vertex curve. The positive-degree curve lies in the residual fixed divisor and has bounded degree in terms of that divisor, which itself is not uniformly bounded.
+
+The [cubic conormal theorem](../work/endpoint-cubic-conormal-moving-part.md) makes the moving part of the residual cubic quotient nontrivial and big, with volume at least the actual minimum. If its full divisor $D$ satisfies $D\le H$, then $D=H$ and its fixed part vanishes. The required inequality $D\le H$ is not proved; the divisorial saturation correction remains in the determinant formula.
+
+The next targets are the uniruled projection's mixed-plane coefficient error and generic non-lci bases; production of a low-weight tangent with an actual finite obstruction zero; the degree-seven/eight exceptional residue; and the fixed vertex or high-gonality theta alternatives. Do not reopen nonuniruled branch compactification, finite-base quadratic freeness, high-minimum smoothing transport, or the full-cone weight cutoff as unresolved steps within their stated hypotheses. No unrestricted absolute bound or counterexample has been obtained.
+
+## Previous semismall and transition batch
+
+The following record predates the current continuation. Its minimum-transport, finite-base quadratic-freeness, full-cone-cutoff and nonuniruled-projection limitations are superseded in the scopes described above.
+
 This batch closes the high-weight smooth-source vanishing gap, removes the exceptional curve-genus contribution on a period-general representative, and constructs a null-base transition with uniformly controlled Hodge cost. It also isolates the actual first image as a quadratic component in every free high-Chern row. The unrestricted Hodge-sum proposition remains unresolved. The deductions below are pending separate mathematical review.
 
 Write $V=H^3$, $c=c_2(X)H$ and $r=h^0(X,H)=(2V+c)/12$ for a nef integral minimum positive movable-volume selector on a smooth strict Calabi–Yau threefold without a fibred smooth flop model. Earlier work gives actual Cartier descent $H=f^*A$, no point-contracted divisor for $r\ge3$, positive prime degree at least $r-3$, and total transverse ADE rank at most five when $V\ge730$ and $c\le2V+24$. These statements do not bound the residual Picard rank or isolated small fibres.

@@ -192,3 +192,7 @@ $$
 The pure weight-minus-two criterion in [generic-moduli-primary-obstruction.md](generic-moduli-primary-obstruction.md#finite-integration) now gives the normal-$2H$ canonical Fano extension. It uses an actual nonzero common zero of the quadratic primary equations; this note does not assert that every class in $V_2$ integrates.
 
 For the actual very ample minimum selector with $c=c_2(X)H<2H^3$, the [ambient negative tangent theorem](ambient-negative-tangent-annihilator.md#vanishing-consequence-and-scope) supplies (1). Its stronger range $c<H^3$ gives $V_2=0$, hence automatically $B_4=R_1B_3$. The unresolved multiplication input in the positive-$V_2$ consequence is precisely (3); the note does not prove that condition or force $V_2\ne0$.
+
+For very ample $H$, $c<H^3$ and $V_2=0$, the follow-up [degree-three pencil bound](degree-three-lefschetz-generator-bound.md) gives $\dim B_3/(R_1B_2)\le\max(v_1-1,0)$. Together with the [quartic criterion on cubic zeros](cubic-zero-quartic-obstruction.md), this yields a normal-$H$ Fano extension when $1\le v_1\le3$, provided the stated ordinary-family hypotheses hold, $V_i=0$ for $i\ge2$, and $C_2:=B_2/(R_1B_1+R_2B_0)=0$.
+
+The [degree-two curve-residue budget](degree-two-multiplication-residue.md) bounds $\dim C_2\le h^{2,1}-2v_1+2h^0(H)-4$ for very ample $H$ with $V_2=0$. It does not establish $C_2=0$; that generation input remains necessary for the preceding small-$v_1$ consequence.
