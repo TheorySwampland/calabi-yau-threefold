@@ -2,6 +2,8 @@
 
 Date: 2026-10-23. Status: extension of the nodal selector to isolated Gorenstein terminal targets by a projective deformation and specialization argument. The new deduction awaits independent review. It does not settle unrestricted deformation finiteness.
 
+Continuation: the [normalized Grassmannian theorem](general-nodal-grassmann-selection.md) removes the negative-sign restriction. With the same geometric hypotheses, its new nodal input and the deformation proof below give a rational nef span whenever the virtual Euler number is nonzero, of either sign, or the original target is not smoothable. A nonempty nodal target is detected directly even at virtual Euler number zero. The theorem below records the original negative-Euler argument; its transport and specialization steps apply unchanged to the stronger input.
+
 ## Result
 
 Let \(Y\) be a projective Gorenstein terminal threefold with \(K_Y\simeq\mathcal O_Y\), and suppose it has a smooth strict projective Calabi–Yau small crepant resolution \(f:X\to Y\). Its singularities are isolated cDV hypersurface singularities. Define

@@ -36,6 +36,8 @@ The new ingredient is that \(\mathbb P(\Omega_Y^1)\) has canonical singularities
 
 The companion [terminal deformation theorem](general-terminal-deformation-selection.md) uses this nodal result to handle every isolated Gorenstein terminal target with a smooth small crepant resolution and negative virtual Euler number. Namikawa's projective nodal deformation and specialization of the rational pseudoeffective span bypass failure of log canonicity of the original cotangent projectivization. The direct vanishing theorem below keeps its stated local hypotheses.
 
+The later [normalized Grassmannian theorem](general-nodal-grassmann-selection.md) supplies the opposite sign and a positive normalization correction at virtual Euler number zero. It gives the same rational nef span on every nonempty nodal target in this setup, without an Euler condition. The cotangent argument below remains the negative-sign part of that proof.
+
 ## The actual symmetric cotangent sheaf
 
 At a node, choose analytic coordinates with
