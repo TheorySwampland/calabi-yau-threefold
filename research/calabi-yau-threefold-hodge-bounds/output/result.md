@@ -16,6 +16,59 @@ The current literature input remains consistent with the supplied open status. [
 
 ## Current continuation
 
+This batch removes the coordinate-base restriction from the surface-projection bound, gives two stronger endpoint lifting obstructions, and closes the former negative-tangent escape alternatives for actual very ample minimum selectors. The unrestricted proposition remains unresolved. Every new deduction is pending separate mathematical review.
+
+The [surface-projection theorem](../work/minimum-selector-surface-projection-bound.md) applies to an integral nef divisor $H$ attaining the minimum positive integral closed-movable volume on a smooth strict Calabi–Yau threefold with no fibred smooth flop model. If any six-dimensional section subspace has surface image, then
+
+$$
+\boxed{h^{1,1}(X)+h^{2,1}(X)\le42.}
+$$
+
+The coordinate base may have arbitrary curve, embedded and isolated components. The proof uses an exceptional divisor dominating the resolved target to establish rationality, then transfers moving adjoint classes from that surface. Cotangent semistability and minimum-volume equality make the differential determinant numerically trivial; its finite étale cover has a holomorphic two-form. Neither freeness, a quadratic relation nor a Chern inequality is required for this surface-image conclusion.
+
+For a free birational minimum selector with $c_2H\ge2H^3$, the [integral curve-vertex theorem](../work/minimum-selector-integral-curve-vertex-bound.md) also gives
+
+$$
+\boxed{H^3\le123}
+$$
+
+when the entire rank-six coordinate base is a nonempty reduced integral lci curve, with no extra isolated or embedded component. Singular curves and $H$-null curves are allowed. Movable rank-one quotients make both spinor bundles stable after a small ample perturbation, transferring the earlier numerical bound to arbitrary Picard rank. The remaining positive-dimensional rank-six branch has three-dimensional projection image and more general base structure; no suitable relation is produced automatically.
+
+At the standard graded endpoint, put $\deg Z=3b+6$, with Hilbert numerator $(1,b,b+4,b,1)$. If the quadratic hull of a general four-linear Artinian reduction is finite, nonempty and has length at most $b+4$, the new [torsion-length theorem](../work/endpoint-quadratic-torsion-length.md) and [cubic-count theorem](../work/endpoint-minimum-cubic-generator-count.md) require
+
+$$
+\boxed{\operatorname{length}H^0_{B_+}(B)\ge3b+6,
+\qquad \mu_3(\mathbf C[Z])\ge3.}
+$$
+
+Here $B$ is the unsaturated quadratic ring of that reduction, and $\mu_3$ counts minimal cubic ideal generators. Three general hyperplanes isolate degree-many points of the endpoint component, whose contribution survives as irrelevant torsion after the fourth cut. On an extraneous degenerate fourfold, at most two cubics would leave an intersection with $Z$ of dimension at least two, contradicting the earlier span theorem. Both conditions exclude the recorded torsion–Lefschetz family, which has torsion length thirteen and exactly two cubics, as a general geometric reduction. They do not bound all possible endpoint algebras or prove that their geometric lifts are impossible.
+
+For the Chern-poor route, the [ambient annihilator theorem](../work/ambient-negative-tangent-annihilator.md) starts from the actual threefold class in $H^1(T_X(-mH))$. The complete rank-four Harder–Narasimhan filtration, rather than an arbitrary restricted surface extension, produces an effective divisor $D$ with $0<H^2D<H^3$ and an actual quotient $\Omega_X^1\to\mathcal O_D(D-mH)$ in the range $c_2H<(m-1)H^3$. The [curve exclusion](../work/ambient-determinant-curve-exclusion.md) rules out this quotient and proves
+
+$$
+\boxed{c_2(X)H<(m-1)H^3
+\quad\Longrightarrow\quad H^1(X,T_X(-mH))=0.}
+$$
+
+For any smooth projective $K$-trivial threefold and very ample $H$, this holds for $m\ge3$. It also holds for $m=2$ when every prime divisor has $H^2$-degree at least two, in particular for the actual very ample minimum selector in the established nonfibred high-volume scope. Thus $c_2H<2H^3$ leaves only weights $-1,-2$, and $c_2H<H^3$ leaves only weight $-1$, in that selector scope. Actual ambient classes no longer retain the sectionless-cotangent-line or nonlifting-determinant alternatives. The separate [surface theorem](../work/negative-tangent-determinant-exclusion.md) excludes rank-two maximal destabilizers at twist at least three but does not assert vanishing of arbitrary surface classes. General nef-big selectors remain outside the ambient vanishing theorem. A weight-minus-one Fano extension still needs existence, integration and control of $H^1(\Omega_X^1(kH))$; these obstruction groups are not the Serre duals of the groups just made zero.
+
+The pure-null complete base now has a global algebraic measurement. For a canonical projective $K$-trivial threefold with ample Cartier $H$ and finite complete base $B$, [finite-base multiplication](../work/finite-base-multiplication-and-deformation.md) proves
+
+$$
+\boxed{\operatorname{coker}\bigl(R_1\otimes R_{m-1}\to R_m\bigr)
+\simeq H^0(B,mH)\qquad(m\ge5).}
+$$
+
+Under strictness the same holds for $m=4$ if $B\ne\varnothing$ or $h^0(H)\ge5$. In the actual pure-null high-Chern branch, $\operatorname{length}B\le\beta\le5-j\le5$. The relative fifth-degree multiplication map detects the finite base without assuming that the base scheme is flat. Its tangent derivative of rank $a$ lowers nearby base length by at least $a$ along an integrable curve. At a maximal-ideal hypersurface base point, the [Atiyah-class description](../work/base-persistence-atiyah-class.md) identifies the dual locally trivial persistence map by Yoneda products and separates the local smoothing obstruction. Neither map is forced to be nonzero. This is the remaining global issue behind the unbounded local null-rank models.
+
+Two fixed-support byproducts remain useful, although they are no longer needed to eliminate an actual very ample negative-tangent determinant. In the coefficient-one rational ruled configuration, the [fixed-multiple calculation](../work/ruled-fixed-multiple-anticanonical-obstruction.md) gives exact cohomology for every $rF$ and $H^0(F,\omega_F^{-k})=0$ for every $k\ge1$ in the stated range. The ruled degree cancels from those cohomology formulas, so repeated section counts give no upper bound. For reduced triple support, the [curve-charge theorem](../work/two-exceptional-curve-charge.md) restricts nonzero generic curve corrections to split $A_1$ halves and split $A_2$ thirds. If both exceptional primes have curve centres, a multiplier two or three suffices. Regular $A_2$ configurations satisfy $V\le180+72u$, and disjoint regular $A_1$ configurations satisfy $V\le12\sum u_i+8(r-1)$. Special-fibre corrections, point centres and the degrees $u_i$ remain uncontrolled.
+
+The next targets are three-dimensional rank-six projections with more complicated curve bases; actual endpoint lifting with growing torsion and at least three cubics; nonvanishing of the global base-removal maps; and the general nef-big or weight-minus-one extension mechanism. No absolute minimum-volume or residual-rank bound, and no unbounded-Hodge sequence, has been obtained.
+
+## Previous finite projection batch
+
+The following records the preceding batch. Its finite-base scope and its open ambient determinant alternatives are superseded by the current continuation above; its exact finite-base identity and other deductions are retained.
+
 The finite-base projection gap is now closed, and the endpoint, null-base and Chern-poor mechanisms have sharper restrictions. All new deductions remain pending separate independent review. The unrestricted Hodge-sum proposition remains unresolved.
 
 The [finite surface-projection theorem](../work/minimum-selector-finite-surface-projection.md) applies to an integral nef minimum-volume selector $H$ on a nonfibred smooth strict Calabi–Yau threefold whenever a six-section subsystem has finite base and surface image. On a resolved rational surface model with hyperplane class $A$, it proves

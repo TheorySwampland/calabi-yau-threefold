@@ -301,3 +301,7 @@ The argument controls the original threefold, rather than merely the surface ima
 For the free birational selector in the Chern range $c_2(X)H\ge2H^3$, the [existing finite-vertex envelope](free-selector-finite-vertex-bound.md#numerical-envelope-without-picard-rank-one) and (2) now cover every finite coordinate base of a genuine rank-six relation. A sufficiently large unbounded-Hodge family in this branch cannot have such a finite base. This changes the remaining incidence alternative: the coordinate base must be positive-dimensional, rather than a finite family of six-generator, zero-Jacobian vertices.
 
 No existence of a rank-six relation, no uniform control of positive-dimensional coordinate bases, and no freeness theorem for the general minimum selector follows from this note. Those remain separate implications in the unrestricted Hodge problem.
+
+## Current extension
+
+The [surface-projection theorem without a base restriction](minimum-selector-surface-projection-bound.md) now proves the same Hodge-sum bound for every six-section surface projection of the actual minimum nef selector. Moving-divisor arguments on the rational surface replace the identity $P_0=sA$ and handle the zero-adjoint case. The remaining rank-six projection branch has three-dimensional image and a positive-dimensional base; the [integral lci theorem](minimum-selector-integral-curve-vertex-bound.md) bounds its volume by $123$ when the entire base is a reduced integral lci curve.
