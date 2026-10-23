@@ -2,6 +2,8 @@
 
 Date: 2026-10-23. Status: a vanishing and Euler-characteristic criterion for integral approximants to a real nef class, and a rank-two selection-or-contraction consequence. These are new deductions awaiting independent review. The unrestricted deformation-finiteness problem remains unresolved.
 
+Subsequent update: [growing symmetric differentials](general-symmetric-euler-selection.md) remove the rational-rank restriction. Under ample restriction and nonzero Euler characteristic, the whole minimal rational envelope is spanned by rational nef classes. The [geometric Euler-zero continuation](general-euler-zero-geometry.md) gives separate criteria using a regular line foliation or a smooth Chern-zero prime.
+
 ## Result
 
 Let \(X\) be a smooth strict projective Calabi–Yau threefold, and let \(\alpha\) be nef of numerical dimension two with \(c_2(X)\alpha=0\). Let \(W\) be its minimal rational linear envelope. Suppose

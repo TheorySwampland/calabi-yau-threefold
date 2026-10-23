@@ -2,6 +2,8 @@
 
 Date: 2026-10-23. Status: new constraints on the generation defect and excess divisor of an actual spherical inverse tail, a description of the first nontrivial rank case by a Cohen–Macaulay curve, and a partial-twist obstruction. The deductions are pending independent review. No unrestricted rank bound, mass descent, or global HN counterexample is claimed.
 
+The [spherical-coupling continuation](general-spherical-coupling-selection.md) computes the full adjoint convolution, supplies actual inverse-twist mass comparisons, and constructs a local dg model with spherical tail and nonreduced excess. The latter does not give a global projective realization, but prevents inferring normality from those local properties alone.
+
 The [symmetric section map](general-inverse-tail-bundle-selection.md) has geometric consequences beyond its rank inequality. The head's excess divisor vanishes quadratically on the generation defect. At the first rank above the minimum, that defect is necessarily a curve unless it already contains a divisor. Thus a normal excess divisor would improve the rank inequality by two, although normality is not presently available from stability.
 
 ## Setup

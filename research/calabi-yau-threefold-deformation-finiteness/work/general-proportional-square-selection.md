@@ -2,6 +2,8 @@
 
 Date: 2026-10-23. Status: derived rational-selection criterion and a common nef-dimension alternative for the proportional-square branch; independent review remains pending. The existence of a covering null-curve family is not proved, and unrestricted deformation finiteness remains open.
 
+The [symmetric Euler argument](general-symmetric-euler-selection.md) now reaches a fibration or an attained canonical contraction in the nonzero-Euler branch without a rational-rank bound. For Euler zero, [regular foliations and smooth Chern-zero primes](general-euler-zero-geometry.md) supply conditional geometric selectors; their existence is not automatic.
+
 ## Result
 
 Let \(X\) be a smooth strict projective Calabi–Yau threefold. Assume that \(c_2(X)\ne0\), that no prime divisor has negative Chern degree, and that

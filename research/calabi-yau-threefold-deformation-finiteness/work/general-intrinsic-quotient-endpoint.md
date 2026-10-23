@@ -2,6 +2,8 @@
 
 Date: 2026-10-23. Status: new contraction-rank restrictions, forced small contraction in an isotropic quadratic case, an integral quotient-ancestry condition, and a lower bound on independent flop directions before a divisorial contraction. These deductions remain subject to independent review. They do not bound the endpoint volume or resolve deformation finiteness.
 
+The [integral endpoint continuation](general-integral-endpoint-selection.md) identifies the single curve's primitivity with a target torsion kernel, proves that a primitive flop destroys the factored cubic in rank at least four, and bounds wall degrees using a smooth containing surface. Local quotient and formal lattice examples show why parity and integral data alone do not remove the single-node or supporting-volume obstruction.
+
 ## Endpoint data
 
 Let \(M\) be a smooth strict projective Calabi–Yau threefold of Picard rank \(r=1+e\), with a primitive ample class \(A\) and integral classes \(D_1,\ldots,D_e\) forming a rational divisor basis. Assume

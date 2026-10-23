@@ -2,6 +2,8 @@
 
 Date: 2026-10-23. Status: exact constrained-face descent, an actual example of strict face enlargement across a null-preserving flop sequence, and a one-flop Chern compensation lemma. New claims remain subject to mathematical review. General canonical-target positivity and deformation finiteness remain unresolved.
 
+The [mixed-budget continuation](general-constrained-canonical-selection.md) reduces a possible plane-compensation deficit, for a nef endpoint of numerical dimension at least two, to one weighted double-contact term. For single-curve contractions it must be an ordinary Atiyah flop, and the case occurring on an unchanged plane is excluded by a joining-line cost. A previously transformed exceptional surface remains unresolved.
+
 ## Result
 
 Write \(F_X=\operatorname{Nef}(X)\cap c_2(X)^\perp\) for a smooth strict projective Calabi–Yau threefold. The [full-nullity theorem](general-full-chern-face-selection.md#every-negative-chern-prime-is-null) makes every negative-Chern prime trivial for the restriction of every class of \(F_X\). Its directed contraction can therefore preserve the whole face, rather than only one selected irrational class.

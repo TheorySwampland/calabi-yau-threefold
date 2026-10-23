@@ -4,6 +4,8 @@ Date: 2026-10-23.
 
 Status: new necessary conditions on the global pseudoeffective and movable cones, and a rigorous obstruction to extending the preceding formal model over its full Chern-positive cone. The original deformation-finiteness problem remains unresolved. Independent mathematical review remains pending.
 
+The [radical-face continuation](general-radical-face-attainment.md) isolates its effective part as a finite cone of independent prime divisors and contracts them by an actual crepant program. The surviving canonical-target face is entirely movable and has no nonzero actually effective class. Nef attainment and the zero-volume-slope implication remain open.
+
 ## Result
 
 The [finite-energy construction](general-finite-energy-wall-selection.md) satisfies cubic transport, Riemann–Roch integrality, and Hodge index along an entire approaching sector. This note uses a condition absent from that construction: the square of a nef divisor on any marked model must pair nonnegatively with every pseudoeffective divisor on the common divisor space.
