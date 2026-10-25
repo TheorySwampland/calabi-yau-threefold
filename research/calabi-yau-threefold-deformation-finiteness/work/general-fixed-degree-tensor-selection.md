@@ -1,5 +1,7 @@
 # Fixed-degree symmetric-tensor detection
 
+Continuation: [sublinear tensor selection](general-sublinear-tensor-selection.md) shows that symmetric tensors with numerical twists, or divisorial poles, growing sublinearly in tensor degree already imply positive augmented irregularity and the degree-36 criterion below. In the smooth Euler-zero Chern-null case, its calculation exhibits a negative Euler characteristic and unavoidable large first cohomology in that range. Producing the required tensors from the attained Chern equality remains open.
+
 Date: 2026-10-25. Status: a derived fixed-degree criterion for positive augmented irregularity, with a rational-selection consequence under the stated crepant and nef hypotheses. Independent mathematical review remains pending. The criterion does not produce the required global section in the unresolved branch.
 
 ## Result

@@ -2,6 +2,8 @@
 
 Date: 2026-10-25. Status: a deformation-transport lemma, a genus bound on singular curves, and a finite-cover description of the flat-coefficient endpoint. These are new deductions awaiting independent review. The general canonical selector and unrestricted deformation finiteness remain unresolved.
 
+Continuation: [branched period and enhancement reduction](general-branched-period-reduction.md) extends the period argument to exceptional-component covers under the same full-null-free Chern-null hypotheses, and gives rational normalization bases at a very general deformation of the contraction. In the separate all-zero quotient branch with elliptic singular-curve normalizations, it reaches a smooth Euler-zero target even when enhancements are initially present. Marked rational inertia and the smooth Euler-zero selector remain unresolved.
+
 ## Setup and result
 
 Let

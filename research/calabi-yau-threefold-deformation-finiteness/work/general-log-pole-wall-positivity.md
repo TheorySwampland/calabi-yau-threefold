@@ -4,6 +4,8 @@ Date: 2026-10-25.
 
 Status: complete derivation of a uniform threefold inequality and its application to the actual-wall limit, subject to independent mathematical review. The unrestricted deformation-finiteness problem remains unresolved.
 
+Continuation: [logarithmic discriminant compensation](general-log-discriminant-compensation.md) adds \(3c_2(X)L+2LE^2+(EL^2)^2/L^3\ge0\) for nef and big \(L\) and arbitrary reduced \(E\), complementing the optimized bound below. Its residue correction proves compensation along complete ordinary Atiyah histories when each center is not contained in the support and avoids its old residue cycle, provided the initial weighted logarithmic surface defect is nonnegative. This includes disjoint initial exceptional planes and arbitrary intersection multiplicities. General centers, residue transport and the zero-cost equality case remain unresolved; no general rational selector follows.
+
 ## Result
 
 Let \(X\) be a smooth projective complex threefold with \(K_X\equiv0\), let \(L\) be a nef and big real divisor class, and let \(E\) be a reduced effective divisor. Put

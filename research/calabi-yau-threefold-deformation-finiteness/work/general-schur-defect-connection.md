@@ -2,6 +2,8 @@
 
 Date: 2026-10-25. Status: a uniform extension of the reflexive-duality argument to all Schur tensors, a sparse-subsequence improvement of its growth criterion, and a local connection consequence. The new deductions await independent review. The connection is not shown to be flat, and unrestricted deformation finiteness remains unresolved.
 
+Follow-up: [frame algebra and defect growth](general-frame-algebra-defect-gap.md#orbifold-puncture) extends the construction to arbitrary Gorenstein canonical threefold germs through the canonical stack of the quotient puncture. Finite generation, vanishing normalized defect growth and \(d_{2,1}=0\) imply quotient uniformization; finite generation together with the stated \(S_3\) condition forces positive normalized growth whenever any Schur defect is nonzero. Finite generation of the actual frame algebra and the additional depth condition remain unproved.
+
 ## Result
 
 Use the [reflexive-duality setup](general-reflexive-duality-selection.md): \(Y\) is a normal projective Gorenstein canonical threefold with \(\omega_Y\simeq\mathcal O_Y\), a smooth strict projective crepant Calabi–Yau resolution, and a real nef class \(\beta\) satisfying

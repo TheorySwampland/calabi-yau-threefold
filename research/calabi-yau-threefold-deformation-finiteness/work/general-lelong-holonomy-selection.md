@@ -2,6 +2,8 @@
 
 Date: 2026-10-25. Status: derived a uniform finite-curve localization theorem, nonconcentration of metric trace near fixed analytic sets, and a quantitative holonomy alternative; independent mathematical review remains pending. These results constrain the smooth prime-free residual but do not produce a rational selector or a holomorphic foliation.
 
+Follow-up: [relative connection energy](general-projector-energy-selection.md) gives unconditional weighted estimates for the smallest metric eigenspace along Ricci-flat classes \(\alpha+tH\) with \(\nu(\alpha)=2\). Under \(\alpha^2=\kappa c_2(X)\) and full \(\mathrm{SU}_3\) holonomy, a uniform \(L^{15}\) metric-trace bound also makes the one-sided derivative vanish on the separated-eigenvalue region with the middle eigenvalue bounded below. Neither that trace bound nor a holomorphic subsheaf has been obtained.
+
 ## Setting and result
 
 Let \(X\) be a smooth projective strict Calabi–Yau threefold, and suppose

@@ -6,6 +6,8 @@ Status: new geometric bounds and a restriction on the entire accumulation face, 
 
 Subsequent update: the [finite-energy cubic construction](general-finite-energy-wall-selection.md) has integral cubic and Chern transport, all line-bundle Riemann–Roch congruences, full Hodge signature along its approaching sector, and finite second energy, but its zero Chern infimum is unattained. It is a formal model without global effective or nef chamber geometry. Thus the finite-energy branch needs further geometric input beyond these numerical constraints.
 
+Follow-up: [divisorial reduction at divergent energy](general-divergent-face-reduction.md) extends the supporting normal to the entire pseudoeffective cone. When the actual second wall moment diverges and the birational group is finite, a finite crepant program contracts every actual prime in the contact face, leaving an entirely movable face with no nonzero actually effective class. Zero Chern infimum additionally makes the limiting form descend. The result does not force attainment or reduce the remaining face to a single ray.
+
 ## Result
 
 Fix a smooth strict projective Calabi–Yau threefold \(Z\), an integral ample class \(H\), and a nonzero nonbig class \(D\in\overline{\operatorname{Mov}}(Z)\). For its actual negative walls set

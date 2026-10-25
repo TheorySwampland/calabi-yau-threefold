@@ -4,6 +4,8 @@ Date: 2026-10-25. Status: an extension of actual-model finiteness from everywher
 
 The [stable-family theorem](general-stable-head-model-bound.md) identifies a proper point-injective parameter space with the normalization of a moduli component. The new step allows positive-dimensional fibers of the classifying map. Triviality of the source canonical bundle makes the resulting birational morphism crepant, and relative finiteness over a fixed target controls the contracted models.
 
+Follow-up: [absolute minimum mass and regularity](general-optimized-mass-regularity-obstruction.md) uses a nontrivial projective flop of smooth Calabi–Yau threefolds and the stated external geometric-stability input to construct a Fourier–Mukai point family at absolute minimum mass whose generic stable-object classifying map does not extend on the original model. Mass minimization, minimum self-Ext, and a nowhere zero trace three-form therefore do not supply this theorem's regularity hypothesis; existence of another regular minimizing presentation remains unresolved.
+
 ## Coverage theorem
 
 Fix a smooth projective complex variety \(X\), a numerical stability condition \(\sigma\) with the full numerical support property and a mass–Hom bound, and \(M>0\).

@@ -2,6 +2,8 @@
 
 Date: 2026-10-25. Status: a finite Grassmannian parameterization of the actual linked residual sections, an intrinsic description of the trace-norm alternative, and a geometric restriction on the all-isotropic case. These deductions await independent review. No primitive-volume bound or fibration is obtained.
 
+Continuation: [linear anti-invariant fibers](general-ulrich-fiber-selection.md) proves that, for a symplectic degree-two complete primitive map with \(h^0(H)\ge5\), every positive-dimensional fiber of the full anti-invariant map on the quotient resolution is one reduced line, even when the complete image is nonnormal. Positive-genus fixed centers and \(H^3>48\) give actual reduced degree-two genus-one source lifts. Control of their number and deformation, and removal of the determinant subsystem's base locus, remain open.
+
 ## Setting
 
 Retain the actual smooth elliptic branch of [degree-two source selection](general-degree-two-source-selection.md), [Serre projection](general-elliptic-bundle-projection.md) and [trace linkage](general-elliptic-trace-linkage.md). Thus \(X\) is a smooth strict projective Calabi–Yau threefold, \(\rho(X)=1\), and \(H\) is its primitive ample free class. The complete \(H\)-map has degree two, with symplectic involution \(\sigma\). Write

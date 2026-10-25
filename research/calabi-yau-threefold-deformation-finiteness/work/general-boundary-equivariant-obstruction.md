@@ -2,6 +2,8 @@
 
 Date: 2026-10-25. Status: two constraints on proposed symplectic boundedness arguments. Independent mathematical review remains pending. No bound on primitive volume or its prime divisors is proved.
 
+Continuation: [fixed-divisor volume](general-fixed-divisor-volume.md) gives a uniform volume bound when a nonidentity finite-order automorphism fixes a nef and big prime divisor pointwise; an ample fixed divisor also yields deformation finiteness for that symmetry locus. This provides a geometric bounded subbranch without resolving the boundary-equivariant obstruction below. The general nonsymmetric primitive-volume problem remains open.
+
 ## Result
 
 Retain an actual factorial primitive chart
