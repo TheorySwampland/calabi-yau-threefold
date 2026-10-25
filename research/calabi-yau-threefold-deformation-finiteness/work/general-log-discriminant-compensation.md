@@ -2,6 +2,8 @@
 
 Date: 2026-10-25. Status: a new discriminant inequality for arbitrary reduced divisors, a rational curve-cone consequence, an exact logarithmic surface identity, and a conditional shared-history compensation theorem. The theorem allows arbitrary intersection multiplicity at ordinary flop centers not contained in the exceptional support, provided that the old residue cycle misses every center and the initial logarithmic defect is nonnegative. These deductions await independent mathematical review. General canonical moving-part positivity, rational selection and unrestricted deformation finiteness remain unresolved.
 
+Continuation: [central residue compensation](general-central-residue-compensation.md) proves that Chern-zero equality forces the initial shared moving part and total class to be nef when the initial support is SNC, its weighted logarithmic defect is nonnegative, and a finite directed ordinary-flop history ends nef. Residue along a center is allowed; other old residue components must avoid it. [Transverse residue transport](general-transverse-residue-transport.md) also admits strict compatible plane-branch product contacts. General noncentral residue debt and nonordinary zero-cost steps remain outside this equality-to-nef result.
+
 ## Result
 
 Let \(X\) be a smooth projective complex threefold with \(K_X\equiv0\), let \(L\) be nef and big, and let \(E\) be a reduced effective divisor. Put

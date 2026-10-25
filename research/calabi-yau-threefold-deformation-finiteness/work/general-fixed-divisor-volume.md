@@ -2,6 +2,8 @@
 
 Date: 2026-10-25. Status: a uniform volume bound on a geometric symmetry locus, and an integral tangent-restriction inequality. Independent mathematical review remains pending. Coverage of all strict projective Calabi–Yau threefolds is not established.
 
+Continuation: [canonical completion rigidity](general-canonical-completion-rigidity.md) treats a very ample primitive class in Picard rank one with \(H^3>3c_2(X)H\): every isomorphism from a very general smooth \(S\in|H|\) to a smooth ample divisor in another smooth strict Calabi–Yau threefold extends uniquely to the completion. This determines the completion of a fixed canonical surface without a normal-generation hypothesis. It does not bound which surfaces occur, their volumes, or the branch \(H^3\le3c_2(X)H\).
+
 ## Result
 
 There is a constant \(C_3\), independent of automorphism order, polarization, Picard number and Hodge number, with the following property:

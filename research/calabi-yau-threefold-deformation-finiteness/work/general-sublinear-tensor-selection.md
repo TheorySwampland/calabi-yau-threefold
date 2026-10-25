@@ -2,6 +2,8 @@
 
 Date: 2026-10-25. This note identifies an asymptotic global criterion that implies the fixed-degree tensor criterion, and an explicit obstruction to producing it by Euler positivity. The criterion is proved; independent mathematical review remains pending, and its manufacture from the attained Chern-zero class remains open. The Euler calculation is restricted to the smooth Euler-zero case and does not discard singular correction terms on a canonical target.
 
+Continuation: [dynamical tensor reduction](general-dynamical-tensor-reduction.md) produces a degree-18 symmetric differential when an actual automorphism has an expanding nef eigenclass of numerical dimension two and fully null prime divisors have been excluded. Its rank-three auxiliary-bundle example shows why symmetric stability and Chern data alone cannot supply a general substitute for tangent geometry. Tensor production in the finite-birational-group and numerical-dimension-one residuals remains open.
+
 ## Result
 
 Let \(Y\) be a normal projective canonical threefold with \(\omega_Y\simeq\mathcal O_Y\), and let \(\mathcal F\) be either \(\Omega_Y^{[1]}\) or \(T_Y\). Fix any norm on \(N^1(Y)_{\mathbb R}\). The following conditions are equivalent:

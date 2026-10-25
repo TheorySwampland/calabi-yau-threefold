@@ -2,6 +2,8 @@
 
 Date: 2026-10-25. Status: a global fiber theorem for every symplectic degree-two complete primitive map, with a uniform genus-one source consequence in the positive-genus fixed-locus branch. A secondary result controls a surface image of the determinant subsystem. These deductions await independent review. Primitive volume remains unbounded by the present argument.
 
+Continuation: [anti-fiber Hilbert geometry](general-antifiber-hilbert-selection.md) decomposes the full fiber Hilbert scheme into isolated Artinian points and smooth projective curve components. Moving components give entire embedded \(\mathbb P^1\)-bundles and force \(d+c\le16\) in the persistent all-elliptic branch. Zero-dimensional scheme fibers have length at most four, while isolated Hilbert width is a separate uncontrolled quantity. Isolated count, global smoothing and the determinant subsystem's base locus remain unresolved; no primitive-volume bound follows.
+
 ## Scope and actual linear presentation
 
 Let \(X\) be a smooth strict projective Calabi–Yau threefold of Picard number one, and let \(H\) generate its free numerical Picard group. Assume that \(H\) is ample and free and that its complete map has degree two with symplectic deck involution \(\sigma\). Write

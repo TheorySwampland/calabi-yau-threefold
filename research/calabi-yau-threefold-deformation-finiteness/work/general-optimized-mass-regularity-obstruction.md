@@ -4,6 +4,8 @@ Date: 2026-10-25. Status: an actual smooth-projective obstruction to regularity 
 
 The [semistable coverage theorem](general-semistable-head-model-bound.md) leaves a regularity requirement on the original Calabi–Yau parameter model. The present construction shows that a global Fourier–Mukai kernel, everywhere minimum self-Ext, a nowhere zero trace three-form, and absolute mass minimization do not imply that requirement. A nontrivial projective flop supplies the obstruction.
 
+Continuation: [point-minimum selection obstruction](general-point-minimum-selection-obstruction.md) closes the remaining alternative under the stated external 2026 stability inputs: an explicit nonisomorphic projective flop admits no regular minimizing presentation at all. Its stability condition recognizes shifted point sheaves as the unique absolute mass minima. A regular-presentation strategy must therefore allow increased mass; existence of such presentations and a uniform bound on that increase remain open.
+
 ## A geometric stability condition with integral charge
 
 Let \(X\) be a smooth projective complex threefold with \(\omega_X\simeq\mathcal O_X\), and fix an embedding

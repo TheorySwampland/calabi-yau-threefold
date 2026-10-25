@@ -6,6 +6,8 @@ The [stable-family theorem](general-stable-head-model-bound.md) identifies a pro
 
 Follow-up: [absolute minimum mass and regularity](general-optimized-mass-regularity-obstruction.md) uses a nontrivial projective flop of smooth Calabi–Yau threefolds and the stated external geometric-stability input to construct a Fourier–Mukai point family at absolute minimum mass whose generic stable-object classifying map does not extend on the original model. Mass minimization, minimum self-Ext, and a nowhere zero trace three-form therefore do not supply this theorem's regularity hypothesis; existence of another regular minimizing presentation remains unresolved.
 
+Continuation: [point-minimum selection obstruction](general-point-minimum-selection-obstruction.md) rules out every regular minimizing presentation for an explicit nonisomorphic projective flop, under the stated external 2026 stability inputs. Thus this coverage theorem's regularity hypothesis cannot always be obtained while preserving minimum mass. A continuation seeking bounded regular coverage must allow increased mass, whose existence and uniform cost remain unproved.
+
 ## Coverage theorem
 
 Fix a smooth projective complex variety \(X\), a numerical stability condition \(\sigma\) with the full numerical support property and a mass–Hom bound, and \(M>0\).
