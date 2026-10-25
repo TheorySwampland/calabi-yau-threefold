@@ -4,6 +4,8 @@ Date: 2026-10-25. Status: all-point Tor bounds, a canonical trivialization of th
 
 The fixed cokernel cannot be replaced by its coherent quotient of the transverse bundle. The entire point family forces a nonzero cokernel to retain a trivial lowest cohomology sheaf. Canceling that sheaf leaves an actual two-cohomology complex whose phases are all above the original head phase. This identifies the extension data that a successful mass argument must control.
 
+Continuation: [the normalized band extension](general-band-extension-coupling.md) identifies the complete \(\operatorname{Hom}(V,E)\) middle-layer evaluation and a split injection on first cohomology, then records the remaining Postnikov class's coupling to the actual spherical extension. These constraints prove neither vanishing of the fixed obstruction nor new mass descent below the optimized family.
+
 ## Setup and dependency
 
 Retain the actual global common-heart fixed-spherical-tail setup of [full HN confinement](general-transverse-hn-selection.md), the [coupled band construction](general-coupled-band-selection.md), and the [complete alternating move](general-coupled-orbit-selection.md). On a smooth projective strict Calabi–Yau threefold \(Y\), write \(O=\mathcal O_Y\) and

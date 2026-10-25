@@ -4,6 +4,8 @@ Date: 2026-10-23. Status: derived nullity and product-structure theorem for the 
 
 Subsequent update: [selection from an attained Chern curve ray](general-proportional-square-selection.md) constructs a rational nef divisor once the real nef reduction has dimension two, even if its map is only rational. The remaining numerical-dimension-two classes then all have nef dimension three. With nonzero Euler characteristic, [growing symmetric differentials](general-symmetric-euler-selection.md) reach a fibration or an attained canonical reduction in every rational rank. [Canonical face descent](general-canonical-face-descent.md) retains the additional curve constraints created by intervening flops.
 
+Continuation: [full null contraction](general-full-null-contraction.md) proves that a real nef numerical-dimension-two class has finitely many fully null primes, at most \(\rho(X)-1\), and contracts all of them through one null program with a compatible smooth crepant source. No rationality assumption is required. The resulting target has no fully null prime, so the null-incidence criterion supplies its ample surface restriction; the minimal rational envelope, its nef cone and its Chern functional are retained.
+
 ## Result
 
 Let \(X\) be a smooth projective strict Calabi–Yau threefold, and put

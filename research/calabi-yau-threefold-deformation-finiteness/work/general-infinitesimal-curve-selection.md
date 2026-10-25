@@ -2,6 +2,8 @@
 
 Date: 2026-10-25. Status: a new infinitesimal-curve criterion and a bound for the equality node branch under an explicit local ideal hypothesis. These deductions await independent review. The actual Cohen–Macaulay lift is retained throughout; local complete-intersection behavior is not inferred from its Hilbert specialization.
 
+Continuation: [source power and degree-two geometry](general-degree-two-source-selection.md) proves \(\varepsilon_3\le0\) under the stated four-generator hypothesis and makes the local complete-intersection conclusion unconditional for the actual degree-two Cohen–Macaulay lift. In that branch, \(a>24\) forces genus one; a smooth elliptic lift with semistable normal bundle then obstructs every supported infinitesimal thickening from producing the required dualizing section.
+
 ## General criterion
 
 Let \(X\) be a smooth strict projective Calabi–Yau threefold of Picard number one, with numerically primitive ample \(H\). Write \(d=H^3\). Let \(\Gamma\subset X\) be a nonempty pure Cohen–Macaulay curve, and put

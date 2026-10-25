@@ -4,6 +4,8 @@ Date: 2026-10-24. Status: a complete proposed selection argument using the norma
 
 Continuation: [small-contraction deformation](general-small-contraction-deformation.md) records an actual obstruction to universal projective nodal deformation at virtual Euler number zero. The separate [triple-conductor obstruction](general-triple-conductor-obstruction.md) shows that the reduced-conductor pair for a \(cA_2\) germ is not log canonical and that its adjusted module has a negative asymptotic point correction. These results leave the nodal theorem below intact and identify obstacles to its nonnodal Euler-zero extension.
 
+Continuation: [dual-ideal selection](general-dual-ideal-singular-selection.md) strictly extends the selector below to every nonempty isolated hypersurface target, with no Euler restriction under the same ample-section hypothesis. Its actual positive point modification does not require normalization or an auxiliary log-canonicity condition; the nodal normalization proof remains unchanged.
+
 ## Result
 
 Retain the setup of the [nodal cotangent theorem](general-nodal-cotangent-selection.md): a projective nodal Gorenstein Calabi–Yau threefold \(Y\), a smooth strict projective small crepant resolution \(f:X\to Y\), and a nef class \(\beta\) with

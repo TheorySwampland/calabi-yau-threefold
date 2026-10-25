@@ -2,6 +2,8 @@
 
 Date: 2026-10-25. Status: a uniform presentation theorem for actual affine charts and a conditional volume bound from its coefficient degree. Independent mathematical review remains pending. No uniform coefficient-degree bound, bounded collection of sources, or unbounded family of primitive strict Calabi–Yau threefolds is constructed.
 
+Continuation: [Hamiltonian growth and boundary obstruction](general-hamiltonian-boundary-obstruction.md) proves nonexactness of the volume classes arising from nonzero \(F_1A\), but also gives actual coordinate Hamiltonians with unbounded iterated brackets. Its projected-ideal regularity and boundary-conductor examples obstruct further proposed degree arguments; no bound on optimized polynomial coefficient degree is obtained.
+
 ## Result
 
 Let \(X\) be a smooth connected strict projective Calabi–Yau threefold, let \(S\subset X\) be a smooth irreducible ample divisor, and put

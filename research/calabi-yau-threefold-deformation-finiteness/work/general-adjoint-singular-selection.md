@@ -2,6 +2,8 @@
 
 Date: 2026-10-25. Status: a complete proposed argument extending rational Chern-null selection beyond terminal targets and small resolutions, including a negative-Euler theorem with singular curves. The new deduction awaits independent review. It does not prove unrestricted deformation finiteness.
 
+Continuation: [dual-ideal selection](general-dual-ideal-singular-selection.md) transfers the fixed adjoint vanishing to an actual sheaf with a positive point correction. Under the same ample-section hypothesis, it covers every nonempty isolated hypersurface target at any virtual Euler number, isolated complete-intersection targets of embedding dimension at most five with nonpositive virtual Euler number, and the zero-Euler curve case within that embedding-dimension bound when a point has embedding dimension exactly five.
+
 ## Result
 
 Let \(Y\) be a normal projective Gorenstein Calabi–Yau threefold with locally complete intersection singularities and a smooth strict projective crepant resolution

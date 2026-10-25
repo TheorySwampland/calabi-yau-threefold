@@ -2,6 +2,8 @@
 
 Date: 2026-10-25. Status: an actual obstruction to universal nodal deformation, lying at virtual Euler number zero, and a sufficient localization criterion for the deformation route. The new deductions await independent review. They do not settle unrestricted deformation finiteness.
 
+Continuation: [null incidence and ample-section transfer](general-null-incidence-selection.md) shows that the ample-section condition is preserved by a small morphism. In the singular terminal small-target setup, zero virtual Euler number gives a smooth source with positive Euler number, so the smooth selector applies after this transfer. The nodalization obstruction below therefore leaves no selector gap under the stated ample-section condition.
+
 ## Result
 
 Let \(f:X\to Y\) be a nontrivial projective small crepant contraction from a smooth strict projective Calabi–Yau threefold. A deformation of the target to nodes need not lift to a deformation of this smooth resolution. In fact, even when \(Y\) is smoothable and

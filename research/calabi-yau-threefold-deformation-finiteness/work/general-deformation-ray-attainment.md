@@ -2,6 +2,8 @@
 
 Date: 2026-10-25. Status: a proposed equality for the attained part of the movable cone, including irrational boundary classes. It rules out a deformation shortcut to the outstanding attainment problem. The new deduction awaits independent mathematical review; unrestricted deformation finiteness remains unresolved.
 
+Continuation: [selection from a nef reduction](general-nef-reduction-selection.md) gives a rational nef Chern-zero class on the same smooth threefold once an irrational numerical-dimension-one Chern-zero class is attained and has nef dimension at most two. Nef dimension three remains the residual case. This selection theorem does not establish attainment of the original movable ray.
+
 ## Result
 
 Let \(Y\) be a smooth strict projective Calabi–Yau threefold. Identify divisor classes on a sufficiently very general deformation \(Y^{\mathrm{gen}}\) with those on \(Y\) by parallel transport in a Kuranishi neighborhood. For any smooth projective threefold \(V\) in this setup, put

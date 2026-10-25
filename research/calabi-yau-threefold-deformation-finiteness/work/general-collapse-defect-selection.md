@@ -2,6 +2,8 @@
 
 Date: 2026-10-25. Status: derived a quantified second-fundamental-form constraint and an explicit local flat countermodel to a proposed analytic implication; independent mathematical review remains pending. No rational selector or exclusion of the compact prime-free residual is proved.
 
+Continuation: [fixed cohomology and determinant concentration](general-cohomological-collapse-selection.md) derives a global variation identity that excludes the flat defect below from an actual compact linear-class path. On a fixed regular holomorphic kernel chart with bounded ambient curvature, it also bounds the normalized determinant potentials. Existence and control of that regular locus, its complement and diffuse energy remain unresolved.
+
 ## Result
 
 Let \(X\) be a smooth strict projective Calabi–Yau threefold, and let \(\alpha\) be nef with
