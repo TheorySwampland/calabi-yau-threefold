@@ -2,6 +2,8 @@
 
 Date: 2026-10-25. Status: derived an unconditional comparison theorem for compact Ricci-flat metrics; independent mathematical review remains pending. It controls variation of the ample regularization direction, but does not construct a holomorphic kernel, an invariant tensor, or a rational nef selector.
 
+Continuation: [weak spatial control](general-weak-collapse-selection.md) gives exponential logarithmic-velocity moments and moving-metric gradient \(L^p\) bounds for every \(p<2\), with a logarithmic endpoint estimate, without assuming bounded potentials. Normalized matrix logarithms also have positive trace-one weak cluster limits shared by matched ample approaches. Hessian energy, a holomorphic kernel and rational selection remain open.
+
 ## Result
 
 Let \(X\) be a compact Kähler threefold with trivial canonical bundle, and let \(\alpha\) be nef of numerical dimension two. For a Kähler class \(H\), write \(g_{t,H}\) for the Ricci-flat metric in \(\alpha+tH\). Normalize the volume form supplied by a nowhere-vanishing holomorphic three-form to a probability measure \(\mu\).

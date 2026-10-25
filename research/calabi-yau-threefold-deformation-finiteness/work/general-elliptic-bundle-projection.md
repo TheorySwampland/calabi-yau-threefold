@@ -2,6 +2,8 @@
 
 Date: 2026-10-25. Status: an exact global algebra-module presentation and a Gauss-map dichotomy for the actual degree-two elliptic source curve. These deductions await independent review. Neither a primitive-volume bound nor a fibration is obtained.
 
+Continuation: [elliptic trace and linkage](general-elliptic-trace-linkage.md) identifies the line-character annihilator with \(\mathcal O_{\mathbf P^1}(-4)\). In the nonisotropic-norm branch it gives actual Cohen–Macaulay residual curves and their linkage at the four elliptic branch points; the isotropic branch has a generically nonreduced line component. The residual discriminant degree remains \(4a-8\), so no volume bound follows.
+
 ## Actual source data
 
 Retain the all-elliptic residual setting of [degree-two source selection](general-degree-two-source-selection.md). Thus \(X\) is a smooth strict projective Calabi–Yau threefold of Picard number one, \(H\) is numerically primitive, ample and globally generated, and

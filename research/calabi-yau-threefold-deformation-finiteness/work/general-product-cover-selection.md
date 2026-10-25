@@ -4,6 +4,8 @@ Date: 2026-10-23. Status: a derived selection theorem for canonical targets with
 
 Subsequent update: the complementary [orbifold Euler theorem](general-orbifold-euler-selection.md) supplies a selector without a finite product-cover assumption when the target has isolated quotient singularities, nonzero orbifold third Chern number, and an ample surface restriction. One quotient point guarantees the required Euler nonvanishing. It uses the all-null transport argument below.
 
+Further continuation: [holonomy and singular product-cover selection](general-holonomy-inertia-selection.md) allows a Du Val K3 factor and proves the same all-null semiample selection whenever the canonical target has positive augmented irregularity. Quotient singularities downstairs follow from finite quasi-étale descent; one global reflexive symmetric differential is sufficient. Without positive augmented irregularity, the three-dimensional residual has full \(\mathrm{SU}_3\) holonomy.
+
 ## Result
 
 Let \(f:X\to Y\) be a projective crepant resolution of a projective canonical threefold with \(K_Y\sim0\), where \(X\) is smooth strict Calabi–Yau. Suppose that \(Y\) admits a finite quasi-étale cover by an abelian threefold or by \(S\times E\), with \(S\) a projective K3 surface and \(E\) an elliptic curve. Let

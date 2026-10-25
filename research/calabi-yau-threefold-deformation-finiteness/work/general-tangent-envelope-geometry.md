@@ -4,6 +4,8 @@ Date: 2026-10-23. Status: explicit geometric counterexample to rational selectio
 
 Subsequent update: the [general rank-two theorem](general-rank-two-null-selection.md) gives a rational-square versus quadratic-conjugate dichotomy outside the abelian model. One rational pseudoeffective direction suffices for selection. The nonscalar branch, if realized, has only its irrational nef ray in the whole envelope's pseudoeffective cone; no such rank-two geometric example is asserted here.
 
+Further continuation: [tangent rank and bounded-cubic approximation](general-tangent-rank-approximation.md) gives an actual six-dimensional rational envelope with rank-four semidefinite tangent Hessian and no nonzero rational nef class. A separate formal cubic obstructs bounded-cubic lattice approximation; that obstruction is not asserted for the actual Calabi–Yau example. Neither result contradicts selection under a positive local-defect hypothesis.
+
 ## Result
 
 There is a smooth strict projective Calabi–Yau threefold \(X\) and a real nef class \(\alpha\) such that

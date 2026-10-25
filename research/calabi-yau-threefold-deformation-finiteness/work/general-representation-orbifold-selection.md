@@ -2,6 +2,8 @@
 
 Date: 2026-10-23. Status: a fixed-representation extension of rational selection, a positive local detector using four actual bundles, and an exact finite description of the undetected representation-index case. The new deductions await independent review. They do not prove unrestricted deformation finiteness.
 
+Continuation: [holonomy and inertia selection](general-holonomy-inertia-selection.md) handles positive augmented irregularity, extends the fixed-index selector to finite-flat twists under the same cubic-zero and ample-section hypotheses, and restricts effective inertia-curve markings in the all-zero case. Local orthogonality still does not produce a global symmetric differential; hyperbolic sector cancellation and local elliptic rigidity remain explicit boundaries.
+
 ## Setup and result
 
 Retain the setup of [stratified orbifold selection](general-stratified-orbifold-selection.md): a projective Gorenstein quotient threefold \(Y\), its smooth canonical orbifold \(\mathcal Y\), and a smooth strict projective Calabi–Yau crepant resolution \(X\to Y\). Let \(\beta\ne0\) be nef of numerical dimension two with intrinsic Chern degree zero, and let \(W\) be its minimal rational envelope. Assume that \(\beta\) restricts amply to a general sufficiently ample surface and that

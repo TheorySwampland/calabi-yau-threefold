@@ -2,6 +2,8 @@
 
 Date: 2026-10-25. Status: intrinsic cohomological identities and a monodromy distinction. Independent mathematical review remains pending. No uniform volume bound or infinite family of Calabi–Yau deformation classes is obtained.
 
+Continuation: [integral BV torsion](general-integral-bv-volume.md) separates the primitive cube from the Chern degree when \(\operatorname{Pic}(X)=\mathbf Z[S]\): the cokernel of \(\Delta:SH^5(X\setminus S;\mathbf Z)\to SH^4(X\setminus S;\mathbf Z)\) is \(\mathbf Z\oplus\mathbf Z/S^3\). Thus its torsion order recovers \(S^3\), although no uniform bound on that order has been proved.
+
 ## Result
 
 Let \(X\) be a smooth strict projective Calabi–Yau threefold, let \(S\subset X\) be a smooth irreducible ample divisor, and put

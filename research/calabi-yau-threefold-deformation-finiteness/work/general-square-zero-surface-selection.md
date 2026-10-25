@@ -2,6 +2,8 @@
 
 Date: 2026-10-25. Status: a derived rational-selection theorem in the cubic-zero envelope branch, and an actual obstruction to smooth semipositivity; independent mathematical review remains pending. Movable-ray attainment and unrestricted deformation finiteness remain unresolved.
 
+Stronger consequence: the [equidimensional cover theorem](general-equidimensional-chern-cover.md#local-defect-becomes-a-global-exclusion) turns the rational span below into positive augmented irregularity. Since the target here is smooth, its product cover is étale and forces Euler number zero. The nonzero-Euler, cubic-zero, no-full-null-prime hypothesis package of this theorem is therefore excluded altogether. The separate current example retains its stated scope.
+
 ## Result
 
 Let \(X\) be a smooth strict projective Calabi–Yau threefold, and let \(D\) be a nonzero real nef class such that

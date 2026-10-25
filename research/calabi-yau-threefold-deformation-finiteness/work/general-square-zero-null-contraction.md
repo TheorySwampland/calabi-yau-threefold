@@ -2,6 +2,10 @@
 
 Date: 2026-10-25. Status: a proposed extension of compatible canonical reduction to irrational numerical-dimension-one classes, with a fixed-index selector on the resulting target. Independent review remains pending. Actual nef attainment and unrestricted deformation finiteness remain unresolved.
 
+Continuation: [square-zero positivity on the full Chern hyperplane](general-square-zero-chern-hyperplane.md) proves a bilinear inequality on the entire pseudoeffective cone and a selector allowed to leave the minimal rational envelope. Its selection theorem requires a smooth source without fully null primes and a positive direction on the full Chern hyperplane; it uses no Euler or fixed-index hypothesis. The bilinear inequality descends to the target here, while descent of the selector still requires control of exceptional Chern correction.
+
+Stronger consequence: the [equidimensional cover theorem](general-equidimensional-chern-cover.md) shows that a rational nef span on the reduced target forces positive augmented irregularity and quotient singularities. In the cubic-zero branch below, a positive local Ext defect is therefore impossible, while a nonzero tensor Euler index supplies a product cover. The nonzero-cubic and all-zero-index residual remains.
+
 ## Result
 
 Let \(X\) be a smooth strict projective Calabi–Yau threefold and let \(\alpha\ne0\) be nef, with

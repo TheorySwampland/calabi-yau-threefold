@@ -2,6 +2,8 @@
 
 Date: 2026-10-25. Status: new necessary global cohomology constraints for the genuine HN cokernel, and an actual fixed-threefold construction locating the failure of a proposed multiplicity bound. These deductions await independent review. No optimized mass descent, termination theorem, or infinite geometric partner family is obtained.
 
+Continuation: [bounded stable-head mass](general-stable-head-model-bound.md) gives finiteness of actual normal projective models admitting injective global stable families of uniformly bounded mass and generically minimum deformation dimension. It uses the stated support, mass–Hom and external moduli inputs, permits divisorial excess deformation, and does not require an equivalence kernel. A uniform mass bound and coverage of all partners remain unproved; the cohomology budget below does not supply either.
+
 The phase orthogonality of the genuine cokernel imposes a condition that is absent from its normalized extension data: the second cohomology of the middle sheaf must be supplied by sections of the top quotient that do not come from the original transverse bundle. This condition excludes actual rank-two constructions with arbitrarily large normalized multiplicity. Those constructions retain the spherical extension and its compatibility equation, so the obstruction concerns global geometry rather than only formal numerical data.
 
 ## Setup
