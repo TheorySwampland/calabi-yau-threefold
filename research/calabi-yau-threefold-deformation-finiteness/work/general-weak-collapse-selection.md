@@ -2,6 +2,8 @@
 
 Date: 2026-10-25. Status: derived unconditional scalar spatial estimates and weak compactness of normalized matrix logarithms; independent mathematical review remains pending. No bounded-potential, curvature, or regular-collapse hypothesis is imposed. The estimates do not construct a holomorphic kernel or resolve the smooth Euler-zero prime-free selector.
 
+Continuation: [finite Lelong support and background holonomy](general-lelong-holonomy-selection.md) localizes every fixed positive Lelong level on a uniform finite union of rigid curves in the smooth prime-free residual, and excludes metric trace concentration near a fixed proper analytic set. Its holonomy alternative is conditional on decay of a fixed-background derivative of the normalized matrix logarithm; that decay and a holomorphic foliation remain unproved.
+
 ## Result
 
 Let \(X\) be a compact Kähler threefold with trivial canonical bundle, \(\alpha\) a nef class of numerical dimension two, and \(H\) a Kähler class. Fix smooth representatives \(\theta\in\alpha\), \(\omega_H\in H\) with \(\omega_H>0\), and write the Ricci-flat metric as

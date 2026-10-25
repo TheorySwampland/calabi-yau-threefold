@@ -2,6 +2,8 @@
 
 Date: 2026-10-25. Status: a finite-isomorphism theorem for global stable families of bounded mass and generically minimum deformation dimension. The new deduction awaits independent review and uses explicitly separated external moduli inputs. No uniform mass bound or coverage of all Fourier–Mukai partners is obtained.
 
+Continuation: [semistable-head model finiteness](general-semistable-head-model-bound.md) allows globally semistable families that are stable and point-injective only generically, including contracted special loci, for smooth projective threefold sources with trivial canonical bundle. It requires bounded mass and an extension to the proper semistable moduli space; a general head-extension theorem and a uniform mass bound remain open.
+
 The [earlier mass-sublevel theorem](general-partner-conjugacy-bound.md) counts birational partner classes for arbitrary point complexes. A global stable head supplies additional separated moduli geometry. In this branch, bounded mass already counts the actual projective models, in every Picard rank, even when the head has a divisorial excess-deformation locus and does not define an equivalence.
 
 ## Finiteness theorem

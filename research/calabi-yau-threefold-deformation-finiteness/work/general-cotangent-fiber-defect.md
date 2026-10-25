@@ -2,6 +2,8 @@
 
 Date: 2026-10-25. Status: the module estimate and the resulting growth criteria below have complete proposed proofs. They give a general algebraic route to the local growth hypothesis in the [reflexive-duality selector](general-reflexive-duality-selection.md), without prescribing equations or a cone structure. The implication from an arbitrary nonquotient canonical germ to this criterion remains unproved. No conclusion of unrestricted deformation finiteness is asserted.
 
+Continuation: [Schur defect and local connection](general-schur-defect-connection.md) extends the selector to all Schur tensors and to linear normalized defect growth along an arbitrary sparse subsequence. In the cubic-zero residual, all Schur modules are MCM, which supplies a local torsion-free volume-preserving connection; flatness remains unproved.
+
 ## Result
 
 Let \((R,\mathfrak m,\mathbf C)\) be a normal Gorenstein local ring of dimension three, essentially of finite type over \(\mathbf C\), whose punctured spectrum \(U\) is smooth. Write

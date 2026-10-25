@@ -2,6 +2,8 @@
 
 Date: 2026-10-25. Status: a derived prime-divisor inequality, its global bilinear consequence, and a rational selector allowed to leave the minimal rational envelope. Independent mathematical review remains pending. Actual movable-ray attainment and unrestricted deformation finiteness remain unresolved.
 
+Continuation: [uniform divisor positivity](general-log-pole-wall-positivity.md) proves an inequality for arbitrary reduced effective divisors, recovering the prime-divisor sign here without a smoothness or log-canonicity assumption on the divisor. Its extension to an actual-wall limit additionally requires finite second mixed wall moment, \(\operatorname{vol}(D+tH)=o(t)\), and \(\mu(D)=0\); it does not prove general nef attainment.
+
 ## Result
 
 Let \(X\) be a smooth strict projective Calabi–Yau threefold.

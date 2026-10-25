@@ -2,6 +2,8 @@
 
 Date: 2026-10-23. Status: derived uniform stability and higher-cohomology constraints on the remaining branch; independent mathematical review remains pending. This note does not construct a rational selector, a covering null family, or a regular foliation. Unrestricted deformation finiteness remains unresolved.
 
+Continuation: [the all-Schur Casimir obstruction](general-schur-casimir-obstruction.md) extends the symmetric-power threshold to arbitrary highest weights and nonnegative mixtures, with errors independent of representation size. On the smooth Euler-zero proportional-square branch, crossing the same threshold forces both threefold second cohomology and ample-surface first cohomology; virtual rank cancellation does not retain the required Euler sign.
+
 ## Result
 
 Let \(X\) be a smooth strict projective Calabi–Yau threefold with \(c_2(X)\ne0\). Let \(\alpha\) be nef of numerical dimension two and suppose

@@ -2,6 +2,8 @@
 
 Date: 2026-10-25. Status: an exact global trace–linkage theorem, including an actual three-generator residual ideal and its discriminant factor. These deductions await independent review. The remaining residual degree is not bounded.
 
+Continuation: [global variation of the residual pencil](general-elliptic-pencil-variation.md) parameterizes the actual linked residual sections by a finite Grassmannian map and describes the trace-norm alternative intrinsically. Its normal-space restriction on the all-isotropic case retains the stated semistability hypothesis on the elliptic normal bundle; no primitive-volume bound or fibration follows yet.
+
 ## Actual projection and quotient character
 
 Retain the [elliptic Serre projection setting](general-elliptic-bundle-projection.md):

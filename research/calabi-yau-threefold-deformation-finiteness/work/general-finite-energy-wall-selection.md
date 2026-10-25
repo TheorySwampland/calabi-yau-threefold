@@ -4,6 +4,8 @@ Date: 2026-10-23.
 
 Status: a formal obstruction to numerical boundary selection, with a complete construction below. It is not a Calabi–Yau construction and does not decide deformation finiteness. Independent mathematical review remains pending.
 
+Continuation: [uniform divisor positivity at an actual wall limit](general-log-pole-wall-positivity.md) obtains a bilinear inequality on the full pseudoeffective cone from a uniform estimate for arbitrary reduced effective divisors. The actual-wall application separately assumes finite second mixed wall moment, \(\operatorname{vol}(D+tH)=o(t)\), and \(\mu(D)=0\); finite wall energy alone still does not give nef attainment.
+
 Subsequent update: [the global cone theorem](general-global-chamber-selection.md) proves a mixed inequality against the entire pseudoeffective cone. It rules out using the full Chern-positive cone constructed here as a geometric pseudoeffective or movable cone, even after adding marked models. A narrower compatible cone remains possible; the sector construction itself and its stated numerical properties are unchanged.
 
 ## Result

@@ -2,6 +2,8 @@
 
 Date: 2026-10-25. Status: a proposed extension of rational selection to positive augmented irregularity, a finite-flat index criterion, and structural restrictions on the zero-index inertia geometry. The new deductions await independent review. Vanishing tensor indices do not presently imply positive augmented irregularity, and unrestricted deformation finiteness remains unresolved.
 
+Continuation: [fixed-degree tensor selection](general-fixed-degree-tensor-selection.md) gives a degree-36 symmetric-differential test for positive augmented irregularity in the stated threefold setting. [Deformation and inertia reduction](general-deformation-inertia-reduction.md) bounds every singular-curve normalization genus by one under the full-null-free Chern-null hypotheses, for numerical dimension two or irrational numerical dimension one with \(W^3=0\). Its separate smooth Euler-zero reduction retains the zero-index assumption and closed uniform ADE components without enhancements.
+
 ## Result
 
 Let \(Y\) be a normal projective Gorenstein canonical threefold with \(\omega_Y\simeq\mathcal O_Y\) and a smooth strict projective crepant resolution \(f:X\to Y\). Let

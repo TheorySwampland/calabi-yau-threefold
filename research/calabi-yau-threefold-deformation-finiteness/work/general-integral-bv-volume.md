@@ -2,6 +2,8 @@
 
 Date: 2026-10-25. Status: an intrinsic integral volume formula and a limitation of the compact-exact categorical route. Independent mathematical review remains pending. No universal volume bound or infinite family of Calabi–Yau deformation classes is proved.
 
+Continuation: [boundary equivariance and asymptotic convexity](general-boundary-equivariant-obstruction.md) shows that higher differentials in the boundary circle-action Borel sequence absorb the torsion, and that the actual contact boundary is not asymptotically dynamically convex. Neither the torsion-free Borel limit nor the usual ADC filling framework supplies a bound on the primitive volume.
+
 ## Result
 
 Let \(X\) be a smooth strict projective Calabi–Yau threefold, and let \(S\subset X\) be a smooth irreducible ample divisor satisfying

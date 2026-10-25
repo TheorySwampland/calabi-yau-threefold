@@ -2,6 +2,8 @@
 
 Date: 2026-10-25. Status: a proposed general higher-cohomology theorem and an exact duality criterion for rational selection on a canonical target. The deductions await independent review. Unrestricted deformation finiteness remains unresolved.
 
+Continuation: [the all-Schur extension](general-schur-defect-connection.md) proves uniform growing-weight vanishing and the paired defect identity for every Schur tensor, and replaces the arithmetic-progression growth condition by a positive normalized limsup along arbitrary weights. Its cubic-zero residual has all Schur modules MCM and admits local torsion-free volume-preserving connections; no flatness conclusion is obtained.
+
 Continuation: [the cotangent-fiber estimate](general-cotangent-fiber-defect.md) bounds each local defect below by the number of generators of the reflexive symmetric power minus multiplicity times rank. Four algebraically independent positive-degree elements in the special fiber yield the linear normalized growth required here. Forcing that fiber condition at an arbitrary nonquotient canonical germ remains open.
 
 Stronger consequence: the [equidimensional cover theorem](general-equidimensional-chern-cover.md#local-defect-becomes-a-global-exclusion) shows that the spanning conclusion below forces positive augmented irregularity and quotient singularities in this ample-section setup. Every symmetric local Ext defect then vanishes. Thus either positive-defect hypothesis in conclusion 3 is actually excluded on the reduced target; universal growth at nonquotient germs is still unproved.
