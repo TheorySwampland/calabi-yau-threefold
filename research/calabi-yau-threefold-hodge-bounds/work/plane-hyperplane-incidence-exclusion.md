@@ -104,3 +104,7 @@ These restrictions remove the balanced complete-bipartite boundary graph $K_{A-1
 For example, as abstract graphs, a six-cycle and the four-leaf star both have spectral radius two and contain no four-cycle. The present argument does not assert that either arises from an actual minimum-selector target, but it supplies no exclusion of them. Larger supercritical graphs also require additional geometric input. Thus neither a bound for the remaining plane coefficients nor a fibration follows merely from (2)–(3).
 
 The benefit is that the first spectral-boundary pattern in the previous note is now geometrically excluded, without using plane rigidity as a substitute for coefficient control and without imposing any condition on target singular curves.
+
+## Kernel-pencil continuation
+
+The [kernel-pencil theorem](plane-kernel-rational-pencil-bound.md) subsequently handles every connected spectral-radius-two configuration on a normal $(2,3)$ target whose marked planes meet the singular locus finitely and have no positive-degree vertical correction. It yields $H^3\le588$ using a Cartier kernel divisor and the minimum-selector rational-pencil bound. Thus the six-cycle and four-leaf star mentioned above are no longer unbounded survivors under those additional hypotheses, whether or not they occur as actual target graphs. The eight-plane three-regular kernel on a $(2,4)$ target gives $H^3\le84$ by the same argument. These conditional volume bounds supplement the incidence exclusions here; they do not infer that an abstract graph is realized by a Calabi–Yau source.

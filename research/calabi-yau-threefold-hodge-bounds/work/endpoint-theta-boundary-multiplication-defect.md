@@ -345,3 +345,15 @@ $$
 The unique quadratic lift is linear, so $(s,t)\mapsto q(s,t)$ is an alternating bilinear map from $T\times T$ to the space of ambient quadrics. Rank at most six is a Zariski-closed condition, cut out by the seven-by-seven minors of the associated symmetric matrix. Its inverse image contains the dense subset $U\times T$, hence equals all of $T\times T$. This proves the full-family hypothesis required by the cited closure theorem; it does not rely on a single low-rank member.
 
 That theorem places $X$ in the finite-source vertex case or the six-coordinate surface-projection case, each already uniformly Hodge bounded. Therefore (31) is a sufficient curve-theoretic condition for closure of this endpoint branch. The second inequality in (31) remains unproved, so this corollary does not establish unconditional Hodge boundedness.
+
+## Refined defect and normal-class continuation
+
+The [Koszul filtration bound](endpoint-theta-multiplication-koszul-bound.md) and [self-dual Artinian module](endpoint-theta-artinian-multiplication-obstruction.md) now give, with $\kappa=\dim\operatorname{coker}\mu_F$ and $s=b+6-k-f$,
+$$
+\max\{0,b-2-(n-2)s\}\le\kappa\le b-n,\qquad s\ge2.
+$$
+Thus $k+f\le b+4$ under $h^0(E+F)=2$. At the highest remaining edge $s=2$, the balanced module structure forces $\kappa=b-n\ge120$. A universal cokernel bound of at most one therefore cannot close that edge; dependence of the two actual normal classes is the sharper target.
+
+The [normal-Gaussian factorization](endpoint-theta-normal-gaussian-factorization.md) identifies those classes through the actual curve's first normal extension; the required rank-at-most-one condition remains unproved. The [gonal algebra theorem](endpoint-theta-gonal-algebra-multiplication-kernel.md), under its explicit $h^0(2E+F)=3$ hypothesis and stated rank condition, removes fibrewise multiplication defects but leaves $\operatorname{coker}\mu_F=H^1(\mathbf P^1,\mathcal L)$ without a bound of one.
+
+Separately, [higher Castelnuovo](endpoint-theta-residual-castelnuovo-refinement.md) gives $f+\varepsilon\le2$, and the [extra-section reduction](endpoint-theta-extra-section-plane-reduction.md) makes $h^0(E+F)=2$ automatic for $f\le1$. The only remaining extra-section case is $f=2$, $\varepsilon=0$, $h^0(E+F)=3$; the rank conclusion of this note is still not asserted for that case.

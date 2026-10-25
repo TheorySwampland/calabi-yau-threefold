@@ -210,3 +210,11 @@ $$
 The accepted tame-cover compactification and birational Hodge injection therefore give a uniform bound on both source Hodge numbers. This extends the plane graph closure to singular curves on marked planes.
 
 The criterion does not show that every actual matrix is negative definite. In particular, point-centred horizontal branches alone do not suffice: a positive-degree vertical line fibre can enter the full numerical pullback of a plane curve. Nor does a bound on the number of exceptional planes in (15) bound their coefficients. The remaining task is coefficient control on the planes in $\mathcal B$, or a geometric exclusion of the nonnegative directions of their coupled matrix.
+
+## Spectral continuation
+
+The [positive-spectrum theorem](plane-positive-spectrum-volume-bound.md) bounds the original selector volume when a selected Mumford matrix has a positive eigenvalue and its numerical pullbacks have no positive-degree vertical correction. Horizontal curve-centred branches remain allowed. Its bound is $H^3\le es^2/\lambda_{\max}(M)$, uniformly over the bounded marked-surface family.
+
+For a zero eigenvalue, the [kernel-pencil theorem](plane-kernel-rational-pencil-bound.md) gives $H^3\le588$ on a normal $(2,3)$ target when the marked planes meet its singular locus finitely and have no positive-degree vertical correction. Its target Riemann–Roch step requires a Cartier kernel divisor; this note's numerical pullback alone does not supply that condition at a singular point. The theorem also treats the eight-plane three-regular kernel on a $(2,4)$ target, with bound $84$. Arbitrary null curves and isolated source defects remain allowed through the reflexive source-pencil argument.
+
+The [first-jet reduction](vertical-plane-first-jet-defect.md) locates vertical line images over smooth reduced positive base curves at a nonempty finite conormal-evaluation defect of length at most twenty-four. It does not bound the higher point-supported structure there, and its local calculation rules out using that length alone as a bound for the vertical correction.

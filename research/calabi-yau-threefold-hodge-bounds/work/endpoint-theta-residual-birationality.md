@@ -302,3 +302,9 @@ h^0(A+E+p)=h^0(A+E)+1.
 $$
 
 This condition does not by itself produce a degree-$k$ pencil different from $E$. Neither basepoint-freeness of some residual series nor removal of a fixed null curve has been proved here.
+
+## Higher-Castelnuovo continuation
+
+The [residual Castelnuovo refinement](endpoint-theta-residual-castelnuovo-refinement.md) improves the bound to $f+\varepsilon\le2$ for every gonality pencil. The former boundary $f+\varepsilon=3$ would place the birational residual image above the first Eisenbud–Harris genus threshold, on a rational normal scroll whose ruling has degree at most eight; this contradicts the boundary's gonality lower bound. Thus $f=3$ and $\varepsilon=3$ no longer occur.
+
+The [extra-section reduction](endpoint-theta-extra-section-plane-reduction.md) then leaves only $(f,\varepsilon,h^0(E+F))=(2,0,3)$ outside the two-section case. When $h^0(E+F)=2$, the independent [Artinian multiplication theorem](endpoint-theta-artinian-multiplication-obstruction.md) also gives $k+f\le b+4$. Neither statement bounds $b$ or proves the needed dependence of the two normal lift classes.
