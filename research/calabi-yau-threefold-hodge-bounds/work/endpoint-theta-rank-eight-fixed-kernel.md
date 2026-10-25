@@ -192,3 +192,5 @@ The same boundary produces a ruling-plane bubble of degree one and forces the ge
 ## Sharper section bound
 
 The [higher-Castelnuovo refinement](endpoint-theta-residual-castelnuovo-refinement.md) gives $\deg F_T+\varepsilon\le2$, and the [extra-section theorem](endpoint-theta-extra-section-plane-reduction.md) gives $h^0(E_{\mathrm{gon}}+F_T)\le3$. The exact formula (5) therefore improves the opposite-halfspinor bound to $h^0(\mathcal F_t)\le9$ on the same constant-base open set. It equals eight when $\deg F_T\le1$. The only remaining value nine has $\deg F_T=2$, $\varepsilon=0$, and $h^0(E_{\mathrm{gon}}+F_T)=3$. The fixed rank-three kernel still has exactly four sections.
+
+The subsequent [almost-minimal residual theorem](endpoint-theta-almost-minimal-residual-bound.md) and [extra-net exclusion](endpoint-theta-extra-net-double-cover-exclusion.md) remove that final value nine. Every endpoint gonality pencil has $h^0(E_{\mathrm{gon}}+F_T)=2$, so (5) now gives $h^0(\mathcal F_t)=8$ throughout the same constant-base open set. This does not supply an additional kernel section or prove dependence of the actual normal classes.

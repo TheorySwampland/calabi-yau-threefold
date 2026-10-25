@@ -19,7 +19,7 @@ P=E+F,\qquad M=A-P,\qquad T=H^0(C,M),\qquad n=\dim T,
 \tag{1}
 $$
 
-The existing input gives $M$ basepoint-free, $0\le\varepsilon\le3$, and $\deg F\le3$. Assume $h^0(P)=2$ when drawing the rank-six consequence below. If $\sigma_F$ is the section of $F$, write
+The existing input makes $M$ basepoint-free. The [residual Castelnuovo refinement](endpoint-theta-residual-castelnuovo-refinement.md#result) gives $\deg F+\varepsilon\le2$, and the [extra-net exclusion](endpoint-theta-extra-net-double-cover-exclusion.md#result) gives $h^0(P)=2$ for every gonality pencil. Thus that hypothesis of the rank-six consequence below is automatic. If $\sigma_F$ is the section of $F$, write
 
 $$
 f'=\sigma_F f,\qquad g'=\sigma_F g.

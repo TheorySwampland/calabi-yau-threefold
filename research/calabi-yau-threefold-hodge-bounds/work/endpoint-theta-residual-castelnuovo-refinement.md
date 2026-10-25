@@ -146,3 +146,7 @@ Consequently the exact formula in the [fixed-kernel theorem](endpoint-theta-rank
 
 The independent [Artinian multiplication bound](endpoint-theta-artinian-multiplication-obstruction.md) gives $k+f\le b+4$ when $h^0(E+F)=2$. Neither refinement proves that the multiplication cokernel has dimension at most one or that the two actual normal classes are dependent. Thus the general rank-eight Hodge or volume bound remains open.
 
+The subsequent [almost-minimal residual theorem](endpoint-theta-almost-minimal-residual-bound.md) proves $f+\varepsilon=2\Rightarrow k\le6$. Its [plane-net consequence](endpoint-theta-extra-net-double-cover-exclusion.md) excludes the former alternative (13), so $h^0(E+F)=2$ now holds for every gonality pencil. Accordingly the Artinian gonality bound is unconditional within the endpoint, and the opposite halfspinor has exactly eight sections on the stated constant-base open set.
+
+The [low-sectional-genus ruling theorem](endpoint-theta-low-sectional-genus-ruling.md) similarly proves $f+\varepsilon=1\Rightarrow k\le6$. The [final gonality-band reduction](endpoint-theta-final-gonality-band.md) combines these results with the zero-defect range and the established charge inequality: every endpoint branch closes through its full theta family except $F=\varepsilon=0$ and even $k\in\{b+2,b+3,b+4\}$.
+

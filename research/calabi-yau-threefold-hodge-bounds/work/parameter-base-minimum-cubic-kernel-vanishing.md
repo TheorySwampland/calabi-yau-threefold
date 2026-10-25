@@ -1,6 +1,6 @@
 # Parameter-base cubic kernel vanishing for a minimum selector
 
-Date: 2026-10-25. Status: new deduction from the full-quartic parameter-base theorem and the accepted canonical-image scroll mechanism, pending separate mathematical review. In the actual high-Chern minimum-selector branch, the residual rational-normal-curve alternative is excluded by the existing free-pencil obstruction. Consequently a parameter base has no kernel of the cubic constant map. This does not assert vanishing of the whole cubic-weight tangent space.
+Date: 2026-10-25. Status: new deduction from the full-quartic parameter-base theorem and the accepted canonical-image scroll mechanism, pending separate mathematical review. In the actual high-Chern minimum-selector branch, the residual rational-normal-curve alternative is excluded by the existing free-pencil obstruction. Consequently a parameter base has no kernel of the cubic constant map. The final corollary now extends this conclusion to nonparameter bases in the section-atomic smooth-or-cDV scope, using the new socle detector and smaller conductor threshold. This does not assert vanishing of the whole cubic-weight tangent space.
 
 ## Result
 
@@ -131,4 +131,39 @@ $$
 
 Thus the residue $D$ in [the cubic-extension fixed-scheme theorem](cubic-extension-fixed-scheme.md) equals the number of primitive quadratic generators after the quadratic parameter is removed. That theorem forces a singular cyclic fixed point whenever $\delta_2-1>\beta+1$, if a nonzero cubic-weight direction actually integrates. No smoothness of that cyclic chart follows from the parameter-base argument, so (12) supplies no further contradiction by itself. In the actual high-Chern minimum-selector branch, (11) removes this rational-normal-curve alternative before that fixed-scheme question is needed.
 
-The unresolved tangent-transition branch after this deduction has $M>0$. Its supported-row bounds remain valid, but they have not been promoted to detection of every quartic value. The [normalization-conductor theorem](cubic-generator-conductor-detection.md) supplies a complementary injective restriction to all pure linear-and-quadratic equations above its explicit atomicity threshold. It does not reduce that restriction to pure quartics. The primary-obstruction analysis for the remaining branch is separate.
+## Nonparameter base in the actual minimum branch
+
+Retain (1), the canonical-image inputs, the exact cubic quotient, and the residual-position setting. Suppose additionally that the complete degree-one system is section-atomic and the finite base has smooth or cDV support, with the established bounds
+
+$$
+1\le\beta=\operatorname{length}B\le5,
+\qquad 0\le M\le55.
+\tag{13}
+$$
+
+Then the conclusion (3), and hence (4), holds without the parameter-ideal assumption (2).
+
+Only $M>0$ remains to prove. The [socle-row pure detector](socle-row-pure-relation-detection.md) applies because $a\ge241>M$, $d\ge2a+1$, and (11) excludes the rational-normal-curve case. It gives
+
+$$
+\ker c_3=\ker\rho_{\mathrm{pure}},
+\tag{14}
+$$
+
+where the right side uses all equations in the linear and quadratic algebra generators. Independently, $d>2a$ makes the fourth-degree finite-section space a product of quadratic sections. The same new theorem therefore improves the conductor estimate for $S_0=\mathbf C[R_1,R_2]\subset R$ to
+
+$$
+\operatorname{codim}_{R_1}(S_0:R)_1\le3\beta^2\le75.
+\tag{15}
+$$
+
+Here $r\ge244>3\beta^2+1$, so the conductor contains two independent linear sections. Section atomicity makes their zero divisors distinct prime divisors, hence they have no common divisorial component. The conductor consequently has no height-one support. Normality of $R$ then gives $(R:(S_0:R))=R$, and the relative derivation description in the cited theorem makes $T^1(R/S_0,R)=0$. In weight minus three, this kills the right side of (14), proving (3).
+
+Combining the parameter and nonparameter cases gives the direct conclusion
+
+$$
+\boxed{\ker c_3=0,\qquad\kappa_2^{-1}(0)=\{0\}}
+\tag{16}
+$$
+
+throughout this section-atomic high-Chern minimum finite-base scope with $V\ge730$. No Fano-volume threshold or integration argument is needed for the kernel vanishing. The separate quadratic-weight problem remains: the [new weight-minus-two detector](quadratic-weight-tangent-and-integration-test.md) reduces actual classes to compatible cubic and quartic values, but does not produce a nonzero class satisfying its primary and tertiary equations.

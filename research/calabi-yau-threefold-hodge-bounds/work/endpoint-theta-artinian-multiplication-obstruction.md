@@ -20,7 +20,7 @@ n=h^0(M),\qquad \varepsilon=2n+k-2(b+2).
 \tag{2}
 $$
 
-Assume $h^0(P)=2$. The accepted [residual-series theorem](endpoint-theta-residual-birationality.md#result) makes $M$ basepoint-free and birational, and gives $k+f+\varepsilon\le b+6$. The [residual Castelnuovo refinement](endpoint-theta-residual-castelnuovo-refinement.md#result) improves its remaining bound to $f+\varepsilon\le2$. Write
+The [extra-net exclusion](endpoint-theta-extra-net-double-cover-exclusion.md#result), using the [almost-minimal residual bound](endpoint-theta-almost-minimal-residual-bound.md#result), gives $h^0(P)=2$ for every gonality pencil. The accepted [residual-series theorem](endpoint-theta-residual-birationality.md#result) makes $M$ basepoint-free and birational, and gives $k+f+\varepsilon\le b+6$. The [residual Castelnuovo refinement](endpoint-theta-residual-castelnuovo-refinement.md#result) improves its remaining bound to $f+\varepsilon\le2$. Write
 
 $$
 m=\deg M=3b+6-k-f,\qquad
@@ -281,7 +281,7 @@ The exact formula in the [Koszul multiplication bound](endpoint-theta-multiplica
 
 ## Scope
 
-The assumption $h^0(E+F)=2$ is automatic when $f\le1$ by the [extra-section quadrisecant exclusion](endpoint-theta-extra-section-quadrisecant.md#result). Together with the [residual Castelnuovo refinement](endpoint-theta-residual-castelnuovo-refinement.md#result), its only remaining extra-section case is a net with $h^0(E+F)=3$, $f=2$, and $\varepsilon=0$. That case is outside the present Artinian vector and bounds.
+The identity $h^0(E+F)=2$ now holds for every gonality pencil by the [extra-net exclusion](endpoint-theta-extra-net-double-cover-exclusion.md#result) and its [almost-minimal residual input](endpoint-theta-almost-minimal-residual-bound.md#result). Consequently the gonality bound (7) and all the Artinian conclusions here apply unconditionally within the established endpoint; no extra-section alternative remains outside their scope.
 
 The [conditional Hodge-closure corollary](endpoint-theta-boundary-multiplication-defect.md#conditional-hodge-closure) remains valid: when $h^0(E+F)=2$ and $\kappa\le1$, the entire theta family has rank at most six and the accepted full-family closure applies. The present calculation excludes the two largest values of $k+f$ permitted when $\varepsilon=0$, proves the additional gonality restriction (7), and identifies the remaining obstruction (8) to that sufficient condition.
 

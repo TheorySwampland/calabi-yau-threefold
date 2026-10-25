@@ -1,8 +1,142 @@
 # Continuation record
 
-Date: 2026-10-25. ENTRY.md was reread in full. This is the second active continuation after Owner resumed the exploration. The preceding natural batch was committed and pushed as `a017dee`, and the unit was clean at this batch's start. The earlier quota-pause instruction was revoked by resumption. Accepted input was not re-audited. The forum is closed and there is no partner unit.
+Date: 2026-10-25. ENTRY.md was reread in full. This is the third active continuation after Owner resumed the exploration. The preceding natural batch was committed and pushed as `a450bb2`, and the unit was clean at this batch's start. The earlier quota pause remains revoked. Accepted input was not re-audited. The forum is closed and there is no partner unit.
 
 ## Authoritative state
+
+Current update, 2026-10-25: the unrestricted Hodge-bound proposition remains unresolved and the goal is active. The degree-six constant map now detects the full cubic obstruction, and the actual high-Chern minimum selector has zero cubic constant-map kernel for every recorded finite base, including nonparameter bases. Every actual even-scroll cover has a free doubled polarization; normal anti-divisors and the integral genus-two degree-two case are excluded outside bounded branches. The theta endpoint is reduced to three zero-defect gonality values. Every smooth degree-five conic model in the stated rank-two-or-three scope supplies a controlled null-prime removal. Cartier plane kernels now absorb arbitrary vertical corrections, while an explicit target shows that a numerical kernel need not be Cartier or supply a pencil. These are scoped research deductions pending separate review; no absolute Hodge bound or unbounded-Hodge sequence is claimed. The forum is closed and there is no partner unit.
+
+### Cubic detection and the lower weight
+
+Retain the established birational, nonempty finite-base, smooth-or-cDV, base-length-at-most-five and Chern-ceiling hypotheses. At $V=H^3\ge366$, the full-ring cutoffs remain $T_R^1(-m)=0$ for $m\ge4$ and $T_R^2(-m)=0$ for $m\ge7$. The [two-residual-point theorem](degree-six-constant-detection-two-point-support.md), with sufficient numerical threshold $V\ge372$, strengthens the previous scalar-residue result to
+
+$$
+\ker\sigma_6=0,\qquad \kappa_2^{-1}(0)=\ker c_3.
+$$
+
+Here $\sigma_6$ records constants on degree-six syzygies; the whole group $T_R^2(-6)$ need not vanish. Supporting primitive cubics on two residual points gives a rank-two socle pairing, which removes the former rank-one scalar. Every nonzero class in $\ker c_3$ integrates and yields the bounded Fano branch $27V\le V_4$.
+
+For the actual high-Chern minimum selector with $V\ge730$, [socle-row detection](socle-row-pure-relation-detection.md) removes the parameter-ideal restriction. The identity $F_2^2=H^0(Z,4A)$ eliminates the degree-four mixed complement; the conductor has degree-one codimension at most $3\beta^2$. Atomicity at $r\ge3\beta^2+2\le77$ removes its divisorial part. Combined with the accepted rational-normal-curve exclusion, the [minimum-selector conclusion](parameter-base-minimum-cubic-kernel-vanishing.md#nonparameter-base-in-the-actual-minimum-branch) is $\ker c_3=0$ for every recorded $M$. Thus every nonzero cubic-weight tangent in this actual branch is quadratically obstructed. This does not assert that the entire cubic tangent space is zero.
+
+The remaining weight-minus-two direction now has an [actual detector and complete integration test](quadratic-weight-tangent-and-integration-test.md). Equation values through weight four detect its tangent modulo the faithful ambient gauge of dimension $\delta_2+\beta r$. Put $V_2=\ker c_2$ and $K_4=\ker\sigma_4$. The primary lands in $K_4$; after it vanishes, the second correction is unique in a fixed gauge, and the tertiary obstruction is detected by $-v_4\circ B_\theta$. In particular,
+
+$$
+\dim V_2>\dim K_4+e_4
+\quad\Longrightarrow\quad
+\text{a nonzero quadratic-weight class integrates},\qquad 8V\le V_4.
+$$
+
+The required dimension inequality and a nonzero such class have not been produced. The [lower-tail normalization](weight-four-top-syzygy-normalization.md) removes an actual quartic-value tail and gives an exact Artin correction of the highest socle values. It does not yet glue that correction in the full ring or prove injectivity of $\sigma_4$.
+
+### Carried cover and normalization pencil
+
+The [original cover polarization](bounded-chern-section-atomic-selector.md) remains section-atomic outside the accepted fibred and volume-at-most-twelve branches, preserving its involution and $m=c_2(U)L\in\{4,8,\ldots,36\}$. The [near-high-Chern theorem](near-high-chern-quadratic-freeness.md) extends general source Du Val normality to $c_2(X)H\ge2V-8$. Reider's theorem then proves $|2H|$ and, by descent and pullback, $|2L|$ free in every actual cover case.
+
+On the cover's small ample model, $|A_T|$ has finite base for $m\ge24$; on the smooth cover, $|L|$ has finite base for $m\ge28$ and is free for $m=32,36$. Thus positive-dimensional degree-one base on the ample model can remain only for $m=4,8,12,16,20$. Freeness of the double alone does not imply finite degree-one base or exact cubic generation.
+
+The [normalization-pencil criterion](reflexive-normalization-pencil-criterion.md) applies to any integral $D\in|L|$ on a smooth threefold with $L$ nef and big. If its normalization resolution has a rational pencil of fibre degree $f$ and normalization-defect degree $\delta_L$, then
+
+$$
+f+\delta_L<\sqrt{L^3}-1
+\quad\Longrightarrow\quad
+\text{a nonzero nonbig movable divisor exists}.
+$$
+
+It follows by a rank-two reflexive elementary transform and Bogomolov instability for the nef polarization. In the nonfibred strict Calabi–Yau class, $L^3\le(f+\delta_L+1)^2$. The pencil need not descend to the singular divisor. For a normal whole anti-divisor, the fixed rational curve forces a rational fibration base, $f\le3$ and $\delta_L=0$; hence that case gives a bounded fibred-cover branch without freeness or canonical-singularity assumptions.
+
+An independent [eigenquadric lifting argument](atomic-eigenquadric-lifting.md) excludes normal anti-divisors using atomicity. For an integral nonnormal anti-divisor with rational fibration base, its extra normalization section count is at least $\lceil(r-8)/2\rceil$. The [scheme-theoretic conductor descent](vertical-conductor-pencil-descent.md) also closes the integral genus-two, degree-two case, including nonnormal and noncanonical divisors: vertical conductor and $H^1(\mathcal O_D)=0$ descend the pencil to $D\to\mathbf P^1$. The [Du Val descent lemma](even-cover-canonical-pencil-closure.md) records a separate Hodge-index argument for canonical divisors. The remaining integral anti-divisor cases are nonnormal genus zero or one, or genus two with degree three; reducible and mixed nonreduced supports remain as well.
+
+### Theta gonality band
+
+The [almost-minimal argument](endpoint-theta-almost-minimal-residual-bound.md) and [plane-net exclusion](endpoint-theta-extra-net-double-cover-exclusion.md) prove $h^0(E+F)=2$ for every gonality pencil. The opposite halfspinor has exactly eight sections, and the Artinian inequality $k+f\le b+4$ is unconditional in the recorded endpoint. The [low-sectional-genus ruling theorem](endpoint-theta-low-sectional-genus-ruling.md) controls curves on singular or nonnormal containing surfaces of degree at most $r+1$.
+
+The resulting [final gonality band](endpoint-theta-final-gonality-band.md) says that, for every pencil, either its entire theta family has rank at most six and the accepted Hodge closure applies, or
+
+$$
+F=0,\qquad \varepsilon=0,\qquad
+k\in\{b+2,b+3,b+4\},\qquad k\text{ even}.
+$$
+
+The remaining Artinian middle dimensions are $4,3,2$. At the last boundary the old multiplication cokernel is still large; a universal defect bound of one is unavailable. For a suitably chosen general relative gonality pencil, the [moving-pencil annihilator](endpoint-theta-moving-gonality-annihilator.md) adds the image $H^0(A)H^0(2M)$ to the subspace annihilated by both actual normal classes. Their dependence in the resulting quotient is still open.
+
+Three limitations now have explicit proofs. [Lifting the gonal algebra](endpoint-theta-gonal-thickening-obstruction.md) already assumes the desired normal-class vanishing. [Second-order Plücker compatibility](endpoint-theta-second-order-plucker-limit.md) adds no dependence condition. [Formal Calabi–Yau neighborhoods](endpoint-theta-formal-calabi-yau-normal-realization.md) realize arbitrary conormal pairs while preserving the local determinant identities. These are local or formal constructions, not global projective Calabi–Yau counterexamples; the missing restriction must use the actual global threefold.
+
+### Controlled conic removal
+
+Retain the preceding degree-six result: in the stated smooth one-divisor rank-two conic-blowup scope, balance of the two fibre differences is equivalent to smoothability and every smoothing is neutral. The normal one-$A_1$ rank-two case admits a chosen neutral pagoda step. These conclusions do not assert existence of such models in every remaining flop class.
+
+A [rank-two small face](rank-two-small-null-prime-budget.md) with a smoothable cDV target and nonzero null-prime intersection matrix removes a null prime at Hodge-sum cost at most one. Failed nodal faces after primitive exhaustion split into independent commuting blocks, so an eligible noncommuting corner supplies a joint step. This alone does not force such a corner to exist.
+
+Now let $g:X\to Z$ have exactly one exceptional divisor, a smooth rational degree-five conic surface over $\mathbf P^1$, and let $g$ be the blowup of the reduced centre in a canonical hypersurface target, with relative rank $\rho=2$ or $3$. Its [component arrangement](degree-five-conic-small-face-arrangement.md) has at most nineteen relative chambers. The [discriminant construction](degree-five-conic-discriminant-smoothing.md) and [resonance obstruction](degree-five-conic-resonance-obstruction.md) give the exact criterion
+
+$$
+Z\text{ is smoothable}\quad\Longleftrightarrow\quad
+\Delta|_W\not\equiv0,
+\qquad
+(\Delta h^{1,1},\Delta h^{2,1})=(-\rho,4-\rho).
+$$
+
+In the nonresonant case, the constructed smoothing [decreases the null-prime count](degree-five-conic-null-prime-decrease.md) even when surviving primes contain the same generic centre. The proof retains the centre's function field, uses a nonsquare transverse discriminant and rational factoriality, and then specializes the negative intersection matrix. In the resonant case every full smoothing is excluded, but an actual small nodal transition removes a null prime at cost at most one. Thus every model in this precise degree-five scope supplies a removal at cost at most two. With at most five initial null primes, a program made of these eligible removals has total additive loss at most ten, while retaining the actual minimum and Hilbert polynomial under the established transport hypotheses. Singular or nonnormal exceptional surfaces, several exceptional divisors, and reaching such a model from an arbitrary residual chamber are not covered.
+
+### Plane kernel and vertical correction
+
+In the stated free birational minimum-selector actual-relation branch, a rational pencil on a resolved coordinate section gives $H^3\le4f+2s$. The [pushforward cancellation theorem](plane-kernel-pushforward-volume-bound.md) now allows arbitrary positive-degree vertical correction: if a nef Cartier pencil class $P$ on the normal target section is orthogonal to every unbounded point-centred plane image, then
+
+$$
+H^3\le4(hP)(e+182294)+2s.
+$$
+
+This closes a full marked cubic zero-spectrum block whose kernel sum is Cartier; an attached affine subgraph alone need not be orthogonal to the other marked planes. In the finite-singular-incidence sector, $hP\le324$ gives the explicit safe bound $236263414$. The [whole-line Cartier formula](vertical-plane-cartier-line-bound.md) separately computes vertical coefficients for a plane or a pair and retains the sharper cubic bound $H^3\le588$ when its whole-line Cartier condition holds.
+
+The [non-Cartier target construction](cubic-noncartier-kernel-obstruction.md) shows the remaining distinction is substantive. A fixed normal rational $(2,3)$ target has exactly two planes, rigid effective plane combinations, and a negative-semidefinite matrix with a positive kernel. For a very general section its kernel is not $\mathbf Q$-Cartier and every positive reflexive power has only one section, due to a nontorsion class on a simple elliptic exceptional curve. This is a target-side obstruction, not a Calabi–Yau source or an unbounded-Hodge sequence. Any further closure must use additional source geometry or a different mechanism; bounded target degree and numerical kernel data alone do not supply the required pencil.
+
+### Batch artifact
+
+* [Degree-six two-point detection](degree-six-constant-detection-two-point-support.md): The actual degree-six constant map is injective. Every cubic class in $\ker c_3$ integrates; no nonzero such class is produced.
+* [Socle-row and conductor detection](socle-row-pure-relation-detection.md): The mixed degree-four complement vanishes, the atomic conductor threshold falls to $r\ge3\beta^2+2\le77$, and all finite-base ideals enter the cubic kernel argument.
+* [Quadratic tangent and integration test](quadratic-weight-tangent-and-integration-test.md): Values through quartic equations detect weight minus two. Primary vanishing and $v_4\circ B_\theta=0$ are the complete integration conditions; the sufficient dimension inequality remains unproved.
+* [Lower obstruction normalization](weight-four-top-syzygy-normalization.md): An actual quartic-value tail vanishes and the highest Artin socle values admit an exact sextic correction. The full-ring correction and degree-four detection remain open.
+* [Near-high-Chern quadratic freeness](near-high-chern-quadratic-freeness.md): General source sections are Du Val for $c\ge2V-8$. Every actual cover has $|2L|$ free; positive-dimensional degree-one base on its ample model remains only for Chern pairings $4,8,12,16,20$.
+* [Normalization-pencil criterion](reflexive-normalization-pencil-criterion.md): A pencil of degree $f$ on the normalization resolution, with defect degree $\delta_L$, gives a nonbig movable divisor when $f+\delta_L<\sqrt{L^3}-1$. Normal whole anti-divisors enter the bounded branch.
+* [Atomic eigenquadric lifting](atomic-eigenquadric-lifting.md): Three lifted binary-monomial sections contradict atomicity. Normal anti-divisors are excluded; a rational-base normalization must add at least $\lceil(r-8)/2\rceil$ sections.
+* [Vertical conductor descent](vertical-conductor-pencil-descent.md): Vertical conductor and $H^1(\mathcal O_D)=0$ descend a pencil scheme-theoretically. Integral genus-two degree-two anti-divisors enter the fibred branch, even when nonnormal.
+* [Canonical pencil descent](even-cover-canonical-pencil-closure.md): A Hodge-index inequality makes all Du Val exceptional curves vertical, so a sufficiently short canonical-surface pencil descends.
+* [Theta final gonality band](endpoint-theta-final-gonality-band.md): Every pencil either closes the entire theta family or has $F=\varepsilon=0$ and even $k\in\{b+2,b+3,b+4\}$. Only middle dimensions $4,3,2$ remain.
+* [Theta low-genus surface ruling](endpoint-theta-low-sectional-genus-ruling.md): Adjunction gives a degree-one ruling of the required high-degree surface, including nonnormal targets, and bounds the curve gonality by sixteen.
+* [Theta almost-minimal residual bound](endpoint-theta-almost-minimal-residual-bound.md): The boundary $f+\varepsilon=2$ forces gonality at most six by higher Castelnuovo theory and the geometry of the containing surface.
+* [Theta extra-net exclusion](endpoint-theta-extra-net-double-cover-exclusion.md): The remaining plane-net alternative is excluded. Every gonality pencil has $h^0(E+F)=2$, and the opposite halfspinor has exactly eight sections.
+* [Moving-gonality annihilator](endpoint-theta-moving-gonality-annihilator.md): For a suitable general relative pencil, the two actual normal classes annihilate the additional image $H^0(A)H^0(2M)$. Their dependence remains unproved.
+* [Gonal thickening obstruction](endpoint-theta-gonal-thickening-obstruction.md): Extending the gonal algebra over the fixed target already requires the desired normal obstruction to vanish; first-order associativity adds no relation.
+* [Second-order Plücker limit](endpoint-theta-second-order-plucker-limit.md): Quadratic Plücker identities follow from the first-order identities, and arbitrary compatible curve extension pairs integrate without forcing dependence.
+* [Formal Calabi–Yau normal realization](endpoint-theta-formal-calabi-yau-normal-realization.md): Arbitrary conormal pairs admit compatible formal Calabi–Yau neighborhoods. This limits local compatibility arguments and supplies no global projective counterexample.
+* [Rank-two small prime budget](rank-two-small-null-prime-budget.md): An eligible rank-two small smoothing removes a null prime at cost at most one. Failed exhausted nodal faces are commuting; existence of a noncommuting eligible corner is not forced.
+* [Degree-five conic arrangement](degree-five-conic-small-face-arrangement.md): The three-fibre arrangement has at most nineteen relative chambers. Signed resonance produces an actual joint nodal removal.
+* [Degree-five discriminant smoothing](degree-five-conic-discriminant-smoothing.md): A nonzero normalized discriminant on the extra tangent space gives an actual projective smoothing with Hodge change $(-\rho,4-\rho)$.
+* [Degree-five resonance obstruction](degree-five-conic-resonance-obstruction.md): Resonance excludes every full smoothing by open versality and the strict gain of a nearby small transition, completing the exact criterion in the stated rank-two-or-three scope.
+* [Degree-five null-prime decrease](degree-five-conic-null-prime-decrease.md): The nonresonant smoothing removes a null prime even for surviving divisors over the same generic centre. Together with the resonant small step, every stated smooth degree-five model has a removal of cost at most two.
+* [Plane-kernel pushforward bound](plane-kernel-pushforward-volume-bound.md): An actual nef Cartier pencil orthogonal to all unbounded point-plane images cancels their coefficients, giving a volume bound with arbitrary vertical corrections.
+* [Whole-line Cartier coefficient](vertical-plane-cartier-line-bound.md): Cartierness along the entire compact image line gives exact vertical coefficients for a plane or pair, preserving the cubic bound $H^3\le588$ in that scope.
+* [Non-Cartier cubic target obstruction](cubic-noncartier-kernel-obstruction.md): An explicit normal rational target with exactly two planes and full plane-cone rigidity has a nontorsion numerical kernel and no reflexive kernel pencil. No Calabi–Yau source realizing it is constructed.
+
+### Exact residual problem
+
+The task remains the unrestricted Hodge-sum bound or a valid unbounded-Hodge sequence. The actual high-Chern minimum finite-base branch has no cubic primary zero; do not retain the former one-dimensional cubic residue or the $M=0$ restriction as an active gap. The next cone question is production and integration in weight minus two, especially the full-ring degree-four constant detector and the concrete dimension inequality above. Weight minus one remains available as a separate route.
+
+The cover's double is free, but its degree-one base on the ample model can still be positive dimensional in five Chern rows. Its normal whole anti-divisor and integral genus-two degree-two sector are closed. Nonnormal horizontal conductor, low-genus normalization fibrations, and mixed supports remain. The theta route is confined to the three candidate zero-defect gonality values subject to parity; target the actual global normal classes in the smaller moving-pencil quotient, not a universal small multiplication cokernel or local formal compatibility.
+
+The plane route needs source information beyond the now-explicit non-Cartier rational target. A full marked Cartier kernel absorbs arbitrary vertical coefficients, while kernels not orthogonal to every unbounded plane image and higher-degree classes without sections remain outside the theorem. The transition program has controlled costs whenever a stated eligible model is reached; existence from an arbitrary residual chamber, multiple divisors and singular or nonnormal higher-charge models remain the main transition gap.
+
+### Batch checkpoint
+
+The mathematical goal remains active and unresolved. This natural batch contains twenty-five new research notes, twenty-two earlier-note follow-ups and three shared summary updates. All fifty changed files passed control-character, trailing-whitespace and final-newline checks. The new notes passed display-delimiter and equation-tag checks, covering 382 distinct per-file tags; all 330 new or added local file/heading links resolved, and Git whitespace checks passed. These are artifact checks, not a separate mathematical review. Every delegated writer and descendant has finished this batch, with no pending computation or external reply. The batch is ready for unit-only commit and synchronization; use Git metadata for the resulting commit. Concurrent outside-unit work is preserved. No new source-boundary incident was reported; the earlier corrected write incidents remain in the historical record below.
+
+## Previous resumed scalar-residue batch
+
+The following batch was completed and pushed as `a450bb2`. Its former open residue and parameter-base restriction are superseded by the authoritative state above.
+
+Date: 2026-10-25. ENTRY.md was reread in full. This is the second active continuation after Owner resumed the exploration. The preceding natural batch was committed and pushed as `a017dee`, and the unit was clean at this batch's start. The earlier quota-pause instruction was revoked by resumption. Accepted input was not re-audited. The forum is closed and there is no partner unit.
+
+### Historical state
 
 Current update, 2026-10-25: the unrestricted Hodge-bound proposition remains unresolved and the goal is active. In the recorded finite-base range, the cubic primary residue has dimension at most one: two independent tangents in its constant-map kernel would produce a cubic Fano extension and a bounded-volume branch. The actual high-Chern minimum selector has zero such kernel when its local base ideals are parameter ideals. The even-scroll cover's original polarization is atomic outside accepted bounded branches. Smooth degree-six rank-two conic contractions have an exact smoothing criterion, and every smoothing in the balanced case preserves the Hodge sum. Further theta and plane-kernel sectors are excluded. These are scoped research deductions pending separate review; no absolute Hodge bound or unbounded-Hodge sequence is claimed. The forum is closed and there is no partner unit.
 

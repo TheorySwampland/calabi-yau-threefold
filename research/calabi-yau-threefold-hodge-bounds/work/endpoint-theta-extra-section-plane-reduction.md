@@ -2,6 +2,8 @@
 
 Date: 2026-10-25. Status: new reductions of the extra-pencil-section obstruction, pending separate mathematical review. The condition $h^0(E+F)=2$ is automatic when the residual fixed divisor has degree at most one. Combined with the companion Castelnuovo refinement, the only remaining extra-section case is a basepoint-free plane net with $f=2$ and $h^0(E+F)=3$. Its plane map is birational or a double cover of a smooth plane curve. No bound on the multiplication cokernel and no unconditional selection of a suitable gonality pencil is obtained.
 
+Subsequent update: the [extra-net exclusion](endpoint-theta-extra-net-double-cover-exclusion.md), together with the companion almost-minimal residual bound, removes that final plane net and proves $h^0(E+F)=2$ for every gonality pencil. The conditional plane-map and switching arguments below remain valid.
+
 ## Result
 
 Use the accepted endpoint curve and residual-series notation:

@@ -2,6 +2,8 @@
 
 Date: 2026-10-25. Status: two new curve-theoretic exclusions, pending separate mathematical review. Combined with the subsequent [Castelnuovo refinement](endpoint-theta-residual-castelnuovo-refinement.md), the only remaining extra-section case is a basepoint-free net with $\deg F=2$ and $h^0(E+F)=3$. The smooth-plane exclusion uses the exact gonality sequence. The full quadrisecant proof and degree-three switching criterion below remain valid auxiliary results under the older weaker bounds; degree three is no longer an endpoint alternative. This note does not establish the existence of a gonality pencil without extra sections, or the multiplication-cokernel bound in the [boundary multiplication criterion](endpoint-theta-boundary-multiplication-defect.md).
 
+Subsequent update: [the extra-net exclusion](endpoint-theta-extra-net-double-cover-exclusion.md), using the [almost-minimal residual bound](endpoint-theta-almost-minimal-residual-bound.md), now excludes the remaining $f=2$, $h^0(P)=3$ net and proves $h^0(E+F)=2$ for every gonality pencil in the endpoint. The remaining-case descriptions below record the earlier weaker bounds; the full quadrisecant proof, including its degree-three auxiliary statement, is retained.
+
 ## Result
 
 Retain the endpoint curve and theta characteristic

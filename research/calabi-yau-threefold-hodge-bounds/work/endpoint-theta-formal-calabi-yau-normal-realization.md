@@ -1,0 +1,204 @@
+# Endpoint theta formal Calabi–Yau normal realization
+
+Date: 2026-10-25. Status: a new formal realization theorem and a comparison of first-order Gaussian constraints, pending separate mathematical review. Arbitrary conormal classes of a theta curve can be integrated into a formal Calabi–Yau threefold neighborhood while preserving its two common hyperplane equations. The corresponding Lazarsfeld–Mukai bundle retains its canonical determinant and wedge identity. This shows why local higher integrability, rank-two self-duality, and that wedge identity do not themselves force dependence of the two normal classes. No proper projective Calabi–Yau threefold is constructed.
+
+## Formal realization theorem
+
+Let $C$ be a smooth complex projective curve with a line bundle $A$ and a fixed isomorphism $A^2\simeq K_C$. Put
+
+$$
+N=A\otimes\mathbf C^2.
+$$
+
+For any pair
+
+$$
+\kappa_1,\kappa_2\in H^1(C,T_C\otimes A^{-1}),
+\tag{1}
+$$
+
+there is a smooth formal threefold $\widehat X$ supported on $C$, an invertible sheaf $\widehat H$ on it, and two global sections $x,y$ of $\widehat H$, with the following properties:
+
+* $\widehat H|_C=A$, and $(x,y)$ is the ideal of $C$ and is a regular sequence.
+* The normal bundle is $N_{C/\widehat X}=A\oplus A$.
+* The canonical bundle of $\widehat X$ has a specified nowhere-vanishing formal three-form.
+* The two components of the conormal extension of $C$ in $\widehat X$ are the prescribed classes in (1).
+
+The theorem concerns a formal neighborhood. It asserts neither algebraization nor properness, and it does not assert that every section of $A$ extends to a global formal section of $\widehat H$.
+
+## A volume-preserving lift of a conormal cocycle
+
+Start with the formal completion of $\operatorname{Tot}(N)$ along its zero section. The identity $\det N=K_C$ gives its natural nonvanishing three-form $\Omega$.
+
+Locally choose a curve coordinate $z$ and a frame $e$ of $A$ compatible with $e^2=dz$. Let $x,y$ be the two fibre coefficients in this frame. Then
+
+$$
+\Omega=dz\wedge dx\wedge dy.
+$$
+
+A section of $T_C\otimes N^*$ is represented by a tangential homogeneous linear expression
+
+$$
+a(z,x,y)\frac\partial{\partial z},
+\qquad a=\alpha(z)x+\beta(z)y.
+$$
+
+Let $\mathsf E=x\partial_x+y\partial_y$ be the fibre Euler field. Define
+
+$$
+\boxed{V_a=a\partial_z-\frac{\partial_z a}{3}\mathsf E.}
+\tag{2}
+$$
+
+This definition is invariant under compatible coordinate and frame changes. For example, if $z'=\varphi(z)$ and $x'=(\varphi')^{-1/2}x$, $y'=(\varphi')^{-1/2}y$, then the tangential coefficient becomes $a'=\varphi'a$. The Euler coefficient acquires the correction $-a\varphi''/(2\varphi')$, exactly the correction obtained from $-\partial_{z'}a'/3$. Thus (2) defines a global additive lift on any open subset of $C$. The local compatible choices can be made analytically or étale locally, and the formula descends because of this invariance.
+
+The field raises the ideal-adic filtration: its tangential coefficient has fibre degree one and its normal coefficient has fibre degree two. Consequently $\exp(V_a)$ is a well-defined formal automorphism fixing $C$ and inducing the identity on $I_C/I_C^2$.
+
+Two exact identities are crucial:
+
+$$
+\operatorname{div}_{\Omega}V_a
+=\partial_z a+3\left(-\frac{\partial_z a}{3}\right)=0,
+\qquad V_a(x/y)=0.
+\tag{3}
+$$
+
+The first implies $\exp(V_a)^*\Omega=\Omega$ to all orders. The second is stronger than preservation of the zero section: the two fibre coordinates change by one common formal unit,
+
+$$
+\exp(V_a)^*x=u_a x,\qquad
+\exp(V_a)^*y=u_a y,
+\qquad u_a\equiv1\pmod{I_C}.
+\tag{4}
+$$
+
+This preserves the two equations as sections of a common line bundle.
+
+Choose two affine opens covering $C$. Their intersection is affine, and Čech cohomology for this cover represents every class in $H^1(T_C\otimes N^*)$. Represent the pair (1) by one overlap section $a$. Glue the two split formal neighborhoods by $\exp(V_a)$, composed with their original bundle transition. There is no triple-overlap cocycle condition for this two-open gluing.
+
+Equation (3) glues the volume forms. Equation (4) glues the line bundles carrying the two tautological sections, giving $\widehat H$ and its global pair $x,y$. The automorphism is the identity on the conormal bundle, so that bundle remains $N^*$. Its first-order displacement of base functions is exactly $a$, giving the prescribed extension class. This proves the theorem.
+
+## The actual rank-two identities survive the construction
+
+The same construction retains the formal counterpart of the global bundle used in the [normal Gaussian factorization](endpoint-theta-normal-gaussian-factorization.md#the-actual-surface-bundle-exists-globally).
+
+Blow up $C$ in $\widehat X$. Its exceptional divisor is
+
+$$
+R=C\times\mathbf P^1,
+\qquad \mathcal O_R(R)=p_C^*A\otimes\mathcal O_{\mathbf P^1}(-1),
+\qquad K_{\operatorname{Bl}_C\widehat X}=R.
+\tag{5}
+$$
+
+The ratio $x:y$ gives the formal pencil of surfaces. For any basepoint-free pencil $E$ on $C$, generated by $f,g$, form
+
+$$
+0\longrightarrow\mathcal F\longrightarrow\mathcal O^2
+\longrightarrow j_*p_C^*E\longrightarrow0,
+\qquad \mathcal V=\mathcal F^*.
+\tag{6}
+$$
+
+This is a locally free rank-two elementary transform. It has two specified global sections and
+
+$$
+\det\mathcal V=\mathcal O(R)=K_{\operatorname{Bl}_C\widehat X},
+\qquad \mathcal V\simeq\mathcal V^*\otimes K_{\operatorname{Bl}_C\widehat X}.
+\tag{7}
+$$
+
+Their wedge is the exceptional section cutting out $R$. A general linear combination has zero scheme equal to the union of exceptional $\mathbf P^1$ fibres over one divisor of the pencil $|E|$. Locally this follows by presenting the transform with generators given by the pencil syzygy and the exceptional equation: a section vanishes where that equation and one linear combination of $f,g$ vanish.
+
+These identities hold for every prescribed pair (1). They therefore do not force a relation between the two conormal classes. The conclusion includes the full formal Calabi–Yau condition, the common hyperplane pencil, the bundle's canonical determinant, its rank-two duality, and the wedge identity; it does not include global cohomology of a proper threefold.
+
+## What the first-order linear sections add
+
+There is a potentially stronger-looking first-order condition obtained by requiring all sections of $A$ to lift to $\widehat H$ on the first infinitesimal neighborhood. In the endpoint situation, it is exactly the existing mixed Gaussian condition.
+
+For one component $\kappa$ of (1), the obstruction to lifting $s\in H^0(A)$ is in $H^1(\mathcal O_C)$. With the gluing convention in (2), its local differential expression is
+
+$$
+a\,\partial_z s+\frac{\partial_z a}{3}s.
+\tag{8}
+$$
+
+The second term comes from the inverse common unit used to identify the frames of $\widehat H$ in (4). Pairing (8) with $u\in H^0(K_C)$ by Serre duality and integrating the derivative term by parts gives, up to the sign of the Čech convention,
+
+$$
+\left\langle\kappa,\frac{2u\,ds-s\,du}{3}\right\rangle.
+\tag{9}
+$$
+
+The weighted expression is independent of the frame of $A$, because $K_C=A^2$. It defines a map on the entire tensor product:
+
+$$
+G:H^0(A)\otimes H^0(2A)\longrightarrow H^0(5A),
+\qquad G(s,u)=2u\,ds-s\,du.
+\tag{10}
+$$
+
+Hence all sections lift to first order precisely when $\kappa$ annihilates $\operatorname{im}G$.
+
+Assume now the endpoint's degree-two normal generation,
+
+$$
+\operatorname{Sym}^2H^0(A)\twoheadrightarrow H^0(2A).
+\tag{11}
+$$
+
+Let $\gamma_{A,K_C}$ be the mixed Gaussian map used in the preceding note, defined on the kernel of multiplication $H^0(A)\otimes H^0(K_C)\to H^0(A+K_C)$. Then
+
+$$
+\boxed{\operatorname{im}G=\operatorname{im}\gamma_{A,K_C}.}
+\tag{12}
+$$
+
+For one inclusion, differentiating a relation $\sum s_i u_i=0$ gives
+
+$$
+\sum G(s_i,u_i)=-3\sum s_i\,du_i
+=-3\gamma_{A,K_C}\left(\sum s_i\otimes u_i\right).
+$$
+
+For the reverse inclusion, (11) reduces to $u=bc$. Both tensors
+
+$$
+s\otimes bc-b\otimes sc,
+\qquad s\otimes bc-c\otimes sb
+$$
+
+are multiplication relations, and direct differentiation gives
+
+$$
+G(s,bc)
+=-\gamma_{A,K_C}(s\otimes bc-b\otimes sc)
+ -\gamma_{A,K_C}(s\otimes bc-c\otimes sb).
+\tag{13}
+$$
+
+Thus the extra volume-compatible expression (10) does not cut down the allowed normal space beyond the mixed Gaussian cokernel already retained in the actual normal-class problem.
+
+## Scope for the theta obstruction
+
+For $P=E+F$ and $M=A-P$, the earlier factorization identifies the two theta normal classes as
+
+$$
+\eta_i=\rho_P\kappa_i=j_P^*\kappa_i,
+\qquad
+\rho_P=f'\,dg'-g'\,df'.
+\tag{14}
+$$
+
+Multiplication by $\rho_P$ gives a surjection
+
+$$
+H^1(-3A)\longrightarrow H^1(2P-A):
+\tag{15}
+$$
+
+its Serre-dual map is multiplication by the nonzero section $\rho_P$ from $H^0(3A-2P)$ into $H^0(5A)$, which is injective on the integral curve. Thus arbitrary pairs of first-order pencil obstruction classes can be realized by the formal theorem before imposing linear-section lifting.
+
+If one additionally chooses the $\kappa_i$ in the annihilator of the mixed Gaussian image, (12) ensures that every section of $A$ lifts to first order in the formal model. The formal Calabi–Yau neighborhood, the common hyperplane equations, and the bundle identities (7) still exist to all orders. This does not imply that those lifted sections extend to all higher orders: that is a separate projective extension problem.
+
+The missing constraint cannot therefore be obtained merely by asking that the two normal directions integrate into a Calabi–Yau neighborhood or that the elementary transform have its canonical determinant and wedge. To prove $\dim\langle\eta_1,\eta_2\rangle\le1$, one must still use a further condition such as higher-order extension of the full ambient linear series, algebraization with the actual projective section ring, or another global restriction on the proper threefold. No such dependence, full-family rank-six conclusion, or Hodge bound is proved here.

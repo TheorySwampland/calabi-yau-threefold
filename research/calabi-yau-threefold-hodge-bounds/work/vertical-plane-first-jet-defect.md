@@ -133,3 +133,9 @@ The actual theorem (5) confines the smooth reduced vertical-line sector to finit
 The local model does not impose the six-coordinate rank-six quadric relation, the bounded complete-intersection threefold target, the global minimum-selector condition, or the Calabi–Yau compactification. It is therefore neither a counterexample to the desired global bound nor a construction of an admissible Calabi–Yau sequence. It identifies the remaining requirement: global control of the higher point-supported base structure at the finitely many first-jet defect points, or a geometric restriction on which target plane valuations that structure can induce.
 
 In particular, curve normal-bundle generation and finite covering degree alone do not close the at-most-twenty-two affected-plane sector of [the positive-spectrum theorem](plane-positive-spectrum-volume-bound.md#residual-boundary).
+
+## Global continuation
+
+The [whole-line Cartier theorem](vertical-plane-cartier-line-bound.md) supplies additional global information absent from the local calculation. If a supporting plane is Cartier near the entire compact image line, its vertical coefficient is exactly $(A-1)q_F$; for the Cartier sum of both maximal planes it is $(A-2)q_F$. The proof uses source atomicity and the full transverse exceptional intersection matrix, so it tolerates the higher point structure left uncontrolled here. Cartier behavior only at the eventual slice point is insufficient.
+
+There is also a separate cancellation mechanism: [a nef Cartier pencil class orthogonal to all point-plane images](plane-kernel-pushforward-volume-bound.md) pairs with the pushed-forward source polarization without any unbounded plane term. This bounds the pencil degree and original selector volume even if individual vertical plane corrections are not estimated first. Both statements require their additional target hypotheses; the local model (6)–(11) is not a counterexample to either theorem.
