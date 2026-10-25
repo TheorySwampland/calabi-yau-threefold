@@ -2,10 +2,29 @@
 
 The task instruction is [ENTRY.md](ENTRY.md), which must be read in full when resuming. The fixed mathematical target is [Physics Atlas #2](input/02-calabi-yau-threefold-hodge-bounds.md).
 
-Current update, 2026-10-25: the unrestricted Hodge-bound proposition remains unresolved and the goal is active. The actual minimum-selector range $c_2(X)H\ge2H^3-8$ is now volume bounded by $H^3\le254016$, including positive-dimensional base; the sharper high-Chern bound is $91809$. This closes every source of the established even-scroll cover and the earlier high-Chern projection branch. A potentially unbounded source must therefore have $c_2(X)H\le2H^3-12$. New conic and nodal transition criteria still apply in that lower-Chern range. The cone, cover, and plane results recorded alongside the volume theorem remain useful scoped mechanisms, without supplying the missing lower-Chern source argument. All new deductions await separate mathematical review. The forum is closed and there is no partner unit.
+Current update, 2026-10-25: the unrestricted Hodge-bound proposition remains unresolved and the goal is active. The actual minimum selector now has a normal Du Val general section in every Chern range. If $V=H^3$ and $d=\max\{0,(2V-c_2(X)H)/4\}$, the new parameterized theorem gives $V\le81(d+12)^2$, together with a sharper explicit function. Thus every bounded negative Chern gap is volume bounded, and any unbounded-volume sequence must have $d\ge\sqrt V/9-12\to\infty$. The earlier range $c_2(X)H\ge2V-8$ improves to $V\le10112$. General-section normality is no longer an unresolved source assumption. The remaining problem is geometric control when the negative gap grows. All new deductions await separate mathematical review. The forum is closed and there is no partner unit.
 
 * [Current result](output/result.md): strongest supported conclusions and remaining obstruction.
 * [Continuation record](work/continuation.md): research direction, status, and next action.
+
+* [General-section normality](work/all-chern-canonical-section-normality.md): The actual minimum selector has a normal Du Val general section and a free double in every Chern row.
+* [Parameterized moving volume](work/parameterized-canonical-moving-volume-bound.md): Proves $V\le F(d)\le81(d+12)^2$, with exact initial caps $6927$, $8761$ and $10112$.
+* [Linear pencil transfer](work/minimum-selector-linear-pencil-transfer.md): Minimum volume gives $V\le4f$ for a section pencil and $3V\le16k+4\beta$ for a moving-curve pencil.
+* [Parameterized doubled pencil](work/parameterized-double-pencil-section-bound.md): Controls $h^0(2E)$ for arbitrary discrepancy parameter using a linear gonality threshold and the proved quadratic-hull cases.
+* [Low-Chern ring interface](work/low-chern-quartic-ring-interface.md): Bounds primitive quartics by $3\lfloor4(d+10)/5\rfloor$; generator and relation weights are at most four and twelve.
+* [Lower-Chern rank-six budget](work/lower-chern-rank-six-deficit-budget.md): Produces genuine rank six in a fixed ratio above one and retains the growing target budget and point charge in its stated free-system scope.
+* [Semismall cotangent index](work/nef-semismall-cotangent-index-bound.md): Extends the Nakano ranges and gives explicit source tangent counts for a semismall nef polarization.
+* [Free-slice tangent cutoff](work/free-slice-negative-tangent-cutoff.md): A small contraction and the free double give source negative-tangent vanishing in every weight at most minus three when $c_2H<2V$.
+* [Syzygy production barrier](work/quadratic-constant-syzygy-production-barrier.md): Actual quadratic constants must satisfy conormal relations; nonminimal high multiples show that a low Chern ratio and many quadrics do not force tangents.
+* [Numerical minimum obstruction](work/minimum-volume-wall-obstruction.md): A general Wall-compatible construction has a unique primitive interior minimum and fixed Chern degree with unbounded rank; no projective CY realization is supplied.
+* [Normal-conic smoothing](work/normal-conic-free-smoothing.md): A sole normal Du Val conic exceptional divisor of cube at most four admits full projective smoothing with Hodge loss at most four.
+* [Unit-section smoothing](work/unit-free-section-smoothing.md): A nonzero free perturbation value smooths each dissident hypersurface germ for every integration, including singular conic cases.
+* [Fibre attachment transversality](work/reduced-fibre-attachment-transversality.md): Fibre cohomology forces a reduced intersection of length one; singular-fibre and repeated attachments remain distinct.
+* [Flop conductor cost](work/ordinary-flop-centre-conductor-cost.md): The centre's normalization defect bounds the cumulative cubic cost of outside ordinary flops; a smooth centre forces intersection one.
+* [Degree-seven attachment repair](work/degree-seven-node-attachment-neutral-repair.md): An explicitly assumed two-ODP face permits a neutral two-step divisor removal with total Hodge change $(-2,+2)$.
+* [Horizontal conductor descent](work/horizontal-conductor-pencil-descent.md): Generic compatibility in the full horizontal conductor algebra is necessary and sufficient for pencil descent under the stated cohomological hypotheses.
+* [slc section freeness](work/slc-section-cubic-freeness.md): The weaker slc section interface already gives free $nH$ for every $n\ge3$ and ring bounds six and sixteen.
+* [Alternate Albanese threshold](work/negative-gap-normal-section-threshold.md): Retains the earlier fractional normality criterion as an independent argument, superseded for the actual source by general-section vanishing.
 
 * [Canonical moving-volume bound](work/canonical-moving-volume-bound.md): The actual minimum selector has volume at most 91809 for $J\ge0$ and at most 254016 for $J\ge-2$, with arbitrary base dimension.
 * [Almost-theta gonality bound](work/almost-theta-moving-curve-gonality-bound.md): A complete free birational curve series with the stated bounded effective canonical discrepancy has gonality at most 299 or 499.

@@ -344,3 +344,5 @@ $$
 $$
 
 The absence of generic order-two base curves now includes curves of $L$-degree zero. General Du Val hypersurfaces have multiplicity at most two, so the complete base ideal also has point order at most two. These order statements do not control base-scheme thickness or prove freeness. The remaining problem is the large-volume regular canonical section with no free small-genus pencil, together with possible order-one base curves and isolated base points.
+
+The [all-Chern source continuation](all-chern-canonical-section-normality.md) now verifies this theorem’s irregularity and canonical-section hypotheses for a general actual minimum-selector divisor in every Chern row. Its moving-resolution vanishing and direct adjunction argument remove the high-Chern restriction from the source application above; the local conductor theorem itself is unchanged.

@@ -219,3 +219,5 @@ The [source-base and cover-ramification continuation](source-base-curve-cover-ra
 ## Subsequent volume closure
 
 The [canonical moving-volume theorem](canonical-moving-volume-bound.md) now uses this actual near-high-Chern Du Val interface, together with an almost-theta moving curve and a direct pencil transfer, to prove $H^3\le254016$ whenever $c_2(X)H\ge2H^3-8$. It allows positive-dimensional base and does not infer that $|H|$ is free. Thus the two added source rows and every established even-scroll-cover source are volume bounded, pending separate review.
+
+The [all-Chern canonical-section theorem](all-chern-canonical-section-normality.md) now removes the Chern restriction from this source interface: for the actual minimum selector with $V\ge730$, a general section is normal Du Val and $|2H|$ is free in every row. Vanishing on the resolved free big moving system gives normalization irregularity zero, and adjunction supplies the required canonical-section equality. The earlier threshold and cover statements remain valid special cases.

@@ -16,6 +16,170 @@ The current literature input remains consistent with the supplied open status. [
 
 ## Current continuation
 
+Current update, 2026-10-25: the unrestricted Hodge-bound proposition remains unresolved and the goal is active. The actual minimum selector now has a normal Du Val general section in every Chern range. If $V=H^3$ and $d=\max\{0,(2V-c_2(X)H)/4\}$, the new parameterized theorem gives $V\le81(d+12)^2$, together with a sharper explicit function. Thus every bounded negative Chern gap is volume bounded, and any unbounded-volume sequence must have $d\ge\sqrt V/9-12\to\infty$. The earlier range $c_2(X)H\ge2V-8$ improves to $V\le10112$. General-section normality is no longer an unresolved source assumption. The remaining problem is geometric control when the negative gap grows. All new deductions await separate mathematical review. The forum is closed and there is no partner unit.
+
+### General section
+
+Let $H$ be the actual integral nef-big minimum positive-volume movable selector on a smooth strict projective Calabi–Yau threefold with no fibred smooth flop model. Put
+
+$$
+V=H^3,\qquad r=h^0(X,H),\qquad
+J=\frac{c_2(X)H-2V}{4}=3r-V,\qquad d=\max\{0,-J\}.
+$$
+
+For $V\ge730$, the [general-section theorem](../work/all-chern-canonical-section-normality.md) proves that a general actual $S\in|H|$ and its full-ring ample-model counterpart are normal Du Val, with
+
+$$
+q(\widetilde S)=0,\qquad p_g(\widetilde S)=r-1,\qquad
+K_{\widetilde S}^2=V,
+$$
+
+and birational complete canonical map. It also proves that $|2H|$ is free. These assertions impose no additional Chern inequality.
+
+The new argument resolves the original complete system as $\pi^*H=M+F$ on a smooth threefold $W$, where $M$ is free and big and $F$ is exceptional. Kawamata–Viehweg vanishing gives $H^1(T,\mathcal O_T)=0$ for a smooth general $T\in|M|$. Writing $K_W=E$ with $E$ effective and exceptional, division by the fixed part and extension across codimension two identify $H^0(W,K_W+M)$ with $H^0(X,H)$. Adjunction then gives $p_g(T)=r-1$ and the birational canonical map. Together with the established slc source construction, these equalities verify the hypotheses of the existing conductor normality theorem. The earlier [Albanese threshold argument](../work/negative-gap-normal-section-threshold.md) remains an independent restricted derivation; its numerical threshold is no longer required.
+
+### Parameterized volume
+
+The [parameterized moving-volume theorem](../work/parameterized-canonical-moving-volume-bound.md) proves
+
+$$
+\boxed{V\le F(d)\le81(d+12)^2.}
+$$
+
+Here, for $s=d+12$,
+
+$$
+a_s=\left\lceil\frac{5s}{2}\right\rceil-9,\quad
+L_s=\left\lceil\frac{10a_s}{3}\right\rceil,\quad
+h_s=\left\lfloor\frac{L_s}{2}\right\rfloor+s-1,
+$$
+
+$$
+B_s=h_s(h_s+1)+L_s+7s-11,\qquad F(d)=3B_{d+12}+d+12.
+$$
+
+The first bounds are:
+
+| Chern range | Volume bound |
+| --- | --- |
+| $J\ge0$ | $V\le6927$ |
+| $J=-1$ | $V\le8761$ |
+| $J=-2$ | $V\le10112$ |
+
+The theorem includes positive-dimensional base, point base and null fixed components. The previously treated even-scroll source and high-Chern projection source remain bounded, now with the improved common cap $10112$. The accepted bounded-degree birational transfer gives Hodge boundedness in every source branch with bounded $d$.
+
+On the canonical moving resolution, the defect satisfies $\beta=V-M^2\le10-J$. Its general moving curve has a complete free birational series $A$ with
+
+$$
+h^0(A)=b+2,\qquad \deg A=3b+c,\qquad
+K_C=2A+D_0,\qquad \deg D_0=2t,\qquad c+t\le d+12.
+$$
+
+Retaining this coupled discrepancy bound makes the actual Petri quotient controllable by the single parameter $s$. The [parameterized doubled-pencil theorem](../work/parameterized-double-pencil-section-bound.md) then keeps the final residual quadratic-hull argument within its already proved cases. For $b>B_s$, it gives gonality $k\le10a_s-1$.
+
+The second new step is the [minimum-specific pencil transfer](../work/minimum-selector-linear-pencil-transfer.md). Every rational pencil of carried degree $f$ on a resolution of the actual normal section satisfies $V\le4f$. Otherwise its ambient rank-two kernel would produce a nonzero integral movable divisor of $H^2$-degree below $V$, contradicting the actual minimum. Combining this with the surface Lazarsfeld–Mukai kernel gives
+
+$$
+\boxed{3V\le16k+4\beta.}
+$$
+
+The large-section alternative is therefore impossible, leaving $b\le B_s$ and the stated bound. No minimum property for $2H$, an auxiliary cover, or a new polarization is used.
+
+### Section ring
+
+The [quartic-ring interface](../work/low-chern-quartic-ring-interface.md) extends the actual full-ring tools to every Chern row. Both $|2H|$ and $|3H|$ are free, and the full section ring is generated in degrees at most four. For the entire canonical fixed scheme $Z$, including null components and multiplicities, it proves
+
+$$
+h^1(Z,\mathcal O_Z)\le\left\lfloor\frac{4\beta}{5}\right\rfloor,\qquad
+q_4:=\dim\frac{R_4}{R_1R_3+R_2R_2}
+\le3\left\lfloor\frac{4\beta}{5}\right\rfloor
+\le3\left\lfloor\frac{4(d+10)}5\right\rfloor.
+$$
+
+The full ring is a module over $\mathbf C[R_1,R_2,R_3]$ generated by the unit and at most $q_4$ quartics. That cubic model has an ample Cartier degree-one bundle; its normalization quotient twisted by four is generated by at most $q_4$ sections. A multiplication-table presentation has relation weights at most twelve, hence $T_R^1(-m)=0$ for $m>12$. These statements do not bound the support degree of the normalization quotient, its obstruction groups, or the cost of lifting a deformation.
+
+The separate [slc section theorem](../work/slc-section-cubic-freeness.md) proves freeness of every $nH$ for $n\ge3$ before using normality. Its coarser generation and relation bounds, six and sixteen, remain a general interface under those weaker hypotheses.
+
+### Low-Chern projection and deformation
+
+The [rank-six deficit theorem](../work/lower-chern-rank-six-deficit-budget.md) produces genuine rank-six relations for the original, possibly nonfree minimum selector in every fixed ratio interval $(1+\varepsilon)V\le c_2(X)H<2V$ once $V\ge\max\{730,169/\varepsilon^2\}$. It uses the degree-divisibility criterion to distinguish rank six from rank five. A surface coordinate image is already in the bounded Hodge branch. For a threefold image, the subsequent spinor budget still separately requires free $H$, generically lci positive-degree coordinate base and the stated evaluation condition. Its target budget is now $48+4d$, and it forces point charge at least $c_2(X)H-V-48$. Neither bounded target degree nor bounded point charge follows when $d$ grows.
+
+The [semismall cotangent theorem](../work/nef-semismall-cotangent-index-bound.md) proves the Nakano vanishing ranges for a nef polarization whose contraction has fibres of dimension at most one. If $qH$ is free and $g=h^{2,1}(X)-h^{1,1}(X)$, it yields
+
+$$
+h^1(X,T_X(-qH))
+\ge g-\frac32q^3V-\frac34q\,c_2(X)H
+ +h^1(X,\Omega_X^1(qH)).
+$$
+
+Taking the available free double, $g>15V$ forces an actual weight-minus-two source class when $c_2(X)H<2V$. No argument forces this inequality or integrates that class. This is a source-index alternative, not an absolute Euler bound. The established injection into actual cone tangents retains its exceptional-divisor hypotheses. The [free-slice cutoff](../work/free-slice-negative-tangent-cutoff.md) independently proves
+
+$$
+f:X\to Y\text{ small},\quad c_2(X)H<2V
+\quad\Longrightarrow\quad H^1(X,T_X(-mH))=0\quad(m\ge3),
+$$
+
+using the now available free double. Divisorial contractions retain an explicit null-curve correction. The cutoff concerns the smooth source and does not assert vanishing of every tangent of a singular full cone.
+
+The [syzygy barrier](../work/quadratic-constant-syzygy-production-barrier.md) identifies the actual linear-syzygy and conormal extension conditions on quadratic constants. High multiples of any very ample polarization can have arbitrarily low Chern-to-volume ratio and many quadrics while all negative cone tangents vanish. Those multiples are not minimum selectors. A separate [numerical minimum obstruction](../work/minimum-volume-wall-obstruction.md) satisfies the full primitive interior minimum condition, positive cone boundary, Hodge signature and Wall congruences with fixed $c_2H=12$ and unbounded rank. It is realized only by smooth spin manifolds with an $SU(3)$ structure, not by projective Calabi–Yau threefolds. These two general constructions isolate missing geometric input; neither is a counterexample to the original proposition.
+
+### Conic transition
+
+The [attachment theorem](../work/reduced-fibre-attachment-transversality.md) uses rationality and fibres of dimension at most one to prove that an external contracted curve meets a connected reduced fibre subcurve in a scheme of length one. Where a smooth-centre parameter cuts out the conic fibre, this gives $E\cdot C=1$ and transversality to $E$. It also applies to a double-line fibre when that scheme has only constant global functions. It does not exclude attachment to an already singular fibre or repeated attachment to one original fibre; such flops can leave the clean conic category.
+
+The [normal-conic smoothing theorem](../work/normal-conic-free-smoothing.md) treats an actual reduced-smooth-centre blowup whose entire exceptional locus is one normal rational Du Val conic divisor $E$. For $E^3\le4$, global free-section lifting and integration produce a full projective smoothing, including doubled and singular conic fibres. The [unit-section lemma](../work/unit-free-section-smoothing.md) verifies that a nonzero free value smooths every dissident hypersurface germ for every integration. If $\kappa$ is the sum of the surface ADE ranks, the Hodge-sum change is at least $2\kappa-4\ge-4$.
+
+The sole carried null prime always disappears. With other carried null primes, arbitrary-incidence count decrease is proved when $E^3<4$, or when $E^3=4$ and some discriminant multiplicity is odd. The all-even degree-four case retains full smoothing but not that unrestricted multiple-prime counting conclusion.
+
+The [ordinary-flop conductor budget](../work/ordinary-flop-centre-conductor-cost.md) gives a further centre-sensitive restriction. An outside ordinary flop with $k=E\cdot C$ decreases the centre's Stein algebra by length $(k^3-k)/6$. Starting with normal $E$ and geometrically connected generic fibres over its integral centre, the total loss is bounded by the normalization defect of its centre, so a smooth centre forces $k=1$. It does not by itself exclude singular-fibre attachments. For a primitive degree-seven divisor with an attachment at the old fibre node, the [two-node repair](../work/degree-seven-node-attachment-neutral-repair.md) gives a two-step removal with total Hodge change $(-2,+2)$, conditional on an actual projective contraction of exactly the two resulting curves to ordinary nodes. The required face and ordinary normal bundles are not inferred from the curve diagram.
+
+### General descent
+
+The [horizontal conductor theorem](../work/horizontal-conductor-pencil-descent.md) proves an exact descent criterion for a normalization pencil on an integral projective $S_2$ surface with $H^1(\mathcal O)=0$: it suffices, and is necessary, to descend in the actual local algebra at every horizontal conductor curve. All nilpotent conditions are retained. Vertical conductor and isolated points then add no obstruction. Its conditional applications to arbitrary integral Cartier sections remain useful independently; the actual minimum-selector general section is already normal by the new source theorem.
+
+### Remaining source
+
+The actual nonfibred source now has a normal Du Val section and the complete canonical moving construction in every row. A still unbounded-volume sequence must satisfy
+
+$$
+d\ge\frac{\sqrt V}{9}-12\longrightarrow\infty.
+$$
+
+For $V>11664$, this also gives
+
+$$
+\boxed{0\le c_2(X)H\le2V-\frac49\sqrt V+48.}
+$$
+
+This is a growing absolute gap, not a fixed decrease in the ratio $c_2(X)H/V$. The present theorem permits a gap of order $\sqrt V$ or larger. The quadratic dependence enters through the actual Petri quotient, whose dimension can grow with the canonical moving defect.
+
+The next work should address that growing-defect regime: obtain a stronger geometric constraint on the Petri quotient or canonical base, produce a bounded alternative polarization, or construct a transition with controlled Hodge cost. The region $c_2(X)H\le H^3+48$ also requires a mechanism beyond the present rank-six production. For transition methods, general centre singularities, multiple exceptional divisors and the size of labelled nodal circuits remain relevant. No absolute Hodge bound or valid unbounded Calabi–Yau sequence has been produced.
+
+### Research record
+
+* [General-section normality](../work/all-chern-canonical-section-normality.md): The actual minimum selector has a normal Du Val general section and a free double in every Chern row.
+* [Parameterized moving volume](../work/parameterized-canonical-moving-volume-bound.md): Proves $V\le F(d)\le81(d+12)^2$, with exact initial caps $6927$, $8761$ and $10112$.
+* [Linear pencil transfer](../work/minimum-selector-linear-pencil-transfer.md): Minimum volume gives $V\le4f$ for a section pencil and $3V\le16k+4\beta$ for a moving-curve pencil.
+* [Parameterized doubled pencil](../work/parameterized-double-pencil-section-bound.md): Controls $h^0(2E)$ for arbitrary discrepancy parameter using a linear gonality threshold and the proved quadratic-hull cases.
+* [Low-Chern ring interface](../work/low-chern-quartic-ring-interface.md): Bounds primitive quartics by $3\lfloor4(d+10)/5\rfloor$; generator and relation weights are at most four and twelve.
+* [Lower-Chern rank-six budget](../work/lower-chern-rank-six-deficit-budget.md): Produces genuine rank six in a fixed ratio above one and retains the growing target budget and point charge in its stated free-system scope.
+* [Semismall cotangent index](../work/nef-semismall-cotangent-index-bound.md): Extends the Nakano ranges and gives explicit source tangent counts for a semismall nef polarization.
+* [Free-slice tangent cutoff](../work/free-slice-negative-tangent-cutoff.md): A small contraction and the free double give source negative-tangent vanishing in every weight at most minus three when $c_2H<2V$.
+* [Syzygy production barrier](../work/quadratic-constant-syzygy-production-barrier.md): Actual quadratic constants must satisfy conormal relations; nonminimal high multiples show that a low Chern ratio and many quadrics do not force tangents.
+* [Numerical minimum obstruction](../work/minimum-volume-wall-obstruction.md): A general Wall-compatible construction has a unique primitive interior minimum and fixed Chern degree with unbounded rank; no projective CY realization is supplied.
+* [Normal-conic smoothing](../work/normal-conic-free-smoothing.md): A sole normal Du Val conic exceptional divisor of cube at most four admits full projective smoothing with Hodge loss at most four.
+* [Unit-section smoothing](../work/unit-free-section-smoothing.md): A nonzero free perturbation value smooths each dissident hypersurface germ for every integration, including singular conic cases.
+* [Fibre attachment transversality](../work/reduced-fibre-attachment-transversality.md): Fibre cohomology forces a reduced intersection of length one; singular-fibre and repeated attachments remain distinct.
+* [Flop conductor cost](../work/ordinary-flop-centre-conductor-cost.md): The centre's normalization defect bounds the cumulative cubic cost of outside ordinary flops; a smooth centre forces intersection one.
+* [Degree-seven attachment repair](../work/degree-seven-node-attachment-neutral-repair.md): An explicitly assumed two-ODP face permits a neutral two-step divisor removal with total Hodge change $(-2,+2)$.
+* [Horizontal conductor descent](../work/horizontal-conductor-pencil-descent.md): Generic compatibility in the full horizontal conductor algebra is necessary and sufficient for pencil descent under the stated cohomological hypotheses.
+* [slc section freeness](../work/slc-section-cubic-freeness.md): The weaker slc section interface already gives free $nH$ for every $n\ge3$ and ring bounds six and sixteen.
+* [Alternate Albanese threshold](../work/negative-gap-normal-section-threshold.md): Retains the earlier fractional normality criterion as an independent argument, superseded for the actual source by general-section vanishing.
+
+## Previous bounded-gap continuation
+
+The following records the completed batch `4dadab1`. Its numerical bounds and remaining-normality statements are superseded by the current continuation above.
+
 Current update, 2026-10-25: the unrestricted Hodge-bound proposition remains unresolved and the goal is active. The actual minimum-selector range $c_2(X)H\ge2H^3-8$ is now volume bounded by $H^3\le254016$, including positive-dimensional base; the sharper high-Chern bound is $91809$. This closes every source of the established even-scroll cover and the earlier high-Chern projection branch. A potentially unbounded source must therefore have $c_2(X)H\le2H^3-12$. New conic and nodal transition criteria still apply in that lower-Chern range. The cone, cover, and plane results recorded alongside the volume theorem remain useful scoped mechanisms, without supplying the missing lower-Chern source argument. All new deductions await separate mathematical review. The forum is closed and there is no partner unit.
 
 ### Minimum-selector volume
