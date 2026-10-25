@@ -53,7 +53,7 @@ $$
 3(h^0(2E)-2)\le4h+2\epsilon.
 $$
 
-The complementary small-stabilizer branch gives $h^0(2E)\le h+2z+2$. Failure of the two resulting numerical bounds on the actual moving curve therefore forces an even-degree intermediate map with this isotropic product structure. The argument neither makes that degree two nor bounds the intermediate genus, so the unrestricted $19/10$ source coefficient is unchanged.
+The complementary small-stabilizer branch gives $h^0(2E)\le h+2z+2$. Failure of the two resulting numerical bounds on the actual moving curve therefore forces an even-degree intermediate map with this isotropic product structure. The argument neither makes that degree two nor bounds the intermediate genus, so the unrestricted $19/10$ source coefficient is unchanged. Within the additional odd-gonality sector, direct substitution into the two coupled genus quotients gives an explicit linear deficit cap and the stronger asymptotic ratio $179/95$. In that sector $c\ge2V-40$ forces $V\le729$; the unrestricted estimate remains unchanged.
 
 ### Selected quadratic spinor point
 

@@ -157,3 +157,58 @@ $$
 These follow by substituting the upper bound for $h+\epsilon$ into (4) or (5), respectively, and comparing with the lower bound for $q$ in (12).
 
 Consequently, failure of both numerical inequalities in (13) forces an actual intermediate map $C\to C_F$ of even degree, where $C_F$ is the smooth curve with function field $F$, and forces its product space $W$ to be totally isotropic over $F$. It does not force that even degree to be two, that the extension be Galois, or that $C_F$ have a bounded genus. The remaining case therefore has additional actual cover structure, but no bounded-volume conclusion is inferred from that structure alone.
+
+## The odd-gonality source sector
+
+There is an explicit source consequence when the actual canonical moving curve has odd gonality. Retain $V,c,d$ from the [coupled source theorem](coupled-curve-linear-deficit-bound.md), and put $s=d+12$. If $V\ge730$ and that gonality is odd, then
+
+$$
+\boxed{V\le\max\left\{
+\left\lfloor\frac{100d+1176}{3}\right\rfloor,
+\left\lfloor\frac{760d+7683}{22}\right\rfloor
+\right\}.}
+\tag{14}
+$$
+
+In particular an unbounded sequence within this sector satisfies
+
+$$
+\boxed{\limsup\frac cV\le\frac{179}{95},}
+\qquad
+c\ge2V-40\quad\Longrightarrow\quad V\le729.
+\tag{15}
+$$
+
+Here the numerical Chern implication also assumes odd gonality whenever $V\ge730$; it is not an assertion about every minimum source.
+
+To prove (14), first take the high-gonality case $b>5s$ and $k\ge\max\{24,6w\}$. Odd $k$ makes the extension degree in the second row of (13) odd. Either row implies
+
+$$
+7k\le4b+4c_0+6w-2.
+$$
+
+For the first row, multiply its weaker bound $2k\le b+c_0+2w-1$ by $7/2$ and use $b>5s\ge5w$; the difference from the displayed right side is $(b+c_0)/2-w+3/2>0$. For the second row, discard the nonnegative $13\epsilon$.
+
+Use the two exact higher-Castelnuovo quotients in the coupled theorem. In its quotient-four case, the genus comparison gives
+
+$$
+9b\le12c_0+11w+70a-6.
+$$
+
+In its quotient-five case, odd parity gives
+$\pi_2=\tfrac52k+15a-\tfrac52$, and hence
+
+$$
+22b\le20c_0+16w+210a-59.
+$$
+
+For $w\ge4$, substitute $a=w-2$ and $c_0\le w$. The resulting bounds are $b\le(93w-146)/9$ and $b\le(246w-479)/22$. Replacing $w$ by $s\ge12$, the second is the weaker bound, since their difference is $(168s-1099)/198>0$. If $w=2$ or $3$, the previous coupled estimate already gives $b\le29$, contrary to $b>5s$. Therefore $V\le3b+s$ gives
+
+$$
+V\le\frac{760s-1437}{22}
+=\frac{760d+7683}{22}
+$$
+
+in the high-gonality case. In the low-gonality case, the actual pencil transfer gives $3V\le100s-24=100d+1176$. If $b\le5s$, the bound $V\le16s$ is smaller than this latter bound for $s\ge12$. These three cases prove (14).
+
+For large $V$, $d=(2V-c)/4$. Dividing the two affine bounds in (14) along any unbounded sequence gives the larger asymptotic ratio $2-4/(380/11)=179/95$. Finally, $d\le10$ makes both entries of (14) at most $725$, contradicting $V\ge730$. This proves (15). The even-gonality source sector is still subject only to the unrestricted bound unless one of the stronger actual stabilizer conditions is independently known.
