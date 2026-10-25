@@ -1,0 +1,362 @@
+# Tangent defect and saturation of a rank-six vertex
+
+Date: 2026-10-25. Status: new dual and saturation interpretation, with a small-defect scheme bound, pending separate mathematical review. The exact multiplication cokernel measures both actual extra coordinate base and degree-two defects at the vertex of an affine cone. Smoothness in the expected dimension kills both. Integral-closure selection only requires the geometric part to vanish. A tangent defect of at most two confines the entire extra vertex intersection to a finite scheme of length at most two, without a freeness hypothesis.
+
+## Actual relation and notation
+
+Let $X$ be a smooth strict projective Calabi–Yau threefold in a nonfibred smooth flop class, and let $H$ be its actual integral nef-big minimum-volume selector. Put
+
+$$
+S=H^0(X,H),\qquad r=\dim S,\qquad
+R=\bigoplus_{n\ge0}H^0(X,nH),
+\qquad B=\mathbf C[R_1]\subset R.
+\tag{1}
+$$
+
+The standard graded algebra $B$ is the coordinate algebra of the complete first image
+
+$$
+Z=\operatorname{Proj}B\subset\mathbf P(S^*).
+\tag{2}
+$$
+
+It need not equal the full section ring. Write
+
+$$
+P=\operatorname{Sym}S,\qquad
+I_Z=\ker(P\longrightarrow B),\qquad
+K=(I_Z)_2,\qquad A=B_2.
+\tag{3}
+$$
+
+Let $q\in K$ have rank $k\in\{5,6\}$ and support $W\subset S$, so $\dim W=k$. Define
+
+$$
+U_q=\mathbf P(W^\perp),\qquad
+M_q=B/(W),\qquad
+C_q=(M_q)_2=A/\mu(WS),\qquad
+\delta_q=\dim C_q.
+\tag{4}
+$$
+
+Here $\mu$ is multiplication, and $WS$ denotes its source subspace in $\operatorname{Sym}^2S$. The scheme
+
+$$
+D_q=Z\cap U_q=\operatorname{Proj}M_q
+\tag{5}
+$$
+
+is the vertex intersection in the complete first image, with its full scheme structure.
+
+The distinction between $B$ and $R$ is essential. The quartic-generation and bounded-relation-weight theorems concern $R$; they do not identify the saturation of $(W)$ in $B$.
+
+## Exact tangent criterion
+
+Let $\mathcal Z_k$ be the scheme-theoretic intersection of $\mathbf P K$ with the smooth exact-rank-$k$ stratum of symmetric forms. Set
+
+$$
+e_k=kr-\frac{k(k-1)}2-1-\dim A.
+\tag{6}
+$$
+
+The accepted [multiplication tangent calculation](rank-six-complete-base-selection-obstruction.md#low-rank-existence-and-forced-selection-defect) gives the exact equality
+
+$$
+\boxed{\dim T_{[q]}\mathcal Z_k=e_k+\delta_q.}
+\tag{7}
+$$
+
+Indeed, the affine tangent space to the rank stratum is $WS$, of dimension $kr-k(k-1)/2$, and the derivative of the linear equations cutting out $\mathbf P K$ is multiplication $WS\to A$.
+
+Consequently
+
+$$
+\boxed{
+\delta_q=0
+\quad\Longleftrightarrow\quad
+\mathcal Z_k\text{ is smooth of dimension }e_k\text{ at }[q].
+}
+\tag{8}
+$$
+
+A generically reduced component of dimension $e_k$ therefore supplies such a point after removing its intersections with other components. An expected-dimension lower bound alone does not give (8).
+
+For reference, with $V=H^3$, $c=c_2(X)H$, and $\eta=\dim(R_2/A)$, Riemann–Roch gives
+
+$$
+e_6=\frac{c-V}{3}+\eta-16,
+\qquad
+e_5=\frac{c-2V}{4}+\eta-11.
+\tag{9}
+$$
+
+These identities impose no high-Chern inequality.
+
+## The dual space and actual point witnesses
+
+Identify $A^*$ with $K^\perp\subset\operatorname{Sym}^2S^*$. Then
+
+$$
+\boxed{
+C_q^*
+=\{\lambda\in K^\perp:\ W\subset\operatorname{rad}(\lambda)\}.
+}
+\tag{10}
+$$
+
+Thus a tangent-cokernel functional is a symmetric bilinear form annihilating both every quadratic relation and every product $ws$, with $w\in W$ and $s\in S$.
+
+Let
+
+$$
+Z^{(2)}=V(K)\subset\mathbf P(S^*)
+\tag{11}
+$$
+
+be the scheme cut out by the quadratic relations alone. A rank-one form $\lambda=v^2$ belongs to $C_q^*$ exactly when
+
+$$
+[v]\in Z^{(2)}\cap U_q.
+\tag{12}
+$$
+
+In particular, every actual point of $D_q$ supplies a rank-one witness to $\delta_q>0$. But (12) can also detect points of the quadratic hull outside the complete image. The multiplication cokernel does not distinguish the two using degree-two information alone.
+
+More generally, the span of the evaluations of quadratic forms on any closed subscheme of $D_q$ injects into $C_q^*$. If $D_q$ contains an integral curve, this already gives
+
+$$
+\delta_q\ge3.
+\tag{13}
+$$
+
+To see this elementary lower bound, choose two linear forms whose ratio is nonconstant on the curve. Their squares and product are three linearly independent quadratic restrictions.
+
+## Separate the geometric defect from saturation
+
+Let $P_+$ be the irrelevant ideal, and put
+
+$$
+\tau_q=\dim H^0_{P_+}(M_q)_2.
+\tag{14}
+$$
+
+Equivalently, this is the dimension of the degree-two part of
+
+$$
+\frac{(I_Z+(W))^{\rm sat}}{I_Z+(W)}.
+$$
+
+The exact degree-two saturation sequence gives
+
+$$
+\boxed{
+h_{D_q}(2)=\delta_q-\tau_q,
+}
+\tag{15}
+$$
+
+where $h_{D_q}(2)$ is the degree-two Hilbert function of the saturated projective vertex intersection. This is its homogeneous coordinate Hilbert function, not an assertion that quadratic restriction surjects onto every global section of $\mathcal O_{D_q}(2)$.
+
+Let $I$ be the complete base ideal of $|H|$ on $X$ and $J$ the base ideal generated by $W$. On the normalized blow-up of $I$, the complete divided sections generate an invertible sheaf and map onto $Z$. The divided $W$-sections generate it precisely when $D_q$ is empty. By the valuative criterion for reductions, this is equivalent to $\overline J=\overline I$. Hence
+
+$$
+\boxed{
+\overline J=\overline I
+\quad\Longleftrightarrow\quad
+D_q=\varnothing
+\quad\Longleftrightarrow\quad
+\delta_q=\tau_q.
+}
+\tag{16}
+$$
+
+For the last equivalence, a nonempty projective scheme has a point at which some linear coordinate is nonzero, so the square of that coordinate gives a nonzero element of its degree-two coordinate space.
+
+Thus the tangent-surjectivity criterion asks for $\delta_q=0$, whereas integral-closure selection asks that every degree-two defect be supported at the affine cone vertex. The current dimension argument does not bound $\tau_q$ or force either condition. Formula (16) does not assert that a nonzero saturation defect actually occurs for an unbounded sequence of minimum selectors.
+
+## An elementary small-defect lemma
+
+**Lemma.** Let $C$ be a standard graded commutative algebra over $\mathbf C$. If $\dim C_2\le2$, then there is $\ell\in C_1$ such that
+
+$$
+C_2=\ell C_1.
+\tag{17}
+$$
+
+Moreover $\operatorname{Proj}C$ is a finite scheme of length at most $\dim C_2$.
+
+Only the case $\dim C_2=2$ needs proof. Suppose every multiplication map
+
+$$
+m_a:C_1\longrightarrow C_2,\qquad b\longmapsto ab
+$$
+
+has rank at most one. The linear space of these maps then has either a common one-dimensional image or a common codimension-one kernel. Here is the relevant rank-one argument: if two maps have distinct image lines and distinct kernels, their sum has rank two, by testing vectors in either kernel but not the other. If two distinct image lines occur, comparison with those two maps forces every nonzero map to have their common kernel.
+
+A common image contradicts $\dim C_2=2$. In the common-kernel case, let that kernel be $L$. Symmetry gives $m_a(b)=m_b(a)=0$ for every $a\in L$ and $b\in C_1$. Thus $a\mapsto m_a$ factors through the one-dimensional space $C_1/L$, again forcing a common image. This contradiction proves (17). The case $\dim C_2=1$ follows by choosing a nonzero product; the zero case is immediate.
+
+Since $C$ is generated in degree one, (17) implies
+
+$$
+C_n=\ell C_{n-1}\qquad(n\ge3).
+\tag{18}
+$$
+
+Also $C/(\ell)$ vanishes in every degree at least two, so $\operatorname{Proj}C$ lies entirely in $D_+(\ell)$. Its affine coordinate algebra is the direct limit of the $C_n$ under multiplication by $\ell$. Starting in degree two these maps are surjective, so the limit has dimension at most $\dim C_2$. This proves the scheme-length assertion, including nilpotent structure.
+
+## Consequence for the coordinate vertex
+
+Apply the lemma first to $M_q$. In fact it also applies to $P/(K,W)$, whose degree-two part is the same $C_q$. Consequently
+
+$$
+\boxed{
+\delta_q\le2
+\quad\Longrightarrow\quad
+Z^{(2)}\cap U_q
+\text{ is finite of length at most }\delta_q.
+}
+\tag{19}
+$$
+
+The actual vertex intersection $D_q$ is a closed subscheme, so it satisfies the same bound. In particular:
+
+* $\delta_q=0$ gives empty vertex and integral-closure selection.
+* $\delta_q=1$ allows only empty vertex or one reduced point.
+* $\delta_q=2$ allows a finite scheme of length at most two.
+
+The bound concerns the scheme in the complete first image. Its inverse image on a resolution can have positive-dimensional fibres, so (19) does not itself bound additional source valuations or their orders.
+
+The threshold two is intrinsic to degree-two information. A divisor of any length at least three on a projective line has degree-two coordinate Hilbert function three. Thus once the quadratic hull retains a line, higher-degree equations can cut finite schemes of arbitrarily large length without changing that degree-two count. This observation concerns the information retained by the Hilbert function; it constructs no Calabi–Yau source.
+
+## First jets at an ordinary complete-base point
+
+Suppose $p\in X$ is a complete-base point with
+
+$$
+I_p=\mathfrak m_p.
+\tag{20}
+$$
+
+The exceptional plane $E\simeq\mathbf P^2$ in the local blow-up of the complete ideal maps linearly and isomorphically into $Z$, because the complete first jets span $\mathfrak m_p/\mathfrak m_p^2$. Let
+
+$$
+j_p=\operatorname{rank}
+\left(W\longrightarrow\mathfrak m_p/\mathfrak m_p^2\right).
+\tag{21}
+$$
+
+The divided $W$-sections restrict to linear forms of rank $j_p$ on $E$. If $j_p\le1$, their common zero contains a line, so (13) implies $\delta_q\ge3$. Therefore
+
+$$
+\boxed{\delta_q\le2\quad\Longrightarrow\quad j_p\ge2.}
+\tag{22}
+$$
+
+If $j_p=3$, Nakayama's lemma gives $J_p=\mathfrak m_p$. If $j_p=2$, exactly one point of $E$ remains as a bad direction. By (19), across all such exceptional planes there are at most two distinct image points supporting these directions. Different exceptional planes may send their bad directions to the same point of $Z$; no bound on the number of source planes follows.
+
+## What a normal surface restriction forgets
+
+Choose a general $x\in S\setminus W$. The established all-Chern theorem allows its actual divisor to be normal Du Val. The restriction ring is $R/(x)$, and the image of $q$ still has rank $k$. Multiplication gives the exact quotient
+
+$$
+C_{q,x}
+=\frac{A}{\mu(WS)+xS}
+=\frac{C_q}{\operatorname{im}(xS)}.
+\tag{23}
+$$
+
+Dually it retains only the forms in (10) whose radical also contains $x$. A rank-one point witness $v^2$ survives precisely when $v(x)=0$.
+
+When $\delta_q\le2$, the lemma makes $C_{q,x}=0$ for general $x$. Thus a normal surface restriction can have a transverse relation even when the threefold has one or two extra vertex points. Surface transversality in this range cannot be promoted to threefold transversality: the missing classes have been removed by the quotient in (23).
+
+The selection problem is therefore precise. One needs a relation for which the degree-two cokernel is entirely irrelevant torsion, as in (16), or a separate bound on its surviving geometric part and its source fibres. Neither the known relation-locus dimension lower bound nor normality of the general section supplies that estimate.
+
+## Consequence of the complete-base ratio bound
+
+Assume $V=H^3\ge730$ and $c=c_2(X)H\le2V$. The [complete-base ratio benchmark](coordinate-base-projective-line-interface.md#complete-base-ratio-benchmark) proves that a rank-five or rank-six relation satisfying $\overline J=\overline I$ has $7c\le10V+312$. Combining it with (16) gives
+
+$$
+\boxed{
+7c>10V+312
+\quad\Longrightarrow\quad
+\delta_q-\tau_q\ge1
+\text{ for every rank-five or rank-six relation }q.
+}
+\tag{24}
+$$
+
+This says that at least one defect class survives projective saturation; an arbitrary nonzero tangent defect would be weaker.
+
+Suppose a component of the exact-rank-$k$ relation scheme is generically reduced and has dimension $e_k+a$, with $a=1$ or $2$. At a general point away from other components, (7) gives $\delta_q=a$. Under (24), the actual extra vertex intersection is nonempty. Therefore
+
+$$
+\boxed{
+a=1\Longrightarrow D_q\text{ is one reduced point},\qquad
+a=2\Longrightarrow1\le\ell(D_q)\le2.
+}
+\tag{25}
+$$
+
+This is a geometric description of a small excess component, not existence of such a component. Without generic reducedness, scheme tangent dimension need not equal component dimension.
+
+There is also a useful consequence for the curve-base correction. Suppose the complete base scheme on the smooth source $X$ is finite and reduced, and the actual relation has $\delta_q\le2$. Then (22) gives coordinate first-jet rank at least two at every complete-base point. The [first-jet genus-loss theorem](spinor-first-jet-genus-loss.md), under its integral Stein-curve hypotheses, consequently gives
+
+$$
+\eta_E=\eta_F=0.
+\tag{26}
+$$
+
+A positive-dimensional fibre of the ample-model morphism over a complete-base point would itself be contained in the complete base upstairs; hence the stated finite-base hypothesis excludes such fibres. For a base curve or a nontrivial null fibre this argument is not automatic. In that case the first-jet theorem requires rank at least two at every relevant coordinate-base point of the entire Serre fibre. A base-curve exceptional $\mathbf P^1$ alone would force only rank at least one from (19).
+
+## Relations with prescribed additional point valuations
+
+Relation-family abundance also supplies an actual class of bad members, so it must be distinguished from a selection argument.
+
+Keep the notation (9), and choose any $b$ distinct points $p_1,\ldots,p_b$ outside the complete base on $X$, with $n=r-b\ge6$. The space of complete sections vanishing at all these points has dimension at least $n$. Choose an $n$-dimensional subspace $S'\subset S$ in it. The restricted relation space
+
+$$
+K'=K\cap\operatorname{Sym}^2S'
+\tag{27}
+$$
+
+still contains no nonzero relation of rank at most four. Its multiplication image has dimension at most $\dim A$. The [binary degree-divisibility criterion](rank-six-relation-degree-divisibility.md#result) therefore gives
+
+$$
+\boxed{
+e_6-6b>
+s_2(n-3)+s_2(n-2)+s_2(n-1)-5
+\quad\Longrightarrow\quad
+K'\text{ contains a genuine rank-six relation}.
+}
+\tag{28}
+$$
+
+Every coordinate section of that relation vanishes at all prescribed points. For the exceptional valuation $v_i$ of the ordinary blow-up of $p_i$,
+
+$$
+\boxed{v_i(I)=0,\qquad v_i(J)\ge1.}
+\tag{29}
+$$
+
+Thus these are genuine additional divisorial valuation orders, at points outside the complete base. No construction of a new Calabi–Yau threefold is involved.
+
+There is a sharper one-point statement on the dense open set where the complete birational map is an immersion. At such a point $p$, the products of a nonvanishing complete section with that section and with three independent local first jets show that
+
+$$
+A\longrightarrow\mathcal O_{X,p}/\mathfrak m_p^2
+\tag{30}
+$$
+
+has rank four, after trivializing $2H$. Products of two sections vanishing at $p$ lie in its kernel. For the $(r-1)$-dimensional space $S_p$ of those sections, the restricted multiplication image therefore has dimension at most $\dim A-4$. Consequently
+
+$$
+\boxed{
+e_6-2>
+s_2(r-4)+s_2(r-3)+s_2(r-2)-5
+}
+\tag{31}
+$$
+
+produces a genuine rank-six relation whose support vanishes at every prescribed point of that open set. In particular, some component of the universal coordinate-base incidence dominates this open subset of $X$.
+
+The degree-one witness theorem locates points of the complete base. It does not, by itself, account for the extra valuations (29), which are centred elsewhere. Statements (28)–(31) do not exclude the simultaneous existence of a different relation which is a reduction of the complete ideal. They show why a large relation-family dimension must be supplemented by actual geometric or saturation control before it can give that selection.

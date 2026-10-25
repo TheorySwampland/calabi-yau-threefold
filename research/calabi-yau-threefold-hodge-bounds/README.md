@@ -2,12 +2,41 @@
 
 The task instruction is [ENTRY.md](ENTRY.md), which must be read in full when resuming. The fixed mathematical target is [Physics Atlas #2](input/02-calabi-yau-threefold-hodge-bounds.md).
 
-Current update, 2026-10-25: the unrestricted Hodge-bound proposition remains unresolved and the goal is active. For the actual minimum selector, put $V=H^3$, $c=c_2(X)H$ and $d=\max\{0,(2V-c)/4\}$. The new function-field Petri theorem gives the linear bound $V\le\max\{729,\lfloor(164d+1624)/3\rfloor\}$. Thus an unbounded-volume sequence must satisfy $\limsup c/V\le79/41<2$, and the entire range $c\ge2V-12$ has $V\le729$. This supersedes the previous quadratic deficit estimate. Basepoints now admit rational or elliptic degree-one witnesses in the stated large-volume range; actual divisorial smoothings have a broader null-prime decrease theorem. The remaining task is to control the lower-Chern source or construct a permitted transition from it. All new deductions await separate mathematical review. The forum is closed and there is no partner unit.
+Current update, 2026-10-25: the unrestricted Hodge-bound proposition remains unresolved and the goal is active. The unconditional source bound remains $V\le\max\{729,\lfloor(164d+1624)/3\rfloor\}$, where $V=H^3$, $c=c_2(X)H$, and $d=\max\{0,(2V-c)/4\}$. This batch supplies actual section-lifting and competing-divisor criteria, a small-Serre-curve exclusion, and a conditional spinor bound $c\le7V/4+48+6\gamma$. It also extends controlled transitions to specified multiple-prime and nonnormal-conic configurations. The conditions needed to apply these mechanisms to every remaining source have not been proved. All new deductions await separate mathematical review. The forum is closed and there is no partner unit.
 
 * [Current result](output/result.md): strongest supported conclusions and remaining obstruction.
 * [Continuation record](work/continuation.md): research direction, status, and next action.
 
 ## Current batch
+
+* [Canonical-section Riemann–Roch](work/canonical-section-riemann-roch-competitor.md): Actual cohomology control and mixed-degree rigidity give competing-divisor tests; the small free double has exact half-canonical residual lifting.
+* [Connected residual lifting](work/connected-pencil-residual-lifting.md): A connected reduced member gives full ambient residual lifting; a free connected pencil has $KF\ge2r-6+2h^1(F)$.
+* [Pencil annihilator](work/minimum-selector-pencil-annihilator-bound.md): Each nonzero lifting obstruction has at most two independent linear annihilators in the stated low-degree range.
+* [Rational-curve effective lifting](work/rational-negative-curve-effective-lifting.md): A noncontracted rational curve on a very general moving section comes from an actual effective prime; a scoped Zariski correction lifts sections.
+* [Chern-direction minimum test](work/chern-direction-minimum-criterion.md): Positive cubic and uniform mixed-prime positivity prove actual effectivity and yield an explicit integral Chern-direction obstruction.
+* [Small Serre curve](work/minimum-selector-small-serre-curve.md): An actual rank-two reflexive Serre sheaf with three sections forces $4H[D]\ge V$, including nonreduced or null-supported curves.
+* [Degree-one curve algebra](work/minimum-selector-degree-one-curve-algebra.md): All degree-one curves are planar Gorenstein of arithmetic genus at most two; a generically reduced base component has genus at most one.
+* [Elliptic ribbon and normal bundle](work/elliptic-line-ribbon-normal-bundle.md): An actual section supplies a forbidden degree-two ribbon; remaining positive normal sublines have an explicit degree-one exception.
+* [Nonbase restriction ring](work/nonbase-line-restriction-ring.md): Classifies the degree-one witness restriction ring; the fourth restriction is always complete, and a delayed rational witness detects a primitive quartic.
+* [Cartier Serre total pullback](work/cartier-serre-curve-ratio-bound.md): The total Cartier pullback preserves the point charge and curve pencil even for singular nonplanar curves.
+* [Cartier plane-net ratio](work/cartier-serre-net-ratio-bound.md): A rank-three kernel strengthens the conditional spinor bound to $c\le7V/4+48+6\gamma$, with explicit lower-degree refinements.
+* [Spinor first jet](work/spinor-first-jet-genus-loss.md): Locates the genus-loss support and absorbs part of its length under a positive-coordinate-jet hypothesis.
+* [Rank-six tangent saturation](work/rank-six-tangent-saturation-interface.md): Identifies the geometric and vertex parts of the multiplication defect; a defect at most two bounds the entire vertex scheme.
+* [Canonical maximal variation](work/canonical-section-maximal-variation.md): A split first jet forces a large actual negative tangent space; weight-minus-one vanishing instead forces maximal section variation.
+* [Odd-jet obstruction tower](work/bockstein-odd-jet-obstruction-tower.md): Identifies the primary as a cubic-jet Bockstein and gives explicit integration after removal of odd terms three, five and seven.
+* [Universal negative-tangent descent](work/universal-canonical-section-negative-tangent-descent.md): Compatible negative classes over the full section parameter space descend to actual source-cone tangents.
+* [Rank-eight secant defect](work/rank-eight-secant-multiplication-defect.md): Computes the mandatory secant defect and the quadratic double-pair charge of a minimum-selector immersion into a six-quadric.
+* [Multiple-prime movable wall](work/multiple-prime-movable-wall-criterion.md): A positive exceptional cycle gives an actual interior annihilator and extends the degree-seven node-attachment exclusion.
+* [Connected-pair removal](work/movable-connected-pair-removal.md): An interior annihilator for three root hyperplanes yields a rank-two small smoothing; independent degree-eight attachments become eligible.
+* [Degree-seven attachment chamber](work/degree-seven-smooth-point-attachment-chamber.md): The stated saturated joint contraction has four projective chambers of surface degrees seven, six, six and seven.
+* [Degree-seven collided smoothing](work/degree-seven-collided-target-smoothing.md): The actual saturated joint degree-seven smooth-point attachment target smooths projectively, with Hodge-sum loss at most one and null-prime decrease.
+* [Nodal nonnormal-conic smoothing](work/nodal-blowup-nonnormal-conic-smoothing.md): The actual nodal reduced-centre blowup permits full free-section lifting and projective smoothing at cube at most four.
+* [Nodal conic Hodge gain](work/nodal-conic-blowup-hodge-gain.md): The clean vertical-conductor scope has $\Delta S\ge5m+2\kappa-4\ge1$ for $m\ge1$.
+* [Vertical-conductor simple zero](work/vertical-conductor-simple-zero-smoothing.md): A simple zero of the free coefficient at the stated dissident germ smooths every integration of that tangent.
+
+## Previous linear-deficit batch
+
+The following records batch 1175dcb. Its unrestricted linear source bound remains current. The present batch sharpens selected geometric and deformation interfaces under the hypotheses stated above.
 
 * [Linear deficit volume](work/linear-deficit-canonical-volume-bound.md): Proves $V\le\max\{729,\lfloor(164d+1624)/3\rfloor\}$ and the asymptotic Chern ratio $79/41$.
 * [Function-field Petri bound](work/gonal-function-field-linear-petri-bound.md): Actual multiplication and the stabilizer field give $h^0(2E)\le2(h+\epsilon)+2$ under the proved birationality hypothesis.
