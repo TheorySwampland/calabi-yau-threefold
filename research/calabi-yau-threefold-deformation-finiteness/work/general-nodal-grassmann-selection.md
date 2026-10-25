@@ -2,6 +2,8 @@
 
 Date: 2026-10-24. Status: a complete proposed selection argument using the normalization of an actual cotangent Grassmannian. It removes the Euler sign condition for a nonempty nodal target. The new deduction awaits independent review; unrestricted deformation finiteness remains unresolved.
 
+Continuation: [small-contraction deformation](general-small-contraction-deformation.md) records an actual obstruction to universal projective nodal deformation at virtual Euler number zero. The separate [triple-conductor obstruction](general-triple-conductor-obstruction.md) shows that the reduced-conductor pair for a \(cA_2\) germ is not log canonical and that its adjusted module has a negative asymptotic point correction. These results leave the nodal theorem below intact and identify obstacles to its nonnodal Euler-zero extension.
+
 ## Result
 
 Retain the setup of the [nodal cotangent theorem](general-nodal-cotangent-selection.md): a projective nodal Gorenstein Calabi–Yau threefold \(Y\), a smooth strict projective small crepant resolution \(f:X\to Y\), and a nef class \(\beta\) with

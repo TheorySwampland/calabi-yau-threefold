@@ -4,6 +4,8 @@ Date: 2026-10-23.
 
 Status: a new rank-one theorem for the radical movable face, uniqueness through arbitrary finite divisorial reduction, and zero-volume-slope transfer to the canonical target by a common resolution. Nef attainment and deformation finiteness remain unproved. Independent mathematical review remains pending.
 
+Continuation: [deformation and nef attainment](general-deformation-ray-attainment.md) proves \(\operatorname{Att}(Y)=\overline{\operatorname{Mov}}(Y)\cap\operatorname{Att}(Y^{\mathrm{gen}})\) under the marked divisor identification. Thus passing to a sufficiently very general deformation cannot give a nef model to a closed movable class that had none originally; the attainment problem for the radical ray remains.
+
 ## Result
 
 Work on a smooth projective Calabi–Yau threefold \(X\) in the standing actual-wall setup. Fix an ample integral class \(H\) and a nonzero, nonbig, closed movable class \(D\) with infinitely many negative actual walls. Write

@@ -2,6 +2,8 @@
 
 Date: 2026-10-23. Status: derived restrictions on actual null curves and projective-bundle contractions; independent mathematical review remains pending. These results narrow the remaining geometry but do not construct a rational selector. Unrestricted deformation finiteness remains unresolved.
 
+Continuation: [collapse-defect selection](general-collapse-defect-selection.md) gives a strictly positive quantized limit for the total second-fundamental-form energy of a fixed proper saturated tangent-tensor subsheaf, even as ambient curvature energy tends to zero. An exactly flat local model still develops determinant concentration, so curvature control alone does not provide the missing analytic implication or a rational selector.
+
 ## Result
 
 Let \(X\) be a smooth strict projective Calabi–Yau threefold with \(c_2(X)\ne0\), and let \(\alpha\) be nef of numerical dimension two with

@@ -2,6 +2,8 @@
 
 Date: 2026-10-23. Status: a derived degree–volume inequality, an equality criterion, and a positive volume defect for nonproper morphisms. Independent mathematical review remains pending. These results bound targets of a bounded collection of source charts; they do not supply such sources for all primitive Calabi–Yau extensions.
 
+Continuation: [differential presentation selection](general-differential-presentation-selection.md) gives seven affine coordinate generators and a cyclic Weyl-module presentation with at most twenty-nine relations of differential order at most one. The remaining missing bound is the ordinary polynomial degree of the coefficients; the presentation counts alone do not produce bounded source charts or a uniform primitive-volume bound.
+
 ## Result
 
 Let \(X,Z\) be smooth connected projective threefolds with trivial canonical bundle, and let \(S\subset X\), \(D\subset Z\) be smooth irreducible ample divisors. Put

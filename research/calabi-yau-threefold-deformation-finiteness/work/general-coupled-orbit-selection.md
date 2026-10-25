@@ -4,6 +4,8 @@ Date: 2026-10-23. Status: exact alternating-twist identities and an explicit obs
 
 In the simple inverse-tail bundle branch, the fixed cone coupling the two first inverse twists is spherical. The composed point family is exactly the unique extension prescribed by this sphere. The map from that sphere to the first inverse-line family is generally only one part of its full evaluation: its omitted higher terms are determined by the kernel of ordinary section evaluation. Keeping those terms distinguishes a genuine alternating equivalence from a partial cone construction.
 
+Continuation: [band-kernel geometry](general-band-kernel-geometry.md) proves that a nonzero fixed cokernel has lowest coherent cohomology sheaf \(\mathcal O_Y^{\oplus n}\) with \(n>0\). Canceling that sheaf leaves an actual complex with two coherent cohomology sheaves and phases above the original head phase. This identifies the residual extension data without proving cokernel or kernel vanishing, or mass descent below the optimized point family.
+
 ## Setup
 
 Use the actual global spherical-tail HN setup and the [coupled band construction](general-coupled-band-selection.md), with transported stability condition \(\tau\) on the strict Calabi–Yau threefold \(Y\). Write \(O=\mathcal O_Y\), and retain

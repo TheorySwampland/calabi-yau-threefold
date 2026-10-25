@@ -2,6 +2,8 @@
 
 Date: 2026-10-23. Status: a rational-selection theorem on nodal canonical targets using their actual cotangent sheaf, including the Euler-zero smooth-source case. An explicit isolated terminal \(cA_4\) germ prevents extending the projective-bundle vanishing proof to every cDV singularity. The new deductions await independent review. Unrestricted deformation finiteness remains unresolved.
 
+Continuation: [adjoint singular selection](general-adjoint-singular-selection.md) uses the Grauert–Riemenschneider adjoint ideal to remove the log-canonicity requirement on the auxiliary cotangent projectivization. It covers isolated hypersurface targets with either nonzero virtual Euler sign, and locally complete intersection targets of local embedding codimension at most two with negative virtual Euler number, allowing singular curves and crepant exceptional divisors. The ample-section and stated Euler hypotheses remain required.
+
 ## Result
 
 Let \(Y\) be a projective normal threefold with only ordinary double points, \(K_Y\simeq\mathcal O_Y\), and a smooth strict projective Calabi–Yau small crepant resolution
