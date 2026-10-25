@@ -2,6 +2,8 @@
 
 Date: 2026-10-25. Status: a new volume bound for a rational surface fibration of the primitive rank-one source, closing the determinant surface-image branch at \(H^3\le8208\), and an exact global smoothing criterion for the isolated anti-invariant contraction. These deductions await independent review. They do not bound the remaining three-dimensional determinant-image branch or establish deformation finiteness.
 
+Continuation: [finite determinant selection](general-determinant-finite-selection.md) constrains the generic degree of the remaining three-dimensional determinant image and records the associated image and base-divisor inequalities. These conclusions do not bound primitive volume or remove the entire base locus.
+
 ## Rational-fibration bound
 
 Let \(X\) be a smooth strict projective Calabi–Yau threefold with \(\rho(X)=1\), and let \(H\) be a numerically primitive ample line bundle. Put \(d=H^3\). Suppose there is a dominant rational map from \(X\) to a projective surface. Resolve the map and take its Stein factorization:

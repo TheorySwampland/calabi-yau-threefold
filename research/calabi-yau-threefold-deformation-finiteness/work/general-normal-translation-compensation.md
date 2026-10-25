@@ -2,6 +2,8 @@
 
 Date: 2026-10-25. Status: compensation for every ordinary flop whose center is not contained in the reduced divisor, including arbitrary contacts with its old residue cycle. A local translation pays the complete old residue debt by specialization. The resulting enlarged mixed-history theorem retains the initial-SNC equality-to-nef conclusion. A separate automatic extension statement applies to compact exceptional divisors with vanishing higher structure-sheaf cohomology. These deductions await independent mathematical review. Contained centers meeting noncentral residue and unrestricted nonordinary histories remain unresolved; no unrestricted deformation-finiteness theorem is claimed.
 
+Continuation: [contained contact on the normal cone](general-contained-contact-compensation.md) proves compensation for every one-sided support case by reversal, and for arbitrary reduced homogeneous normal-cone divisors with both centers contained. Its rank-two logarithmic bundle estimate permits arbitrary singularities on the exceptional quadric. An actual SNC grid has zero cost, so this extension does not supply a new equality-to-nef theorem; higher normal-order terms remain unresolved.
+
 ## Result
 
 Let \(X\dashrightarrow X^+\) be an ordinary Atiyah flop of smooth Calabi–Yau threefolds, with curves \(C,C^+\). Let \(E\) be any reduced divisor such that \(C\not\subset E\). Use
