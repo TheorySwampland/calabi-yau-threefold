@@ -16,6 +16,173 @@ The current literature input remains consistent with the supplied open status. [
 
 ## Current continuation
 
+Current update, 2026-10-25: the unrestricted Hodge-bound proposition remains unresolved and the goal is active. For the actual nonfibred minimum-selector source, the strongest unrestricted estimate is now $V\le\max\{729,40d+420\}$, where $V=H^3$, $c=c_2(X)H$, and $d=\max\{0,(2V-c)/4\}$. Thus $V\ge730$ implies $10c\le19V+420$. This batch also constructs forbidden small Serre curves, removes fractional-boundary and integral point-exceptional obstructions from section lifting, and produces specified one-prime conic smoothings from actual nef endpoints. Conditional spinor and reflection results cover further explicit sectors. The hypotheses needed to cover every remaining source are still open. New deductions await separate mathematical review. The forum is closed and there is no partner unit.
+
+### Coupled curve estimate
+
+The [coupled curve theorem](../work/coupled-curve-linear-deficit-bound.md) improves the previous coefficient $79/41$ to $19/10$ without a freeness, small-model or spinor hypothesis beyond the established actual minimum-selector source. It proves
+
+$$
+\boxed{V\le\max\{729,40d+420\},}
+\qquad
+\boxed{V\ge730\Longrightarrow J\le-8,\quad10c\le19V+420,}
+$$
+
+where $J=(c-2V)/4$; write $r=h^0(X,H)$ throughout. Consequently $c\ge2V-28$ forces $V\le729$, and every unbounded-volume source sequence has $\limsup c/V\le19/10$.
+
+The improvement keeps the actual curve defect $w=c_0+t\le d+12$ in the Petri and higher-Castelnuovo estimates simultaneously. The doubled pencil is birational already at gonality $k\ge\max\{24,6w\}$; the surface alternative has gonality at most twenty-two. The two remaining higher-Castelnuovo quotients, combined directly with $3k\le2b+2c_0+2w$, give $b\le13(d+12)-20$. The low-gonality branch uses the existing linear transfer. No isolated Calabi–Yau example or Hodge-number table enters this argument.
+
+### Actual small curve
+
+The [double-curve production theorem](../work/minimum-selector-double-curve-production.md) turns Serre exclusion into a cohomological statement about existing curves. For $V\ge730$, every reduced pure curve $D\subset X$, including a disconnected one, satisfies
+
+$$
+H[D]<V/8\quad\Longrightarrow\quad H^1(D,H|_D)=0.
+$$
+
+A nonzero dual section would have a minimal reduced support on which it is generically nonzero, producing an actual rank-two reflexive Serre sheaf with at least three sections and degree below $V/4$. For an integral lci curve $C$ of positive degree below $V/8$, a second construction using the actual containing-section first jet excludes $h^0(C,H|_C)=0$. Hence
+
+$$
+p_a(C)\le HC,\qquad h^0(C,H|_C)\ge1.
+$$
+
+In particular every source degree-one curve has arithmetic genus at most one, even when the complete base is generically thick along it. This conclusion concerns the smooth source; it does not lower the arithmetic-genus bound for every curve on the singular ample model. Two distinct genus-one source lines cannot share their intrinsic marked basepoint. This removes the smoothness and transverse-intersection conditions of the earlier pair exclusion.
+
+The [elliptic triple construction](../work/elliptic-line-cm-triple-production.md) uses actual Cohen–Macaulay triples, allowing a non-Gorenstein point. The remaining nonbase unstable normal type has global first-jet image of dimension at most one. A smooth elliptic line entirely in the base has no positive normal subline of degree at least two. The [rational thickening theorem](../work/rational-line-finite-thickening-obstruction.md), under its smooth containing-section hypothesis, excludes primitive multiplicities four, five and six according to restriction rank two, one and zero. It identifies the successive obstruction classes; existence of a ribbon does not supply the forbidden higher thickening automatically. These results do not yet prove that $|H|$ is free.
+
+### Effective surface descent
+
+The [Zariski rounding theorem](../work/zariski-rounding-section-lifting.md) removes the klt hypothesis from the previous corrected-residual argument. On a smooth surface, write a big residual as $P-Q=A+N$ and take $Z=\lfloor N\rfloor$, or the smaller integral negative part constructed there. Surface vanishing gives
+
+$$
+H^1(T,K_T+P-Q-Z+jP)=0\qquad(j\ge0).
+$$
+
+The fractional-boundary multiplier ideal has a quotient supported at points, so it introduces no first-cohomology error. More importantly, the corrected class needs to descend only modulo an arbitrary integral resolution-exceptional divisor. Pushing forward to the actual Du Val section, taking the rank-one reflexive hull and propagating the vanishing gives actual ambient sections. Thus, whenever the stated integral Picard-generation condition holds,
+
+$$
+Q\text{ nef},\quad h^0(Q)\ge2
+\quad\Longrightarrow\quad PQ\ge V/2,
+\qquad M^2\le4\operatorname{gon}(C)
+$$
+
+for the actual canonical moving curve. This includes a free selector with small full-ring model. Positive-degree base-curve corrections and non-Cartier descent remain outside the theorem.
+
+The [exceptional-correction theorem](../work/exceptional-correction-residual-descent.md) separately proves exact residual lifting for a nef class descended modulo integral point exceptions: negativity forces $Q=\rho^*(B|_S)-Z$ with $Z\ge0$, and $H^0(X,H-B)=H^0(T,K_T-Q)$. The actual gonal Lazarsfeld–Mukai series has a connected reduced member. The [universal-pencil theorem](../work/universal-pencil-restriction-section-lifting.md) supplies another effective test: equality between the surface section count and that on the full double-intersection scheme forces all those sections to be ambient. Countability and the strict minimum exclusion produce an entire parameter pencil of integral members. A literally descended two-section Lazarsfeld–Mukai series is consequently impossible on the stated very general free canonical curve.
+
+### Free double and lattice
+
+The [double-section kernel theorem](../work/free-double-pencil-kernel-bound.md) proves that every free rational pencil on a smooth $T\in|2H|$ has
+
+$$
+f=(H|_T)F\ge V.
+$$
+
+For a small simply connected source, equality forces a $2\times2$ determinant of $H$-sections whose entries have no common zero. In particular equality forces $|H|$ to be free. Under $c<4V+36$, dimension counting excludes equality on a general double section. This is an actual equality classification, not a new existence assertion for a low-degree pencil.
+
+The [prime-trace genus theorem](../work/free-multiple-prime-trace-genus.md) bounds curves cut out from actual primes on a very general $qH$ section. For $q=2$ their normalization genus is at least $r-4$. The [low-genus exclusion](../work/free-double-low-genus-exclusion.md), in the small-model range with $r\ge9$ and birational $|H|$, then shows that every integral curve on a very general free double has geometric genus at least five. Covering families satisfy a dimension bound that retains ramification; six independent quadratic restrictions exclude the remaining small genera.
+
+Combining these interfaces gives a new [canonical gonality theorem](../work/free-double-canonical-gonality.md): on a very general smooth free double with small full-ring model, every smooth integral $C\in|K_T|$ satisfies $\operatorname{gon}(C)\ge2V$. A hypothetical pencil below that bound produces an actual nef destabilizer. Rounding the negative part of its residual gives an integral ambient class of mixed degree below $V$; surface vanishing then lifts at least two sections, contradicting minimality. This does not require $|H|$ itself to be free or $X$ to be simply connected. No pencil below that bound has been produced in general.
+
+The [prime discriminant theorem](../work/prime-discriminant-chern-denominator.md) retains a different arithmetic obstruction. An actual plane prime with $H|_E=\mathcal O_{\mathbf P^2}(m)$ forces $m/\gcd(m,6)$ to divide the denominator of the Chern direction, while $m^2\ge r-3$. Equality in the prime rank–Chern bound forces an integral square discriminant; a nonsquare improves the Chern floor by two. These are necessary constraints on actual primes. They do not bound the denominator or produce a competing nef class.
+
+### Spinor curve and local point
+
+The [torsion-free net theorem](../work/torsion-free-serre-net-absorption.md) removes invertibility of the divided coordinate ideal from the $7/4$ bound when the larger full integral Serre curve is Cartier on the determinant surface and both compatible full curves are integral. Principalizing a finite surface ideal changes both the total divisor and the net. Its exact Samuel-multiplicity correction $\mathfrak e$ satisfies $0\le z_E-\mathfrak e\le z_F$, so the opposite residual charge absorbs the error and gives
+
+$$
+\boxed{c\le7V/4+48+6\gamma.}
+$$
+
+A three-generator singularity needs canonical evaluation of rank only two. The separate [ordinary four-generator repair](../work/ordinary-higher-generator-serre-repair.md) permits a finite set of non-lci points or free-hull points with zero canonical evaluation. Under explicit ordinary initial-matrix and disjoint tangent-direction conditions, adding a possibly nonreduced exceptional divisor retains the entire point charge. The extended plane net costs $kl(k+l)$, already present in both residual intersections. The column orders $k,l$ are not bounded. This second theorem retains coordinate invertibility away from its finite exceptional set; compatibility with the first modification is not asserted automatically. Both results retain the free-selector budget and full integrality, so neither makes the $7/4$ coefficient unrestricted.
+
+The [residual trace theorem](../work/serre-residual-trace-budget.md) bounds the actual non-Cartier trace scheme and the sum of local Cohen–Macaulay types by the residual charge. Zero residual restores the earlier curve hypotheses without a generator assumption. It also records a local obstruction to repairing an arbitrary specified Serre quotient by canonical blowup alone: the normalization loss can be quadratic while the paired point and residual charges are linear. This is local algebra, not a new global Calabi–Yau example.
+
+There is now actual [quadratic-jet relation selection](../work/rank-six-quadratic-jet-selection.md). For $V\ge730$, $c\le2V$ and $7c>10V+312$, a genuine rank-six relation can be chosen whose quadratic coordinate jets span at most three dimensions at every isolated complete-base point of order two. Each such point costs at least eight units of the complete-base volume defect; the linear relation conditions can therefore be paid simultaneously. The result does not yet force Cartier curves, ordinary initial geometry or generation of the divided subsystem on an exceptional plane. Nonordinary four-generator points, higher generator number and extra null components remain open.
+
+### Reflection and cusp
+
+The [quadratic projection theorem](../work/split-quadratic-projection-and-reflection-quotient.md) treats a split first canonical-section jet whose Bockstein tangent has nonzero quadratic constant. The actual section ring is finite over the algebra of the other generators and has generic degree one or two. Degree two supplies an actual reflection and explicitly integrates the specified tangent. In the birational case, the transverse image along the canonical divisor is a cusp of type $A_2$, $A_4$ or $A_6$; these describe the image of the finite projection, not a singularity of the normal source model.
+
+Every actual reflection also gives a bounded-volume branch. The only divisorial ramification is the canonical section, and the quotient $Z$ is a klt Fano threefold with $2K_Z$ Cartier. Thus it is $1/2$-lc, and
+
+$$
+V=2(-K_Z)^3\le2C_{3,1/2}
+$$
+
+by boundedness of such Fano varieties. The cusp branch, a zero quadratic constant and a nonsplit first jet remain unresolved; no universal negative tangent is produced.
+
+### Conductor interpolation
+
+The [rank-eight conductor theorem](../work/rank-eight-conductor-interpolation-barrier.md) retains the actual minimum-selector self-transverse immersion into $Q^6$. If its fibers have at most $m$ points, and the reduced preimage $Z$ of all multiple points has a nonempty system $|\mathcal I_Z(kH)|$ with finite base, then
+
+$$
+\delta\le\frac{m-1}{2}k^3V,
+\qquad
+\boxed{V\le\frac{128}{39}(m-1)k^3+\frac{3072}{39}.}
+$$
+
+For only double fibers and $k=1$, the integral refinement gives $V\le80$. The proof compares three proper divisor intersections with the quadratic lower bound on unordered double pairs. The normalization quotient gives an exact interpolation formula in every twist. Fixed fiber cardinality and bounded $c/V$ would force the image's structure-sheaf regularity to grow at least as $V^{1/3}$ in an unbounded sequence. Bounded conductor generation does not follow from bounded generation of the full section ring over its projection algebra, and remains an actual missing input.
+
+### Weighted transition and endpoint production
+
+The [rank-two saturation theorem](../work/zero-label-rank-two-nodal-saturation.md) uses $\Phi=h^{1,1}+5h^{2,1}$. Permitted primitive and connected rank-two smoothings strictly increase $\Phi$ while decreasing $h^{1,1}$, including zero-label transitions. Finite saturation makes every projective small target on every allowed smooth flop model nodal. The comparison is $S_{\mathrm{start}}\le5S_{\mathrm{end}}$, not monotonicity of the ordinary Hodge sum $S=h^{1,1}+h^{2,1}$.
+
+The [one-prime nef-endpoint theorem](../work/one-prime-nef-endpoint-exposure.md) produces the previously assumed joint projective factor when the sole exceptional prime has $-E$ nef and the stated rank-two vertical span. Curves of zero $E$-degree outside $E$ are disjoint from it; directed flops therefore preserve the marked local geometry. Saturation excludes an additional outside curve on the retained small ray. The degree-seven smooth-point target is consequently eligible at this endpoint. The [repeated-attachment theorem](../work/degree-eight-repeated-attachment-smoothing.md) also closes the unequal, dependent rank-two degree-eight case, with an actual full smoothing and $\Delta S\ge-1$. The [extra-attachment theorem](../work/rank-two-chain-extra-attachment-removal.md) removes an independent attaching class anywhere on the marked chain, including either node. Dependent extra classes and attachments on other ruling fibers are not covered by that last argument.
+
+The [reduced-centre blowup production theorem](../work/nef-exceptional-centre-blowup-production.md) begins with an actual one-prime contraction, smooth rational center, fibers of dimension at most one, generic $A_1$ fiber and nef $-E$. It proves
+
+$$
+\mathcal I_B\mathcal O_X=\mathcal O_X(-E),\qquad
+f_*\mathcal O_X(-qE)=\mathcal I_B^q,
+$$
+
+so the intermediate model is the actual reduced-centre blowup, with a flat integral conic divisor and small crepant resolution. Weighted saturation makes its small target nodal. The [collided-conductor calculation](../work/collided-conic-conductor-smoothing.md) permits vertical conductor collision and additional nodes on the normal part. In its stated scope, cube $d_E\le4$ gives a full projective smoothing and
+
+$$
+\Delta S\ge5m+2\kappa+2r_c+n_0-4,
+$$
+
+where $m$ counts nonnormal fibers, $r_c$ counts collided ones, $\kappa$ is the final normalization's ADE rank, and $n_0$ counts the additional nodes. In particular a nonnormal fiber gives positive Hodge-sum gain.
+
+The [internal-wall theorem](../work/internal-wall-conic-endpoint-removal.md) now produces this low cube in the one-prime smooth-center setting. Starting from degree eight or seven, the first internal ordinary wall requires respectively at least three or two preceding outside blowups; including the internal wall forces the nef endpoint cube to be at most four. Nodal local equations force the required conic types. This closes that internal-wall branch when the target is smooth off the center. Multiple exceptional primes, singular centers and uncontrolled off-center singularities remain separate limitations.
+
+### Remaining source
+
+The unrestricted estimate is now the coupled $19/10$ bound. It still permits a large low-Chern source. The most useful remaining tasks are to produce a competing nef class on the free double, control the nonordinary and higher-generator spinor defects, or extend the one-prime endpoint production to the remaining global contraction configurations. The new small-curve and low-genus exclusions constrain those tasks but do not complete them. No absolute Chern, Euler, movable-volume or Hodge bound, and no valid unbounded-Hodge Calabi–Yau sequence, has been obtained.
+
+### Research record
+
+* [Coupled linear deficit](../work/coupled-curve-linear-deficit-bound.md): Proves the unrestricted source estimate $V\le\max\{729,40d+420\}$ and asymptotic Chern ratio $19/10$.
+* [Small-curve Serre production](../work/minimum-selector-double-curve-production.md): Reduced curves of degree below $V/8$ have $H^1(H|_D)=0$; integral lci curves have $p_a\le HD$, and all source lines have genus at most one.
+* [Elliptic Cohen–Macaulay triple](../work/elliptic-line-cm-triple-production.md): Actual triples exclude two independent first jets in the remaining nonbase unstable type and positive normal degree at least two on a base elliptic line.
+* [Rational finite thickening](../work/rational-line-finite-thickening-obstruction.md): In the stated smooth containing-section scope, primitive orders four, five or six are forbidden, with exact successive obstruction classes.
+* [Zariski rounding and lifting](../work/zariski-rounding-section-lifting.md): Removes the klt fractional-boundary condition and arbitrary integral resolution-exceptional corrections from actual ambient section lifting.
+* [Exceptional residual descent](../work/exceptional-correction-residual-descent.md): Nefness controls the sign of point-exceptional corrections; residual sections lift exactly and the actual gonal series has a connected reduced member.
+* [Universal pencil lifting](../work/universal-pencil-restriction-section-lifting.md): Equality of surface and full double-intersection section counts forces actual ambient lifting along an entirely integral parameter pencil.
+* [Free-double pencil kernel](../work/free-double-pencil-kernel-bound.md): Every free rational pencil on a smooth double has degree at least $V$; the small simply connected equality case forces a determinant and free $H$.
+* [Prime-trace genus](../work/free-multiple-prime-trace-genus.md): Actual prime sections on very general $qH$ satisfy a geometric-genus floor, at least $r-4$ for the free double.
+* [Free-double low genus](../work/free-double-low-genus-exclusion.md): In the stated small-model range, a very general free double has no integral curve of geometric genus at most four.
+* [Free-double canonical gonality](../work/free-double-canonical-gonality.md): Every smooth integral canonical curve on the very general small-model double has gonality at least $2V$, by an actual rounded ambient competitor.
+* [Prime discriminant and denominator](../work/prime-discriminant-chern-denominator.md): Actual plane primes constrain the Chern-direction denominator; equality in the rank–Chern floor forces a square discriminant.
+* [Torsion-free Serre net](../work/torsion-free-serre-net-absorption.md): The paired residual absorbs the noninvertible coordinate-ideal correction, retaining the $7/4$ bound for full integral Cartier curves.
+* [Ordinary four-generator repair](../work/ordinary-higher-generator-serre-repair.md): An exceptional total divisor and its net retain unbounded local point charge in the stated ordinary sector, preserving the $7/4$ bound.
+* [Serre residual trace](../work/serre-residual-trace-budget.md): Residual colength bounds the Cartier trace scheme and local type sum; a local family obstructs unrestricted canonical-blowup repair.
+* [Rank-six quadratic-jet selection](../work/rank-six-quadratic-jet-selection.md): Above the complete-base ratio benchmark, an actual rank-six relation has at most three quadratic coordinate directions at every isolated order-two basepoint.
+* [Quadratic projection and reflection](../work/split-quadratic-projection-and-reflection-quotient.md): The split nonzero-quadratic branch yields either an integrable reflection or a transverse $A_2,A_4,A_6$ cusp; every actual reflection has bounded volume.
+* [Rank-eight conductor interpolation](../work/rank-eight-conductor-interpolation-barrier.md): Bounded-degree finite-base conductor systems and bounded fiber cardinality give an explicit volume bound; exact normalization interpolation identifies the remaining defect.
+* [Rank-two nodal saturation](../work/zero-label-rank-two-nodal-saturation.md): Weighted Hodge saturation includes zero-label rank-two transitions and makes every projective small target nodal.
+* [One-prime nef endpoint](../work/one-prime-nef-endpoint-exposure.md): The stated rank-two sole-prime nef endpoint produces the actual joint projective factor while preserving its local geometry.
+* [Repeated degree-eight attachment](../work/degree-eight-repeated-attachment-smoothing.md): The unequal dependent rank-two attachment target has a full projective smoothing with Hodge-sum loss at most one.
+* [Extra chain attachment](../work/rank-two-chain-extra-attachment-removal.md): An independent attaching class anywhere on the marked one-prime chain, including either node, supplies a controlled prime removal.
+* [Reduced-centre blowup production](../work/nef-exceptional-centre-blowup-production.md): The actual nef exceptional endpoint produces the ordinary reduced-centre blowup, flat conic divisor and small crepant resolution.
+* [Collided conic smoothing](../work/collided-conic-conductor-smoothing.md): Allows collided vertical conductors and additional normal-part nodes, with $\Delta S\ge5m+2\kappa+2r_c+n_0-4$.
+* [Internal-wall endpoint removal](../work/internal-wall-conic-endpoint-removal.md): The first internal ordinary wall from degree seven or eight forces a cube-at-most-four eligible endpoint in the stated one-prime smooth-center scope.
+
+## Previous selector-production continuation
+
+The following records completed batch fde3385. Its then-current source bound and open interfaces are historical: the current continuation above replaces the unrestricted coefficient and closes the specified production cases. Unchanged proofs remain available as inputs.
+
 Current update, 2026-10-25: the unrestricted Hodge-bound proposition remains unresolved and the goal is active. The unconditional source bound remains $V\le\max\{729,\lfloor(164d+1624)/3\rfloor\}$, where $V=H^3$, $c=c_2(X)H$, and $d=\max\{0,(2V-c)/4\}$. This batch supplies actual section-lifting and competing-divisor criteria, a small-Serre-curve exclusion, and a conditional spinor bound $c\le7V/4+48+6\gamma$. It also extends controlled transitions to specified multiple-prime and nonnormal-conic configurations. The conditions needed to apply these mechanisms to every remaining source have not been proved. All new deductions await separate mathematical review. The forum is closed and there is no partner unit.
 
 ### Actual residual section
@@ -55,7 +222,7 @@ The [Chern-direction criterion](../work/chern-direction-minimum-criterion.md) re
 
 $$
 H^2D>0,\quad HD^2>0,\quad D^3>0,\qquad
-HDE\ge bH^2E\quad\text{for every prime }E,quad b>0,
+HDE\ge bH^2E\quad\text{for every prime }E,\quad b>0,
 $$
 
 then $D$ is big, has nef-big restriction to a suitable very ample surface, and $h^0(D)\ge\chi(D)$. Global bigness is established first: positivity of the cube along the segment from $H$ prevents a first exit from the big cone. The cubic hypothesis is essential to this proof.

@@ -2,12 +2,42 @@
 
 The task instruction is [ENTRY.md](ENTRY.md), which must be read in full when resuming. The fixed mathematical target is [Physics Atlas #2](input/02-calabi-yau-threefold-hodge-bounds.md).
 
-Current update, 2026-10-25: the unrestricted Hodge-bound proposition remains unresolved and the goal is active. The unconditional source bound remains $V\le\max\{729,\lfloor(164d+1624)/3\rfloor\}$, where $V=H^3$, $c=c_2(X)H$, and $d=\max\{0,(2V-c)/4\}$. This batch supplies actual section-lifting and competing-divisor criteria, a small-Serre-curve exclusion, and a conditional spinor bound $c\le7V/4+48+6\gamma$. It also extends controlled transitions to specified multiple-prime and nonnormal-conic configurations. The conditions needed to apply these mechanisms to every remaining source have not been proved. All new deductions await separate mathematical review. The forum is closed and there is no partner unit.
+Current update, 2026-10-25: the unrestricted Hodge-bound proposition remains unresolved and the goal is active. For the actual nonfibred minimum-selector source, the strongest unrestricted estimate is now $V\le\max\{729,40d+420\}$, where $V=H^3$, $c=c_2(X)H$, and $d=\max\{0,(2V-c)/4\}$. Thus $V\ge730$ implies $10c\le19V+420$. This batch also constructs forbidden small Serre curves, removes fractional-boundary and integral point-exceptional obstructions from section lifting, and produces specified one-prime conic smoothings from actual nef endpoints. Conditional spinor and reflection results cover further explicit sectors. The hypotheses needed to cover every remaining source are still open. New deductions await separate mathematical review. The forum is closed and there is no partner unit.
 
 * [Current result](output/result.md): strongest supported conclusions and remaining obstruction.
 * [Continuation record](work/continuation.md): research direction, status, and next action.
 
 ## Current batch
+
+* [Coupled linear deficit](work/coupled-curve-linear-deficit-bound.md): Proves the unrestricted source estimate $V\le\max\{729,40d+420\}$ and asymptotic Chern ratio $19/10$.
+* [Small-curve Serre production](work/minimum-selector-double-curve-production.md): Reduced curves of degree below $V/8$ have $H^1(H|_D)=0$; integral lci curves have $p_a\le HD$, and all source lines have genus at most one.
+* [Elliptic Cohen–Macaulay triple](work/elliptic-line-cm-triple-production.md): Actual triples exclude two independent first jets in the remaining nonbase unstable type and positive normal degree at least two on a base elliptic line.
+* [Rational finite thickening](work/rational-line-finite-thickening-obstruction.md): In the stated smooth containing-section scope, primitive orders four, five or six are forbidden, with exact successive obstruction classes.
+* [Zariski rounding and lifting](work/zariski-rounding-section-lifting.md): Removes the klt fractional-boundary condition and arbitrary integral resolution-exceptional corrections from actual ambient section lifting.
+* [Exceptional residual descent](work/exceptional-correction-residual-descent.md): Nefness controls the sign of point-exceptional corrections; residual sections lift exactly and the actual gonal series has a connected reduced member.
+* [Universal pencil lifting](work/universal-pencil-restriction-section-lifting.md): Equality of surface and full double-intersection section counts forces actual ambient lifting along an entirely integral parameter pencil.
+* [Free-double pencil kernel](work/free-double-pencil-kernel-bound.md): Every free rational pencil on a smooth double has degree at least $V$; the small simply connected equality case forces a determinant and free $H$.
+* [Prime-trace genus](work/free-multiple-prime-trace-genus.md): Actual prime sections on very general $qH$ satisfy a geometric-genus floor, at least $r-4$ for the free double.
+* [Free-double low genus](work/free-double-low-genus-exclusion.md): In the stated small-model range, a very general free double has no integral curve of geometric genus at most four.
+* [Free-double canonical gonality](work/free-double-canonical-gonality.md): Every smooth integral canonical curve on the very general small-model double has gonality at least $2V$, by an actual rounded ambient competitor.
+* [Prime discriminant and denominator](work/prime-discriminant-chern-denominator.md): Actual plane primes constrain the Chern-direction denominator; equality in the rank–Chern floor forces a square discriminant.
+* [Torsion-free Serre net](work/torsion-free-serre-net-absorption.md): The paired residual absorbs the noninvertible coordinate-ideal correction, retaining the $7/4$ bound for full integral Cartier curves.
+* [Ordinary four-generator repair](work/ordinary-higher-generator-serre-repair.md): An exceptional total divisor and its net retain unbounded local point charge in the stated ordinary sector, preserving the $7/4$ bound.
+* [Serre residual trace](work/serre-residual-trace-budget.md): Residual colength bounds the Cartier trace scheme and local type sum; a local family obstructs unrestricted canonical-blowup repair.
+* [Rank-six quadratic-jet selection](work/rank-six-quadratic-jet-selection.md): Above the complete-base ratio benchmark, an actual rank-six relation has at most three quadratic coordinate directions at every isolated order-two basepoint.
+* [Quadratic projection and reflection](work/split-quadratic-projection-and-reflection-quotient.md): The split nonzero-quadratic branch yields either an integrable reflection or a transverse $A_2,A_4,A_6$ cusp; every actual reflection has bounded volume.
+* [Rank-eight conductor interpolation](work/rank-eight-conductor-interpolation-barrier.md): Bounded-degree finite-base conductor systems and bounded fiber cardinality give an explicit volume bound; exact normalization interpolation identifies the remaining defect.
+* [Rank-two nodal saturation](work/zero-label-rank-two-nodal-saturation.md): Weighted Hodge saturation includes zero-label rank-two transitions and makes every projective small target nodal.
+* [One-prime nef endpoint](work/one-prime-nef-endpoint-exposure.md): The stated rank-two sole-prime nef endpoint produces the actual joint projective factor while preserving its local geometry.
+* [Repeated degree-eight attachment](work/degree-eight-repeated-attachment-smoothing.md): The unequal dependent rank-two attachment target has a full projective smoothing with Hodge-sum loss at most one.
+* [Extra chain attachment](work/rank-two-chain-extra-attachment-removal.md): An independent attaching class anywhere on the marked one-prime chain, including either node, supplies a controlled prime removal.
+* [Reduced-centre blowup production](work/nef-exceptional-centre-blowup-production.md): The actual nef exceptional endpoint produces the ordinary reduced-centre blowup, flat conic divisor and small crepant resolution.
+* [Collided conic smoothing](work/collided-conic-conductor-smoothing.md): Allows collided vertical conductors and additional normal-part nodes, with $\Delta S\ge5m+2\kappa+2r_c+n_0-4$.
+* [Internal-wall endpoint removal](work/internal-wall-conic-endpoint-removal.md): The first internal ordinary wall from degree seven or eight forces a cube-at-most-four eligible endpoint in the stated one-prime smooth-center scope.
+
+## Previous selector-production batch
+
+The following records completed batch fde3385. Its then-current source bound and open interfaces are historical: the current continuation above replaces the unrestricted coefficient and closes the specified production cases. Unchanged proofs remain available as inputs.
 
 * [Canonical-section Riemann–Roch](work/canonical-section-riemann-roch-competitor.md): Actual cohomology control and mixed-degree rigidity give competing-divisor tests; the small free double has exact half-canonical residual lifting.
 * [Connected residual lifting](work/connected-pencil-residual-lifting.md): A connected reduced member gives full ambient residual lifting; a free connected pencil has $KF\ge2r-6+2h^1(F)$.
@@ -36,7 +66,7 @@ Current update, 2026-10-25: the unrestricted Hodge-bound proposition remains unr
 
 ## Previous linear-deficit batch
 
-The following records batch 1175dcb. Its unrestricted linear source bound remains current. The present batch sharpens selected geometric and deformation interfaces under the hypotheses stated above.
+The following records batch 1175dcb. Its unrestricted linear source bound is superseded by the current coupled estimate; the underlying inputs remain available.
 
 * [Linear deficit volume](work/linear-deficit-canonical-volume-bound.md): Proves $V\le\max\{729,\lfloor(164d+1624)/3\rfloor\}$ and the asymptotic Chern ratio $79/41$.
 * [Function-field Petri bound](work/gonal-function-field-linear-petri-bound.md): Actual multiplication and the stabilizer field give $h^0(2E)\le2(h+\epsilon)+2$ under the proved birationality hypothesis.
