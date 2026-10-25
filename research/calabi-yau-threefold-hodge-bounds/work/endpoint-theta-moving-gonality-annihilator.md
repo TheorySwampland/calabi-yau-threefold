@@ -2,6 +2,8 @@
 
 Date: 2026-10-25. Status: a new global constraint on suitably selected actual normal classes, pending separate mathematical review. A gonality map chosen from a dominating relative family deforms with every double-hyperplane curve motion. Its two normal obstruction classes therefore annihilate an additional multiplication image. This produces a smaller quotient than the original multiplication defect, but no bound on the dimension of that quotient is proved here.
 
+Subsequent endpoint conclusion: the [Petri quadratic closure](endpoint-theta-petri-quadratic-closure.md) excludes the remaining actual bands by $h^0(2E)\ge119$ and $h^0(2E)\le9$. The [quadratic-hull closure](endpoint-theta-quadratic-hull-closure.md), using the [double-pencil section bound](endpoint-theta-double-pencil-section-bound.md), supplies an independent exclusion. Together with the [final-band reduction](endpoint-theta-final-gonality-band.md) and [full theta-family closure](endpoint-theta-rank-six-closure.md), these close the established nonfibred minimum-selector endpoint, pending review. They do not establish a universal dimension bound for $Q_{\mathrm{mov}}$; the relative-pencil selection in this note remains part of its annihilator statement.
+
 ## Result
 
 Work in the established free birational minimum-selector endpoint on a smooth strict Calabi–Yau threefold $X$. Let $C$ be a sufficiently general smooth double-hyperplane section and write
@@ -198,3 +200,5 @@ At the two-dimensional middle-piece boundary, the original degree-one socle has 
 If the selected pencil satisfies $\dim Q_{\mathrm{mov}}\le1$, (5) makes the two actual normal classes dependent. Since $h^0(P)=2$, the boundary theorem then makes every member of a general fixed-section theta star have rank at most six. The normal classes and (4) are independent of that fixed section, so the same holds on a dense set of first sections. Closedness of the rank-at-most-six locus extends the conclusion to all lifted determinants. The [full theta-family closure](endpoint-theta-rank-six-closure.md#result) applies.
 
 The moving-gonality condition therefore supplies a new global restriction and a precise multiplication target. It does not establish the required quotient bound or the dependence of the actual normal classes, and it yields no unconditional Hodge or volume bound.
+
+When $F=\varepsilon=0$, the [moving-socle identification](endpoint-theta-moving-socle-identification.md) further identifies the kernel in (15) with the intersection of the residual degree-one socle and the degree-one socle of the actual theta section ring modulo $\langle uf,ug,vf,vg\rangle$. That reformulation retains the selected relative pencil and makes no separate dimension or rank claim.

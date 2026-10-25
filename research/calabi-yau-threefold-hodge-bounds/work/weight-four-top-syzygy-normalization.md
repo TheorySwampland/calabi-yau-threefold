@@ -117,7 +117,7 @@ $$
 \tag{11}
 $$
 
-Moreover, both $U$ and the required correction vary with the parameters. The construction does not supply one parameter-independent global sextic correction. The cubic tensor ambiguity in (9) does not automatically resolve this compatibility problem.
+The quotient space $U$ varies with the parameters, but it has a fixed base-supported representative space after the three linear cuts. The [explicit correction-pole calculation](base-supported-top-correction-pole.md) identifies that space and shows that a nonzero residual top value forces a pole in the required correction class, even modulo the cubic tensor ambiguity in (9). Thus this fixed coefficient space does not supply one parameter-independent global sextic correction.
 
 The coefficient long exact sequence exhibits a separate obstruction to inferring full-ring vanishing from an Artin calculation. For one regular homogeneous parameter $u$ of degree $d$, it contains
 
@@ -131,6 +131,8 @@ T_R^2(R)_{-4}
 $$
 
 Thus coefficient reduction can kill actual parameter multiples, including linear-parameter multiples of $T_R^2(-5)$ and quadratic-parameter multiples of $T_R^2(-6)$. No vanishing of these possible images is supplied here. The earlier generic-projection argument for constant sextic cochains does not apply unchanged to these quadratic cochains, whose parameter-dependent kernels are larger.
+
+For all four parameters together, the [coefficient-kernel filtration](weight-four-coefficient-kernel-filtration.md) identifies the additional possible kernel beyond these parameter multiples. Its three successive differential images are controlled by specified strands of $T_R^3$, $T_R^4$, and $T_R^5$, equivalently by differential-extension, differential-torsion, and conormal-torsion defects. The resulting finite dimension budget does not establish that those defects vanish.
 
 ## A residual pole detects a fixed quartic value
 

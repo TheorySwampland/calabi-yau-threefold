@@ -1,8 +1,143 @@
 # Continuation record
 
-Date: 2026-10-25. ENTRY.md was reread in full. This is the third active continuation after Owner resumed the exploration. The preceding natural batch was committed and pushed as `a450bb2`, and the unit was clean at this batch's start. The earlier quota pause remains revoked. Accepted input was not re-audited. The forum is closed and there is no partner unit.
+Date: 2026-10-25. ENTRY.md was reread in full. This is the fourth active continuation after Owner resumed the exploration. The preceding natural batch was committed and pushed as `e32cbd9`, and the unit was clean at this batch's start. The earlier quota pause remains revoked. Accepted input was not re-audited. The forum is closed and there is no partner unit.
 
 ## Authoritative state
+
+Current update, 2026-10-25: the unrestricted Hodge-bound proposition remains unresolved and the goal is active. The established theta endpoint is closed, and the adjacent free high-Chern row has volume at most 57600. The actual integral anti-divisor is reduced to a rational normalization with degree-two rational fibres and an explicit large conductor defect. Every actual cover ring is generated in degrees at most four, with a geometric obstruction to cubic generation. Positive elliptic height bounds the negative plane coefficients in the stated two-plane sector, and suitable external attachments now produce controlled conic removals. The remaining cone-production and global-eligibility questions are explicit. These are scoped research deductions pending separate review, not an absolute Hodge bound or an unbounded-Hodge sequence. The forum is closed and there is no partner unit.
+
+### Free high-Chern row
+
+Write $J=(c_2(X)H-2V)/4=3h^0(H)-V$ for the actual minimum selector, with $V=H^3\ge730$. The established scroll bound gives $J\le6$ and makes $J=5,6$ free. The [Petri quadratic quotient theorem](endpoint-theta-petri-quadratic-closure.md) closes the former three gonality bands at $J=6$: actual quadratic generation of $A$ induces $\operatorname{Sym}^2Q_A\twoheadrightarrow Q_K$, forcing $h^0(2E)\le9$, while the birational residual image and linear general position force $h^0(2E)\ge119$. Thus the entire theta family lies in the accepted rank-at-most-six closure. An [independent quadratic-hull proof](endpoint-theta-quadratic-hull-closure.md), supported by the [doubled-pencil and low-genus-surface theorem](endpoint-theta-double-pencil-section-bound.md), reaches the same endpoint conclusion.
+
+The [adjacent-row theorem](free-next-row-quadratic-quotient-bound.md) allows the actual one-dimensional quadratic-generation defect at $J=5$. Its curve argument gives gonality $k\le239$. A direct Lazarsfeld–Mukai instability argument on a smooth member of $|H|$ gives $V\le(k+1)^2$ whenever the residual series is nonempty, without a theta-rank hypothesis. Consequently
+
+$$
+J=5\Longrightarrow V\le57600.
+$$
+
+The same direct pencil bound upgrades the $J=6$ argument to $k\le16$ and $V\le289$, excluding that row when $V\ge730$. Thus the unbounded high-Chern source problem now has $J\le4$. This does not prove that those lower rows are free. The [moving-socle identification](endpoint-theta-moving-socle-identification.md) remains an auxiliary description of the actual moving-pencil quotient; normal-class dependence is no longer required to close the established $J=6$ endpoint.
+
+### Cubic detection and quadratic production
+
+Retain the recorded finite-base, birational, smooth-or-cDV, base-length-at-most-five and Chern-ceiling hypotheses. The full-ring cutoffs $T_R^1(-m)=0$ for $m\ge4$ and $T_R^2(-m)=0$ for $m\ge7$ hold at $V\ge366$. The degree-six constant detector is injective at the sufficient threshold $V\ge372$; the cubic primary zero locus is $\ker c_3$. For the actual high-Chern minimum selector with $V\ge730$, the socle/conductor argument gives $\ker c_3=0$ for every recorded finite-base ideal. The entire cubic tangent space need not vanish.
+
+The new [bounded normalization theorem](bounded-normalization-lifting-obstruction.md) proves that lifting a genuine pure-algebra tangent from $S=\mathbf C[R_1,R_2]$ to $R$ costs at most $C_\beta$ dimensions, independently of volume. For one primitive cubic, the explicit cost is at most twenty. The [constructive quintic criterion](linear-conductor-quintic-lifting-criterion.md) expresses the exact obstruction using a regular linear conductor pair and actual pure quintic relations; it does not assume that an Artin tangent lifts.
+
+There are two further actual production descriptions. The [different-matrix theorem](quadratic-weight-different-production-matrix.md) identifies relative tangents with derivations into the ramification quotient and writes a finite linear system from the full multiplication table, with $\dim\ker c_2=\dim\ker\mathcal M_0-1$. The [tangent-growth theorem](cubic-to-quadratic-tangent-growth.md) uses multiplication in the actual cotangent module to give
+
+$$
+\dim\ker c_2\ge r\,\operatorname{rank}c_3-\delta_2.
+$$
+
+In the actual minimum branch $c_3$ is injective, so its rank equals $\dim T_R^1(-3)$. Neither a nonzero cubic constant rank nor the required rank surplus in the production matrix is proved.
+
+The earlier [quadratic integration test](quadratic-weight-tangent-and-integration-test.md) remains complete: the primary takes values in $K_4=\ker\sigma_4$, and after it vanishes the tertiary obstruction is detected by $-v_4\circ B_\theta$. With $P_2$ the actual quadratic-constant-free pure-algebra tangent space, a sufficient criterion is
+
+$$
+\dim P_2>C_\beta+\dim K_4+e_4.
+$$
+
+The [coefficient-kernel filtration](weight-four-coefficient-kernel-filtration.md) now records the precise parameter multiples and higher cotangent-defect terms that separate the Artin obstruction from the full-ring one. The [correction-pole theorem](base-supported-top-correction-pole.md) shows that a nonzero actual residual top value forces a pole in every base-supported correction, even modulo its symmetric ambiguity. Regular gluing would remove that value, but such regularity is not established. No injectivity of $\sigma_4$ or nonzero integrated quadratic tangent is claimed.
+
+### Cover ring and degree-one base
+
+The actual cover's original $L$ remains atomic outside the accepted bounded branches, and $|2L|$ is free. The new [quartic-generation theorem](free-double-quartic-generation.md) uses an invariant regular sequence of degrees $(1,1,2,2)$ and a general integral moving curve to prove that its full section ring is generated in degrees at most four, even with degree-one base curves. The remaining quartic generator space is dual to the actual degree-two Artin elements annihilating both degrees one and two. No finite-base hypothesis is hidden in this result.
+
+The [canonical fixed-cycle theorem](even-cover-quartic-fixed-cycle.md) gives a geometric restriction on a primitive quartic. On a general invariant Du Val surface section, its full canonical fixed part $Z$ must satisfy $H^1(Z,\mathcal O_Z)\ne0$. It must also contain a two-disconnecting subcycle with $(KA,A^2,p_a(A))$ equal to $(0,-2,0)$, $(1,-1,1)$ or $(2,0,2)$. The positive cases are Francia cycles. A null-root disconnection can coexist with the cohomology obstruction elsewhere, so the positive case cannot be assumed. Explicit sufficient canonical-ring criteria are recorded, but unconditional cubic generation remains open.
+
+Write $m=c_2(U)L$. In the actual cover $m=4,8,\ldots,36$; outside the newly bounded source rows one may restrict to $m\le28$. On its ample model, degree-one base is finite for $m\ge24$; on the smooth cover it is finite for $m\ge28$. Positive-dimensional ample-model base therefore remains only for $m=4,8,12,16,20$. The [source-to-cover base theorem](source-base-curve-cover-ramification.md) bounds the cover's isolated base scheme length by fourteen, its total positive base-curve degree by six, and every such curve's normalization genus by fourteen, with sharper row-specific values. A clean degree-two genus-two source base curve also has a concrete forbidden two-torsion cover character. These restrictions do not make the remaining base finite.
+
+### Integral anti-divisor
+
+The [fibre-parity theorem](anti-divisor-fibre-parity.md) gives a pointwise fixed normalization curve over the ambient fixed curve: paired geometric branches contribute even multiplicity to the odd transverse anti-invariant equation. Its large carried degree makes it horizontal and forces the involution to act trivially on the ruling base. Since the polarization descends through the quotient, every low-degree fibre has even degree, hence degree two. The entire genus-two case then enters the accepted fibred-cover branch.
+
+The [lower-genus conductor budget](lower-genus-fixed-curve-normality.md) makes an integral anti-divisor regular generically along the fixed curve and gives rational ruling base. The [quotient-polarization identity](anti-divisor-quotient-polarization-bound.md) then excludes genus one as well. On the smooth quotient the descended polarization has fibre degree one, so its canonical intersection plus its square equals $-2$. Pulling back gives $NK_S=-N^2-4+a$, which contradicts the elliptic canonical lower bound when $N^2=2V$ and $a=4(r-1)$.
+
+Thus every residual integral anti-divisor has a rational normalization resolution $S\to\mathbf P^1$, with rational fibre of $N$-degree two. It is nonnormal away from the fixed curve. More precisely,
+
+$$
+N\Theta=4V+4-a,\qquad \Theta F=4,
+$$
+
+$$
+q=h^0(S,N)-r=V+8-m/4+h^1(S,N)\ge V-1,
+\qquad \delta_L=2V+4-2r.
+$$
+
+The exact conductor-cycle degree explains why the earlier short normalization-pencil criterion alone does not close this residual. Any relative contraction to a ruled surface also has exactly $2(a-V)$ degree-one vertical blowup steps; this is not a count of distinct fibres or ambient base curves. If every component of a mixed anti-divisor has lower-genus fibres, the same quotient identity removes multiplicities three or five and the transverse multiplicity-one/two pattern along the fixed curve. Exactly one component then contains that curve with multiplicity one, and the total weighted number of components is at most five. Mixtures containing genus-two components and components away from the fixed curve remain.
+
+### Plane norm and elliptic height
+
+Retain the preceding cancellation theorem: an actual nef Cartier pencil orthogonal to all unbounded point-plane images bounds volume with arbitrary vertical corrections. The non-Cartier two-plane target remains a valid obstruction to obtaining such a pencil from numerical data alone.
+
+A different mechanism now controls its source norm sector. The [elliptic height theorem](elliptic-plane-height-norm-bound.md) considers an actual effective divisor $D_T\sim kh+n_+\Pi_++n_-\Pi_-$, containing neither plane, with bounded $k$. The signed source norm relation and bounded remaining negative degree supply precisely this divisor. Numerical intersection bounds $|n_+-n_-|$ and its horizontal degree on the exceptional elliptic surface. Positive height of the kernel then gives quadratic growth in the common coefficient, whereas effectivity and bounded horizontal degree give only linear growth. Thus both coefficients are bounded, without making the kernel Cartier or producing a reflexive pencil.
+
+This closes the recorded fixed non-Cartier target's actual two-plane norm sector. Uniformity is stated for bounded resolved marked families with finite intersection types and positive height; height-zero elliptic trace, other singularities and additional unbounded plane directions remain outside it.
+
+The [source-cost theorem](nonisotrivial-elliptic-source-cost.md) supplies a separate localization restriction for a nonisotrivial simple elliptic target curve. It requires either a positive source base curve with transverse parameter-ideal length at least four, or a nonrational transverse singularity on a graph curve over a closed source point. The first kind uses at most two positive curve centres in the current degree budget. A local graph model shows that the second kind cannot simply be assumed rational; no global Calabi–Yau realization is claimed.
+
+### Transition eligibility
+
+The previous degree-six neutral and degree-five discriminant results remain in force in their stated one-divisor conic scopes. The new [free conic theorem](free-conic-smoothing.md) treats a single smooth rational conic exceptional divisor with at least four simple reducible fibres, equivalently cube $d\le4$, contracted by blowing up its reduced smooth rational centre in a canonical hypersurface target. The free transverse deformation map is surjective and every such target has an actual projective smoothing. Every smoothing has
+
+$$
+(\Delta h^{1,1},\Delta h^{2,1})=(-\rho,14-2d-\rho),
+\qquad \Delta S\ge-4.
+$$
+
+The [free-conic specialization theorem](free-conic-null-prime-decrease.md) makes the constructed smoothing decrease the carried null-prime count without restrictions on incidences with surviving primes. A program of these eligible removals, starting with at most five null primes, has total additive Hodge loss at most twenty, retaining the actual minimum and Hilbert polynomial under the established transport hypotheses.
+
+The [joint-attachment theorem](joint-attachment-conic-blowup.md) now constructs the required conic model from an actual exposed joint contraction with precisely one smooth ruled divisor and disjoint ordinary curves meeting it transversely on distinct smooth fibres. A relative $(-E)$ program flops the external curves and proves the resulting morphism is the reduced-centre blowup; no separate simultaneous small face of the attachments is assumed. Four attachments suffice for degree eight. For a primitive degree-seven divisor, two already produce a nonresonant degree-five removal of cost at most two.
+
+After primitive and noncommuting rank-two removals are exhausted across the fixed target's projective flop chambers, the [nonordinary-face theorem](nonordinary-small-face-orthogonality.md) forces every fibre component over a non-ODP point of any small face to be orthogonal to all null primes. Higher nodal circuits at different points can still remain. The [attachment limitation](independent-nodal-attachment-obstruction.md) shows why finite chambers, commuting walls and local intersection data do not alone produce the required exposed joint face. No compact Calabi–Yau counterexample is supplied by its local and cone models.
+
+### Batch artifact
+
+* [Theta Petri quadratic closure](endpoint-theta-petri-quadratic-closure.md): Actual quadratic generation forces $h^0(2E)\le9$ while residual linear general position gives $h^0(2E)\ge119$, closing every remaining endpoint band through the entire theta family.
+* [Adjacent free-row bound](free-next-row-quadratic-quotient-bound.md): The actual row $J=5$ has gonality at most 239 and volume at most 57600. A direct surface-pencil inequality also excludes large-volume $J=6$.
+* [Theta quadratic-hull closure](endpoint-theta-quadratic-hull-closure.md): An independent actual residual-quadric lifting argument closes the same endpoint without assuming quadratic normality of the residual image.
+* [Doubled-pencil section bound](endpoint-theta-double-pencil-section-bound.md): Controls the doubled gonal series and extends the low-sectional-genus surface ruling estimate used in the quadratic-hull argument.
+* [Moving-socle identification](endpoint-theta-moving-socle-identification.md): Identifies the actual moving-pencil quotient with a socle construction. The new endpoint closure no longer needs a separate normal-rank bound.
+* [Bounded normalization lifting](bounded-normalization-lifting-obstruction.md): The actual relative lifting obstruction has dimension at most $C_\beta$, independent of volume, and at most twenty for one primitive cubic. No pure-tangent lower bound is supplied.
+* [Constructive quintic lifting](linear-conductor-quintic-lifting-criterion.md): A regular linear conductor pair yields actual pure quintic equations whose values give the exact full-ring tangent-lifting obstruction.
+* [Different production matrix](quadratic-weight-different-production-matrix.md): The full multiplication table and ramification quotient give an actual linear system with $\dim\ker c_2=\dim\ker\mathcal M_0-1$. A rank surplus is not proved.
+* [Cubic-to-quadratic tangent growth](cubic-to-quadratic-tangent-growth.md): Actual cotangent-module multiplication gives $\dim\ker c_2\ge r\,\operatorname{rank}c_3-\delta_2$, conditional on the cubic constant rank being nonzero for useful growth.
+* [Coefficient-kernel filtration](weight-four-coefficient-kernel-filtration.md): An exact filtration records parameter multiples and higher cotangent defects in the full-ring-to-Artin obstruction kernel. Their dimensions remain uncontrolled.
+* [Base-supported correction pole](base-supported-top-correction-pole.md): Nonzero actual residual top values force poles in every base-supported socle correction, even modulo its symmetric ambiguity. Regular gluing remains unproved.
+* [Free-double quartic generation](free-double-quartic-generation.md): The actual source and cover rings are generated in degrees at most four even with degree-one base curves. A degree-two Artin annihilator is the exact remaining quartic obstruction.
+* [Quartic fixed-cycle obstruction](even-cover-quartic-fixed-cycle.md): A primitive quartic forces nonzero $H^1$ of the canonical fixed part and a null-root or positive Francia disconnecting cycle. The two necessary conditions need not occur on the same subcycle.
+* [Cover base and ramification bound](source-base-curve-cover-ramification.md): The remaining cover base has isolated scheme length at most fourteen, positive curve degree at most six and normalization genus at most fourteen, with sharper row-specific bounds.
+* [Anti-divisor fibre parity](anti-divisor-fibre-parity.md): Odd transverse branch multiplicity produces a fixed horizontal normalization curve; quotient descent makes every low-degree fibre have degree two, closing the integral genus-two case.
+* [Lower-genus fixed-curve normality](lower-genus-fixed-curve-normality.md): The conductor budget forces generic regularity along the fixed curve and rational ruling base. The subsequent quotient identity gives at most five weighted components in the all-lower-genus sector.
+* [Anti-divisor quotient polarization](anti-divisor-quotient-polarization-bound.md): The quotient identity excludes integral elliptic fibres, leaving only a rational degree-two ruling. It determines the normalization defect and removes mixed multiplicity patterns along the fixed curve.
+* [Elliptic-height plane norm bound](elliptic-plane-height-norm-bound.md): Positive elliptic height bounds both negative plane coefficients supplied by the actual source norm relation. It applies to the recorded non-Cartier target without creating a Cartier kernel.
+* [Varying elliptic source cost](nonisotrivial-elliptic-source-cost.md): A varying simple elliptic target curve requires a transverse base ideal of length at least four or a nonrational point-fibre graph curve. At most two positive curve centres meet the first condition.
+* [Free conic smoothing](free-conic-smoothing.md): Every stated single smooth rational conic reduced-centre blowup with cube at most four has a full projective smoothing; every smoothing loses at most four in the Hodge sum.
+* [Free conic prime decrease](free-conic-null-prime-decrease.md): The constructed free smoothing decreases the null-prime count without a surviving-prime incidence condition and retains the accepted minimum transport.
+* [Joint attachment construction](joint-attachment-conic-blowup.md): An actual joint exposed face produces the reduced-centre conic blowup by external ordinary flops. Four attachments suffice for degree eight, and two for a primitive degree-seven divisor.
+* [Nonordinary small-face orthogonality](nonordinary-small-face-orthogonality.md): After the stated all-model exhaustion, fibre components over every non-ODP point of any small face pair trivially with all null primes. Higher nodal circuits remain possible.
+* [Independent attachment limitation](independent-nodal-attachment-obstruction.md): Local and cone models distinguish commuting attachment walls from a common exposed joint face. They supply no compact Calabi–Yau counterexample.
+
+### Exact residual problem
+
+The original goal remains an unrestricted Hodge-sum bound or a valid unbounded-Hodge sequence. The free source rows $J=6$ and $J=5$ are now removed from the unbounded problem; do not retain the old three theta bands or normal-class rank condition as an active obstacle for that endpoint. The next source question is the lower row $J\le4$, especially its nonfree degree-one system, and the actual production and integration of lower cone weights. Normalization lifting has bounded cost, but no requisite tangent rank surplus or full-ring degree-four detector is known.
+
+For the cover, use the actual quartic-generation theorem and the canonical fixed-cycle criteria. Its five positive base-curve rows remain; for an integral anti-divisor only the rational degree-two normalization ruling remains, with horizontal conductor degree four and an exact defect growing linearly in volume. Mixed support away from the fixed curve and mixtures containing genus-two components remain. The source norm relation now controls positive-height two-plane elliptic kernels, while trace-height-zero and other plane directions still require a mechanism.
+
+The transition route has concrete sufficient attachment configurations and bounded costs once eligible models exist. Producing a suitable exposed joint face from an arbitrary residual chamber, or handling several exceptional divisors and more complicated attachments, remains a global existence question. None of the scoped closures supplies the unrestricted conclusion yet.
+
+### Batch checkpoint
+
+The mathematical objective remains active and unresolved. This batch has twenty-four new research notes, nineteen earlier-note follow-ups and three shared summaries. All forty-six changed files passed control-character, trailing-whitespace and final-newline checks. The new notes passed display-delimiter and equation-tag checks, covering 424 distinct per-file tags; all 294 added local file/heading links resolved, and Git whitespace checks passed. These are artifact checks, not a separate mathematical review. Every delegated writer and descendant has finished, with no pending computation or external reply. Unit-only commit and synchronization are the remaining batch actions; use Git metadata for the resulting commit. All new deductions await separate mathematical review. No outside-source or write incident was reported. An in-unit text search displayed an archived forum filename and snippets; it stayed within the permitted unit, made no external contact, and was not used as proof input. The entry does not forbid that internal archive, so this is not an outside-source incident. Concurrent outside-unit work is preserved.
+
+## Previous resumed two-point and gonality-band batch
+
+The following batch was completed and pushed as `e32cbd9`. The formerly open theta band and integral lower-genus alternatives are superseded by the authoritative state above.
+
+Date: 2026-10-25. ENTRY.md was reread in full. This is the third active continuation after Owner resumed the exploration. The preceding natural batch was committed and pushed as `a450bb2`, and the unit was clean at this batch's start. The earlier quota pause remains revoked. Accepted input was not re-audited. The forum is closed and there is no partner unit.
+
+### Historical state
 
 Current update, 2026-10-25: the unrestricted Hodge-bound proposition remains unresolved and the goal is active. The degree-six constant map now detects the full cubic obstruction, and the actual high-Chern minimum selector has zero cubic constant-map kernel for every recorded finite base, including nonparameter bases. Every actual even-scroll cover has a free doubled polarization; normal anti-divisors and the integral genus-two degree-two case are excluded outside bounded branches. The theta endpoint is reduced to three zero-defect gonality values. Every smooth degree-five conic model in the stated rank-two-or-three scope supplies a controlled null-prime removal. Cartier plane kernels now absorb arbitrary vertical corrections, while an explicit target shows that a numerical kernel need not be Cartier or supply a pencil. These are scoped research deductions pending separate review; no absolute Hodge bound or unbounded-Hodge sequence is claimed. The forum is closed and there is no partner unit.
 

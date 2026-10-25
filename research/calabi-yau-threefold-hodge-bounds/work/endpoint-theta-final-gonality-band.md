@@ -183,3 +183,7 @@ The relevant Artinian module has Hilbert vector $(2,b-2,s,b-2,2)$ with $s=4,3,2$
 
 The current proof supplies neither that dependence nor an absolute upper bound for $b$ in (2). It does close all other endpoint alternatives by the established full theta-family mechanism.
 
+## Subsequent closure
+
+The [Petri quadratic-quotient theorem](endpoint-theta-petri-quadratic-closure.md) now excludes every band in (2): actual quadratic normal generation of $A$ forces $h^0(2E)\le9$, while the residual quadratic Hilbert function forces $h^0(2E)\ge119$. The independent [quadratic-hull argument](endpoint-theta-quadratic-hull-closure.md) reaches the same exclusion through the doubled gonality series and a containing surface. Consequently the alternative in the theorem is always the full rank-at-most-six theta family, and the established Hodge closure applies to this endpoint. This does not assert a rank bound for arbitrary formal normal-class pairs.
+

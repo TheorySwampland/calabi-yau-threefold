@@ -2,6 +2,8 @@
 
 Date: 2026-10-25. Status: new exact Hilbert-function calculation and a strengthened gonality bound, pending separate mathematical review. The calculation also identifies a near-maximal-gonality range where the proposed multiplication-cokernel bound of at most one cannot hold. It does not construct an endpoint curve or a Calabi–Yau threefold in that range.
 
+Subsequent endpoint conclusion: the [Petri quadratic closure](endpoint-theta-petri-quadratic-closure.md) excludes the remaining actual bands by $h^0(2E)\ge119$ and $h^0(2E)\le9$. The [quadratic-hull closure](endpoint-theta-quadratic-hull-closure.md), using the [double-pencil section bound](endpoint-theta-double-pencil-section-bound.md), gives an independent exclusion. Combined with the [final-band reduction](endpoint-theta-final-gonality-band.md) and [full theta-family closure](endpoint-theta-rank-six-closure.md), this closes the established nonfibred minimum-selector endpoint, pending review. The abstract cokernel and socle calculations below do not assert a universal bound on $Q_{\mathrm{mov}}$ or dependence of arbitrary formal normal classes.
+
 ## Result
 
 Retain the endpoint notation

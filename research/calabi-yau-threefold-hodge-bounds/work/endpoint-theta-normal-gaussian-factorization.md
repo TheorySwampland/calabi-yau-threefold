@@ -2,6 +2,8 @@
 
 Date: 2026-10-25. Status: a new geometric description of the two actual normal classes, pending separate mathematical review. The Lazarsfeld–Mukai bundles on all canonical surfaces through the curve assemble into an explicit elementary transform on the blowup of the threefold. Their restriction classes are the conormal extension classes multiplied by the differential of the gonality map. This factors the relevant multiplication defect through a mixed Gaussian quotient. The factorization gives a narrower geometric target, but does not prove the required dependence of the two classes.
 
+Subsequent endpoint conclusion: the [Petri quadratic closure](endpoint-theta-petri-quadratic-closure.md) excludes the remaining actual bands by $h^0(2E)\ge119$ and $h^0(2E)\le9$. The [quadratic-hull closure](endpoint-theta-quadratic-hull-closure.md), using the [double-pencil section bound](endpoint-theta-double-pencil-section-bound.md), gives an independent exclusion. The [final-band reduction](endpoint-theta-final-gonality-band.md) then supplies the entire rank-at-most-six theta family required by the [existing closure](endpoint-theta-rank-six-closure.md). This closes the established nonfibred minimum-selector endpoint, pending review, without asserting a rank-at-most-one theorem for arbitrary formal normal classes or a universal bound on the moving-gonality quotient.
+
 ## Setup and result
 
 Use the established free birational minimum-selector endpoint. Let
