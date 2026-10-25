@@ -22,7 +22,7 @@ $$
 
 The [minimum birationality theorem](minimum-volume-birationality.md) makes $|H|$ birational for $d\ge730$, without a Chern lower bound. It does not make $H$ free.
 
-The new [all-Chern section theorem](all-chern-canonical-section-normality.md) supplies a general normal Du Val member of $|H|$ throughout this minimum-selector range. The [parameterized moving-volume theorem](canonical-moving-volume-bound.md) consequently bounds $d$ in terms of the negative gap. These advances do not assert that $H$ is free or that the chosen rank-six coordinate base has the generic regularity required below. For a fixed ratio strictly between one and two, the negative gap is itself proportional to $d$, so the parameterized bound does not supply an absolute volume bound there.
+The [all-Chern section theorem](all-chern-canonical-section-normality.md) supplies a general normal Du Val member of $|H|$ throughout this minimum-selector range. The subsequent [linear deficit theorem](linear-deficit-canonical-volume-bound.md) gives $41c\le79d+1624$ for $d\ge730$. Thus an unbounded sequence has Chern ratio at most $79/41$. These advances do not assert that $H$ is free or that the chosen rank-six coordinate base has the generic regularity required below. The lower ratio range still contains the point-charge problem studied here.
 
 The next rank-production statement requires no freeness. Freeness is added explicitly for the later Serre-curve and residual calculation. No minimum property is assigned to $2H$.
 
@@ -311,3 +311,17 @@ $$
 with an absolute constant $C$. The present arguments give $P_{\rm res}\ge0$, which does not absorb a Chern deficit proportional to $d$. Alternatively, a uniform upper bound on $N$ would close the source directly through (23). Neither estimate is established.
 
 The actual lower-Chern frontier consequently has two distinct unresolved interfaces: extending or replacing the free-selector and generic-base hypotheses needed for the curve budget, and controlling the linear deficit after those hypotheses are granted. Genuine rank-six production and the already bounded surface-image alternative do not remove either interface.
+
+## Subsequent geometric interface
+
+The [Du Val restriction calculation](du-val-spinor-restriction-correction.md) cancels the surface-hull correction under explicit Serre-descent hypotheses without requiring $H$ to be free. The stronger point-charge inequality becomes $t_E+\eta_E\ge3p$, where $\eta_E$ is the genus lost on blowing up the non-Cartier base ideal of the integral Stein-curve series. Its exact pair budget retains $4(\eta_E+\eta_F)$ on the right. This cost has not been bounded by the complete-system surface defect.
+
+In the free-selector setting of this note, [the smooth Serre-curve theorem](smooth-serre-curve-ratio-bound.md) gives
+
+$$
+c\le\frac95d+48+6\gamma-\frac85e
+$$
+
+if the larger-degree hull has a smooth integral full general canonical Serre curve. The proof retains the point charge through the self-intersection of that curve on a resolved coordinate section. It permits singular reflexive hulls, but does not establish the required curve smoothness for every relation.
+
+The [projective-line construction](coordinate-base-projective-line-interface.md) presents the entire coordinate base by explicit adjoint multiplication maps with entries of degree at most three. Their ranks grow with $d$. It supplies an exact finite-module interface without identifying the resulting cokernel with $N$ or claiming a uniform point-charge bound.

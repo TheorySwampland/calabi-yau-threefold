@@ -1,6 +1,6 @@
 # Free smoothing of a normal conic contraction
 
-Date: 2026-10-25. Status: new extension of the free-section argument to normal rational conic exceptional surfaces with Du Val singularities, pending separate mathematical review. The whole target smooths when the cube is at most four. If the exceptional divisor is the sole carried null prime, the smoothing always removes it; this assertion needs no parity condition on the conic discriminant.
+Date: 2026-10-25. Status: extension of the free-section argument to normal rational conic exceptional surfaces with Du Val singularities, pending separate mathematical review. The whole target smooths when the cube is at most four. The subsequent [one-divisor specialization theorem](single-divisor-smoothing-null-prime-decrease.md) removes the original parity limitation and makes every constructed smoothing decrease the carried null-prime count.
 
 ## Result
 
@@ -36,13 +36,9 @@ $$
 
 No smoothness assumption on $E$ is imposed. In particular the local smoothing statement includes line-pair fibres meeting at a surface singularity and doubled fibres with Du Val singularities.
 
-Suppose in addition that $X\to Z\to Y$ lies over the carried full-ring model, with carried Cartier divisor $H=g^*D$, and that all fibres of $X\to Y$ have dimension at most one. Under the established minimum-transport hypotheses, the constructed smoothing preserves the carried Hilbert polynomial and actual minimum volume. Its null-prime count has the following precise scope.
+Suppose in addition that $X\to Z\to Y$ lies over the carried full-ring model, with carried Cartier divisor $H=g^*D$, and that all fibres of $X\to Y$ have dimension at most one. Under the established minimum-transport hypotheses, the constructed smoothing preserves the carried Hilbert polynomial and actual minimum volume. The [one-divisor specialization theorem](single-divisor-smoothing-null-prime-decrease.md) now gives $e_T\le e_X-1$ without an incidence or discriminant-parity condition. In particular $e_X=1$ gives $e_T=0$.
 
-* If $E$ is the sole carried null prime on $X$, then the general smooth fibre has no null prime: $e_T=0$. This holds for every $d\le4$, with arbitrary discriminant multiplicities.
-* With surviving central null primes, the constructed smoothing still gives $e_T\le e_X-1$ without an incidence condition if $d<4$, or if $d=4$ and some multiplicity of $\Delta_C$ is odd.
-* When $d=4$ and all discriminant multiplicities are even, full smoothing and the sole-prime removal remain proved. The unrestricted multiple-prime count does not follow from the nonsquare argument used here. Existing incidence-based specialization results remain applicable when their hypotheses hold.
-
-The last distinction concerns prime counting, not existence of the smoothing. No exact singular-surface deformation-dimension formula is asserted.
+The direct nonsquare proof below remains useful when $d<4$ or a discriminant multiplicity is odd. The new theorem handles the all-even degree-four case by factorialization and an actual small transition, using the same smooth general fibre. No exact singular-surface deformation-dimension formula is asserted.
 
 ## The free quotient records a unit perturbation
 
@@ -175,7 +171,7 @@ Neither a square-root obstruction nor Cartierness of the horizontal closures ent
 
 The carried Cartier extension and the established reflexive-floor transport preserve the Hilbert polynomial and actual minimum in their stated nonfibred-source scope. No lower Chern bound or even-cover hypothesis is used.
 
-## The parity condition with surviving primes
+## The direct nonsquare proof
 
 For the stronger count with arbitrary surviving central primes, retain the scheme-theoretic divisor $\Delta_C$ in (6). Choose the same good free section $s$ and a nonzero rational differential $\omega$ on $C$. The generic transverse coefficient has square class
 
@@ -200,6 +196,6 @@ e_T\le e_X-1.
 \tag{16}
 $$
 
-For $d=4$, the remaining discriminant possibilities with all multiplicities even are $\Delta_C=4p$ or $\Delta_C=2p+2q$. The chosen free section is then nowhere zero, and (14) has only even valuations, hence is a square over $\mathbf C(C)$. The nonsplit class-group proof cannot be invoked. Full smoothing and (13) remain valid, but (16) with arbitrary surviving primes is not proved by this note. The accepted incidence and curve-slice specialization results still apply separately.
+For $d=4$, the remaining discriminant possibilities with all multiplicities even are $\Delta_C=4p$ or $\Delta_C=2p+2q$. The chosen free section is then nowhere zero, and (14) has only even valuations, hence is a square over $\mathbf C(C)$. The nonsplit class-group proof cannot be invoked. The [one-divisor specialization theorem](single-divisor-smoothing-null-prime-decrease.md#the-even-discriminant-conic-case) supplies (16) in precisely this remaining case: a total-space factorialization either leaves the divisor unextracted, allowing direct cycle counting, or extracts it and produces an actual small transition with a nonzero null-prime label. The smooth general fibre and its Hodge cost are unchanged. Thus arbitrary surviving-prime incidence and all discriminant multiplicities are now covered.
 
 The theorem requires an actual smooth-source reduced-centre blowup. A surface appearing only as the relative anticanonical image of a smooth divisor does not by itself supply that threefold model. Additional exceptional divisors, extra isolated small curves, nonnormal conic surfaces, and singular centre curves remain outside the statement.

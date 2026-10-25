@@ -1,8 +1,187 @@
 # Continuation record
 
-Date: 2026-10-25. ENTRY.md was reread in full. This is the sixth active continuation after Owner resumed the exploration. The preceding natural batch was committed and pushed as `4dadab1`, and the unit was clean at this batch's start. The earlier quota pause remains revoked. Accepted input was not re-audited. The forum is closed and there is no partner unit.
+Date: 2026-10-25. ENTRY.md was reread in full. This is the seventh active continuation after Owner resumed the exploration. The preceding natural batch was committed and pushed as bc72389, and the unit was clean at this batch's start. The earlier quota pause remains revoked. Accepted input was not re-audited. The forum is closed and there is no partner unit.
 
 ## Authoritative state
+
+Current update, 2026-10-25: the unrestricted Hodge-bound proposition remains unresolved and the goal is active. For the actual minimum selector, put $V=H^3$, $c=c_2(X)H$ and $d=\max\{0,(2V-c)/4\}$. The new function-field Petri theorem gives the linear bound $V\le\max\{729,\lfloor(164d+1624)/3\rfloor\}$. Thus an unbounded-volume sequence must satisfy $\limsup c/V\le79/41<2$, and the entire range $c\ge2V-12$ has $V\le729$. This supersedes the previous quadratic deficit estimate. Basepoints now admit rational or elliptic degree-one witnesses in the stated large-volume range; actual divisorial smoothings have a broader null-prime decrease theorem. The remaining task is to control the lower-Chern source or construct a permitted transition from it. All new deductions await separate mathematical review. The forum is closed and there is no partner unit.
+
+### Linear source bound
+
+Let $H$ be the actual integral nef-big minimum positive-volume movable selector on a smooth strict projective Calabi–Yau threefold with no fibred smooth flop model. Write
+
+$$
+V=H^3,\qquad c=c_2(X)H,\qquad
+J=\frac{c-2V}{4}=3h^0(X,H)-V,\qquad d=\max\{0,-J\}.
+$$
+
+The [linear deficit theorem](linear-deficit-canonical-volume-bound.md) proves
+
+$$
+\boxed{V\le\max\left\{729,\left\lfloor\frac{164d+1624}{3}\right\rfloor\right\}.}
+$$
+
+In particular, if $V\ge730$, then $J\le-4$ and
+
+$$
+\boxed{3V\le164d+1624,\qquad41c\le79V+1624.}
+$$
+
+Hence $c\ge2V-12$ forces $V\le729$. This includes every source of the earlier high-Chern and even-scroll branches. Every fixed Chern deficit still gives bounded volume and the accepted bounded-degree Hodge transfer; its bound is now linear in the deficit. No additional normality or freeness hypothesis is imposed: the established [all-Chern general-section theorem](all-chern-canonical-section-normality.md) supplies the actual Du Val section and free double.
+
+The new ingredient is [multiplication in the function field of the gonal cover](gonal-function-field-linear-petri-bound.md). For a curve series with $K_C=2A+D_0$, $D_0\ge0$, and a complete pencil $E$, put
+
+$$
+\epsilon=2h^0(A-E)+\deg E-2h^0(A),\qquad
+h=\dim\frac{H^0(A)}{H^0(E)H^0(A-E)}.
+$$
+
+If $h^0(A-E)>0$ and $|2E|$ is birational, then
+
+$$
+\boxed{\epsilon\ge0,\qquad h^0(2E)\le2(h+\epsilon)+2.}
+$$
+
+The trace pairing on $\pi_*A$ controls its degree-minus-one splitting layer. Actual multiplication by doubled-pencil sections then gives a product subspace in $\mathbf C(C)/\mathbf C(\mathbf P^1)$; the stabilizer-field form of Kneser's theorem bounds its expansion linearly. It bounds the entire canonical pencil quotient, without assuming surjectivity of quadratic multiplication.
+
+For the canonical moving curve, retain $h^0(A)=b+2$, $\deg A=3b+c_{\mathrm{curv}}$, and $c_{\mathrm{curv}}+t\le s=d+12$. Set
+
+$$
+a=s-2,\qquad L=\left\lceil\frac{10a}{3}\right\rceil,\qquad B=3L+4s-3.
+$$
+
+When $b>B$, residual birationality first gives the lower doubled-pencil section bound. The existing doubled-pencil birationality argument uses that bound alone, so it supplies the field-generation hypothesis before the new Petri estimate is applied. The latter forces $k\le b-L$; only then is the higher genus inequality used to obtain the contradiction for $k\ge10a$. Consequently $k\le10s-21$. The established [minimum-specific pencil transfer](minimum-selector-linear-pencil-transfer.md) gives $3V\le16k+4\beta$, with $\beta\le s-2$, proving the stated source bound. The quadratic Petri threshold and final residual quadratic-hull step of the preceding source proof are no longer required.
+
+### Base curve and section
+
+The [relative degree-one criterion](minimum-selector-base-line-criterion.md) applies to the actual Cartier ample model $h:X\to Y$, $H=h^*A$, including singular points of $Y$ and null fibres. If $h^0(H)\ge228$—in particular if $V\ge1368$—every basepoint of $|A|$ lies on an integral curve of $A$-degree one. Every such degree-one curve, whether or not contained in the base, has normalization genus at most one. This uses relative Ein–Lazarsfeld adjoint freeness, the free double and triple, and the actual Du Val section. For a witness not wholly in the base, the base restricts to one smooth reduced point and its arithmetic genus is at most one. These assertions do not bound the number of witnesses or the complete base scheme.
+
+The [higher-rank evaluation theorem](minimum-selector-higher-rank-evaluation.md) proves stability of the actual rank-$n$ elementary-transform kernel of $n$ independent rational sections on an integral member of $|H|$. On a resolution of a normal member, any line bundle $L$ with at least $n$ sections satisfies
+
+$$
+PL\ge\frac{n-1}{2n}V,\qquad P^2=V.
+$$
+
+Thus $PL=f<V/2$ gives $h^0(L)\le\lfloor V/(V-2f)\rfloor$. A paired-series consequence controls the fixed canonical degree when both series actually exist on the surface. The new [Noether–Lefschetz theorem](birational-moving-noether-lefschetz.md) supplies integral divisor-class generation on a very general moving section, modulo contracted curves; it does not lift effective sections. The [half-discrepancy calculation](canonical-half-discrepancy-section-budget.md) gives the exact section jump and the useful $\epsilon\ge0$ inequality, but half-correction itself retains the canonical quadratic defect.
+
+### Spinor curve
+
+In the free-selector, generic-lci-coordinate-base scope, the [smooth Serre-curve theorem](smooth-serre-curve-ratio-bound.md) yields the stronger conditional inequality
+
+$$
+c\le\frac95V+48+6\gamma-\frac85e.
+$$
+
+It requires the larger-degree hull's general full Serre zero curve to be smooth and integral, including the absence of extra null components. For a stationary relation $\gamma=0$, $c\ge(9/5+\varepsilon)V$ implies $V\le232/(5\varepsilon)$. The special surface through this curve may be nonnormal; its conductor cost is retained. No general smoothness or point-charge bound is inferred.
+
+The [Du Val restriction calculation](du-val-spinor-restriction-correction.md) identifies the surface hull defect as $Q=T[s]$ for the point-supported Ext sheaf $T$. Under the stated integral Stein-curve descent hypotheses, Clifford theory cancels its apparent loss: $2(h^0(P^{**})-h^0(P))\le\ell(Q)$. The separate curve-image estimate is
+
+$$
+c_3(E)+\eta_E\ge3h^2(E),
+$$
+
+where $\eta_E$ is the genus lost upon blowing up the complete curve-series base ideal. A Cartier curve base gives $\eta_E=0$. In general the paired budget acquires $4(\eta_E+\eta_F)$, which is not controlled by the surface moving defect.
+
+The [projective-line matrix interface](coordinate-base-projective-line-interface.md) retains the full coordinate-base scheme in explicit multiplication matrices of degree at most three. Their size grows with $V$; bounded generator weights alone give no uniform point charge.
+
+Its complete-base comparison gives $7c\le10V+312$ if the ideal of a rank-five or rank-six relation has the same integral closure as the complete base ideal. This uses the actual minimum and $V\ge730$, $c\le2V$, without assuming free $H$ or generically lci base. It does not produce a relation with that property. Above asymptotic ratio $10/7$, a relation must therefore introduce genuine additional base valuations.
+
+### Cotangent and extension
+
+The [quartic-ring cancellation](quartic-ring-negative-cotangent-cutoff.md) improves actual full-ring relation weights from twelve to eight and bounds first-syzygy weights by twelve. Hence
+
+$$
+T_R^1(-m)=0\ (m\ge9),\qquad T_R^2(-m)=0\ (m\ge13).
+$$
+
+The existing ordinary-cotangent HN theorem already gives the stronger tangent cutoff $T_R^1(-m)=0$ for $m\ge7$ in the actual low-Chern branch, without a finite-base hypothesis. Thus the formal automatic integration of weights seven and eight from the new obstruction cutoff is empty there. The same accepted criterion gives complete negative-tangent vanishing when $V\ge730$ and $c\le V/8$; low Chern ratio alone cannot be used to force an ambient tangent without excluding that source first.
+
+The two complementary jet notes, [finite-window extension](canonical-section-first-jet-and-finite-window.md) and [primary annihilation](canonical-surface-extension-jet-dichotomy.md), show that a split canonical-surface first jet produces a genuine nonzero source-cone tangent $\eta\in T_R^1(-2)$ with
+
+$$
+s\eta=0,\qquad sP(\eta)=0.
+$$
+
+They do not prove $P(\eta)=0$ or integration. The first nontrivial extension order is at most six in the actual source range; the remaining alternative is a nonzero surface-cone first jet. The [mixed-HN calculation](mixed-hn-numerical-pullback-thickening.md) controls exceptional coefficients only relative to numerical pullback. That pullback can grow, so the estimate does not establish mixed-annihilator vanishing.
+
+### Geometric minimum
+
+For every actual nonmovable prime $E$, the [intersection-rank theorem](nonmovable-prime-intersection-rank.md) gives
+
+$$
+\operatorname{rank}B_E\le\frac{c_2E}{2}+4,\qquad
+9-\left(\frac{c_2E}{2}+3\right)^3\le E^3\le9.
+$$
+
+Directed flop contributions and the type-II/type-III endpoints supply these bounds. They yield a new restriction-nefness route to effectivity. Under its actual restriction hypothesis, the [Riemann–Roch minimum criterion](wall-minimum-geometric-exclusion.md) produces a movable competitor $D$ satisfying
+
+$$
+V\le\operatorname{vol}(D)\le D^3+\left(\frac{c_2D}{2}\right)^3.
+$$
+
+It excludes the preceding formal Wall family's unbounded realization with the designated class as the actual minimum: the general nef case has rank at most $121$ and $V\le726$. The purely numerical construction remains valid, but it is no longer a candidate for an unbounded actual minimum of that form. No result for all cubic lattices or arbitrary Calabi–Yau ranks is claimed.
+
+### Divisorial transition
+
+The [one-divisor count theorem](single-divisor-smoothing-null-prime-decrease.md) and its [multiple-divisor extension](multiple-divisor-smoothing-null-prime-decrease.md) show that an actual projective smoothing decreases the carried null-prime count when the semismall crepant contraction has at least one smooth rational centre. Other exceptional primes may intersect and have different centres. A small modification of the smoothing total space either extracts fewer primes, giving direct count loss, or extracts all of them; a connected monodromy orbit in the generic Dynkin tree then produces a non-Cartier prime and a labelled small transition. Simultaneous smoothing existence and its Hodge cost remain separate inputs.
+
+In particular, the already proved normal Du Val conic smoothing of cube at most four now decreases the count even in the all-even degree-four case with other carried null primes. Its Hodge-cost estimate is unchanged. The [weighted-potential argument](conic-transition-weighted-hodge-potential.md) gives
+
+$$
+\Phi=h^{1,1}+5h^{2,1},\qquad
+\Delta\Phi\ge16-4E^3+6\kappa\ge0
+$$
+
+for these transitions. Any finite permitted chain to an endpoint with $S=h^{1,1}+h^{2,1}\le B$ therefore gives $S_{\mathrm{start}}\le5B$, independently of its length. It does not construct the chain or its endpoint. Arbitrarily large nodal circuits still need separate control.
+
+The [internal-flop conductor theorem](internal-flop-centre-conductor.md) extends the numerical centre cost $(k^3-k)/6$ to every ordinary wall, including singular internal curves. A smooth centre forces $E\cdot C\in\{-1,0,1\}$; a relative-nef endpoint exhausts the centre's normalization defect. Internal intersection-one flops can nevertheless create a double curve with two pinch points at zero centre cost, so zero cost does not preserve normality.
+
+The [degree-seven common-ray repair](degree-seven-common-ray-repair.md) removes the old ordinary-node and exact-two-curve assumptions when the marked ray is already small extremal on the known post-flop model. It gives a two-step divisor removal with $\Delta S\ge0$, allowing finite-width pagodas and extra disjoint cDV fibres. The [movable multicurve-wall theorem](movable-orthogonal-multicurve-wall.md) exposes an actual primitive small wall with at least the marked number of components after flops, under its interior-movable hyperplane hypothesis. The latter does not preserve the marked degree-six surface automatically.
+
+The [zero-label exhaustion](zero-label-small-transition-exhaustion.md) gives a useful further reduction. Among models reachable by primitive small smoothings with $\Delta S\ge0$, choose one with minimum $h^{1,1}$. Every primitive small contraction on every allowed flop model is then a single ODP. The sequence is finite because each smoothing lowers $h^{1,1}$; no uniform length bound is needed for steps with no Hodge loss, even when all divisor labels vanish. Combined with the movable-wall theorem, this excludes the specified node attachment on a saturated one-prime primitive degree-seven model. It avoids the separate surface-transport requirement for that exclusion, but does not eliminate general nonprimitive circuits or every degree-seven/eight configuration.
+
+### Remaining source
+
+The current unrestricted large-volume source satisfies
+
+$$
+0\le\frac cV\le\frac{79}{41}+\frac{1624}{41V}.
+$$
+
+The quadratic Petri loss and general-section normality are closed interfaces. A stronger constraint on the growing canonical defect, a bounded competing movable polarization, or an actual controlled transition in this remaining Chern range is still needed. The degree-one base witnesses and higher-rank kernels provide concrete geometric objects for that next step. In the projection route, singular Serre-curve genus loss and genuine extra coordinate base remain explicit costs. In the cone route, a nonzero surface first jet is not an ambient deformation, and very low Chern pairing can have all negative cone tangents zero. In the transition route, general singular centres and residual high-degree exceptional surfaces still require eligibility arguments. No absolute Hodge bound or valid unbounded-Hodge Calabi–Yau sequence has been produced.
+
+### Batch artifact
+
+* [Linear deficit volume](linear-deficit-canonical-volume-bound.md): Proves $V\le\max\{729,\lfloor(164d+1624)/3\rfloor\}$ and the asymptotic Chern ratio $79/41$.
+* [Function-field Petri bound](gonal-function-field-linear-petri-bound.md): Actual multiplication and the stabilizer field give $h^0(2E)\le2(h+\epsilon)+2$ under the proved birationality hypothesis.
+* [Degree-one base witness](minimum-selector-base-line-criterion.md): Every large-source basepoint lies on a degree-one curve; every such curve has normalization genus at most one.
+* [Higher-rank evaluation](minimum-selector-higher-rank-evaluation.md): The actual elementary-transform kernel is stable and gives $PL\ge(n-1)V/(2n)$.
+* [Half-discrepancy section](canonical-half-discrepancy-section-budget.md): Computes the exact section jump and proves $\epsilon\ge0$ without erasing the fixed quadratic defect.
+* [Moving Noether–Lefschetz](birational-moving-noether-lefschetz.md): Proves integral class generation on the very general moving section; effective section lifting remains open.
+* [Smooth Serre-curve ratio](smooth-serre-curve-ratio-bound.md): A smooth integral full Serre curve gives the conditional bound $c\le9V/5+48+6\gamma-8e/5$.
+* [Du Val spinor correction](du-val-spinor-restriction-correction.md): Cancels the surface hull defect under integral Stein descent while retaining the separate curve-base genus loss.
+* [Coordinate-base matrix](coordinate-base-projective-line-interface.md): Retains the entire base in explicit projective-line multiplication matrices; their size grows with volume.
+* [Quartic-ring cotangent cutoff](quartic-ring-negative-cotangent-cutoff.md): Bounds equation weights by eight and first-syzygy weights by twelve, including the full singular cone.
+* [First jet and finite window](canonical-section-first-jet-and-finite-window.md): A split first surface jet yields an actual quadratic source tangent; the actual first nontrivial order is at most six.
+* [Primary jet annihilation](canonical-surface-extension-jet-dichotomy.md): The split-jet source tangent satisfies $s\eta=sP(\eta)=0$; integration remains unproved.
+* [Mixed-HN thickening](mixed-hn-numerical-pullback-thickening.md): Bounds exceptional coefficients relative to numerical pullback, which itself remains uncontrolled.
+* [Nonmovable-prime rank](nonmovable-prime-intersection-rank.md): Bounds intersection rank by $c_2E/2+4$ and the cubic between $9-(c_2E/2+3)^3$ and nine.
+* [Geometric minimum exclusion](wall-minimum-geometric-exclusion.md): An actual effectivity criterion excludes the formal Wall family's unbounded designated-minimum realization.
+* [Single-divisor smoothing count](single-divisor-smoothing-null-prime-decrease.md): An actual smooth-rational-centre smoothing decreases the null-prime count with arbitrary other carried primes.
+* [Multiple-divisor smoothing count](multiple-divisor-smoothing-null-prime-decrease.md): One smooth rational centre suffices for count decrease when a joint contraction actually smooths.
+* [Weighted Hodge potential](conic-transition-weighted-hodge-potential.md): The potential $h^{1,1}+5h^{2,1}$ controls permitted conic chains independently of their length.
+* [Internal-flop conductor](internal-flop-centre-conductor.md): Extends the numerical ordinary-wall cost to internal curves and identifies zero-cost nonnormality.
+* [Degree-seven common-ray repair](degree-seven-common-ray-repair.md): A marked small extremal ray permits neutral removal without ordinary-node or exact-support assumptions.
+* [Movable multicurve exposure](movable-orthogonal-multicurve-wall.md): An interior-movable annihilator exposes a primitive small wall retaining the component count after flops.
+* [Zero-label exhaustion](zero-label-small-transition-exhaustion.md): Picard-number descent exhausts nondecreasing primitive small transitions and excludes the specified saturated one-prime node attachment.
+
+### Batch checkpoint
+
+The original mathematical objective remains active and unresolved. All delegated writers and descendants have finished. This batch contains twenty-two new research notes, six earlier-note updates and three shared summaries. All thirty-one changed files passed control-character, trailing-whitespace and final-newline checks. The twenty-two new notes passed display-delimiter and equation-tag checks, covering 394 distinct per-file tags; all 234 added local file and heading links resolved, and every new note is indexed. Git whitespace checks passed. These are artifact checks; the new deductions remain pending separate mathematical review. Unit-only commit and synchronization are the remaining batch actions; the resulting Git metadata records completion. No unchanged mathematical calculation was rerun. No computation or external reply is awaited. The forum remained closed, and no other research unit was read or modified. Concurrent outside-unit work is preserved.
+
+## Previous quadratic-deficit batch
+
+The following batch was completed and pushed as bc72389. Its quadratic volume estimate and its remaining Petri, degree-four counting and formal-Wall interfaces are superseded above.
 
 Current update, 2026-10-25: the unrestricted Hodge-bound proposition remains unresolved and the goal is active. The actual minimum selector now has a normal Du Val general section in every Chern range. If $V=H^3$ and $d=\max\{0,(2V-c_2(X)H)/4\}$, the new parameterized theorem gives $V\le81(d+12)^2$, together with a sharper explicit function. Thus every bounded negative Chern gap is volume bounded, and any unbounded-volume sequence must have $d\ge\sqrt V/9-12\to\infty$. The earlier range $c_2(X)H\ge2V-8$ improves to $V\le10112$. General-section normality is no longer an unresolved source assumption. The remaining problem is geometric control when the negative gap grows. All new deductions await separate mathematical review. The forum is closed and there is no partner unit.
 

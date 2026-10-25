@@ -2,10 +2,39 @@
 
 The task instruction is [ENTRY.md](ENTRY.md), which must be read in full when resuming. The fixed mathematical target is [Physics Atlas #2](input/02-calabi-yau-threefold-hodge-bounds.md).
 
-Current update, 2026-10-25: the unrestricted Hodge-bound proposition remains unresolved and the goal is active. The actual minimum selector now has a normal Du Val general section in every Chern range. If $V=H^3$ and $d=\max\{0,(2V-c_2(X)H)/4\}$, the new parameterized theorem gives $V\le81(d+12)^2$, together with a sharper explicit function. Thus every bounded negative Chern gap is volume bounded, and any unbounded-volume sequence must have $d\ge\sqrt V/9-12\to\infty$. The earlier range $c_2(X)H\ge2V-8$ improves to $V\le10112$. General-section normality is no longer an unresolved source assumption. The remaining problem is geometric control when the negative gap grows. All new deductions await separate mathematical review. The forum is closed and there is no partner unit.
+Current update, 2026-10-25: the unrestricted Hodge-bound proposition remains unresolved and the goal is active. For the actual minimum selector, put $V=H^3$, $c=c_2(X)H$ and $d=\max\{0,(2V-c)/4\}$. The new function-field Petri theorem gives the linear bound $V\le\max\{729,\lfloor(164d+1624)/3\rfloor\}$. Thus an unbounded-volume sequence must satisfy $\limsup c/V\le79/41<2$, and the entire range $c\ge2V-12$ has $V\le729$. This supersedes the previous quadratic deficit estimate. Basepoints now admit rational or elliptic degree-one witnesses in the stated large-volume range; actual divisorial smoothings have a broader null-prime decrease theorem. The remaining task is to control the lower-Chern source or construct a permitted transition from it. All new deductions await separate mathematical review. The forum is closed and there is no partner unit.
 
 * [Current result](output/result.md): strongest supported conclusions and remaining obstruction.
 * [Continuation record](work/continuation.md): research direction, status, and next action.
+
+## Current batch
+
+* [Linear deficit volume](work/linear-deficit-canonical-volume-bound.md): Proves $V\le\max\{729,\lfloor(164d+1624)/3\rfloor\}$ and the asymptotic Chern ratio $79/41$.
+* [Function-field Petri bound](work/gonal-function-field-linear-petri-bound.md): Actual multiplication and the stabilizer field give $h^0(2E)\le2(h+\epsilon)+2$ under the proved birationality hypothesis.
+* [Degree-one base witness](work/minimum-selector-base-line-criterion.md): Every large-source basepoint lies on a degree-one curve; every such curve has normalization genus at most one.
+* [Higher-rank evaluation](work/minimum-selector-higher-rank-evaluation.md): The actual elementary-transform kernel is stable and gives $PL\ge(n-1)V/(2n)$.
+* [Half-discrepancy section](work/canonical-half-discrepancy-section-budget.md): Computes the exact section jump and proves $\epsilon\ge0$ without erasing the fixed quadratic defect.
+* [Moving Noether–Lefschetz](work/birational-moving-noether-lefschetz.md): Proves integral class generation on the very general moving section; effective section lifting remains open.
+* [Smooth Serre-curve ratio](work/smooth-serre-curve-ratio-bound.md): A smooth integral full Serre curve gives the conditional bound $c\le9V/5+48+6\gamma-8e/5$.
+* [Du Val spinor correction](work/du-val-spinor-restriction-correction.md): Cancels the surface hull defect under integral Stein descent while retaining the separate curve-base genus loss.
+* [Coordinate-base matrix](work/coordinate-base-projective-line-interface.md): Retains the entire base in volume-sized matrices; equality with the complete base's integral closure gives $7c\le10V+312$.
+* [Quartic-ring cotangent cutoff](work/quartic-ring-negative-cotangent-cutoff.md): Bounds equation weights by eight and first-syzygy weights by twelve, including the full singular cone.
+* [First jet and finite window](work/canonical-section-first-jet-and-finite-window.md): A split first surface jet yields an actual quadratic source tangent; the actual first nontrivial order is at most six.
+* [Primary jet annihilation](work/canonical-surface-extension-jet-dichotomy.md): The split-jet source tangent satisfies $s\eta=sP(\eta)=0$; integration remains unproved.
+* [Mixed-HN thickening](work/mixed-hn-numerical-pullback-thickening.md): Bounds exceptional coefficients relative to numerical pullback, which itself remains uncontrolled.
+* [Nonmovable-prime rank](work/nonmovable-prime-intersection-rank.md): Bounds intersection rank by $c_2E/2+4$ and the cubic between $9-(c_2E/2+3)^3$ and nine.
+* [Geometric minimum exclusion](work/wall-minimum-geometric-exclusion.md): An actual effectivity criterion excludes the formal Wall family's unbounded designated-minimum realization.
+* [Single-divisor smoothing count](work/single-divisor-smoothing-null-prime-decrease.md): An actual smooth-rational-centre smoothing decreases the null-prime count with arbitrary other carried primes.
+* [Multiple-divisor smoothing count](work/multiple-divisor-smoothing-null-prime-decrease.md): One smooth rational centre suffices for count decrease when a joint contraction actually smooths.
+* [Weighted Hodge potential](work/conic-transition-weighted-hodge-potential.md): The potential $h^{1,1}+5h^{2,1}$ controls permitted conic chains independently of their length.
+* [Internal-flop conductor](work/internal-flop-centre-conductor.md): Extends the numerical ordinary-wall cost to internal curves and identifies zero-cost nonnormality.
+* [Degree-seven common-ray repair](work/degree-seven-common-ray-repair.md): A marked small extremal ray permits neutral removal without ordinary-node or exact-support assumptions.
+* [Movable multicurve exposure](work/movable-orthogonal-multicurve-wall.md): An interior-movable annihilator exposes a primitive small wall retaining the component count after flops.
+* [Zero-label exhaustion](work/zero-label-small-transition-exhaustion.md): Picard-number descent exhausts nondecreasing primitive small transitions and excludes the specified saturated one-prime node attachment.
+
+## Previous record
+
+The entries below retain earlier results and their original constants. The current batch above supersedes the quadratic deficit bound, the degree-four smoothing-count parity condition, and the formal Wall minimum candidate.
 
 * [General-section normality](work/all-chern-canonical-section-normality.md): The actual minimum selector has a normal Du Val general section and a free double in every Chern row.
 * [Parameterized moving volume](work/parameterized-canonical-moving-volume-bound.md): Proves $V\le F(d)\le81(d+12)^2$, with exact initial caps $6927$, $8761$ and $10112$.
