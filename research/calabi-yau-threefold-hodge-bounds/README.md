@@ -2,12 +2,34 @@
 
 The task instruction is [ENTRY.md](ENTRY.md), which must be read in full when resuming. The fixed mathematical target is [Physics Atlas #2](input/02-calabi-yau-threefold-hodge-bounds.md).
 
-Current update, 2026-10-25: the unrestricted Hodge-bound proposition remains unresolved and the goal is active. For the actual nonfibred minimum-selector source, the strongest unrestricted estimate is now $V\le\max\{729,40d+420\}$, where $V=H^3$, $c=c_2(X)H$, and $d=\max\{0,(2V-c)/4\}$. Thus $V\ge730$ implies $10c\le19V+420$. This batch also constructs forbidden small Serre curves, removes fractional-boundary and integral point-exceptional obstructions from section lifting, and produces specified one-prime conic smoothings from actual nef endpoints. Conditional spinor and reflection results cover further explicit sectors. The hypotheses needed to cover every remaining source are still open. New deductions await separate mathematical review. The forum is closed and there is no partner unit.
+Current update, 2026-10-25: the unrestricted Hodge-bound proposition remains unresolved. The strongest unrestricted minimum-source estimate remains $V\le\max\{729,40d+420\}$, hence $10c\le19V+420$ for $V\ge730$, with $V=H^3$, $c=c_2(X)H$, and $d=\max\{0,(2V-c)/4\}$. This batch controls the cohomology of the complete base scheme with all its thickness, repairs further selected spinor points, and closes the marked one-prime degree-six transition program with a smooth rational centre, including off-centre nodes. Singular-centre and multiple-prime limitations remain explicit. Owner requested continuation until approximately one percent of weekly quota remains, followed by completion of the natural batch and a goal pause; the goal metadata records the resulting lifecycle state. New mathematical deductions await separate review.
 
 * [Current result](output/result.md): strongest supported conclusions and remaining obstruction.
 * [Continuation record](work/continuation.md): research direction, status, and next action.
 
 ## Current batch
+
+* [Complete-base scheme cohomology](work/complete-base-scheme-cohomology.md): Actual vanishing sections give $H^1(Z,H)=0$ for every scheme of degree below $V/4$, retaining nilpotents and embedded points; $c>V+40$ covers the complete base.
+* [Elliptic base thickening](work/elliptic-base-thickening-vanishing.md): Semistable normal support gives vanishing at every multiplicity; the polarized split full-base case has at most two actual first-jet directions.
+* [Thick-base residual comparison](work/thick-base-residual-section-comparison.md): Exact liaison identifies the full-intersection section surplus and eliminates every multiplicity of a degree-one base curve in an explicit intersection range.
+* [Plane-curve family volume](work/plane-curve-family-volume-bound.md): A six-dimensional covering plane-image family forces volume at most thirty; the very general free-double genus floor rises to six.
+* [Trace rank and Petri stabilizer](work/trace-rank-petri-stabilizer.md): The actual stabilizer divides the restricted trace rank; a large stabilizer forces isotropy, with a sharper bound at odd extension degree.
+* [Isotropic quadratic CI bridge](work/isotropic-quadratic-spinor-ci-bridge.md): A free selected exceptional-plane quadratic system forces the full coordinate ideal to be a three-generator length-eight complete intersection.
+* [Selected four-generator boundary](work/selected-quadratic-four-generator-boundary.md): Classifies the finite initial base and retains exact later Rees and point-torsion charges in the reduced three-point sector.
+* [Reduced quadratic-base repair](work/reduced-quadratic-base-serre-repair.md): Adding an exceptional conic restores the entire Serre self-intersection and preserves the conditional seven-quarters bound.
+* [Null Serre residual transport](work/null-serre-residual-conductor-transport.md): Allows opposite null components with an exact conductor correction; Gorenstein Stein discrepancy points make that correction vanish.
+* [Quadratic cusp conductor](work/quadratic-cusp-conductor-linear-residual.md): Identifies the exact conductor, the septic cusp’s linear residual and a finite quadratic-subsystem reflection criterion.
+* [Conductor duality and Hilbert parity](work/quadratic-conductor-duality-and-hilbert-parity.md): Principal conductor is equivalent to a Gorenstein image; odd degree with free $H$ forces $c=V+48$ and $4\mid V$.
+* [Normalization module degree](work/rank-eight-normalization-module-degree.md): The actual ring is generated over the eight-section projection in degrees at most three, with individual scheme-fibre interpolation and an explicit formal limitation.
+* [Generic one-prime factor](work/generic-facet-one-prime-factor.md): Produces individual primitive factors and excludes a nonnegative-labelled effective curve from the entire generic-fibre span.
+* [Dependent chain attachment](work/dependent-chain-attachment-exclusion.md): Actual local root hyperplanes exclude all dependent intersection-one attachments to the marked chain after saturation, including node attachments.
+* [Degree-five collided chain](work/degree-five-collided-chain-smoothing.md): Closes both other-fibre cases and the finite marked degree-six program in the stated one-prime smooth-centre scope.
+* [Off-centre partial-model removal](work/off-centre-node-partial-model-removal.md): An actual smoothing of a central partial model absorbs arbitrary outside nodes, with nonnegative weighted Hodge change and prime decrease.
+* [Singular-centre normalized blowup](work/singular-centre-normalized-blowup-production.md): Produces the actual normalized blowup over an integral centre and excludes the exact integral self-node under full primitive saturation.
+
+## Previous coupled-volume batch
+
+The following records completed batch 86a7911. Its unrestricted coupled source estimate remains current. Its descriptions of then-open interfaces are historical where the current continuation above supplies a further theorem.
 
 * [Coupled linear deficit](work/coupled-curve-linear-deficit-bound.md): Proves the unrestricted source estimate $V\le\max\{729,40d+420\}$ and asymptotic Chern ratio $19/10$.
 * [Small-curve Serre production](work/minimum-selector-double-curve-production.md): Reduced curves of degree below $V/8$ have $H^1(H|_D)=0$; integral lci curves have $p_a\le HD$, and all source lines have genus at most one.

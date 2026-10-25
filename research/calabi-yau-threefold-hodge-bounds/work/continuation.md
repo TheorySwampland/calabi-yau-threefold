@@ -1,8 +1,146 @@
 # Continuation record
 
-Date: 2026-10-25. ENTRY.md was reread in full. This is the ninth active continuation after Owner resumed the exploration. The preceding natural batch was committed and pushed as fde3385, and the unit was clean at this batch’s start. The earlier quota pause remains revoked. Accepted input was not re-audited. The forum is closed and there is no partner unit.
+Date: 2026-10-25. ENTRY.md was reread in full. This is the tenth active natural batch after Owner resumed the exploration. The preceding batch was committed and pushed as 86a7911, and the unit was clean at this batch’s start. Owner has now explicitly requested a quota-conditioned pause after finishing the natural batch, replacing the prior unrestricted continuation instruction. Accepted input was not re-audited. The forum is closed and there is no partner unit.
 
 ## Authoritative state
+
+Current update, 2026-10-25: the unrestricted Hodge-bound proposition remains unresolved. The strongest unrestricted minimum-source estimate remains $V\le\max\{729,40d+420\}$, hence $10c\le19V+420$ for $V\ge730$, with $V=H^3$, $c=c_2(X)H$, and $d=\max\{0,(2V-c)/4\}$. This batch controls the cohomology of the complete base scheme with all its thickness, repairs further selected spinor points, and closes the marked one-prime degree-six transition program with a smooth rational centre, including off-centre nodes. Singular-centre and multiple-prime limitations remain explicit. Owner requested continuation until approximately one percent of weekly quota remains, followed by completion of the natural batch and a goal pause; the goal metadata records the resulting lifecycle state. New mathematical deductions await separate review.
+
+### Complete base scheme
+
+The [scheme-cohomology theorem](complete-base-scheme-cohomology.md) applies to every closed subscheme $Z\subset X$ of dimension at most one:
+
+$$
+h^0(X,I_Z(H))\ge2,\qquad4H[Z]_1<V
+\quad\Longrightarrow\quad
+\boxed{H^1(Z,H|_Z)=0.}
+$$
+
+It retains nonreduced components and embedded points. A nonzero dual section defines an actual annihilator quotient whose generic local algebra is Gorenstein. Finite duality then supplies a reflexive Serre extension, and the two ambient vanishing sections contradict the established small-Serre exclusion. No intrinsic section estimate for an arbitrary thick curve is needed.
+
+For the complete base $B$ of $|H|$, the full cycle degree equals the fixed canonical degree $a$ and satisfies $H[B]_1=a\le\beta$. Thus $\beta<V/4$, in particular $c>V+40$, gives $H^1(B,H|_B)=0$ for the whole scheme. This is cohomology control, not emptiness or a uniform length bound. The same argument excludes the fifth primitive thickening of a rational line wholly in the base, under the previously stated smooth containing-section hypothesis; it still does not force that thickening to exist.
+
+The [elliptic thickening theorem](elliptic-base-thickening-vanishing.md) proves this vanishing and surjectivity onto the reduced curve at every finite multiplicity when the elliptic normal bundle is semistable. In the remaining polarized split full-base case, the actual first-jet image has dimension at most two. Global extension from a formal neighborhood is not inferred.
+
+The [thick-base residual comparison](thick-base-residual-section-comparison.md) identifies the missing section surplus on the actual full double intersection $C=G\cup D$ by
+
+$$
+\ker[H^0(C,B')\to H^0(G,B')]
+\simeq H^1(D,(2H-B')|_D)^*.
+$$
+
+For $D=mR$ with $HR=1$ in the stated smooth surface neighborhood, this kernel vanishes for every $m$ when $B'R\le3$ in arithmetic genus zero, or $B'R\le1$ in arithmetic genus one. More generally an explicit adjunction inequality on every thick subcurve suffices. When the actual moving-normalization restriction has at most two sections, the universal-pencil theorem produces the forbidden ambient movable class. The degree bound on $H^2B'$ alone does not supply these componentwise inequalities.
+
+### Curve family and Petri stabilizer
+
+The [plane-family theorem](plane-curve-family-volume-bound.md) proves that a six-dimensional covering family of distinct curves with planar first images forces the ambient first image to span at most $\mathbf P^4$. Hence $h^0(H)\le5$ and $V\le30$. Applying this actual geometric criterion to the genus-five equality case of the free-double incidence argument raises the lower bound: every integral curve on the very general free double in the stated small-model range has normalization genus at least six.
+
+The new [trace-stabilizer theorem](trace-rank-petri-stabilizer.md) refines the function-field Petri argument. Let $F$ stabilize the actual product space $W=TU$, let $\delta=[F:K]$, and let $z$ count the degree-minus-one summands in the pencil pushforward. The restricted trace form has rank divisible by $\delta$ and at most $z$. Consequently $\delta>z$ forces $W$ to be totally isotropic over $F$. If $[L:F]$ is odd,
+
+$$
+3(h^0(2E)-2)\le4h+2\epsilon.
+$$
+
+The complementary small-stabilizer branch gives $h^0(2E)\le h+2z+2$. Failure of the two resulting numerical bounds on the actual moving curve therefore forces an even-degree intermediate map with this isotropic product structure. The argument neither makes that degree two nor bounds the intermediate genus, so the unrestricted $19/10$ source coefficient is unchanged.
+
+### Selected quadratic spinor point
+
+The [isotropic quadratic bridge](isotropic-quadratic-spinor-ci-bridge.md) converts the already available relation selection into actual local structure. If the selected quadratic system has no base on the first exceptional plane, the full coordinate ideal is a three-generator quadratic complete intersection of length eight. One hull is free and the other is canonically generated with three generators. The actual Serre curve is locally Cartier with principal coordinate ideal; the conclusion uses the full Plücker relation and Koszul exactness, not only its initial form.
+
+For a canonically generated four-generator hull, the [selected-boundary classification](selected-quadratic-four-generator-boundary.md) shows that isotropic quadratic minors cannot be base-free. A finite initial base has length three. In the reduced case it consists of three noncollinear points, and subsequent ideals have the exact form $(f_i,g_i,t^{n_i})$. Their charges are
+
+$$
+e(J)=8+\sum_{i=1}^3n_i,\qquad
+\ell(T_G)=4+\sum_{i=1}^3n_i\ge7.
+$$
+
+The [reduced quadratic-base repair](reduced-quadratic-base-serre-repair.md) retains this potentially unbounded point torsion. Blowing up the Serre curve loses four in self-intersection, and adding the exceptional conic restores exactly four; the net costs two, paid by each actual residual intersection. It preserves the conditional $c\le7V/4+48+6\gamma$ bound in its stated free-selector and full-integral-curve scope. Nonreduced or positive-dimensional initial base, other generator/evaluation types, and the separate correction for a nonfree complete selector remain open.
+
+The [null-curve residual transport theorem](null-serre-residual-conductor-transport.md) also permits arbitrary null components on the opposite Serre curve. With $R_z\subset B_z$ its moving-to-Stein local extension, the exact correction is
+
+$$
+\rho=\sum_z\left(\ell(B_z/R_z)-\ell(R_z/(R_z:B_z))\right)_+,
+\qquad c\le7V/4+48+6\gamma+\rho.
+$$
+
+It vanishes when the integral Stein curve is Gorenstein at the discrepancy points. In general $\rho$ is bounded by the relevant Serre point charge, which is still potentially growing. The larger full curve remains integral and Cartier on the determinant surface.
+
+### Quadratic conductor
+
+The [cusp-conductor theorem](quadratic-cusp-conductor-linear-residual.md) identifies the actual conductor of the finite birational presentation $R=S_0[s]$, $s^2=u$. If the reduced relations are $a_i+sb_i$, then
+
+$$
+(S_0:R)=(a_i,b_i)S_0=(b_i)R.
+$$
+
+In the transverse $A_6$ case this is $s^6J$, with $J$ either the unit ideal or generated by invariant linear sections. Two independent such sections have no divisorial base by minimum exclusion. Their direct pencil construction on a free-double canonical curve reaches degree $2V$ at best, so it does not contradict the established gonality floor. The smaller quadratic subsystem $(S_0)_2$ is free and finite of degree at most two; degree two supplies an actual reflection and the bounded Fano-quotient branch. Degree one remains possible.
+
+The [conductor-duality theorem](quadratic-conductor-duality-and-hilbert-parity.md) proves that the conductor quotient is an actual finite flat double cover and that the image ring is graded Gorenstein exactly when the conductor is principal. Its degree then lies between two and seven. If that degree is odd and $|H|$ itself is free, the exact Hilbert-series identity forces $c=V+48$ and $4\mid V$. Freeness of $|2H|$ alone does not justify the Hilbert-parity step. None of these results forces a principal conductor or excludes the remaining cusp projection.
+
+The [normalization-module theorem](rank-eight-normalization-module-degree.md) improves the actual full section ring's generation over an eight-section projection algebra to degrees at most three. Its remaining cubic generators are exactly dual to a specified degree-one annihilator in the Artinian Gorenstein reduction. Consequently $3H$ interpolates on each individual scheme fibre, whose length is at most $V-5$. This does not imply simultaneous conductor interpolation. An explicit Artinian family with fixed formal $c=64$ has unbounded quotient length despite the stated duality and multiplication properties; it is not a Calabi–Yau construction or a rank-eight lift. The needed uniform geometric conductor input remains open.
+
+### One-prime transition program
+
+The [generic-facet theorem](generic-facet-one-prime-factor.md) produces an actual primitive factor for each exceptional prime after suitable projective flops. These factors can occur on different models. More sharply, every nonzero effective relative curve having nonnegative intersection with every exceptional prime lies outside the span of their generic fibre classes. Thus an external curve outside all primes has no numerical generic-cone obstruction to retaining its attaching direction in a one-prime factor. Preserving a particular collided germ through the required boundary flops remains a separate condition.
+
+The [dependent-chain theorem](dependent-chain-attachment-exclusion.md) excludes every dependent intersection-one external attachment on the marked degree-six chain, including its two nodes, after weighted small-transition saturation. Together with the previous independent case, it closes further attachments on that chain. The [degree-five endpoint theorem](degree-five-collided-chain-smoothing.md) handles an attachment on another smooth ruling fibre: the dependent case smooths with exact Hodge change $(-2,+3)$, while the independent case restores the already eligible degree-six target.
+
+These facts give a complete finite-program conclusion in the stated actual one-prime setting with smooth rational centre. Once a marked rank-two degree-six chain is reached, it need not already be nef. A same-chain next wall is excluded by saturation; a different-fibre next wall gives the degree-five theorem; any further wall lowers the endpoint cube to at most four, where the conic theorem applies. Every branch supplies an actual prime-removing transition with nonnegative change of $\Phi=h^{1,1}+5h^{2,1}$.
+
+The new [off-centre removal theorem](off-centre-node-partial-model-removal.md) removes the old assumption that the endpoint target is smooth away from the centre. An actual face retains only outside node classes in the vertical surface span. Smooth the conic centre, make a terminal neighbor rationally factorial by a small total modification, and smooth that neighbor. This produces a smoothing of an actual central partial model $P$, which may differ from the original target. With the conic notation and $u\ge0$ counting outside nodes not retained as generic resolutions,
+
+$$
+\Delta S\ge5m+2\kappa+2r_c+n_0+u-4,
+\qquad
+\Delta\Phi\ge16-4d_E+21m+6\kappa+6r_c+5n_0+5u\ge0.
+$$
+
+The null-prime count decreases whether the central partial model extracts the surface or not. Neither a nonsquare discriminant nor a full smoothing of the initial target is asserted.
+
+The [singular-centre production theorem](singular-centre-normalized-blowup-production.md) works for an arbitrary integral reduced centre with the stated generic $A_1$ fibre and nef exceptional divisor. It proves
+
+$$
+I_B\mathcal O_X=\mathcal O_X(-E),\qquad
+f_*\mathcal O_X(-mE)=\overline{I_B^m},
+$$
+
+and hence produces the actual normalized blowup as a small crepant terminal Gorenstein target, nodal after saturation. This does not identify it with the ordinary blowup or make its divisor a flat conic over a singular curve. Full primitive saturation does exclude the exact integral self-node germ $xy=z^2w^2$: its two small-resolution curves have equal global classes, giving an impermissible primitive multiple-node wall. Arbitrary singular-centre classification remains open.
+
+### Remaining source and correction
+
+The lower-Chern source has not been bounded absolutely. The new free-double genus floor and gonality bound do not force a smaller pencil or nef class; the primitive Picard-one surface sector illustrates why a bare lattice argument is insufficient. The most concrete remaining interfaces are nonreduced exceptional quadratic bases and global spinor curve corrections, preservation of marked geometry in multiple-prime factors, and general singular-centre classification. No valid unbounded-Hodge Calabi–Yau sequence has been produced.
+
+A new Hilbert calculation exposed one earlier numerical typo in [canonical maximal variation](canonical-section-maximal-variation.md): the correct value is $\dim B_2=(14V+c)/12=7r-c/2=V+r$. Its conclusion that this coarse obstruction-space bound does not force a primary zero remains unchanged. Only that affected line was corrected; unchanged mathematics was not re-audited.
+
+### Batch artifact
+
+* [Complete-base scheme cohomology](complete-base-scheme-cohomology.md): Actual vanishing sections give $H^1(Z,H)=0$ for every scheme of degree below $V/4$, retaining nilpotents and embedded points; $c>V+40$ covers the complete base.
+* [Elliptic base thickening](elliptic-base-thickening-vanishing.md): Semistable normal support gives vanishing at every multiplicity; the polarized split full-base case has at most two actual first-jet directions.
+* [Thick-base residual comparison](thick-base-residual-section-comparison.md): Exact liaison identifies the full-intersection section surplus and eliminates every multiplicity of a degree-one base curve in an explicit intersection range.
+* [Plane-curve family volume](plane-curve-family-volume-bound.md): A six-dimensional covering plane-image family forces volume at most thirty; the very general free-double genus floor rises to six.
+* [Trace rank and Petri stabilizer](trace-rank-petri-stabilizer.md): The actual stabilizer divides the restricted trace rank; a large stabilizer forces isotropy, with a sharper bound at odd extension degree.
+* [Isotropic quadratic CI bridge](isotropic-quadratic-spinor-ci-bridge.md): A free selected exceptional-plane quadratic system forces the full coordinate ideal to be a three-generator length-eight complete intersection.
+* [Selected four-generator boundary](selected-quadratic-four-generator-boundary.md): Classifies the finite initial base and retains exact later Rees and point-torsion charges in the reduced three-point sector.
+* [Reduced quadratic-base repair](reduced-quadratic-base-serre-repair.md): Adding an exceptional conic restores the entire Serre self-intersection and preserves the conditional seven-quarters bound.
+* [Null Serre residual transport](null-serre-residual-conductor-transport.md): Allows opposite null components with an exact conductor correction; Gorenstein Stein discrepancy points make that correction vanish.
+* [Quadratic cusp conductor](quadratic-cusp-conductor-linear-residual.md): Identifies the exact conductor, the septic cusp’s linear residual and a finite quadratic-subsystem reflection criterion.
+* [Conductor duality and Hilbert parity](quadratic-conductor-duality-and-hilbert-parity.md): Principal conductor is equivalent to a Gorenstein image; odd degree with free $H$ forces $c=V+48$ and $4\mid V$.
+* [Normalization module degree](rank-eight-normalization-module-degree.md): The actual ring is generated over the eight-section projection in degrees at most three, with individual scheme-fibre interpolation and an explicit formal limitation.
+* [Generic one-prime factor](generic-facet-one-prime-factor.md): Produces individual primitive factors and excludes a nonnegative-labelled effective curve from the entire generic-fibre span.
+* [Dependent chain attachment](dependent-chain-attachment-exclusion.md): Actual local root hyperplanes exclude all dependent intersection-one attachments to the marked chain after saturation, including node attachments.
+* [Degree-five collided chain](degree-five-collided-chain-smoothing.md): Closes both other-fibre cases and the finite marked degree-six program in the stated one-prime smooth-centre scope.
+* [Off-centre partial-model removal](off-centre-node-partial-model-removal.md): An actual smoothing of a central partial model absorbs arbitrary outside nodes, with nonnegative weighted Hodge change and prime decrease.
+* [Singular-centre normalized blowup](singular-centre-normalized-blowup-production.md): Produces the actual normalized blowup over an integral centre and excludes the exact integral self-node under full primitive saturation.
+
+### Batch checkpoint
+
+The mathematical objective remains unresolved. This batch contains seventeen new research notes, one targeted Riemann–Roch correction, and three shared summaries. All eight parent tasks and every descendant are confirmed completed. All twenty-one changed files passed the artifact check, covering 224 equation tags and 167 added local links. The root is finalizing unit-only synchronization. Owner’s 2026-10-25 instruction is to continue until approximately one percent of weekly quota remains, finish the current natural batch, pause the goal, and check for any running subagent. The read-only account quota endpoint is available through a temporary local app-server client; it does not consume reset credits. The last recorded reading while assembling this checkpoint was 98 percent used. The quota-conditioned pause is explicitly requested; the live goal state and final Git metadata record whether the pause and synchronization have taken effect. No new isolated Calabi–Yau instance or Hodge table was computed. All new mathematical deductions await separate review.
+
+No new source-boundary incident occurred in this batch. The preceding batch’s accidental read of another unit’s ENTRY.md remains disclosed below; its content was not used. Concurrent outside-unit work is preserved, and this batch changes no outside-unit file.
+
+## Previous coupled-volume batch
+
+The following records completed batch 86a7911. Its unrestricted coupled source estimate remains current. Its descriptions of then-open interfaces are historical where the current continuation above supplies a further theorem.
 
 Current update, 2026-10-25: the unrestricted Hodge-bound proposition remains unresolved and the goal is active. For the actual nonfibred minimum-selector source, the strongest unrestricted estimate is now $V\le\max\{729,40d+420\}$, where $V=H^3$, $c=c_2(X)H$, and $d=\max\{0,(2V-c)/4\}$. Thus $V\ge730$ implies $10c\le19V+420$. This batch also constructs forbidden small Serre curves, removes fractional-boundary and integral point-exceptional obstructions from section lifting, and produces specified one-prime conic smoothings from actual nef endpoints. Conditional spinor and reflection results cover further explicit sectors. The hypotheses needed to cover every remaining source are still open. New deductions await separate mathematical review. The forum is closed and there is no partner unit.
 

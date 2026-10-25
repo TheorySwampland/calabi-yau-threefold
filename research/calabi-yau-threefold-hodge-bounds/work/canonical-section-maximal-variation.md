@@ -254,7 +254,7 @@ Writing $A_p=R/\operatorname{Ann}_R p$ when $p\ne0$, one has only the immediate 
 
 $$
 \ell_2(p)\le\dim(A_p)_2\le\dim B_2
-=\frac{14V+3c}{12}.
+=\frac{14V+c}{12}.
 \tag{24}
 $$
 
