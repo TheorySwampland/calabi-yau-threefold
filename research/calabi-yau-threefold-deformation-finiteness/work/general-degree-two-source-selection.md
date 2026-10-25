@@ -2,6 +2,8 @@
 
 Date: 2026-10-25. Status: a new cubic-power sign theorem under an enlarged local hypothesis, an unconditional local conclusion for the actual degree-two lift, a ribbon volume bound, and an obstruction to every supported infinitesimal thickening in the smooth semistable remainder. These deductions await independent review. The higher-degree lift is not assumed generically a complete intersection.
 
+Continuation: [elliptic bundle and projection](general-elliptic-bundle-projection.md) describes the actual ACM Serre bundle by a section-algebra-linear projection complex with a fixed elliptic double-line quotient. The volume-dependent terms cancel only after forgetting multiplication, while the positive normal sheaf of the image line supplies no reduced moving family. No volume bound or fibration follows from that continuation.
+
 ## Source setting
 
 Let \(X\) be a smooth strict projective Calabi–Yau threefold of Picard number one. Let \(H\) be its numerically primitive, ample and globally generated line bundle, and write

@@ -2,6 +2,8 @@
 
 Date: 2026-10-25. Status: a complete proposed argument giving a positive actual-sheaf correction for every isolated hypersurface singularity, and an extension at embedding-dimension-five complete-intersection points. The new deduction awaits independent review. It does not establish unrestricted deformation finiteness.
 
+Continuation: [reflexive-duality selection](general-reflexive-duality-selection.md) gives an Euler-sign-independent criterion through local Ext defects, with no complete-intersection or embedding-dimension condition on its cohomology theorem. The [local symmetric-defect calculation](general-local-symmetric-defect-selection.md) verifies sufficient growth for suitable surface cones, including the degree-four embedding-dimension-five cone, and computes the curve correction together with an actual elliptic zero example. The historical sign restrictions below concern the present dual-ideal construction.
+
 ## Result
 
 Let \(Y\) be a singular normal projective Gorenstein Calabi–Yau threefold with isolated locally complete intersection singularities and a smooth strict projective crepant resolution

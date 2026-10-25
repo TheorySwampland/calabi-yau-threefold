@@ -2,6 +2,8 @@
 
 Date: 2026-10-25. Status: canonical middle-layer evaluation, cohomological injections, and an exact compatibility equation with the actual spherical coupling. These deductions await independent review. They do not eliminate the fixed cokernel, split its remaining extension class, or give new mass descent below the optimized original family.
 
+Continuation: [the global cohomology budget](general-global-cohomology-budget.md) uses the genuine HN orthogonality to make \(\operatorname{coker}[H^0(V)\to H^0(F)]\) surject onto \(H^2(E)\), and derives higher-cohomology restrictions on \(F\). These conditions exclude actual rank-two candidates with arbitrarily large normalized multiplicity that still satisfy the extension compatibility below. No multiplicity bound or optimized mass descent has been proved.
+
 The trivial lowest layer found in the preceding batch normalizes the middle layer more strongly than an abstract three-term complex would allow. Its maps from the transverse bundle are exactly the maps supplied by the actual universal tail quotient. Serre duality detects those maps on first cohomology. The remaining Postnikov class, however, is coupled to the bundle's genuine deformation obstruction tensor, and need not pull back to zero.
 
 ## Setup and dependency

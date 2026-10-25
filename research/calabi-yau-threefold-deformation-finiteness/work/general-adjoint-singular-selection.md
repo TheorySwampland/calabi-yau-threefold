@@ -4,6 +4,8 @@ Date: 2026-10-25. Status: a complete proposed argument extending rational Chern-
 
 Continuation: [dual-ideal selection](general-dual-ideal-singular-selection.md) transfers the fixed adjoint vanishing to an actual sheaf with a positive point correction. Under the same ample-section hypothesis, it covers every nonempty isolated hypersurface target at any virtual Euler number, isolated complete-intersection targets of embedding dimension at most five with nonpositive virtual Euler number, and the zero-Euler curve case within that embedding-dimension bound when a point has embedding dimension exactly five.
 
+Further continuation: [reflexive duality](general-reflexive-duality-selection.md) proves higher-cohomology vanishing without complete-intersection or embedding-dimension assumptions and replaces the virtual-Euler sign by a nonnegative local Ext defect in a paired Euler identity. The [local symmetric-defect criterion](general-local-symmetric-defect-selection.md) supplies cubic normalized growth for suitable surface cones and records an actual elliptic curve with identically zero dual-ideal correction.
+
 ## Result
 
 Let \(Y\) be a normal projective Gorenstein Calabi–Yau threefold with locally complete intersection singularities and a smooth strict projective crepant resolution

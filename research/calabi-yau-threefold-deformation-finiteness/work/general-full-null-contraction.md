@@ -2,6 +2,10 @@
 
 Date: 2026-10-25. Status: derived contraction and smooth-lifting theorem, with exact transport of the minimal rational envelope, its nef cone and its Chern functional. The deductions await independent review. Unrestricted deformation finiteness remains unresolved.
 
+Continuation: [reflexive-duality selection](general-reflexive-duality-selection.md) applies on this canonical target once the incidence theorem supplies an ample surface restriction, and reduces selection to local symmetric Ext defects. Sufficient growth is proved for [suitable surface cones](general-local-symmetric-defect-selection.md) and for [isolated germs with a singular hypersurface quasi-étale cover](general-canonical-defect-cost.md). The latter note also gives a uniform Chern lower bound for the complete exceptional support; compensation along an arbitrary preceding history remains open.
+
+The [irrational square-zero extension](general-square-zero-null-contraction.md) now proves the same compatible contraction and exact transport in numerical dimension one, with at most \(\rho(X)-2\) fully null primes. Its canonical target has an auxiliary surface-ample cone inside the rational envelope; the square-zero class itself does not have ample surface restriction.
+
 ## Result
 
 Let \(X\) be a smooth strict projective Calabi–Yau threefold, and let \(\alpha\in N^1(X)_{\mathbb R}\) be nef of numerical dimension two. A prime divisor is **fully null** if the pullback of its restricted class to a resolution of its normalization is numerically trivial. No rationality or semiampleness assumption is imposed on \(\alpha\).

@@ -2,6 +2,10 @@
 
 Date: 2026-10-25. Status: derived geometric selection theorem, including an almost-holomorphic reduction; independent mathematical review remains pending. The unrestricted deformation-finiteness problem and the attainment of the irrational movable radical ray remain unresolved.
 
+Continuation: [selection through an auxiliary surface class](general-square-zero-surface-selection.md) treats an irrational square-zero class without assuming nef dimension two when its rational envelope has identically zero cubic, the third Chern number is nonzero, and no prime is fully null. It selects a rational nef span and hence forces nef dimension at most two under the accepted semiampleness input; it also gives an actual obstruction to automatic smooth semipositivity in the remaining geometry.
+
+The [square-zero canonical reduction](general-square-zero-null-contraction.md) also contracts all fully null primes of an attained irrational ray, preserving the exact envelope and its nef cone. With identically zero restricted cubic, a nonzero fixed symmetric tensor index or local Ext defect on that target supplies selection and again forces nef dimension at most two.
+
 ## Result
 
 Let \(X\) be a smooth projective complex threefold with \(K_X\equiv0\), and let

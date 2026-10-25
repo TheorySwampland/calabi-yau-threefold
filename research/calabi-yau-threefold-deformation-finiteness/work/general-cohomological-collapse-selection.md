@@ -2,6 +2,8 @@
 
 Date: 2026-10-25. Status: derived a global variation estimate and its local determinant consequence; independent mathematical review remains pending. The estimate excludes the preceding flat divisor-defect model inside an actual compact linear-class path. Existence of a regular collapsing locus, control of its complement, and rational selection remain unproved.
 
+Continuation: [harmonic variation and independence of the ample approach](general-harmonic-approach-selection.md) compares two ample regularization directions with equal \(\alpha^2\)-degree. Their Ricci-flat metrics have relative logarithmic matrix \(L^2\) distance \(O(\sqrt t)\), improving to \(O(t)\) in the stated degenerate direction. This unconditional comparison does not construct the regular kernel or rational selector left open here.
+
 ## Result
 
 Let \(X\) be a compact Kähler threefold with trivial canonical bundle. Fix a nef class \(\alpha\) of numerical dimension two and a Kähler class \(H\). Let \(\omega_t\) be the Ricci-flat metric in \(\alpha+tH\), for \(0<t\le1\), and set
