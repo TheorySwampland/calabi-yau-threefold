@@ -287,6 +287,8 @@ $$
 \tag{26}
 $$
 
+The subsequent [bounded normalization theorem](bounded-normalization-lifting-obstruction.md) improves this cost to $\nu_2\le C_\beta$, independently of $V$, and gives $\nu_2\le20$ when $\beta=1$. Its bounded module argument leaves the exact residue map (6) unchanged.
+
 Minimal quadratic equations are pure quadratic forms in the linear generators. Thus quadratic constants define a map on the source (11), unaffected by constant quadratic translations. Restriction from the full ring preserves those constants. Taking their kernels in (7) proves (10).
 
 Under all additional vanishing and extension hypotheses of the [two-stage quadratic-weight integration criterion](quadratic-weight-tangent-and-integration-test.md#setting-and-result), let $K_4=\ker[T_R^2(-4)\to G_4^*]$ and let $e_4$ be the number of minimal quartic equations. That criterion and (10) imply

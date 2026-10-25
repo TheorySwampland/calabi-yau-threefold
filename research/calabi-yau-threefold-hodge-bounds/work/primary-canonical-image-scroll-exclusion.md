@@ -576,3 +576,7 @@ In the nonfree branch, (32) and $\beta\ge1$ give $5\le s\le9$. The explicit boun
 | $9$ | $9$ | $18$ |
 
 The formal $s=10$ value is $t/2+\eta\le11$; that row is free because $s=10$ forces $j=\beta=0$. At the other free endpoint $s=4$, the $\alpha=4$ calculation (30) is stronger: it forces $\eta=0$ as well as $t=0$. These are constraints on actual canonical fixed intersections and actual curve-normalization defects. They do not force the remaining positive base defect to vanish.
+
+## Subsequent moving-curve closure
+
+The exact canonical base budget in this note supplies the [canonical moving-volume theorem](canonical-moving-volume-bound.md): all actual high-Chern minimum selectors satisfy $H^3\le91809$, including nonfree systems with base curves. The companion near-high-Chern argument gives $H^3\le254016$ for $c_2(X)H\ge2H^3-8$. The former remaining canonical base configurations no longer obstruct boundedness in those source ranges; freeness of the original system is not asserted.

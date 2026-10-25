@@ -16,6 +16,130 @@ The current literature input remains consistent with the supplied open status. [
 
 ## Current continuation
 
+Current update, 2026-10-25: the unrestricted Hodge-bound proposition remains unresolved and the goal is active. The actual minimum-selector range $c_2(X)H\ge2H^3-8$ is now volume bounded by $H^3\le254016$, including positive-dimensional base; the sharper high-Chern bound is $91809$. This closes every source of the established even-scroll cover and the earlier high-Chern projection branch. A potentially unbounded source must therefore have $c_2(X)H\le2H^3-12$. New conic and nodal transition criteria still apply in that lower-Chern range. The cone, cover, and plane results recorded alongside the volume theorem remain useful scoped mechanisms, without supplying the missing lower-Chern source argument. All new deductions await separate mathematical review. The forum is closed and there is no partner unit.
+
+### Minimum-selector volume
+
+Let $H$ be the actual integral nef-big minimum positive-volume movable selector on a smooth strict projective Calabi–Yau threefold with no fibred smooth flop model. Put
+
+$$
+V=H^3,\qquad r=h^0(X,H),\qquad
+J=\frac{c_2(X)H-2V}{4}=3r-V.
+$$
+
+The [canonical moving-volume theorem](../work/canonical-moving-volume-bound.md) proves, in the established $V\ge730$ source range,
+
+$$
+\boxed{J\ge0\Longrightarrow V\le91809,\qquad
+J\ge-2\Longrightarrow V\le254016.}
+$$
+
+Both assertions allow base curves, isolated base points, infinitely near points, and arbitrarily many degree-zero canonical fixed components. The accepted bounded-degree birational Hodge transfer then bounds the Hodge sum in these source branches. The former free theta, nonfree high-Chern, and even-scroll-cover obstacles no longer need to be solved to establish boundedness there.
+
+The proof uses a general normal Du Val section of the original $H$. On a resolution of its canonical moving system, write $P=\pi^*K$, let $M$ be the free moving divisor, and set $\beta=V-M^2$. The exact base calculation gives a smooth curve $C\in|M|$ with a complete free birational series $A=M|_C$ satisfying $K_C=2A+D_0$, where $D_0$ is effective and $\deg D_0\le2\beta$. The established source budget gives $\beta\le5$ for $J\ge0$; the elementary canonical moving-image bound gives $\beta\le12$ for the two extra rows $J=-2,-1$.
+
+The [almost-theta curve theorem](../work/almost-theta-moving-curve-gonality-bound.md) gives gonality at most 299 and 499, respectively, when the section count is large; the omitted section counts already bound $V$. Its defective Petri quotient and shifted doubled-pencil argument use only the proved quadratic-hull cases. A direct Lazarsfeld–Mukai kernel on $C$, followed by the Gram determinant of $P,M$ and the resulting square-zero pencil, gives
+
+$$
+V\le\bigl(k+\sqrt\beta+1\bigr)^2.
+$$
+
+The final pencil criterion is applied to the original normal section and original minimum selector. Neither a minimum hypothesis for $2H$ nor a nonzero negative cone tangent is inserted. The [normal-section kernel theorem](../work/normal-section-curve-pencil-bound.md) separately gives $V\le(\lfloor k/m\rfloor+1)^2$ for a degree-$k$ pencil on a smooth curve in $|mP|$, without a residual-section hypothesis. In the free near-high-Chern range, the [free curve interface](../work/free-near-high-chern-curve-interface.md) and [bounded-defect theorem](../work/free-bounded-defect-quadratic-quotient-bound.md) retain the stronger bound $V\le64516$.
+
+For an actual even-scroll cover, its original source satisfies $m=c_2(U)L=c_2(X)H-2V+12\in\{4,8,\ldots,36\}$. Thus $J=m/4-3\ge-2$, and every such source is included in the volume theorem. No minimum property is assigned to the carried cover polarization. Likewise, the earlier free high-Chern rank-six projection branch is bounded regardless of the remaining geometry of its coordinate target.
+
+### Remaining source
+
+For any still potentially unbounded nonfibred source with $V>254016$, integrality of $J$ now forces
+
+$$
+\boxed{J\le-3,\qquad0\le c_2(X)H\le2H^3-12.}
+$$
+
+This is a necessary restriction, not an absolute volume or Hodge bound. No conclusion that the negative gap tends to infinity is proved. The current normal Du Val section and bounded canonical-moving-defect inputs have not been extended to every lower-Chern row. In particular, the new almost-theta curve theorem cannot be applied there merely by retaining the old notation. A new normal-section or controlled-normalization interface, a different bounded polarization, or a valid transition to a bounded endpoint is still required.
+
+### Conic and nodal transition
+
+The new transition deductions require no lower bound on $c_2(X)H$, so they remain relevant to the frontier above. The [mixed conic lifting theorem](../work/conic-isolated-node-free-lifting.md) and [span-removal theorem](../work/conic-node-span-removal.md) treat one smooth rational conic exceptional divisor with $N\ge4$ simple reducible fibres, together with $s$ disjoint ordinary-node curves. Retain the reduced smooth-centre blowup hypothesis and require all the outside curve classes to lie in the vertical curve span $V_E$. The entire target has an actual projective smoothing, with
+
+$$
+(\Delta h^{1,1},\Delta h^{2,1})=(-\rho,2N-2+s-\rho),
+\qquad \rho\le N+1,\qquad\Delta S\ge s-4.
+$$
+
+The [specialization theorem](../work/conic-node-null-prime-decrease.md) decreases the carried null-prime count without an incidence condition on surviving primes. The accepted minimum and Hilbert-polynomial transport hypotheses are retained. The sole-conic free-lifting and smoothing result was already proved by Namikawa; [the corrected earlier note](../work/free-conic-smoothing.md) now gives the exact primary attribution. The new statements extend the use of that mechanism to the mixed nodal target and its carried transition.
+
+For one null prime, the [movable-face theorem](../work/one-prime-movable-face-production.md) constructs the necessary face by an actual relative $(-E)$ program under explicit clean transverse negative-wall and ordinary outside-fibre hypotheses. Its endpoint has $-E$ nef, so all outside curves are disjoint from $E$. A divisor annihilating $V_E$ becomes nef after outside flops and exposes precisely the conic divisor and the span-contained nodes. An initially exposed joint face is not assumed. If the resulting removal cannot occur, the [finite-pattern theorem](../work/one-prime-conic-residual-pattern-bound.md) gives $N\le3$, $\dim V_E\le4$, and at most $3^N\le27$ marked configurations near the divisor. The separate outside-node directions can still be unbounded.
+
+For an existing projective ordinary-node contraction, the [nodal-flat theorem](../work/nodal-flat-removal-criterion.md) shows that every flat of the actual curve-class matroid is exposed after projective flops, and exactly the cyclic flats have smoothable targets. A circuit carrying a nonzero null-prime label therefore gives an actual removal after taking its closure, with Hodge cost at most its size minus two. Circuit size, zero-labelled series extensions, and general multiple-divisor eligibility remain uncontrolled.
+
+### Cone mechanism
+
+The [annihilating-section theorem](../work/linear-annihilator-quadratic-integration.md) supplies an actual integration criterion in its stated finite-base cone scope. If $\xi\in T_R^1(-3)$ and a linear section $x$ annihilates its primary obstruction in $T_R^2(-5)$, then $x\xi$ integrates in weight minus two. The correction is divisible by $x$, making its quartic constants zero and killing the recorded tertiary detector. If the primary vanishes after restriction to the genuine pure algebra, linear conductor sections supply the annihilators. With nonzero cubic constant and enough such sections, this produces a nonzero integrated direction and the accepted Fano-extension volume bound. No suitable actual cubic tangent is constructed here.
+
+The [normalization comparison](../work/bounded-normalization-absolute-obstruction-comparison.md) gives
+
+$$
+\dim K_4(R)\le\dim\alpha_R(K_4(R))+C_{\beta,4},
+\qquad C_{1,4}=7.
+$$
+
+The remaining term is the image of the actual kernel in pure-algebra cotangent cohomology. It is not identified with an auxiliary constant detector or proved uniformly bounded. These results retain their own hypotheses; the near-high-Chern source branch is now closed by the geometric volume argument independently of tangent production.
+
+### Cover geometry
+
+The following are structural results inside the now volume-bounded even-scroll source branch, and may be reused when their hypotheses occur elsewhere. The [quartic-generator theorem](../work/even-cover-quartic-generator-bound.md) bounds the full quartic space by thirty and its invariant part by fifteen in the five previously isolated positive-base rows. It also bounds $h^1$ of the complete canonical fixed divisor by ten, with sharper row-specific constants. The [cubic-subalgebra theorem](../work/cubic-subalgebra-cartier-normalization.md) proves that the full ring is a module over $\mathbf C[R_1,R_2,R_3]$ generated by the unit and those quartics. The triple polarization is free, the cubic model has an actual ample Cartier degree-one bundle, and its normalization quotient twisted by four is generated by at most thirty sections. This does not force cubic generation or bound the support degree of that quotient.
+
+For an integral anti-divisor, the [quotient-scroll theorem](../work/anti-divisor-quotient-scroll-normalization.md) identifies the quotient normalization with a normal rational scroll. Its complete invariant sections make the pulled-back normalization polarization $N$ free and give $H^i(S,kN)=0$ for $i>0$ and $k\ge0$. The former normalization defect is therefore exactly $V+8-m/4$. The full relative section algebra is a finite flat quadratic algebra over a Hirzebruch surface, and its normal relative model has only Du Val singularities. A later horizontal null contraction, possible at a scroll cone, is outside that last assertion.
+
+The [mixed-component theorem](../work/mixed-anti-divisor-component-reduction.md) removes the earlier restriction on component genera: the entire anti-divisor is regular generically along the fixed curve, exactly one multiplicity-one component contains it, and the total weighted component count is at most five. The [partial-normalization descent theorem](../work/mixed-vertical-conductor-pencil-descent.md) extends a genus-two degree-two component pencil to the whole possibly nonreduced divisor; a direct atomic prime-degree obstruction excludes it. In the further stated residual scope, remaining genus-two components are exchanged degree-three pairs, at most two pairs. The [Francia-cycle theorem](../work/even-cover-francia-cycle-character.md) gives actual Cartier descent and, under a whole-scheme clean-base hypothesis, a nontrivial order-two normal bundle. It does not remove the higher-neighbourhood obstruction to a pencil.
+
+### Plane mechanism
+
+The [multiple-plane height theorem](../work/multiple-plane-height-norm-bound.md) bounds all actual negative norm coefficients for a negative-semidefinite intersection matrix when every connected zero block has a positive-height witness. Its effective-curve height estimate applies on any smooth fibred exceptional surface, not only an elliptic surface with a section. If only some blocks have witnesses, their coefficients grow at most as the square root of the remaining mass. The stated uniformity still requires bounded resolved marked-family data.
+
+For the cubic two-plane sector with generic $\widetilde E_7$ transverse singularity, the [trace theorem](../work/cubic-elliptic-trace-exclusion.md) proves that the exceptional elliptic surface is rational. Zero height then gives torsion of order at most six and a bounded Cartier pencil. If the full point-plane matrix is negative semidefinite, the pair forms a complete zero block, supplying the required orthogonality in that scope. The [Jacobian theorem](../work/point-elliptic-jacobian-branch-bound.md) separately gives an exact valuation identity and a ramification budget at the point-centred elliptic alternative, without excluding that alternative. These are independent geometric mechanisms; their original actual high-Chern source application is already bounded by the canonical moving-volume theorem.
+
+### Next exploration
+
+The original target remains a uniform Hodge-sum bound for every threefold in the question, or an actual sequence in that exact class with unbounded Hodge sum. The next work should concentrate on:
+
+1. The actual lower-Chern selector $J\le-3$: derive a usable normal-section or normalization/conductor interface and quantify the canonical moving defect, or find a different bounded polarization.
+2. A general transition in that range: remove the clean-incidence and ordinary-outside hypotheses, treat several null primes, or control the size and Hodge cost of labelled nodal circuits.
+3. A direct absolute Chern, Euler, or movable-volume mechanism that does not reintroduce the now-closed high-Chern branch as a missing step.
+
+The previous theta, high-Chern cone, and even-scroll-cover questions are retained as proof history and reusable tools. They are no longer open requirements for boundedness of their original source branches. No unrestricted theorem or counterexample is claimed.
+
+### Research record
+
+* [Canonical moving-volume bound](../work/canonical-moving-volume-bound.md): The actual minimum selector has volume at most 91809 for $J\ge0$ and at most 254016 for $J\ge-2$, with arbitrary base dimension.
+* [Almost-theta gonality bound](../work/almost-theta-moving-curve-gonality-bound.md): A complete free birational curve series with the stated bounded effective canonical discrepancy has gonality at most 299 or 499.
+* [Free near-high-Chern interface](../work/free-near-high-chern-curve-interface.md): The two extra free rows have an embedded theta curve and quadratic defect at most eight; the free-range volume bound is 64516.
+* [Free bounded-defect curve theorem](../work/free-bounded-defect-quadratic-quotient-bound.md): Defective Petri multiplication and the shifted doubled pencil close the bounded free-row range.
+* [Bounded-defect doubled pencil](../work/bounded-defect-double-pencil-section-bound.md): A shifted projection controls the doubled gonal series using the proved higher-Castelnuovo and quadratic-hull cases.
+* [Normal-section curve pencil](../work/normal-section-curve-pencil-bound.md): A direct kernel proves $V\le(\lfloor k/m\rfloor+1)^2$ without residual sections or a minimum hypothesis for $mH$.
+* [Annihilating-section integration](../work/linear-annihilator-quadratic-integration.md): An actual linear annihilator of a cubic primary obstruction produces an integrable quadratic-weight multiple.
+* [Absolute obstruction comparison](../work/bounded-normalization-absolute-obstruction-comparison.md): Normalization adds at most $C_{\beta,4}$ to the actual obstruction kernel, explicitly seven for one primitive cubic.
+* [Quotient scroll normalization](../work/anti-divisor-quotient-scroll-normalization.md): The quotient is a rational scroll, the normalization system is free with exact defect, and its relative model is a Du Val double cover of a Hirzebruch surface.
+* [Uniform quartic-generator bound](../work/even-cover-quartic-generator-bound.md): The five positive-base cover rows have at most thirty primitive quartics and at most fifteen invariant quartics.
+* [Cubic Cartier model](../work/cubic-subalgebra-cartier-normalization.md): The full ring has at most thirty-one module generators over its cubic subalgebra; the triple is free and the cubic model has an ample Cartier degree-one bundle.
+* [Cartier Francia cycle](../work/even-cover-francia-cycle-character.md): A degree-two Francia cycle descends integrally; the whole-scheme clean-base hypothesis forces its normal bundle to have order two.
+* [Mixed component reduction](../work/mixed-anti-divisor-component-reduction.md): Generic fixed-curve regularity and the weighted component bound of five extend to arbitrary component genera.
+* [Mixed conductor descent](../work/mixed-vertical-conductor-pencil-descent.md): A vertical genus-two degree-two pencil extends across a nonreduced complement and is excluded by the atomic prime-degree floor.
+* [Multiple-plane height bound](../work/multiple-plane-height-norm-bound.md): Positive-height witnesses control all negative norm coefficients, including general fibred exceptional surfaces and several kernel blocks.
+* [Cubic elliptic trace exclusion](../work/cubic-elliptic-trace-exclusion.md): Rationality removes elliptic trace in the cubic pair sector; zero height gives a Cartier pencil after a multiple at most six.
+* [Point-centre Jacobian bound](../work/point-elliptic-jacobian-branch-bound.md): The actual source Jacobian has an exact valuation identity and a bounded ordinary-pencil branch budget; no exclusion is claimed.
+* [Mixed conic free lifting](../work/conic-isolated-node-free-lifting.md): The conic free deformation quotient still lifts with disjoint ordinary-node singularities present.
+* [Conic and node span removal](../work/conic-node-span-removal.md): When outside node classes lie in the vertical conic span, the whole target has a projective smoothing with Hodge loss at most four.
+* [Mixed conic prime decrease](../work/conic-node-null-prime-decrease.md): The constructed smoothing decreases the carried null-prime count without an incidence condition on surviving primes.
+* [One-prime movable-face production](../work/one-prime-movable-face-production.md): The actual relative MMP constructs the needed face under clean transverse and ordinary-outside hypotheses.
+* [One-prime residual pattern](../work/one-prime-conic-residual-pattern-bound.md): Failure of the eligible removal leaves vertical span at most four and at most twenty-seven marked divisor configurations.
+* [Nodal-flat removal criterion](../work/nodal-flat-removal-criterion.md): Every actual matroid flat is exposed after projective flops; cyclic flats smooth, with explicit circuit-dependent Hodge cost.
+
+## Previous theta and cover continuation
+
+The following is the completed batch committed as `70b86ad`. Its remaining high-Chern and even-scroll source questions are superseded by the volume theorem above; its scoped deductions remain part of the proof record.
+
 Current update, 2026-10-25: the unrestricted Hodge-bound proposition remains unresolved and the goal is active. The established theta endpoint is closed, and the adjacent free high-Chern row has volume at most 57600. The actual integral anti-divisor is reduced to a rational normalization with degree-two rational fibres and an explicit large conductor defect. Every actual cover ring is generated in degrees at most four, with a geometric obstruction to cubic generation. Positive elliptic height bounds the negative plane coefficients in the stated two-plane sector, and suitable external attachments now produce controlled conic removals. The remaining cone-production and global-eligibility questions are explicit. These are scoped research deductions pending separate review, not an absolute Hodge bound or an unbounded-Hodge sequence. The forum is closed and there is no partner unit.
 
 ### Free high-Chern row

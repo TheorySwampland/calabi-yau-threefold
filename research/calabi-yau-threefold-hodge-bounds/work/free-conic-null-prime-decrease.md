@@ -170,3 +170,5 @@ The improvement over the earlier conditional cost-four statement is the actual s
 
 This still requires the stated global contraction. It does not show that independent ordinary flops adjoining a residual degree-seven or degree-eight divisor necessarily belong to one projective joint face, or that an arbitrary transformed divisor admits this blowup description. Singular or nonnormal exceptional surfaces, multiple exceptional divisors, and extra contracted curves outside $E$ remain outside the theorem. No absolute Hodge bound follows from the finite budget alone.
 
+The [mixed conic-and-node extension](conic-node-null-prime-decrease.md) now allows disjoint outside ordinary-node curves whose classes lie in the conic fibre span. Its free quotient still lifts, a small-factorialization argument proves full smoothability, and the same Cartier-specialization mechanism gives null-prime decrease. The [one-prime movable-face theorem](one-prime-movable-face-production.md) produces that fibre-span contraction under its explicit clean-wall and ordinary outside-fibre hypotheses, without an initial joint-face assumption.
+

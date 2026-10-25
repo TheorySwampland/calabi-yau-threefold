@@ -215,3 +215,7 @@ The new quadratic-freeness argument does not itself make the degree-one base sch
 The subsequent [quartic-generation theorem](free-double-quartic-generation.md) uses the free double together with an integral moving curve and graded Gorenstein duality to prove that both actual full section rings are generated in degrees at most four, including the rows with possible base curves. It also identifies the precise degree-two annihilator in the $(1,1,2,2)$ Artinian reduction that would have to vanish for cubic generation; neither its vanishing nor finite degree-one base is inferred from the free double.
 
 The [source-base and cover-ramification continuation](source-base-curve-cover-ramification.md) bounds the actual cover defect and isolated base-scheme length by fourteen, the total positive base-curve degree by six, and each such curve's normalization genus by fourteen. It also excludes one covering character along a clean genus-two source base curve. These bounds leave the possible positive-dimensional degree-one base open.
+
+## Subsequent volume closure
+
+The [canonical moving-volume theorem](canonical-moving-volume-bound.md) now uses this actual near-high-Chern Du Val interface, together with an almost-theta moving curve and a direct pencil transfer, to prove $H^3\le254016$ whenever $c_2(X)H\ge2H^3-8$. It allows positive-dimensional base and does not infer that $|H|$ is free. Thus the two added source rows and every established even-scroll-cover source are volume bounded, pending separate review.

@@ -1,6 +1,8 @@
 # Free deformation of a smooth conic contraction
 
-Date: 2026-10-25. Status: new deduction from the global cotangent connecting map, canonical Calabi–Yau unobstructedness, and an explicit analytic smoothing argument, pending separate mathematical review. A smooth rational conic exceptional divisor of degree at most four always gives a smoothing of the same nonprimitive target. The proof identifies and lifts an actual transverse free section; it does not infer full smoothing from the weaker existence of a smoothable partial resolution.
+Date: 2026-10-25. Status: a direct cotangent and analytic proof of the smooth conic smoothing theorem, with the all-smoothing Hodge change and transition formulation, pending separate mathematical review. A smooth rational conic exceptional divisor of degree at most four always gives a smoothing of the same nonprimitive target. The proof identifies and lifts an actual transverse free section; it does not infer full smoothing from the weaker existence of a smoothable partial resolution.
+
+Primary-source attribution added in the following exploration: [Namikawa, *Global Smoothing of Calabi–Yau Threefolds II*, Theorem 2.1, Lemma 2.2 and Theorem 2.3, pp. 65–67](https://www.cambridge.org/core/services/aop-cambridge-core/content/view/834E0E32CD342F773F21135F2AE661B8/S0010437X01000057a.pdf/div-class-title-global-smoothing-of-calabi-yau-threefolds-ii-div.pdf#page=11), already establishes the deformation-space dimension, free-quotient surjectivity and full smoothing for at least four reducible fibres. Those conclusions are established literature results; the derivation below supplies the explicit free-section arc and the form used in the null-prime program.
 
 ## Result
 

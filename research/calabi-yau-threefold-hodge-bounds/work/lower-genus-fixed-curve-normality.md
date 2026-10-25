@@ -304,3 +304,5 @@ $$
 $$
 
 whenever every component has a rational or elliptic normalization ruling. This improves the earlier weighted component cap of six in precisely that sector. It does not exclude mixed support away from $C$ or a mixture containing a genus-two component.
+
+The subsequent [mixed component reduction](mixed-anti-divisor-component-reduction.md) supplies the genus-two canonical bound and extends generic regularity along $C$ and the weighted cap of five to arbitrary component genera. The [mixed vertical-conductor theorem](mixed-vertical-conductor-pencil-descent.md) excludes every degree-two genus-two component. Outside the additional accepted volume-at-most-forty-eight branch, proper components are uniruled and any surviving genus-two components are exchanged degree-three pairs over rational bases. Components away from $C$ remain possible.

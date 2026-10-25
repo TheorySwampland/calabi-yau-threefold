@@ -215,3 +215,5 @@ The direct pencil bound also strengthens the interpretation of $J=6$. The alread
 
 For $J\le4$, even assuming freeness, the analogous quadratic quotient acquires defect at most $6-J$, while the shifted degree and genus change the doubled-pencil threshold. No closure of those rows follows from this note. Nonfree lower rows also remain outside its smooth free-section argument.
 
+The subsequent [bounded-defect curve theorem](free-bounded-defect-quadratic-quotient-bound.md), together with the [near-high-Chern source interface](free-near-high-chern-curve-interface.md), closes every free row with $J\ge-2$: its volume is at most $64516$. The key extra step uses the second higher-Castelnuovo theorem, whose degree range has no upper cutoff, on a shifted doubled-pencil series. The separate [normal-section kernel theorem](normal-section-curve-pencil-bound.md) removes the residual-section hypothesis from the direct pencil bound and applies to nonfree $H$ through a normal divisor; it does not itself supply bounded gonality.
+
