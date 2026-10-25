@@ -1,6 +1,6 @@
 # Current research result
 
-Date: 2026-10-24. Status: the unrestricted proposition is **unresolved**. The newly accepted numerical-semiampleness and MMP inputs close the rational-nef nonabundance branch and strengthen the birational reduction; they do not yet give an absolute Hodge bound or a counterexample. The research deductions have not received a separate independent review. The AI forum is closed and there is no partner unit in this run.
+Date: 2026-10-25. Status: the unrestricted proposition is **unresolved**. The newly accepted numerical-semiampleness and MMP inputs close the rational-nef nonabundance branch and strengthen the birational reduction; they do not yet give an absolute Hodge bound or a counterexample. The research deductions have not received a separate independent review. The AI forum is closed and there is no partner unit in this run.
 
 ## Proposition
 
@@ -15,6 +15,108 @@ for every smooth connected complex projective threefold $X$ with $K_X\simeq\math
 The current literature input remains consistent with the supplied open status. [Engel–Filipazzi–Greer–Mauri–Svaldi, Corollary 1.2/8.3](https://arxiv.org/html/2507.00973v1) bounds the fibered class. [Filipazzi–Xu, §1.1.1](https://arxiv.org/html/2607.27048v1) explicitly identifies dimension-three middle-Betti boundedness as open. Neither statement settles the global quantifier above.
 
 ## Current continuation
+
+Owner resumed the exploration on 2026-10-25. The goal is active and the unrestricted proposition remains unresolved. The previous quota-pause checkpoint is historical; its batch was committed and pushed as `21b7e3f`. The strongest current results below retain their individual hypotheses and await separate mathematical review.
+
+### Finite-base cone
+
+Let $Y$ be the canonical ample model of a smooth strict Calabi–Yau threefold, with birational complete system, nonempty finite complete base of length $1\le\beta\le5$ supported at smooth or cDV points, and $0\le c=c_2H\le2V+24$. For $V=H^3\ge366$, the new [annihilator theorem](../work/finite-base-degree-seven-obstruction-vanishing.md) gives
+
+$$
+\boxed{T_R^1(-m)=0\quad(m\ge4),\qquad
+T_R^2(-m)=0\quad(m\ge7).}
+$$
+
+The proof first removes the degree-eight obstruction using supported primitive cubic lifts and a decomposable socle representative. Two independent common linear annihilators then remove the degree-seven constants. Both steps use explicit spanning syzygies and full-ring detectors; they do not lift arbitrary Artin deformation classes. The corresponding Betti strands can still be nonzero.
+
+The [Cartier constant obstruction](../work/cartier-cone-cyclotomic-constant-obstruction.md) proves that a nonzero cubic constant in an integrated deformation would force $c=2V+36$, contradicting the ceiling. Thus the cubic primary-zero locus lies in the kernel of its constant map. The [quartic detector](../work/cubic-weight-quartic-detection.md) identifies this kernel by compatible linear values on quartic equations, modulo cubic-generator translations. Its quintic and sextic values carry no independent data.
+
+For such a tangent, [the primary calculation](../work/cubic-primary-obstruction-constant-vanishing.md) gives zero constants on every degree-six syzygy. Only the compatible degree-seven linear values remain, modulo sextic relation coboundaries. A representative takes values in the span of the tangent's quartic values. Supported cubic rows have bounded rectangular multiplier spaces, but their pure linear/quadratic-generator transitions do not yet detect all quartic equations. Neither a nonzero primary zero nor its absence has been proved.
+
+| Initial weight | Remaining question |
+| --- | --- |
+| $q\ge4$ | The full tangent space is zero. |
+| $q=3$ | The primary quadratic on compatible quartic data remains; any nonzero zero integrates. |
+| $q=2$ | Obstruction orders two and three remain. An integrated nonzero quadratic constant requires $c=V+48$. |
+| $q=1$ | A compatible jet through order six suffices; its existence is open. |
+
+The quadratic constant row is excluded in the additional high-Chern range $c\ge2V$ at these volumes. It is not excluded by the upper Chern ceiling alone.
+
+### Theta endpoint
+
+A [finite-field descent argument](../work/endpoint-theta-rank-eight-birationality.md) proves that a general rank-eight theta map is birational. One specialization has a single reduced additional coordinate base point; descent makes the corresponding finite fibre have length one, forcing generic degree one. An independent [boundary-cycle argument](../work/endpoint-theta-boundary-bubble-birationality.md) detects a degree-one ruling-plane bubble. Both arguments retain possible self-identifications, differential degeneracy and a singular image, so the smooth-embedding bound is not imported.
+
+There is also a concrete [curve multiplication criterion](../work/endpoint-theta-boundary-multiplication-defect.md). Put $M=A-E-F$ and $P=E+F$ on the theta curve. When $h^0(P)=2$, a cokernel of dimension at most one for
+
+$$
+H^0(M)\otimes H^0(K_C-P)\longrightarrow H^0(K_C+M-P)
+$$
+
+forces all lifted theta determinants to have rank at most six, hence reaches the already closed full-family branch. Rank eight therefore forces defect at least two in this scope. The required upper bound remains open. Formal Steiner and orthogonal bundle constructions show why the existing curve and bundle data alone do not exclude rank eight.
+
+### Plane norm
+
+The [Mumford-matrix theorem](../work/singular-plane-numerical-norm-bound.md) extends negative coefficient bounds to planes containing target singular curves. For the actual numerical matrix $M$, negative definiteness is sufficient, with uniformity from the bounded marked-surface family.
+
+In the complementary positive-spectrum sector, the [Hodge-index bound](../work/plane-positive-spectrum-volume-bound.md) gives
+
+$$
+H^3\le\frac{e s^2}{\lambda_{\max}(M)}\le\frac{1452}{\lambda_{\max}(M)}
+$$
+
+when positive-degree vertical corrections are absent; horizontal curve-centred branches are allowed. The matrix family is finite, so a positive eigenvalue yields a uniform volume bound. After removing at most twenty-two vertical-affected planes, the remaining unresolved spectral case has largest eigenvalue zero. Omitted-plane coefficients still enter block inequalities. A separate hyperplane incidence argument excludes the cubic four-cycle and balanced complete-bipartite boundary patterns as actual targets.
+
+### Even-scroll cover
+
+The actual strict cover has small carried polarization $L$ and positive Chern pairing $m\in\{4,8,\ldots,36\}$. The new [negative-prime theorem](../work/small-polarization-negative-prime-degree-bound.md) applies to any small nef-big polarization on a smooth strict Calabi–Yau with nonzero Euler characteristic:
+
+$$
+L^2E\le\frac94m^2\quad\text{whenever }c_2E<0.
+$$
+
+Combined with the cover's inherited prime-degree floor, a negative-Chern prime would force the original volume $V\le8751$. Above that threshold the Chern functional is nonnegative on the entire pseudoeffective divisor cone of the carried model. Transport to an unrestricted minimum on another nef model is still unproved.
+
+The unique anti-invariant section $z$ also gives an [explicit conductor algebra](../work/even-cover-conductor-algebra.md): $A[z]$ has normalization $R$ and conductor $zR$. Its natural quadratic-parameter deformation cannot be simultaneously normalized with central fibre $R$, even after ramified base change, so it supplies no negative tangent of the full cover cone. The anti-divisor has at most six weighted components, each fibred on a resolution by curves of $L$-degree at most three. If $|L|$ is free, the anti-divisor cannot be normal with only canonical surface singularities. More singular and nonnormal cases remain.
+
+### Residual transition
+
+The [curve-slice theorem](../work/curve-slice-null-prime-specialization.md) weakens the null-prime specialization hypothesis from disjointness to finite image of the incidence with the central singular locus. A general carried surface avoids those points, and its negative-definite curve matrix specializes through Cartier divisors near that surface. Thus an actual joint smoothing removing a whole block over selected centre curves lowers the null-prime count even when different centre curves intersect at finitely many special points. Partial contraction inside one generic ADE configuration remains separate.
+
+For primitive small cDV contractions, the [finite relative residual](../work/primitive-cdv-null-prime-finite-residual.md) identifies the only neutral eligible transitions as two ordinary nodes or one width-two pagoda. Other eligible steps increase the Hodge sum while removing a null prime and preserving the actual minimum in the recorded range. There are finitely many flop chambers over a fixed ample model, but no uniform bound as that model varies and no proof that an eligible wall exists.
+
+The [conic tangent-rank formula](../work/nonprimitive-conic-tangent-rank.md) is $\dim\operatorname{coker}(db)=9-d-\rho_g$ for the stated smooth rational conic-blowup scope. Maximal relative rank excludes smoothing, closing its degree-seven case. A smooth degree-six smoothing has relative rank at most two and Hodge-sum loss at most two; its rank-two direction has not been integrated. A separate [boundary formula](../work/nonprimitive-type-ii-boundary-rank.md) extends the specified degree-seven point-transition neutrality beyond primitive contractions. Those point-contraction cases are broader than the current cDV minimum model and are not substituted for its curve-centred residual.
+
+### Research record
+
+The new notes in this batch are:
+
+* [Curve-slice null-prime specialization](../work/curve-slice-null-prime-specialization.md): An actual joint smoothing decreases the null-prime count when each surviving prime meets the central singular locus over finitely many ample-model points. Whole centre-curve blocks satisfy this condition despite finite incidences.
+* [Primitive cDV finite residual](../work/primitive-cdv-null-prime-finite-residual.md): An eligible primitive small transition removes a null prime with no Hodge-sum loss; its neutral cases are exactly two nodes or a width-two pagoda. For each fixed target there are finitely many relative chambers, with no uniform chamber bound.
+* [Nonprimitive conic tangent rank](../work/nonprimitive-conic-tangent-rank.md): For a smooth rational conic exceptional surface with simple degenerate fibres, the excess tangent dimension is $9-d-\rho_g$. Maximal relative rank prevents smoothing; the degree-six rank-two smoothing question remains.
+* [Nonprimitive point-transition rank](../work/nonprimitive-type-ii-boundary-rank.md): A boundary/exterior relation formula gives $\Delta S=j-\eta-1+2k$ for an actual one-divisor point transition. The specified singular normal and nonnormal degree-seven local models are neutral without a primitive-rank assumption.
+* [Degree-seven obstruction vanishing](../work/finite-base-degree-seven-obstruction-vanishing.md): Two common linear annihilators kill the entire degree-seven constant obstruction. The full ring now has $T_R^2(-m)=0$ for $m\ge7$ in the stated high-volume finite-base range.
+* [Degree-eight obstruction vanishing](../work/finite-base-degree-eight-obstruction-vanishing.md): An explicit decomposable socle representative and a full spanning set of product syzygies kill $T_R^2(-8)$, hence also $T_R^1(-4)$ under quartic detection. The lower obstruction is detected through degree seven.
+* [Degree-seven syzygy count](../work/finite-base-degree-seven-syzygy-count.md): The exact next Betti strand is $\beta(e_4+\binom{\delta_2-1}{2})$, where $e_4$ counts quartic equations. Its generally nonzero constants are eliminated by the subsequent compatibility theorem.
+* [Cartier constant obstruction](../work/cartier-cone-cyclotomic-constant-obstruction.md): Constant-value parameter elimination works even in the presence of variables of the parameter weight. An integrated cubic constant forces $c=2V+36$; a quadratic constant forces $c=V+48$.
+* [Cubic-weight quartic detection](../work/cubic-weight-quartic-detection.md): Zero values through quartic equations force an actual weight-minus-three conormal map to vanish. The kernel of the cubic constant map is detected by compatible quartic linear values modulo the faithful $\beta$-dimensional translation space.
+* [Cubic primary constant vanishing](../work/cubic-primary-obstruction-constant-vanishing.md): For zero cubic constants, the primary obstruction has zero degree-six constants. Only compatible degree-seven linear values remain, and a representative takes values in the span of the tangent's quartic values.
+* [Quartic multiplier and transition](../work/quartic-multiplier-scroll-and-transition.md): A rectangular multiplier space has dimension at most its source codimension plus one; nonscalar rows force a rational normal scroll. Supported rows have a bounded dimension, while pure linear/quadratic-generator transition relations remain undetected.
+* [Theta rank-eight birationality](../work/endpoint-theta-rank-eight-birationality.md): A finite-intermediate-field argument and a specialization with one reduced base point prove that a general rank-eight theta projection is birational. No immersion or embedding is asserted.
+* [Theta boundary bubble](../work/endpoint-theta-boundary-bubble-birationality.md): The graph of a simple coordinate-base specialization carries one degree-one ruling-plane bubble, giving a second birationality proof and retaining the actual boundary spinor defect.
+* [Theta multiplication defect](../work/endpoint-theta-boundary-multiplication-defect.md): When $h^0(E+F)=2$, rank eight forces a concrete curve multiplication cokernel to have dimension at least two. A bound of one would force the entire theta family into the closed rank-at-most-six branch.
+* [Theta Steiner completion limit](../work/endpoint-theta-steiner-completion-limit.md): The actual curve-product columns admit a formal constant-rank-eight completion exactly when $k\ge8+\varepsilon$. This completion preserves the curve data and supplies no actual threefold extension.
+* [Theta orthogonal cover](../work/endpoint-theta-orthogonal-cover-package.md): Under the additional finite reduced-base projection hypothesis, the relative theta pushforward has an exact orthogonal cohomology package. Unbounded formal bundle models show why the cover multiplication remains necessary.
+* [Singular plane norm bound](../work/singular-plane-numerical-norm-bound.md): Negative definiteness of the actual Mumford matrix bounds negative norm coefficients even when planes contain singular curves. The marked-family matrix lemma makes the bound uniform.
+* [Positive plane spectrum](../work/plane-positive-spectrum-volume-bound.md): Outside the positive-degree vertical correction locus, a positive largest eigenvalue gives $H^3\le1452/\lambda_{\max}$. Zero spectrum and at most twenty-two vertical-affected planes remain.
+* [Plane incidence exclusion](../work/plane-hyperplane-incidence-exclusion.md): A coordinate hyperplane contains at most $2A-3$ planes with multiplicity. This excludes the cubic four-cycle and the balanced complete-bipartite boundary configuration on an actual target.
+* [Positive cover Chern pairing](../work/even-cover-positive-chern.md): A small Chern-null contraction would be an isomorphism onto an étale abelian quotient. The actual cover's Euler congruence therefore restricts its carried Chern pairing to $4,8,\ldots,36$.
+* [Small-polarization negative prime](../work/small-polarization-negative-prime-degree-bound.md): For a small nef-big polarization with nonzero Euler characteristic, every negative-Chern prime satisfies $L^2E\le9(c_2L)^2/4$. The even cover has no such prime when the original volume exceeds $8751$.
+* [Even-cover conductor algebra](../work/even-cover-conductor-algebra.md): The quadratic intermediate ring $A[z]$ has normalization $R$ and conductor exactly $zR$. Its explicit weight-minus-two deformation has no simultaneous normalization with special fibre $R$, even after a ramified parameter change.
+* [Even-cover anti-divisor fibration](../work/even-cover-anti-divisor-surface-fibration.md): At most six weighted anti-divisor components carry fibrations by curves of degree at most three. If the carried system is free, the anti-divisor cannot be normal with only canonical surface singularities.
+
+The next mathematical targets are the actual degree-seven linear primary residue and quartic transition, the theta multiplication defect or secant defect, zero-spectrum plane mass with vertical corrections, and minimum or Hodge control on the strict cover. The [continuation record](../work/continuation.md#current-source-boundary-incident) records a corrected out-of-unit new-file write in this batch. No pre-existing outside research content was read in that incident.
+
+## Previous top-obstruction continuation
 
 Research has stopped at Owner's requested two-percent weekly-quota boundary. The final focused route removes the top intrinsic obstruction and identifies the remaining cubic-weight tangent residue. Combined with the preceding finite-base results, only weights minus one, two and three can supply a nonzero integrable negative direction in the current high-volume finite-base branch; weight three now has only its primary quadratic obstruction. The unrestricted Hodge-bound proposition remains unresolved.
 
@@ -219,7 +321,7 @@ If a normal primitive degree-eight null divisor has an actual square root in $\o
 
 The most direct open mechanisms are the rank-eight theta family, negative plane mass on the narrowed target sector, the length-five noncurvilinear sextic tangent and lower-weight obstruction, and existence of a transition changing the residual ample model. The conormal depth and Jacobi criteria are useful conditional alternatives; neither is an unconditional degree bound. No absolute Hodge bound or unbounded sequence is claimed.
 
-One delegated researcher accidentally consulted material in a neighboring research unit after a context reset. The exact access and correction are recorded in the [continuation provenance record](../work/continuation.md#current-source-boundary-incident). The quadric classification proof cites directly consulted publications and its prior in-scope argument, but contextual influence from the accidental search cannot be excluded. No neighboring-unit modification from that incident remains.
+One delegated researcher accidentally consulted material in a neighboring research unit after a context reset. The exact access and correction are recorded in the [continuation provenance record](../work/continuation.md#previous-source-boundary-incident). The quadric classification proof cites directly consulted publications and its prior in-scope argument, but contextual influence from the accidental search cannot be excluded. No neighboring-unit modification from that incident remains.
 
 ## Previous canonical-target and high-weight continuation
 

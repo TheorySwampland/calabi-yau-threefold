@@ -182,3 +182,9 @@ Put $\varepsilon=2n+k-2(b+2)$, so $0\le\varepsilon\le3$ by the residual-series t
 Thus the large section space in the other chirality comes with equally large second cohomology. Its existence does not contradict the four-section fixed-kernel calculation or supply the missing fifth kernel section.
 
 The remaining rank-eight problem needs a further geometric restriction, such as one forcing lower rank within the actual family or bounding a ruling charge. Neither is established here.
+
+## Boundary compactification continuation
+
+The [boundary-bubble theorem](endpoint-theta-boundary-bubble-birationality.md#the-corresponding-halfspinor-defect) identifies the local flat extension across a simple boundary $t(p)=0$. The extension with the fixed quotient does continue flatly, but its special fibre has a length-one nonreflexive defect. Taking the fibrewise reflexive hull removes $p$ from the quotient ideal and increases the Euler characteristic by one. Thus the fixed-kernel calculation $h^0(\mathcal A_W)=4$ is unchanged, while a compactification by the reflexive hulls alone loses the flat limit's point defect. A point-supported elementary transformation cannot repair this while preserving both flatness and a torsion-free reflexive special fibre.
+
+The same boundary produces a ruling-plane bubble of degree one and forces the general rank-eight projection to be birational. The [independent field-descent proof](endpoint-theta-rank-eight-birationality.md) reaches this conclusion without requiring rank eight at the boundary parameter. Neither proof supplies a fifth kernel section, an embedding, or an absolute ruling-degree bound. Under the separate finite-projection and reduced-base hypotheses, the [orthogonal cover package](endpoint-theta-orthogonal-cover-package.md) also shows that the direct-image pairing and its basic cohomology admit unbounded numerical models; the actual cover algebra remains additional information.

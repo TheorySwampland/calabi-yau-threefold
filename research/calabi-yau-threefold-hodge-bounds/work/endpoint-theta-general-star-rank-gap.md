@@ -117,3 +117,9 @@ $$
 Substituting (2) proves (3). In particular the smaller charge remains exactly $k$ throughout the general star.
 
 The existing spinor pencil inequality uses that smaller charge and gives $V\le(k+1)^2$. The new strict gap between the two charges does not itself improve that inequality. The precise residual alternative is a constant-rank-eight general star, or one with rank-at-most-six degenerations; the present curve argument does not eliminate the first alternative.
+
+## Birationality and multiplication continuation
+
+The [one-point boundary theorem](endpoint-theta-rank-eight-birationality.md) now proves that a general rank-eight member maps birationally onto its six-quadric image. The independent [boundary-bubble argument](endpoint-theta-boundary-bubble-birationality.md) obtains the same conclusion from a degree-one ruling-plane component in the graph specialization. Generic rank eight suffices; constancy of rank on the entire star is unnecessary. These conclusions do not prove that the image is smooth or that the map is an embedding, so the volume inequality above remains unchanged.
+
+The [boundary multiplication criterion](endpoint-theta-boundary-multiplication-defect.md#conditional-hodge-closure) supplies a different conditional closure. Put $M=A-E-F$ and $P=E+F$, where $F$ is the residual fixed divisor. If $h^0(P)=2$ and the cokernel of $H^0(M)\otimes H^0(K_C-P)\to H^0(K_C+M-P)$ has dimension at most one, then every lifted theta determinant, including special pairs, has rank at most six. The established full-family rank-six closure then applies. No such cokernel bound is proved. The [Steiner completion limit](endpoint-theta-steiner-completion-limit.md) shows why the fixed-isotropic matrix and actual curve-pencil columns alone do not supply it: constant-rank-eight formal completions exist exactly when $k\ge8+\varepsilon$.

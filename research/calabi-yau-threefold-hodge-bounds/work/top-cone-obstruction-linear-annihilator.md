@@ -237,3 +237,9 @@ For $m=6$, an actual top value $q\in R_3$ is cubic. Choose its residual restrict
 Consequently the obstruction groups in these weights are detected by their compatible syzygy values through degree eight, modulo the restrictions of relation-module coboundaries. More explicitly, for $m\ge7$ the relation degrees at most six make those coboundaries zero. For $m=6$, if the lower values of a representative agree with a relation-module coboundary, subtract it; (16) then kills the whole representative. No surjectivity onto arbitrary lower value tuples is asserted.
 
 This removes an independent top-syzygy tail from the quadratic target $T_R^2(-6)$ as well as from the higher weights. It does not bound the remaining lower value spaces, prove that the primary obstruction vanishes, or establish the required dimension inequality.
+
+## Lower-weight continuation
+
+Under (15), the [degree-eight](finite-base-degree-eight-obstruction-vanishing.md) and [degree-seven](finite-base-degree-seven-obstruction-vanishing.md) annihilator theorems strengthen (2) to $T_R^2(-m)=0$ for every $m\ge7$. In the smooth-or-cDV branch with $V\ge366$, all tangent weights $m\ge4$ vanish as well. Weight one now needs a compatible jet only through order six; weight two retains orders two and three; weight three retains only its primary quadratic.
+
+The [Cartier cyclotomic restriction](cartier-cone-cyclotomic-constant-obstruction.md) puts every cubic primary zero in the kernel of the cubic constant map. The [quartic tangent detector](cubic-weight-quartic-detection.md) identifies that kernel by compatible quartic linear values modulo cubic translations. For such a tangent, [the primary calculation](cubic-primary-obstruction-constant-vanishing.md) makes every degree-six constant obstruction value zero. The remaining obstruction is its compatible degree-seven linear residue modulo sextic relation coboundaries. None of these follow-ups proves that residue zero.

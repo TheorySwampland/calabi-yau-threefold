@@ -128,3 +128,7 @@ $$
 The same bound holds for $T_R^1(-4)$. Without that lower Chern inequality, (1) and (2) still hold, but (10) does not bound $\delta_2$ absolutely.
 
 This bounds one surviving tangent and obstruction pair, and proves their vanishing in the single-cubic, single-quadratic-generator case. It does not bound the lower-weight tangent spaces, solve the weight-three primary quadratic, or establish an absolute Hodge bound.
+
+## Cotangent continuation
+
+The exact Betti count (1) remains valid, but its constant values are now killed by the explicit syzygies in [degree-eight obstruction vanishing](finite-base-degree-eight-obstruction-vanishing.md). Under the stated stronger finite-base hypotheses, $T_R^2(-8)=T_R^1(-4)=0$ for every permitted $\beta,\delta_2$, without the additional lower Chern inequality. Thus the bound 225 is superseded by vanishing for these cotangent groups; the nonzero first-syzygy count is not removed. The [next exact count](finite-base-degree-seven-syzygy-count.md) and its [annihilator theorem](finite-base-degree-seven-obstruction-vanishing.md) similarly give a generally nonzero degree-seven Betti strand with zero degree-minus-seven obstruction group.

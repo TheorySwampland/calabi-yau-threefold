@@ -139,3 +139,9 @@ The image is cut out by the actual syzygies. It is not shown to equal $R_1T_R^1(
 The [sextic-count theorem](sextic-relation-count-and-single-base-tangent.md) closes the remaining weight-minus-five question when the complete base has length one, under its exact cubic quotient and residual general-position hypotheses. Its count gives a unique sextic equation. Since the full section ring is a domain, every linear-valued conormal homomorphism supported on that equation is a linear multiple of a weight-minus-six homomorphism. Equations (4) and (5) therefore imply $T_R^1(-5)=0$ in that branch.
 
 For several base generators the [Artin barrier](sextic-linear-tangent-artin-barrier.md) shows that the corresponding statement does not follow from socle-five duality and absence of a linear annihilator alone. The normal geometric section ring and all of its syzygies remain essential.
+
+## Cartier continuation in weights two and three
+
+The [Cartier elimination lemma](cartier-cone-cyclotomic-constant-obstruction.md) removes the restriction that every algebra generator have weight below the parameter. Killing all generators whose weights are not divisible by $q$ leaves a finite-length quotient after a nonzero constant equation value eliminates the parameter. Its Koszul Hilbert identity proves $\Phi_q\mid P_R$ for an integrated constant value in every weight $q>1$.
+
+In particular, a nonzero cubic constant in an integrated weight-minus-three direction forces $c=2V+36$, and a nonzero quadratic constant in weight minus two forces $c=V+48$. The former contradicts the minimum-selector ceiling. Since a cubic direction has only its primary obstruction in the current finite-base range, every primary zero has zero cubic constants. The quadratic row is excluded in the additional high-Chern range $c\ge2V$, $V>48$, but the ceiling alone does not exclude it.
