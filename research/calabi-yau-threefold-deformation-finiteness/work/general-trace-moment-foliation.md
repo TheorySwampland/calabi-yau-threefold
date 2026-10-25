@@ -2,6 +2,8 @@
 
 Date: 2026-10-25. Status: derived an \(L^5\) weak-defect estimate, a global degree-based projection extraction theorem, and a removable determinant-defect theorem for an \(L^p\) transverse current with \(p>4\). Together they exclude the stated uniform metric configuration in the prime-free residual. Independent mathematical review remains pending. The required metric bounds are not proved, so no unconditional rational selector or deformation-finiteness conclusion is obtained.
 
+Continuation: [cofactor mass and spectral collision](general-cofactor-collision-selection.md) bounds collision-region cofactor mass by \(O_\delta(\sqrt t)\) along the actual compact Ricci-flat path in numerical dimension two, without a trace bound. A uniform \(L^p\) trace bound with \(p>3\) gives weighted convergence of the smallest eigenline to the limiting rank-one cofactor direction, but no holomorphic extraction or degree bound. Its flat local model exhibits a collision-charge obstruction without asserting a compact realization.
+
 ## Conditional exclusion
 
 Let \(X\) be a smooth projective Calabi–Yau threefold in the reduced branch

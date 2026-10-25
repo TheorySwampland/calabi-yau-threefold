@@ -2,6 +2,8 @@
 
 Date: 2026-10-25. Status: an exact axis-normalizer formula, a conditional rational-quotient graph reduction, a chosen-contraction deformation theorem, and a weighted logarithmic-defect identity. These are new deductions awaiting independent review. The global weighted sign and unrestricted deformation finiteness remain unresolved.
 
+Continuation: [rational inertia weight obstruction](general-rational-inertia-weight-obstruction.md) derives a strict cubic/Chern condition from an exact rational negative part, null fixed support, and a finite directed smooth-flop history ending nef with endpoint orthogonality; it excludes a single smooth rational conic fixed component. Persistent exceptional \(H^2\) classes absorb the nonzero source index. Its separate positive-augmented-irregularity criterion requires finite-kernel maps from the full inertia fundamental groups, a premise not established by the Chern-null hypotheses.
+
 ## Setup and result
 
 Let \(q:X\to Y\) be a projective crepant resolution of a projective Gorenstein quotient threefold with \(K_Y\simeq\mathcal O_Y\), where \(X\) is a smooth strict Calabi–Yau threefold. Let \(\mathcal Y\) be the canonical orbifold. Suppose

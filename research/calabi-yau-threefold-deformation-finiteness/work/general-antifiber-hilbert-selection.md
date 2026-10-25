@@ -2,6 +2,8 @@
 
 Date: 2026-10-25. Status: a global Hilbert decomposition, uniform exclusion of moving anti-invariant fibers in the persistent all-elliptic branch at large volume, and a bound on zero-dimensional scheme fibers. These deductions await independent review. Isolated deformation multiplicities and primitive volume remain uncontrolled.
 
+Continuation: [symbolic fiber bound](general-symbolic-fiber-bound.md) bounds the determinant surface-image branch by \(d\le8208\), using normalized conormal jets of symbolic fiber thickenings. It also gives the exact global smoothing criterion for the anti-invariant target: each nodal incidence column must lie in the span of all other exceptional columns; nonnodal widths impose no additional required coefficient. No uniform isolated count or width, total primitive volume bound, or smooth deformation equivalence of the original source follows from these quotient-smoothing results.
+
 ## Setting and scope
 
 Retain the notation and established [linear-fiber theorem](general-ulrich-fiber-selection.md):

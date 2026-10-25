@@ -4,6 +4,8 @@ Date: 2026-10-25.
 
 Status: a new exclusion of positive augmented irregularity, an exceptional-square rigidity lemma, and volume transport through the actual divergent-face contraction. The deductions await independent mathematical review. The unrestricted deformation-finiteness problem remains unresolved.
 
+Continuation: [residue vanishing and movable-lift rigidity](general-residue-wall-lift-rigidity.md) treats divergent wall histories with finite birational group, zero Chern infimum, and the stated smooth irreducible flop types whose centers avoid the other residue components. It bounds late exceptional intersection vectors; full rational rank of the contact then gives unique linear movable lifts for any exceptional rank and transfers the initial volume slope. General residue contacts, reducible centers, and contacts without full rational rank remain unresolved.
+
 ## Result
 
 The [divergent-face reduction](general-divergent-face-reduction.md) produces an actual projective \(\mathbb Q\)-factorial canonical threefold \(T\), with \(K_T\sim0\) and finite birational group, and a nonzero exposed face

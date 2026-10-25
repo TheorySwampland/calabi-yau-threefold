@@ -2,6 +2,8 @@
 
 Date: 2026-10-25. Status: a local multiplicity estimate, an extension of logarithmic compensation to centers contained in the support, and an equality-to-nef theorem for the specified histories starting with simple normal crossings support. These are new deductions awaiting independent mathematical review. General histories, arbitrary initial logarithmic defect and unrestricted deformation finiteness remain unresolved.
 
+Continuation: [normal translation](general-normal-translation-compensation.md) proves compensation for every ordinary flop whose center is not contained in the reduced support, including arbitrary contact with the old residue cycle. Together with the contained-center case here, it enlarges the allowed mixed histories while retaining the initial-SNC equality-to-nef conclusion. Contained centers meeting noncentral residue and unrestricted nonordinary histories remain outside that theorem.
+
 ## Result
 
 Let \(X\dashrightarrow X^+\) be an ordinary Atiyah flop between smooth projective Calabi–Yau threefolds, with curves \(C\) and \(C^+\). Let \(E\) be a reduced divisor, with strict transform \(E^+\), and use the intrinsic cycle and functional of [logarithmic discriminant compensation](general-log-discriminant-compensation.md):

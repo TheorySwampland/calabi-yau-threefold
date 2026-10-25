@@ -2,6 +2,8 @@
 
 Date: 2026-10-25. Status: a deduction producing an actual symmetric differential from a numerical-dimension-two automorphism eigenclass after full null divisors have been excluded, and an actual rank-three bundle counterexample to a more general stability-based bridge. Independent mathematical review remains pending. Tensor production without the dynamical hypothesis remains unresolved.
 
+Continuation: [tangent tensor rigidity](general-tangent-tensor-rigidity.md) proves a uniform twist gap near a smooth full-holonomy fiber and classifies holomorphic differential operators between symmetric cotangent powers with a common line twist. Its explicit compact rational \(A_1/V_4\) quotient has all tangent-representation indices zero and no symmetric tensor, but every nonzero nef target class has positive ordinary Chern pairing on a crepant resolution. Thus the graph alone does not supply the tensor, while the finite-birational-group Chern-null residual remains open.
+
 ## Positive reduction
 
 Let \(X\) be a smooth projective threefold with \(\omega_X\simeq\mathcal O_X\). Suppose that an actual automorphism \(f\in\operatorname{Aut}(X)\) and a nonzero nef real divisor class \(\beta\) satisfy

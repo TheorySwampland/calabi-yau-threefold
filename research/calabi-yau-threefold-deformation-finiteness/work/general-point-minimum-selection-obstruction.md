@@ -4,6 +4,8 @@ Date: 2026-10-25. Status: a new stability construction isolating point sheaves a
 
 The [preceding flop obstruction](general-optimized-mass-regularity-obstruction.md) allowed the possibility that another minimizing equivalence from the same original model might have a regular classifying map. The construction below removes that possibility for an explicit nonisomorphic projective flop pair.
 
+Continuation: [whole-family mass](general-whole-family-mass-bound.md) replaces one-point minimization by the largest mass in an entire Fourier–Mukai point family. Under its stated numerical stability inputs, the resulting model height is finite and attained, with finitely many actual isomorphism classes in each sublevel, without stability of the point images, a regular stable-object moduli map, or a Picard-rank assumption. The remaining premise is a uniform upper bound for the whole point family after choosing one equivalence for each partner; a bound at one or a generic point is insufficient.
+
 ## Point recognition at the absolute minimum
 
 **Theorem.** For every smooth connected projective complex threefold \(X\) with \(\omega_X\simeq\mathcal O_X\), the external stability construction supplies a numerical stability condition \(\tau\), with mass–Hom and full numerical support, and a number \(\eta>0\) such that

@@ -4,6 +4,8 @@ Date: 2026-10-25. Status: a conditional finite-height Schur detector and quotien
 
 This note continues the local zero-defect branch of [Schur defect and local connection](general-schur-defect-connection.md#local-connection) and [Frame algebra, defect growth, and quotient uniformization](general-frame-algebra-defect-gap.md#remaining-bridge). It supplies a conditional quotient theorem, including a finite Schur detector, through maximal modifying modules. It also records an actual crepant-resolution obstruction to extending the punctured connection. The unrestricted deformation-finiteness problem remains open.
 
+Continuation: [modifying tower and topology](general-modifying-tower-topology.md) computes unbounded Schur stabilization heights in actual canonical cyclic quotient germs despite vanishing rational stable \(K\)-theory and rational homology-sphere links, or fixed generic \(A_1\) data in the nonisolated family. It also exhibits failure of the flat quotient connection to preserve the tensor trace quotient. At a fixed germ, bounding all basic modifying generators is equivalent to maximal modifying existence; no infinite cotangent tower at a fixed germ is established.
+
 ## Result
 
 Let \((R,\mathfrak m)\) be the analytic local ring, or the henselization of the algebraic local ring, of a complex Gorenstein canonical threefold germ. Write \(X=\operatorname{Spec}R\) in the algebraic case, and use the analogous local analytic notation otherwise. Set

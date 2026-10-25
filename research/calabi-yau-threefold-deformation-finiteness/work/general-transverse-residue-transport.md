@@ -2,6 +2,8 @@
 
 Date: 2026-10-25. Status: an exact ordinary-flop residue-debt formula, strict compensation for arbitrary compatible plane-branch product singularities, and a specialization principle for simultaneous flop families. The product hypothesis is explicit; no general bound for arbitrary transverse residue debt or automatic extension of a prescribed divisor to a deformation of a flop is claimed. These deductions await independent mathematical review. The full canonical selector and unrestricted deformation finiteness remain unresolved.
 
+Continuation: [normal translation](general-normal-translation-compensation.md) removes the compatible-product restriction for ordinary flops with center not contained in the reduced divisor: specialization pays the entire old residue debt, with no restriction on its contacts. The local construction needs no global divisor deformation and gives compensation, without asserting strictness for arbitrary residue contact. Contained centers meeting noncentral residue and unrestricted nonordinary histories remain unresolved.
+
 ## Result
 
 Use the intrinsic logarithmic class from the [discriminant construction](general-log-discriminant-compensation.md):

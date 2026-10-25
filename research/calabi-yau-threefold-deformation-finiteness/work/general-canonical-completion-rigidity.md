@@ -2,6 +2,8 @@
 
 Date: 2026-10-25. Status: a uniqueness and universality theorem for an actual canonical section in the high-volume-to-Chern regime. Independent mathematical review remains pending. There is no uniform volume bound or infinite family here.
 
+Continuation: [canonical obstruction depth](general-canonical-obstruction-depth.md) proves \(H^1(X,\Omega_X^1(jH))=0\) for \(j>12m\) whenever \(mH\) is base point free, without a Picard-rank or normal-generation assumption. In the rank-one setting here, extension through the fixed truncation \(B/(t^{13})\) detects exactly the first-order surface directions extending to the pair; complete Lefschetz pencils also reconstruct the formal polarized family. Nonlinear surface obstructions, the dimension of the positive cotangent module, and a uniform volume bound remain outside these conclusions.
+
 ## Result
 
 Let \(X\) be a smooth strict projective Calabi–Yau threefold, with
