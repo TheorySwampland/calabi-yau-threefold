@@ -16,7 +16,7 @@ The current literature input remains consistent with the supplied open status. [
 
 ## Current continuation
 
-Current update, 2026-10-25: the unrestricted Hodge-bound proposition remains unresolved. The strongest unrestricted minimum-source estimate remains $V\le\max\{729,40d+420\}$, hence $10c\le19V+420$ for $V\ge730$, with $V=H^3$, $c=c_2(X)H$, and $d=\max\{0,(2V-c)/4\}$. This batch controls the cohomology of the complete base scheme with all its thickness, repairs further selected spinor points, and closes the marked one-prime degree-six transition program with a smooth rational centre, including off-centre nodes. Singular-centre and multiple-prime limitations remain explicit. Owner requested continuation until approximately one percent of weekly quota remains, followed by completion of the natural batch and a goal pause; the goal metadata records the resulting lifecycle state. New mathematical deductions await separate review.
+Current update, 2026-10-25: the unrestricted Hodge-bound proposition remains unresolved. The strongest unrestricted minimum-source estimate remains $V\le\max\{729,40d+420\}$, hence $10c\le19V+420$ for $V\ge730$, with $V=H^3$, $c=c_2(X)H$, and $d=\max\{0,(2V-c)/4\}$. This batch controls the cohomology of the complete base scheme with all its thickness, repairs further selected spinor points, and closes the marked one-prime degree-six transition program with a smooth rational centre, including off-centre nodes. Singular-centre and multiple-prime limitations remain explicit. The read-only weekly quota endpoint reached 99 percent used on 2026-10-25. This natural batch is closing for Owner’s explicitly requested pause; the live goal metadata records execution of that pause. New mathematical deductions await separate review.
 
 ### Complete base scheme
 
@@ -46,6 +46,8 @@ For $D=mR$ with $HR=1$ in the stated smooth surface neighborhood, this kernel va
 ### Curve family and Petri stabilizer
 
 The [plane-family theorem](../work/plane-curve-family-volume-bound.md) proves that a six-dimensional covering family of distinct curves with planar first images forces the ambient first image to span at most $\mathbf P^4$. Hence $h^0(H)\le5$ and $V\le30$. Applying this actual geometric criterion to the genus-five equality case of the free-double incidence argument raises the lower bound: every integral curve on the very general free double in the stated small-model range has normalization genus at least six.
+
+The final [focal plane-family theorem](../work/plane-curve-focal-volume-bound.md) lowers the required covering-family dimension to three when its general plane image has degree at least four. Cubic focal minors then vanish on the entire span plane and produce an actual fourfold host. The primary plane-family classification and an actual prime in the scroll case give $h^0(H)\le6$ and $V\le36$. The first system may have a base and its image may be singular. This criterion does not produce such a family for an arbitrary source.
 
 The new [trace-stabilizer theorem](../work/trace-rank-petri-stabilizer.md) refines the function-field Petri argument. Let $F$ stabilize the actual product space $W=TU$, let $\delta=[F:K]$, and let $z$ count the degree-minus-one summands in the pencil pushforward. The restricted trace form has rank divisible by $\delta$ and at most $z$. Consequently $\delta>z$ forces $W$ to be totally isotropic over $F$. If $[L:F]$ is odd,
 
@@ -130,6 +132,7 @@ A new Hilbert calculation exposed one earlier numerical typo in [canonical maxim
 * [Elliptic base thickening](../work/elliptic-base-thickening-vanishing.md): Semistable normal support gives vanishing at every multiplicity; the polarized split full-base case has at most two actual first-jet directions.
 * [Thick-base residual comparison](../work/thick-base-residual-section-comparison.md): Exact liaison identifies the full-intersection section surplus and eliminates every multiplicity of a degree-one base curve in an explicit intersection range.
 * [Plane-curve family volume](../work/plane-curve-family-volume-bound.md): A six-dimensional covering plane-image family forces volume at most thirty; the very general free-double genus floor rises to six.
+* [Focal plane-curve volume](../work/plane-curve-focal-volume-bound.md): A covering family of dimension at least three with plane-image degree at least four forces the actual minimum volume to be at most thirty-six.
 * [Trace rank and Petri stabilizer](../work/trace-rank-petri-stabilizer.md): The actual stabilizer divides the restricted trace rank; a large stabilizer forces isotropy, with a sharper bound at odd extension degree.
 * [Isotropic quadratic CI bridge](../work/isotropic-quadratic-spinor-ci-bridge.md): A free selected exceptional-plane quadratic system forces the full coordinate ideal to be a three-generator length-eight complete intersection.
 * [Selected four-generator boundary](../work/selected-quadratic-four-generator-boundary.md): Classifies the finite initial base and retains exact later Rees and point-torsion charges in the reduced three-point sector.
