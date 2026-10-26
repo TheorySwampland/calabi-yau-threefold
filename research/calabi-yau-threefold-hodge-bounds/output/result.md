@@ -1,6 +1,6 @@
 # Current research result
 
-Date: 2026-10-27. Status: the unrestricted proposition is **unresolved**, and Owner has resumed the exploration. The accepted numerical-semiampleness and MMP inputs close the rational-nef nonabundance branch and strengthen the birational reduction; they do not yet give an absolute Hodge bound or a counterexample. Independent big-divisor programs and lattice convexity restore qualitative boundary rationality, nonvanishing, existence of finite canonical programs and finite coefficient fans. The unrestricted prime Chern floor $c_2(X)E\ge-6$ and quantitative Chern program budgets retain an uncovered vertically nonnormal branch; the inequality itself is not disproved. A nef correction is recovered after finite discard, while unrestricted Type III wall finiteness still needs linear negative-cube growth. The independent minimum-source estimates, finite-hyperplane algebra, double-ruling identities, normal and explicit conic cases, and smooth closed movable theorem remain available. The research deductions have not received a separate independent review. The AI forum is closed.
+Date: 2026-10-27. Status: the unrestricted proposition is **unresolved**, and Owner has resumed the exploration. The nonnegative-square part of the actual canonical fixed divisor has total multiplicity at most four, and its full fixed scheme satisfies $h^1(\mathcal O_Z)\le KZ$. The actual quartic space is identified in the stated primitive-multiplicity range; an exact finite attachment obstruction remains at arbitrary multiplicity. The concentrated length-three first-overflow canonical evaluation is now proved surjective. The source-volume bound is unchanged. Accepted numerical semiampleness and MMP inputs, the independent qualitative boundary repair and the nef correction after finite discard remain available. A general normalization theorem for primitive vertical generic-$A_1$ contractions now proves the Chern floor for centre germs of Cohen–Macaulay type at most two, and the needed cube growth for Gorenstein centres or an explicit stronger conductor inequality. Arbitrary singular centres still leave the unrestricted floor, quantitative Chern budgets and Type III finiteness conditional. The new first-image and degeneration conclusions retain their precise scope. The research deductions have not received a separate independent review. The AI forum is closed.
 
 ## Proposition
 
@@ -16,7 +16,187 @@ The current literature input remains consistent with the supplied open status. [
 
 ## Current continuation
 
-The current batch strengthens the preceding all-Chern section-atomic criterion by applying it to actual second and third powers of curve ideals. It also records independent finite-jet, degeneration and collar-topology consequences. The deductions below have full written arguments in the linked notes and await separate mathematical review.
+This batch begins with a uniform bound on part of the full canonical fixed divisor, an aggregate cohomology bound, a global quartic identification through a specified nonreduced multiplicity range, and an exact attachment obstruction at arbitrary multiplicity. Unless a broader setup is stated, $X,H$ is the actual nonfibred minimum-selector source with $V=H^3\ge730$, $r=h^0(X,H)$, and $|K_\Sigma|=|M|+Z$ on the minimal Du Val resolution of a general first member. The fifteen linked deductions await separate mathematical review.
+
+### Nonnegative fixed component
+
+The [fixed-component theorem](../work/nonnegative-fixed-component-budget.md) proves
+
+$$
+\boxed{C\subset Z\text{ integral},\quad C^2\ge0
+\quad\Longrightarrow\quad K_\Sigma C\ge V/16,}
+\qquad
+\boxed{\sum_{C^2\ge0}\operatorname{mult}_C Z\le4.}
+$$
+
+The degree floor and the existing full fixed-degree budget $K_\Sigma Z\le3V/10+6$ give the multiplicity bound. The proof realizes the canonical resolution inside a smooth ambient point resolution, transfers atomic vanishing to actual ideal-power neighborhoods by their finite image algebras, and bounds the ambient discrepancy using the ADE inverse Cartan form. The [companion exact calculation](../work/ade-point-resolution-discrepancy.py) records the root-system coefficient calculation. Singular integral curves and arbitrary Du Val contacts are included; the curve image need not be lci or preserve arithmetic genus. This is a bound on the nef integral part of $Z$, not on its total degree, its negative-square part, or all reducible nef cycles.
+
+### Full-cycle cohomology
+
+The [canonical-degree theorem](../work/canonical-degree-cycle-cohomology.md) applies to any smooth projective surface with nef-big canonical divisor $K$ and any effective divisor $D$ with its entire scheme structure:
+
+$$
+\boxed{KD<K^2\quad\Longrightarrow\quad h^1(D,\mathcal O_D)\le KD.}
+$$
+
+Neither atomicity nor regularity nor a fixed-part hypothesis is needed. Components with negative intersection are removed at a cost at most their canonical degree; the remaining nef divisor is handled with its full multiplicity, including nonprimitive square-zero cycles. The threshold is strict: an effective $D\in|K|$ has $h^1(\mathcal O_D)=K^2+1$.
+
+For the actual full fixed divisor, put $a=KZ$ and $b=MZ$, and let $\beta$ be the established canonical moving defect. Its degree is strictly below $V$, so
+
+$$
+\boxed{h^1(Z,\mathcal O_Z)\le a\le\left\lfloor\frac{3\beta}{5}\right\rfloor,
+\qquad h^0(Z,\mathcal O_Z)\le\frac b2=h^0(Z,K|_Z).}
+$$
+
+This retains every multiplicity, higher-section component and null configuration. The second inequality compares dimensions; it does not produce a canonical section that is a unit generically, or an injection $\mathcal O_Z\hookrightarrow K|_Z$. The existing general quartic bound is obtained from the moving residual and its attachment, not from an established inequality $q_4\le3h^1(\mathcal O_Z)$. The new cohomology estimate therefore cannot be substituted into that bound without another multiplication argument. Moreover $a$ can still grow with the low-Chern defect.
+
+### Exact coefficient-one quartic
+
+Put $R=\bigoplus_{m\ge0}H^0(X,mH)$ and $q_4(R)=\dim R_4/(R_1R_3+R_2R_2)$. Assume that every positive-degree component of $Z$ has exactly one intrinsic canonical section and coefficient one. The earlier classification makes these $s$ disjoint degree-one genus-one curves, each isolated or attached to the end of one null $A_n$ chain. All null coefficients may be arbitrary. The [global multiplication theorem](../work/coefficient-one-fixed-quartic-bound.md) gives
+
+$$
+\boxed{q_4(R)=h^1(Z,\mathcal O_Z)=K_\Sigma Z=s.}
+$$
+
+After contracting the null curves, a general canonical divisor is the reduced union of the integral moving residual and those elliptic curves. Their attachment has length two on each elliptic curve. Actual linkage controls the square of its ideal even where the moving residual is non-Gorenstein. Canonical products on that residual and mixed products fill the entire restriction kernel. This identifies the primitive quartic space with the direct sum of the one-dimensional multiplication cokernels on the elliptic curves; $s=0$ gives cubic generation. The argument does not bound $s$ and does not include higher positive multiplicity or a positive fixed component with more intrinsic sections.
+
+### Primitive elliptic multiplicity
+
+The [primitive-block mixed-product theorem](../work/primitive-fixed-block-mixed-product.md) extends the global identification when every positive fixed component is selected. Let $m_i$ be its coefficient and $n_i$ the length of its attached $A_{n_i}$ chain, taking $n_i=0$ for an isolated component. If $m_i\le n_i+1$ for every block, restriction identifies the actual primitive quartic space with the direct sum of multiplication cokernels on the actual pure divisorial fixed schemes $F_i=m_iE_i$ of the canonical surface model. The global restriction kernel, including every nilpotent mixed layer, is filled without a character hypothesis. Null coefficients remain arbitrary; an isolated positive component must have coefficient one.
+
+If every block with $m_i>1$ has nontrivial actual normal character $T_i$, then
+
+$$
+\boxed{q_4(R)=s.}
+$$
+
+The characters may be torsion. This equality does not identify $h^1(Z,\mathcal O_Z)$ with $s$: torsion may enlarge that cohomology, and $KZ=\sum_i m_i$ records the full positive multiplicities. The proof uses the actual primitive Gorenstein fixed structure and length-two reduced attachment through the inclusive threshold $m_i=n_i+1$. It does not cover a component with more than one intrinsic canonical section or any multiplicity beyond that threshold.
+
+The [intrinsic chain theorem](../work/elliptic-chain-quartic-multiplication.md) applies to a selected block $D=mE+\sum a_iR_i$ with $DR_i\le0$, without the preceding multiplicity window. Its quotient $\mathcal Q(D)=H^0(D,4K)/\operatorname{im}\operatorname{Sym}^2H^0(D,2K)$ stabilizes on a finite cycle and satisfies
+
+$$
+1\le\dim\mathcal Q(D)\le h^1(D,\mathcal O_D)\le\min(m,n+1).
+$$
+
+It equals one for every nontrivial actual normal character $T=K|_E(-p)$, including torsion characters; the same equality holds for $m=1$ or an isolated $E$. This improves the intrinsic multiplication statement beyond the non-torsion cohomology bound. Beyond the global hypotheses just stated, restriction supplies the intrinsic quotient and the following theorem identifies the remaining kernel. Its vanishing, and gluing to other positive fixed components, still require control.
+
+### Exact quartic gluing obstruction
+
+The [gluing theorem](../work/fixed-cycle-quartic-gluing-obstruction.md) retains the full fixed scheme $F=Z$, all its multiplicities and the actual integral moving residual $C$. Let $Q_F$ be the intrinsic cokernel of $\operatorname{Sym}^2H^0(F,2K)\to H^0(F,4K)$. Then
+
+$$
+\boxed{0\longrightarrow\operatorname{coker}\tau
+\longrightarrow Q_4(R)\longrightarrow Q_F\longrightarrow0.}
+$$
+
+Here $\tau:I_2(F)\to G/(\operatorname{im}\gamma_{22}+\operatorname{im}\gamma_{13})$ is defined by lifting actual quadratic relations on the fixed scheme. The finite module $G$ is the image of the global degree-four restriction kernel in the attachment module; surjectivity onto that entire module is not assumed. The map $\gamma_{22}$ records doubled-canonical mixed products, and $\gamma_{13}$ records degree-one times degree-three products. Both are retained before the transgression, so failure of one canonical evaluation map need not survive in $\operatorname{coker}\tau$.
+
+If the full fixed support is a disjoint union of selected elliptic blocks and pure null configurations, and every elliptic block is isolated or has nontrivial normal character, the intrinsic theorem gives
+
+$$
+\boxed{q_4(R)=s+\dim\operatorname{coker}\tau}
+$$
+
+at arbitrary multiplicity. The coefficient-one and primitive-multiplicity theorems prove the vanishing of this term in their respective stated branches. In the general case, the exact sequence reduces the global problem to the actual attachment maps; it does not prove their surjectivity or provide a new global upper bound. Higher-section positive components and attachments to them remain in $F$ and in this gluing term.
+
+### First overflow canonical jet
+
+The [first-overflow calculation](../work/first-overflow-canonical-jet.md) treats an actual end chart $xy=z^N$ with $N\ge2$, multiplicity $m=N+r$ with $1\le r<N$, and the stated concentrated rank-zero residual attachment $C\cap E=3p$. Those local hypotheses are not asserted to occur in an actual minimum source. For $I=I_{E/Y}\mathcal O_C$, the initial canonical target is
+
+$$
+\omega_C/I\omega_C\simeq\mathbf C e_1\oplus\mathbf C[x]/(x^2)e_2,
+\qquad
+\dim\operatorname{coker}\bigl(H^0(C,\omega_C)\to H^0(\omega_C/I\omega_C)\bigr)
+=h^0(C,I^{-1})-1=0.
+$$
+
+The inverse ideal has degree three and is noninvertible at $p$. A hypothetical second section generates either a proper subsheaf of degree at most two, or that nonfree sheaf itself, which loses at least one degree under normalization. Either case gives a normalized pencil of degree at most two, contradicting the established large genus and nonhyperellipticity. Thus canonical evaluation is surjective.
+
+The bottom mixed target is consequently filled for every normal character, including ramified nontrivial two-torsion. This does not fill all higher mixed layers for $m>N$ or every larger attachment module. Degree-one times degree-three products and actual quadratic-relation transgressions remain separate global maps, and no general lifting theorem or ambient fibration is obtained.
+
+### Simultaneous atomic cohomology
+
+The [higher-rank extension theorem](../work/simultaneous-atomic-cohomology-rank.md) assumes $H$ integral nef and big and $h^0(X,H-A)\le1$ for every nonzero effective divisor $A$. For every actual closed subscheme $D\subset X$ of dimension at most one, including nilpotents and point structure, set $k=h^1(D,H)$ and let $\rho$ be the rank of ambient restriction to $D$. Then
+
+$$
+\boxed{k(r-\rho-1)\le\rho.}
+$$
+
+For pairwise disjoint tests, $k$ is the sum of their first-cohomology dimensions. If $m\ge2$ independent sections vanish on the whole union, that sum is at most $(r-m)/(m-1)$. The full intersection of two first sections attains equality, so two common vanishing sections alone cannot give a uniform count. The surviving elliptic curves and their already unobstructed ideal-power neighborhoods have zero twisted first cohomology. Their disjoint union therefore remains invisible to this new inequality, regardless of their number; their untwisted genus does not enter it.
+
+### Full elliptic-cycle defect
+
+For the produced minimal elliptic lci cycle $C$, retain its entire reducible or nonreduced structure. If the complete base ideal equals $I_C$ at every generic Artin algebra of $C$, the [full-cycle jet theorem](../work/minimal-elliptic-cycle-nonclean-defect.md) gives exactly two actual first normal jets and cokernel length two. Its second ideal-power neighborhood has $h^0(H)=3$, $h^1(H)=0$ and ambient restriction cokernel dimension one. The first-jet length is not the length of the entire extra base structure.
+
+In the separate isolated Cartier branch, where a general first member is smooth near $C$ and $I_C/I_B$ has finite support there, the total excess has length at most $\beta-3\le7+d$, with $\beta$ the canonical moving defect and $d=\max\{0,(2V-c_2(X)H)/4\}$. This still grows in the unresolved source range. If $C$ is smooth with semistable degree-zero conormal bundle, every actual neighborhood $V(I_C^n)$ has $H^1(H)=0$ and $h^0(H)=n(n+1)/2$, and all successive intrinsic sections extend. Compatible formal sections do not thereby algebraize to ambient sections. Further ideal-power vanishing alone cannot exclude this branch.
+
+### Actual normal-jet selection
+
+For a smooth generically reduced one-section base curve $C$, let $U_C$ be its two-dimensional actual normal-jet image. The [simple-defect theorem](../work/spinor-simple-normal-jet-defect.md) requires an actual rank-six relation with support $W$ satisfying $W\twoheadrightarrow U_C$. Equivalently, its vertex avoids the actual normal-jet line $\mathbf P(U_C^*)$ in the complete first image. At a rank-one jet defect of length one, both general canonical spinor Serre curves are smooth or absent, even with unbounded reflexive point charge. Two distinct simple defects therefore give smoothness along $C$. A double rank-one defect instead gives $4\delta\le t$; transferring this to $4\eta\le t$ requires the specified local Stein isomorphism. Rank-zero defects are not covered, and a downstairs global correction still requires the entire Stein fibre to lie in the treated locus.
+
+The [actual rank-six construction](../work/normal-jet-line-rank-six-construction.md) explains why the support hypothesis is substantive. Under its explicit determinantal dimension inequality, eventually satisfied in every fixed range $c_2(X)H\ge(1+\varepsilon)V$, it produces a large family of actual relations whose supports lie in $H^0(X,I_C^2(H))$. Their vertices contain the whole normal-jet line. This neither excludes good relations in another family nor establishes that a general member of the full relation locus is bad; dimension abundance alone proves neither selection claim. If a relation retains exactly one normal direction, its paired coordinate lies in the actual third ideal power. With an integral smooth containing coordinate member and a nowhere-zero retained jet, generic transverse order two additionally makes $C$ vertical for one surface ruling; this ruling is not known to extend to $X$.
+
+### Elliptic first-image singularity
+
+The [first-image theorem](../work/elliptic-first-image-singularity.md) requires a smooth, generically reduced one-section base curve in the rank-zero branch. Its conormal bundle is $T^{\oplus2}$ with $T^2\simeq\mathcal O_C$. Let $j_2$ be the actual second normal-jet map from $H^0(X,I_C^2(H))$, and let $Y$ be the normalization of the complete first image. The retained exceptional ruled surface maps to a line $\ell'\subset Y$, and $Y$ is nonrational at its generic point $\eta$. The precise criterion is
+
+$$
+\boxed{Y\text{ is log canonical at }\eta
+\quad\Longleftrightarrow\quad T\ne\mathcal O_C\text{ and }j_2\ne0.}
+$$
+
+In this branch, the transverse singularity is Gorenstein simple elliptic of degree one, the elliptic discrepancy is $-1$, and the adjacent exceptional surface survives as a prime $P$ with $K_Y=2P$ and Cartier index two at $\eta$. The nonrationality module there is one copy of $\kappa(\eta)$, and the embedded adjacent surface has degree at most three. If $T$ is trivial or $j_2=0$, that adjacent surface also contracts to the line; whenever $Y$ is $\mathbf Q$-Gorenstein, the elliptic discrepancy is at most $-2$. Failure of the $\mathbf Q$-Gorenstein property is not excluded in that branch.
+
+These are generic statements along the line, with smoothness of the original elliptic curve essential. Special points, the number of lines and existence of a nonzero second jet remain uncontrolled. The adjacent surface gives actual quadric-restriction constraints but does not select a rank-six relation with the required vertex avoidance. This first image is not identified with the full-ring ample contraction or a crepant Calabi–Yau model; its small-degree prime gives no competing selector volume. The nonrationality module is not identified with the global primitive quartic space.
+
+### Abelian interface
+
+The [abelian propagation theorem](../work/abelian-interface-albanese-constraint.md) starts with a connected smooth-component SNC projective threefold with trivial dualizing sheaf and one abelian double surface. Every interface is the same abelian surface $A$ up to the propagated isomorphisms, there are no triple strata, and the graph is a path or cycle. If it is the central fibre of an actual projective semistable degeneration with smooth total space and strict smooth fibres, the graph is a path. Its two endpoints have $q(V_\pm)=1$ and $H^2(V_\pm,\mathcal O)=0$, and their boundary Albanese maps give an isogeny
+
+$$
+\boxed{A\longrightarrow\operatorname{Alb}(V_-)\times\operatorname{Alb}(V_+).}
+$$
+
+A simple abelian surface is consequently excluded. The endpoint normals satisfy $N_-\otimes N_+\simeq\mathcal O_A(\sum F_i)$ with effective integral internal defects, while neither normal nor its inverse is big, so $c_1(N_\pm)^2\le0$. The note gives the exact internal Betti contribution and bounds it in terms of the defect degree against a compatible ample class. No absolute degree bound, endpoint topology bound or isogeny-degree bound follows. The endpoint Albanese fibrations are not assumed to be products or isotrivial; matching and cohomology do not assert smoothability.
+
+### Dlt K3 cap
+
+The [reflexive K3-chain theorem](../work/dlt-k3-chain-reflexive-cap.md) concerns an actual projective flat degeneration with normal $\mathbf Q$-factorial total space, reduced connected dlt central fibre, strict smooth Calabi–Yau fibres and relatively $\mathbf Q$-trivial log canonical class. One smooth K3 or Du Val K3 double stratum then forces index one near the fibre, a path of Du Val K3 interfaces with isomorphic minimal resolutions, and no triple strata. Component pairs have integral trivial log canonical class and canonical plt singularities. Normal matching and section transport remain valid for the actual rank-one reflexive normal sheaves; total-space smoothness along the smooth interface locus confines non-Cartier behavior to Du Val points.
+
+The singular cap lemma bounds the canonical cap varieties and gives $A^2\le\operatorname{vol}(-K_Z)\le72$ for the transported ample globally generated subsystem. Hence a Bini–Favale endpoint with its original boundary, or the permitted smooth boundary-curve blowup, still forces
+
+$$
+\boxed{4n+2\le72,\qquad n\le17.}
+$$
+
+This extends the parameter obstruction to the stated singular dlt setting. It does not extend the earlier finiteness of all smoothing Hodge pairs: the smooth localization and weight-spectral-sequence argument has not been transferred to canonical singular internal components and a singular fourfold total space. A suitable smooth crepant semistable refinement, or a new singular-topology argument, remains necessary. No such refinement or unbounded smoothable singular-link family is asserted.
+
+### Vertical type-III conductor
+
+The [full-fibre conductor theorem](../work/vertical-type-iii-full-fibre-conductor.md) applies to a projective primitive type-III contraction from a smooth projective Calabi–Yau threefold with reduced integral centre $B$ and generic transverse type $A_1$, so $-E$ is relatively ample and all nonnormality is vertical. The normalization $S=E^\nu$ is a Du Val conic bundle over $\widetilde B$. Its conductor is the entire divisor $D=q^*A$ for an effective integral divisor $A$ on $\widetilde B$, without an additional point-supported correction. Put $g=g(\widetilde B)$, $\delta=p_a(B)-g$, $M=\deg A$, and let $\Delta\ge0$ be the weighted singular-conic charge. Then $M\ge c_B$, the colength of the centre conductor in its normalization, and
+
+$$
+\boxed{E^3=8(1-g)-\Delta-4M,
+\qquad c_2(X)E=4(g-1)+2\Delta+8M-12\delta.}
+$$
+
+The Chern floor follows from $\Delta+4M\ge6\delta$, which gives $c_2(X)E\ge4(g-1)\ge-4$. Local Cohen–Macaulay type at most two at every centre singularity is sufficient. The stronger condition
+
+$$
+\boxed{\Delta+4M\ge8\delta\quad\Longleftrightarrow\quad -E^3\le2c_2(X)E}
+$$
+
+holds for Gorenstein centres because $M\ge c_B=2\delta$. On a fixed polarized source it yields the required linear negative-cube estimate by compactness of the normalized pseudoeffective slice. Its constant depends on that source. Type at most two alone does not prove this stronger inequality.
+
+The theorem requires neither a smooth centre nor an ordinary blowup nor a complete analytic classification. It does not cover the horizontal generic-$A_2$ double-curve case, which retains its separate formula. For arbitrary non-Gorenstein centres, neither the needed conductor inequality nor a bound on every possible centre type is established. Thus the normalization question is resolved in the stated primitive vertical scope, while the unrestricted numerical floor, quantitative Chern program budgets and wall-finiteness conclusion retain their remaining conductor hypothesis.
+
+### Remaining source
+
+The nonnegative-square multiplicity budget does not bound the degree or multiplicities of the negative-square fixed part. Its full untwisted cohomology is now bounded by canonical degree, which may still grow; no automatic improvement of the global quartic bound follows. The exact quartic formula shifts the coefficient-one and qualifying primitive-multiplicity branches to bounding the number of elliptic components; simultaneous vanishing on their disjoint union does not do so. At arbitrary multiplicity with the full selected-support and character hypotheses above, the remaining correction is $\operatorname{coker}\tau$. The concentrated length-three first-overflow bottom evaluation is surjective, but larger attachments, higher mixed layers, trivial characters and gluing to higher-section components remain open. Actual relation selection and complete Stein-fibre control are still necessary for the spinor route; the first-image singularity dichotomy does not contradict the smooth source in its non-log-canonical branch. The degeneration extensions give no universal degeneration, and the vertical conductor theorem leaves arbitrary-centre inequalities open. The numerical source-volume estimate is unchanged; the universal goal remains unresolved.
+
+## Previous ideal-power and boundary continuation
+
+The following records synchronized batch 56ad4ca. Its full written deductions remain supporting inputs. The current continuation adds the fixed-component budget, coefficient-one global multiplication theorem and specified dlt extension; the earlier next-direction descriptions are historical where these additions apply.
 
 ### Nef square-zero cycle
 
