@@ -1,5 +1,7 @@
 # Fixed-model finiteness for a conic sign
 
+Scope correction: 2026-10-27. The normal-divisor theorem below is retained. The former unconditional finite discard of all nonnormal type-III divisors is replaced by a finite discard only for the explicit semismooth double-cover conic model. [Brown–Wemyss, Proposition 9.14 and Remark 9.17](https://arxiv.org/html/2610.31073v1#S9.SS4) show that the smooth-centre classification does not cover every crepant divisor-to-curve contraction.
+
 ## Result
 
 Let $X$ be a fixed smooth strict projective Calabi–Yau threefold over $\mathbf C$, and assume
@@ -18,14 +20,14 @@ Fix an ample integral divisor $H$. Then only finitely many normal exceptional di
 
 The normal conic surfaces may have Du Val singularities, their base genera may vary, and no bound on their discriminant degrees is assumed. In particular, the result is not restricted to the smooth $N\leq7$ range. The proof is a deduction from a uniform nef-threshold bound, the two-dimensional ambient restriction space, and bounded-degree Hilbert schemes. It does not use the adjoint differential-sheaf budget.
 
-Moreover, nonnormal type-III exceptional divisors form a finite set under (1), by Uehara's published Chern bound. Consequently, any infinite sequence of distinct type-III exceptional divisors on this $X$ must, after removing finitely many terms, consist of normal surfaces with
+Moreover, the nonnormal type-III exceptional divisors with the full semismooth conic geometry of [the normalization setup](nonnormal-type-iii-budget.md#geometric-setup) form a finite set under (1), by the Chern calculation in that scope. Consequently, any infinite sequence consisting of normal divisors and divisors in that specified conic class must, after removing finitely many terms, consist of normal surfaces with
 
 \[
 HE^2>0.
 \tag{3}
 \]
 
-Thus the high-rank nonfibred branch in [the cubic-boundary reduction](high-rank-cubic-boundary.md) cannot escape through infinitely many divisors of the sign charged by the adjoint budget. It still could escape through (3); this note does not prove that this remaining case is impossible.
+For an unrestricted sequence, there is an additional alternative: infinitely many nonnormal divisors outside that conic class. Thus the high-rank nonfibred branch in [the cubic-boundary reduction](high-rank-cubic-boundary.md) cannot escape through infinitely many normal divisors of the sign charged by the adjoint budget. This note does not remove either (3) or the additional nonnormal alternative.
 
 ## Uniform nef correction
 
@@ -43,7 +45,7 @@ c_2(X)D\geq\varepsilon H^2D
 \tag{4}
 \]
 
-For every type-III exceptional divisor, [Uehara, Lemma 1.7, arXiv p. 8](https://arxiv.org/pdf/math/0312498#page=8) gives
+For the normal type-III exceptional divisors used in the theorem, [Uehara, Lemma 1.7, arXiv p. 8](https://arxiv.org/pdf/math/0312498#page=8) gives
 
 \[
 E+4H\quad\text{nef}.
@@ -147,7 +149,7 @@ Together, the alternatives prove (2).
 
 ## Nonnormal divisor
 
-[Uehara, Proposition 2.4, arXiv pp. 10–11](https://arxiv.org/pdf/math/0312498#page=10) proves, on the fixed threefold,
+For the full semismooth smooth-centre conic model specified in [the budget note](nonnormal-type-iii-budget.md#geometric-setup), the proof of [Uehara, Proposition 2.4, arXiv pp. 10–11](https://arxiv.org/pdf/math/0312498#page=10) gives, on the fixed threefold,
 
 \[
 7-7h^{2,1}(X)\leq E^3\leq7,
@@ -156,20 +158,20 @@ Together, the alternatives prove (2).
 \tag{14}
 \]
 
-for every nonnormal type-III exceptional divisor. Under (1), the functional $c_2(X)$ lies in the interior of the closed cone of curves. Lemma 1.8(ii) then makes this set finite. This also follows directly from Uehara's Theorem 2.7(ii) and (4). The finiteness conclusion does not require the absence of small contractions.
+for every member of that specified class. Under (1), the functional $c_2(X)$ lies in the interior of the closed cone of curves. Lemma 1.8(ii) then makes this set finite. The application of Uehara's Theorem 2.7(ii) to all nonnormal members used the same classification input; it is not an independent replacement for the omitted vertical nonnormal case. The retained finiteness conclusion does not require the absence of small contractions.
 
-In particular, nonnormal divisors need not be left as an uncontrolled singular family in the strictly Chern-positive branch. Normal singular divisors remain possible, but those satisfying (2) have just been included in the new finiteness argument.
+The recorded proof therefore controls the specified nonnormal conic family, while an unrestricted vertical nonnormal family remains unbounded by this argument. Normal singular divisors satisfying (2) are included in the theorem.
 
 ## Consequence and remaining case
 
-Assume in addition that $\rho(X)>40$, there is no small extremal contraction, and no proper fibration exists. The wall-accumulation deduction in [the cubic-boundary note](high-rank-cubic-boundary.md) supplies infinitely many type-III contractions. The present result forces infinitely many normal exceptional divisors with $HE^2>0$ for every chosen fixed ample $H$, after a finite discard for that $H$.
+Assume in addition that $\rho(X)>40$, there is no small extremal contraction, and no proper fibration exists. If the wall-accumulation deduction in [the cubic-boundary note](high-rank-cubic-boundary.md) supplies infinitely many type-III contractions, the present result gives the following alternative for every chosen fixed ample $H$: infinitely many normal exceptional divisors with $HE^2>0$, or infinitely many nonnormal divisors outside the specified conic class. It does not force the first alternative alone.
 
-Equivalently, if there is one ample $H$ for which only finitely many normal type-III exceptional divisors have $HE^2>0$, then the strictly Chern-positive, high-rank, no-small-contraction assumptions force a proper fibration.
+If the additional nonnormal alternative is independently known to be finite, then one ample $H$ with only finitely many positive-sign normal members would close this wall-accumulation argument. Without that extra input, the claimed fibration implication is not established here.
 
 For a smooth conic surface, the remaining sign is $M K_E>0$. It is compatible with sufficiently large discriminant degree, so the primitive restriction identity alone does not rule it out. The coefficient $-8a/d$ in (9) then has the opposite sign, and the upper bound (10) is unavailable. The theorem supplies a fixed-model finiteness result for a broad sign-defined class, not a bound for all exceptional conic surfaces or a uniform Hodge bound across models.
 
-The remaining sign is now finite if $\operatorname{Sing}(V(F))\cap R_2=\varnothing$, by [the singular-cubic extension](singular-cubic-type-iii-finiteness.md) of the earlier smooth-cubic argument; this normal-contraction theorem does not require strict Chern positivity. Under the present strict-positivity hypothesis, [the reducible-cubic theorem](reducible-cubic-contraction-finiteness.md) controls all type-III contractions for a reducible cubic when $\rho\ge4$, and [the linear-Hessian theorem](linear-hessian-contraction-finiteness.md) controls every linear component of $R_2$. The remaining infinite sequence must therefore use a nonlinear component on an irreducible cubic with low-rank singularities.
+For normal contractions, the remaining sign is finite if $\operatorname{Sing}(V(F))\cap R_2=\varnothing$, by [the singular-cubic extension](singular-cubic-type-iii-finiteness.md) of the earlier smooth-cubic argument; this normal-contraction theorem does not require strict Chern positivity. The [reducible-cubic](reducible-cubic-contraction-finiteness.md) and [linear-Hessian](linear-hessian-contraction-finiteness.md) arguments give further restrictions on the normal subsequence. Any application of those notes to discard all nonnormal divisors by the present note requires the additional conic-scope or finiteness hypothesis just stated. A normal residual infinite sequence must use a nonlinear component on an irreducible cubic with low-rank singularities.
 
 [The conic-accumulation note](conic-hessian-accumulation.md) records a further condition on such a sequence. For $m=H^2E$, $s=HE^2>0$, and a general fibre $f$, the split rank-two form gives a positive integer $j=2m/(Hf)$ satisfying $c_2(X)E\,m-4js=12(1-g)m+2j^2$. At a normalized nef limit $\alpha$, numerical dimension two allows $j$ to be fixed after extraction; numerical dimension one forces $j\to\infty$ and produces a real nef point of $\operatorname{Sing}(V(F))\cap R_2$. These necessary conditions do not yet give finiteness in the nonlinear residual branch.
 
-Status: complete deduction as written, pending independent review. Only this new work note was created; no summary or commit was changed.
+Status: the normal theorem and the explicitly scoped nonnormal deduction are retained, pending independent review. The unrestricted nonnormal finite-discard and its unconditional fibration consequence are not established by the recorded proof.

@@ -1,6 +1,6 @@
 # A Chern direction for a minimum selector
 
-Date: 2026-10-25. Status: a new geometric restriction criterion and an explicit integral competing-class test, pending separate mathematical review. A uniform mixed-intersection inequality against prime divisors, together with positive cubic intersection along a path from $H$, suffices for Riemann–Roch effectivity. The universal prime Chern floor supplies the mixed inequality along a distinguished rational direction in the actual Picard lattice. Positive-index-cone membership and a cubic flop-cost estimate are not required. The positive-cube hypothesis is retained: surface positivity alone does not control curves whose deformations cover the threefold.
+Date: 2026-10-25. Scope corrected: 2026-10-27. Status: a geometric restriction criterion and a conditional integral competing-class test, pending separate mathematical review. The direct mixed-intersection criterion remains independent of the prime Chern floor. Its specialization to the distinguished Chern direction requires the explicit floor hypothesis below; the unrestricted floor is not established after [the Type III source correction](pseudoeffective-chern-flop-bound.md#the-prime-divisor-chern-floor). The positive-cube hypothesis is also retained.
 
 ## Result
 
@@ -9,6 +9,14 @@ Let $X$ be a smooth strict projective Calabi–Yau threefold with no fibred smoo
 $$
 H^2E>0\qquad\text{for every prime divisor }E\subset X.
 $$
+
+For the Chern-direction test, assume in addition the current-model floor
+
+$$
+(\mathrm{PF}_X)\qquad c_2(X)E\ge-6\quad\text{for every prime divisor }E\subset X.
+$$
+
+Only this model is used; no floor on other flop models is needed. The [corrected floor proof](pseudoeffective-chern-flop-bound.md#the-prime-divisor-chern-floor) supplies sufficient endpoint conditions for a prime, but does not prove $(\mathrm{PF}_X)$ without restriction. A generic transverse $A_1$ or $A_2$ label is not a substitute for those conditions. The independent geometric criterion (4)–(9) below assumes its mixed inequality directly and remains valid without $(\mathrm{PF}_X)$.
 
 Put
 
@@ -220,7 +228,7 @@ $$
 
 is nondegenerate and has signature $(1,\rho-1)$ on the divisor space. It is negative definite on $\ker H^2$. This justifies the rational inverse $F$ and the positivity assertion for $q$ in (2).
 
-The [universal prime Chern floor](pseudoeffective-chern-flop-bound.md#the-prime-divisor-chern-floor) gives $c_2(X)E\ge-6$ for every prime, on every smooth model. Therefore for $D_t=H+tU$ and $0<t<\tau$,
+The stated current-model floor $(\mathrm{PF}_X)$ gives $c_2(X)E\ge-6$ for every prime on $X$. Therefore for $D_t=H+tU$ and $0<t<\tau$,
 
 $$
 \begin{aligned}
@@ -260,7 +268,7 @@ $$
 U=\frac{k}{q_Z}Z.
 $$
 
-The first actual integral step is $D=H+Z$, corresponding to $t=q_Z/k$. The following explicit conjunction is consequently impossible:
+The first actual integral step is $D=H+Z$, corresponding to $t=q_Z/k$. Under $(\mathrm{PF}_X)$, the following explicit conjunction is consequently impossible:
 
 $$
 \boxed{
@@ -285,7 +293,7 @@ $$
 \beta=c_2+\frac6\delta H^2
 $$
 
-is nonnegative on every effective divisor. Its inverse under multiplication by $H$, normalized to $H^2$-degree $V$, is
+is nonnegative on every effective divisor under $(\mathrm{PF}_X)$. Its inverse under multiplication by $H$, normalized to $H^2$-degree $V$, is
 
 $$
 K=\frac{V}{c+6V/\delta}
@@ -295,4 +303,4 @@ $$
 
 Every point of the open segment from $H$ to $K$ has the uniform mixed positivity in (10). The proof converts that actual effective-divisor information into nefness on a general surface and then into sections of the integral candidate itself.
 
-The remaining task is arithmetic and geometric, not a suppressed flop-volume cost: produce a nontrivial integral point on this segment with positive surface square, positive cube, and Euler characteristic at least two. The bound on $c/V$ alone does not yet supply such a point or control $U^3$. If $c_2=(c/V)H^2$, then $U=0$ and this construction gives no alternative class. The present note neither resolves that proportional case nor extends the uniform perturbation proof across divisorial $H$-null primes.
+Once $(\mathrm{PF}_X)$, or the required mixed margin by another argument, is available, the remaining task is to produce a nontrivial integral point on this segment with positive surface square, positive cube, and Euler characteristic at least two. The bound on $c/V$ alone does not supply such a point or control $U^3$. Without the floor, the mixed margin (10) is an additional unresolved geometric requirement. If $c_2=(c/V)H^2$, then $U=0$ and this construction gives no alternative class. The direct criterion (4)–(9), the rational inverse $F$, and the intersection identities (11) survive this scope correction independently.

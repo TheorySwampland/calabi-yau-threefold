@@ -1,6 +1,6 @@
 # Prime discriminant and Chern denominator
 
-Date: 2026-10-25. Status: new integral consequences of actual prime-divisor geometry, pending separate mathematical review. An actual plane divisor forces a divisibility condition on the Chern-dual denominator. Equality in the nonmovable-prime rank bound forces a square discriminant, giving a stronger Chern bound whenever that discriminant is nonsquare. These results identify restriction and saturation indices that a competing-divisor construction must control; they do not produce an integral competitor in every case.
+Date: 2026-10-25. Scope corrected: 2026-10-27. Status: integral consequences of actual prime-divisor geometry, pending separate mathematical review. The actual-plane denominator statement and the explicit normal type-III lattice calculation remain unchanged. The square-discriminant and improved Chern bounds require the endpoint hypothesis of the [corrected prime-rank theorem](nonmovable-prime-intersection-rank.md#result); they are not proved for arbitrary vertically nonnormal Type III endpoints. No integral competitor in every case is produced.
 
 ## Result
 
@@ -28,7 +28,7 @@ $$
 
 Here $\operatorname{den}(F)$ is the least positive integer $a$ such that $aF\in\Lambda$. Thus this actual geometric configuration can require a growing denominator as the selector volume grows. No existence of an unbounded family with such a plane is asserted.
 
-The second statement does not require a polarization. Here and below, a nonmovable prime means an actual prime divisor $E$ with $[E]\notin\overline{\operatorname{Mov}}^1(X)$; failure of its first complete linear system to move is not sufficient. For such a prime, put
+The second statement does not require a polarization. Here and below, a nonmovable prime means an actual prime divisor $E$ with $[E]\notin\overline{\operatorname{Mov}}^1(X)$; failure of its first complete linear system to move is not sufficient. Assume that its strictly $E$-negative program has an endpoint satisfying the [prime-rank theorem's endpoint hypothesis](nonmovable-prime-intersection-rank.md#result): type II, normal type III, or the explicitly specified smooth-centre semismooth double-cover conic type III geometry. For such a prime, put
 
 $$
 r_E=\operatorname{rank}B_E,
@@ -57,7 +57,7 @@ c_2E\ge2r_E-6.}
 \tag{4}
 $$
 
-This applies also when $r_E<\rho(X)$; the discriminant in (2) is taken after quotienting by the full integral radical.
+Under that endpoint hypothesis, this applies also when $r_E<\rho(X)$; the discriminant in (2) is taken after quotienting by the full integral radical. The hypothesis is needed for the equality classification, not for defining the integral discriminant.
 
 ## The Chern-dual denominator
 
@@ -94,7 +94,7 @@ c_2(X)|_E=c_2(E)+c_1(E)c_1(\mathcal O_E(E))
 =3h^2-9h^2=-6h^2,
 $$
 
-so $c_2E=-6$. Conversely, the accepted [negative-prime short-path classification](negative-chern-prime-short-path.md#result) identifies a prime with Chern degree $-6$ with this degree-nine plane case: there is no negative flop budget left before its type-II contraction.
+so $c_2E=-6$. Conversely, the [corrected negative-prime short-path classification](negative-chern-prime-short-path.md#result) identifies a prime with Chern degree $-6$ with this degree-nine plane case only under its endpoint hypothesis: there is then no negative flop budget left before its type-II contraction. The denominator proof here starts with an actual plane and does not need that converse or an unrestricted prime floor.
 
 Nefness and smallness give $m>0$ in $H|_E=mh$. Write $F|_E=xh$ numerically. Evaluating $HF=c_2$ on $E$ gives
 
@@ -189,7 +189,7 @@ In particular, $\nu=1$ forces $4\mid E_*^3$. The endpoint rank and Chern degree 
 
 ## Equality in the prime rank bound
 
-Run the accepted strictly $E$-negative flop program to its first primitive divisorial endpoint. The [rank proof](nonmovable-prime-intersection-rank.md#directed-program) gives integral functionals $\eta_j$, positive integers $a_j$, and nonnegative local flop multiplicities with
+Run the strictly $E$-negative flop program to a first primitive divisorial endpoint satisfying the stated endpoint hypothesis. The [rank proof](nonmovable-prime-intersection-rank.md#directed-program) gives integral functionals $\eta_j$, positive integers $a_j$, and nonnegative local flop multiplicities with
 
 $$
 \begin{aligned}
@@ -219,7 +219,7 @@ c_2E_*=-4,\qquad E_*^3=8,
 \tag{15}
 $$
 
-The normal conic-bundle formula makes the latter endpoint a genus-zero ruled surface with no degeneration contribution. A nonnormal type-III endpoint has Chern floor $-2$ and cannot attain equality in the weaker $-4$ bound. These endpoint classifications and formulas are the accepted inputs of the [prime Chern-floor proof](pseudoeffective-chern-flop-bound.md#the-prime-divisor-chern-floor), with the degree-nine type-II case being the normal plane.
+The normal conic-bundle formula makes the latter endpoint a genus-zero ruled surface with no degeneration contribution. A nonnormal endpoint in the specified semismooth double-cover conic class has Chern floor $-2$ and cannot attain equality in the weaker $-4$ bound. These are the scoped formulas in the [corrected prime Chern-floor proof](pseudoeffective-chern-flop-bound.md#the-prime-divisor-chern-floor), with the degree-nine type-II case being the normal plane. The argument does not exclude equality at a vertically nonnormal endpoint outside that class; that is why (3)–(4) retain the endpoint hypothesis.
 
 Since the factors in $a_jN_j=1$ are positive integers, $a_j=N_j=1$. Thus the only nonzero local multiplicity is $n_{j,1}=1$, and $K_j=1$ as well. Every correction in (13) is consequently a unit negative square. Equality also makes the endpoint coordinate functionals together with the flop functionals linearly independent.
 
@@ -258,4 +258,4 @@ The square root in (17) includes an integral restriction index $d_\Gamma$ and th
 
 Similarly, the plane calculation (1) shows that an argument seeking a uniform Cartier multiplier for $F$ before bounding $V$ must first exclude or bound this actual prime configuration. It cannot infer such a multiplier from rational Hard Lefschetz or from the real rank of $B_E$.
 
-No universal denominator bound or integral competing divisor has been obtained here. A candidate still has to satisfy every geometric and numerical hypothesis of the [corrected Chern-direction criterion](chern-direction-minimum-criterion.md#result), including $D^3>0$. The new alternatives are concrete: exploit the nonsquare-discriminant improvement when available, or control the restriction and saturation indices that remain visible in actual prime geometry.
+No universal denominator bound or integral competing divisor has been obtained here. A candidate still has to satisfy every hypothesis of the [corrected Chern-direction criterion](chern-direction-minimum-criterion.md#result), including its current-model floor or independently verified mixed margin and $D^3>0$. The nonsquare-discriminant improvement is available in the specified endpoint class. The actual-plane restriction and the normal type-III lattice calculation remain valid without extending that endpoint classification.

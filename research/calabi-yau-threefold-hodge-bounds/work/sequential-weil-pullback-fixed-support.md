@@ -1,6 +1,6 @@
 # Sequential Weil pullback of a small fixed support
 
-Date: 2026-10-23. Status: new application of a published cohomology-preserving Weil pullback, pending separate mathematical review. Sequential rounding removes the vanishing obstruction in the two-exceptional branch of [small-support-divisor-rounding.md](small-support-divisor-rounding.md). For reduced three-prime support, the surviving strict prime has no higher line-bundle cohomology and has arithmetic irregularity and geometric genus zero on a suitable smooth flop model. The exceptional cubic and Chern correction remains unbounded; no minimum-volume or Hodge bound is asserted.
+Date: 2026-10-23. Scope corrected: 2026-10-27. Status: application of a published cohomology-preserving Weil pullback, pending separate mathematical review. Sequential rounding and the vanishing for the surviving strict prime remain valid: the initial divisor is effective and big, so its finite program has an independent big-boundary proof. Only the additional bound $F^3\le9$ requires a prime Chern floor after [the Type III source correction](pseudoeffective-chern-flop-bound.md#the-prime-divisor-chern-floor). The exceptional cubic and Chern correction remains unbounded.
 
 ## Result
 
@@ -12,7 +12,7 @@ b_i\in\mathbf Z_{>0},\qquad L^2B<V,
 \tag{1}
 $$
 
-and suppose $B$ is big. Run the finite divisor program of [canonical-boundary-rationality.md](canonical-boundary-rationality.md), with final integral nef big Weil divisor $D$ on the $\mathbf Q$-factorial Gorenstein canonical threefold $Y$. Its smooth crepant source is birational to $X$.
+and suppose $B$ is big. Run a terminating $(K_X+\epsilon B)$ program with scaling for sufficiently small positive rational $\epsilon$, as justified below, with final integral nef big Weil divisor $D$ on the $\mathbf Q$-factorial Gorenstein canonical threefold $Y$. Its smooth crepant source is birational to $X$. This uses effectivity and bigness of $B$, so it does not require the Chern-based quantitative termination argument in [canonical-boundary-rationality.md](canonical-boundary-rationality.md). The latter's qualitative existence theorem has also been restored independently in [big-divisor boundary rationality](big-divisor-boundary-rationality.md).
 
 There is a smooth projective crepant source
 
@@ -46,13 +46,16 @@ where $F$ is the surviving prime. Then one can take $A=F$, and
 $$
 \boxed{
 H^1(F,\mathcal O_F)=H^2(F,\mathcal O_F)=0,
-\quad \chi(F,\mathcal O_F)=1,
-\quad F^3\le9.
+\quad \chi(F,\mathcal O_F)=1.
 }
 \tag{5}
 $$
 
-Here $F$ need not be normal. The same conclusion holds for any reduced support with exactly one surviving prime, regardless of the number of contracted primes, provided all exceptional positive-part coefficients are strictly below one as in the argument below.
+Here $F$ need not be normal. The same cohomology conclusion holds for any reduced support with exactly one surviving prime, regardless of the number of contracted primes, provided all exceptional positive-part coefficients are strictly below one as in the argument below. If in addition $c_2(Z)F\ge-6$, then $F^3\le9$. The recorded proof no longer supplies that extra floor for an arbitrary vertically nonnormal Type III branch.
+
+## Finite big-boundary program
+
+Since $X$ is smooth and $B\ge0$, the pair $(X,\epsilon B)$ is klt for sufficiently small positive rational $\epsilon$. Its boundary and log canonical divisor are big. [Birkar–Cascini–Hacon–McKernan, Theorem 1.2 and Corollary 1.4.2](https://arxiv.org/html/math/0610203v2), give a log terminal model and a terminating program with scaling. Every step is $B$-negative and is crepant for the underlying trivial canonical class. The canonical-small-flop lifting argument supplies a smooth crepant source after each small step; a divisorial step uses composition of the preceding source. Thus the final $Y$ has exactly the canonical and source properties used here, without a Chern-floor argument. The section-ring identities and the repair identity of [the canonical divisor-program note](canonical-boundary-rationality.md#the-repair-identity) apply to this actual finite program independently of its conditional quantitative termination bound.
 
 ## Sequential rounding preserves cohomology
 
@@ -144,7 +147,7 @@ $$
 \tag{14}
 $$
 
-The [prime Chern floor](pseudoeffective-chern-flop-bound.md#the-prime-divisor-chern-floor), valid for every prime on a smooth Calabi–Yau threefold, says $c_2(Z)F\ge-6$. Equation (14) gives $F^3\le9$, completing (5). This is an upper bound on the strict prime's cubic, not on the nef positive part's cubic.
+If $c_2(Z)F\ge-6$ is independently known, equation (14) gives $F^3\le9$. The [corrected prime Chern-floor note](pseudoeffective-chern-flop-bound.md#the-prime-divisor-chern-floor) supplies sufficient endpoint conditions for that inequality, but does not prove it for every prime. The cohomology in (5) was already proved before this extra numerical input. Even when available, the cube bound concerns the strict prime rather than the nef positive part.
 
 ## Exact exceptional correction
 

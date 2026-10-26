@@ -1,6 +1,6 @@
 # Riemann–Roch minimum criterion and Wall exclusion
 
-Date: 2026-10-25. Status: new effectivity and minimum-volume argument, pending separate mathematical review. An actual restriction-nefness criterion produces a movable class at the minimum's mixed degree and bounds its nef volume by its cubic and Chern values. Applied to [the formal Wall minimum lattice](minimum-volume-wall-obstruction.md), it excludes an unbounded actual minimum-selector realization. The proof does not assume that the designated coordinate cone is the geometric nef or movable cone.
+Date: 2026-10-25. Scope corrected: 2026-10-27. Status: the actual restriction-nefness criterion remains a general effectivity and minimum-volume argument, pending separate mathematical review. It produces a movable class at the minimum's mixed degree and bounds its nef volume by its cubic and Chern values. Its application to [the formal Wall minimum lattice](minimum-volume-wall-obstruction.md) requires the rigid-endpoint hypothesis stated below, or the actual restriction hypothesis directly. The old unrestricted Wilson endpoint assertion does not cover arbitrary vertically nonnormal Type III contractions. The coordinate cone is not assumed to be the geometric nef or movable cone.
 
 ## Actual minimum criterion
 
@@ -70,15 +70,15 @@ Q(x,y)=n\sum_i x_i y_i-
 \tag{1}
 $$
 
-Suppose these are the divisor lattice and actual intersection and second-Chern forms of a smooth strict projective Calabi–Yau threefold $X$. Suppose its class $H$ is nef and big and attains the minimum positive integral movable volume of its smooth birational class. Work in the branch with no fibred smooth flop model. Then:
+Suppose these are the divisor lattice and actual intersection and second-Chern forms of a smooth strict projective Calabi–Yau threefold $X$. Suppose its class $H$ is nef and big and attains the minimum positive integral movable volume of its smooth birational class. Work in the branch with no fibred smooth flop model. Impose also the following **rigid-endpoint hypothesis** on the very general small deformation used in the proof: every rigid nonmovable prime there admits a chosen negative program with primitive endpoint $E_*$ satisfying $\chi(\mathcal O_{E_*})=1$ and $c_2E_*\ge-6$. Type-II endpoints and the covered rational normal or smooth-centre semismooth conic Type-III endpoints supply these numerical facts; they are not established here for arbitrary vertically nonnormal endpoints. Under this hypothesis:
 
 * If $H$ is ample, one has $n\le73$.
 * More generally, if $H^2E>0$ for every prime divisor $E\subset X$, one has $n\le73$.
 * With only the stated nef-big minimum hypothesis, the established source theorem gives $n\le121$, hence $H^3\le726$.
 
-The last assertion uses the existing $V\ge730$ minimum-selector interface only to make the full-ring model small. It is not an asserted low-volume extension of that interface. Thus the formal family cannot survive in the unbounded-volume branch with its stated actual minimum.
+The last assertion uses the existing $V\ge730$ minimum-selector interface only to make the full-ring model small; it then uses the same rigid-endpoint hypothesis for the restriction argument. It is not an asserted low-volume extension of that interface. Thus the formal family cannot survive in the unbounded-volume branch with its stated actual minimum and this additional geometric hypothesis. Alternatively, the actual restriction-nefness hypothesis of the first section for the class (2) supplies the needed effectivity directly and gives the same ensuing minimum contradiction.
 
-The conclusion does not exclude a Calabi–Yau realization with a different minimum class or a fibred smooth birational model. Nor does it bound arbitrary cubic lattices.
+Without the rigid-endpoint or direct restriction hypothesis, this note no longer asserts an unconditional exclusion of actual minimum-selector realizations of the Wall family. Even with it, the conclusion does not exclude a realization with a different minimum class or a fibred smooth birational model, and it does not bound arbitrary cubic lattices.
 
 ## The alternative integral class
 
@@ -125,7 +125,7 @@ $$
 s:=\sigma(E)\in\mathbf Z_{\ge1},\qquad c_2E=12s.
 $$
 
-A rigid nonmovable prime admits a sequence of $E$-negative flops ending at a prime $E_*$ exceptional for a primitive type-II contraction or a type-III contraction over a rational curve. This includes the possible nonnormal endpoint. In either case
+Under the rigid-endpoint hypothesis, choose a sequence of $E$-negative flops ending at the stated primitive exceptional prime $E_*$. The numerical inputs used below are precisely
 
 $$
 \chi(\mathcal O_{E_*})=1,
@@ -134,7 +134,7 @@ $$
 \tag{6}
 $$
 
-These inputs, including directed flop signs and deformation persistence, are given in [Wilson, Section 2, printed pp. 7–10](https://arxiv.org/pdf/1706.01268#page=7).
+The earlier proof invoked [Wilson, Section 2, printed pp. 7–10](https://arxiv.org/pdf/1706.01268#page=7), including its endpoint classification, to assert (6) for every such prime. The [Type III source correction](pseudoeffective-chern-flop-bound.md#the-prime-divisor-chern-floor) leaves that assertion unsupported for arbitrary vertically nonnormal endpoints. A rational normalization of the centre alone does not imply $\chi(\mathcal O_{E_*})=1$. The present proof therefore assumes exactly (6) through the rigid-endpoint hypothesis, while retaining the directed flop identities and the very-general deformation argument in their established scope.
 
 Expand the actual nonnegative local flop multiplicities into a list of positive integers $a_\alpha$. Put
 
@@ -173,7 +173,7 @@ $$
 
 This is one uniform estimate for all rigid primes, with no bound on their number. After normalization by $s$, their classes lie in a compact set because $Q$ is positive definite on $\ker\sigma$.
 
-The independent [nonmovable-prime cube bound](nonmovable-prime-intersection-rank.md#cube-bound) proves the stronger lower bound in (8) for every nonmovable prime on any fibre, using the endpoint inequality $E_*^3\ge-2c_2E_*-3$. The present proof only needs the very general rigid-prime case just established; it retains deformation and semicontinuity to apply Wilson's restriction argument in its stated setting.
+The [nonmovable-prime cube bound](nonmovable-prime-intersection-rank.md#cube-bound) supplies a related route under its own corrected endpoint hypothesis, using $E_*^3\ge-2c_2E_*-3$. It is not an unconditional substitute for the missing case. The present proof needs only the very general rigid-prime case under (6); it retains deformation and semicontinuity to apply Wilson's restriction argument in its stated setting. Once the bound (9) is available by either valid route, the remaining restriction and minimum-volume argument does not use a prime Chern floor.
 
 ## Positive intersection with every rigid prime
 
@@ -320,6 +320,6 @@ Therefore $n<123$; since $n$ is odd, $n\le121$ and $H^3\le726$. This establishes
 
 ## Scope of the geometric mechanism
 
-The obstruction is additional to the formal lattice minimum, Hodge signatures, Wall congruences and Gorenstein Hilbert series. It uses actual nonmovable surfaces, their contraction endpoints, vanishing on a general very ample surface, semicontinuity, and the Chern cost of actual directed flops.
+The conditional Wall obstruction is additional to the formal lattice minimum, Hodge signatures, Wall congruences and Gorenstein Hilbert series. It uses actual nonmovable surfaces with the stated endpoint data, vanishing on a general very ample surface, semicontinuity, and the Chern cost of actual directed flops. The initial actual restriction-nefness criterion (A)–(B) remains independent of the endpoint classification.
 
-It is not necessary to identify the coordinate orthant with a geometric cone. The class $D=e_j-H$ is selected from the integral lattice, its sections are proved geometrically, and its fixed part is removed using the actual minimum on the original fibre. The numerical construction remains valid as a formal obstruction to purely numerical arguments, but it cannot supply an unbounded actual minimum-selector family with these additional geometric hypotheses.
+It is not necessary to identify the coordinate orthant with a geometric cone. The class $D=e_j-H$ is selected from the integral lattice; under the rigid-endpoint hypothesis, its sections are proved geometrically and its fixed part is removed using the actual minimum on the original fibre. The numerical construction remains a formal obstruction to purely numerical arguments. This note excludes an unbounded actual minimum-selector family only with the stated additional endpoint or restriction geometry; the uncovered vertical-nonnormal branch remains open.

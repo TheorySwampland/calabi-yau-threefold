@@ -2,6 +2,8 @@
 
 Date: 2026-10-13. Status: a new deduction from the normal conic restriction formula and cone geometry, pending independent review. This note closes the numerical-dimension-two alternative left in [conic-hessian-accumulation.md](conic-hessian-accumulation.md). Its remaining square-zero alternative is excluded using pairwise effectivity in [nef-square-zero-contraction-finiteness.md](nef-square-zero-contraction-finiteness.md).
 
+Scope correction: 2026-10-27. The normal-divisor factor and accumulation arguments are unchanged. The former finite discard of arbitrary nonnormal divisors is restricted to the explicit conic class in [the corrected sign note](fixed-model-conic-sign-finiteness.md#nonnormal-divisor); applying the conclusions to all type-III contractions requires separate control of the other nonnormal members.
+
 ## Result
 
 Let $X$ be a fixed smooth strict projective Calabi–Yau threefold. Write
@@ -45,7 +47,7 @@ c_2(X)D>0\qquad(0\ne D\in\operatorname{Nef}(X)_{\mathbf R}).
 \tag{4}
 $$
 
-For every infinite sequence of distinct type-III exceptional divisors, every subsequential limit
+For every infinite sequence of distinct normal type-III exceptional divisors, every subsequential limit
 
 $$
 \frac{E_i}{H^2E_i}\longrightarrow\alpha
@@ -59,7 +61,7 @@ $$
 \tag{5}
 $$
 
-Here one discards finitely many nonnormal exceptional divisors, whose finiteness under (4) is already established. The alternative $\nu(\alpha)=2$ is impossible.
+The sequence is assumed normal; no finite discard of arbitrary nonnormal divisors is used. The alternative $\nu(\alpha)=2$ is impossible for this sequence.
 
 Consequently, (4) and
 
@@ -69,7 +71,7 @@ $$
 \tag{6}
 $$
 
-imply finiteness of all primitive type-III contractions on $X$. Unlike the criterion in [singular-cubic-type-iii-finiteness.md](singular-cubic-type-iii-finiteness.md), (6) only excludes low-rank singular classes in the actual real nef cone. The price for this weaker exclusion is hypothesis (4).
+imply finiteness of all primitive type-III contractions with normal exceptional divisor on $X$. If the nonnormal members outside the explicit semismooth smooth-centre conic class are independently known to be finite, all primitive type-III contractions are then finite. Unlike the criterion in [singular-cubic-type-iii-finiteness.md](singular-cubic-type-iii-finiteness.md), (6) only excludes low-rank singular classes in the actual real nef cone. The price for this weaker normal-divisor exclusion is hypothesis (4).
 
 ## An integral functional from the second factor
 
@@ -209,14 +211,14 @@ j_i\,H(E_i/m_i)^2\longrightarrow\frac{c_2(X)\alpha}{4}>0.
 \tag{12}
 $$
 
-Combining (11) and (12) forces $H\alpha^2=0$. For nef $\alpha$ this is equivalent to $\alpha^2=0$ numerically, proving (5). In particular, no infinite exceptional sequence can have a nef limit of numerical dimension two.
+Combining (11) and (12) forces $H\alpha^2=0$. For nef $\alpha$ this is equivalent to $\alpha^2=0$ numerically, proving (5). In particular, no infinite normal exceptional sequence under (4) can have a nef limit of numerical dimension two.
 
-If (6) holds, an infinite sequence would produce the forbidden class (5). Normal type-III contractions are therefore finite. The nonnormal ones are finite under (4) by Uehara's Chern bound, as already used in the fixed-model sign note. This proves the stated type-III finiteness criterion.
+If (6) holds, an infinite normal sequence would produce the forbidden class (5). Normal type-III contractions are therefore finite. Under (4), the specified nonnormal conic class is finite by the scoped Chern bound in the fixed-model sign note. Other nonnormal members require the additional finiteness hypothesis before this proves finiteness of all type-III contractions.
 
 ## Remaining boundary
 
-Under (4), $\rho(X)>40$, and absence of a small contraction, the high-rank wall-accumulation argument implies that absence of a proper fibration forces infinitely many type-III contractions. The present result then forces an actual nonzero real nef class $\alpha$ with $\alpha^2=0$ and $\operatorname{rank}q_\alpha\le2$. The previous numerical-dimension-two escape has been removed.
+Under (4), $\rho(X)>40$, and absence of a small contraction, the high-rank wall-accumulation argument implies that absence of a proper fibration forces infinitely many type-III contractions. If only finitely many nonnormal members lie outside the specified conic class, the present result then forces an actual nonzero real nef class $\alpha$ with $\alpha^2=0$ and $\operatorname{rank}q_\alpha\le2$. The numerical-dimension-two alternative is removed for that normal sequence. An infinite family in the remaining nonnormal class is not reduced to (5) by this argument.
 
 Such an $\alpha$ need not be rational. Rationality would yield a semiample nef divisor with positive Chern pairing and hence a proper fibration, but no rationality assertion has been proved here. In the residual sequence, both $j_i=H\gamma_{E_i}$ and $d_i=Hf_i$ go to infinity, with $j_id_i=2m_i$.
 
-The companion [square-zero finiteness note](nef-square-zero-contraction-finiteness.md) instead uses the cross-intersections of distinct exceptional divisors and their ruling fibres. It rules out the simultaneous escape and proves full type-III finiteness under strict Chern positivity. The present factor argument remains the arithmetic input which first forces the square-zero boundary; neither note gives a uniform bound across Calabi–Yau threefolds.
+The companion [square-zero finiteness note](nef-square-zero-contraction-finiteness.md) uses the cross-intersections of distinct exceptional divisors and their ruling fibres. It rules out the simultaneous normal escape and proves normal type-III finiteness under strict Chern positivity, with the same additional nonnormal issue for an unrestricted conclusion. The present factor argument remains the arithmetic input which first forces the normal sequence to the square-zero boundary; neither note gives a uniform bound across Calabi–Yau threefolds.

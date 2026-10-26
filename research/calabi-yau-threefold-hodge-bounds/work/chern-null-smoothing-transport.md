@@ -2,6 +2,8 @@
 
 Date: 2026-10-14. Status: new deduction, pending independent review. This note separates line-bundle transport from existence of a smoothing. It does not assume that a collection of individually contractible surfaces has a simultaneous projective contraction.
 
+Scope correction: 2026-10-27. The theorem's normal Du Val hypothesis is unchanged. Its application to the active paired configuration is restricted to primes whose normality is established; the [corrected active-facet theorem](chern-null-active-facet.md#double-ruling) does not prove normality for every pair.
+
 ## Statement
 
 Let $X$ be a smooth strict projective Calabi–Yau threefold and let
@@ -35,7 +37,7 @@ H^0(Y_t,L_t^{\otimes m})=0\qquad(m>0).
 
 Thus an actual del Pezzo contraction–smoothing carries a non-effective Chern-null nef divisor to another such divisor of the same numerical dimension. It does not turn this residual divisor into an effective one merely by removing its orthogonal surfaces.
 
-The descent statement applies in particular to the paired del Pezzo surfaces in [chern-null-active-facet.md](chern-null-active-facet.md). The smoothing hypothesis is substantial, especially for degree eight; see [the ruling obstruction](degree-eight-ruling-obstruction.md).
+The descent statement applies in particular to the normal Du Val paired del Pezzo surfaces in [chern-null-active-facet.md](chern-null-active-facet.md). It is not an automatic application to every paired prime. The smoothing hypothesis is substantial, especially for normal degree eight; see [the ruling obstruction](degree-eight-ruling-obstruction.md).
 
 ## Integral descent
 
@@ -159,4 +161,4 @@ In particular, no positive multiple of $L_t$ is effective or semiample. Even if 
 
 The paired-surface contraction route has three separate steps: a simultaneous projective contraction, a global projective smoothing, and control of the resulting smooth model. This note resolves the line-bundle step once the first two exist. It does not preserve rational polyhedrality, absence of small contractions, extremality of $D$, or simple connectedness of the source. None of these follows from the intersection and Riemann–Roch identities alone.
 
-For a single low-degree paired surface, the separate smoothing construction can therefore carry the Chern-null residual to a lower-Picard smooth model. For degree eight, a single paired surface is already excluded by the global ruling obstruction, despite its locally smoothable quotient-node germ. Consequently one cannot remove all active double-ruling primes one at a time and assume that the original finite-cone argument repeats on smooth Calabi–Yau threefolds.
+For a single low-degree normal Du Val paired surface, the separate smoothing construction can therefore carry the Chern-null residual to a lower-Picard smooth model. For normal degree eight, a single paired surface is already excluded by the global ruling obstruction, despite its locally smoothable quotient-node germ. Paired primes outside the normal hypothesis have no transport or smoothing conclusion from this note. Consequently one cannot remove all active double-ruling primes one at a time and assume that the original finite-cone argument repeats on smooth Calabi–Yau threefolds.

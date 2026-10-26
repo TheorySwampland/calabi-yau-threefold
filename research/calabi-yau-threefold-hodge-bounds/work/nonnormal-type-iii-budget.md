@@ -1,6 +1,6 @@
 # Chern budget for a nonnormal type-III contraction
 
-Research date: 2026-10-12. Let $X$ be a smooth strict projective Calabi–Yau threefold, let $H$ be an integral very ample divisor, and put $c=c_2(X)\cdot H$. For a pairwise disjoint collection of nonnormal primitive type-III exceptional divisors, this note proves
+Research date: 2026-10-12. Scope corrected: 2026-10-27. Let $X$ be a smooth strict projective Calabi–Yau threefold, let $H$ be an integral very ample divisor, and put $c=c_2(X)\cdot H$. For a pairwise disjoint collection of nonnormal primitive type-III exceptional divisors satisfying the full semismooth conic model in the geometric setup below, this note proves
 
 \[
 \boxed{2n_r+8n_e\leq c,}
@@ -9,17 +9,17 @@ Research date: 2026-10-12. Let $X$ be a smooth strict projective Calabi–Yau th
 
 where $n_r$ counts the rational case with normalization ruled over $\mathbf P^1$, and $n_e$ counts the unramified elliptic case specified below. In particular, $c=12$ permits at most one selected elliptic divisor; if one occurs, at most two selected rational divisors occur with it. For a rational-only collection, the equality case can also be excluded, giving $n_r\leq5$ when $c=12$.
 
-The argument does not bound all nonnormal type-III divisors or intersecting collections. Its general-genus calculation identifies the remaining obstruction explicitly.
+The argument does not bound all nonnormal type-III divisors or intersecting collections. Its general-genus calculation identifies a remaining obstruction within this conic model. The additional vertical nonnormal case is outside its hypotheses: [Brown–Wemyss, Proposition 9.14 and Remark 9.17](https://arxiv.org/html/2610.31073v1#S9.SS4) invalidate the unrestricted smooth-centre classification. This does not disprove the displayed budget for the explicitly specified collection.
 
 ## Geometric setup
 
-For a nonnormal exceptional divisor $E\to C$ of a primitive type-III contraction, write
+Assume that the nonnormal exceptional divisor $E\to C$ of a primitive type-III contraction has the following semismooth conic geometry. Write
 
 \[
 \nu:S\longrightarrow E,\qquad p:S\longrightarrow C',\qquad q:C'\longrightarrow C
 \]
 
-for its normalization and the Stein factorization. Set $g=g(C)$ and $g'=g(C')$. The geometric description and intersection formula below are established in [Uehara, *Calabi–Yau threefolds with infinitely many divisorial contractions*, Proposition 2.4 and its proof, p.11](https://arxiv.org/pdf/math/0312498#page=11):
+for its normalization and the Stein factorization. Here $C,C'$ are smooth projective curves; set $g=g(C)$ and $g'=g(C')$. The first three conditions below are explicit hypotheses. Under them, the normalization and blowup calculation in [Uehara, *Calabi–Yau threefolds with infinitely many divisorial contractions*, Proposition 2.4 and its proof, p.11](https://arxiv.org/pdf/math/0312498#page=11) gives the intersection formula in the fourth item:
 
 * $E$ is semismooth, and $C_0=\operatorname{Sing}(E)$ is a smooth section of $E\to C$, hence isomorphic to $C$.
 * $S$ is a smooth $\mathbf P^1$-bundle over $C'$, and $q$ is a connected double cover.
@@ -31,7 +31,7 @@ for its normalization and the Stein factorization. Set $g=g(C)$ and $g'=g(C')$. 
     \tag{2}
     \]
 
-The generic fibre is a pair of rational curves exchanged by monodromy, rather than a generic double line. This is also stated in [Wilson, *Flops, Type III contractions and Gromov–Witten invariants on Calabi–Yau threefolds*, §3, p.7](https://arxiv.org/pdf/alg-geom/9707008#page=7). Double fibres occur at branch points. A transverse crepant surface resolution at a general target point has two intersecting $(-2)$-curves, so its singularity is $A_2$.
+In this model the generic fibre is a pair of rational curves exchanged by monodromy, rather than a generic double line. This is the conic geometry discussed in [Wilson, *Flops, Type III contractions and Gromov–Witten invariants on Calabi–Yau threefolds*, §3, p.7](https://arxiv.org/pdf/alg-geom/9707008#page=7). Double fibres occur at branch points. A transverse crepant surface resolution at a general target point has two intersecting $(-2)$-curves, so its singularity is $A_2$. Nonnormality alone, or the generic transverse type alone, is not being used to infer the full model.
 
 Let $F$ denote a ruling fibre on $S$, and define the positive integers
 

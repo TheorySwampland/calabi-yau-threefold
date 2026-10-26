@@ -1,6 +1,6 @@
 # A volume-jet criterion for finite small chambers
 
-Date: 2026-10-22. Status: new deductions from the accepted smooth movable termination theorem, the real volume-equality criterion and the smooth flop formula. The unchanged inputs are used provisionally without a new audit. This note gives a quantitative finiteness criterion on one fixed birational class, and a necessary failure of boundary regularity in the high-rank nonfibred case. A general rank-two volume profile also shows that boundary regularity cannot be imposed universally. No uniform Hodge bound is proved.
+Date: 2026-10-22. Scope corrected: 2026-10-27. Status: deductions from the accepted smooth movable termination theorem, the real volume-equality criterion and the smooth flop formula. The quantitative finiteness criterion on a fixed birational class is unchanged. The high-rank nonfibred boundary consequence additionally assumes finiteness of primitive divisorial walls, as in the corrected accumulation theorem. A general rank-two volume profile independently shows that boundary regularity cannot be imposed universally. No uniform Hodge bound is proved.
 
 ## Result
 
@@ -53,7 +53,7 @@ $$
 
 and take $\mathscr S_U$ to consist of the marked models whose ample cones meet $U$. The equivalent conditions above hold for $\mathscr S_U$ exactly when the Hessian of the volume function is uniformly Lipschitz on $\Omega$. The neighbourhood may meet the nonbig boundary, so this is a condition on approaching that boundary from the big movable cone.
 
-Consequently, if $X$ is nonfibred, $\rho\ge19$, and $0\ne\alpha\in\operatorname{Nef}(X)$ satisfies $\alpha^3=0$, then every neighbourhood $U$ of $\alpha$ has
+For the following consequence, assume additionally that the fixed $X$ has only finitely many primitive Type III contractions, so the retained Type II finiteness input gives finitely many primitive divisorial walls. A sufficient covering hypothesis is the linear negative-cube growth condition in [the corrected contraction-finiteness theorem](infinite-contraction-fibration.md); it is not established for every vertically nonnormal Type III family. If $X$ is nonfibred, $\rho\ge19$, and $0\ne\alpha\in\operatorname{Nef}(X)$ satisfies $\alpha^3=0$, then under this divisorial-finiteness hypothesis every neighbourhood $U$ of $\alpha$ has
 
 $$
 \boxed{
@@ -63,7 +63,7 @@ $$
 \tag{4}
 $$
 
-In particular, the volume Hessian cannot be uniformly Lipschitz on $U\cap\operatorname{int}(\mathcal C)$ for any such neighbourhood. This does not exclude weaker boundary continuity or a weaker modulus of continuity.
+In that scope, the volume Hessian cannot be uniformly Lipschitz on $U\cap\operatorname{int}(\mathcal C)$ for any such neighbourhood. Without divisorial finiteness, the accumulation theorem yields infinitely many birational walls without ensuring that infinitely many are small, so (4) does not follow by this argument. The numerical criterion (3) and the equivalence for an arbitrary given collection of smooth flop models require no divisorial-finiteness hypothesis. Neither assertion excludes weaker boundary continuity or a weaker modulus of continuity.
 
 ## Accepted input
 
@@ -196,13 +196,13 @@ The conclusion concerns a **uniform** Lipschitz constant as the nonbig boundary 
 
 ## High-rank boundary consequence
 
-Assume $X$ is nonfibred and $\rho\ge19$. The local accumulation theorem in [accepted-semiampleness-cone-reduction.md](accepted-semiampleness-cone-reduction.md) says that every neighbourhood of a nonzero nef null ray meets infinitely many distinct primitive small walls of the original $X$.
+Assume $X$ is nonfibred, $\rho\ge19$, and the fixed $X$ satisfies the divisorial-finiteness hypothesis stated before (4). The corrected local accumulation theorem in [accepted-semiampleness-cone-reduction.md](accepted-semiampleness-cone-reduction.md) then says that every neighbourhood of a nonzero nef null ray meets infinitely many distinct primitive small walls of the original $X$. Without that hypothesis, only birational-wall accumulation is supplied, which may include the uncovered vertical-nonnormal divisorial branch.
 
 Each such wall has big points in its relative interior, and its adjacent flopped ample cone approaches those points. Therefore every open neighbourhood $U$ meeting that wall also meets the adjacent ample cone after choosing a relative-interior wall point sufficiently close to the point of intersection. Distinct primitive small walls give distinct adjacent cubic forms: by (6) the change from $F_0$ is a nonzero multiple of the cube of the wall functional, and equality of two such changes would give the same wall hyperplane. Thus $\mathscr S_U$ contains infinitely many distinct marked nef cones.
 
 The equivalence already proved gives both divergences in (4) and the failure of a uniform Lipschitz bound for the volume Hessian. The divergence can occur in arbitrarily thin chambers; the conclusion is about their full cubic tensors, not about a lower bound for their angular size or volume.
 
-Equivalently, under the accepted inputs, a smooth strict Calabi–Yau threefold with $\rho\ge19$, a nonzero nef null class $\alpha$, and a uniformly Lipschitz volume Hessian on the big movable side of some neighbourhood of $\alpha$ must admit a proper algebraic fibration. Such a fibration supplies a nonzero integral nef null class by pullback of an ample divisor from its base. The condition is sufficient, but it has not been established automatically in the residual nonfibred geometry.
+Equivalently, under the accepted inputs and the stated divisorial-finiteness hypothesis, a smooth strict Calabi–Yau threefold with $\rho\ge19$, a nonzero nef null class $\alpha$, and a uniformly Lipschitz volume Hessian on the big movable side of some neighbourhood of $\alpha$ must admit a proper algebraic fibration. Such a fibration supplies a nonzero integral nef null class by pullback of an ample divisor from its base. These conditions are sufficient, but neither the required boundary regularity nor the missing coverage of every vertical-nonnormal divisorial family is established automatically here.
 
 ## The rank-two boundary profile
 
@@ -245,8 +245,8 @@ This happens on each fixed member of the stated rank-two class. It is not eviden
 
 ## Remaining production issue
 
-The uniform denominator theorem in [uniform-sigma-lattice-fan.md](uniform-sigma-lattice-fan.md) controls the divisorial negative part on rational polyhedral test cones. The present criterion controls small nef chambers through integral cubic tensors and one Chern evaluation. It therefore distinguishes the two kinds of wall information without assuming that finite divisorial data make the small chamber decomposition finite.
+The [independent big-divisor boundary theorem](big-divisor-boundary-rationality.md) restores the common coefficient denominator and the qualitative fan in [uniform-sigma-lattice-fan.md](uniform-sigma-lattice-fan.md) without a prime Chern floor. It controls the divisorial negative part on rational polyhedral test cones; its Chern-based numerical program budget remains conditional. The present criterion controls small nef chambers through integral cubic tensors and one Chern evaluation. It therefore distinguishes the two kinds of wall information without assuming that finite divisorial data make the small chamber decomposition finite.
 
 The follow-up [chern-envelope-rational-fan.md](chern-envelope-rational-fan.md) strengthens this to the scalar envelope $\kappa=\inf_jc_j$: its equality locus with $c_j$ is exactly the marked nef cone, and its local Lipschitz condition is equivalent to the chamber criterion here. It gives a finite actual nef-trace cover of every rational polyhedral movable subcone, including nonbig real points, with no absolute complexity bound. [hyperbolic-chern-envelope.md](hyperbolic-chern-envelope.md) further shows that actual rank-two dynamics supplies negative-cube classes but cannot reduce their intrinsic Chern scale; imposing $F_j(D)\le0$ costs at least $c_j(D)\ge\kappa(D)+2\lceil\operatorname{vol}(D)^{1/3}\rceil$. These are results within a fixed birational class, not an absolute integral selection theorem.
 
-What remains is a geometric reason that one of the equivalent boundedness conditions holds on a useful neighbourhood in an appropriate residual class, or another mechanism that produces an integral movable class with bounded Chern degree and nonpositive original cube as in [small-wall-nef-trace-production.md](small-wall-nef-trace-production.md). Neither common lattice denominators, finite termination for each rational direction, nor local $C^2$ regularity within the big cone provides that missing uniform control. The rank-two calculation rules out an unrestricted regularity assertion. In the high-rank nonfibred null-ray case, (4) shows exactly which quantities a more selective regularity argument would have to bound.
+What remains is a geometric reason that one of the equivalent boundedness conditions holds on a useful neighbourhood in an appropriate residual class, or another mechanism that produces an integral movable class with bounded Chern degree and nonpositive original cube as in [small-wall-nef-trace-production.md](small-wall-nef-trace-production.md). Neither common lattice denominators, finite termination for each rational direction, nor local $C^2$ regularity within the big cone provides that missing uniform control. The rank-two calculation rules out an unrestricted regularity assertion. In the high-rank nonfibred null-ray case satisfying divisorial finiteness, (4) shows exactly which quantities a more selective regularity argument would have to bound; outside that scope, divisorial accumulation remains another possible obstruction.

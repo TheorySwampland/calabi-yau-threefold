@@ -1,8 +1,10 @@
-# A Chern bound for pseudoeffective directed flops
+# A conditional Chern bound for pseudoeffective directed flops
 
-Date: 2026-10-22. Status: new deduction, pending independent review. This extends [small-wall-nef-trace-production.md](small-wall-nef-trace-production.md) from closed movable divisors to arbitrary rational pseudoeffective divisors on smooth strict projective Calabi–Yau threefolds. It bounds the strictly negative smooth flop steps; it does not assert nef termination after divisorial contraction to a singular model.
+Date: 2026-10-22. Scope corrected: 2026-10-27. Status: conditional deduction, pending independent review. This extends [small-wall-nef-trace-production.md](small-wall-nef-trace-production.md) from closed movable divisors to rational pseudoeffective divisors satisfying the prime Chern-floor condition below. It bounds the strictly negative smooth flop steps; it does not assert nef termination after divisorial contraction to a singular model.
 
-Current status: [canonical-boundary-rationality.md](canonical-boundary-rationality.md) extends this local smooth bound to a finite canonical divisor program. A common Cartier multiplier and the corrected quantity $c_2D+6s_\sigma(D)$ control exceptional repairs, prove rationality of the negative-part coefficients, and give nef/semiample endpoints for arbitrary rational pseudoeffective divisors in the smooth-crepant-model category. The transport distinction at the end of this note remains valid; its formerly open consequence is now resolved by that additional argument.
+The scope correction is necessary because [Brown–Wemyss, Proposition 9.14 and Remark 9.17](https://arxiv.org/html/2610.31073v1#S9.SS4) give a smooth crepant divisor-to-curve contraction with singular centre. The previous exhaustive use of the smooth-centre conic classification is therefore unavailable. The example is local and does not disprove the compact threefold inequality $c_2E\ge-6$; that inequality is not established in the remaining vertical nonnormal case by this note.
+
+The extension in [canonical-boundary-rationality.md](canonical-boundary-rationality.md) uses the same floor for every prime involved in an exceptional repair. Its transport argument remains meaningful under that hypothesis, but this note no longer supplies the unrestricted floor needed to declare the arbitrary-pseudoeffective case closed.
 
 ## Result
 
@@ -15,7 +17,14 @@ D=P_\sigma(D)+\sum_{j=1}^{r}a_jE_j,
 \tag{1}
 $$
 
-where $P_\sigma(D)$ is real closed movable and the negative part has finite prime support. Choose a positive integer $q$ such that $qD$ is Cartier. Then every sequence of strictly $D$-negative primitive projective flops between smooth models, directed throughout by the strict transform of $D$, has length at most
+where $P_\sigma(D)$ is real closed movable and the negative part has finite prime support. Choose a positive integer $q$ such that $qD$ is Cartier. Consider a sequence of strictly $D$-negative primitive projective flops between smooth models $X_i$, directed throughout by the strict transform of $D$. Assume that every strict transform $E_{j,i}$ of a prime in this fixed negative support satisfies
+
+$$
+c_2(X_i)E_{j,i}\ge-6.
+\tag{F}
+$$
+
+Then the number of strictly negative steps has the bound
 
 $$
 \boxed{
@@ -25,7 +34,7 @@ $$
 \tag{2}
 $$
 
-The coefficients $a_j$ need not be rational. No effective representative or nef trace of $D$ is assumed. Arbitrary $D$-trivial smooth flops may be inserted without changing the bound on the number of strictly negative steps, although the number of trivial steps is not bounded.
+The coefficients $a_j$ need not be rational. No effective representative or nef trace of $D$ is assumed. Arbitrary $D$-trivial smooth flops may be inserted, provided (F) holds on all models reached, without changing the bound on the number of strictly negative steps. The number of trivial steps is not bounded. If $N_\sigma(D)=0$, condition (F) is empty and the closed-movable theorem is unchanged.
 
 The proof gives the uniform lower floor, on every smooth flop model $X_i$,
 
@@ -34,7 +43,7 @@ $$
 \tag{3}
 $$
 
-where $D_i$ is the strict transform. It uses the following stronger prime-divisor statement:
+where $D_i$ is the strict transform. The historical argument used the stronger universal assertion
 
 $$
 \boxed{c_2(V)E\ge-6
@@ -43,7 +52,9 @@ $$
 \tag{4}
 $$
 
-For a nonnef rational pseudoeffective $D$, big perturbation always supplies an actual negative extremal contraction. It may be divisorial; if it is, its exceptional prime is a component of $N_\sigma(D)$. Thus a process that continues with strictly negative smooth flops whenever those are chosen reaches, within (2), either a nef class or a negative divisorial direction supported on the fixed negative part. This is the precise additional endpoint alternative absent from the closed-movable theorem.
+Assertion (4) is an unproved hypothesis outside the endpoint cases below, not a theorem established here. Condition (F), which only concerns the primes and models actually used, suffices for (2)–(3).
+
+For a nonnef rational pseudoeffective $D$, big perturbation always supplies an actual negative extremal contraction. It may be divisorial; if it is, its exceptional prime is a component of $N_\sigma(D)$. Under (F), a process that continues with strictly negative smooth flops whenever those are chosen reaches, within (2), either a nef class or a negative divisorial direction supported on the fixed negative part. This is the precise additional endpoint alternative absent from the closed-movable theorem.
 
 ## The prime-divisor Chern floor
 
@@ -51,15 +62,15 @@ For a prime divisor $E$, choose a small rational $\delta>0$ so that $(V,\delta E
 
 The smooth flop formula decreases the Chern pairing in this direction. Consequently the initial $c_2(V)E$ is at least its value immediately before a divisorial contraction, or at the nef endpoint if there is no such contraction. At a nef endpoint the value is nonnegative by Miyaoka's nef Chern inequality.
 
-For a divisorial endpoint on a smooth source, the standard classification gives the following bounds.
+For a divisorial endpoint on a smooth source, the following explicitly specified cases give the indicated bounds. They are not asserted to exhaust all type-III endpoints.
 
 | Contraction | Formula and hypothesis | Lower bound |
 | --- | --- | ---: |
 | Type II, exceptional divisor mapped to a point | $\chi(\mathcal O_E)=1$, $d=E^3\le9$, hence $c_2E=12-2d$ | $-6$ |
 | Type III with normal exceptional divisor | Its crepant surface resolution is ruled of genus $g$ with $\delta\ge0$ blowups, so $E^3=8(1-g)-\delta$ and $c_2E=4(g-1)+2\delta$ | $-4$ |
-| Type III with nonnormal exceptional divisor | $c_2E=6g'-4g-2$, where the normalization factors over a connected double cover of smooth curves of genera $g',g$ | $-2$ |
+| Type III with the semismooth nonnormal conic model of [the geometric setup](nonnormal-type-iii-budget.md#geometric-setup) | $c_2E=6g'-4g-2$, with its smooth ruled normalization, conductor section and connected double cover of smooth curves of genera $g',g$ | $-2$ |
 
-The type-II identity and its validity for singular and nonnormal exceptional surfaces are recorded in [Wilson, *Boundedness questions for Calabi–Yau threefolds*, version 8, Section 2, equations (2)–(3)](https://arxiv.org/html/1706.01268v8#S2). The normal conic-bundle identity and crepant-resolution setting are recorded in [smooth-cubic-type-iii-finiteness.md](smooth-cubic-type-iii-finiteness.md#geometric-input). The nonnormal formula is [Uehara, Proposition 2.4](https://arxiv.org/pdf/math/0312498#page=11), also used in [nonnormal-type-iii-budget.md](nonnormal-type-iii-budget.md#geometric-setup).
+The type-II identity and its validity for singular and nonnormal exceptional surfaces are recorded in [Wilson, *Boundedness questions for Calabi–Yau threefolds*, version 8, Section 2, equations (2)–(3)](https://arxiv.org/html/1706.01268v8#S2). The normal conic-bundle identity and crepant-resolution setting are recorded in [smooth-cubic-type-iii-finiteness.md](smooth-cubic-type-iii-finiteness.md#geometric-input). The last row is the calculation in [Uehara, Proposition 2.4](https://arxiv.org/pdf/math/0312498#page=11), retained only under the full geometric description in [nonnormal-type-iii-budget.md](nonnormal-type-iii-budget.md#geometric-setup). Generic transverse type alone does not supply that description.
 
 For clarity, the nonnormal lower bound holds for every base genus. If $g=0$, then $g'\ge0$ gives $c_2E\ge-2$. If $g\ge1$, Hurwitz gives $g'\ge2g-1$, hence
 
@@ -67,7 +78,7 @@ $$
 c_2E\ge8g-8\ge0.
 $$
 
-Thus nonnormality introduces no missing negative case. Taking the weakest of these bounds proves (4). This argument requires neither genericity in moduli nor deformation persistence of $E$; positive-genus type-III divisors are included.
+Taking the weakest bound proves $c_2(V)E\ge-6$ for every prime whose terminating directed program reaches a nef endpoint or one of these three specified divisorial endpoints. Positive-genus conic cases are included. A vertically nonnormal type-III endpoint outside the displayed model is the missing case; neither its exclusion nor the required numerical floor is proved here. Requiring such an endpoint description for each $E_{j,i}$ is a sufficient geometric hypothesis for (F).
 
 ## Fixed negative part under a small map
 
@@ -107,7 +118,7 @@ D_i=P_i+\sum_ja_jE_{j,i},
 \tag{7}
 $$
 
-with precisely the original coefficients $a_j$. The nonnegative Chern pairing on the real closed movable cone, proved in [small-wall-nef-trace-production.md](small-wall-nef-trace-production.md#nonnegative-chern-pairing-on-the-closed-movable-cone), and the prime floor (4) yield
+with precisely the original coefficients $a_j$. The nonnegative Chern pairing on the real closed movable cone, proved in [small-wall-nef-trace-production.md](small-wall-nef-trace-production.md#nonnegative-chern-pairing-on-the-closed-movable-cone), and the assumed support floor (F) yield
 
 $$
 c_2(X_i)D_i
@@ -157,7 +168,7 @@ $$
 
 The only obstruction to continuing by smooth negative flops is thus a genuine divisorial direction in the fixed negative support. When $N_\sigma(D)=0$, this is impossible and the earlier rational closed-movable nef-termination theorem is recovered.
 
-The follow-up [negative-chern-prime-short-path.md](negative-chern-prime-short-path.md) makes the negative-prime case explicit: $(E^3,c_2E,\chi(\mathcal O_E))$ is one of $(9,-6,1)$, $(8,-4,1)$, $(7,-2,1)$ or $(1,-2,0)$, and at most two flops reach a primitive divisorial contraction. For an actual nef Chern minimizer $L$, the path can be chosen $L$-trivial except for the unique tuple $(E\eta,L\eta,N,K)=(-2,1,1,1)$ from the nonnormal cube-one case. The same note excludes an entire fixed divisor supported on one primitive type-II prime of degree seven or eight, with arbitrary multiplicity; it does not exclude multiple supports or the remaining type-III and plane cases.
+The follow-up [negative-chern-prime-short-path.md](negative-chern-prime-short-path.md) makes the negative-prime case explicit under its floor and endpoint-classification hypotheses. Its four-tuple list and exceptional nonnormal cube-one path are not exhaustive for an unclassified vertical nonnormal endpoint. The same note's calculation for an entire fixed divisor supported on one specified primitive type-II prime of degree seven or eight is independent of this type-III omission; it does not exclude multiple supports or the remaining type-III and plane cases.
 
 ## Scope of the fixed-divisor transport argument
 
@@ -173,4 +184,4 @@ $$
 
 need not coincide. Their difference can be supported on the old crepant exceptional primes. Consequently their negative-part coefficients need not agree, and a fixed Cartier denominator for the first class need not clear the second class. In addition, the existing lifting construction directs its smooth flops by the trace of an ample divisor from the prescribed target; it does not prove that those flops are negative or trivial for the pullback of an arbitrary downstairs negative divisor.
 
-The precise existing [Chern transport theorem](canonical-small-flop-lifting.md#chern-null-divisor-transport) assumes that the divisor is trivial on the lower flop, which supplies descent from the common contraction target. A strictly negative lower divisor does not satisfy that hypothesis. This explains the scope of (2), rather than a continuing obstruction: [canonical-boundary-rationality.md](canonical-boundary-rationality.md#repair-decreases-the-corrected-chern-quantity) now accounts for the effective repair separately, then directs the smooth lift by the repaired divisor. It closes the singular saturation and exceptional-coefficient issue without identifying the two changing pullbacks.
+The precise existing [Chern transport theorem](canonical-small-flop-lifting.md#chern-null-divisor-transport) assumes that the divisor is trivial on the lower flop, which supplies descent from the common contraction target. A strictly negative lower divisor does not satisfy that hypothesis. The argument in [canonical-boundary-rationality.md](canonical-boundary-rationality.md#repair-decreases-the-corrected-chern-quantity) accounts for the effective repair separately and directs the smooth lift by the repaired divisor. Its numerical monotonicity additionally needs the prime floor for every repair component; this note supplies that floor only in the stated endpoint scope. The two changing pullbacks are not identified.

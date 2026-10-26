@@ -1,19 +1,28 @@
 # Contraction finiteness on a Chern-positive sector
 
-Date: 2026-10-13. Status: a new deduction, pending independent review. No global strict positivity of the second Chern class is assumed.
+Date: 2026-10-13. Scope repaired: 2026-10-27. Status: a deduction with the explicit cube-growth hypothesis below for the positive-sign family, pending independent review. The nonpositive-sign sector argument is repaired for arbitrary primitive type-III divisors by relative vanishing over their actual centre. No global strict positivity of the second Chern class is assumed.
 
 ## Result
 
 Let $X$ be a fixed smooth strict projective Calabi–Yau threefold, let $H$ be an ample integral divisor, and let $\varepsilon>0$. Set $c(D)=c_2(X)D$.
 
-**Exceptional-divisor sector.** Only finitely many primitive type-III contractions have exceptional divisor $E$ satisfying
+Let $\mathcal F$ be a collection of primitive type-III contractions satisfying [the cube-growth condition](type-iii-positive-sign-finiteness.md#result): for one constant $C\ge0$,
+
+$$
+-E^3\le C H^2E\qquad(E\in\mathcal F,\ E^3<0).
+\tag{G}
+$$
+
+This includes the normal, explicitly semismooth conic, and precisely marked Brown–Wemyss-germ families specified in that source. The condition is not established for arbitrary other vertically nonnormal divisors.
+
+**Exceptional-divisor sector.** Only finitely many members of $\mathcal F$ have exceptional divisor $E$ satisfying
 
 $$
 \boxed{c(E)\ge\varepsilon H^2E.}
 \tag{1}
 $$
 
-**Supporting-nef sector.** Only finitely many primitive divisorial contractions $\varphi:X\to Y$ satisfy
+**Supporting-nef sector.** Only finitely many members $\varphi:X\to Y$ of $\mathcal F$ satisfy
 
 $$
 \boxed{\varphi^*\operatorname{Nef}(Y)
@@ -21,9 +30,9 @@ $$
 \tag{2}
 $$
 
-Condition (1) concerns the exceptional class, which is not nef. Condition (2) concerns the whole supporting nef face and is the primitive divisorial case of [Uehara, Conjecture 2.6(i)](https://arxiv.org/pdf/math/0312498#page=12). The two conditions are different; the transfer from (2) to (1) is proved below. No assertion about arbitrary nonprimitive contractions, small contractions, or rational polyhedrality of the target nef cone is made.
+Primitive type-II contractions may be added to the supporting-nef statement because they are already finite on fixed $X$. Condition (1) concerns the exceptional class, which is not nef. Condition (2) concerns the whole supporting nef face and is the primitive divisorial sector in [Uehara, Conjecture 2.6(i)](https://arxiv.org/pdf/math/0312498#page=12). The two conditions are different; the transfer from (2) to (1) is proved below. Without (G), both finiteness statements still hold for the subfamily with $HE^2\le0$, by the repaired argument below. No assertion about arbitrary nonprimitive contractions, small contractions, or rational polyhedrality of the target nef cone is made.
 
-For every sequence of distinct type-III exceptional divisors, put $m_i=H^2E_i$. Then
+For every sequence of distinct type-III exceptional divisors in $\mathcal F$, put $m_i=H^2E_i$. Then
 
 $$
 \boxed{\frac{c(E_i)}{m_i}\longrightarrow0.}
@@ -39,31 +48,37 @@ $$
 \tag{4}
 $$
 
-Thus accumulation is confined to the square-zero part of the actual Chern-null nef face. Numerical-dimension-two accumulation does not reappear when global strict Chern positivity is removed.
+Thus accumulation of a family satisfying (G) is confined to the square-zero part of the actual Chern-null nef face. An arbitrary family outside this growth condition is not reduced to (3)–(4) here.
 
 ## The positive Hodge sign
 
-[type-iii-positive-sign-finiteness.md](type-iii-positive-sign-finiteness.md) proves, without Chern positivity, finiteness of all primitive type-III contractions with
+[type-iii-positive-sign-finiteness.md](type-iii-positive-sign-finiteness.md) proves, without Chern positivity, finiteness of the members of $\mathcal F$ with
 
 $$
 HE^2>0.
 \tag{5}
 $$
 
-This includes nonnormal exceptional divisors. Its proof uses the two positive curve factors of $q_E$, discreteness of the second factor, and pairwise effectivity of distinct exceptional primes. It supplies the finite positive-sign subset in the sector theorem.
+This permits nonnormal exceptional divisors under (G). Its proof uses the two positive curve factors of $q_E$, discreteness of the second factor, and pairwise effectivity of distinct exceptional primes. It supplies the finite positive-sign subset in the sector theorem. The former use of the semismooth cube formula for every nonnormal member is not retained.
 
 ## The nonpositive sign on a sector
 
-For a normal exceptional conic surface, write
+For an arbitrary primitive type-III exceptional divisor, write
 
 $$
 m=H^2E>0,\qquad s=HE^2\le0,\qquad d=Hf>0,
 $$
 
-where $f$ is the general whole conic fibre. The restriction formula already proved in [fixed-model-conic-sign-finiteness.md](fixed-model-conic-sign-finiteness.md) gives
+where $f$ is the general whole conic fibre. The [factorization without normality](type-iii-positive-sign-finiteness.md#factorization-without-normality) gives
 
 $$
-c(E)=12(1-g)+\frac{8m}{d^2}+\frac{8s}{d}
+E^3=-\frac{4m}{d^2}-\frac{4s}{d}.
+$$
+
+The relative-vanishing calculation in [the repaired reducible-cubic note](reducible-cubic-contraction-finiteness.md#type-iii-divisor-including-the-nonnormal-case) does not require a reducible intersection cubic: it gives $\chi(\mathcal O_E)=1-p_a(C)\le1$ for the actual reduced integral centre $C$. Divisor Riemann–Roch therefore yields
+
+$$
+c(E)=12\chi(\mathcal O_E)+\frac{8m}{d^2}+\frac{8s}{d}
 \le12+\frac{8m}{d^2}.
 \tag{6}
 $$
@@ -82,9 +97,9 @@ $$
 \tag{7}
 $$
 
-Bounded exceptional degree gives finitely many divisors. Bounded normal ruling degree also gives finitely many: the general ruling has normal bundle $\mathcal O\oplus\mathcal O(-2)$, so its Hilbert component is a curve and uniquely sweeps its exceptional surface. The complete bounded-degree argument is in the cited sign note. Thus (7) proves finiteness in this normal nonpositive-sign subset.
+Bounded exceptional degree gives finitely many divisors by the [independent nef correction after finite discard](type-iii-positive-sign-finiteness.md#uniform-nef-correction-after-finite-discard). Bounded whole-fibre degree also gives finiteness without normality. Choose a reduced rational component $R$ of a general fibre, so $HR\le d$ and $ER<0$. Its covering family lies in a Hilbert scheme with one of the finitely many polynomials $et+1$ for the bounded positive integers $e=HR$. A nearby integral deformation of $R$ must remain inside $E$: otherwise its intersection with the effective Cartier divisor $E$ would be nonnegative, contrary to the constant negative degree. An irreducible Hilbert component containing a dense part of the covering family consequently sweeps exactly $E$. Distinct exceptional primes cannot use the same such component. Each of the finitely many Hilbert schemes has finitely many irreducible components, proving finiteness in the bounded-$d$ alternative.
 
-For nonnormal exceptional divisors, Uehara's fixed-model bound gives $c(E)\le6h^{2,1}(X)-2$. Condition (1) directly bounds $m$, proving finiteness of this subset too. Together with (5), this proves the exceptional-divisor sector theorem.
+Thus (7) proves finiteness of the entire nonpositive-sign sector, including vertical nonnormality, without (G) or a smooth-centre classification. Together with (5), this proves the exceptional-divisor sector theorem for $\mathcal F$.
 
 This pinpoints the earlier proof's dependence on global strict positivity. It was used to produce a uniform lower estimate $c(E)\ge\varepsilon m-O(1)$ from the nef correction. On the prescribed sector, the stronger lower estimate (1) is already available; global positivity is unnecessary.
 
@@ -119,19 +134,19 @@ c(E)\ge\varepsilon m-B,
 \tag{9}
 $$
 
-If $m\ge2B/\varepsilon$, this implies $c(E)\ge(\varepsilon/2)m$, placing $E$ in the already finite exceptional-divisor sector. The remaining $m$ are bounded, and therefore give finitely many exceptional divisors. Adding the finite exceptional set omitted in (8) proves (2) for primitive type III. Type-II contractions are finite on fixed $X$ independently of any sector condition, completing the stated primitive divisorial result.
+If $m\ge2B/\varepsilon$, this implies $c(E)\ge(\varepsilon/2)m$, placing a member of $\mathcal F$ in its already finite exceptional-divisor sector. The remaining $m$ are bounded, and therefore give finitely many exceptional divisors. Adding the finite exceptional set omitted in (8) proves (2) for $\mathcal F$. The same transfer proves the assertion without (G) for the subfamily with $HE^2\le0$. Type-II contractions are finite on fixed $X$ independently of any sector condition.
 
 ## The null accumulation locus
 
-Replace $H$ by an integral multiple if a very ample representative is needed. The uniform correction $E+4H$ is nef for every type-III exceptional divisor, and the normalized nef slice $H^2D=1$ is compact. Since bounded $m$ contains finitely many exceptional divisors, any sequence of distinct such divisors has $m_i\to\infty$ and normalized accumulation points which are nef and satisfy $H^2\alpha=1$.
+For an arbitrary sequence, the [independent tail correction](type-iii-positive-sign-finiteness.md#uniform-nef-correction-after-finite-discard) gives $E_i+2H$ nef after omitting finitely many terms. The normalized nef slice $H^2D=1$ is compact. Since bounded $m$ contains finitely many exceptional divisors, $m_i\to\infty$ and normalized accumulation points are nef and satisfy $H^2\alpha=1$. These assertions do not require (G).
 
 By Miyaoka nonnegativity on the nef cone,
 
 $$
-c(E_i)\ge-4c_H.
+c(E_i)\ge-2c_H.
 $$
 
-Thus $\liminf c(E_i)/m_i\ge0$. The exceptional-divisor sector theorem, applied to every positive $\varepsilon$, gives $\limsup c(E_i)/m_i\le0$, proving (3). It follows that every normalized limit satisfies $c(\alpha)=0$.
+Thus $\liminf c(E_i)/m_i\ge0$ for every sequence. For a sequence in $\mathcal F$, the exceptional-divisor sector theorem, applied to every positive $\varepsilon$, gives $\limsup c(E_i)/m_i\le0$, proving (3). It follows that every normalized limit of this controlled family satisfies $c(\alpha)=0$.
 
 For the fixed $H$, (5) removes only finitely many terms. Therefore $HE_i^2\le0$ eventually, and
 
@@ -141,4 +156,4 @@ $$
 
 Nefness gives the opposite inequality, so $H\alpha^2=0$. Since $H$ is ample and $\alpha$ is nef, this means $\alpha^2=0$ numerically. Finally, every type-III form $q_{E_i}$ has rank two, including in the nonnormal case; closedness of the rank-at-most-two locus gives $\operatorname{rank}q_\alpha\le2$. This proves (4).
 
-If the locus in (4) is empty, all type-III contractions are finite even when some other nonzero nef classes are Chern-null. This is stronger than requiring global strict Chern positivity, but it is still a fixed-model statement. No rationality or semiampleness of an arbitrary limit in (4) follows merely from the sector argument.
+If the locus in (4) is empty, $\mathcal F$ is finite even when some other nonzero nef classes are Chern-null. An assertion about all type-III contractions additionally requires (G) for the remaining family, or its independent finiteness. No rationality or semiampleness of an arbitrary limit in (4) follows merely from the sector argument.

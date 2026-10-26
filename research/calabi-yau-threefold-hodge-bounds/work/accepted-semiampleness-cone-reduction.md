@@ -1,6 +1,6 @@
 # Accepted semiampleness and the nef-cone alternative
 
-Date: 2026-10-22. Status: a new consequence of the accepted numerical-semiampleness input and the existing deductions of this unit, pending independent review. The unchanged arithmetic-density and divisorial-finiteness arguments are used provisionally, without a new audit. This note does not prove the unrestricted Hodge bound.
+Date: 2026-10-22; scope corrected 2026-10-27. Status: a consequence of the accepted numerical-semiampleness input, conditional on the stated finiteness of primitive divisorial contractions, pending independent review. The unrestricted Type III finiteness argument has an uncovered vertically nonnormal branch, as recorded in [the corrected contraction theorem](infinite-contraction-fibration.md). The arithmetic-density and finite-hyperplane arguments remain in their stated scope. This note does not prove the unrestricted Hodge bound.
 
 ## Result
 
@@ -10,6 +10,8 @@ $$
 V=N^1(X)_{\mathbf R},\qquad C=\operatorname{Nef}(X),\qquad F(D)=D^3.
 $$
 
+Assume additionally that this fixed $X$ has only finitely many primitive Type III contractions. Together with the retained Type II finiteness input, this gives finitely many primitive divisorial walls. A sufficient hypothesis is the linear negative-cube growth condition in [the corrected infinite-contraction theorem](infinite-contraction-fibration.md); its covered normal, specified semismooth conic and exact Brown–Wemyss-germ families satisfy that condition. The hypotheses of this paragraph apply to the equivalence, the small-wall accumulation statement and their high-rank consequences below.
+
 Under the accepted numerical-semiampleness theorem, if $\rho(X)\ge19$, the following three conditions are equivalent.
 
 1. There are only finitely many primitive small extremal contractions on this fixed $X$.
@@ -18,7 +20,7 @@ Under the accepted numerical-semiampleness theorem, if $\rho(X)\ge19$, the follo
 
 More precisely, if $0\ne\alpha\in C$ and $\alpha^3=0$, then every neighbourhood of its ray meets infinitely many distinct walls of primitive small contractions. Such a ray is necessarily irrational. Neither $c_2(X)\alpha>0$ nor any global strict positivity of $c_2(X)$ is needed.
 
-The new point is the Chern-free conclusion and its finite-small-contraction equivalence. The consequence
+The conclusion and its finite-small-contraction equivalence do not require positive Chern pairing, but do require the divisorial-finiteness hypothesis above. In that scope, the consequence
 
 $$
 \rho(X)>40\quad\text{and no small contraction}
@@ -57,7 +59,7 @@ The following deductions are used in their existing scope.
 
 * [high-rank-cubic-boundary.md](high-rank-cubic-boundary.md) proves that, for $\rho\ge19$, rational zeros of the actual intersection cubic are dense near every nonzero smooth real zero. The argument includes a geometrically reducible cubic, and its nonconicality comes from Hodge index. Its primary arithmetic source is [Swarbrick Jones, Theorem A](https://msp.org/ant/2013/7-6/ant-v7-n6-p03-p.pdf).
 * The same note records local rational polyhedrality of the nef cone away from $F=0$, contractibility of big nef faces, and a local face lemma producing a rational nef null class whenever $C$ is locally rational polyhedral at a nonzero null class. The geometric source is [Nikulin–Shokurov, version 2, §4.1](https://arxiv.org/pdf/alg-geom/9401010v2).
-* [infinite-contraction-fibration.md](infinite-contraction-fibration.md) proves that infinitely many primitive type-III contractions on a fixed strict smooth $X$ force a proper fibration. Together with the existing type-II finiteness input, every nonfibred fixed $X$ has only finitely many primitive divisorial contractions. This is a derived result of the unit; the present theorem inherits its provisional status.
+* [infinite-contraction-fibration.md](infinite-contraction-fibration.md) proves the required Type III finiteness under its linear negative-cube growth hypothesis. Without such a covering hypothesis, an infinite family of vertically nonnormal divisors with unbounded negative-cube ratio remains open. The present theorem assumes the needed finiteness explicitly; the Type II input remains unchanged.
 
 The two appearances of positive Chern pairing in the earlier wall-accumulation argument only guaranteed semiampleness of a rational nef null class. Implication (2) now supplies that conclusion everywhere, including the entire Chern-null face.
 
@@ -69,7 +71,7 @@ First, the big nef boundary points are dense in the local boundary $\partial C$.
 
 Second, suppose only finitely many primitive birational walls meet a sufficiently small neighbourhood of $\alpha$. Each nearby big nef boundary point lies in one of their rational supporting hyperplanes. Density places the whole local boundary in this finite union. The finite-hyperplane convexity argument of [chern-null-polyhedral-reduction.md](chern-null-polyhedral-reduction.md) then makes $C$ locally rational polyhedral there. The local face lemma supplies a nonzero rational $\beta\in C$ with $\beta^3=0$, again contradicting (3).
 
-Thus every such neighbourhood meets infinitely many primitive birational walls. Only finitely many on this fixed $X$ are divisorial, so infinitely many are small. The statement applies also when $\alpha$ itself is a singular point of the projective intersection cubic: a smooth point is needed only in a hypothetical open boundary patch, not at the selected ray.
+Thus every such neighbourhood meets infinitely many primitive birational walls. By the added hypothesis, only finitely many on this fixed $X$ are divisorial, so infinitely many are small. Without that hypothesis, this proof gives birational-wall accumulation without identifying infinitely many of those walls as small. The statement applies also when $\alpha$ itself is a singular point of the projective intersection cubic: a smooth point is needed only in a hypothetical open boundary patch, not at the selected ray.
 
 ## Equivalence
 
@@ -101,7 +103,7 @@ In particular, no additional formal inequality $c_2(X)D\ge0$ is needed to close 
 
 If $\rho>40$ and no small contraction exists, condition 1 holds. The equivalence gives positive cube for every nonzero real nef class. This contradicts the real nef-null alternative in [Nikulin–Shokurov, version 2, Theorem 0.1](https://arxiv.org/pdf/alg-geom/9401010v2#page=2), and proves (1). The threshold here is the revised PDF's $40$, not the earlier $93$ retained on the abstract landing page.
 
-More generally, every nonfibred $X$ with $\rho>40$ belongs to exactly one of the following alternatives.
+More generally, every nonfibred $X$ with $\rho>40$ satisfying the divisorial-finiteness hypothesis belongs to exactly one of the following alternatives.
 
 * Its nef cone is rational polyhedral, every nonzero real nef class is big, and it has a finite nonempty collection of primitive small contractions.
 * Its nef cone is not rational polyhedral, it has at least one nonzero real nef null class, and every neighbourhood of every such ray meets infinitely many primitive small walls.
@@ -112,7 +114,7 @@ The nonemptiness of the finite collection in the first alternative is the Nikuli
 
 The accepted input removes every nonzero rational nef null class from every nonfibred model. Together with [geometric-reduction.md](geometric-reduction.md), a hypothetical unbounded Hodge sequence may still be taken simply connected and outside the deformation-and-birational saturation of the bounded fibred class. On every permitted smooth model of every member, all nonzero rational nef classes are big.
 
-For an unbounded-rank subsequence, the two alternatives above now isolate the remaining contraction geometry. In the nonpolyhedral alternative, the entire local accumulation obstruction comes from actual small contractions, and their null limiting rays are irrational. In the polyhedral alternative, there are finitely many small contractions on each fixed model, but neither their number across the sequence nor their smoothing behavior is controlled.
+For an unbounded-rank subsequence satisfying the divisorial-finiteness hypothesis on each model, the two alternatives above isolate the remaining contraction geometry. In the nonpolyhedral alternative, infinitely many actual small walls accumulate, and their null limiting rays are irrational. In the polyhedral alternative, there are finitely many small contractions on each fixed model, but neither their number across the sequence nor their smoothing behavior is controlled. Outside this scope, the vertically nonnormal divisorial accumulation branch must also be retained.
 
 A separate bounded-rank subsequence may still have $e(X)\to-\infty$, since
 

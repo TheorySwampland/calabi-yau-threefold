@@ -1,6 +1,6 @@
 # A bounded-Chern section-atomic selector
 
-Date: 2026-10-25. Status: new geometric reduction, pending separate mathematical review. The actual even-scroll cover's original polarization is section-atomic outside the accepted fibred and bounded-volume branches: every failure produces a movable pencil of volume at most twelve on a nef endpoint. This retains its involution, small ample model, birational first map, and Chern pairing at most thirty-six. Separately, pseudoeffective Chern nonnegativity gives a general cap-preserving atomic selector after at most eighteen flops; that selector is small above volume 138 and birational above volume 2197. Neither argument requires an unrestricted minimum on the cover.
+Date: 2026-10-25. Scope update: 2026-10-27. Status: geometric reduction, pending separate mathematical review. The actual even-scroll cover's original polarization is section-atomic outside the accepted fibred and bounded-volume branches: every failure produces a movable pencil of volume at most twelve on a nef endpoint. This retains its involution, small ample model, birational first map, and Chern pairing at most thirty-six, independently of the Type III source correction. Separately, assumed pseudoeffective Chern nonnegativity gives a general cap-preserving atomic selector after at most eighteen flops; the old $V>8751$ derivation of that assumption requires the corrected negative-prime endpoint coverage. That selector is small above volume 138 and birational above volume 2197. Neither argument requires an unrestricted minimum on the cover.
 
 ## The actual cover is atomic outside a bounded branch
 
@@ -52,7 +52,7 @@ L^3=2V,\qquad m=c_2(U)L\le36.
 \tag{1}
 $$
 
-Its full-ring ample model is small, $e(U)\equiv2\pmod4$, and every prime has $L^2$-degree at least $r-3$. Assume $V>8751$, so the [negative-prime degree theorem](small-polarization-negative-prime-degree-bound.md) gives
+Its full-ring ample model is small, $e(U)\equiv2\pmod4$, and every prime has $L^2$-degree at least $r-3$. For this general construction, assume pseudoeffective Chern nonnegativity:
 
 $$
 c_2(U)D\ge0\qquad
@@ -60,7 +60,7 @@ c_2(U)D\ge0\qquad
 \tag{2}
 $$
 
-The same argument applies whenever (2) is available; in particular the cases $m=4,8$ already have it throughout $V\ge730$.
+The [corrected negative-prime degree theorem](small-polarization-negative-prime-degree-bound.md) supplies (2) when $V>8751$ and its endpoint condition covers every negative-Chern prime on this carried model. Under the same covering condition, $m=4,8$ already give (2) throughout $V\ge730$. The threshold alone does not exclude an arbitrary uncovered vertically nonnormal endpoint. The construction below applies whenever (2) is independently available; the leading eigenspace proof of (A4) does not require it.
 
 More generally, the effective-subtraction construction below only needs a smooth strict Calabi–Yau threefold with no fibred smooth birational model, an integral nef-big $L$ with small ample model and $h^0(L)\ge2$, Chern degree at most thirty-six, and (2). In that setting its volume conclusion reads $v\le L^3$. The Euler-characteristic hypothesis is used later only to exclude a zero Chern pairing on a small endpoint.
 
@@ -293,7 +293,7 @@ Both hold throughout $v\ge2198$. The complete system $|A|$ therefore separates e
 
 If the constructed $v\le2197$, the integral big movable volume bound gives the accepted [birational and Hodge-bounded saturation](movable-volume-saturation.md#result). If the original source has $V\le8751$, its own integral minimum volume already gives such a bounded branch. The separately bounded fibred branch is also preserved through the [Hodge transfer](even-scroll-cover-reduction.md#euler-parity-and-hodge-transfer).
 
-The general construction therefore gives an actual smooth representative and a polarization satisfying all of (3)–(5), with $v\ge2198$ and $2\le c\le36$, outside its bounded branches. For the actual even-scroll cover, (A4) is stronger: it retains the original $L$ and all its equivariant data throughout $V\ge730$, outside the fibred and volume-at-most-twelve branches. Its birationality and smallness already hold by the original cover theorems, so this special conclusion does not wait for $v\ge2198$. In either construction, atomicity excludes every nonzero rank-at-most-four quadratic relation by the factorization argument in [section atomicity and deformation transport](section-atomicity-deformation-transport.md#low-rank-relation-transport).
+Under its explicit assumption (2), the general construction gives an actual smooth representative and a polarization satisfying all of (3)–(5), with $v\ge2198$ and $2\le c\le36$, outside its bounded branches. For the actual even-scroll cover, the independent (A4) is stronger: it retains the original $L$ and all its equivariant data throughout $V\ge730$, outside the fibred and volume-at-most-twelve branches. Its birationality and smallness already hold by the original cover theorems, so this special conclusion needs neither (2) nor $v\ge2198$. In either construction, atomicity excludes every nonzero rank-at-most-four quadratic relation by the factorization argument in [section atomicity and deformation transport](section-atomicity-deformation-transport.md#low-rank-relation-transport).
 
 No claim identifies $v$ with the unrestricted movable-volume minimum. The complete system can still have a base curve, and a small ample model can still have isolated singularities. The reduction supplies bounded Chern degree, section atomicity, a birational first map, and a small full-ring model simultaneously; it does not yet bound the remaining volume or Hodge numbers.
 

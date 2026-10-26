@@ -1,6 +1,6 @@
 # Section geometry of a minimal Chern class
 
-Date: 2026-10-22. Status: new deductions from the accepted smooth movable termination, Chern envelope, prime-divisor floor and nef-volume equality criterion. Unchanged inputs are used without a new audit. The result supplies uniform bounded-volume branches for an actual Chern-minimizing divisor, but does not bound its Chern degree in the remaining branch.
+Date: 2026-10-22. Scope corrected: 2026-10-27. Status: deductions from smooth movable termination, the Chern envelope and nef-volume equality, pending separate review. The bounded-volume alternatives and existence of a negative-Chern fixed prime remain unchanged. Restricting that prime's Chern degree to $\{-6,-4,-2\}$ requires an additional floor after [the Type III source correction](pseudoeffective-chern-flop-bound.md#the-prime-divisor-chern-floor).
 
 ## Result
 
@@ -23,7 +23,7 @@ The complete system of $L$ has the following alternatives.
 
 * If $h^0(Y,L)=1$, then $L^3\le5$.
 * If $|L|$ has no fixed divisor and is composed with a pencil, then $h^0(Y,L)=2$ and $L^3\le11$.
-* If $|L|$ has a nonzero fixed divisor and $h^0(Y,L)\ge2$, some fixed prime $E$ has $c_2(Y)E\in\{-6,-4,-2\}$.
+* If $|L|$ has a nonzero fixed divisor and $h^0(Y,L)\ge2$, some fixed prime $E$ has $c_2(Y)E<0$. If every negative-Chern fixed prime satisfies $c_2(Y)E\ge-6$, its value lies in $\{-6,-4,-2\}$.
 * Otherwise $|L|$ has no fixed divisor and its rational map has image of dimension at least two.
 
 The first two alternatives give the existing bounded-volume, hence birational and Hodge-bounded, branch. More generally, $h^0(Y,L)\le2$ already implies $L^3\le11$, whether or not the system has a fixed part. The last two alternatives are the remaining geometric issue; the result does not assert that either is impossible.
@@ -98,18 +98,18 @@ This equality is a consequence of (6) and the section identity; removing the fix
 
 Since $L-M=N$ is effective, volume monotonicity and (7) show that the volume is constant on the segment from $M$ to $L$. Both endpoints are nef and big. The equality case of nef-volume concavity, used in [chern-movable-escape.md](chern-movable-escape.md), implies that they are numerically proportional. Their equal cubes then give $M\equiv L$. A nonzero effective divisor cannot be numerically trivial, since its intersection with the square of an ample divisor is positive. Hence $N=0$.
 
-Consequently, a nonzero fixed part must contain a prime with negative Chern degree. The accepted [prime-divisor Chern floor](pseudoeffective-chern-flop-bound.md#the-prime-divisor-chern-floor) and parity give
+Consequently, a nonzero fixed part must contain a prime with negative Chern degree. Parity gives the unconditional conclusion
 
 $$
 \boxed{N\ne0\Longrightarrow
 \text{some prime }E\subset\operatorname{Supp}N
-\text{ has }c_2(Y)E\in\{-6,-4,-2\}.}
+\text{ has }c_2(Y)E\in2\mathbf Z_{<0}.}
 \tag{8}
 $$
 
-Such an $E$ is not a closed movable class, because the Chern functional is nonnegative on that cone. In particular, it has no movable multiple. Equation (8) selects an actual nonmovable prime from the minimal system; it does not turn that prime into the desired movable selector.
+Such an $E$ is not a closed movable class, because the Chern functional is nonnegative on that cone. In particular, it has no movable multiple. Equation (8) selects an actual nonmovable prime from the minimal system; it does not turn that prime into the desired movable selector. If the floor $c_2(Y)E\ge-6$ is available for the selected prime, its value belongs to $\{-6,-4,-2\}$. The [corrected floor proof](pseudoeffective-chern-flop-bound.md#the-prime-divisor-chern-floor) covers its specified endpoint class, but arbitrary vertically nonnormal Type III endpoints remain untreated.
 
-If the Chern functional is nonnegative on the entire pseudoeffective cone, this fixed-part alternative is excluded. A sufficient condition is divisibility greater than six on $Y$, by the accepted prime-floor argument. The intrinsic minimum $m$ itself is not that divisibility, so the condition cannot be inferred merely from $m>6$.
+If the Chern functional is nonnegative on the entire pseudoeffective cone, this fixed-part alternative is excluded. Divisibility greater than six is sufficient only together with the prime-floor hypothesis on $Y$, as stated in [the corrected divisibility argument](integral-movable-chern-selection.md#divisibility-and-the-prime-floor). The intrinsic minimum $m$ itself is not that divisibility, so the condition cannot be inferred merely from $m>6$.
 
 ## A complete pencil has bounded volume
 
@@ -146,13 +146,13 @@ This argument does not claim that the rational pencil is a morphism on a smooth 
 
 ## Remaining geometric requirement
 
-Global positive Chern minimization gives a primitive semigroup atom, but the cubic Riemann–Roch congruence does not bound its section count. The complete system improves the reduction: a small section count or a fixed-divisor-free pencil gives an absolute volume bound, while a fixed divisor forces one of the three possible negative prime Chern degrees in (8).
+Global positive Chern minimization gives a primitive semigroup atom, but the cubic Riemann–Roch congruence does not bound its section count. The complete system improves the reduction: a small section count or a fixed-divisor-free pencil gives an absolute volume bound, while a fixed divisor forces a negative-Chern prime by (8). The further three-value list is conditional on its floor.
 
 The follow-up [nef-big-pencil-map-bound.md](nef-big-pencil-map-bound.md) narrows the case without fixed divisors: surface image with a **smooth general section** gives a fibred smooth flop model or $L^3\le53$, while a generically finite complete map of degree at least seven gives $L^3\le119$. The remaining map cases have singular general sections or degree at most six.
 
-[negative-chern-prime-short-path.md](negative-chern-prime-short-path.md) restricts a negative prime to four numerical triples and at most two flops before primitive divisorial contraction. These steps can preserve the nef minimizer except for the single tuple $(E\eta,L\eta,N,K)=(-2,1,1,1)$ from the nonnormal cube-one prime. A primitive type-II prime of degree seven or eight cannot alone support the entire fixed divisor, at any multiplicity; one fixed plane instead gives the actual exchange $(L^3,m)\mapsto(L^3-1,m+2)$.
+[negative-chern-prime-short-path.md](negative-chern-prime-short-path.md) restricts a negative prime to four numerical triples and at most two flops only under its specified endpoint hypothesis. Under that hypothesis for the minimizer-directed program, the steps can preserve the nef minimizer except for the tuple $(E\eta,L\eta,N,K)=(-2,1,1,1)$ from the nonnormal cube-one prime. Independently, an already primitive type-II prime of degree seven or eight cannot alone support the entire fixed divisor, at any multiplicity; one fixed plane gives the exchange $(L^3,m)\mapsto(L^3-1,m+2)$.
 
-Multiple fixed supports, higher plane multiplicity, rational type-III endpoints and the nonnormal cube-one exception remain alongside the map cases just specified. No absolute integral selector, high-rank exclusion, or counterexample to the original Hodge statement is obtained.
+Multiple fixed supports, higher plane multiplicity, rational type-III endpoints, the nonnormal cube-one exception and the unclassified vertically nonnormal endpoint remain alongside the map cases just specified. No absolute integral selector, high-rank exclusion, or counterexample to the original Hodge statement is obtained.
 
 ## Follow-up
 

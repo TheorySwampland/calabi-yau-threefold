@@ -1,10 +1,10 @@
 # A short path for a negative-Chern fixed prime
 
-Date: 2026-10-22. Status: new deductions from the accepted prime Chern floor, smooth flop formula, actual nef fan and primitive contraction classification. Unchanged inputs are used provisionally without a new audit. The result gives bounded local geometry for the negative-prime branch of Chern minimization, including an exclusion for a fixed part supported on one type-II prime. It does not supply an absolute movable Chern selector.
+Date: 2026-10-22. Scope corrected: 2026-10-27. Status: the numerical list and short path are conditional on the endpoint hypothesis below, after the [Type III source correction](pseudoeffective-chern-flop-bound.md#the-prime-divisor-chern-floor). The restriction and fixed-part calculations for an already exposed primitive type-II prime remain independent of that hypothesis. No absolute movable Chern selector is supplied.
 
 ## Result
 
-Let $X$ be a smooth strict projective Calabi–Yau threefold and $E$ a prime divisor with $c_2(X)E<0$. Its possible numerical pairs are restricted to
+Let $X$ be a smooth strict projective Calabi–Yau threefold and $E$ a prime divisor with $c_2(X)E<0$. Impose the following **endpoint hypothesis** for the programs used in the first two parts of this note: every primitive endpoint reached by the chosen strictly $E$-negative program, including a program directed by $L+E$ when used below, is type II, normal type III, or has the full smooth-centre semismooth double-cover conic geometry of [the corrected nonnormal formula](nonnormal-type-iii-budget.md#geometric-setup). Under this hypothesis its possible numerical pairs are restricted to
 
 $$
 \boxed{
@@ -13,9 +13,9 @@ $$
 \tag{1}
 $$
 
-An actual $E$-negative program reaches a primitive divisorial contraction after at most two smooth flops. Its exceptional surface is either a degree-seven, degree-eight or degree-nine type-II surface, or a rational type-III surface of cube seven or eight. The case $(1,-2,0)$ reaches a plane in one flop with cubic correction eight and Chern decrease four; its normalization is rational, while $h^1(\mathcal O_E)=1$, so $E$ is nonnormal.
+Such an actual $E$-negative program reaches a primitive divisorial contraction after at most two smooth flops. Its exceptional surface is either a degree-seven, degree-eight or degree-nine type-II surface, or a rational type-III surface of cube seven or eight in the specified endpoint class. The case $(1,-2,0)$ reaches a plane in one flop with cubic correction eight and Chern decrease four; its normalization is rational, while $h^1(\mathcal O_E)=1$, so $E$ is nonnormal. An arbitrary vertically nonnormal Type III endpoint is not covered, and neither the exhaustive list nor the two-flop bound has been established for that branch.
 
-Now work in the nonfibred residual with $\rho>36$, and let $L$ be an integral nef big divisor realizing the global positive integral movable Chern minimum $m=\kappa(L)$, as in [minimal-chern-section-reduction.md](minimal-chern-section-reduction.md). For a negative-Chern prime $E$ on this model, the short program can preserve nefness of $L$ and its Chern minimum throughout, with just one possible exception:
+Now work in the nonfibred residual with $\rho>36$, and let $L$ be an integral nef big divisor realizing the global positive integral movable Chern minimum $m=\kappa(L)$, as in [minimal-chern-section-reduction.md](minimal-chern-section-reduction.md). For a negative-Chern prime $E$ satisfying the endpoint hypothesis for the $L+E$-directed program, that short program can preserve nefness of $L$ and its Chern minimum throughout, with just one possible exception:
 
 $$
 (E\eta,L\eta,N,K)=(-2,1,1,1).
@@ -32,7 +32,7 @@ On a model where $L$ is still a minimizer and $E$ is primitive type II, write $d
 | $8$ | $0,\frac12$ | $0,2$ |
 | $9$ | $0,\frac13,\frac23$ | $0,1,4$ |
 
-Finally suppose that the **entire fixed divisor** of $|L|$ is $rE$, with $r\ge1$, $h^0(L)\ge2$, and $E$ primitive type II with negative Chern degree.
+Finally suppose that the **entire fixed divisor** of $|L|$ is $rE$, with $r\ge1$, $h^0(L)\ge2$, and $E$ already primitive type II with negative Chern degree. The following conclusions use this actual type-II geometry and the closed-movable program for the moving part; they require no floor for arbitrary Type III primes.
 
 * Degrees seven and eight are impossible, for every multiplicity $r$.
 * If $r=1$, the only remaining possibility is a plane with $L|_E\equiv0$. Removing it and performing one negative flop with a single weighted intersection two produces an actual nef big divisor $M'$ with
@@ -47,13 +47,13 @@ Thus this remaining one-plane case gives an explicit integral exchange of volume
 
 ## The negative-prime program
 
-The accepted [prime-divisor floor and directed program](pseudoeffective-chern-flop-bound.md) give $c_2E\ge-6$ on every smooth model. Chern parity therefore writes the initial value as
+Run the terminating effective $(K_X+\epsilon E)$ program for sufficiently small positive rational $\epsilon$. Before $E$ is contracted, every step is a smooth flop; a different exceptional prime cannot be swept by $E$-negative curves. The program cannot end with $E$ nef because its Chern evaluation stays negative. The endpoint hypothesis supplies the terminal bound $c_2(X_*)E_*\ge-6$ from the [corrected floor proof](pseudoeffective-chern-flop-bound.md). The smooth flop formula makes earlier values at least the terminal value, so Chern parity writes the initial value as
 
 $$
 c_2(X)E=-2k,\qquad k\in\{1,2,3\}.
 $$
 
-Run a strictly $E$-negative program. Before $E$ is contracted, every step is a smooth flop; a different exceptional prime cannot be swept by $E$-negative curves. The program cannot end with $E$ nef because its Chern evaluation stays negative. Hence it ends with a primitive divisorial contraction of its transform.
+Thus the needed floor follows for this program from its stated endpoint geometry. It is not being asserted for all primes on all smooth models.
 
 For each negative flop, expand the nonnegative integral multiplicities in the smooth formula as repetition, and put $a_i=d(-E\eta)>0$ for the resulting positive integers. The total Chern and cube changes are
 
@@ -66,11 +66,11 @@ $$
 
 Each actual small step contributes at least one to $S$, giving the bound of two flops.
 
-At the divisorial endpoint, negative Chern degree forces one of the following cases.
+Within the endpoint hypothesis, negative Chern degree forces one of the following cases.
 
 * Type II has $\chi(\mathcal O_{E_*})=1$ and $c_2E_*=12-2E_*^3$, so $E_*^3\in\{7,8,9\}$.
 * Normal type III has base genus zero and zero or one blowup in its crepant ruled-surface resolution, so $E_*^3\in\{8,7\}$ and $\chi(\mathcal O_{E_*})=1$.
-* Nonnormal type III has both base genera zero. The formulas $E_*^3=7-3g'-4g$ and $c_2E_*=6g'-4g-2$ give $E_*^3=7$ and $\chi(\mathcal O_{E_*})=1$.
+* The specified semismooth nonnormal conic type III case has both base genera zero. Its formulas $E_*^3=7-3g'-4g$ and $c_2E_*=6g'-4g-2$ give $E_*^3=7$ and $\chi(\mathcal O_{E_*})=1$.
 
 These are precisely the classification inputs recorded in [pseudoeffective-chern-flop-bound.md](pseudoeffective-chern-flop-bound.md), [smooth-cubic-type-iii-finiteness.md](smooth-cubic-type-iii-finiteness.md#geometric-input) and [nonnormal-type-iii-budget.md](nonnormal-type-iii-budget.md#geometric-setup).
 
@@ -147,7 +147,7 @@ $$
 
 Writing $a=qd$, one has $0\le a<d$ and $d\mid a^2$. This yields exactly the restriction table in the result. In degree eight, the value $q=1/2$ cannot occur on $\mathbb F_1$, since its $(-1)$-curve has anticanonical degree one and $L$ is Cartier.
 
-There is a comparable null-curve conclusion for a primitive nonnormal rational type-III endpoint. In the notation of [nonnormal-type-iii-budget.md](nonnormal-type-iii-budget.md#rational-correction), its normalization is $\mathbb F_3$ with negative section $B$, ruling $F$, and
+There is a comparable null-curve conclusion for a primitive rational type-III endpoint with the explicit semismooth double-cover conic description. In the notation of [nonnormal-type-iii-budget.md](nonnormal-type-iii-budget.md#rational-correction), its normalization is $\mathbb F_3$ with negative section $B$, ruling $F$, and
 
 $$
 \nu^*L\equiv dB+(3d+2u)F,
@@ -232,8 +232,8 @@ For $d=9$ and $r=1$, (13) gives $S\le2$. The restriction table and (14) exclude 
 
 ## Remaining negative-prime issue
 
-The negative fixed prime selected by Chern minimization now lies within two flops of a short list of actual primitive contractions. Except for the explicit nonnormal cube-one step, these flops can preserve the minimizing nef class. The degree-seven and degree-eight type-II cases cannot alone support its complete fixed divisor, and a single fixed plane gives the exact exchange (3).
+Under the endpoint hypothesis, a negative fixed prime selected by Chern minimization lies within two flops of the stated list of actual primitive contractions. Except for the explicit nonnormal cube-one step, the $L+E$-directed flops can preserve the minimizing nef class when their endpoint is in that class. Independently, the already primitive degree-seven and degree-eight type-II cases cannot alone support the complete fixed divisor, and a single fixed plane gives the exact exchange (3).
 
-Several negative primes in the fixed part, higher plane multiplicity, rational type-III endpoints and the nonnormal cube-one exception are not excluded. The short path controls the selected prime, not the number of other primes or the Chern degree contributed by the moving part. It therefore supplies concrete local alternatives and some actual projective transitions, while leaving the absolute integral movable selection problem open.
+Several negative primes in the fixed part, higher plane multiplicity, rational type-III endpoints and the nonnormal cube-one exception are not excluded. There is also a newly explicit endpoint gap: the old smooth-centre classification does not cover every vertically nonnormal Type III contraction, so it does not establish the floor or short path there. The conditional short path controls the selected prime, not the number of other primes or the Chern degree contributed by the moving part.
 
-The [bounded-Chern volume-selector refinement](bounded-chern-volume-selector-fixed-prime.md) now proves anticanonical effectivity for every negative-Chern prime with $\chi(\mathcal O_E)=1$, without primitive exposure. It consequently excludes an entire fixed part $aE$ of cube seven or eight on any smooth nef model. For the cap-thirty-six selector, a single reduced remaining fixed prime has the exact exchange $(v,36)\mapsto(v-1,38)$. Multiple supports, higher multiplicities and identification with the unrestricted volume minimum remain outside this refinement.
+The [bounded-Chern volume-selector refinement](bounded-chern-volume-selector-fixed-prime.md) uses the numerical classification from this note, so its assertion for every negative-Chern prime with $\chi(\mathcal O_E)=1$ must retain the endpoint hypothesis unless its required numerical data are independently supplied. Its calculations for an explicitly given cube-seven or cube-eight fixed prime, and the stated plane exchange, should be read in that specified numerical scope. Multiple supports, higher multiplicities, the missing vertically nonnormal endpoint, and identification with the unrestricted volume minimum remain outside this refinement.

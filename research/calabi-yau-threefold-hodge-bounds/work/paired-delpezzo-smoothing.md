@@ -1,6 +1,6 @@
 # Smoothing a paired del Pezzo contraction of low degree
 
-Date: 2026-10-14. Status: a new deduction, pending independent review. This note treats a projective contraction whose entire exceptional locus is one normal Gorenstein del Pezzo surface. It does not assume that the contraction is primitive. It therefore applies to a single paired type-III contraction in [the active-facet reduction](chern-null-active-facet.md).
+Date: 2026-10-14. Scope corrected: 2026-10-27. Status: a deduction, pending independent review. This note treats a projective contraction whose entire exceptional locus is one normal Gorenstein del Pezzo surface. It does not assume that the contraction is primitive. It applies to a single paired type-III contraction in [the active-facet reduction](chern-null-active-facet.md) when the paired prime is known to be normal with Du Val singularities. The active-facet calculation no longer establishes normality for every pair, so that application retains an explicit normality hypothesis.
 
 ## Result
 
@@ -35,7 +35,7 @@ For smooth $E$, the values are explicit:
 
 The last two columns use relative Picard number two. They must not be replaced by the primitive-contraction values.
 
-The degree-eight case behaves differently. Its local germ is smoothable, but a single paired contraction is globally nonsmoothable; see [the degree-eight obstruction](degree-eight-ruling-obstruction.md). Consequently the four possibilities in the active-facet reduction cannot all be removed by smoothing one exceptional surface at a time.
+The normal degree-eight case behaves differently. Its local germ is smoothable, but a single normal paired contraction is globally nonsmoothable; see [the degree-eight obstruction](degree-eight-ruling-obstruction.md). Consequently even the normal paired possibilities cannot all be removed by smoothing one exceptional surface at a time. This theorem gives no smoothing assertion for a paired prime whose normality has not been established.
 
 ## Local equation without primitivity
 

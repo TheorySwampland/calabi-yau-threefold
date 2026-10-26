@@ -1,10 +1,12 @@
 # Rational nonnormal type-III obstruction
 
-Date: 2026-10-16. Status: new exploration result, pending independent mathematical review. The calculation concerns the formal neighbourhood of the exceptional image curve and proves nonsmoothability on every projective smoothing component. It does not identify the entire global deformation germ of the compact target.
+Date: 2026-10-16; scope corrected 2026-10-27. Status: new exploration result, pending independent mathematical review. The calculation concerns the explicit smooth-centre rational nonnormal conic geometry below and proves nonsmoothability on every projective smoothing component in that scope. It does not identify the entire global deformation germ of the compact target or classify arbitrary nonnormal primitive divisors.
 
 ## Statement
 
-Let $f:X\to Y$ be a primitive type-III contraction from a smooth projective strict Calabi–Yau threefold. Suppose its exceptional divisor is nonnormal and its normalization is ruled over a rational curve. Then the image curve is $C\simeq\mathbf P^1$, the normalization cover has two branch points, and $E\simeq\overline F_{3;2}$ with $E^3=7$.
+Let $f:X\to Y$ be a primitive type-III contraction from a smooth projective strict Calabi–Yau threefold in the explicit smooth-centre nonnormal conic scope of [the conductor theorem](nonnormal-type-iii-conductor.md#result). Thus $f$ is the ordinary blowup of a smooth centre, $E\to C$ is a flat plane-conic bundle with generic geometric fibre a line pair, and its normalization and conductor have the geometry stated below. Suppose the normalization is ruled over a rational curve. Then $C\simeq\mathbf P^1$, the normalization cover has two branch points, and $E\simeq\overline F_{3;2}$ with $E^3=7$.
+
+Nonnormality and a rational normalized ruling alone do not supply these hypotheses. [Brown–Wemyss, Proposition 9.14 and Remark 9.17](https://arxiv.org/pdf/2610.31073#page=50) invalidate the unrestricted smooth-centre classification through a local algebraic blowup; no compact realization is asserted there.
 
 The formal neighbourhood $\widehat Y_C$ has a miniversal formal deformation with base
 
@@ -19,13 +21,13 @@ The formal neighbourhood $\widehat Y_C$ has a miniversal formal deformation with
 
 Every deformation over a reduced formal base retains a singular curve. In particular, $Y$ has no projective smoothing, on any component of its deformation space.
 
-Together with [nonnormal type-III conductor and smoothing](nonnormal-type-iii-conductor.md), this removes the rational nonnormal degree-seven residual from the primitive type-III transition problem. The previous result already gives positive gain on every component when the normalization curve has larger genus than the image curve, and deformation equivalence on every smoothing component in the remaining elliptic étale case.
+Together with [nonnormal type-III conductor and smoothing](nonnormal-type-iii-conductor.md), this removes the rational degree-seven residual within the standard nonnormal conic scope. The previous result gives positive gain on every component when the normalization curve has larger genus than the image curve, and deformation equivalence in its elliptic étale case. These statements do not exhaust singular-centre primitive Type III contractions.
 
 ## Geometric input
 
 The normalization is $S\simeq\mathbf F_3$. Its conductor is the negative section, mapping two-to-one to the smooth double curve of $E$, which in turn maps isomorphically to $C$. The cover of $C$ has two simple branch points, corresponding to the two double-line fibres of $E\to C$. Elsewhere the conic fibres are pairs of lines. The target has generic transversal $A_2$ singularities, and $f$ is the blowup of the reduced curve $C$.
 
-The normalization, double cover, and exceptional surface are the rational nonnormal case of [Wilson, *Symplectic Deformations of Calabi–Yau Threefolds*, §4, p. 22](https://arxiv.org/pdf/alg-geom/9707007#page=22). The blowup and hypersurface presentation are used in [Gross, *Primitive Calabi–Yau Threefolds*, proof of Theorem 1.4, pp. 7–8](https://arxiv.org/pdf/alg-geom/9512002#page=7). [Gross, Example 1.5, p. 11](https://arxiv.org/pdf/alg-geom/9512002#page=11) confirms that this exceptional geometry is genuine.
+The normalization, double cover, and exceptional surface are the specific rational nonnormal conic case in [Wilson, *Symplectic Deformations of Calabi–Yau Threefolds*, §4, p. 22](https://arxiv.org/pdf/alg-geom/9707007#page=22). The assumed blowup and hypersurface presentation are used in [Gross, *Primitive Calabi–Yau Threefolds*, proof of Theorem 1.4, pp. 7–8](https://arxiv.org/pdf/alg-geom/9512002#page=7). [Gross, Example 1.5, p. 11](https://arxiv.org/pdf/alg-geom/9512002#page=11) confirms that this exceptional geometry is genuine, without making it an exhaustive nonnormal classification.
 
 No global deformation is inferred from Wilson's smoothing of a neighbourhood of $E$ or from the almost-complex patching used for his Gromov–Witten calculation.
 

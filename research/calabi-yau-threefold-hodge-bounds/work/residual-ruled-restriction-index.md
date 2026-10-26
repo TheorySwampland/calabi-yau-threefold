@@ -1,10 +1,10 @@
 # Restriction index of a residual ruled divisor
 
-Date: 2026-10-23. Status: new calculation of the actual integral restriction image of a primitive residual type-III divisor. Relative primitivity bounds the fibre-direction index, but does not identify the independent degree index along its rational centre. No bound for that second index or for the minimum volume is proved.
+Date: 2026-10-23. Scope corrected: 2026-10-27. Status: calculation of the actual integral restriction image in the normal rational degree-seven/eight case and the explicit semismooth nonnormal degree-seven conic case. The three models are not asserted to exhaust arbitrary vertically nonnormal type-III endpoints. Relative primitivity bounds the fibre-direction index, but does not identify the independent degree index along the rational centre. No bound for that second index or for the minimum volume is proved.
 
 ## Setup
 
-Let $X$ be a smooth strict projective Calabi–Yau threefold and let $g:X\to Z$ be a primitive type-III contraction with rational exceptional divisor $E$ and centre $C\simeq\mathbf P^1$. Assume $E^3=7$ or $8$. Let $H$ be a nef integral divisor pulled back from an ample model through which $g$ factors, with
+Let $X$ be a smooth strict projective Calabi–Yau threefold and let $g:X\to Z$ be a primitive type-III contraction with rational exceptional divisor $E$ and centre $C\simeq\mathbf P^1$. Assume $E^3=7$ or $8$. If $E$ is nonnormal, assume additionally the full semismooth smooth-centre double-cover conic geometry of [the conic setup](nonnormal-type-iii-budget.md#geometric-setup); in this case $E^3=7$. Let $H$ be a nef integral divisor pulled back from an ample model through which $g$ factors, with
 
 $$
 H|_E=p^*\mathcal O_C(a),\qquad a>0,
@@ -15,7 +15,7 @@ where $p=g|_E$. In the high-volume actual-minimum branch, the established restri
 
 Write $R_E$ for the image of $\operatorname{Pic}(X)\to\operatorname{Pic}(E)$, or for its pullback to the normalization in the nonnormal case. Numerical and linear divisor equivalence agree on each smooth rational surface below. Adjunction puts $K_E$ in the restriction image, and (1) makes that image have rank two in all three cases.
 
-The surface classification used here is the rational residual classification recorded in [the normal degree-seven obstruction](degree-seven-type-iii-obstruction.md), [the finite smoothing reduction](finite-minimum-type-iii-smoothing.md), and [the nonnormal conductor calculation](nonnormal-type-iii-conductor.md). The calculations below concern the integral image, rather than merely its rational span.
+The surface descriptions used here are recorded in [the normal degree-seven obstruction](degree-seven-type-iii-obstruction.md), [the finite smoothing reduction](finite-minimum-type-iii-smoothing.md), and [the nonnormal conductor calculation](nonnormal-type-iii-conductor.md). The latter description is used only under the extra conic hypothesis, not as an exhaustive nonnormal classification. The calculations below concern the integral image, rather than merely its rational span.
 
 ## Normal degree seven
 
@@ -112,7 +112,7 @@ It therefore does not belong to the $H$-null curve cone. A possible global birat
 
 ## Nonnormal degree seven
 
-Let $\nu:S\to E$ be the normalization. The accepted conductor description gives
+Let $\nu:S\to E$ be the normalization. The conductor description under the explicit conic hypothesis gives
 
 $$
 S\simeq\mathbf F_3,\qquad B=s,
@@ -158,6 +158,6 @@ The integer $t$ in (4), (6), or (12) measures the smallest positive degree in th
 
 An integral divisor witnessing $t$ need not be effective, movable or nef. Its existence therefore does not supply a smaller admissible polarization. Conversely, primitivity of the contraction concerns its relative ray and relative Picard number; the primitive fibre-component assertions (5) and (12) do not force the image of ambient line bundles in the independent centre direction to be saturated.
 
-The [double-ruling theorem](chern-null-active-facet.md#double-ruling) also limits the alternate-ruling strategy. A degree-seven prime cannot support two distinct primitive type-III rays. In degree eight, two such rays force $E\simeq\mathbf P^1\times\mathbf P^1$. When that second ray actually exists, it gives the nonprimitive contraction to a point described in that theorem; the existence of one ruling does not establish the second global extremal ray.
+The [double-ruling theorem](chern-null-active-facet.md#double-ruling) also limits the alternate-ruling strategy. Its unrestricted degree list shows that a degree-seven prime cannot support two distinct primitive type-III rays. For a normal degree-eight prime, two such rays force $E\simeq\mathbf P^1\times\mathbf P^1$. The latter identification is not asserted for a vertical nonnormal prime outside the conic model. When a second ray actually exists, the numerical double-ruling theorem gives the nonprimitive contraction to a point; the existence of one ruling does not establish the second global extremal ray.
 
 Thus the exact integral restriction calculation isolates a remaining global requirement: bound $t$, or show that an ambient class with controlled centre restriction can be chosen in an appropriate movable cone. Neither implication follows from relative primitivity or the surface ruling alone, and neither is proved here. No uniform volume or Hodge bound is claimed.

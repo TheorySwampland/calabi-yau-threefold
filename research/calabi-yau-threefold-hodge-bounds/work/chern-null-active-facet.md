@@ -1,6 +1,6 @@
 # A Chern-null ray and its active divisorial facet
 
-Date: 2026-10-13. Status: a new deduction, pending independent review. The result identifies a necessary configuration for a nonsemiample rational Chern-null extremal nef ray when its active facets are big and divisorial. It does not prove nef abundance or exclude the resulting configuration.
+Date: 2026-10-13. Scope corrected: 2026-10-27. Status: a deduction with a narrowed normality conclusion, pending independent review. The Chern localization and repeated-prime count remain unchanged. The previous proof that every doubly ruled exceptional prime is normal used an exhaustive smooth-centre conic classification, invalidated by [Brown–Wemyss, Proposition 9.14 and Remark 9.17](https://arxiv.org/html/2610.31073v1#S9.SS4). Normality is retained below only with its additional geometric hypothesis. This note does not prove nef abundance or exclude the resulting configuration.
 
 ## Result
 
@@ -38,7 +38,7 @@ $$
 \tag{3a}
 $$
 
-Every exceptional prime supporting two primitive type-III contractions is a normal Gorenstein del Pezzo surface. If $k=E^3$, its two whole general fibre classes $f,g$ satisfy
+Every exceptional prime supporting two primitive type-III contractions is an integral Gorenstein del Pezzo surface; normality is not part of this unrestricted conclusion. If $k=E^3$, its two whole general fibre classes $f,g$ satisfy
 
 $$
 \boxed{k\in\{1,2,4,8\},\qquad
@@ -47,7 +47,7 @@ E^2=-\frac{k}{4}(f+g).}
 \tag{4}
 $$
 
-The two conic-bundle morphisms give a finite morphism $E\to\mathbf P^1\times\mathbf P^1$ of degree $8/k$. For $k=8$, this identifies $E$ with $\mathbf P^1\times\mathbf P^1$. These possibilities are a residual configuration, not a contradiction.
+The two contraction restrictions give a finite morphism $E\to C_f\times C_g$ of degree $8/k$, where the normalizations of both centre curves are $\mathbf P^1$. If $E$ is normal, its centres are smooth and the target is $\mathbf P^1\times\mathbf P^1$; for $k=8$ the map is then an isomorphism. Normality also follows if any hypothetical nonnormal ruling is known to have the full semismooth double-cover conic geometry in [the normalization setup](nonnormal-type-iii-budget.md#geometric-setup). That geometry is not inferred from nonnormality or generic transverse type alone. The remaining vertical nonnormal alternative is not excluded here.
 
 ## Chern localization on a nef pullback
 
@@ -163,7 +163,7 @@ $$
 
 for every ample $H$.
 
-Let $p_f:E\to C_f$ and $p_g:E\to C_g$ be the two conic-bundle morphisms, and let $F,G$ denote their whole general fibre divisors on $E$. These are Cartier divisor classes pulled back from points on the smooth base curves. Each lies in the rational image of ambient divisor restriction, by pulling back an ample divisor from the corresponding threefold target.
+Let $p_f:E\to C_f$ and $p_g:E\to C_g$ be the restrictions of the two contractions, and let $F,G$ denote their whole general fibre divisors on $E$. Choose the fibres over smooth general points of the integral centre curves, so $F,G$ are Cartier divisors. Each lies numerically in the rational image of ambient divisor restriction, by pulling back an ample divisor from the corresponding threefold target. This construction does not require the entire centre curve to be smooth.
 
 The product morphism
 
@@ -171,7 +171,7 @@ $$
 p=(p_f,p_g):E\longrightarrow C_f\times C_g
 $$
 
-is finite. A positive-dimensional fibre would contain a curve whose ambient numerical class lay on both distinct contracted extremal rays, which is impossible. A rational component of a general fibre of one ruling maps nontrivially to the other base; therefore both base curves have genus zero and are isomorphic to $\mathbf P^1$.
+is finite. A positive-dimensional fibre would contain a curve whose ambient numerical class lay on both distinct contracted extremal rays, which is impossible. A rational component of a general fibre of one ruling maps nontrivially to the other base. It follows that the normalizations of both bases have genus zero and are $\mathbf P^1$; this does not show that the original bases are smooth.
 
 Put $m=F G=\deg p\in\mathbf Z_{>0}$. The ambient restriction image is two-dimensional. Since $F^2=G^2=0$ and $FG=m>0$, it is spanned by $F,G$. Adjunction gives $K_E=E|_E$ and $K_EF=K_EG=-2$. Hence
 
@@ -183,7 +183,7 @@ $$
 
 The divisor $F+G$ is the pullback of an ample divisor under the finite map $p$, so $-K_E$ is ample. Thus $E$ is an integral Gorenstein del Pezzo surface, and (9) gives $k\in\{1,2,4,8\}$.
 
-Here nonnormality can be excluded using the specific type-III normalization formula, without assuming a classification of arbitrary nonnormal del Pezzo surfaces. In the nonnormal case, [Uehara, Proposition 2.4 and its proof, p. 11](https://arxiv.org/pdf/math/0312498#page=11) gives a smooth ruled normalization $\nu:S\to E$, a conductor section $B\subset S$ over a curve of genus $g'$, and
+There is a conditional normality conclusion. Suppose that, if $E$ is nonnormal, one of its rulings has the full semismooth smooth-centre conic geometry specified in [the budget note](nonnormal-type-iii-budget.md#geometric-setup). The calculation in [Uehara, Proposition 2.4 and its proof, p. 11](https://arxiv.org/pdf/math/0312498#page=11) then supplies a smooth ruled normalization $\nu:S\to E$, a conductor section $B\subset S$ over a curve of genus $g'$, and
 
 $$
 \nu^*K_E=K_S+B,\qquad
@@ -196,7 +196,9 @@ $$
 0<-(K_S+B)B=2-2g'.
 $$
 
-Thus $g'=0$, and the double cover forces $g=0$. The formula would give $k=7$, contrary to (9). Therefore $E$ is normal. Its rationality and normal Gorenstein del Pezzo structure also follow from its conic ruling over $\mathbf P^1$ and its Du Val singularities. If $k=8$, the finite map $p$ has degree one; its normal target is $\mathbf P^1\times\mathbf P^1$, so it is an isomorphism.
+Thus $g'=0$, and the double cover forces $g=0$. The formula would give $k=7$, contrary to (9). Therefore this specified nonnormal conic case is impossible. It does not exclude vertical nonnormality outside that model.
+
+When $E$ is known to be normal, the [normal-centre argument](internal-flop-centre-conductor.md#centre-defect-as-a-higher-direct-image) gives smooth centre curves; hence both are $\mathbf P^1$. The usual normal conic setting supplies the rational Gorenstein del Pezzo surface with Du Val singularities. If $k=8$, the finite map $p$ has degree one and normal target $\mathbf P^1\times\mathbf P^1$, so it is an isomorphism. Applications requiring a normal paired del Pezzo surface must retain this normality hypothesis or the sufficient conic hypothesis above.
 
 ## Remaining contraction
 
@@ -204,4 +206,4 @@ The repeated-prime obstruction has actual birational meaning. [Nikulin–Shokuro
 
 The associated contraction sends the entire del Pezzo surface to a point and has relative Picard number two. Its target cannot be $\mathbf Q$-factorial: a divisorial birational morphism between $\mathbf Q$-factorial varieties with only one exceptional prime has relative Picard number one. Factoring through either primitive type-III contraction leaves a small contraction on the intermediate singular threefold. Thus absence of a small contraction on the original smooth $X$ does not exclude this configuration.
 
-The count (3) says that a nonsemiample Chern-null extremal ray must carry enough of these disjoint double-ruling primes. It does not show that their simultaneous contraction remains in a class with no small contractions or with $\mathbf Q$-factorial targets, and it does not produce an effective representative of $D$. Those are the remaining gaps; no nef-abundance statement is assumed.
+The count (3) says that a nonsemiample Chern-null extremal ray must carry enough of these disjoint double-ruling primes. It does not prove that every such prime is normal, show that their simultaneous contraction remains in a class with no small contractions or with $\mathbf Q$-factorial targets, or produce an effective representative of $D$. Those are the remaining gaps; no nef-abundance statement is assumed.

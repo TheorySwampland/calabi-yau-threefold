@@ -1,8 +1,8 @@
 # Maximal nonbig support and canonical reduction
 
-Date: 2026-10-22. Status: new general deduction from the accepted MMP and semiampleness input, pending independent review. This continues [accepted-mmp-transition-reduction.md](accepted-mmp-transition-reduction.md). No isolated construction, universal Picard bound, or Hodge bound is asserted.
+Date: 2026-10-22. Scope corrected and qualitative conclusion restored: 2026-10-27. Status: the maximal-support construction remains a general deduction from the accepted MMP and semiampleness input, pending independent review. Its effective boundary program does not use the prime Chern floor. The [independent boundary repair](big-divisor-boundary-rationality.md) now restores the exclusion of rational singular boundary classes and the rank-one consequence from mere rational polyhedrality without that floor. This continues [accepted-mmp-transition-reduction.md](accepted-mmp-transition-reduction.md). No isolated construction, universal Picard bound, or Hodge bound is asserted.
 
-Current status: [canonical-boundary-rationality.md](canonical-boundary-rationality.md) closes the exceptional repair and rationality obstruction below. Its finite canonical divisor program proves rationality of the exceptional $\sigma$ coefficients and excludes every nonzero rational pseudoeffective boundary class at the optimal nonfibered endpoint. Rational polyhedrality of the original closed pseudoeffective cone now suffices for a rank-one canonical endpoint. The earlier conditional arguments below retain their local proof scope; a uniform polarization and a universal Hodge bound remain unproved.
+Current status: the old Chern-budget proof in [canonical-boundary-rationality.md](canonical-boundary-rationality.md) needs a floor hypothesis, but [big-divisor boundary rationality](big-divisor-boundary-rationality.md) supplies a separate qualitative proof. It gives rational exceptional $\sigma$ coefficients, rational nonvanishing and existence of a finite canonical program without that floor. Consequently nonzero rational pseudoeffective boundary classes are excluded at the endpoint, and rational polyhedrality of the original closed pseudoeffective cone again suffices for a rank-one canonical endpoint. The quantitative Chern-based program bound is not restored. Maximal-support production, optimality, the all-primes-big property and the effective-facet argument remain independent of either boundary proof.
 
 ## Result
 
@@ -38,15 +38,15 @@ and every nonzero effective real divisor on $Y$ is big. The number in (3) is the
 
 Every $\mathbf Q$-factorial canonical model obtained from $Y$ by a finite sequence of projective small crepant modifications still has this absence of nonbig primes. Thus it admits no crepant divisorial contraction, even after changing its small model. Rank reduction has ended for a geometric reason, rather than just because a chosen boundary vanished.
 
-The following cone consequences record the earlier reduction; the current update excludes the rational-boundary alternatives:
+The following cone consequences record the reduction. The independent qualitative boundary theorem now excludes the rational-boundary alternatives:
 
 * Its actual effective cone and actual movable cone coincide with the big cone together with zero. Their closures agree, but their nonzero boundary is not effective.
 * If this common closed cone has a nonzero rational boundary class, infinitely many distinct **marked nef chambers** are needed to cover its big rational classes near that boundary. In particular, when $\rho(Y)\ge2$ and its closed pseudoeffective cone is rational polyhedral, a finite marked chamber cover is impossible.
-* The [smooth rational movable saturation theorem](small-wall-nef-trace-production.md) makes such a rational boundary class impossible when the endpoint is smooth. The argument below forces an irrational exceptional coefficient on a hypothetical singular rational boundary; the subsequent canonical rationality theorem excludes that possibility as well.
+* The [smooth rational movable saturation theorem](small-wall-nef-trace-production.md) makes such a rational boundary class impossible when the endpoint is smooth. The argument below forces an irrational exceptional coefficient on a hypothetical singular rational boundary. The independent big-divisor denominator and boundary-rationality theorem excludes that possibility as well, without a prime-floor assumption.
 
 ## Construction and optimality
 
-Choose $E$ attaining (1). Its support can be contracted by the finite crepant program of the preceding note. The [canonical-small-flop lifting theorem](canonical-small-flop-lifting.md) maintains a smooth projective crepant source through every small step; a divisorial step is handled by composing its current smooth resolution with the contraction. The final diagram has $Z$ smoothly flop-equivalent to $X$, and the exceptional primes of $h$ are precisely the strict transforms of the $p(X)$ original components. This gives (3).
+Choose $E$ attaining (1). Its support can be contracted by the finite crepant program of the preceding note: $E$ is already effective, so a small rational multiple is an ordinary klt boundary and the accepted terminating boundary MMP applies directly. This does not invoke rationality or termination for an arbitrary pseudoeffective class, nor the prime Chern floor. The [canonical-small-flop lifting theorem](canonical-small-flop-lifting.md) maintains a smooth projective crepant source through every small step; a divisorial step is handled by composing its current smooth resolution with the contraction. The final diagram has $Z$ smoothly flop-equivalent to $X$, and the exceptional primes of $h$ are precisely the strict transforms of the $p(X)$ original components. This gives (3).
 
 Suppose $Y$ had a nonbig prime divisor $G$. Since $Y$ is $\mathbf Q$-factorial, $G$ is rational Cartier. Let $F$ be the reduced sum of all $h$-exceptional primes. Then
 
@@ -137,7 +137,7 @@ This also shows why merely selecting another boundary cannot force the endpoint 
 
 ## Chamber accumulation at a rational boundary
 
-This section preserves the earlier conditional accumulation argument. The subsequent [canonical saturation theorem](canonical-boundary-rationality.md#consequence-for-the-canonical-endpoint) excludes its hypothesized nonzero rational boundary class, so this is no longer a residual branch.
+This section proves the conditional accumulation argument without the prime Chern floor. The [independent boundary theorem](big-divisor-boundary-rationality.md#restored-conclusion-and-remaining-limit) now excludes its hypothesized nonzero rational boundary class. The argument is retained to identify the chamber obstruction that rational nonvanishing resolves; it is no longer a surviving boundary branch under the accepted input.
 
 Consider the nef cones of the projective $\mathbf Q$-factorial canonical small models of $Y$, transported to $N^1(Y)_{\mathbf R}$ by their markings. Every rational big class belongs to at least one such transported nef cone. Indeed, (8) gives an effective movable multiple, and its ordinary boundary MMP is small and terminates with a nef model. This uses exactly the chosen terminating MMP from the accepted input.
 
@@ -189,13 +189,13 @@ $$
 
 More generally, within any proper face, the prime divisors whose classes lie on that face are numerically independent and number at most its dimension: any finite selection has nonbig sum, so the preceding independence theorem applies. In particular, the effective divisors on an effective facet in (12) are supported on precisely its $\rho(X)-1$ independent primes; an additional prime would contradict that bound.
 
-A closed effective cone generated by finitely many effective rational classes satisfies the facet hypothesis. This facet argument alone needs effective representatives of the rational extremal rays; rational polyhedrality of the closure does not supply those representatives by convex geometry. The subsequent [finite canonical divisor program](canonical-boundary-rationality.md#semiampleness-and-rationality) supplies rational nonvanishing, and its endpoint consequence proves rank-one reduction from rational polyhedrality of the original closed pseudoeffective cone without this extra hypothesis.
+A closed effective cone generated by finitely many effective rational classes satisfies the facet hypothesis. This facet argument needs effective representatives of the rational extremal rays; rational polyhedrality of the closure does not supply those representatives by convex geometry. The [independent rational nonvanishing theorem](big-divisor-boundary-rationality.md#nonvanishing-on-the-rational-boundary) supplies them without the prime Chern floor. Its endpoint consequence proves rank-one reduction from rational polyhedrality of the original closed pseudoeffective cone without separately assuming effective representatives. The effective-facet argument (12) itself does not need this additional boundary theorem.
 
 Even (12) yields a canonical rank-one model, not a bounded family of such models. A uniform polarization, bounded endpoint degree, or a separate canonical degeneration bound is still required to turn this reduction into a universal Hodge bound.
 
 ## Irrational exceptional multiplicity at a rational boundary
 
-Current status: the [canonical rationality theorem](canonical-boundary-rationality.md#semiampleness-and-rationality) proves rationality of every coefficient considered here. Thus the conditional obstruction (15) now excludes the assumed rational boundary; it is preserved below as the argument identifying what the later theorem resolves.
+Current status: the [independent boundary-denominator theorem](big-divisor-boundary-rationality.md#interior-arithmetic-forces-boundary-arithmetic) proves rationality of every coefficient considered here without a Chern-floor hypothesis. Together with (15), that excludes the assumed rational boundary. The conditional implication (15) remains useful as the exact obstruction resolved by the new proof.
 
 The concurrent [Chern descent theorem](small-wall-nef-trace-production.md) proves that every rational closed movable class on a **smooth** strict projective Calabi–Yau threefold reaches a nef, hence semiample, model by finitely many smooth flops. It does not automatically apply to the singular $Y$, because pullback of a movable class can acquire exceptional fixed part.
 
@@ -228,7 +228,7 @@ $$
 
 This has two immediate consequences. If $p(X)=0$, the source itself has no nonbig primes, and its closed pseudoeffective cone has no nonzero rational boundary point. More generally, a rationality theorem for the exceptional coefficients in (14) would exclude every nonzero rational boundary point on the reduced canonical endpoint. In particular, rational polyhedrality of that closed cone together with such coefficient rationality forces $\rho(Y)=1$.
 
-The smooth theorem alone therefore forces both marked-chamber accumulation and the irrational exceptional multiplicity (15). The subsequent canonical theorem supplies the missing rationality, so no such rational singular boundary survives. The present conditional argument did not assume coefficient rationality.
+The smooth theorem alone therefore forces both marked-chamber accumulation and the irrational exceptional multiplicity (15). The independent big-divisor argument supplies the missing boundary rationality and excludes such a rational singular boundary without the floor. The present conditional argument did not assume coefficient rationality and is unchanged by that repair.
 
 ## The terminal singularity barrier
 
@@ -243,4 +243,4 @@ $$
 
 In dimension three such minimal models are connected by flops; terminal flops from a smooth source preserve smoothness. Equivalently, a projective crepant resolution of a $\mathbf Q$-factorial terminal target cannot contain exceptional primes, and a nontrivial projective small resolution to a $\mathbf Q$-factorial target is impossible. The divisorial decrease in (3) necessarily uses canonical nonterminal singularities.
 
-The remaining general task is to control canonical endpoints satisfying (8)–(9) whose nonzero boundary is entirely irrational, and to bound the geometry of the rank-one canonical endpoints obtained in the rational-polyhedral case. The exceptional multiplicity obstruction (15) is closed. Maximal support and finite divisor programs still supply no uniform source-rank, polarization-volume or Hodge bound.
+The remaining general task is to control canonical endpoints satisfying (8)–(9), whose nonzero boundary is entirely irrational by the repaired qualitative theorem, and to bound the geometry of rank-one endpoints obtained in the rational-polyhedral case. The exceptional multiplicity obstruction (15) is closed without a prime-floor assumption. Maximal support and qualitative finite-program existence still supply no uniform source-rank, polarization-volume or Hodge bound; the numerical Chern-based program budget retains its separate hypothesis.

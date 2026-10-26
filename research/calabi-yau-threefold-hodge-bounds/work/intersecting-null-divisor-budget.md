@@ -2,6 +2,8 @@
 
 Date: 2026-10-14. This note allows the divisors in the reduced logarithmic construction to intersect. It gives a fixed-Chern bound for the entire active exceptional configuration of a nonsemiample extremal nef ray. The argument is a deduction from the stated primary sources and previous active-facet result, pending independent review.
 
+Scope correction: 2026-10-27. The paired primes used in the numerical bound need only be integral Gorenstein del Pezzo surfaces. Their normality is no longer inferred from the active-facet theorem; the weight estimates below do not require it. Applying this result through the polyhedral reduction retains that reduction's explicit finite-wall hypothesis.
+
 ## Result
 
 Let $X$ be a smooth strict projective Calabi–Yau threefold, and let $D$ be a nonzero rational nef divisor which is not semiample. Let $E_1,\ldots,E_p$ be distinct prime divisors with
@@ -144,7 +146,7 @@ which proves (3). Notice that the positive cross-intersections of the $E_i$ have
 
 ## From divisor count to Picard rank
 
-Let $N$ be the number of facets containing the extremal ray of $D$, let $p$ be the number of distinct active exceptional primes, and let $b$ count primes supporting two active contractions. The active-facet result proves that every prime supports at most two rays, and every repeated prime is a normal del Pezzo surface with two type-III rulings. Moreover,
+Let $N$ be the number of facets containing the extremal ray of $D$, let $p$ be the number of distinct active exceptional primes, and let $b$ count primes supporting two active contractions. The active-facet result proves that every prime supports at most two rays, and every repeated prime is an integral Gorenstein del Pezzo surface with two type-III rulings. Moreover,
 
 $$
 N=p+b,\qquad N\ge\rho(X)-1.
@@ -167,7 +169,7 @@ $$
 
 Combine this with $W<2c$ and integrality to obtain (5). This uses the active facet count, not an identification of Picard rank with the number of exceptional divisors.
 
-For example, if all paired primes have degree eight, each is $\mathbf P^1\times\mathbf P^1$ and its weight is at least four. Then the same calculation yields the slightly more precise
+For example, if all paired primes have degree eight, the retained cubic identity gives $w_i=2(Hf_i+Hg_i)\ge4$ for their two whole general fibre classes. This does not require identifying the surfaces with $\mathbf P^1\times\mathbf P^1$. The same calculation yields the slightly more precise
 
 $$
 \rho(X)+2b-1\le W<2c.
@@ -177,7 +179,7 @@ The difference-rank refinement can retain $b\ge\operatorname{rank}q_D$ in numeri
 
 ## Remaining scope
 
-The proof bounds all prime divisors numerically trivial for a fixed nonsemiample rational nef divisor, even when those divisors intersect. Its rank conclusion additionally requires an extremal nef ray and divisorial active facets. The previously established nonfibred, no-small-contraction, high-rank polyhedral reduction supplies those hypotheses on the original model.
+The proof bounds all prime divisors numerically trivial for a fixed nonsemiample rational nef divisor, even when those divisors intersect. Its rank conclusion additionally requires an extremal nef ray and divisorial active facets. The [polyhedral reduction](chern-null-polyhedral-reduction.md) supplies its finite-cone conclusion only with the explicit finite-wall hypothesis now retained there; nonfibredness and absence of small contractions alone do not establish that hypothesis in the uncovered nonnormal branch.
 
 A smoothing that preserves the nonsemiample divisor need not preserve extremality, rational polyhedrality, or absence of small contractions. Thus (4)–(5) cannot automatically be reapplied after such a transition. Nor is $c_2(X)H$ uniformly bounded across the unrestricted target class. The fixed-Chern estimate is substantive but does not settle the absolute Hodge-bound problem.
 

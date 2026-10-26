@@ -182,7 +182,7 @@ This contradicts $r-2\le V/3$. Hence genus two is impossible in this normal free
 
 ## Relation to the carried Chern budget
 
-When $V>8751$, the [negative-prime degree theorem](small-polarization-negative-prime-degree-bound.md) makes the Chern functional nonnegative on the pseudoeffective divisor cone of this carried model. Consequently
+Assume the Chern functional is nonnegative on the pseudoeffective divisor cone of this carried model. The [corrected negative-prime degree theorem](small-polarization-negative-prime-degree-bound.md) supplies this conclusion when $V>8751$ and its endpoint condition covers every negative-Chern prime; the threshold alone no longer supplies it for an arbitrary vertically nonnormal endpoint. Under the stated nonnegativity assumption,
 
 \[
 0\le c_2(U)D_i\le36,\qquad
@@ -190,7 +190,7 @@ When $V>8751$, the [negative-prime degree theorem](small-polarization-negative-p
 \tag{15}
 \]
 
-The new genus and horizontal-boundary bounds hold even without this threshold. Equation (15) can be imposed together with them, but it does not bound the vertical part of $\Theta_i$ or $\Delta_i$. In particular, no estimate of a local geometric genus or singularity contribution is inferred from the formal adjunction identity alone.
+The genus and horizontal-boundary bounds hold without this extra Chern nonnegativity assumption or volume threshold. Equation (15) can be imposed when that assumption is available, but it does not bound the vertical part of $\Theta_i$ or $\Delta_i$. In particular, no estimate of a local geometric genus or singularity contribution is inferred from the formal adjunction identity alone.
 
 The previous unrestricted fibre-genus uncertainty is therefore reduced to genus zero, one or two, with the explicit conductor budget in the table. A contradiction for all anti-divisors still requires control of vertical singularity configurations, a global extension of one of these surface fibrations, or another geometric input. No base-point-freeness statement is proved, and a possible finite base locus is not removed; (5) and the normal-surface corollary retain their freeness hypothesis. Neither an actual minimum for $L$ nor Chern nonnegativity on a different flop model is assumed here.
 

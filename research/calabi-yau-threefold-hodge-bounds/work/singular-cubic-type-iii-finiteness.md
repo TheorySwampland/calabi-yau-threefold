@@ -2,6 +2,8 @@
 
 Date: 2026-10-12. This note extends [smooth-cubic-type-iii-finiteness.md](smooth-cubic-type-iii-finiteness.md). The new input is a direct argument about low-rank Hessians near the singular locus of a cubic. The resulting conditional theorem is a deduction in this research unit, pending independent review.
 
+Scope correction: 2026-10-27. Normal-contraction finiteness is retained. The deduction forcing a low-rank singular point now assumes finiteness of the nonnormal exceptional divisors outside the explicit conic class in [the corrected sign-finiteness note](fixed-model-conic-sign-finiteness.md#nonnormal-divisor).
+
 ## Result
 
 Let $X$ be a fixed smooth strict projective Calabi–Yau threefold, and put
@@ -25,7 +27,7 @@ In particular, the conclusion holds when the projective intersection cubic has o
 
 For smooth normal exceptional conic surfaces, finiteness bounds their numbers of singular fibres on the fixed $X$. The theorem also includes the usual normal Du Val exceptional surfaces.
 
-Combining this with the existing [nonnormal finiteness under strict Chern positivity](fixed-model-conic-sign-finiteness.md) gives a sharper residual statement. If
+Combining this with [finiteness in the specified nonnormal conic class under strict Chern positivity](fixed-model-conic-sign-finiteness.md#nonnormal-divisor) gives a conditional residual statement. Assume in addition that only finitely many nonnormal type-III exceptional divisors lie outside that semismooth smooth-centre conic class. If
 
 $$
 c_2(X)D>0\quad(0\ne D\in\operatorname{Nef}(X)_{\mathbf R}),
@@ -39,7 +41,7 @@ $$
 \tag{1}
 $$
 
-Thus this residual branch requires a complex singular point of the actual intersection cubic whose Hessian has rank at most two. Merely allowing isolated nodes does not retain that branch. Statement (1) does not assert that the singular point is real or rational.
+Under the additional finiteness hypothesis, this residual branch therefore requires a complex singular point of the actual intersection cubic whose Hessian has rank at most two. Merely allowing isolated nodes does not retain that restricted branch. Without the extra hypothesis, infinitely many nonnormal divisors outside the conic class remain an alternative to (1). Statement (1) does not assert that the singular point is real or rational.
 
 ## A general dimension estimate
 
@@ -169,7 +171,7 @@ For clarity, the arithmetic step now applies as follows. There are finitely many
 
 Siegel's theorem gives finiteness of integral numerical classes on the affine curves in the first two cases. The precise arithmetic input is [Corvaja–Zannier, Theorem 1](https://www.numdam.org/item/10.1016/S1631-073X%2802%2902240-9.pdf). Passing to a fixed finite number field for the components and normalization, and enlarging a fixed finite set of places, does not affect its application to the original integral lattice classes. This proves the theorem.
 
-Under strict Chern positivity, nonnormal type-III divisors are already finite. If (1) failed, the theorem would make all type-III contractions finite. The [high-rank wall-accumulation argument](high-rank-cubic-boundary.md), together with finiteness of type-II contractions and the absence of small ones, then supplies the contradiction when no fibration exists.
+Under strict Chern positivity, the specified nonnormal conic class is finite. Together with the additional finiteness hypothesis for the other nonnormal members, failure of (1) would make all type-III contractions finite by the normal theorem. The [high-rank wall-accumulation argument](high-rank-cubic-boundary.md), together with finiteness of type-II contractions and the absence of small ones, then supplies the contradiction when no fibration exists. The proof does not establish finiteness of the omitted nonnormal class.
 
 ## Remaining singularity
 
@@ -181,6 +183,6 @@ $$
 
 At a singular projective point, the radial direction is in the homogeneous Hessian kernel. Thus the local quadratic term has the same rank as that homogeneous Hessian; for $n=\rho(X)$ its corank is at least $n-3$ in the $n-1$ local variables. In large rank this is much more degenerate than an ordinary double point.
 
-This note does not exclude isolated singularities of that high corank, positive-dimensional low-rank singular loci, or nonlinear Hessian components meeting them. Nor does it claim that every such algebraic cubic is realizable by a Calabi–Yau threefold. It isolates the remaining singular-cubic mechanism needed by the strictly Chern-positive, high-rank, nonfibred branch.
+This note does not exclude isolated singularities of that high corank, positive-dimensional low-rank singular loci, or nonlinear Hessian components meeting them. Nor does it claim that every such algebraic cubic is realizable by a Calabi–Yau threefold. It isolates the remaining singular-cubic mechanism for a normal infinite sequence. In the unrestricted strictly Chern-positive, high-rank, nonfibred branch, an infinite nonnormal sequence outside the specified conic class remains a separate possibility.
 
 Status: complete conditional extension as written, pending independent review. Only this new work note was created; no existing note, summary, or commit was changed.

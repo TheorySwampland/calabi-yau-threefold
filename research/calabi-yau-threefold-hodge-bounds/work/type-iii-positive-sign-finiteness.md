@@ -1,17 +1,24 @@
 # Type-III finiteness in the positive Hodge sign
 
-Date: 2026-10-13. Status: a new deduction with full argument, pending independent review. This note extends the two-factor and square-zero arguments to nonnormal exceptional divisors and removes strict Chern positivity from finiteness in the sign $HE^2>0$.
+Date: 2026-10-13. Scope corrected: 2026-10-27. Status: a deduction with an explicit cube-growth hypothesis, pending independent review. The factorization and square-zero lemma allow arbitrary nonnormal exceptional divisors. The finiteness argument additionally needs the growth condition below, which is verified for normal divisors, the full semismooth double-cover conic model, and the precisely specified Brown–Wemyss-germ class. The former use of the conic cube formula for every nonnormal divisor is withdrawn.
 
 ## Result
 
-Let $X$ be a fixed smooth strict projective Calabi–Yau threefold and let $H$ be an ample integral divisor. Then there are only finitely many primitive type-III contractions with exceptional divisor $E$ satisfying
+Let $X$ be a fixed smooth strict projective Calabi–Yau threefold and let $H$ be an ample integral divisor. Let $\mathcal F$ be a collection of primitive type-III contractions. Assume that one constant $C\ge0$ satisfies
+
+$$
+-E^3\le C H^2E\qquad(E\in\mathcal F,\ E^3<0).
+\tag{G}
+$$
+
+Then only finitely many contractions in $\mathcal F$ have exceptional divisor $E$ satisfying
 
 $$
 \boxed{HE^2>0.}
 \tag{1}
 $$
 
-The exceptional divisor may be normal or nonnormal. No positivity assumption on $c_2(X)$ beyond its usual nef nonnegativity is needed; indeed, the proof uses no Chern positivity inequality. No hypothesis on the intersection cubic, small contractions, or existence of a fibration is imposed.
+Condition (G) holds for the union of the normal type-III divisors, the nonnormal divisors satisfying the full [semismooth conic setup](nonnormal-type-iii-budget.md#geometric-setup), and the divisors satisfying the exact [marked-germ compact charge setup](ce6-singular-centre-conductor-charge.md#a-conditional-compact-charge). Thus positive-sign finiteness is unconditional within that union. It is not established here for arbitrary other vertically nonnormal divisors. No strict Chern positivity, intersection-cubic, small-contraction or fibration hypothesis is imposed.
 
 The mechanism is
 
@@ -28,7 +35,7 @@ followed by the pairwise-effectivity contradiction. The passage to the square-ze
 
 Let $\varphi:X\to Y$ be a primitive type-III contraction, with exceptional prime divisor $E$ and image curve $C$. Let $f$ be the numerical class of its whole general fibre. This is an integral effective one-cycle spanning the contracted extremal ray. The generic conic can be reducible in the nonnormal case; $f$ here is the whole fibre, not a single component.
 
-The standard inputs are $Ef=-2$, relative Picard number one, and $E+4H$ nef. [Uehara, notation (v), Fact (iii), and Lemma 1.7, pp. 4, 6, 8](https://arxiv.org/pdf/math/0312498) states these for all type-III contractions, with the normal and nonnormal cases both covered in the nef-correction proof.
+The factor calculation uses $Ef=-2$ and relative Picard number one, as in [Uehara, notation (v) and Fact (iii), pp. 4, 6](https://arxiv.org/pdf/math/0312498). It does not use a nef correction. The universal assertion $E+4H$ nef in his Lemma 1.7 was proved using semismoothness in the nonnormal case; that classification premise does not cover the new vertical nonnormal geometry. An independent correction after finite discard is supplied below.
 
 Write $V=N^1(X)_{\mathbf R}$, $q_v(A,B)=vAB$, and $k=E^3$. Choose an ample Cartier divisor $A_Y$ on $Y$ and put
 
@@ -216,18 +223,38 @@ contradicting (10). There is therefore at most one case-B divisor. For a fixed n
 
 This is the proof of [the normal square-zero lemma](nef-square-zero-contraction-finiteness.md) with its normality-dependent factor input replaced by (2)–(5). Pairwise effectivity remains essential.
 
+## Uniform nef correction after finite discard
+
+[Uehara, Lemma 1.6, p. 8](https://arxiv.org/pdf/math/0312498#page=8) gives, for all but finitely many primitive type-III contractions on the fixed $X$,
+
+$$
+\overline{\operatorname{NE}}(X)
+=\overline{\operatorname{NE}}(X)_{E\ge0}
++\mathbf R_{\ge0}[f_E].
+\tag{T}
+$$
+
+Its proof uses the two-dimensional ambient curve cone, the finiteness of the exceptional contraction-incidence cases, and a surface-section argument for a common small ray. It precedes and does not use the semismoothness-based proof of Lemma 1.7. For an ample integral $H$, one has $Hf_E\ge1$ and $Ef_E=-2$. Thus (T) gives
+
+$$
+E+2H\text{ is nef}
+\tag{N}
+$$
+
+on this tail: it is nonnegative on the $E$-nonnegative part and on the displayed fibre ray. No uniform log-canonical threshold or universal $E+4H$ assertion is needed for the accumulation argument.
+
 ## Accumulation and contradiction
 
-Suppose that infinitely many contractions satisfy (1), and choose distinct exceptional divisors $E_i$. This is possible since a fixed divisor of negative cube has at most one type-III ruling ray, as just shown. Put
+Suppose that infinitely many contractions in $\mathcal F$ satisfy (1), and choose distinct exceptional divisors $E_i$, after discarding the finitely many exceptions to (N). This is possible since a fixed divisor of negative cube has at most one type-III ruling ray, as just shown. Put
 
 $$
 m_i=H^2E_i,\qquad s_i=HE_i^2>0,\qquad k_i=E_i^3<0.
 $$
 
-The uniform nef correction $E_i+4H$ and compactness of the nef slice $H^2D=1$ imply that bounded $m_i$ permits only finitely many integral numerical classes. A fixed numerical exceptional class cannot be represented by two distinct exceptional prime divisors: intersection with a general fibre would be both negative by numerical equality and nonnegative by effectivity. Thus $m_i\to\infty$. After passing to a subsequence,
+The nef correction (N) and compactness of the nef slice $H^2D=1$ imply that bounded $m_i$ permits only finitely many integral numerical classes. A fixed numerical exceptional class cannot be represented by two distinct exceptional prime divisors: intersection with a general fibre would be both negative by numerical equality and nonnegative by effectivity. Thus $m_i\to\infty$. After passing to a subsequence,
 
 $$
-\frac{E_i+4H}{m_i+4H^3}\longrightarrow\alpha,
+\frac{E_i+2H}{m_i+2H^3}\longrightarrow\alpha,
 \qquad
 \frac{E_i}{m_i}\longrightarrow\alpha,
 \qquad
@@ -235,20 +262,14 @@ $$
 \tag{12}
 $$
 
-We need the bound
+Hypothesis (G) supplies the required bound
 
 $$
 \frac{-k_i}{m_i}=O(1).
 \tag{13}
 $$
 
-For normal divisors, the established adjunction identity and genus bound are
-
-$$
-2k_i+c_2(X)E_i=12(1-g_i),\qquad 0\le g_i\le h^{2,1}(X);
-$$
-
-see [the geometric-input argument](smooth-cubic-type-iii-finiteness.md#geometric-input). Compactness in (12) makes $c_2(X)E_i/m_i$ bounded, so (13) follows. For nonnormal divisors, [Uehara, Proposition 2.4, pp. 10–11](https://arxiv.org/pdf/math/0312498#page=10) gives the stronger fixed-model bound $7-7h^{2,1}(X)\le k_i\le7$. Hence (13) holds for the whole sequence. No strictly positive lower bound for the Chern functional is used.
+The verification for the stated geometric classes appears below. Uehara's fixed-model bound for the semismooth conic model is not being applied to every nonnormal divisor. No strictly positive lower bound for the Chern functional is used.
 
 By the bounded-factor result, $j_i\to\infty$. Equation (6) now gives
 
@@ -264,8 +285,46 @@ Consequently $H\alpha^2=0$. Since $\alpha$ is nef, the class $\alpha^2$ belongs 
 
 We have obtained one fixed nonzero nef class satisfying (9). The square-zero lemma allows at most three of the contractions in our infinite sequence, a contradiction. This proves the theorem.
 
+## Verifying the growth condition
+
+All three stated geometric classes satisfy the useful comparison
+
+$$
+-E^3\le2c_2(X)E.
+\tag{15}
+$$
+
+For a normal conic divisor, put $g=g(C)$ and let $N\ge0$ be the weighted singular-fibre charge. The [normal formula](smooth-cubic-type-iii-finiteness.md#geometric-input) gives
+
+$$
+E^3=8(1-g)-N,\qquad c_2(X)E=4(g-1)+2N,
+\qquad 2c_2(X)E+E^3=3N\ge0.
+\tag{16}
+$$
+
+For the full semismooth double-cover model, the [specified formula](nonnormal-type-iii-budget.md#geometric-setup) instead gives
+
+$$
+2c_2(X)E+E^3=9g'-12g+3\ge0.
+\tag{17}
+$$
+
+For $g=0$ the right side is at least three; for $g\ge1$, Hurwitz gives $g'\ge2g-1$, so it is at least $6g-6$.
+
+Finally, in the exact marked-germ setup, write $b$ for the number of marked Brown–Wemyss germs and $N\ge0$ for the other normal-conic charge. The [conductor calculation](ce6-singular-centre-conductor-charge.md#a-conditional-compact-charge) gives
+
+$$
+E^3=8(1-g)-N-17b,\qquad c_2(X)E=4(g-1)+2N+10b,
+\qquad 2c_2(X)E+E^3=3(N+b)\ge0.
+\tag{18}
+$$
+
+This last case requires those exact analytic germs and the stated normal-conic geometry elsewhere, not merely a cE label or Kollár length three.
+
+On the tail (N), compactness of the normalized nef slice bounds the linear functional $c_2(X)E/(H^2E)$ above by a constant depending on $X,H$. Equation (15) therefore gives (G) whenever $E^3<0$. The finitely many omitted divisors can be included by increasing the constant. This proves the claimed scope without a genus bound or an unrestricted nonnormal cube formula.
+
 ## Scope
 
-The theorem controls every normal or nonnormal primitive type-III contraction in the positive Hodge sign for one fixed ample class. It leaves the sign $HE^2\le0$ for further analysis. It gives neither an explicit bound on the number of positive-sign contractions nor a uniform bound over different threefolds.
+The theorem controls the positive Hodge sign for every family satisfying (G), including the three specified geometric classes. It leaves arbitrary remaining vertical nonnormal types outside the proved finiteness scope, as well as the sign $HE^2\le0$ for further analysis. It gives neither an explicit count nor a uniform bound over different threefolds.
 
 Its proof uses actual exceptional prime divisors, the contraction pullback, and their covering fibre cycles. An arbitrary collection of integral vectors satisfying the individual cubic and factor identities would not have the pairwise-effectivity input (11). No conclusion about the unrestricted Hodge-number boundedness question is asserted here.

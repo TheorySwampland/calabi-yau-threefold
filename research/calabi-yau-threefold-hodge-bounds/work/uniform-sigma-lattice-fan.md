@@ -1,6 +1,6 @@
 # A lattice fan for the divisorial negative part
 
-Date: 2026-10-22. Status: new deduction from [canonical-boundary-rationality.md](canonical-boundary-rationality.md), pending independent review. Uniform rationality of individual coefficients is strengthened to a discrete-slope representation and a finite rational fan on every rational polyhedral subcone. An ample-degree estimate also makes the divisor-program length bound independent of unknown negative-part coefficients. These results do not give a universal Hodge bound.
+Date: 2026-10-22. Scope corrected and qualitative conclusion restored: 2026-10-27. Status: the [independent big-divisor argument](big-divisor-boundary-rationality.md) supplies the common coefficient denominator without a prime Chern floor, pending separate mathematical review. It restores the discrete-slope representation and finite rational fan on every rational polyhedral subcone. The ample-degree estimate for the negative-part mass is also independent of the floor. The Chern inequalities and numerical program-length bound retain their floor hypothesis. These results do not give a universal Hodge bound.
 
 ## Result
 
@@ -20,6 +20,8 @@ f_E(D)=\sigma_E(h^*D),\qquad D\in C.
 \tag{1}
 $$
 
+The common-denominator statement (3) below is supplied for every $D\in C\cap\Gamma$ by [the independent boundary repair](big-divisor-boundary-rationality.md#result). Finite BCHM programs and the common index first give the denominator only on the big integral classes. [Interior lattice discreteness](interior-lattice-boundary-rationality.md#result) then gives the boundary values without a Chern-floor hypothesis. The proof below retains the original convex argument once (3) is available; the common index by itself is not being substituted for these geometric and convex steps.
+
 **Discrete-slope theorem.** There is a set $\mathscr S_E\subset I^{-1}\Gamma^*$ of rational linear forms such that
 
 $$
@@ -34,7 +36,7 @@ This applies even when $K$ meets the nonbig boundary. It is a statement about th
 
 ## From coefficient denominators to gradient denominators
 
-The canonical theorem supplies
+The independent big-divisor and interior-lattice arguments supply the common-denominator statement used here:
 
 $$
 f_E(D)\in I^{-1}\mathbf Z_{\ge0}
@@ -141,7 +143,7 @@ H^2L
 \tag{9}
 $$
 
-In particular,
+The first inequality below follows from (9) without a Chern-floor assumption. If every prime in $N_\sigma(L)$ has Chern degree at least $-6$, the second inequality follows as well:
 
 $$
 \boxed{s(L)\le H^2L,\qquad
@@ -149,9 +151,9 @@ $$
 \tag{10}
 $$
 
-The second inequality follows from the established prime Chern floor and the nonnegative Chern pairing of $P_\sigma(L)$; it holds on the entire pseudoeffective cone.
+The second inequality uses the assumed floor and the nonnegative Chern pairing of $P_\sigma(L)$. It holds on the entire pseudoeffective cone if the floor holds for every prime on this source. The [corrected floor proof](pseudoeffective-chern-flop-bound.md#the-prime-divisor-chern-floor) does not establish that unrestricted premise for arbitrary vertically nonnormal Type III endpoints.
 
-Apply the canonical program bound to a rational $D$ on $Y$, put $L=h^*D$, and let $Q=q_0I$ as in that theorem. The number $N$ of actual primitive lower steps satisfies the coefficient-free bound
+Assume the floor hypothesis of the canonical program for the specified rational $D$ on $Y$, put $L=h^*D$, and let $Q=q_0I$ as in that theorem. The number $N$ of actual primitive lower steps then satisfies the coefficient-free bound
 
 $$
 \boxed{
@@ -201,7 +203,7 @@ For the optimal canonical endpoint, the only possible negative components of $h^
 
 ## Scope toward Hodge boundedness
 
-The uniform index theorem now yields discrete slopes, a finite rational Zariski fan on every rational polyhedral subcone, and the explicit intersection-number bound (11). This is additional structure beyond individual section-ring finite generation or rationality of individual coefficients.
+The independently established common denominator yields discrete slopes and a finite rational Zariski fan on every rational polyhedral subcone, including boundary cones, without a prime Chern floor. The explicit intersection-number bound (11) still uses the corrected canonical program's floor hypothesis. The qualitative restoration does not prove nonnegativity of $c_2+6H^2$ on the entire pseudoeffective cone or restore that numerical step budget. The fan is additional structure beyond individual section-ring finite generation or rationality of individual coefficients.
 
 The remaining issue includes small modifications that change the nef chamber without changing the divisorial negative part. Such chambers are not distinguished by the functions $f_E$. In particular, when the smooth source is already the lower model, all these coefficient functions vanish throughout its closed movable cone; that fact alone says nothing about how many nef chambers cover it.
 
@@ -209,4 +211,4 @@ The follow-up [volume-jet-small-chamber-bound.md](volume-jet-small-chamber-bound
 
 The further [Chern-envelope fan](chern-envelope-rational-fan.md) now gives finite **actual nef-trace covers** on every rational polyhedral movable subcone, including its nonbig real points. Its scalar envelope $\kappa=\inf_jc_j$ identifies the marked nef cones and is locally Lipschitz exactly when only finitely many chambers occur. This remains a result within a fixed birational class. The [hyperbolic Chern calculation](hyperbolic-chern-envelope.md) shows that actual rank-two dynamics can supply the negative-cube sign while preserving an intrinsic Chern height that it cannot reduce; the additional nonpositive-cube cost and the constants controlling it do not yield an absolute selection budget.
 
-At an optimal nonfibered endpoint, every nonzero rational pseudoeffective class is big. A finite rational polyhedral subcone therefore stays inside the big cone away from the origin. Covering the entire irrational boundary requires more than the finite fans above. A geometric bound on boundary slope regularity would control repairs, while a separate bound on the small nef-model chambers or on a movable polarization is still needed to reach a uniform Hodge conclusion. No rank bound or rational boundary point is produced by this note.
+At an optimal nonfibered endpoint, every nonzero effective class is big. The [independent rational nonvanishing theorem](big-divisor-boundary-rationality.md#nonvanishing-on-the-rational-boundary) now gives the same conclusion for every nonzero rational pseudoeffective class without the prime floor, so a finite rational polyhedral subcone stays inside the big cone away from the origin. The formerly possible irrational exceptional coefficients over a rational boundary are excluded by that repair. Covering the entire irrational boundary still requires more than the finite fans above. A geometric bound on boundary slope regularity would control repairs, while a separate bound on the small nef-model chambers or on a movable polarization is still needed to reach a uniform Hodge conclusion. No universal rank bound or rational boundary point is produced by this note.

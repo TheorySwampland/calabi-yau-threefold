@@ -1,6 +1,6 @@
 # Relative null-prime exposure and polarization
 
-Date: 2026-10-23. Status: new deduction from the relative divisor program, canonical smoothing, and reflexive-floor transport, pending separate mathematical review. An exceptional prime of the actual minimum-selector morphism can be exposed by flops over that same target. The resulting primitive contraction is of type III. A smoothing carries the original Cartier polarization with its complete Hilbert polynomial unchanged, and its cube remains the actual minimum when the initial minimum exceeds forty-eight. This supplies the individual step used in the finite contraction procedure; it does not itself prove termination after a bounded number of steps.
+Date: 2026-10-23; scope corrected 2026-10-27. Status: new deduction from the relative divisor program, canonical smoothing, and reflexive-floor transport, pending separate mathematical review. An exceptional prime of the actual minimum-selector morphism can be exposed by flops over that same target. The resulting primitive contraction is of type III. The smooth-centre and degree conclusions require normality or the explicit conic hypotheses below. An actual smoothing carries the original Cartier polarization with its complete Hilbert polynomial unchanged, and its cube remains the actual minimum when the initial minimum exceeds forty-eight. This supplies the individual step used in the finite contraction procedure; it does not itself prove termination after a bounded number of steps.
 
 ## Setting and result
 
@@ -35,7 +35,7 @@ with the following properties.
 
     is Cartier, nef, big, and semiample, and $H'=g^*D$. The original full-ring model remains $Y$ through the flop sequence.
 
-If $X$ satisfies the generic period condition of [generic-period-orthogonality-and-semismall-genus.md](generic-period-orthogonality-and-semismall-genus.md), the primitive image curve is rational. Put $d=(E')^3$. Then $d\le8$; a nonnormal $E'$ has $d=7$. For $d\le6$, Gross's theorem supplies an actual projective smoothing of $Z$ to a smooth strict projective Calabi–Yau threefold $T$.
+If $X$ satisfies the generic period condition of [generic-period-orthogonality-and-semismall-genus.md](generic-period-orthogonality-and-semismall-genus.md), the normalization of the primitive image curve and its component covers are rational. Put $d=(E')^3$. If $E'$ is normal, its image is smooth, $d\le8$, and $d\le6$ supplies an actual projective smoothing of $Z$ to a smooth strict projective Calabi–Yau threefold $T$. The standard nonnormal conic case has $d=7$. No corresponding smooth-centre, degree-seven classification, or smoothing conclusion is asserted for an arbitrary nonnormal exposure.
 
 For any actual projective smoothing of $Z$, the line bundle $D$ extends, after shrinking the parameter curve, to nef-big Cartier line bundles $H_t$ on the smooth fibres. They satisfy
 
@@ -73,11 +73,11 @@ The map is over $Y$, and the image of the generic point of $E'$ in $Y$ is the sa
 
 The flop sequence preserves the section ring of $H$ and its minimum movable volume. Its full-ring model is therefore still $Y$. Nef-big vanishing and Riemann–Roch then show that both $H^3$ and $c_2H$ are unchanged; one does not need a separate flop correction formula for the Chern pairing.
 
-## Rational centre and the degree exception
+## Rational normalization and the conic degree
 
-The period condition persists through the flops in (2). The contraction $g$ is semismall: its only positive-dimensional fibres are curves over its image curve. The Hodge-compatible semismall argument in [generic-period-orthogonality-and-semismall-genus.md](generic-period-orthogonality-and-semismall-genus.md#semismallness-removes-the-entire-curve-genus-term) therefore makes every component cover of $g$ rational. In particular the normalization ruling base of $E'$ is rational, as is the image curve of $g$.
+The period condition persists through the flops in (2). The contraction $g$ is semismall: its only positive-dimensional fibres are curves over its image curve. The Hodge-compatible semismall argument in [generic-period-orthogonality-and-semismall-genus.md](generic-period-orthogonality-and-semismall-genus.md#semismallness-removes-the-entire-curve-genus-term) therefore makes every component cover of $g$ rational. In particular the normalization ruling base of $E'$ and the normalization of the image curve are rational. This does not prove smoothness of the image curve.
 
-[Gross, *Primitive Calabi–Yau Threefolds*, Theorem 1.1](https://arxiv.org/pdf/alg-geom/9512002#page=5) identifies that primitive image with a smooth curve and $E'$ with a conic fibration over it. If $E'$ is normal, its surface singularities are rational double points and the conic-fibre calculation gives
+Suppose $E'$ is normal. Primitivity makes $-E'$ relatively ample; relative vanishing gives $(g|_{E'})_*\mathcal O_{E'}=\mathcal O_{g(E')}$. The Stein base of the normal surface is normal, so $g(E')$ is smooth and hence is $\mathbf P^1$. The smooth-centre blowup and conic argument applies, as explained in [the normal-endpoint cube theorem](primitive-type-iii-cube-flop-invariance.md#the-generic-fibre-class-survives-every-small-step). Its surface singularities are rational double points, and the conic-fibre calculation gives
 
 $$
 d=8-\text{a nonnegative total singular-fibre charge}\le8.
@@ -86,16 +86,16 @@ $$
 
 The corrected formula, including double fibres with $D_n$ singularities, is [Wilson, *Flops, Type III contractions and Gromov–Witten invariants on Calabi–Yau threefolds*, Lemmas 3.1–3.2](https://arxiv.org/pdf/alg-geom/9707008#page=8).
 
-If $E'$ is nonnormal, its normalization has a ruled-surface structure over the double component cover of the image curve. Both curves are rational here. The cover has exactly two branch values, and the calculation used in the proof of [Gross, Theorem 1.4(a)](https://arxiv.org/pdf/alg-geom/9512002#page=7) gives $d=7$. The proof there uses the vanishing of the normalization ruling genus, which has just been supplied by the period condition. The same two-double-fibre case is described in [Wilson, §3](https://arxiv.org/pdf/alg-geom/9707008#page=7).
+If $E'$ instead has the explicit smooth-centre nonnormal conic geometry of [the conductor theorem](nonnormal-type-iii-conductor.md#result), its normalization is ruled over the smooth degree-two component cover. Both base curves are rational here. The cover has exactly two branch values, and that theorem gives $d=7$. This is the two-double-fibre case studied in [Gross, Theorem 1.4(a)](https://arxiv.org/pdf/alg-geom/9512002#page=7) and [Wilson, §3](https://arxiv.org/pdf/alg-geom/9707008#page=7). The hypothesis is not supplied by nonnormality alone; the [Brown–Wemyss source correction](ca-centre-saturation-exclusion.md#withdrawal-of-the-primitive-factor-source-claim) explains the missing singular-centre possibility.
 
-Thus $d\le6$ is in the normal rational case. [Gross, Theorem 0.4 and Theorem 1.7](https://arxiv.org/pdf/alg-geom/9512002) supplies a smoothing whenever $d\ne7,8$. The strict projective smoothing and its Hodge-sum sign are in the established scope of [primitive-transition.md](primitive-transition.md): for $d\le6$ every smoothing has
+Assume now that $E'$ is normal and $d\le6$. [Gross, Theorem 0.4 and Theorem 1.7](https://arxiv.org/pdf/alg-geom/9512002) supplies the smoothing in this normal rational scope. The strict projective smoothing and its Hodge-sum sign are in the established scope of [primitive-transition.md](primitive-transition.md): every such smoothing has
 
 $$
 \Delta\bigl(h^{1,1}+h^{2,1}\bigr)\ge12-2d\ge0.
 \tag{7}
 $$
 
-The cases $d=7,8$ are not declared smoothable by this argument. Their occurrence is a genuine remaining condition for this contraction procedure.
+The normal cases $d=7,8$ are not declared smoothable by this argument. Arbitrary singular-centre nonnormal exposures are a further remaining case; their degree is not classified here.
 
 ## Extend the carried Cartier polarization
 
@@ -167,8 +167,8 @@ Thus the selector's volume, Chern degree, number of sections, and minimum proper
 
 ## Remaining issue
 
-The construction preserves the actual selector and exposes a chosen null prime over its fixed full-ring target. It yields a nondecreasing Hodge-sum transition when the exposed rational type-III degree is at most six. It does not show that every null prime admits such a degree on some relative flop model, nor does it remove the rational degree-seven and degree-eight possibilities.
+The construction preserves the actual selector and exposes a chosen null prime over its fixed full-ring target. It yields a nondecreasing Hodge-sum transition when the exposed divisor is normal and rational with degree at most six. It does not show that every null prime admits such an exposure, remove the normal degree-seven/eight possibilities, or classify singular-centre nonnormal exposures.
 
 The subsequent target can still have isolated small exceptional curves and special-point geometry. Neither (4) nor (5) supplies an absolute value for the preserved minimum $V$. A terminal volume bound or a further mechanism handling those remaining configurations is still required for the original Hodge-sum proposition.
 
-Follow-up (2026-10-23): the [primitive cube theorem](primitive-type-iii-cube-flop-invariance.md) now proves that changing the relative flop exposure cannot turn the same degree-seven/eight residual into a normal primitive divisor of degree at most six over this fixed target. The [deformation-persistence theorem](rational-null-prime-deformation-persistence.md) preserves the exposed rational primitive contraction and its cube under small smooth deformation. The [residual numerical calculation](residual-ruled-divisor-numerical-obstruction.md) explains why the immediate modifications $H-E$ and $H+kE$ supply no replacement moving system. These are obstructions to the specified operations on the same primitive residual, not a prohibition on simultaneous contractions, a change of polarization or target, or other transitions.
+Follow-up (2026-10-23; scope corrected 2026-10-27): the [primitive cube theorem](primitive-type-iii-cube-flop-invariance.md) prevents the same normal degree-seven/eight residue from becoming a normal primitive divisor of degree at most six over this fixed target. Generic line-pair preservation gives a separate obstruction for the standard nonnormal conic residue. The [deformation-persistence theorem](rational-null-prime-deformation-persistence.md) preserves the exposed normal rational primitive contraction and its cube under small smooth deformation; its stated cohomological argument also covers the explicit rational nonnormal conic surface. The [residual numerical calculation](residual-ruled-divisor-numerical-obstruction.md) explains why the immediate modifications $H-E$ and $H+kE$ supply no replacement moving system in its specified scope. These statements do not settle arbitrary nonnormal exposures, simultaneous contractions, or changes of target or polarization.

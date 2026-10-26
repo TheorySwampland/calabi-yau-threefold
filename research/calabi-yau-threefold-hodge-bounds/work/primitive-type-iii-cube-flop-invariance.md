@@ -1,6 +1,6 @@
 # Primitive type-III cube under a relative flop
 
-Date: 2026-10-23. Status: new deduction from Wilson's local Gromov–Witten calculation and Li–Ruan's coefficientwise flop theorem, pending separate mathematical review. For the same exceptional divisor over a fixed target, the cube is invariant between normal rational primitive type-III exposures. Normality at a primitive endpoint is also independent of the exposure. Thus a sequence of flops preserving the carried ample model cannot turn a degree-seven or degree-eight normal primitive divisor, or a nonnormal primitive divisor, into a normal primitive divisor of degree at most six. A favorable individual cubic correction does not contradict this: it destroys the relevant extremal ruling in the intermediate chamber.
+Date: 2026-10-23; scope corrected 2026-10-27. Status: new deduction from Wilson's conic-scope Gromov–Witten calculation and Li–Ruan's coefficientwise flop theorem, pending separate mathematical review. For the same exceptional divisor over a fixed target, the cube is invariant between normal rational primitive type-III exposures. The earlier unrestricted assertion that normality is invariant at primitive endpoints is withdrawn. A degree-seven or degree-eight normal primitive divisor cannot become a normal primitive divisor of degree at most six, and a divisor with generically reducible conic fibres cannot become a normal primitive divisor. A nonnormal divisor with only vertical nonnormality requires separate treatment.
 
 ## Result
 
@@ -47,7 +47,7 @@ This blocks the proposed normal endpoint escape from the residual case of [finit
 
 ## The generic fibre class survives every small step
 
-The normal primitive structure theorem makes $p=g|_E:E\to C$ a conic bundle over a smooth curve. Rationality gives $C\simeq\mathbf P^1$. Let $F$ be a general smooth ruling fibre and write its class in the torsion-free integral homology lattice as
+The normal endpoint scope has an independent smooth-centre justification. Primitivity makes $-E$ relatively ample, so relative vanishing and the Cartier ideal sequence give $p_*\mathcal O_E=\mathcal O_C$. Since $E$ is normal, its Stein base is normal, hence the curve $C$ is smooth. Normality and connectedness give a smooth connected general rational fibre; the transverse resolution has a single exceptional $(-2)$-curve and therefore type $A_1$. Rationality gives $C\simeq\mathbf P^1$. The smooth-centre blowup and conic argument of [the nef-endpoint production theorem](nef-exceptional-centre-blowup-production.md) now applies; no unrestricted smooth-centre classification is needed. Let $F$ be a general smooth ruling fibre and write its class in the torsion-free integral homology lattice as
 
 $$
 [F]=m\beta,\qquad \beta\text{ primitive},\qquad m>0.
@@ -177,11 +177,11 @@ $$
 
 In particular, a chain with every $k_i\ge0$ and at least one $k_i>0$ cannot end at another normal primitive exposure of this divisor. Any positive cubic gain must be canceled before such an endpoint is reached. The identity from constancy of $\chi(\mathcal O_E)=1$ alone would give only the difference between the two balances; the Gromov–Witten invariant supplies the missing separate equality.
 
-## Normality and the choice of primitive exposure
+## Generic fibre and the choice of primitive exposure
 
-There is a separate geometric invariance at primitive endpoints: whether the exceptional divisor is normal. [Gross, *Primitive Calabi–Yau Threefolds*, Theorem 1.1(b) and Proposition 1.2, p. 5](https://arxiv.org/pdf/alg-geom/9512002#page=5) distinguish the normal conic bundle, whose generic fibre is smooth, from the nonnormal case, whose generic geometric fibre is a line pair. In the latter case the nonnormal locus dominates the image curve; normalization separates the two lines and gives a ruled surface over a double component cover.
+A relative flop is an isomorphism over a general point of $f(E)$, so it preserves the generic geometry of the same divisor. For the explicit nonnormal conic geometry of [Gross, Theorem 1.1(b) and Proposition 1.2](https://arxiv.org/pdf/alg-geom/9512002#page=5), the generic geometric fibre is a line pair and the nonnormal locus dominates the centre. That property rules out a normal primitive endpoint after relative flops.
 
-A relative flop is an isomorphism over a general point of $f(E)$, so it preserves this generic geometry of the same divisor. Therefore a normal primitive endpoint cannot be changed to a nonnormal primitive endpoint over this fixed target, or conversely. This does not forbid an intermediate nonnormal surface with a vertical nonnormal locus: such a surface is not the exceptional divisor of a primitive contraction of the required kind.
+It does not prove invariance of normality for every primitive endpoint. [Brown–Wemyss, Example 9.13, Proposition 9.14 and Remark 9.17](https://arxiv.org/pdf/2610.31073#page=49) give a smooth crepant primitive blowup with singular centre and generic transverse $A_1$, invalidating the unrestricted historical classification. This is a local construction, not a compact flop counterexample. The argument here does not exclude a primitive divisor whose nonnormal locus is vertical, or a change of normality involving such an endpoint. The cube theorem (4), which assumes both endpoints normal, is unaffected.
 
 For the residual rational nonnormal degree-seven case, Wilson also explicitly provides the invariant calculation. In [§3, case (b), p. 7](https://arxiv.org/pdf/alg-geom/9707008#page=7), the nonnormal surface $\mathbb F_{3;2}$ has a rational base and two double fibres, and a local holomorphic deformation computes its invariants from the smooth degree-seven model. In the full conic class $F=2\eta$ this gives
 
@@ -190,17 +190,17 @@ n_1=2,\qquad n_2=-2,\qquad N_{0,F}=-\frac74.
 \tag{17}
 $$
 
-Thus the numerical formula has a primary-source extension to this specific nonnormal residue as well. No formula for an arbitrary nonnormal Cartier surface is inferred. The generic-fibre argument already excludes its conversion to a normal low-degree primitive divisor by the relative flop procedure.
+Thus the numerical formula has a primary-source extension to this specific nonnormal conic residue as well. No formula for an arbitrary nonnormal Cartier surface is inferred. Its generic line-pair fibre already excludes conversion to a normal low-degree primitive divisor by the relative flop procedure.
 
-For the finite reduction, the practical consequence is that one primitive exposure of a fixed null prime determines whether it belongs to the stated normal $d\le6$ admissible scope. If it is normal, another relative exposure has the same cube. If it is nonnormal, another primitive relative exposure cannot make it normal. Searching additional flop models over this unchanged $Y$ cannot change that prime's eligibility. After a genuine smoothing the target changes, and no invariance across that transition is asserted here.
+For the finite reduction, a normal primitive exposure fixes the cube at every other normal primitive exposure of the same prime. A primitive exposure with generic line-pair fibre cannot acquire a normal endpoint. These two statements suffice for the specified normal degree-seven/eight and standard nonnormal conic residues. They do not decide eligibility from an arbitrary nonnormal exposure with vertical nonnormality. After a genuine smoothing the target changes, and no invariance across that transition is asserted here.
 
 ## Scope of the obstruction
 
 The theorem concerns the same prime divisor, the same carried target, and normal primitive type-III contractions at the endpoints. It allows arbitrary finite flop chains over that target, not just ordinary flops or a prescribed direction. It does not require a normal intermediate surface.
 
-It does not rule out a nonprimitive simultaneous contraction and smoothing, changing the polarization or contraction centre, or using a different exceptional divisor. The cube theorem is stated for normal endpoints; the preceding generic-fibre argument separately excludes a change of normality between primitive endpoints. A broader transition involving a nonnormal divisor would require its own argument and is not supplied by a local decrease of the cube.
+It does not rule out a nonprimitive simultaneous contraction and smoothing, changing the polarization or contraction centre, or using a different exceptional divisor. The cube theorem is stated for normal endpoints; the separate generic-fibre argument excludes a normal endpoint only when the starting generic fibre is a line pair. A broader transition involving a nonnormal divisor would require its own argument and is not supplied by a local decrease of the cube.
 
-Accordingly the residual degree-seven, degree-eight, and nonnormal primitive cases in the finite smoothing reduction cannot enter the normal $d\le6$ smoothing scope by the proposed relative flop-and-reexpose procedure. The absolute Hodge-bound question and the geometry of other admissible endpoint operations remain open.
+Accordingly the normal degree-seven/eight residues and the standard nonnormal conic residue cannot enter the normal $d\le6$ smoothing scope by the proposed relative flop-and-reexpose procedure. Arbitrary singular-centre nonnormal residues, the absolute Hodge-bound question, and the geometry of other endpoint operations remain open.
 
 The subsequent [small-transition construction](small-transition-null-prime-decrease.md) gives a different mechanism: an actual small smoothing can remove a null prime detected by its contracted curve classes, and an eligible primitive small contraction does so without Hodge-sum loss. Its local joint model also exhibits a simultaneous smoothing with two adjoining small curves. These operations change the target through a genuine transition, so they are outside the invariant proved here; existence of the required compact projective contraction remains an explicit hypothesis.
 

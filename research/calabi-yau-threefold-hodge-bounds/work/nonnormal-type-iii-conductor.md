@@ -1,12 +1,14 @@
 # Nonnormal type-III conductor and smoothing
 
-Date: 2026-10-16. Status: new exploration result, pending independent mathematical review. The conductor formula, the Euler formula on every smoothing component, and elliptic neutrality are proved below. Smoothability of the rational nonnormal degree-seven case remains open here.
+Date: 2026-10-16; scope corrected 2026-10-27. Status: new exploration result, pending independent mathematical review. The conductor formula, the Euler formula on every smoothing component, and elliptic neutrality are proved below in the explicit smooth-centre nonnormal conic scope. They are not assertions about every nonnormal primitive Type III divisor.
 
-Batch-thirty-one update: [the formal neighbourhood obstruction](rational-nonnormal-type-iii-obstruction.md) closes the rational nonnormal degree-seven residual below: its miniversal formal base is C[[A,B,p,q]]/(A²,B²,pA+qB), and every reduced deformation retains a singular curve. It has no projective smoothing on any component. The conductor and elliptic-neutrality results here therefore complete the primitive type-III positive-cost/neutral dichotomy.
+Batch-thirty-one update: [the formal neighbourhood obstruction](rational-nonnormal-type-iii-obstruction.md) closes the rational nonnormal degree-seven conic residual below: its miniversal formal base is C[[A,B,p,q]]/(A²,B²,pA+qB), and every reduced deformation retains a singular curve. It has no projective smoothing on any component. Together with the normal-conic results, this gives the positive-cost/neutral dichotomy in the specified conic scope; it does not exhaust arbitrary primitive Type III contractions.
+
+The scope restriction is necessary: [Brown–Wemyss, Example 9.13, Proposition 9.14 and Remark 9.17](https://arxiv.org/pdf/2610.31073#page=49) give a smooth crepant blowup with singular centre and generic transverse $A_1$, contradicting the unrestricted historical smooth-centre classification. Their construction is projective over an affine target, not a compact strict Calabi–Yau example.
 
 ## Result
 
-Let $f:X\to Y$ be a primitive type-III contraction from a smooth projective strict Calabi–Yau threefold, with nonnormal irreducible exceptional divisor $E$ and image curve $C$. Write
+Let $f:X\to Y$ be a primitive type-III contraction from a smooth projective strict Calabi–Yau threefold, with nonnormal irreducible exceptional divisor $E$ and image curve $C$. Assume that $C$ is smooth, $f$ is the ordinary blowup of its reduced ideal, and $E\to C$ is a flat plane-conic bundle with generic geometric fibre a line pair. Assume also the normalization and ordinary double-crossing/pinch-point conductor geometry specified in the next section. These are explicit hypotheses, rather than consequences of nonnormality alone. Write
 
 \[
 \nu:S\longrightarrow E,
@@ -45,17 +47,17 @@ h^{2,1}(Z)-h^{2,1}(X)
 If $\widetilde g>g$, every smoothing component has positive gain, in fact at least five. Equality $\widetilde g=g$ occurs only in two cases:
 
 * $(g,\widetilde g)=(1,1)$: the double cover is étale, $d=0$, and **every** smoothing fibre is deformation equivalent to $X$.
-* $(g,\widetilde g)=(0,0)$: the double cover has two branch points, $d=7$, and $E\simeq\overline F_{3;2}$ is a genuine nonnormal rational exceptional surface. No nonsmoothability or all-component neutrality assertion for this case is proved here.
+* $(g,\widetilde g)=(0,0)$: the double cover has two branch points, $d=7$, and $E\simeq\overline F_{3;2}$ is the standard nonnormal rational exceptional conic surface. The linked formal calculation excludes its projective smoothing.
 
-In particular, there is no nonnormal degree-eight exceptional divisor in a primitive type-III contraction. The rational nonnormal degree-seven case is the only remaining nonnormal case outside the positive-gain-or-deformation-equivalence conclusion.
+In particular, there is no degree-eight exceptional divisor in this nonnormal conic scope. The rational degree-seven conic case is its only case outside the positive-gain-or-deformation-equivalence conclusion; arbitrary nonnormal primitive divisors with singular centre are not classified here.
 
-## Classification input
+## Geometric input
 
-The image $C$ is smooth. The morphism $E\to C$ is a conic bundle whose general fibre, in the nonnormal case, is a pair of lines. The normalization $S$ is a smooth ruled surface over a connected smooth double cover $\pi:\widetilde C\to C$. The conductor on $S$ is a section $B\simeq\widetilde C$; its image is the smooth double curve $D\simeq C$ on $E$. The cover is branched precisely over the double-line fibres. Away from the branch points, $E$ has an ordinary double crossing along $D$; at the branch points it has ordinary pinch points.
+The assumed conic geometry is as follows. The normalization $S$ is a smooth ruled surface over a connected smooth double cover $\pi:\widetilde C\to C$. The conductor on $S$ is a section $B\simeq\widetilde C$; its image is the smooth double curve $D\simeq C$ on $E$. The cover is branched precisely over the double-line fibres. Away from the branch points, $E$ has an ordinary double crossing along $D$; at the branch points it has ordinary pinch points.
 
-These are the nonnormal statements used in [Gross, *Primitive Calabi–Yau Threefolds*, Theorem 1.1 and Proposition 1.2, pp. 5–6](https://arxiv.org/pdf/alg-geom/9512002#page=5), and in [Wilson, *Symplectic Deformations of Calabi–Yau Threefolds*, §4, pp. 21–22](https://arxiv.org/pdf/alg-geom/9707007#page=21). The normal-conic singular-fibre list in the older Gross paper has a later correction; the present nonnormal normalization statement is also used in [Wilson, *Flops, Type III Contractions and Gromov–Witten Invariants*, §3, p. 7](https://arxiv.org/pdf/alg-geom/9707008#page=7).
+This is the explicit nonnormal conic geometry studied in [Gross, *Primitive Calabi–Yau Threefolds*, Theorem 1.1 and Proposition 1.2, pp. 5–6](https://arxiv.org/pdf/alg-geom/9512002#page=5), and in [Wilson, *Symplectic Deformations of Calabi–Yau Threefolds*, §4, pp. 21–22](https://arxiv.org/pdf/alg-geom/9707007#page=21). Those references do not justify applying the present hypotheses to an arbitrary nonnormal exceptional divisor. The same explicit conic geometry is used in [Wilson, *Flops, Type III Contractions and Gromov–Witten Invariants*, §3, p. 7](https://arxiv.org/pdf/alg-geom/9707008#page=7).
 
-The target has hypersurface singularities along $C$, and $f$ is the ordinary blowup of the reduced curve $C$. The blowup assertion and its hypersurface-coordinate realization are used in [Gross, proof of Theorem 1.4, pp. 7–8](https://arxiv.org/pdf/alg-geom/9512002#page=7). They do not require normality of the exceptional conic bundle.
+The target has hypersurface singularities along $C$, and the assumed reduced-centre blowup has the coordinate realization used in [Gross, proof of Theorem 1.4, pp. 7–8](https://arxiv.org/pdf/alg-geom/9512002#page=7). The calculations below include the nonnormal exceptional conic bundle in this presentation.
 
 Let $r$ be the number of branch points. Riemann–Hurwitz gives
 
@@ -312,4 +314,4 @@ e(X)=e(Z),
 
 This is not a positivity or neutrality theorem. The established [normal degree-seven obstruction](degree-seven-type-iii-obstruction.md) does not apply to this nonnormal divisor. Wilson's deformation of $\overline F_{3;2}$ to a smooth degree-seven del Pezzo surface is a deformation of a neighbourhood followed, for his Gromov–Witten argument, by an almost-complex patching construction. It is not a global holomorphic deformation of the compact Calabi–Yau contraction. Accordingly, it cannot transfer the normal nonsmoothability result to this residual case.
 
-The remaining question is the full global deformation germ for this rational nonnormal contraction. In particular, neither the existence of one local smoothing nor the existence of one compatible branch would answer the all-component question.
+The linked [formal neighbourhood obstruction](rational-nonnormal-type-iii-obstruction.md) now excludes smoothing in this rational conic case. The full compact deformation germ is not identified here. Singular-centre nonnormal contractions lie outside this calculation and remain a separate interface.

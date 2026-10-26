@@ -1,10 +1,10 @@
 # Continuation record
 
-Date: 2026-10-27. The latest continuation began from the clean, synchronized source batch at 8bd906e; ENTRY.md was reread in full. That previous continuation began at repository HEAD b74d50a with the earlier unit batch recorded by a0d7566. The earlier quota pause is historical; the goal is active. Accepted input and unchanged research branches were not re-audited. The forum remains closed.
+Date: 2026-10-27. The latest continuation began from the clean, synchronized atomic batch at 38bfe79; ENTRY.md was reread in full. Owner reaffirmed the research-lead role and requested more active use of the available team. The preceding source batch is 8bd906e. The earlier quota pause is historical; the goal is active. Accepted input and unchanged research branches were not re-audited. The forum remains closed.
 
 ## Authoritative state
 
-The unrestricted Hodge-bound proposition remains unresolved. The new general minimum-source bound is
+The unrestricted Hodge-bound proposition remains unresolved. The retained general minimum-source bound is
 
 $$
 V\le\max\left\{729,\left\lfloor\frac{100d+1176}{3}\right\rfloor,\left\lfloor\frac{380d+3744}{11}\right\rfloor\right\},
@@ -12,6 +12,102 @@ V\le\max\left\{729,\left\lfloor\frac{100d+1176}{3}\right\rfloor,\left\lfloor\fra
 $$
 
 Thus $c\ge2V-40$ forces $V\le729$ without a parity restriction, and every unbounded source sequence satisfies $\limsup c/V\le179/95$. For $V\ge1793$, the explicit inequality is $95c\le179V+3744$. The asymptotic coefficient formerly established only for odd gonality now holds for every source. These are new deductions from the existing minimum-source interface, pending separate mathematical review.
+
+The unrestricted prime Chern floor $c_2(X)E\ge-6$ and quantitative Chern program budgets retain an uncovered vertically nonnormal generic-$A_1$ branch; the floor itself is not disproved. The nef correction has been repaired independently: $E+2H$ is nef after finite discard on a fixed source. The remaining Type III finiteness premise is linear negative-cube growth $-E^3\le C H^2E$, established for normal, full semismooth conic and exactly marked Brown–Wemyss families but not arbitrary vertical nonnormal geometry. Finite-wall conclusions retain this growth or covering hypothesis. Separately, finite big-divisor programs and the discrete convex-gradient argument now restore qualitative rational boundary coefficients, nonvanishing, finite-program existence and finite coefficient fans without the floor. Keep the independent finite-hyperplane algebra, double-ruling identities, smooth closed movable theorem, normal and explicit conic cases, and current minimum-source estimates. Historical quantitative floor/cost or unrestricted wall claims require their corrected hypotheses; the qualitative boundary conclusions are restored.
+
+### Actual nef-cycle exclusion
+
+The [ideal-power theorem](atomic-nef-genus-two-cycle-exclusion.md) now gives $r\le2KA+7$ for every effective numerically one-connected nef square-zero cycle $A$ that descends as an actual Cartier divisor on the normal first member. It does not require fixedness, movement or reducedness. Primitive connected nef cycles are numerically one-connected by the weighted intersection identity; Hodge index and relative generation give actual Cartier descent when $2(KA)^2<V$.
+
+In canonical degree two, connectedness and primitivity are automatic. Thus $V>8$ and $r\ge12$ exclude every effective nef square-zero cycle of that degree. On the actual source with $V\ge730$, every primitive connected effective nef square-zero cycle has $KA\ge\sqrt{V/2}$, even if rigid. A cycle already known to descend has the stronger floor $KA\ge(r-7)/2$. An existence or ambient lifting theorem is still needed to use this floor globally.
+
+### Surviving fixed component
+
+The [null-attachment theorem](atomic-fixed-cycle-multiplicity.md) upgrades the previous one-section forest to a precise block. Every positive selected component has $KE=p_a(E)=1$ and $E^2=-1$; its entire selected block is isolated or is $E-R_1-\cdots-R_n$ with one end-attached $A_n$ chain. The inverse-Cartan bound $v^{\mathsf T}A^{-1}v\le1+1/V$ leaves three additional semidefinite patterns, each producing an actual nonreduced nef degree-two cycle, now excluded. There is no fixed-multiplicity assumption in that exclusion.
+
+The end chart proves $E\simeq\bar E\subset X$ and makes the actual image lci, with unchanged arithmetic genus, including at a Du Val point of the containing surface. The [one-section obstruction](one-section-base-curve-obstruction.md) therefore applies to every such image. A clean reduced base near an entire integral one-section lci curve is impossible. Generic base multiplicity one forces degree and genus one, exactly two actual first-jet directions and cokernel length two; this controls first jets, not all higher local base structure.
+
+The [degree-two chain note](degree-two-fixed-chain-residual-vanishing.md) supplies the geometry and Cartier descent used in the exclusion. Its all-thickness residual criteria and endpoint-character tests remain useful conditional byproducts in broader settings; its degree-two block is no longer a live large-volume source branch.
+
+### Second genus gap
+
+The [two-section theorem](two-section-fixed-component.md) classifies every fixed component with exactly two intrinsic canonical sections as degree one and genus zero, or degree two and genus one. Hodge index first reduces its degree to at most four. Degree four gives a forbidden nef square-zero cycle. For degree three and genus two, the inverse-Cartan argument and the nef-cycle theorem remove parabolic attachments; the remaining image is an actual lci curve. The smooth-member conormal filtration or the single-zero end-chart filtration bounds sections on the actual fifth ideal-power neighborhood, while its Euler characteristic is $-10$, contradicting atomicity. Consequently every fixed component with $KC\ge3$ satisfies $h^0(C,K|_C)\ge3$ and $p_a(C)\le KC-2$.
+
+### Minimal elliptic image
+
+The [minimal-cycle theorem](minimal-elliptic-cycle-image-obstruction.md) begins with an actual fixed Francia cycle $A$ of canonical degree one, square $-1$ and genus one. Under atomicity, $V>16$ and $r\ge16$, it produces a minimal elliptic subcycle $F$ with trivial dualizing sheaf. Its possible exceptional contact of energy one creates a forbidden nef degree-two cycle. In the remaining zero-contact or $A_n$-end case, relative vanishing gives an actual quotient $\mathcal O_S\twoheadrightarrow\pi_*\mathcal O_F$, and proper duality makes the image a Gorenstein lci curve $C\subset X$ even if $C$ is not Cartier on $S$.
+
+The full reducible/nonreduced image has $\omega_C=\mathcal O_C$, $HC=p_a(C)=1$, $h^0(\mathcal O_C)=1$ and $h^0(C,H^m)=m$ for $m\ge1$. Actual second and third ideal powers exclude equality of this image with the complete base near its entire support. This produces the scheme needed for the obstruction, rather than only a numerical cycle. The extra non-clean structure, the separate null-root quartic case and atomicity on any auxiliary even cover remain unresolved.
+
+### Rank-zero base jet
+
+The [rank-zero theorem](rank-zero-base-jet-geometry.md) sharpens the generically reduced one-section branch. A general first member is either smooth along the whole curve or has one fixed singular point $p$, smooth on the curve, at which both actual first jets vanish. In the latter case $N^*_{C/X}=T^{\oplus2}$ with $T=\mathcal O_C(p)\otimes(H|_C)^{-1}$ and $T^2=\mathcal O_C$. The strict curve has canonical fixed coefficient one; the first attached exceptional coefficient is exactly two. Nefness forces the moving system to have no basepoint on the strict curve and to contract it, with no outside fixed component meeting it.
+
+Two actual blowups, first of the lci curve and then of its forced exceptional fiber, make the system free along the original ruled surface and give cubic self-intersections $V-3$ and $V-7$. On the new $\mathbb F_1$, the restricted base is finite of length at most three or one smooth section. The conditional continuation has explicit Hirzebruch surfaces and cubic costs, but these transforms are not known nef; no iteration or null-chain bound follows.
+
+The [restriction-deformation theorem](torsion-elliptic-pair-restriction-deformation.md) applies when the original curve is smooth. It computes the actual restriction derivative via the curve-preserving Atiyah sheaf. Nontrivial $T$ gives unique persistence, and escape still requires information on the restriction germ. Trivial $T$ makes every embedded tangent visible, but does not integrate it. Positive-dimensional actual Hilbert motion, reducedness of the relative Hilbert germ, or surjectivity of the ambient-to-normal obstruction map supplies escape. If the central curve is isolated and no actual escape occurs, the relative Hilbert germ is a nonreduced finite flat thickening of the ambient deformation base of degree at least four. Neither its multiplicity nor disappearance is forced by the two-torsion normal form. Escape removes whole-curve containment, not the remaining degree-one basepoint.
+
+### Full elliptic-chain cohomology
+
+On a surviving chain, every effective cycle $D=mE+\sum a_iR_i$ has arithmetic genus at most one, and a pure null cycle has arithmetic genus at most zero. Hence $H^1(D,K|_D)=0$ at every thickness by the all-subcurve criterion. The numerical multiplicity inequalities permit arbitrarily large $m$ and $n$, so this twisted vanishing cannot finish the source bound.
+
+The [untwisted cohomology theorem](elliptic-chain-cohomology-cycle.md) supplies the stronger relevant information:
+
+$$
+m>0\quad\Longrightarrow\quad
+1\le h^1(D,\mathcal O_D)\le\min(m,n+1),
+\qquad m=0\quad\Longrightarrow\quad H^1(D,\mathcal O_D)=0.
+$$
+
+A finite controlling cycle stabilizes all greater thicknesses. With $T=K|_E(-p)$ for the attaching point $p$, the upper bound sharpens to $1+\#\{1\le k\le\min(m-1,n):T^k\simeq\mathcal O_E\}$. The exact formula retains the nilpotent connecting maps. Coefficient one contributes exactly one regardless of null thickness or chain length; a non-torsion character gives value one at every multiplicity. Gorensteinness alone does not force maximal cohomology. Higher $m$, the actual character, the number of blocks and their gluing to other positive fixed components remain uncontrolled.
+
+### Surface-only obstruction
+
+The [surface-family test](nef-cycle-surface-only-obstruction.md) rules out deriving the needed volume bound from the cycle floor and canonical-surface numerical conditions alone. Its regular surfaces have primitive very ample canonical class, volume tending to infinity, positive $(c_2(S)-K_S^2)/K_S^2$ tending to zero, and no nonzero rational square-zero class. They are not Calabi–Yau examples or section-atomic ambient realizations. A separate generated-class lifting argument shows that lifting both of their natural generated classes to a smooth ample Calabi–Yau section would force nef ambient classes and impossible integral cubic intersections. The useful next target is therefore actual ambient lifting or generated-class production, not another surface-only numerical inequality.
+
+### Independent general consequence
+
+The [positive-normal theorem](positive-normal-finite-jet-bound.md) proves $r\le\binom{e+2}{3}+1$ for a smooth base curve of genus at least two and degree $e>0$ with positive minimum normal slope. It uses actual ideal powers and Krull intersection, without atomicity or formal algebraization. Exceeding this bound forces an actual normal quotient of nonpositive degree; genus one and that nonpositive-quotient branch have no finite cutoff from this argument.
+
+The [K3 propagation theorem](k3-interface-propagation.md) shows that one smooth K3 double surface in a connected smooth-component SNC threefold with trivial dualizing sheaf forces all interfaces to be isomorphic K3 surfaces, excludes triples, and makes the graph a path or cycle. A one-boundary component or a strict projective semistable smoothing forces a path. This extends the existing Bini–Favale obstruction, including $n\le17$, to completions without a prior all-K3 or no-triple assumption. Nontrivial central dualizing sheaf and singular dlt components remain outside its scope.
+
+The [collar theorem](collar-gysin-and-virtual-betti-bound.md) now closes the entire smooth collar subclass. A proper regular pluriharmonic collar with a connected compact level gives a nonzero semipositive compactly supported class $[\beta]$. Rank-one Gysin and Hodge index make its nef square-zero ray rational. The accepted numerical-semiampleness input then gives a connected-fiber morphism $X\to\mathbf P^1$, with no $c_2$ hypothesis; zero second-Chern pairing makes the general fiber abelian. This puts the subclass in the already bounded fibred class without any complementary-cohomology transfer.
+
+Koike's theorem also gives rationality, and under the accepted input a fibration, for every nonzero real nef class of numerical dimension one having two distinct smooth semipositive representatives. Irrational rays therefore have at most one smooth representative, independently of the semiampleness input. Nonrigidity among singular currents does not provide the required smooth pair. The finite-cover collar Betti vector bound $(1,5,10,10,5,1)$ remains an independent byproduct when $c_2(X)[\beta]=0$. The missing step is existence of a collar or a second smooth representative for an arbitrary nonfibred source; the old rational nonabundant endpoint was already excluded.
+
+### Birational endpoint
+
+The [cA-centre exclusion](ca-centre-saturation-exclusion.md) treats the one-prime generic-$A_1$, relatively $-E$-nef projective crepant semismall endpoint from a smooth strict source. Full small-transition saturation on every carried projective flop model makes the actual normalized blowup nodal and excludes a primitive contraction with two exceptional curves. In the cA equation $xy=q^2r$, nodality first forces any singular centre to be an ordinary node; normalized branch-fiber comparison then makes its two end small curves numerically equal, with an optional middle-node contribution cancelling. Thus singular centre points in this scope must be cD/cE. Brown–Wemyss's newly located cE$_6$ example invalidates the unrestricted Wilson smooth-centre inference initially appended to the note. The example is a smooth crepant primitive divisor-to-curve blowup over an affine algebraic target, with generic $A_1$ type and a vertically nonnormal exceptional divisor; it is not a compact strict projective CY3 counterexample. Thus generic reducibility does not exhaust the nonnormal primitive case, and an unrestricted endpoint-normality invariance cannot be used. Those older scopes require explicit restriction. Smoothness of the chosen primitive factor remains an additional requirement, and the cD/cE gap is substantive. The cA argument does not use the withdrawn claim.
+
+The [cE6 conductor note](ce6-singular-centre-conductor-charge.md) adds a scoped calculation for the exact Brown–Wemyss germ. Its normalization has one split conic fiber $F$ and conductor $4F$. If a compact one-prime generic-$A_1$, relatively $-E$-nef contraction has only $k$ exact marked germs, normal-conic geometry elsewhere and no other conductor, then $E^3=8(1-g)-N-17k$ and $c_2(X)E=4(g-1)+2N+10k$, with $g$ the normalized-centre genus and $N$ the other conic charge. A prime containing this tangential conductor supports at most one primitive Type III ray. No compact realization is constructed, and these formulas do not restore the unrestricted floor, classification or finiteness theorem.
+
+### Boundary rationality repair
+
+The [big-divisor denominator theorem](big-divisor-boundary-rationality.md) uses finite BCHM programs for big integral Weil classes and the surviving common Cartier multiplier $I$. It gives $I\sigma_E(h^*A)\in\mathbf Z$ at every interior lattice point without the prime Chern floor. The [interior-lattice lemma](interior-lattice-boundary-rationality.md) makes each differentiable supporting form lie in the corresponding dual lattice. Convexity and radial continuity extend their supremum to the boundary, where discreteness forces both attainment and the same denominator. Thus $q_0I\sigma_E(h^*D)$ is integral for rational pseudoeffective $D$ with $q_0D$ integral Weil. Each finitely generated rational subcone has one finite rational coefficient fan for its full negative part.
+
+The smooth closed movable theorem and accepted numerical semiampleness then restore rational-linear nonvanishing, a terminating choice of canonical divisor program with smooth crepant sources, and finite generation of the rational section ring. At the all-primes-big endpoint, nonzero rational pseudoeffective boundary classes are again excluded; rational polyhedrality there forces rank one. The proof does not restore a Chern bound on program length, bound the number of coefficient cones, distinguish every small nef chamber, or prove arbitrary flop-sequence termination. The multiplier still depends on the unbounded source Picard number.
+
+### Classical common target
+
+The [common-target theorem](prime-free-small-target-rank-bound.md) now leads the small-ray route. Classical Wilson and Heath-Brown–Wilson results produce an actual projective small contraction $Y\to Z$ with $\rho(Z)\le13$ from a projective $\mathbf Q$-factorial canonical $K$-trivial endpoint with a smooth strict crepant source and every nonzero effective real divisor big. Its exact relative rank is at least $\rho(Y)-13$. The target is allowed to be non-$\mathbf Q$-factorial; a target with zero descended Chern functional is an abelian quotient and has rank at most nine. This conclusion uses neither nonfibredness nor accepted numerical semiampleness and is not claimed as an improvement of the classical theorem.
+
+The [slice note](small-ray-cubic-slice-codimension.md) therefore leads with $\rho(Y)-s\le13$ for the span of all current primitive small-ray classes whenever no primitive divisorial contraction exists. At the prime-free endpoint, the common-target theorem actually collects at least that many relative directions in one small contraction. The former 17/18 argument remains as a weaker independent derivation with its additional nonfibred and accepted-semiampleness assumptions.
+
+The [maximal-support construction](nonbig-support-terminal-reduction.md) remains valid: an already effective rational nonbig divisor of maximal support size $p(X)$ is handled by the accepted terminating klt $\epsilon E$ MMP, log abundance and smooth-crepant lifting. Its equality $\rho(Y)=\rho(X)-p(X)$, optimality, all-primes-big persistence and effective-facet reduction do not use the disputed floor. The new qualitative repair also restores the later boundary rationality and rational-polyhedral rank-one consequence. Both $p(X)$ and source rank remain uncontrolled. The next target is singularity/attachment control or a controlled smoothing of the common small target, including the old exceptional primes when the supplied canonical endpoint is singular; mere collection into one face is now achieved in this scope.
+
+### Next direction
+
+The main source target remains an actual mechanism bounding the growing low-Chern defect or producing a competing ambient movable class. The one-section block is now explicit, and its arbitrary null thickness is no longer an independent untwisted-cohomology loss when the elliptic coefficient is one. Progress must control higher elliptic multiplicity, its character or connecting maps, the number and gluing of blocks, or the higher-section fixed part. The second genus gap constrains that latter part but is not yet an absolute fixed-degree estimate. The nef-cycle degree floor cannot replace an existence theorem, and the surface-family test makes that failure explicit. In the rank-zero branch, control of the actual restriction germ or relative Hilbert reducedness would turn the local normal form into an actual deformation step.
+
+The global alternatives remain distinct: turn local geometry into an ambient map or controlled transition; produce a compact regular pluriharmonic collar or a second smooth semipositive representative in the collar route; or construct an unbounded strict projective CY3 sequence outside the now narrower K3-interface obstruction. Further numerical source-coefficient tuning does not resolve these gaps. Keep these genuinely different mechanisms active instead of repeating unchanged proofs or isolated-example computations.
+
+### Current batch checkpoint
+
+The linked new proof notes record full deductions and exact remaining hypotheses. They await separate mathematical review; artifact checks do not certify the mathematics. The previous source-volume inequality is unchanged, no universal Hodge bound or unbounded CY3 sequence has been obtained, and the goal remains active. Further completed notes can be integrated here without treating a conditional interface as a solution of the unrestricted proposition.
+
+## Previous atomic batch
+
+The following records synchronized commit 38bfe79. Its section-rank criterion remains an input; its initial connected-degree-two forest cutoff is strengthened by the current batch above. The then-open degree-two alternatives and next-direction description are historical.
 
 ### Section count and complete base
 
@@ -1606,7 +1702,7 @@ This continuation closes every normal canonical coordinate target in the establi
 * [Sextic count and single-base generation](sextic-relation-count-and-single-base-tangent.md): assume the exact cubic quotient and residual LGP with $a=r-3\ge2$, $d\ge2a-1$. Evaluation kills the linear annihilator of the socle-five quotient. Dual Koszul equations then leave precisely a symmetric $\beta\times\beta$ matrix, so the minimal sextic equation count is $\beta(\beta+1)/2$. For $\beta=1$, every sextic-only weight-five tangent is in $R_1T_R^1(-6)$: division by its nonzero linear value is compatible with all syzygies because $R$ is a domain. The cyclotomic ceiling therefore gives $T_R^1(-m)=0$ for all $m\ge5$ in this branch. No tangent production in weight four follows.
 * [Sextic-linear Artin barrier](sextic-linear-tangent-artin-barrier.md): an explicit connected-sum Artin algebra has socle five, Hilbert function $(1,2,2,2,2,1)$, no linear annihilator, two primitive cubics and $T_Q^1(-6)=0$, yet a flat family gives a nonzero sextic-only weight-five tangent. It disproves generation from those Artin conditions alone. No normal-domain or Calabi–Yau realization is claimed; the geometric several-base syzygy problem remains.
 * [Quadratic-zero Euler rank criterion](quadratic-zero-euler-rank-closure.md): in the very ample branch with only weight minus one, an actual primary common-radical subbundle of codimension $r_0$ gives a Fano extension if $r_0+g_3\le2$ and $v_1>r_0+g_3$. The ordinary-family Euler Hessian has rank at most $r_0+g_3$, whereas a nonzero quartic multiplication map has rank at least three. This allows nonzero square-type primary obstructions without $C_2=0$. Geometric control of the common radical remains open; primitive twisted Kähler identities alone impose no new condition.
-* [Primitive cube invariance](primitive-type-iii-cube-flop-invariance.md): Wilson's conic-class invariant and coefficientwise flop invariance fix the cube of the same rational divisor between primitive exposures over fixed $Y$. A raw flop lowering the cube destroys primitivity. Nonnormality of the primitive endpoint is also retained, so these flops cannot convert the degree-seven/eight residue into an admissible normal degree-at-most-six step.
+* [Primitive cube invariance](primitive-type-iii-cube-flop-invariance.md): The conic-class invariant and coefficientwise flop invariance fix the cube of the same rational divisor between normal primitive exposures over fixed $Y$. A raw flop lowering that cube cannot retain both normal primitive endpoints. Generic line-pair preservation also prevents a standard nonnormal conic residue from becoming a normal primitive endpoint. Arbitrary endpoint-normality invariance is withdrawn; vertically nonnormal generic-$A_1$ divisors require separate treatment.
 * [Rational prime persistence](rational-null-prime-deformation-persistence.md): the stated rational prime has $H^1(\mathcal O_E)=H^2(\mathcal O_E)=0$, so its normal sheaf has vanishing $H^0,H^1$ and the Hilbert deformation is unique. Extended target Picard classes keep an exposed contraction primitive and null in small smooth deformations. Its cube is unchanged. The normal rational degree-seven/eight and stated nonnormal degree-seven residue therefore survive these operations; a different singular transition is not excluded.
 * [Residual numerical obstruction](residual-ruled-divisor-numerical-obstruction.md): saturation $a=r-2$ forces exactly one section of $H-E$; $h^0(H+kE)=r$ for every $k\ge0$; and $(H-E)^3\le(96-7d-V)/7<0$. The note gives unbounded abstract numerical data satisfying the listed RR, Chern, ADE, positive-prime and minimum-cone conditions. It asserts neither a Calabi–Yau realization nor an actual movable cone.
 * [Theta residual birationality](endpoint-theta-residual-birationality.md): every gonality pencil has birational residual moving system, and $f+\varepsilon\le3$ with the defined section excess. The refined inequality is $k+f+\varepsilon\le b+6$. Residual basepoint-freeness is not claimed.
@@ -2859,7 +2955,7 @@ The possible type-II zero-gain list is therefore reduced to singular normal degr
 
 ### Nonnormal type-III smoothing
 
-[The conductor calculation](nonnormal-type-iii-conductor.md) treats a primitive nonnormal exceptional divisor whose normalized ruling has connected double-cover base $\widetilde C\to C$. Writing $g=g(C)$ and $\widetilde g=g(\widetilde C)$, it gives
+[The conductor calculation](nonnormal-type-iii-conductor.md) treats the explicit ordinary blowup of a smooth centre with a flat line-pair conic bundle, smooth ruled normalization over a connected smooth double cover $\widetilde C\to C$, and ordinary crossing/pinch conductor. Writing $g=g(C)$ and $\widetilde g=g(\widetilde C)$, it gives
 
 \[
 \boxed{E^3=7-4g-3\widetilde g,\qquad
@@ -2868,7 +2964,7 @@ e(X)-e(Z)=12(\widetilde g-g)}
 
 for every smoothing component. Thus $\widetilde g>g$ forces gain at least $6(\widetilde g-g)-1\ge5$. In the étale elliptic case, a local deformation-sheaf calculation and the compatible smoothing force the entire deformation germ to be smooth and irreducible; every smoothing fibre is deformation equivalent to $X$.
 
-Only the rational nonnormal pair $(g,\widetilde g)=(0,0)$, of degree seven, remains outside this conclusion. It is a genuine geometric case. The exact Euler difference there is zero, but this supplies neither nonsmoothability nor deformation neutrality. Wilson's local/almost-complex deformation does not transfer the normal degree-seven global obstruction to it. Nonnormal degree eight is excluded by the conductor formula.
+Only the rational nonnormal pair $(g,\widetilde g)=(0,0)$, of degree seven, remains outside this conclusion. It is a genuine geometric case. The exact Euler difference there is zero, but this supplies neither nonsmoothability nor deformation neutrality. Wilson's local/almost-complex deformation does not transfer the normal degree-seven global obstruction to it. Degree eight is excluded in this smooth-centre nonnormal conic scope; vertically nonnormal generic-$A_1$ primitive divisors are not covered.
 
 ### Rigid crepant Euler contribution
 
@@ -2955,7 +3051,7 @@ Deforming the resolved germ to the smooth degree-six exceptional surface and usi
 
 ### Rational nonnormal type-III contraction
 
-[The formal neighbourhood calculation](rational-nonnormal-type-iii-obstruction.md) closes the remaining rational nonnormal primitive type-III case. Its conormal bundle is \(\mathcal O(1)\oplus\mathcal O(2)^2\), and its formal equation is \(sy^2+tz^2+x^3=0\). Ambient affine torsors and equation deformations give the full formal miniversal base
+[The formal neighbourhood calculation](rational-nonnormal-type-iii-obstruction.md) closes the rational degree-seven case in the explicit smooth-centre nonnormal conic scope. Its conormal bundle is \(\mathcal O(1)\oplus\mathcal O(2)^2\), and its formal equation is \(sy^2+tz^2+x^3=0\). Ambient affine torsors and equation deformations give the full formal miniversal base
 
 \[
 \boxed{\operatorname{Spf}
@@ -2964,7 +3060,7 @@ Deforming the resolved germ to the smooth degree-six exceptional surface and usi
 
 The three relations are independent Čech obstruction classes. A small-extension induction proves formal versality, including ambient deformations. Every map to a reduced formal base kills \(A,B\), and the remaining equation retains a singular copy of \(\mathbf P^1\). Generic smoothness would make a power of the base parameter annihilate the relative nonsmooth locus, contradicting that retained flat formal curve. No algebraization of the formal curve is needed.
 
-This proves nonsmoothability on every component without using almost-complex patching or convergence of a formal normal form. Combined with the conductor and elliptic-deformation results, every primitive type-III smoothing now has positive Hodge gain or is absorbed by deformation equivalence. General intersecting and nonprimitive divisorial configurations still require separate control.
+This proves nonsmoothability on every component without using almost-complex patching or convergence of a formal normal form. Combined with the conductor and elliptic-deformation results, every primitive type-III smoothing in the normal or explicit smooth-centre nonnormal conic scope has positive Hodge gain or is absorbed by deformation equivalence. Vertically nonnormal generic-$A_1$ primitive divisors, and general intersecting or nonprimitive configurations, require separate control.
 
 ### Finite vertex with nonzero differential
 
@@ -3023,7 +3119,7 @@ h^{2,1}(Z)-h^{2,1}(X)=1.
 
 The arbitrary-germ bridge uses the ordinary tangent cone of the actual blowup, its full bigraded tangent module, the nonzero cubic coefficient forced by smoothness of the source along the conductor, and elimination of higher helper-weight terms. Formal equivalence is promoted to analytic equivalence. The isolated miniversal calculation is not restricted to a selected weight. Its exact relation identities, tangent and obstruction modules, and reduced-base certificates are retained in [the script](nonnormal-seven-miniversal.m2) and [the output](nonnormal-seven-miniversal-certificate.txt). The gain calculation uses deformation of the resolved germ with a fixed outer neighborhood; it does not assume globalization of every local branch.
 
-Together with the preceding normal calculations, every actual primitive type-II smoothing now has strictly positive complex-moduli gain. Every primitive type-III smoothing is already positive-cost or absorbed by deformation equivalence. This closes the primitive divisorial zero-cost list. General intersecting and nonprimitive divisorial configurations, and universal reachability of a bounded endpoint collection, remain open.
+Together with the preceding normal calculations, every actual primitive type-II smoothing now has strictly positive complex-moduli gain. Primitive type-III smoothing is positive-cost or absorbed by deformation equivalence in the normal and explicit smooth-centre nonnormal conic scopes. The primitive divisorial zero-cost list is not exhaustive for vertically nonnormal generic-$A_1$ endpoints. General intersecting and nonprimitive divisorial configurations, and universal reachability of a bounded endpoint collection, remain open.
 
 ### Prepared repair and Hodge gain
 

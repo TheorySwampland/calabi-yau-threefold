@@ -156,7 +156,7 @@ $$
 
 which is (5).
 
-If $H$ is very ample, every paired prime contributes weight at least three, while every other prime contributes at least one. The paired prime is a normal Gorenstein del Pezzo surface, and this weight estimate is proved in [reduced-type-ii-budget.md](reduced-type-ii-budget.md#very-ample-weight). Therefore
+If $H$ is very ample, every paired prime contributes weight at least three, while every other prime contributes at least one. The paired prime is an integral Gorenstein del Pezzo surface, and the weight estimate in [reduced-type-ii-budget.md](reduced-type-ii-budget.md#very-ample-weight) applies without normality. This is the scope needed after the 2026-10-27 correction to the active-facet normality claim. Therefore
 
 $$
 \mathcal W\ge p+2b\ge n-1-t_\gamma+b.

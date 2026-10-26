@@ -1,26 +1,28 @@
 # Finiteness of nonzero-cube conic contractions
 
-Date: 2026-10-13. Status: a new deduction, pending independent review. The argument combines the unconditional positive-sign theorem with rationality forced by infinitely many orthogonal exceptional primes. It does not assume strict Chern positivity.
+Date: 2026-10-13. Scope corrected: 2026-10-27. Status: a deduction for families satisfying the cube-growth condition below, pending independent review. The argument combines the corrected positive-sign theorem with rationality forced by infinitely many orthogonal exceptional primes. Its algebraic case-B lemma remains independent of the growth condition. No strict Chern positivity is assumed.
 
 ## Result
 
-Let $X$ be a fixed smooth strict projective Calabi–Yau threefold. Only finitely many primitive type-III contractions have exceptional divisor $E$ with
+Let $X$ be a fixed smooth strict projective Calabi–Yau threefold, and let $\mathcal F$ be a family of primitive type-III contractions satisfying [condition (G)](type-iii-positive-sign-finiteness.md#result): for some ample integral $H$ and one constant $C$, every negative-cube member has $-E^3\le C H^2E$. Only finitely many members of $\mathcal F$ have exceptional divisor $E$ with
 
 $$
 \boxed{E^3\ne0.}
 \tag{1}
 $$
 
-Normal and nonnormal exceptional divisors are included. In particular, both $E^3$ and $c_2(X)E$ range over finite sets on all primitive type-III contractions of $X$.
+This includes the union of normal divisors, the full semismooth double-cover conic model, and the exact marked Brown–Wemyss-germ class, since those classes satisfy (G). Arbitrary other vertical nonnormal types are not covered automatically. Within that specified geometric union, both $E^3$ and $c_2(X)E$ range over finite sets. The Chern assertion for zero-cube members uses the geometric formulas below and is not inferred from (G) alone.
 
-More explicitly, after deleting finitely many contractions, every remaining exceptional divisor satisfies
+In particular, positive-cube type-III contractions are finite without any additional growth hypothesis: apply the theorem to the family $E^3>0$, for which (G) is empty. The unresolved growth condition concerns negative-cube families.
+
+More explicitly, within that geometric union, after deleting finitely many contractions every remaining exceptional divisor satisfies
 
 $$
 \boxed{E^3=0,\qquad c_2(X)E\in\{0,12\}.}
 \tag{2}
 $$
 
-For normal $E$, the alternatives are genus-one conic ruling with zero weighted discriminant, or rational conic ruling with weighted discriminant eight. For nonnormal $E$ with $E^3=0$, the Chern pairing is zero.
+For normal $E$, the alternatives are genus-one conic ruling with zero weighted discriminant, or rational conic ruling with weighted discriminant eight. For $E$ in the specified semismooth double-cover model with $E^3=0$, the Chern pairing is zero. A divisor containing a marked Brown–Wemyss germ in the exact compact-charge scope has negative cube and is among the finite exceptions.
 
 The surviving zero-cube case is essential: the rationality argument below applies to a tail of divisors in the kernel of a fixed Hessian form, and the argument placing that tail in the kernel uses a nonzero cubic self-intersection.
 
@@ -41,9 +43,9 @@ $$
 f_E(E)=-2,\qquad\gamma_E(E)=-E^3.
 $$
 
-Suppose infinitely many contractions satisfy (1). Pass to an infinite sequence of distinct exceptional divisors with a fixed sign of $k_i=E_i^3$. Every fixed exceptional divisor supports only finitely many primitive contraction rays, so this extraction is legitimate.
+Suppose infinitely many members of $\mathcal F$ satisfy (1). Pass to an infinite sequence of distinct exceptional divisors with a fixed sign of $k_i=E_i^3$. Every fixed exceptional divisor supports only finitely many primitive contraction rays, so this extraction is legitimate.
 
-The cited positive-sign theorem removes the finitely many terms with $HE_i^2>0$. Write $m_i=H^2E_i$. Bounded exceptional degree gives only finitely many divisors, so $m_i\to\infty$. The nef corrections $E_i+4H$ and compactness of the normalized nef slice give, after extraction,
+The cited positive-sign theorem applies by (G) and removes the finitely many terms with $HE_i^2>0$. Write $m_i=H^2E_i$. The [independent tail correction](type-iii-positive-sign-finiteness.md#uniform-nef-correction-after-finite-discard) gives $E_i+2H$ nef after finite discard. Its compactness argument makes bounded exceptional degree finite, so $m_i\to\infty$, and after extraction,
 
 $$
 E_i/m_i\longrightarrow\alpha,\qquad
@@ -103,7 +105,7 @@ It remains to show that case B contains at most one distinct exceptional divisor
 
 ## The nonzero-cube restriction in case B
 
-Write $p_i=f_i(\alpha)>0$. Then
+This subsection only assumes an actual nef square-zero class of Hessian rank at most two and the displayed factorization for the chosen primes. It does not need (G), the nef-correction theorem or a bound for nonnormal cubes. Write $p_i=f_i(\alpha)>0$. Then
 
 $$
 q_\alpha(E_i,E_i)=-\frac{k_i p_i}{4},\qquad
@@ -219,6 +221,6 @@ $$
 
 and Riemann–Roch gives $2E^3+c_2(X)E=12(1-g)$. When $E^3=0$, one has $(g,N)=(0,8)$ or $(1,0)$, giving Chern pairing $12$ or $0$. The weighted singular-fibre interpretation, including normal singular surfaces, is recorded in [reducible-cubic-contraction-finiteness.md](reducible-cubic-contraction-finiteness.md) and does not require reducibility of the cubic.
 
-For nonnormal $E$, Uehara's formula is $E^3=7-3g'-4g$. Zero cube forces $g=g'=1$, and then $c_2(X)E=0$. This proves (2). Since the nonzero-cube exceptions are finite, their numerical cubes and Chern pairings contribute only finitely many extra values.
+For $E$ with the full [semismooth double-cover conic description](nonnormal-type-iii-budget.md#geometric-setup), the formula is $E^3=7-3g'-4g$. Zero cube forces $g=g'=1$, and then $c_2(X)E=0$. A divisor in the [exact marked-germ compact scope](ce6-singular-centre-conductor-charge.md#a-conditional-compact-charge) with at least one marked germ has $E^3\le-9$, so does not add a zero-cube case. This proves (2) within the stated geometric union. Since its nonzero-cube exceptions are finite, their numerical cubes and Chern pairings contribute only finitely many extra values. No formula for an arbitrary remaining nonnormal zero-cube divisor is asserted.
 
 The argument does not make the zero-cube case finite. In case B with $k_i=0$, the quotient vectors in (7) are null; they can share a null ray, making $u=v=0$ and avoiding the nonzero-cube contradiction. The rationality step then has no reason to apply, because those divisors need not lie in $\ker q_\alpha$. This is the precise remaining escape in this method.

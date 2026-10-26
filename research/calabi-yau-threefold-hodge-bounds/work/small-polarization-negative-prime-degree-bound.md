@@ -1,6 +1,6 @@
 # Negative-prime degree for a small polarization
 
-Date: 2026-10-25. Status: new geometric bound, pending separate mathematical review. A small nef-big polarization of bounded Chern degree controls the polarization degree of every negative-Chern prime, without assuming that the polarization is a minimum. Applied to the actual even-scroll cover, sufficiently large volume makes the Chern functional nonnegative on its entire pseudoeffective divisor cone. This does not transport the Chern cap to an unrestricted minimum on another nef model.
+Date: 2026-10-25. Scope corrected: 2026-10-27. Status: conditional geometric bound, pending separate mathematical review. A small nef-big polarization of bounded Chern degree controls the polarization degree of negative-Chern primes satisfying the endpoint condition below, without assuming that the polarization is a minimum. The conclusion that sufficiently large even-cover volume makes the Chern functional nonnegative on the entire pseudoeffective cone requires this condition for every negative prime. The local self-intersection estimate and the nef-scaling identities retain their independent scope. No Chern-cap transport to an unrestricted minimum on another nef model is proved.
 
 ## Result
 
@@ -11,14 +11,14 @@ m=c_2(U)L.
 \tag{1}
 $$
 
-The [small-contraction zero-Chern lemma](even-cover-positive-chern.md#small-contraction-lemma) implies $m>0$. Then every prime divisor $E\subset U$ with $c_2(U)E<0$ satisfies
+The [small-contraction zero-Chern lemma](even-cover-positive-chern.md#small-contraction-lemma) implies $m>0$. Fix a prime divisor $E\subset U$ with $c_2(U)E<0$. Assume the **endpoint condition** from the [corrected negative-prime theorem](negative-chern-prime-short-path.md#result) for the $E$-negative programs used to complete the nef-scaling steps below: their primitive endpoints are type II, normal type III, or have the full smooth-centre semismooth double-cover conic geometry. It is sufficient to impose this condition on every primitive endpoint of an $E$-negative program from $U$. Under this condition,
 
 $$
 \boxed{L^2E\le\frac94m^2.}
 \tag{2}
 $$
 
-The proof uses the accepted smooth negative-prime program and its prime Chern floor. It changes the polarization along the actual rational segment $L+tE$, retaining nefness by flopping only curves on which the current polarization has degree zero. No freeness of $|L|$, involution invariance of $E$, minimum property of $L$, or assumption that $E$ is already primitive is needed.
+The proof uses the accepted smooth negative-prime program and the floor and cube bounds supplied by the stated endpoint condition. Generic transverse type $A_1$ or $A_2$ alone does not supply that condition; arbitrary vertically nonnormal endpoints remain outside this proof. The argument changes the polarization along the actual rational segment $L+tE$, retaining nefness by flopping only curves on which the current polarization has degree zero. No freeness of $|L|$, involution invariance of $E$, minimum property of $L$, or assumption that $E$ is already primitive is needed.
 
 For the [actual even-scroll cover](even-scroll-cover-reduction.md), write
 
@@ -27,7 +27,7 @@ U=X^{\dagger},\qquad L=H^{\dagger},\qquad
 L^3=2V,\qquad m=c^{\dagger}\in\{4,8,\ldots,36\}.
 $$
 
-Its inherited prime-degree floor gives the sharper consequence
+For a negative prime satisfying the endpoint condition, the cover's inherited polarization-degree floor gives the sharper consequence
 
 $$
 \boxed{
@@ -37,7 +37,7 @@ V\le\frac{27m^2-m}{4}+12\le8751.
 \tag{3}
 $$
 
-Consequently
+If every negative-Chern prime on this carried model satisfies the endpoint condition, consequently
 
 $$
 \boxed{
@@ -48,11 +48,11 @@ c_2(U)D\ge0
 \tag{4}
 $$
 
-This is a statement about the Chern functional on the original carried nef model. It is not asserted on all its flop models.
+The condition on every negative prime is necessary for the asserted conclusion (4) by this proof. Without it, (3) only excludes the covered negative primes when $V>8751$. Even under the condition, (4) concerns the Chern functional on the original carried nef model and is not asserted on all its flop models.
 
 ## Nef scaling along one negative prime
 
-Fix a prime $E$ with negative Chern degree. The [negative-prime theorem](negative-chern-prime-short-path.md#the-negative-prime-program) gives, on every smooth model reached before its contraction,
+Fix a prime $E$ with negative Chern degree satisfying the endpoint condition. The [negative-prime theorem](negative-chern-prime-short-path.md#the-negative-prime-program) then gives, on every smooth model reached before its contraction,
 
 $$
 c_2E\in\{-6,-4,-2\},\qquad E^3\le9.
@@ -148,7 +148,7 @@ $$
 
 The last inequality is the [general orbifold localization formula](minimum-selector-exceptional-curve-rank.md#localization-in-the-required-generality): the charge of that curve is $(N+1-|G_{\Gamma}|^{-1})A\Gamma>N A\Gamma$, and the other curve charges and orbifold Chern term are nonnegative. A sufficiently divisible Cartier multiple of $P$ gives the surface slice; division by its multiplier proves (12) for rational $P$.
 
-This argument does not assume that a primitive contraction centre maps with degree one to the centre of the full ample model. It works directly with the geometric ADE configuration of the latter.
+This argument does not assume that a primitive contraction centre maps with degree one to the centre of the full ample model. It works directly with the geometric ADE configuration of the latter. In particular, (12) does not use the negative-prime endpoint condition; that condition is used separately for the uniform cube bound in (5).
 
 ## Returning to the original polarization degree
 
@@ -203,7 +203,7 @@ V\le\frac{27m^2-m}{4}+12
 \tag{18}
 $$
 
-whenever a negative-Chern prime exists. The right side increases for $m\ge4$ and equals $8751$ at $m=36$, proving (3). Above this threshold every effective prime has nonnegative Chern degree. Linearity and continuity then prove (4) for the closed pseudoeffective divisor cone. For $m=4$ and $m=8$, the respective thresholds are already $119$ and $442$, so Chern nonnegativity on the whole pseudoeffective divisor cone holds throughout the present $V\ge730$ cover branch in those two cases.
+whenever a negative-Chern prime satisfying the endpoint condition exists. The right side increases for $m\ge4$ and equals $8751$ at $m=36$, proving (3) in that scope. If the endpoint condition covers every negative prime, then above this threshold every effective prime has nonnegative Chern degree. Linearity and continuity then prove (4) for the closed pseudoeffective divisor cone. For $m=4$ and $m=8$, the respective thresholds are $119$ and $442$; under the same covering condition, Chern nonnegativity on the whole pseudoeffective cone holds throughout the present $V\ge730$ cover branch in those two cases. Without that condition, a negative prime in the uncovered vertical-nonnormal branch is not excluded by these thresholds.
 
 Whenever the stated Chern nonnegativity conclusion holds, one concrete consequence on this same model is that removing an effective fixed divisor cannot increase the displayed Chern degree. If $D$ is integral nef-big with $c_2(U)D\le36$ and $|D|=|M|+N$ has a nonzero big moving part, then
 
@@ -215,6 +215,6 @@ $$
 
 The first comparison uses the accepted Chern decrease to a smooth nef endpoint. Thus the negative fixed-prime obstruction is absent for such a removal performed on the carried model.
 
-The unrestricted minimum might require another nef model, where the original Chern functional and prime-degree floor need not represent the transported geometry. Nor is every smaller-volume movable class obtained by subtracting an effective divisor from $L$. Consequently (4) and (19) do not identify a cap-constrained selector with the unrestricted minimum. The new conclusion is the uniform negative-prime degree bound and the resulting pseudoeffective Chern nonnegativity in the large even-cover branch.
+The unrestricted minimum might require another nef model, where the original Chern functional and polarization-degree floor need not represent the transported geometry. Nor is every smaller-volume movable class obtained by subtracting an effective divisor from $L$. Consequently the conditional conclusion (4) and implication (19) do not identify a cap-constrained selector with the unrestricted minimum. The degree bound applies to the covered negative-prime class; the resulting pseudoeffective Chern nonnegativity requires that class to contain every negative prime on the carried model.
 
-The [section-atomic selector continuation](bounded-chern-section-atomic-selector.md) now proves that this Chern nonnegativity persists under $L$-null flops and gives an atomic nef-big selector with Chern cap thirty-six after at most eighteen selected-class negative flops. That selector is small above volume 138 and birational above volume 2197. For the actual even cover, the same note gives a stronger shortcut using its eigenspaces: failure of atomicity of the original $L$ already produces a fibred model or a movable divisor of volume at most twelve, without requiring $V>8751$. Thus the residual cover retains its original involution and atomic polarization; actual minimum transport and finite base remain unproved.
+When the stated Chern nonnegativity is available, the [section-atomic selector continuation](bounded-chern-section-atomic-selector.md) proves that it persists under $L$-null flops and gives an atomic nef-big selector with Chern cap thirty-six after at most eighteen selected-class negative flops. That selector is small above volume 138 and birational above volume 2197. For the actual even cover, the same note gives an independent shortcut using its eigenspaces: failure of atomicity of the original $L$ already produces a fibred model or a movable divisor of volume at most twelve, without using (4) or requiring $V>8751$. That atomicity shortcut survives the present correction; actual minimum transport and finite base remain unproved.

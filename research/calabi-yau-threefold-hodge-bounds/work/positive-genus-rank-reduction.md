@@ -1,6 +1,6 @@
 # Picard-rank reduction from a positive-genus contraction
 
-Date: 2026-10-22. Status: new reduction combining the Wilson–Lutz deformation criterion with the chosen smoothing branch in Gross's theorem and the Hodge-change formula already established in [primitive-transition.md](primitive-transition.md#positive-genus-type-iii-divisor), pending independent mathematical review. The argument produces an actual rank-lowering transition; it does not seek a bound by replacing movable volume with the fixed-model cubic.
+Date: 2026-10-22; terminal-class scope corrected 2026-10-27. Status: new reduction combining the Wilson–Lutz deformation criterion with the chosen smoothing branch in Gross's theorem and the Hodge-change formula already established in [primitive-transition.md](primitive-transition.md#positive-genus-type-iii-divisor), pending independent mathematical review. The argument produces an actual rank-lowering transition for the specified conic-fibration contraction. Its terminal class excludes only those contractions, rather than every positive-genus primitive Type III contraction.
 
 ## Result
 
@@ -17,7 +17,7 @@ f_0:X_0\longrightarrow Z_0
 \tag{1}
 $$
 
-whose exceptional divisor is a conic fibration surface over a positive-genus curve, and is not quasi-ruled over a genus-one curve.
+whose exceptional divisor is a conic fibration surface over a smooth positive-genus image curve, and is not quasi-ruled over a genus-one curve. The conic-fibration and smooth-centre properties are explicit hypotheses; they are not inferred from primitivity alone.
 
 Then there is a smooth strict projective Calabi–Yau threefold $Y$ reached by a finite chain consisting of those deformations and flops, a further smooth deformation, and one primitive small transition, such that
 
@@ -41,7 +41,7 @@ $$
 
 is small or an isomorphism. This is the deformation input of [Gross, Proposition 1.2 and the proof of Theorem 1.3](https://arxiv.org/pdf/alg-geom/9512002#page=6).
 
-The isomorphism alternative is precisely the one excluded by the hypothesis. For an actual primitive type-III contraction, [Lutz, Proposition 3.5(3)](https://arxiv.org/html/2410.05949v3#S3.SS2) says that no curve in the ruling ray survives on a very general deformation exactly when the surface is quasi-ruled over genus one. Otherwise a curve in that ray survives. The extended supporting divisor has degree zero on it, so (3) has a positive-dimensional fibre and cannot be an isomorphism.
+The isomorphism alternative is precisely the one excluded by the hypothesis. In the stated conic-fibration scope, [Lutz, Proposition 3.5(3)](https://arxiv.org/html/2410.05949v3#S3.SS2) says that no curve in the ruling ray survives on a very general deformation exactly when the surface is quasi-ruled over genus one. Otherwise a curve in that ray survives. The extended supporting divisor has degree zero on it, so (3) has a positive-dimensional fibre and cannot be an isomorphism.
 
 The nonempty contraction (3) is primitive. Its target has isolated cDV hypersurface singularities. The proof of Gross's theorem excludes the exceptional case of a target with exactly one ordinary double point, and supplies a smoothing of $Z_t$. This is an existence statement for the branch constructed there; the reduction does not require all deformations or all smoothing components of the original $Z_0$ to behave this way.
 
@@ -76,7 +76,9 @@ In particular, the existence of a positive-entropy element of the big Wilson gro
 
 Let $\mathcal R$ be the class of smooth strict projective Calabi–Yau threefolds $T$ with the following property:
 
-> On every smooth projective model obtained from $T$ by finitely many smooth deformations and projective flops, each primitive type-III contraction over a positive-genus curve has a quasi-ruled genus-one exceptional surface.
+> On every smooth projective model obtained from $T$ by finitely many smooth deformations and projective flops, each primitive type-III contraction whose exceptional divisor is a conic fibration surface over a smooth positive-genus image curve has a quasi-ruled genus-one exceptional surface.
+
+This quantifier matches the hypotheses of (1). It allows primitive contractions with singular centre or exceptional geometry outside this conic scope. The broader earlier definition implicitly used the unrestricted historical smooth-centre classification, whose withdrawal is recorded in [the source correction](ca-centre-saturation-exclusion.md#withdrawal-of-the-primitive-factor-source-claim).
 
 For every initial $X$, repeated application of (2) terminates after at most $\rho(X)-1$ small transitions and produces a member $T\in\mathcal R$ such that
 
@@ -89,13 +91,13 @@ Indeed, if the current threefold is not in $\mathcal R$, its definition supplies
 
 Consequently the original uniform Hodge-sum question is equivalent to the same question restricted to $\mathcal R$: any bound on $S$ for $\mathcal R$ propagates to every $X$ through (5), and the reverse implication is immediate. No additional error term accumulates along this reduction.
 
-The terminal class contains every rank-one threefold and may still contain higher-rank models with no roots, or with only elliptic quasi-ruled contraction roots. Its definition is therefore a genuine remaining geometric restriction, not an assertion that terminal Picard rank is bounded. The known bounded fibred subclass can be removed at any stage, but its boundedness alone does not control all of $\mathcal R$.
+The terminal class contains every rank-one threefold and may still contain higher-rank models with no conic roots, or with only elliptic quasi-ruled contraction roots. It can also contain primitive contractions outside the stated smooth-centre conic scope. Its definition is therefore a remaining geometric restriction, not an assertion that terminal Picard rank is bounded. The known bounded fibred subclass can be removed at any stage, but its boundedness alone does not control all of $\mathcal R$.
 
 ## Remaining budget
 
 The reduction bypasses a uniform root-supported volume or Chern budget for the contractions it handles. It supplies a lower-Picard-rank descendant with at least as large a Hodge sum, instead of controlling a positive-entropy movable orbit on the original model.
 
-What remains is a bound for the terminal class, or a further rank-lowering mechanism for its elliptic quasi-ruled or root-free sector. The finite small Wilson contraction in [finite-small-wilson-contraction.md](finite-small-wilson-contraction.md) is not already such a mechanism. The follow-up [finite-small-wilson-smoothing-component.md](finite-small-wilson-smoothing-component.md) proves that its natural smoothing component is finitely covered by $\operatorname{Def}(X)$ and that every smooth fibre on that component preserves both source Hodge numbers. Thus one cannot subtract its two root contributions per divisor and treat the target intersection cohomology as the cohomology of a smaller smooth Calabi–Yau threefold; a different smoothing component would be required.
+What remains is a bound for the terminal class, or a further rank-lowering mechanism for its elliptic quasi-ruled, conic-root-free, or singular-centre sector. The finite small Wilson contraction in [finite-small-wilson-contraction.md](finite-small-wilson-contraction.md) is not already such a mechanism. The follow-up [finite-small-wilson-smoothing-component.md](finite-small-wilson-smoothing-component.md) proves that its natural smoothing component is finitely covered by $\operatorname{Def}(X)$ and that every smooth fibre on that component preserves both source Hodge numbers. Thus one cannot subtract its two root contributions per divisor and treat the target intersection cohomology as the cohomology of a smaller smooth Calabi–Yau threefold; a different smoothing component would be required.
 
 ## Finite-small follow-up
 

@@ -1,6 +1,6 @@
 # Fixed-prime alternative for a bounded-Chern volume selector
 
-Date: 2026-10-23. Status: new geometric refinement of the bounded-Chern selection problem, pending separate mathematical review. The cover supplies an attained minimum volume among integral movable classes of intrinsic Chern degree at most thirty-six. A fixed part supported on one negative prime of cube seven or eight is impossible, without first exposing that prime. A single reduced fixed prime leaves only two explicit exchanges at Chern degree thirty-six. Multiple fixed supports and higher multiplicity remain, and no theorem identifies this constrained selector with the unrestricted movable-volume minimum.
+Date: 2026-10-23. Scope corrected: 2026-10-27. Status: geometric refinement of the bounded-Chern selection problem, pending separate mathematical review. The cover supplies an attained minimum volume among integral movable classes of intrinsic Chern degree at most thirty-six, and removing a nonzero fixed part produces an actual negative-Chern prime. A sole fixed prime with either specified triple $(E^3,c_2E,\chi(\mathcal O_E))=(7,-2,1)$ or $(8,-4,1)$ is excluded without primitive exposure. The exhaustive four-triple list and the resulting two reduced-prime exchanges require the endpoint hypothesis of the corrected negative-prime theorem. Vertically nonnormal endpoints outside that hypothesis remain an additional branch. No theorem identifies this constrained selector with the unrestricted movable-volume minimum.
 
 ## The selector supplied by the actual cover
 
@@ -69,7 +69,7 @@ c_2(W)N=m-c_2(W)M\le m-38<0.
 \tag{6}
 $$
 
-Some actual prime in the fixed support consequently has negative Chern degree. The [negative-prime classification](negative-chern-prime-short-path.md#result) restricts its triple to
+Some actual prime in the fixed support consequently has negative Chern degree, without a prime-floor hypothesis. For such a prime $E$, assume when invoking the classification that the chosen $E$-negative program has a primitive endpoint of type II, normal type III, or the full smooth-centre semismooth double-cover conic type of the [corrected negative-prime theorem](negative-chern-prime-short-path.md#result). Under this **endpoint hypothesis**, that theorem restricts its triple to
 
 $$
 (E^3,c_2E,\chi(\mathcal O_E))
@@ -77,7 +77,7 @@ $$
 \tag{7}
 $$
 
-Equation (4) is the precise cost of this actual operation. It does not provide an upper bound for that cost when the volume decrement is uncontrolled.
+Generic transverse type $A_1$ or $A_2$ alone does not establish this endpoint hypothesis. Without it, the negative prime still exists, but (7) need not be an exhaustive list by the recorded proof. Equation (4) is the precise cost of fixed-part removal independently of that classification. It does not provide an upper bound for that cost when the volume decrement is uncontrolled.
 
 ## Anticanonical effectivity without primitive exposure
 
@@ -115,9 +115,9 @@ $$
 
 Therefore $h^0(E,\omega_E^{-1})>0$. Its intersection with the nef restriction $L|_E$ is nonnegative, proving (8). $\square$
 
-## One fixed prime of cube seven or eight is impossible
+## One fixed prime with a specified triple
 
-Assume that the whole fixed part is $N=aE$, with $a\ge1$, and that $E$ is one of the cube-seven or cube-eight primes in (7). Put
+Assume that the whole fixed part is $N=aE$, with $a\ge1$, and that the actual numerical triple of $E$ is $(7,-2,1)$ or $(8,-4,1)$. No exhaustive classification of other negative primes is needed for this section. Put
 
 $$
 d=E^3\in\{7,8\},\qquad k=d-6\in\{1,2\},
@@ -161,11 +161,11 @@ $$
 
 For $(d,k)=(7,1)$ the left side is $6a^3+3a^2-3a>0$; for $(d,k)=(8,2)$ it is $12a^2-6a>0$. This contradiction proves the exclusion for every multiplicity.
 
-The calculation extends the earlier single type-II fixed-prime argument: anticanonical effectivity supplies the missing sign before any primitive exposure. It therefore also excludes a sole rational type-III degree-seven/eight fixed support and any unexposed prime with the same numerical triple. The exclusion itself needs only a nef-big $L$, a nonzero big moving part, and this single fixed support; it does not require Chern minimality.
+The calculation extends the earlier single type-II fixed-prime argument: anticanonical effectivity supplies the missing sign before any primitive exposure. It also excludes any unexposed prime with either displayed numerical triple, including the rational type-III cases in the specified endpoint class. The exclusion itself needs only a nef-big $L$, a nonzero big moving part, and this single fixed support with its stated triple; it does not require Chern minimality. Cube seven or eight alone is not a substitute for the Euler-characteristic and Chern data.
 
 ## The two reduced one-prime exchanges
 
-Suppose now that $N=E$ is reduced. A nonnegative-Chern prime would keep $M$ inside the cap by the envelope inequality, contradicting constrained minimality. The cube-seven/eight cases have just been excluded. The two remaining possibilities in (7) have explicit outcomes.
+Suppose now that $N=E$ is reduced and that $E$ satisfies the endpoint hypothesis used for (7). A nonnegative-Chern prime would keep $M$ inside the cap by the envelope inequality, contradicting constrained minimality. The two specified cube-seven/eight triples have just been excluded. Under the endpoint hypothesis, the two remaining possibilities in (7) have explicit outcomes.
 
 If $E^3=9$ and $c_2E=-6$, the accepted negative-prime program has no preliminary flop, so $E$ is the primitive exceptional plane. In (9), $k=3$ and $a=1$, hence $S\le2$. Equation (10) becomes
 
@@ -189,7 +189,7 @@ $$
 
 Since $M$ must exit the cap, $m=36$ and $\kappa(M)=38$. The plane case uses the one weighted-intersection-two flop just described; the cube-one case needs no flop of $M$.
 
-Hence, if $m\le34$, the constrained selector cannot have a reduced one-prime fixed divisor. More generally, the unresolved one-prime case requires higher multiplicity on a plane or on the nonnormal cube-one prime. Multiple fixed supports remain separately possible.
+Hence, if $m\le34$, the constrained selector cannot have a reduced one-prime fixed divisor satisfying the endpoint hypothesis. Within that covered class, the unresolved one-prime case requires higher multiplicity on a plane or on the nonnormal cube-one prime. An uncovered negative-prime endpoint is an additional possibility; multiple fixed supports remain separately possible.
 
 ## The actual geometric gap in retaining the cap
 
@@ -199,6 +199,6 @@ Thus intersecting the negative fixed support of $L$ against the original small p
 
 The constrained selector has no demonstrated relation to the unrestricted minimum when its complete system has no fixed divisor. A smaller-volume movable class need not occur as a subtractable moving part of $|L|$. Reaching the actual minimum while retaining a fixed Chern cap therefore requires an additional geometric comparison between the two classes, beyond the fixed-part operation analyzed here.
 
-The positive conclusions are the attained cap-constrained selector, the exclusion of every sole cube-seven/eight fixed support, and the two exact reduced one-prime exchanges (12). They sharpen the remaining geometric cases but do not provide a uniform-cost iteration to the unrestricted minimum or an absolute volume bound in the residual branch.
+The independent conclusions are the attained cap-constrained selector, the exact cost (4), the existence of a negative fixed prime, and the exclusion of a sole fixed support with either specified cube-seven/eight triple. Under the endpoint hypothesis, the two reduced one-prime exchanges (12) exhaust that covered branch. These results do not provide a uniform-cost iteration to the unrestricted minimum or an absolute volume bound, and the uncovered vertical-nonnormal branch cannot be omitted.
 
 The later [bounded-Chern section-atomic selector](bounded-chern-section-atomic-selector.md) supplies a different sufficient reduction. Pseudoeffective Chern nonnegativity on the original carried model permits an effective-subtraction atom to retain the cap through its own negative flops, without requiring a common nef model. More strongly, the actual cover's invariant section exclusion and its one-dimensional anti-invariant space make its original polarization atomic outside the fibred and movable-volume-at-most-twelve branches. This does not identify either selector with the unrestricted minimum; it supplies section atomicity together with the carried Chern bound, small ample model and birational first map while retaining possible base curves.
