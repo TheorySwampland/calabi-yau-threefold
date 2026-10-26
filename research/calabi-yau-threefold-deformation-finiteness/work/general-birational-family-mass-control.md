@@ -2,6 +2,8 @@
 
 Date: 2026-10-25. Status: a new comparison with the derived fiber complexity of one inverse-image generator, together with an explicit mass bound along ordinary flop paths. These deductions await independent review. Neither a uniform selector nor an unbounded optimized example is obtained.
 
+Continuation: [generator amplitude finiteness](general-generator-amplitude-finiteness.md) proves finite sublevels of the integer height below without any stability hypothesis. A finite diagonal construction bounds the number of nonzero cohomology sheaves, and indecomposability bounds their gaps. The [locally free selector obstruction](general-locally-free-selector-obstruction.md) also supplies an enlarged fixed generator whose zero odd cost forces a birational presentation to come from the original model. A uniform positive cost bound remains open.
+
 Fix a smooth connected projective threefold \(X\) with \(\omega_X\simeq\mathcal O_X\), and a numerical stability condition \(\sigma\) satisfying the mass–Hom bound used in the [whole-family theorem](general-whole-family-mass-bound.md). Full numerical support and the other external inputs are needed when applying that theorem's finite-sublevel conclusion. The comparison below itself uses only mass–Hom and ordinary properties of a stability condition.
 
 ## A single generator controls mass
@@ -88,7 +90,7 @@ This follows by applying (2) to every point image and then taking the extrema ov
 
 The choice of generator changes (7) only up to fixed multiplicative constants. If \(G'\) is another generator, a finite construction of \(G'\) from \(G\) gives \(q_{G'}(E)\le n q_G(E)\), and the reverse construction gives the reverse bound. Consequently \(B_{G'}\) and \(B_G\) are comparable uniformly in \(Y\).
 
-Under the external inputs of the whole-family theorem, every sublevel of \(B_G\) contains only finitely many actual partner isomorphism classes. The new point of (8) is the concrete single-complex selector, rather than this already available finiteness consequence.
+Every sublevel of \(B_G\) contains only finitely many actual partner isomorphism classes, now by the [generator amplitude theorem](general-generator-amplitude-finiteness.md) without the external stability inputs. The comparison (8) retains the mass–Hom assumption stated above.
 
 ## An integral cost on a birational presentation
 
@@ -124,7 +126,7 @@ we obtain the actual whole-family estimate
 
 Moreover, \(\delta_G(\Phi)=0\) if and only if \(\Phi^{-1}G\) is a vector bundle in degree zero. To see the nontrivial implication, upper semicontinuity of derived-fiber cohomology gives \(\dim H^0(Li_y^*F_\Phi^\vee)\ge r\) at every point, since its generic value is \(r\). If (10) vanishes, (9) makes the total dimension exactly \(r\); hence every other fiber cohomology group vanishes. The perfect complex has fiberwise Tor-amplitude zero, so it is a vector bundle.
 
-Thus a locally free inverse-image selector would have rank automatically equal to the fixed \(r\). More generally, a uniform bound on the least possible integer (10) over the birational presentations would bound \(H_\sigma\) throughout the birational class. No assertion that either selector exists is made here.
+Thus a locally free inverse-image selector would have rank automatically equal to the fixed \(r\). The [evaluation-sequence obstruction](general-locally-free-selector-obstruction.md) shows that this zero-cost selector fails on every distinct model for an explicitly enlarged generator. More generally, a uniform bound on the least possible integer (10) over the birational presentations would bound \(H_\sigma\) throughout the birational class, and would give actual model finiteness without a stability assumption by the later generator theorem. Such a uniform positive bound remains open.
 
 ## Cost of an ordinary flop
 

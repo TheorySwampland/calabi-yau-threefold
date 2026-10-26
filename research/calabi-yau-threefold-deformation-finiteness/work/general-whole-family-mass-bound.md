@@ -6,6 +6,8 @@ The [single-point mass bound](general-partner-conjugacy-bound.md) counted birati
 
 Continuation: [fixed-generator mass control](general-birational-family-mass-control.md) compares the whole-family height with the maximum derived fiber dimension of one inverse-image vector-bundle generator. On birational presentations this dimension is the fixed rank plus twice an integral odd-Ext cost; zero cost is equivalent to a locally free inverse image. An explicit ordinary-flop path estimate is also proved. Neither a uniformly bounded selector nor an optimized unbounded example is obtained.
 
+Further continuation: [generator amplitude finiteness](general-generator-amplitude-finiteness.md) proves finite sublevels of that integer generator height without a stability condition or a Calabi–Yau hypothesis. It uses ordinary cohomology gaps and the finite proper-open lemma below. The mass statements in this note retain their stated assumptions; the generator formulation no longer depends on the external 2026 stability inputs.
+
 ## Main theorem
 
 Fix a smooth connected projective complex threefold \(X\) with \(\omega_X\simeq\mathcal O_X\). Fix a numerical Bridgeland stability condition \(\sigma\) with the support property for the full numerical lattice and a mass–Hom bound: for every perfect \(G\),
