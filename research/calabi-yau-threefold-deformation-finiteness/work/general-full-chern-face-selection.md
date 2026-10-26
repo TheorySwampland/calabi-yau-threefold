@@ -284,3 +284,5 @@ L_j=t_j\alpha+o(1)
 \]
 
 eventually lies in \(W\): project to \(V/W\), where its lattice images tend to zero and must eventually vanish. Thus the earlier absolute-error construction intrinsically stays in the minimal envelope. Merely observing that the larger hyperplane \(H\) contains a big class does not make that construction escape it. The two-hyperplane estimate above permits the fixed displacement in (12), which is the new mechanism.
+
+Continuation on 2026-10-27, thirty-seventh batch: The [surface-duality theorem](general-smooth-euler-zero-selector.md) supplies rational selection when the minimal rational envelope has zero cubic, and proves that the whole Chern-zero face preserves every actual null curve under the stated no-fully-null-prime hypothesis. The [simultaneous zero-prime shift](general-simultaneous-chern-zero-prime.md) retains those curves while making all zero primes fully null. The real face span is not assumed rational.

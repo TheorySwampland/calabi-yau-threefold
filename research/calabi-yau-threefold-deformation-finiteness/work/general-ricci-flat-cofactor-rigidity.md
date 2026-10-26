@@ -328,3 +328,5 @@ S=\sum_aV_a\otimes\overline V_a
 with holomorphic \(V_a\). If \(S\) has rank one, its direction is locally spanned by any nonzero \(V_a\), hence is holomorphic wherever \(S\ne0\). No smoothness of a limiting root is needed.
 
 This observation rules out obtaining a nonholomorphic rank-one weak limit by a rapidly varying family of flat holomorphic coordinate changes with uniformly integrable cofactors. It does not extend the conclusion to the finite normalized curvature bound (CR3): constructing sufficiently controlled approximate holomorphic frames from that weaker bound is an unresolved step.
+
+Continuation on 2026-10-27, thirty-seventh batch: The [Piola energy estimate](general-cofactor-energy-defect.md) controls the Fisher term and the full intrinsic antiholomorphic energy under direct cofactor L^r control, r>2, without C¹ convergence. The [connection companion](general-cofactor-connection-estimate.md) gives closed curvature-truncated directed limits. Conversion through high metric condition numbers and global holomorphic extension remain open.
