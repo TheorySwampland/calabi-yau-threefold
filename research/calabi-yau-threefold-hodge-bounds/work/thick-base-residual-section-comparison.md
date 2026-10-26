@@ -2,6 +2,8 @@
 
 Date: 2026-10-25. Status: a new full-double-curve section comparison, pending separate mathematical review. Residual duality identifies the exact section surplus carried by the complete curve base. For a Cartier degree-one base curve in the stated smooth-neighborhood scope, the new arithmetic-genus bound makes every conormal layer positive. Explicit bounds on the restricted ambient class then eliminate the surplus for arbitrary base multiplicity and activate actual ambient section lifting.
 
+Update, 2026-10-27: [atomic residual transfer](atomic-base-residual-transfer.md) proves the intrinsic-effectivity criterion for the actual full residual base, with no degree, multiplicity or smooth-neighborhood restriction. It requires a section of $(H-B)|_D$ that is a unit at every generic point of the nonreduced curve. The numerical criteria and explicit degree-one cases below remain valid in their stated scope.
+
 ## The exact residual kernel
 
 Use the actual nonfibred minimum-selector setup, with $X$ smooth strict Calabi–Yau, $H$ integral nef and big, and

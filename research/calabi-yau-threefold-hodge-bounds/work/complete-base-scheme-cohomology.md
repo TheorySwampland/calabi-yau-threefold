@@ -2,6 +2,8 @@
 
 Date: 2026-10-25. Status: new annihilator-quotient Serre construction and scheme-level vanishing, pending separate mathematical review. The argument retains nonreduced curve structure and embedded points. Two actual ambient sections, rather than an intrinsic section bound on the nonreduced curve, supply the necessary Serre sections. Its application controls the complete degree-one base scheme in the stated Chern range; it does not prove that this scheme is empty.
 
+Update, 2026-10-27: the [section-atomic Serre theorem](section-atomic-serre-cohomology.md) proves $H^1(B,H|_B)=0$ for the complete base at every Chern ratio. More generally, $2h^0(I_Z(H))>h^0(H)+1$ suffices without a degree bound. The small-degree theorem below remains useful when only two vanishing sections are available.
+
 ## Result
 
 Let $X$ be a smooth strict projective Calabi–Yau threefold in the actual nonfibred minimum-selector branch, and let $H$ be its integral nef-big minimum positive movable-volume selector. Write

@@ -2,6 +2,8 @@
 
 Date: 2026-10-25. Status: new actual Cohen–Macaulay curve production and incidence deductions, pending separate mathematical review. Small reduced source curves have a vanishing first cohomology group. A noninvertible conormal quotient then gives an arithmetic-genus bound for small integral lci curves and removes the remaining arithmetic-genus-two source line. A second construction excludes two genus-one lines with the same intrinsic degree-one basepoint, without a transversality or smooth-curve hypothesis. Neither argument assumes that the degree-one curves cover the threefold.
 
+Update, 2026-10-27: the [atomic curve theorem](atomic-selector-curve-effectivity.md) removes the degree cutoff from intrinsic effectivity for integral lci curves and from the genus bound on lci complete-base components. It also extends marked-point exclusion to disjoint intrinsic zero schemes for all integral one-section curves, with no degree or lci restriction. Its general statement retains the required section-count and normal-member hypotheses.
+
 ## Result
 
 Let $X$ be a smooth strict projective Calabi–Yau threefold in the actual nonfibred minimum-selector branch. Let $H$ be its integral nef-big minimum positive movable-volume selector, and put

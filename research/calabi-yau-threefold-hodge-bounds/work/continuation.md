@@ -1,6 +1,6 @@
 # Continuation record
 
-Date: 2026-10-27. Owner resumed the exploration, and ENTRY.md was reread in full. The unit was clean at the start, with repository HEAD b74d50a and the previous unit batch recorded by a0d7566. The earlier quota pause is historical; the goal is active. Accepted input and unchanged research branches were not re-audited. The forum remains closed.
+Date: 2026-10-27. The latest continuation began from the clean, synchronized source batch at 8bd906e; ENTRY.md was reread in full. That previous continuation began at repository HEAD b74d50a with the earlier unit batch recorded by a0d7566. The earlier quota pause is historical; the goal is active. Accepted input and unchanged research branches were not re-audited. The forum remains closed.
 
 ## Authoritative state
 
@@ -12,6 +12,52 @@ V\le\max\left\{729,\left\lfloor\frac{100d+1176}{3}\right\rfloor,\left\lfloor\fra
 $$
 
 Thus $c\ge2V-40$ forces $V\le729$ without a parity restriction, and every unbounded source sequence satisfies $\limsup c/V\le179/95$. For $V\ge1793$, the explicit inequality is $95c\le179V+3744$. The asymptotic coefficient formerly established only for odd gonality now holds for every source. These are new deductions from the existing minimum-source interface, pending separate mathematical review.
+
+### Section count and complete base
+
+The [section-atomic Serre theorem](section-atomic-serre-cohomology.md) now gives the independent all-Chern statement
+
+$$
+2h^0(X,I_Z(H))>r+1
+\quad\Longrightarrow\quad H^1(Z,H|_Z)=0,
+\qquad r=h^0(X,H)\ge2,
+$$
+
+for every scheme of dimension at most one. Atomicity excludes two dependent sections in a nonempty reflexive Serre extension; the determinant Grassmannian then forces $2h^0(I_D(H))\le r+1$. The existing annihilator quotient turns a contrary cohomology class into an actual Serre curve while retaining the nonreduced structure. The complete base $B$ has $h^0(I_B(H))=r$, so $H^1(B,H|_B)=0$ without a Chern lower bound. This supersedes the former sufficient condition $c>V+40$ for the complete base, while the two-section small-degree theorem remains useful elsewhere.
+
+### Curve effectivity and incidence
+
+The [atomic curve theorem](atomic-selector-curve-effectivity.md) uses the existing actual conormal-quotient double construction with the new section threshold. For $r\ge4$ and a normal general first member, every positive-degree integral lci curve has $h^0(C,H|_C)\ge1$. If the actual restriction rank is less than $(r-1)/2$, then $H^1(C,H|_C)=0$ and $p_a(C)\le HC$. This includes all lci complete-base components, with no degree cutoff.
+
+For $r\ge6$, distinct integral curves with exactly one intrinsic $H$-section have disjoint intrinsic zero schemes in $B$. Their union would otherwise have at most two sections and nonzero first cohomology, violating the new threshold. Their algebraic families have dimension at most one. If $B$ is finite, the sum of their degrees over the entire collection is at most $\operatorname{length}(B)$, which is still not uniformly bounded.
+
+A very general smooth free multiple contains no such one-section curve: the containing-member locus has codimension at least two, exceeding the curve-family dimension. Every positive-degree integral curve on that surface is lci in $X$ and hence has at least two intrinsic $H$-sections. The previous vanishing for degree below $V/8$ then gives $p_a(C)\le HC-1$ in that range.
+
+### Transfer to the canonical resolution
+
+The [resolution theorem](atomic-canonical-resolution-transfer.md) treats every effective divisor $W$ on the actual minimal Du Val resolution $\pi:\widetilde S\to S$. Rationality and relative cohomological dimension give $R^1\pi_*\mathcal O_W=0$. The image algebra $\mathcal O_{Z_W}=\operatorname{im}(\mathcal O_S\to\pi_*\mathcal O_W)$ defines an actual scheme in $X$, with a zero-dimensional cokernel. Its section space injects into that of $W$, while its first cohomology surjects onto that of $W$. The actual ambient restriction ranks agree, so the same section-atomic threshold applies upstairs. The primary relative-vanishing input is Stacks, Lemma 69.22.9, tag 0A4T.
+
+Every positive-degree integral curve on $\widetilde S$ has an intrinsic canonical section. Every fixed component of positive degree has arithmetic genus at most that degree. The selected fixed components with exactly one intrinsic canonical section, including all null fixed components, form a forest. A cycle would give a reduced union $D$ with $h^0(D,K)=0$, $D^2=KD=f$ and $h^0(2D,K)\le1$; for $f>0$, its negative Euler characteristic contradicts the transferred threshold, and $f=0$ contradicts Hodge index. This proof retains the entire Du Val exceptional locus.
+
+For a connected selected union, the forest gives $D^2=f-2$. The existing fixed-degree budget is $f\le a\le3V/10+6$, while Hodge index gives $f^2\ge V(f-2)$. In the source range $V\ge730$, these force $f\le2$. Hence every fixed component of degree at least three has at least two intrinsic canonical sections and arithmetic genus at most its degree minus one. No downstairs arithmetic genus is substituted for that of a strict transform. The count of disjoint groups, null-tree rank and scheme multiplicities remain open.
+
+### Full residual transfer
+
+The [atomic residual theorem](atomic-base-residual-transfer.md) treats the actual Cohen–Macaulay residual base $D$ in a full double intersection. A section of $(H-P)|_D$ that is a unit at every generic Artin point injects $H|_D$ into $(2H-P)|_D$, giving vanishing of the latter first cohomology. Residual duality then injects the full-intersection section space into that of the moving curve. No degree, reducedness or smooth-neighborhood restriction remains in this intrinsic-effectivity criterion. The actual section and corrected normalization section bound still have to be supplied to obtain the forbidden ambient movable class.
+
+The same note identifies a limit of the ring route: on any regular smooth surface, the exact canonical fixed cycle already satisfies $H^1(Z,K|_Z)=0$. The primitive quartic obstruction uses $H^1(Z,\mathcal O_Z)$ instead. The new ambient vanishing must therefore be used on actual doubles, unions or residual twists; it does not by itself imply cubic generation.
+
+### Next direction
+
+The unresolved geometric target remains a bound for the growing low-Chern defect or an actual competing ambient movable class. The new threshold can now be used on actual source schemes or on effective cycles of the full canonical resolution. The degree-two connected configurations give a precise local target, but their number, multiplicities and attached null rank still require control. Components with larger intrinsic section spaces remain outside the forest. On the residual route, construct a generically invertible section of $(H-P)|_D$ together with the bound for the actual corrected moving restriction. The source theorem still leaves non-lci arithmetic-genus corrections open; resolution transfer does not silently remove them. Further source-coefficient refinements do not resolve the lower-section branch.
+
+### Batch checkpoint
+
+Four new proof notes record this continuation, with follow-up pointers in the three directly strengthened notes and updates to the shared summaries. The section-count argument and its applications are full written deductions, pending separate mathematical review. Two focused team explorations developed the curve, residual and resolution consequences; no unchanged branch received a new independent audit. The target remains unresolved, and the goal remains active.
+
+The ten-file batch passed artifact checks on all four new notes and the additions to the six existing records: eighty-eight equation tags are unique within their respective notes, thirty-seven local links and anchors resolve, and delimiter, control-character and whitespace checks passed. The new connected-degree cutoff was also checked arithmetically. These checks do not constitute independent mathematical certification. Concurrent repository commit b836cba was preserved.
+
+## Previous source batch
 
 ### Birational residual
 
@@ -31,11 +77,11 @@ The [source synthesis](integral-stabilizer-source-volume-bound.md) retains these
 
 The [trace-split cover theorem](trace-split-cover-source-bound.md) then excludes the only potentially largest even configuration, $(N,\alpha)=(8,2)$. Here the doubled-pencil sections span a rank-three bundle on the actual intermediate curve. Trace splits off the unit line, and the remaining rank-two bundle has maximal slope at most twice the base gonality. Lange–Newstead's rank-two Clifford bound gives $q\le2\delta+9$. The actual curve inequalities then give $w\le12$, $b\le102$, and $V\le326$, contradicting the large-source range. All other even configurations satisfy a smaller integral-dimension estimate. This proves the stronger bound in the authoritative state above.
 
-### Next direction
+### Source limitation
 
 The lower-Chern source is still unbounded, and no threefold map or fibration has been produced. The trace-split note also proves that every composite complete doubled gonality pencil satisfies $h^0(2E)\le\max\{9,(k+10)/4\}$. Together with the actual residual lower bound this lowers the potential birationality threshold from $6w$ to $4w$, with an absolute cutoff of thirty-two. A source synthesis at that threshold still needs its residual and larger Castelnuovo range assembled. Further coefficient refinements alone do not cover the lower-section branch $b\le5s$; controlling its growing discrepancy or producing an actual lower-volume ambient class remains the substantive source problem. The recorded spinor correction, singular-centre, and multiple-prime interfaces remain distinct routes.
 
-### Batch checkpoint
+### Source batch checkpoint
 
 Three new proof records and the shared summaries record this continuation. Exact arithmetic checks cover the new Castelnuovo branch formulas, integral even-degree alternatives, source comparison, and the $d\le10$ consequence. The new literature input is the rank-two Clifford estimate in Lange–Newstead, arXiv:0811.4680v3, Theorem 5.2; its hypotheses are checked in the trace-split note. These checks concern the new deductions, not the entire preceding research chain. The mathematical target and the goal remain open.
 

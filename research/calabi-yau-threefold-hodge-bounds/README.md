@@ -2,12 +2,19 @@
 
 The task instruction is [ENTRY.md](ENTRY.md), which must be read in full when resuming. The fixed mathematical target is [Physics Atlas #2](input/02-calabi-yau-threefold-hodge-bounds.md).
 
-Current update, 2026-10-27: Owner resumed the exploration, and the unrestricted Hodge-bound proposition remains unresolved. Reverse field expansion, integral stabilizer dimension, and trace splitting improve the general minimum-source estimate to $V\le\max\{729,\lfloor(100d+1176)/3\rfloor,\lfloor(380d+3744)/11\rfloor\}$, where $V=H^3$, $c=c_2(X)H$, and $d=\max\{0,(2V-c)/4\}$. Thus $c\ge2V-40$ forces $V\le729$ without a gonality-parity assumption, and an unbounded source sequence has $\limsup c/V\le179/95$. The lower-Chern source and the universal Hodge bound remain open. New deductions await separate mathematical review.
+Current update, 2026-10-27: the unrestricted Hodge-bound proposition remains unresolved. Section atomicity now gives $H^1(Z,H|_Z)=0$ whenever $2h^0(I_Z(H))>h^0(H)+1$, with no degree or Chern-ratio bound; in particular it covers the complete base scheme at every Chern ratio. The same restriction-rank criterion transfers to every effective cycle on the actual Du Val resolution of a first section. Its fixed components with exactly one intrinsic canonical section form a forest, and every connected reduced union has total canonical degree at most two in the established source range. Actual doubles also give intrinsic effectivity for every positive-degree integral lci curve on the source, while intrinsic zero schemes of distinct integral one-section curves are disjoint. The previous general source estimate remains $V\le\max\{729,\lfloor(100d+1176)/3\rfloor,\lfloor(380d+3744)/11\rfloor\}$, where $V=H^3$, $c=c_2(X)H$, and $d=\max\{0,(2V-c)/4\}$. The lower-Chern source, base size and universal Hodge bound remain open. New deductions await separate mathematical review.
 
 * [Current result](output/result.md): strongest supported conclusions and remaining obstruction.
 * [Continuation record](work/continuation.md): research direction, status, and next action.
 
 ## Current batch
+
+* [Section-atomic Serre cohomology](work/section-atomic-serre-cohomology.md): A determinant dimension argument bounds the number of sections of every nonempty Serre curve and proves scheme cohomology vanishing from the actual ambient restriction rank.
+* [Atomic curve effectivity](work/atomic-selector-curve-effectivity.md): Actual doubles remove the degree cutoff from intrinsic effectivity and lci base-curve genus control; full unions give disjoint intrinsic zero schemes and a finite-base total-degree budget.
+* [Atomic canonical resolution](work/atomic-canonical-resolution-transfer.md): The actual image algebra transfers the cohomology criterion across the full Du Val exceptional locus. One-section fixed components form a forest with connected degree at most two; all positive fixed components have arithmetic genus at most their canonical degree.
+* [Atomic residual transfer](work/atomic-base-residual-transfer.md): A generically invertible intrinsic section eliminates the residual section surplus for every base multiplicity, while the untwisted canonical-ring obstruction remains explicit.
+
+## Previous source batch
 
 * [Birational residual trace bound](work/birational-residual-trace-petri-bound.md): The residual series generates the function field, so reverse expansion sharpens the Petri bound; integral dimensions constrain the actual even intermediate cover.
 * [Integral stabilizer source volume](work/integral-stabilizer-source-volume-bound.md): Resolves the remaining even-degree numerical branch and improves the unrestricted asymptotic source ratio from $19/10$ to $66/35$.
