@@ -394,3 +394,5 @@ For the Chern-null global branch, the unresolved implication is now concrete:
 \]
 
 Proving it would terminate the actual cotangent tower, uniformly in the sense of the finite detector (JT5) once its order is controlled. Neither the torsion-free connection, normality, nor the existing generator-growth estimate establishes (JT36). The result therefore supplies a precise mechanism and a finite-order bound, not an unconditional solution of the local quotient or global deformation-finiteness problem.
+
+Continuation (2026-10-27): [cotangent depth](general-cotangent-picard.md) forces local analytic Q-factoriality, and the [residual-group reduction](general-cotangent-differential-core.md) leaves only connected SL₃ or SO₃ in a hypothetical all-Schur-MCM nonquotient germ. The [actual crepant connection theorem](general-crepant-logarithmic-connection.md) proves the scalar plane quotient for a single smooth rational exceptional divisor without normal-cone specialization. The general finite detector is still missing.

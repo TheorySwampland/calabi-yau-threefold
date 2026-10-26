@@ -2,6 +2,8 @@
 
 Date: 2026-10-27. Status: a global obstruction to making the positive part nef using only flops contained in its fixed support, and an equality-to-nef consequence for the complete SNC ordinary-flop theorem. The transport argument works for real pseudoeffective classes and arbitrary projective flops between smooth models. The deductions await independent mathematical review. Existence of the required SNC history and the sign of the initial weighted defect remain separate hypotheses; unrestricted deformation finiteness is unresolved.
 
+Continuation: [invariant selection](general-initial-log-defect-selection.md) replaces the rank-three functional by \(\Psi_{\alpha,E}=c_2+\alpha E^2-Z_E\), with \(1/2\le\alpha<2/3\). The general reflexive compensation theorem makes every step nonnegative and every step leaving the fixed support strictly positive. The obstruction proved here therefore gives equality-to-nef for arbitrary smooth flop histories whenever \(N_0\Psi_{\alpha,E_0}\ge0\), without an SNC condition along the history. The initial sign is automatic for the full \(A_1/V_4\) conic-resolution sector. The noncontaining rank-three zero case discussed below is a boundary of that particular functional, and is removed by this continuation.
+
 ## Result
 
 Let \(X\) be smooth projective, and let
