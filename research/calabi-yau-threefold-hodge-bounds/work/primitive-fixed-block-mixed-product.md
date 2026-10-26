@@ -2,6 +2,8 @@
 
 Date: 2026-10-27. Status: new global restriction-kernel argument for a nonreduced fixed block, pending separate mathematical review. The mixed-product kernel vanishes through the full canonical-cycle multiplicity threshold $m\le n+1$. No character hypothesis is needed for this kernel statement. Combining it with nontrivial-character multiplication gives one primitive quartic per block in this range, even when torsion produces extra untwisted cohomology.
 
+Current status: the [exact fixed-divisor quotient theorem](canonical-quartic-fixed-quotient.md) proves $Q_4(R)\simeq\mathcal Q(Z)$ and $\operatorname{coker}\tau=0$ on the full actual fixed divisor, retaining arbitrary fixed multiplicities and every positive component. Together with [intrinsic block multiplication](elliptic-chain-quartic-multiplication.md), it gives $q_4=s$ for all multiplicities when the positive support consists of the selected isolated blocks and the selected nonisolated blocks with nontrivial normal character. The primitive-window proof below is retained as an explicit local and nilpotent mixed-product mechanism.
+
 ## Result
 
 Use the actual nonfibred minimum-selector source in the established range $H^3\ge730$. On the smooth canonical resolution of a general first member write
@@ -52,7 +54,7 @@ $$
 \tag{5}
 $$
 
-where $s$ is the number of positive fixed components. The characters may be torsion. This does not assert $h^1(Z,\mathcal O_Z)=s$, since torsion can enlarge that group. Higher positive fixed components with more than one intrinsic canonical section and multiplicities $m_i>n_i+1$ remain outside this theorem.
+where $s$ is the number of positive fixed components. The characters may be torsion. This does not assert $h^1(Z,\mathcal O_Z)=s$, since torsion can enlarge that group. The local mechanism below has the stated primitive-window scope; the [exact quotient theorem](canonical-quartic-fixed-quotient.md) handles the full fixed divisor, including higher positive components and multiplicities outside that window.
 
 ## The actual primitive fixed scheme
 
@@ -329,4 +331,4 @@ The regular canonical surface restricts surjectively onto $D$ in the two needed 
 
 Finally, the primitive filtration (8)–(9) gives the same graded multiplication on the actual $F_i$ as in [the nontrivial-character multiplication theorem](elliptic-chain-quartic-multiplication.md#a-nontrivial-character-fills-every-later-layer). Its first layer has cokernel dimension one. Every higher layer is filled when $T_i\ne\mathcal O_{E_i}$, including torsion and two-torsion, by the degree-two pencil products proved there. A reduced block has only the first layer. This proves (5) directly downstairs.
 
-The argument reaches $m=n+1$ because the actual fixed scheme remains primitive Gorenstein and its reduced attachment remains length two throughout that range. It does not extend these assertions to $m>n+1$, where the symbolic fixed scheme can cease to have this primitive structure. No bound on the number of blocks or on the unrestricted Hodge sum is obtained.
+The argument reaches $m=n+1$ because the actual fixed scheme remains primitive Gorenstein and its reduced attachment remains length two throughout that range. It does not extend these local assertions to $m>n+1$, where the symbolic fixed scheme can cease to have this primitive structure. The [exact quotient theorem](canonical-quartic-fixed-quotient.md) closes global gluing for all multiplicities by a separate mechanism, so the primitive-window restriction is no longer needed for the nontrivial-character quartic count. No bound on the number of blocks or on the unrestricted Hodge sum is obtained.

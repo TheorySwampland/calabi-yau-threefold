@@ -1,6 +1,6 @@
 # Current research result
 
-Date: 2026-10-27. Status: the unrestricted proposition is **unresolved**, and Owner has resumed the exploration. The nonnegative-square part of the actual canonical fixed divisor has total multiplicity at most four, and its full fixed scheme satisfies $h^1(\mathcal O_Z)\le KZ$. The actual quartic space is identified in the stated primitive-multiplicity range; an exact finite attachment obstruction remains at arbitrary multiplicity. The concentrated length-three first-overflow canonical evaluation is now proved surjective. The source-volume bound is unchanged. Accepted numerical semiampleness and MMP inputs, the independent qualitative boundary repair and the nef correction after finite discard remain available. A general normalization theorem for primitive vertical generic-$A_1$ contractions now proves the Chern floor for centre germs of Cohen–Macaulay type at most two, and the needed cube growth for Gorenstein centres or an explicit stronger conductor inequality. Arbitrary singular centres still leave the unrestricted floor, quantitative Chern budgets and Type III finiteness conditional. The new first-image and degeneration conclusions retain their precise scope. The research deductions have not received a separate independent review. The AI forum is closed.
+Date: 2026-10-27. Status: the unrestricted proposition is **unresolved**, and Owner has resumed the exploration. The actual source quartic space is now identified with the intrinsic quotient on the full fixed scheme: $Q_D\simeq Q_4(R)\simeq\mathcal Q(Z)$, with zero global gluing kernel. Cubic generation is equivalent to absence of a degree-one Francia subcycle. The disjoint minimal Francia cores contribute independently, giving $s\le q_4(R)\le h^1(\mathcal O_Z)\le KZ\le\lfloor3\beta/5\rfloor$, and an actual adjoint surface contraction measures their count. Neither that count nor fixed degree is absolutely bounded, and no ambient threefold contraction follows. Separately, actual algebraic semistable abelian chains with two elliptic-ruled Albanese endpoints have Hodge sum at most forty-two; the mixed endpoint branch reduces by an actual étale double cover to that bound or two rational endpoints. Reduced actual normalization conductor now gives $\Delta+4M\ge15\delta/2$, the Chern floor and fixed-source linear cube growth, including the smooth primitive triple-centre example that disproves coefficient eight pointwise. Mixtures with Gorenstein and exact Brown–Wemyss germs are covered; arbitrary nonreduced conductor over a non-Gorenstein centre remains open. The numerical source-volume bound is unchanged. Accepted semiampleness and MMP inputs, qualitative boundary rationality and the nef correction after finite discard remain available; the unrestricted Chern floor, quantitative budgets and wall finiteness remain conditional. The research deductions await separate independent review. The AI forum is closed.
 
 ## Proposition
 
@@ -16,7 +16,221 @@ The current literature input remains consistent with the supplied open status. [
 
 ## Current continuation
 
-This batch begins with a uniform bound on part of the full canonical fixed divisor, an aggregate cohomology bound, a global quartic identification through a specified nonreduced multiplicity range, and an exact attachment obstruction at arbitrary multiplicity. Unless a broader setup is stated, $X,H$ is the actual nonfibred minimum-selector source with $V=H^3\ge730$, $r=h^0(X,H)$, and $|K_\Sigma|=|M|+Z$ on the minimal Du Val resolution of a general first member. The fifteen linked deductions await separate mathematical review.
+This continuation begins from synchronized batch b190c79. Use the actual nonfibred minimum-selector source with $V=H^3\ge730$, $r=h^0(X,H)$, section ring $R=\bigoplus_{m\ge0}H^0(X,mH)$, and $|K|=|M|+Z$ on its smooth canonical resolution $\Sigma$. Twelve completed proof notes are recorded below, pending separate mathematical review. The leading theorem identifies the actual quartic quotient on the entire fixed divisor and closes the earlier global gluing gap. A narrow degree correction to the previous first-image note preserves its summarized upper bound of three.
+
+### Exact fixed quartic quotient
+
+Let $C\in|M|$ be general and integral, put $D=C+Z\in|K|$, and let $Q_D$ be the cokernel of $\operatorname{Sym}^2H^0(D,\omega_D)\to H^0(D,\omega_D^2)$. Write $\mathcal Q(Z)=H^0(Z,4K)/H^0(Z,2K)^2$. The [exact fixed-quotient theorem](../work/canonical-quartic-fixed-quotient.md) proves that the natural maps are isomorphisms:
+
+$$
+\boxed{Q_D\xrightarrow{\sim}Q_4(R)\xrightarrow{\sim}\mathcal Q(Z),
+\qquad\operatorname{coker}\tau=0.}
+$$
+
+Every fixed multiplicity, higher-section component and null cycle is retained. There is no selected-forest, character, multiplicity-window, Cartier moving-base or negative-canonical-vanishing hypothesis. If $Z=0$, all three spaces vanish.
+
+The [cohomology theorem](../work/canonical-quartic-cohomology-bound.md) supplies the actual Artin Gorenstein pairing from a parameter sequence of degrees $1,1,2,2$, with socle degree six. Linear general position on the integral moving image localizes every class of $Q_D^*$ uniquely in $H^0(Z,\omega_Z)$. The new step identifies this same dual by the free-pencil connecting map. Naturality and Serre duality on the entire nonreduced fixed scheme identify its product-annihilator with $\mathcal Q(Z)^*$. Restriction in degrees two and four is onto; degree-one sections vanish on all of $Z$, so the factor through the actual primitive quartic quotient is also an isomorphism.
+
+Together with the intrinsic Francia theorem below, this gives
+
+$$
+\boxed{R\text{ is generated in degrees at most three}
+\quad\Longleftrightarrow\quad
+Z\text{ has no degree-one Francia subcycle}.}
+$$
+
+For a full fixed support consisting of disjoint selected elliptic blocks and pure null configurations, the established intrinsic block count now transfers to the actual ring at every positive multiplicity: each isolated block or block with nontrivial actual normal character contributes exactly one quartic. The previous primitive multiplicity window is unnecessary for this count. No equality between the quartic dimension and all fixed-scheme cohomology is asserted at higher multiplicity.
+
+The unconditional size and actual module bounds are
+
+$$
+\boxed{q_4(R)=\dim\mathcal Q(Z)\le h^1(Z,\mathcal O_Z)
+\le KZ\le\left\lfloor\frac{3\beta}{5}\right\rfloor,}
+\qquad
+\boxed{R=B+\sum_{j=1}^{q_4}Bw_j,\quad\deg w_j=4,}
+$$
+
+where $B=\mathbf C[R_1,R_2,R_3]$ and $\beta$ is the canonical moving defect. Thus $\mu_B(R)\le1+\lfloor3\beta/5\rfloor$, and also $q_4\le\lfloor3V/10+6\rfloor$. Since $KZ$ and $\beta$ can still grow with the low-Chern gap, these do not give an absolute volume or Hodge bound.
+
+### Fixed-subcycle genus equality
+
+The [genus-equality theorem](../work/fixed-cycle-genus-equality.md) proves for every nonzero full subcycle $A\le Z$ that
+
+$$
+\boxed{p_a(A)\le KA.}
+$$
+
+Equality has only the numerical types
+
+$$
+\boxed{(KA,A^2,p_a(A))=(0,-2,0)\quad\text{or}\quad(1,-1,1),}
+$$
+
+respectively an effective null-root cycle and a degree-one Francia cycle. In either case $h^0(\mathcal O_A)=1$ and $h^1(\mathcal O_A)=KA$. The apparent degree-two square-zero equality cycle is proved nef, orthogonal to every null curve, and actually Cartier downstairs before the atomic ideal-power theorem excludes it. Thus $KA\ge2$ gives $p_a(A)\le KA-1$ for every full fixed subcycle.
+
+A degree-one Francia cycle is numerically one-connected. Its unique positive-degree prime component has coefficient one and degree one, but may have arithmetic genus zero or one. In particular it need not be one of the selected integral elliptic components: a rational positive component with null structure is included. The theorem classifies equality cycles, not their number in $Z$.
+
+### Intrinsic Francia criterion
+
+For $0<D\le Z$, put
+
+$$
+\mathcal Q(D)=H^0(D,4K)/\operatorname{im}\operatorname{Sym}^2H^0(D,2K).
+$$
+
+The [intrinsic multiplication theorem](../work/fixed-cycle-francia-multiplication.md) gives the exact criterion
+
+$$
+\boxed{\mathcal Q(D)\ne0
+\quad\Longleftrightarrow\quad
+\exists\,0<A\le D:\ KA=p_a(A)=1,\ A^2=-1,}
+$$
+
+and, without additional hypotheses,
+
+$$
+\boxed{\dim\mathcal Q(D)\le h^1(D,\mathcal O_D)\le KD.}
+$$
+
+When no degree-one Francia subcycle exists, $2K|_D$ is normally generated in every positive degree. The argument chooses general line bundles of the canonical multidegree; it does not assert that the actual $K|_D$ has a regular generating section. Every multiplicity, higher-section positive component and null cycle is retained. A Francia cycle gives an actual one-dimensional quotient of $\mathcal Q(D)$ and contains a minimal elliptic cycle to which the existing lci image theorem applies, even when its positive prime is rational.
+
+For $D=Z$, the exact fixed-quotient theorem closes the kernel in $0\to\operatorname{coker}\tau\to Q_4(R)\to\mathcal Q(Z)\to0$ and transfers this criterion to the actual source ring. The null-root equality case contributes no intrinsic quartic. The full canonical member is only known to be two-connected; the proof uses the explicit fixed-scheme and Artin arguments rather than an unqualified application of the published three-connected multiplication theorem.
+
+### Francia core and adjoint contraction
+
+The [global Francia theorem](../work/francia-block-adjoint-contraction.md) associates to each positive prime occurring in a Francia subcycle a unique coefficientwise minimal core $F_i$ and maximal block $\widehat F_i\le Z$. The cores are minimal elliptic, with $\omega_{F_i}\simeq\mathcal O_{F_i}$. Distinct maximal blocks have disjoint support. Each maximal block is antinef on the full $K$-null locus, so no connected null configuration can meet two distinct cores. Their actual lci images in the complete threefold base are therefore pairwise disjoint closed subschemes, including the full nonreduced structure.
+
+Put $F=\sum_{i=1}^sF_i$. Simultaneous actual restriction, stronger than separate surjections onto individual cores, gives
+
+$$
+\boxed{R_q\twoheadrightarrow\bigoplus_{i=1}^sH^0(F_i,qK)
+\quad(q\ge2),\qquad
+Q_4(R)\twoheadrightarrow\mathbf C^s.}
+$$
+
+Consequently $s\le q_4\le h^1(\mathcal O_Z)\le KZ$. The cohomology proof retains repeated core components and uses the total fixed-degree budget; the core count is not silently equated with either upper bound.
+
+The actual divisor $L=K+F$ is nef and big, with $L^2=V+s$. Its residue sequence is onto $H^0(\mathcal O_F)=\mathbf C^s$ and gives $h^0(L)=p_g(\Sigma)+s$. The free system $|2L|$ defines a projective birational contraction $g:\Sigma\to T$ to a normal Gorenstein surface, with
+
+$$
+\boxed{K_\Sigma=g^*K_T-F,\qquad
+R^1g_*\mathcal O_\Sigma=\bigoplus_{i=1}^s\mathbf C_{t_i},}
+\qquad
+\boxed{K_T^2=V+s,\quad p_g(T)=p_g(\Sigma)+s,\quad q(T)=0.}
+$$
+
+The points $t_i$ are distinct; null curves disjoint from all cores give the other, Du Val exceptional configurations. Actual residue sections prove Cartier descent of $L$, and formal functions give length one at every core. For $s>0$, $h^1(L)=s-1$; nefness and bigness of $L$ are not used to assert its first-cohomology vanishing. The contraction is a surface construction for the chosen canonical member. It provides no family of cores, ambient threefold divisor or contraction, or absolute bound on $s$; no uniform log-canonical classification of nonreduced cores is asserted.
+
+### Mixed quartic bound
+
+Assume $Z\ne0$, take $C\in|M|$ general and integral, and put $D_{\rm can}=C+Z$. The [torsion-free moving-base theorem](../work/torsion-free-moving-base-multiplication.md) removes the Cartier base hypothesis from the [Konno interface](../work/konno-mixed-quartic-interface.md). The latter supplies the exact cubic restriction sequence
+
+$$
+0\longrightarrow W_3\longrightarrow H^0(C,3K)
+\longrightarrow H^0(Z,-K)^*\longrightarrow0,
+$$
+
+where $W_3$ is the actual image of $H^0(D_{\rm can},3K)$ on $C$. Thus replacing the actual cubic restriction by the complete cubic space would discard precisely the displayed obstruction.
+
+Let $P=H^0(C,M)$, of dimension $r-2$, and let $\mathfrak b$ be its actual complete base ideal, possibly noninvertible. Completeness and integrality force $H^0(C,\mathfrak b^\vee)=\mathbf C$: a rational multiplier preserving the finite-dimensional complete section space must be constant. Since $C$ is a Cartier curve on the smooth surface, it is Gorenstein, and canonical sections consequently restrict onto its entire non-Cartier base scheme. The dual evaluation kernel is globally generated; its degree comparison has strict positive margin $2MZ+\operatorname{length}(\mathcal O_C/\mathfrak b)$. This fills the remaining mixed products on the original curve.
+
+Thus the actual product maps, without a Cartier base hypothesis, give
+
+$$
+P\otimes H^0(Z,-K)^*\twoheadrightarrow\mathcal E_C
+\twoheadrightarrow\operatorname{coker}\tau,
+\qquad
+\boxed{\dim\mathcal Q(Z)\le q_4
+\le\dim\mathcal Q(Z)+(r-2)h^0(Z,-K).}
+$$
+
+The space $\mathcal E_C$ quotients the moving-curve target by the two mixed product maps. Actual quadratic relations further reduce $\mathcal E_C$ to $\operatorname{coker}\tau$. The fixed-quotient theorem proves that this final quotient vanishes unconditionally in the source scope. Thus the displayed bound remains a valid exact comparison, while negative-canonical vanishing is no longer needed for global identification or the cubic-generation criterion. No sections on a normalization or non-Gorenstein contracted image are substituted for sections on $C\subset\Sigma$.
+
+The negative-canonical vanishing remains unproved in general. The genus inequalities and absence of a Francia cycle do not force it: the surface-cycle model $Z=2R$ with $R^2=-3$ and $KR=1$ satisfies those inequalities but has $h^0(2R,-K)=3$. This model is not asserted to occur as an actual source fixed divisor. The exact cubic restriction sequence and torsion-free multiplication proof remain useful structural results; their negative-canonical space is no longer a live global quartic obstruction.
+
+### Higher-cusp conductor test
+
+The [higher-cusp construction](../work/higher-cusp-ce6-blowup-obstruction.md) gives an explicit family projective over affine cE$_6$ targets. Its monomial centre has $\delta_k=2k$, conductor colength $3k$ and Cohen–Macaulay type two. The ordinary blowup is normal, Gorenstein and crepant with one exceptional prime. It is smooth for $k=1$; for $k>1$ its isolated singularity is $ej=\zeta^2-x^k$.
+
+Before any small resolution, the exceptional normalization has conic and full-fibre conductor data
+
+$$
+(\Delta_k,M_k,\delta_k)=(3k-2,3k+1,2k),
+\qquad
+\Delta_k+4M_k-6\delta_k=3k+2,
+\qquad
+\Delta_k+4M_k-8\delta_k=2-k.
+$$
+
+The stronger conductor inequality consequently fails for $k\ge3$ in this singular-source family. This shows that conic normalization, full-fibre conductor and a type-two centre alone do not imply it. The smooth-source hypothesis of the primitive theorem is absent.
+
+For even $k$, a smooth projective small resolution produces a crepant one-prime morphism with $-E$ relatively nef, but introduces a contracted curve of intersection zero with $E$, while the original reduced central curve has intersection $-1$. Its relative Picard rank is therefore at least two, so the morphism is not primitive. The preceding conductor data are not asserted unchanged after this resolution, and relative ampleness has been lost. No compact Calabi–Yau realization, exclusion of a different smooth primitive factor with the same centre, or classification of all such centres follows.
+
+### Ordinary triple-centre contraction
+
+The [ordinary-triple construction](../work/ordinary-triple-centre-primitive-contraction.md) gives a stronger local test. Its ordinary blowup is a smooth crepant morphism, projective over an affine cD$_4$ target, with one exceptional prime, relatively ample $-E$ and relative Picard number one. The algebraically irreducible centre has an ordinary nonplanar triple point. Its three central rational curves have equal numerical classes, so the reducible fibre does not destroy primitivity.
+
+The exceptional normalization is a smooth conic bundle. Three split fibres lie over the three normalized branches of the centre, and their sum is the reduced full-fibre conductor. Consequently
+
+$$
+\boxed{(\Delta,M,\delta)=(3,3,2),\qquad
+\Delta+4M=15<16=8\delta.}
+$$
+
+The Chern-floor margin remains positive: $\Delta+4M-6\delta=3$. Smoothness, crepancy and primitivity therefore do not force the stronger coefficient-eight estimate pointwise. The ratio $15/2$ is the sharp local value for the reduced-conductor subclass established next.
+
+There is no compact strict Calabi–Yau realization and no asserted global $E^3$, $c_2E$ or Hodge value for this affine-base model. Other fibres in a hypothetical compact realization could offset its negative local coefficient-eight margin. Thus this disproves the pointwise claim, not the still-open coefficient-eight global compact inequality.
+
+### Reduced-conductor bound
+
+The [smooth primitive conductor theorem](../work/smooth-primitive-conductor-constraint.md) assumes the actual normalization conductor $D=q^*A$ of the vertical generic-$A_1$ exceptional divisor is reduced. Nodal transverse conductor structure and the $S_2$ property make the Cartier exceptional surface seminormal. The identity $p_*\mathcal O_E=\mathcal O_B$ descends seminormality to the centre. Intersections of its local Cartier surface branches in the smooth threefold force a connected branch graph of valency at most two; the conic intersection points exclude cycles with four or more vertices.
+
+Thus every singular centre germ has two or three branches. A three-branch germ is the nonplanar multicross, with $\delta_b=2$, $M_b=3$ and $\Delta_b\ge3$. The two-branch alternative has $\delta_b=1$, $M_b=2$ and nonnegative conic charge; it need not be excluded. Summing gives
+
+$$
+\boxed{\Delta+4M\ge\frac{15}{2}\delta,\qquad
+c_2(X)E\ge4(g-1)+3\delta\ge-4,}
+$$
+
+$$
+\boxed{-E^3\le\frac52c_2(X)E+2-2g,
+\qquad(-E^3)_+\le C_{X,H}H^2E.}
+$$
+
+The second estimate is for a fixed polarized source and supplies the linear cube-growth hypothesis in the Type III finiteness reduction. It does not bound $C_{X,H}$ uniformly across sources. The ordinary triple example attains the local coefficient $15/2$, which suffices for this growth even though coefficient eight fails pointwise.
+
+The argument is local at each centre point. The same global conclusion therefore holds for mixtures of reduced-conductor points, Gorenstein centre germs and any explicitly controlled germ with local charge at least $15\delta_b/2$, including the exact Brown–Wemyss germ. The uncontrolled case is nonreduced conductor over a non-Gorenstein centre outside those classes. Reduced support alone is not the hypothesis, and no theorem that every primitive contraction belongs to the covered mixture is asserted.
+
+### Abelian endpoint fibre
+
+The [endpoint dichotomy](../work/abelian-endpoint-fibre-dichotomy.md) starts with a smooth projective threefold $V$ containing a smooth anticanonical abelian divisor $A$, with $q(V)=1$ and $H^2(V,\mathcal O_V)=0$. Let $k$ be the number of connected components of the kernel of $A\to\operatorname{Alb}(V)$, let $C$ be its elliptic identity component, and put $N=\mathcal O_A(A)$. Exactly two cases occur: $k=1$ has rational general Albanese fibre with one elliptic boundary and $NC=K_F^2\le9$; $k=2$ has elliptic-ruled general fibre with two boundary components and $NC=K_F^2/2\le0$.
+
+For $k=2$, the actual degree-two Stein isogeny of the Albanese elliptic curve gives a connected finite étale cover of $V$ by an abelian link with two boundary copies of $A$. Its deck involution induces a free involution on the link's abelian Albanese surface, with bielliptic quotient of canonical order two. No projective-bundle or isotriviality assertion for the original endpoint is used.
+
+For every actual ample $P$ on this endpoint, $A^2P\le0$, with equality exactly when $N\equiv0$. In a projective semistable abelian chain with $k=2$ at both ends, the restrictions of one global ample polarization propagate this inequality along the path. Every endpoint and internal normal is numerically trivial, and every effective internal normal defect vanishes. The argument does not identify the polarizations transported through different links. In the rational-fibre case the normal-degree estimate is only an upper bound; arbitrarily negative degree and fibre complexity remain uncontrolled.
+
+### Actual étale unfolding
+
+The [unfolding theorem](../work/abelian-chain-etale-unfolding.md) assumes a given algebraic projective semistable family over a smooth complex curve, smooth total space, strict smooth Calabi–Yau fibres, and connected SNC central fibre with trivial dualizing sheaf and an abelian interface. The existing propagation theorem makes its central graph a path. If both endpoints have $k=2$, their connected covers and two copies of every internal component glue to an actual rank-two finite étale algebra on the central fibre, with cycle graph.
+
+Proper finite-étale lifting over the henselized base and finite presentation extend this cover over the prescribed family after an étale base change. Thus the new smooth fibres are connected finite étale covers of the original ones; their existence is not inferred from normal matching or a conjectural smoothing. The cycle injects a one-dimensional graph cohomology into central $H^1(\mathcal O)$, and Du Bois base change gives positive irregularity on the smooth cover. Its further finite étale Beauville–Bogomolov cover is an abelian threefold or a product of a K3 surface and an elliptic curve. Injectivity of Hodge pullback yields
+
+$$
+\boxed{k_-=k_+=2\quad\Longrightarrow\quad
+h^{1,1}(X_t)+h^{2,1}(X_t)\le42.}
+$$
+
+If exactly one endpoint has $k=2$, unfolding gives a path with two copies of the original $k=1$ endpoint. Either the smooth double cover is irregular, giving the same bound, or it is itself strict with rational general Albanese fibres at both endpoints. The latter is a reduction to the remaining two-rational-endpoint branch, not its solution. The transported endpoint cohomology lines need not coincide, so the mixed case is not asserted always irregular.
+
+This construction-class bound requires the actual algebraic family and smooth log-trivial SNC central fibre. It gives neither such a degeneration for every target threefold nor a bound for two rational endpoints. Singular dlt components and nontrivial central dualizing sheaf remain outside its scope.
+
+### Remaining interface
+
+The global quartic gluing problem is closed: the actual quotient is precisely the intrinsic quotient of the entire fixed divisor. The remaining source issue is absolute control of fixed degree or of the count and intrinsic multiplicative contribution of Francia-containing blocks. The disjoint cores and their adjoint contraction give actual geometric objects for this problem, but neither an upper count nor an ambient threefold operation. The abelian chain with two ruled endpoints is bounded, and the mixed case reduces to that bound or two rational endpoints; no general abelian degeneration or rational-endpoint bound has been supplied. The conductor route now has a sufficient uniform margin above six for reduced conductor and the stated mixed germs. Nonreduced conductor over other non-Gorenstein centres still needs such a margin or another global growth mechanism. The previous fixed-component, first-image and qualitative boundary results retain their stated scopes. No absolute Hodge bound or unbounded strict projective Calabi–Yau sequence has been obtained, and the numerical source-volume bound is unchanged.
+
+## Previous fixed-cycle and conductor continuation
+
+The following records the fifteen-note synchronized batch b190c79. Its full-cycle cohomology, component budget, specified mixed-product identifications, first-image criterion, degeneration restrictions and conductor theorem remain inputs. The current fixed-quotient theorem proves $Q_4(R)\simeq\mathcal Q(Z)$ and $\operatorname{coker}\tau=0$ throughout the source scope. Its older descriptions of an uncontrolled global quartic or gluing term are therefore historical and superseded; exact branch counts remain valid without the former multiplicity window when the intrinsic count applies. The pointwise coefficient-eight expectation is superseded by the triple-centre example, and the reduced-conductor theorem supplies the sufficient coefficient $15/2$ in its stated scope.
 
 ### Nonnegative fixed component
 

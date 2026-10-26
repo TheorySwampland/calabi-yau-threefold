@@ -2,6 +2,8 @@
 
 Date: 2026-10-27. Status: new conditional identification for the actual section ring, pending separate mathematical review. When every positive-degree fixed component is a selected genus-one curve of multiplicity one, the number of primitive quartics equals the number of those components. The count is independent of every null-chain length and null multiplicity. The proof permits a non-Gorenstein residual moving curve on the canonical surface model and fills the global restriction kernel by mixed products.
 
+Follow-up: the [exact fixed-quotient theorem](canonical-quartic-fixed-quotient.md) removes the global restriction kernel for every fixed multiplicity. It recovers this coefficient-one equality from the intrinsic computation and extends the one-per-block quartic count to arbitrary multiplicity when every higher-multiplicity selected block has nontrivial normal character. The explicit mixed-product proof below remains valid in its stated branch.
+
 ## Result
 
 Let $X,H$ be the actual nonfibred minimum-selector source with $V=H^3\ge730$, and let $\widetilde S$ be the smooth canonical resolution of a general member of $|H|$. Write
@@ -280,4 +282,4 @@ The canonical surface is regular. Its restriction maps in degrees two and four o
 
 The [actual hyperplane-section identification](low-chern-quartic-ring-interface.md#transfer-the-canonical-multiplication-bound) preserves the primitive quartic quotient from $R$ to this canonical surface ring. Thus $q_4=s$. Finally the full fixed scheme on $\widetilde S$ is a disjoint union of coefficient-one elliptic blocks and pure null configurations. The [cohomology theorem](elliptic-chain-cohomology-cycle.md) gives $h^1(\mathcal O_Z)=s$, while $KZ=s$ is immediate from the component degrees. This completes (3). It also agrees with the independent intrinsic quotient from [the elliptic-chain multiplication theorem](elliptic-chain-quartic-multiplication.md#the-global-restriction-boundary).
 
-The argument controls the actual global restriction kernel in this coefficient-one branch through the singular residual curve. It does not assume that a local multiplication bound automatically bounds the global ring. Controlling the number of elliptic components, higher multiplicities, or higher-section fixed components remains necessary for an unconditional bound.
+The argument controls the actual global restriction kernel in this coefficient-one branch through the singular residual curve. The subsequent [exact fixed-quotient theorem](canonical-quartic-fixed-quotient.md) controls that kernel without the branch hypothesis. A uniform size bound still requires control of the number and intrinsic multiplication contribution of the Francia-containing fixed blocks; the global gluing term is no longer an additional obstruction.

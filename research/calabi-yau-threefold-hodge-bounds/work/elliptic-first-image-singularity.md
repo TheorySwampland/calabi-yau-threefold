@@ -338,10 +338,11 @@ The discrepancy of $E$ is unchanged by the removed $(-1)$-curves, so this is the
 
 In the first row let $P_0=\nu(P)\subset Y_0$ and $q=\operatorname{rank}\theta\in\{1,2,3\}$. Its coordinate span has dimension $q+1$, by (16). The restricted system on $G=\mathbb F_1$ has no fixed curve: the only possible fixed curve has class $A+h$ and leaves the two-dimensional ruling pencil, whereas its actual section dimension is now at least three.
 
-Resolve its finite base points on this surface. Since $f$ and $\nu$ are birational, the resulting map to $P_0$ is birational, and
+Resolve its finite base points on this surface. The map to the prime $P\subset Y$ is birational because $Y$ is normal and $f$ is proper birational. The restriction of the finite birational normalization $\nu$ to $P$ need not be birational. Put $e=[\mathbf C(P):\mathbf C(P_0)]$ and $A_Y=\nu^*\mathcal O_{Y_0}(1)$. Then
 
 $$
-\deg P_0=(A+2h)^2-\sum m_i^2=3-\sum m_i^2.
+1\le A_Y^2P=e\deg P_0=(A+2h)^2-\sum m_i^2
+=3-\sum m_i^2\le3.
 \tag{28}
 $$
 
@@ -349,12 +350,12 @@ This uses the ample line bundle $A+2h$ on $G$, not nefness of $H_2$ on the three
 
 | $q$ | Embedded surface $P_0$ | Restricted base cluster on $G$ |
 | --- | --- | --- |
-| $1$ | A plane | Two simple points, allowing infinitely near points |
+| $1$ | A plane, covered with generic degree $e\in\{1,2,3\}$ | $3-e$ simple points, allowing infinitely near points |
 | $2$ | An integral quadric in $\mathbf P^3$ | One simple point |
 | $2$ | A nonnormal cubic in $\mathbf P^3$, normalized by $\mathbb F_1$ | Empty |
 | $3$ | The cubic scroll $\mathbb F_1\subset\mathbf P^4$ | Empty |
 
-For the cubic $\mathbf P^3$ row, the map is finite because its pullback hyperplane bundle is ample. If that cubic were normal, this finite birational map would be an isomorphism. Adjunction would then give $K_{\mathbb F_1}=-(A+2h)$, contradicting $K_{\mathbb F_1}=-2A-3h$. Thus it is nonnormal. The prime $P$ on the normalized threefold can partially normalize $P_0$; they are not silently identified in this row.
+In the last three rows, the nondegenerate degree bound gives $\deg P_0\ge2$, so (28) forces $e=1$. For the cubic $\mathbf P^3$ row, the map is finite because its pullback hyperplane bundle is ample. If that cubic were normal, this finite birational map would be an isomorphism. Adjunction would then give $K_{\mathbb F_1}=-(A+2h)$, contradicting $K_{\mathbb F_1}=-2A-3h$. Thus it is nonnormal. The prime $P$ on the normalized threefold can partially normalize $P_0$; they are not silently identified in this row. In the plane row, two restricted simple base points occur precisely when $e=1$; finite birationality of $\nu$ alone does not supply that condition.
 
 ## The actual quadric constraint
 

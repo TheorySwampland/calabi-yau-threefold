@@ -1,6 +1,6 @@
 # The exact global quartic gluing obstruction
 
-Date: 2026-10-27. Status: an exact multiplication reduction, pending separate mathematical review. The primitive quartic space is an extension of the intrinsic fixed-scheme cokernel by an explicit finite attachment quotient. The latter includes mixed products, degree-one times degree-three products, and a transgression of actual quadratic relations on the fixed scheme. This identifies the extra problem left by arbitrary elliptic fixed multiplicity; an intrinsic cokernel bound alone is not used as a global upper bound.
+Date: 2026-10-27. Status: an exact multiplication reduction, pending separate mathematical review. The primitive quartic space is an extension of the intrinsic fixed-scheme cokernel by an explicit finite attachment quotient. The latter includes mixed products, degree-one times degree-three products, and a transgression of actual quadratic relations on the fixed scheme. The subsequent [exact fixed-quotient theorem](canonical-quartic-fixed-quotient.md) proves that this attachment quotient vanishes for the actual source, with every multiplicity retained. The reduction below records the individual multiplication mechanisms.
 
 ## Result
 
@@ -45,7 +45,7 @@ q_4=s+\dim\operatorname{coker}\tau.
 \tag{5}
 $$
 
-This is an exact global statement for arbitrary fixed multiplicity. Proving $\operatorname{coker}\tau=0$ is the missing step in the unrestricted nontrivial-character extension. The [coefficient-one theorem](coefficient-one-fixed-quartic-bound.md) and [primitive-multiplicity theorem](primitive-fixed-block-mixed-product.md) prove that vanishing in their stated branches. A higher-section positive fixed component or an attachment to one remains part of the full $F$ and its gluing term in (3); it is not silently discarded.
+This is an exact global statement for arbitrary fixed multiplicity. The [exact fixed-quotient theorem](canonical-quartic-fixed-quotient.md#result) now proves $\operatorname{coker}\tau=0$ without the coefficient-one or primitive-multiplicity hypotheses. Hence (5) reduces to $q_4=s$ for every multiplicity in the stated disjoint nontrivial-character branch. A higher-section positive fixed component or an attachment to one remains part of the full $F$; the theorem identifies the full intrinsic quotient and does not discard such components.
 
 ## The finite attachment module
 
@@ -239,4 +239,4 @@ Excess null multiplicity is absorbed by zeros at $p$ of the residual coefficient
 
 The [first-overflow calculation](first-overflow-canonical-jet.md) now removes the concentrated length-three bottom evaluation obstruction. Its exact dual sheaf $I^{-1}$ has degree three and is noninvertible at the attachment. A missing canonical jet would generate a subsheaf $\mathcal O_C+f\mathcal O_C\subseteq I^{-1}$ whose pencil has degree at most two on the normalization: a proper subsheaf already has degree at most two, while equality retains a strictly positive local loss at the nonfree stalk. This contradicts the established genus and nonhyperellipticity of that normalization. The bottom canonical evaluation is therefore surjective, including for nontrivial two-torsion $T$.
 
-This closes that specific concentrated first-overflow evaluation; it does not identify every larger attachment or every higher mixed layer with this length-three module. For the unrestricted multiplicity range, the remaining issue is still the actual quotient (21), including those larger evaluation modules, $\gamma_{13}$ and the transgression of quadratic relations. Another intrinsic fixed-chain cokernel bound alone does not control that quotient.
+This closes that specific concentrated first-overflow evaluation; it does not identify every larger attachment or every higher mixed layer with this length-three module. The subsequent [Artin-radical and pencil-naturality argument](canonical-quartic-fixed-quotient.md) proves that the total quotient (21) is zero in the unrestricted multiplicity range, without computing each larger evaluation module, $\gamma_{13}$ or the transgression separately. That global argument supplies the step which intrinsic fixed-chain stabilization alone did not provide.

@@ -2,6 +2,8 @@
 
 Date: 2026-10-25. Status: new all-Chern section-ring interface and gap-dependent generator bound, pending separate mathematical review. The general Du Val section theorem makes the original minimum selector's full ring quartic-generated without a Chern lower bound. The canonical fixed scheme, the primitive quartics and the normalization module over the cubic subalgebra all have explicit bounds in the canonical moving defect. The bounds grow with the negative Chern gap; they do not produce a uniformly Chern-poor divisor or a negative cone deformation.
 
+Update, 2026-10-27: the [exact fixed-quotient theorem](canonical-quartic-fixed-quotient.md) and [aggregate cohomology bound](canonical-degree-cycle-cohomology.md) sharpen the quartic and module counts below to $q_4\le\lfloor3\beta/5\rfloor$ and $\mu_B(R)\le1+\lfloor3\beta/5\rfloor$. The full fixed divisor now determines the actual quartic quotient; the remaining numerical size still grows with the negative Chern gap.
+
 ## Result
 
 Let $X$ be a smooth strict projective Calabi–Yau threefold in a nonfibred smooth flop class. Let $H$ be its actual integral nef-big minimum-volume selector, and put
@@ -58,10 +60,11 @@ satisfies
 
 \[
 \boxed{
-h^1(Z,\mathcal O_Z)\le\left\lfloor\frac{4\beta}{5}\right\rfloor,
+h^1(Z,\mathcal O_Z)\le\left\lfloor\frac{3\beta}{5}\right\rfloor,
 \qquad
-q_4:=\dim Q_4(R)\le3\left\lfloor\frac{4\beta}{5}\right\rfloor
-\le3\left\lfloor\frac{4(t+10)}5\right\rfloor.
+q_4:=\dim Q_4(R)\le h^1(Z,\mathcal O_Z)
+\le\left\lfloor\frac{3\beta}{5}\right\rfloor
+\le\left\lfloor\frac{3(t+10)}5\right\rfloor.
 }
 \tag{5}
 \]
@@ -147,7 +150,7 @@ Adjunction makes $b$ even, so $\kappa$ is an integer. Equations (11)–(12) prov
 
 ## Transfer the canonical multiplication bound
 
-The cohomology and multiplication argument of [the quartic-generator theorem](even-cover-quartic-generator-bound.md#cohomology-of-the-full-fixed-scheme) only needs a regular smooth minimal surface with birational canonical map. Its cover-specific numerical estimates enter after the following two general inequalities:
+The earlier cohomology and multiplication argument of [the quartic-generator theorem](even-cover-quartic-generator-bound.md#cohomology-of-the-full-fixed-scheme) only needs a regular smooth minimal surface with birational canonical map. Its cover-specific numerical estimates enter after the following two coarse general inequalities:
 
 \[
 h^1(Z,\mathcal O_Z)\le a+b/2,
@@ -165,7 +168,9 @@ R/(x)\simeq R(S_0,K).
 \tag{14}
 \]
 
-Nef-big vanishing supplies every positive twist, strictness supplies degree one, and Du Val crepancy identifies the section rings. Since $xR_3\subset R_1R_3$, this quotient leaves the primitive quartic space unchanged. Equations (12)–(14) prove (5).
+Nef-big vanishing supplies every positive twist, strictness supplies degree one, and Du Val crepancy identifies the section rings. Since $xR_3\subset R_1R_3$, this quotient leaves the primitive quartic space unchanged. Equations (12)–(14) give the earlier coarse estimate $q_4\le3\lfloor4\beta/5\rfloor$.
+
+The [exact fixed-quotient theorem](canonical-quartic-fixed-quotient.md) now identifies $Q_4(R)$ with $H^0(Z,4K)/H^0(Z,2K)^2$ and proves $q_4\le h^1(Z,\mathcal O_Z)$. The [aggregate cycle theorem](canonical-degree-cycle-cohomology.md) gives $h^1(Z,\mathcal O_Z)\le a$, since (11) implies $a<V$. Combining these with $a\le3\beta/5$ proves the current sharper (5). Every fixed multiplicity and null component is retained.
 
 ## The actual normalization-module bound
 
@@ -180,8 +185,8 @@ Set $B=\mathbf C[R_1,R_2,R_3]$ and choose $q_4$ primitive quartic representative
 Thus at most
 
 \[
-1+3\left\lfloor\frac{4\beta}{5}\right\rfloor
-\le1+3\left\lfloor\frac{4(t+10)}5\right\rfloor
+1+\left\lfloor\frac{3\beta}{5}\right\rfloor
+\le1+\left\lfloor\frac{3(t+10)}5\right\rfloor
 \tag{16}
 \]
 
@@ -214,4 +219,4 @@ Indeed $\operatorname{Hom}_R(I/I^2,R)_{-m}=0$ when every relation generator has 
 
 ## Remaining scope
 
-The all-Chern normal-section theorem removes the former need for a separate normalization interface at $J\le-3$. Equations (2), (5) and (15) make the actual low-Chern ring available with generator degree at most four and a defect-dependent finite normalization module. The numerical size still grows with $t=-J$ in the low-Chern range. No uniformly bounded positive value of $c_2(X)D$, no nonbig movable class, and no nonzero negative tangent is constructed here.
+The all-Chern normal-section theorem removes the former need for a separate normalization interface at $J\le-3$. Equations (2), (5) and (15) make the actual low-Chern ring available with generator degree at most four and a defect-dependent finite normalization module. The exact fixed-quotient theorem removes the quartic gluing obstruction, but the sharper numerical size still grows with $t=-J$ in the low-Chern range. Substituting these sharper counts alone does not change the volume frontier. No uniformly bounded positive value of $c_2(X)D$, no nonbig movable class, and no nonzero negative tangent is constructed here.
