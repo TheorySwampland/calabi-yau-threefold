@@ -2,6 +2,8 @@
 
 Date: 2026-10-27. Status: a new conductor inequality for the reduced-conductor subclass, pending separate mathematical review. Smoothness of the ambient threefold enters through intersections of its local Cartier surface branches. The estimate permits the ordinary triple centre and gives the linear cube growth needed by the contraction-finiteness argument. It does not treat every nonreduced conductor over a non-Gorenstein centre.
 
+Followup: [the cDV centre-type theorem](cdv-centre-type-two.md) makes Cohen–Macaulay type at most two automatic and restores $c_2(X)E\ge4(g-1)+2\Delta\ge-4$ for the entire vertical generic-$A_1$ branch, without reduced conductor. The stronger margin $\Delta+4M\ge15\delta/2$ proved here still has its stated subclass hypothesis; a uniform margin above six remains open for arbitrary nonreduced conductor. The horizontal generic-$A_2$ case is separate.
+
 ## Result
 
 Use the setup and notation of [the full-fibre conductor theorem](vertical-type-iii-full-fibre-conductor.md#result). Thus

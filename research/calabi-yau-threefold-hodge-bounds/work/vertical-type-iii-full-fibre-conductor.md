@@ -1,6 +1,8 @@
 # A full-fibre conductor for vertical type III
 
-Date: 2026-10-27. Status: a new normalization theorem and conditional Chern and cube bounds, pending separate mathematical review. The proof does not use the disproved smooth-centre classification. It reduces the unrestricted numerical question to an explicit conductor inequality; that inequality is proved here for a Gorenstein centre, but not for every singular centre.
+Date: 2026-10-27. Status: a normalization theorem with a general vertical Chern floor supplied by the followup below; the stronger cube bounds remain conditional. The deductions await separate mathematical review. The proof does not use the disproved smooth-centre classification.
+
+Followup: [the cDV centre-type theorem](cdv-centre-type-two.md) proves that every actual centre germ here has Cohen–Macaulay type at most two. The argument below therefore gives $c_2(X)E\ge4(g-1)+2\Delta\ge-4$ throughout this vertical generic-$A_1$ setup, including nonreduced conductor. A uniform cube-growth margin still requires more than the threshold $\Delta+4M\ge6\delta$. The horizontal generic-$A_2$ case remains separate.
 
 ## Result
 
@@ -345,4 +347,4 @@ This is an abstract curve-cover obstruction, not a Calabi–Yau contraction or a
 
 The full-fibre normalization theorem applies to every primitive generic-$A_1$ endpoint with vertical nonnormality. It does not assume an ordinary blowup, a smooth centre, an irreducible special fibre, or a complete analytic classification.
 
-The unrestricted Chern-floor question is reduced to controlling $\Delta+4M-6\delta$; the linear negative-cube estimate is supplied by the stronger control of $\Delta+4M-8\delta$. Gorenstein centre germs and the exact Brown–Wemyss germ satisfy the stronger condition. Local Cohen–Macaulay type at most two supplies only the first condition through the argument above. No bound on the type of every possible cD/cE centre, and no stronger conductor inequality for every non-Gorenstein centre, is proved here.
+The separate [cDV centre-type theorem](cdv-centre-type-two.md) now makes the type-two hypothesis automatic and closes the vertical Chern-floor question. The remaining unrestricted issue in this scope is a uniform margin $\Delta+4M\ge(6+\varepsilon)\delta$ with $\varepsilon>0$, or another proof of linear negative-cube growth. Gorenstein centre germs and the exact Brown–Wemyss germ satisfy the stronger threshold eight; the [reduced-conductor theorem](smooth-primitive-conductor-constraint.md) supplies threshold $15/2$ in its stated class. No such margin is proved for every nonreduced conductor over a non-Gorenstein centre.

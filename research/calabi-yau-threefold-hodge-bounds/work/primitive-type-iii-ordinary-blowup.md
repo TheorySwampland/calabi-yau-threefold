@@ -2,6 +2,8 @@
 
 Date: 2026-10-27. Status: a direct application of Lipman's relative generation theorem, with the ordinary-blowup consequence proved below. This resolves generation in degree one. It does not prove a bound on the Cohen–Macaulay type of the centre or the unrestricted conductor inequality.
 
+Follow-up: [the cDV centre calculation](cdv-centre-type-two.md) now proves that the centre has Cohen–Macaulay type at most two and restores the general vertical generic-$A_1$ Chern floor $c_2(X)E\ge-4$. A uniform positive margin for the negative-cube bound remains open.
+
 ## Result
 
 Let $f:X\to Y$ be a projective birational morphism of normal complex varieties. Suppose that:
@@ -102,4 +104,4 @@ $$
 \qquad(\varepsilon>0).
 $$
 
-The result above makes smoothness of the actual ordinary blowup an available hypothesis for this local problem. It supplies no uniform bound on the number of generators of $\mathcal I_B$, the dimension of its special-fibre linear system, or the Cohen–Macaulay type of $\mathcal O_B$. A further lemma must derive such a restriction, or the conductor inequality directly, from smoothness and crepancy of $\operatorname{Bl}_B Y$ with $-E$ relatively ample. Relative generation by itself does not close that step.
+The result above makes smoothness of the actual ordinary blowup an available hypothesis for this local problem. The separate [cDV centre calculation](cdv-centre-type-two.md) supplies the type and generator bounds, hence the Chern floor. The remaining lemma must obtain a uniform positive margin in the second displayed inequality from smoothness and crepancy of $\operatorname{Bl}_B Y$ with $-E$ relatively ample. Relative generation and the type bound do not by themselves close that step.

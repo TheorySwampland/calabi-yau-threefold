@@ -1,6 +1,6 @@
 # Current research result
 
-Date: 2026-10-27. Status: the unrestricted proposition is **unresolved**, and Owner has resumed the exploration. The actual source quartic space is now identified with the intrinsic quotient on the full fixed scheme: $Q_D\simeq Q_4(R)\simeq\mathcal Q(Z)$, with zero global gluing kernel. Cubic generation is equivalent to absence of a degree-one Francia subcycle. The disjoint minimal Francia cores contribute independently, giving $s\le q_4(R)\le h^1(\mathcal O_Z)\le KZ\le\lfloor3\beta/5\rfloor$, and an actual adjoint surface contraction measures their count. Neither that count nor fixed degree is absolutely bounded, and no ambient threefold contraction follows. Separately, actual algebraic semistable abelian chains with two elliptic-ruled Albanese endpoints have Hodge sum at most forty-two; the mixed endpoint branch reduces by an actual étale double cover to that bound or two rational endpoints. Reduced actual normalization conductor now gives $\Delta+4M\ge15\delta/2$, the Chern floor and fixed-source linear cube growth, including the smooth primitive triple-centre example that disproves coefficient eight pointwise. Mixtures with Gorenstein and exact Brown–Wemyss germs are covered; arbitrary nonreduced conductor over a non-Gorenstein centre remains open. The numerical source-volume bound is unchanged. Accepted semiampleness and MMP inputs, qualitative boundary rationality and the nef correction after finite discard remain available; the unrestricted Chern floor, quantitative budgets and wall finiteness remain conditional. The research deductions await separate independent review. The AI forum is closed.
+Date: 2026-10-27. Status: the unrestricted proposition is **unresolved**, and Owner has resumed the exploration. Reduced cDV curve centres now have Cohen–Macaulay type at most two, restoring $c_2(X)E\ge-4$ throughout the vertical generic-$A_1$ branch. Its full scheme fibres have degree two or three and a complete Cohen–Macaulay coordinate ring. The horizontal conductor problem and a uniform positive cube-growth margin remain separate; the universal prime floor and quantitative budgets are not restored. The exact closure $Q_D\simeq Q_4(R)\simeq\mathcal Q(Z)$ remains valid. A selected trivial-character block has quartic contribution $\min(m,e_N)$, identified for a smooth elliptic component with the length of its actual base Hilbert algebra. No uniform length or block-count bound follows. Without a Francia cycle, $3A$ embeds the actual ample model and relation and first-syzygy weights are bounded by six and nine; no nonzero compatible deformation is produced. Actual finite étale covers reduce the remaining rational abelian chain to a product interface, while actual K3 normal matching bounds ADE weights under an explicit final-cap degree hypothesis. Normal defects, singular small-model topology and nearby cycles still leave genuine gaps. The numerical source-volume bound and qualitative boundary results are unchanged. The deductions await separate independent review. The AI forum is closed.
 
 ## Proposition
 
@@ -16,7 +16,146 @@ The current literature input remains consistent with the supplied open status. [
 
 ## Current continuation
 
-This continuation begins from synchronized batch b190c79. Use the actual nonfibred minimum-selector source with $V=H^3\ge730$, $r=h^0(X,H)$, section ring $R=\bigoplus_{m\ge0}H^0(X,mH)$, and $|K|=|M|+Z$ on its smooth canonical resolution $\Sigma$. The twelve-note batch was committed as fbe7ac0, including the narrow first-image degree correction. Five completed geometry follow-ups and the corresponding higher-cusp scope update are appended below and frozen for commit; all new deductions await separate mathematical review. The leading theorem identifies the actual quartic quotient on the entire fixed divisor and closes the earlier global gluing gap.
+This continuation starts from the synchronized state 1712b45. Seven completed proof notes and three narrow follow-up pointers are incorporated, pending separate mathematical review. In the source statements, $V=H^3\ge730$, $r=h^0(X,H)$, $R=\bigoplus_{m\ge0}H^0(X,mH)$, and $|K_\Sigma|=|M|+Z$ on the smooth canonical resolution. The exact fixed-quotient theorem remains an input: $Q_4(R)\simeq\mathcal Q(Z)$ and $\operatorname{coker}\tau=0$ without a multiplicity or character restriction. The new work controls specific geometric sources of that intrinsic quotient and strengthens the contraction and degeneration interfaces.
+
+### cDV centre and vertical Chern floor
+
+The [centre-type theorem](../work/cdv-centre-type-two.md) applies to every reduced pure curve germ in the singular locus of a complex cDV threefold, including several analytic branches. Splitting off a square embeds the curve in a smooth formal threefold. A partial derivative of order at most two lies in its height-two ideal, while a minimal Hilbert–Burch matrix with $n$ generators puts that ideal in the $(n-1)$st maximal-ideal power. Consequently
+
+$$
+\boxed{\operatorname{type}(\mathcal O_{B,b})\le2,
+\qquad\mu_Y(\mathcal I_{B,b})\le4.}
+$$
+
+The ideal in the smooth threefold has at most three generators; if the cDV quadratic part has rank at least two, the centre is Gorenstein. No analytic classification of contraction algebras or fibre base-change assumption is used.
+
+In the actual vertical generic-$A_1$ scope of the full-fibre conductor theorem, the centre conductor inequality is therefore automatic. With normalized-centre genus $g$, delta invariant $\delta$, conductor degree $M$ and conic charge $\Delta$,
+
+$$
+\boxed{2M\ge3\delta,
+\qquad c_2(X)E\ge4(g-1)+2\Delta\ge-4.}
+$$
+
+This includes nonreduced conductor, non-Gorenstein centres and reducible or nonreduced special fibres. It restores the floor for that whole vertical branch. The horizontal generic-$A_2$ normalization formula is different, so this deduction does not restore an unrestricted prime floor or quantitative Chern program budgets.
+
+The remaining vertical numerical issue is explicit. Put $T=2M-3\delta\ge0$. Then
+
+$$
+c_2(X)E=4g-4+2\Delta+4T,
+\qquad -E^3=8g-8+\Delta+6\delta+2T.
+$$
+
+A uniform margin $\Delta+4M\ge(6+\varepsilon)\delta$ is equivalent to $\delta\le\varepsilon^{-1}(\Delta+2T)$. The existing reduced-conductor and stated mixed-germ results supply such a margin in their scopes. Type two alone does not supply it for every nonreduced conductor.
+
+### Actual scheme fibre
+
+The [scheme-fibre theorem](../work/primitive-type-iii-scheme-fibre.md) retains the entire fibre of a smooth primitive crepant generic-$A_1$ contraction. Locally let $I$ be the reduced centre ideal, $\mathfrak m$ the maximal ideal of its target point, $F$ the scheme fibre, and $L=\mathcal O_X(-E)$. Relative generation and multiplication prove
+
+$$
+\boxed{I^n=f_*\mathcal O_X(-nE),
+\qquad I^n/\mathfrak m I^n\simeq H^0(F,L_F^n)
+\quad(n\ge0).}
+$$
+
+Thus restriction is proved on the actual nonflat fibre. The total Rees algebra is normal, and the fibre coordinate ring is its full section ring. The fibre itself may be nonreduced. It is connected and purely Cohen–Macaulay, with $h^0(\mathcal O_F)=1$, $h^1(\mathcal O_F)=0$, and
+
+$$
+\boxed{d=\deg L_F=\mu(I)-1\in\{2,3\},
+\qquad h^0(F,L_F^n)=dn+1.}
+$$
+
+Its complete embedding is a plane conic when $d=2$, or a degree-three arithmetically Cohen–Macaulay curve in $\mathbf P^3$ when $d=3$. In the latter case its ideal consists of the maximal minors of a $2\times3$ matrix of linear forms. Nilpotent directions are essential: a reduced line can support the cubic scheme fibre. The theorem bounds the full fibre embedding, but leaves its transverse variation and the positive conductor margin unbounded.
+
+### Trivial-character quartic algebra
+
+The [trivial-character theorem](../work/trivial-character-quartic-algebra.md) treats an actual selected block $D=mE+\sum b_iR_i$ with one end-attached $A_n$ chain, $n\ge1$, $DR_i\le0$, and trivial actual normal character. Put $N=n+1$. On the canonical contraction, let $F_j$ be the primitive symbolic multiplicity-$j$ curve, with local ideal $(y,z^j)$ in $xy=z^N$ for $j\le N$. Define $e_N$ as the largest initial thickness admitting an actual global transverse nilpotent parameter with nonzero conormal class. Then $2\le e_N\le N$ and
+
+$$
+\boxed{\dim\mathcal Q(D)=h^1(D,\mathcal O_D)=\min(m,e_N).}
+$$
+
+The integral genus-one component may be nodal or cuspidal, while remaining smooth at its attaching point. Local root extraction proves that the surviving global nilpotent orders are controlled by this initial parameter range. Restriction identifies the quartic quotient with that on $F_b$, $b=\min(m,e_N)$, where it is free of rank one over $\mathbf C[t]/(t^b)$. The global-function algebra on a later thickening need not itself be that curvilinear algebra; the module action passes through the controlling restriction.
+
+Thus every trivial-character block with $m\ge2$ contributes at least two dimensions, and the defect becomes constant after the parameter range. The exact fixed-quotient theorem transfers these to actual full-ring contributions when the entire fixed scheme has the stated disjoint selected-block decomposition. An attachment to another positive component is not discarded. No uniform bound on $\min(m,e_N)$ or actual source sequence with this quantity unbounded is constructed.
+
+### Actual base Hilbert algebra
+
+When the selected elliptic component and its image in $X$ are smooth, the [Hilbert-algebra theorem](../work/trivial-character-base-hilbert-algebra.md) identifies the controlling algebra intrinsically. For the complete base scheme $B=\operatorname{Bs}|H|$, put
+
+$$
+\mathscr A_E=\widehat{\mathcal O}_{\operatorname{Hilb}(B),[E]}.
+$$
+
+The Hilbert germ of embedded deformations inside this fixed base is isolated. At multiplicity at least two it has exactly one tangent direction, and its universal family is the actual primitive symbolic thickening. Hence
+
+$$
+\boxed{\mathscr A_E\simeq\mathbf C[t]/(t^{b_E}),
+\qquad b_E=\min(m,e_N)=\dim\mathcal Q(D),}
+$$
+
+with $\mathcal Q(D)$ free of rank one over $\mathscr A_E$. At $m=1$ the algebra is $\mathbf C$; otherwise $2\le b_E\le\min(m,N)$. The algebra is canonical, while its parameter and a free-module generator are not. Varying the admissible containing surface while retaining the same smooth branch cannot change this length.
+
+This turns the quartic contribution into a finite invariant of the actual ambient base. It does not bound its length: one tangent direction allows arbitrarily high Artin colength in abstract algebra, and the established positive-twist vanishing on all actual neighborhoods makes the existing atomic cohomology test insensitive to it. A new geometric restriction on this base-preserving Hilbert obstruction, or a suitable deformation of the polarized source, is still needed.
+
+### Cubic embedding and obstruction window
+
+Assume the full fixed divisor contains no degree-one Francia subcycle. The [cubic-embedding theorem](../work/no-francia-cubic-embedding-and-obstruction-window.md) uses the exact quartic closure to obtain cubic generation and proves that $|3A|$ is very ample on the actual canonical ample model $Y=\operatorname{Proj}R$. The map on $X$ is this embedding composed with $X\to Y$ and need not embed $X$. Its degree is $27V$, which is still unbounded.
+
+For a minimal weighted polynomial presentation $R=P/I$, the actual mixed Artin identity $Q_5=Q_1Q_4$ gives
+
+$$
+\boxed{I\text{ is generated in weights at most }6,
+\qquad\operatorname{Tor}_2^P(R,\mathbf C)_j=0\quad(j\ge10),}
+$$
+
+and therefore
+
+$$
+\boxed{T_R^1(-m)=0\quad(m\ge7),
+\qquad T_R^2(-m)=0\quad(m\ge10).}
+$$
+
+These statements retain arbitrary base curves, their multiplicities and higher-section fixed components. The proof uses actual multiplication, not just cubic generator weights or the Hilbert vector. Under the source ceiling $c\le2V+24$, the cyclotomic argument also gives $T_R^1(-6)=0$.
+
+A weight-minus-five tangent is determined by linear values on minimal sextic equations satisfying every actual syzygy. Any nonzero such tangent automatically integrates and would give $125V\le V_4$, with $V_4$ the accepted absolute canonical Gorenstein Fano fourfold volume bound. Nonvanishing has not been proved; a positive-dimensional ambient Hom space does not provide a compatible tangent. Lower weights retain their finite obstruction orders. Moreover, in the established very-low-Chern range $c\le V/8$, every negative tangent vanishes, so this production mechanism cannot be assumed universal.
+
+Absence of Francia cycles also leaves higher-section negative fixed curves, including the allowed numerical row $(KC,C^2,p_a(C))=(1,-3,0)$. No actual large-source realization of that row is asserted. Intrinsic sections on such a curve do not automatically extend to an ambient pencil. The no-Francia branch includes free $|H|$ and still needs a compatible nonzero cone deformation, a forbidden movable pencil, or an independent volume bound.
+
+### Product cover of the rational abelian chain
+
+The [product-cover theorem](../work/rational-abelian-chain-product-cover.md) starts with the given algebraic projective semistable family, smooth total space, strict smooth fibres and the smooth-component log-trivial SNC abelian chain. Suppose both endpoints have rational Albanese fibres, the remaining $k=1$ case. Their connected elliptic kernels $C_-,C_+\subset A$ have complementary tangent spaces. The addition isogeny
+
+$$
+\mu:C_-\times C_+\longrightarrow A
+$$
+
+is pulled back from an actual finite étale cover of each endpoint Albanese elliptic curve. Compatible covers of the internal components glue to an actual connected finite étale cover of the central path, which extends over the prescribed smoothing after an étale base change. The endpoint boundary maps become the two product projections, and the smooth covering fibres remain strict Calabi–Yau threefolds.
+
+Hodge pullback is injective, so a bound in this product-interface class bounds the original rational-endpoint branch regardless of the isogeny degree. The construction removes that degree ambiguity without replacing the family by hypothetical gluing data. It does not split the rational-surface families, eliminate normal classes outside the span of the two fibre classes, or bound the effective internal defect. Restrictions of one global polarization match on actual interfaces but need not be preserved by transport through a link.
+
+### Actual K3 normal defect
+
+The [root-defect theorem](../work/dlt-k3-link-root-defect.md) strengthens the existing torus action on a canonical plt K3 link. Each boundary has an entire invariant open neighborhood equal to its reflexive line bundle, locally a Du Val quotient of $\mathbf C^2\times\mathbf A^1$ with its actual normal character. The two boundary cells give an effective rational divisor on the common smooth K3 resolution whose class is the negative sum of the actual $\mathbf Q$-Cartier normal pullbacks. These are ordinary rational pullbacks, not full reflexive pullbacks.
+
+Choosing the initial ruled model from the rounded normal class bounds each required boundary-blowup weight by the ceiling of the corresponding defect coefficient. Zero defect forces the two boundaries to agree, their normals to be dual, and the link to be the standard split $\mathbf Q$-projective-line bundle. This does not yet make insertion of a singular zero-defect link cohomologically neutral in a singular degeneration.
+
+For a chain, actual normal matching telescopes to $P=A+E_{\rm tot}$ with $A$ the initial ample class and $E_{\rm tot}\ge0$. The numerical bound has an explicit extra input: on the final Du Val boundary, an ample Cartier polarization with pullback $H$ must satisfy
+
+$$
+\boxed{0<H\cdot P\le B_{\rm cap}.}
+$$
+
+Under this cap-degree hypothesis, orthogonality of $P$ to the final exceptional roots gives the actual ADE system $C_{\rm ADE}e=b$. Hodge index bounds $b_i\le4B_{\rm cap}$, so $e_i\le4c_{\rm ADE}B_{\rm cap}$ for a universal inverse-Cartan constant. The root rank is at most nineteen, and the defect denominators divide $\operatorname{lcm}(1,\ldots,20)$. Thus even the zero-polarization-degree root coefficients, the number of nonzero defects and all required divisorial weights are controlled. Intermediate exceptional curves lie in the same defect support. If $H^2$ is also bounded, a bounded ample perturbation on the resolution puts these divisorial data in a bounded parameter family.
+
+The final-cap degree input is not dropped or inferred from a merely effective auxiliary defect. Singular small birational models and nearby-cycle contributions of a singular total space remain uncontrolled. Accordingly this is a conditional bound for divisorial data, not a singular-chain Hodge theorem.
+
+### Remaining interface
+
+The new centre-type and fibre bounds close the vertical generic-$A_1$ floor and its scheme-fibre description, but not the uniform inequality $\delta\le C(\Delta+2T)$. The general horizontal conductor argument remains separate, so universal prime-floor and quantitative budget claims stay conditional. On the source route, the exact quartic quotient is now measured on a smooth trivial-character block by an actual Artin Hilbert length; neither that length, the number of blocks nor the general fixed degree is absolutely bounded. The no-Francia branch has an embedding and a finite deformation window, with no produced compatible tangent or smaller movable class. The rational abelian chain reduces to the product interface but still has normal cross terms and defect geometry. The K3 route bounds divisorial weights only with the stated cap-degree input and still lacks singular small-model and nearby-cycle control. The numerical source estimate is unchanged, and no absolute Hodge bound or unbounded strict projective Calabi–Yau sequence has been obtained.
+
+## Previous fixed-quotient and geometry continuation
+
+The following records the exact-quotient batch fbe7ac0 and its geometry continuation synchronized in 1712b45. Their exact global quartic closure, intrinsic core family and scoped ambient exclusions remain inputs. The current seven-note batch supersedes the earlier centre-type and vertical-floor gaps, computes the trivial-character contribution, removes the rational-interface isogeny ambiguity and controls K3 divisorial weights under an explicit cap-degree input. Statements below that those particular gaps remained open describe the earlier proof boundary. The unrestricted prime floor, positive conductor margin, absolute source bound and singular degeneration topology are not thereby supplied.
 
 ### Exact fixed quartic quotient
 
