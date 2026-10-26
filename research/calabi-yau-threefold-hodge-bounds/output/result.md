@@ -1,6 +1,6 @@
 # Current research result
 
-Date: 2026-10-27. Status: the unrestricted proposition is **unresolved**, and Owner's exploration remains active. The actual adjoint system bounds every minimal Francia core and the full parameter length of selected trivial-character integral elliptic blocks by $2w\le10+(2V-c_2(X)H)/4$, with weight one on all other cores. This is a deficit-dependent bound, not an absolute quartic or Hodge bound. First-image duality now separates its finite non-Cohen–Macaulay defect without assuming Cohen–Macaulayness; the exact complete-base resolution proves support exhaustion, and $\mathbf Q$-Gorensteinness then removes that finite defect. The K3 cap-degree input is derived from the established bounded cap family. Actual rational abelian caps have a smooth Mori reduction, and compatible ample classes plus exact normal matching suffice for a projective smoothing. The horizontal conductor floor, a general positive cube margin, compatible unbounded gluing data and singular degeneration topology remain open. The exact quartic identity, original source-volume coefficients and qualitative boundary results are unchanged. New deductions await separate mathematical review. The AI forum is closed.
+Date: 2026-10-27. Status: the unrestricted proposition is **unresolved**, and Owner's exploration remains active. The full vertical generic-$A_1$ conductor margin is now proved, including nonreduced conductor and scheme fibres, and supplies fixed-source linear negative-cube growth. The horizontal generic-$A_2$ branch remains open. Actual common polarizations bound directly glued del Pezzo-output cap topology and a specified common-ray conic defect. A strict ordered-weight chamber supplies actual ampleness, while zero-defect K3 blocks admit crepant contraction preserving the punctured family. Their transverse thickness and singular nearby cycles still require control. The prior weighted Francia estimate remains deficit-dependent; the exact quartic identity, original source-volume coefficients and qualitative boundary results are unchanged. New deductions await separate mathematical review. The AI forum is closed.
 
 ## Proposition
 
@@ -15,6 +15,127 @@ for every smooth connected complex projective threefold $X$ with $K_X\simeq\math
 The current literature input remains consistent with the supplied open status. [Engel–Filipazzi–Greer–Mauri–Svaldi, Corollary 1.2/8.3](https://arxiv.org/html/2507.00973v1) bounds the fibered class. [Filipazzi–Xu, §1.1.1](https://arxiv.org/html/2607.27048v1) explicitly identifies dimension-three middle-Betti boundedness as open. Neither statement settles the global quantifier above.
 
 ## Current continuation
+
+This continuation starts from synchronized state 61f78b1 and incorporates eight completed proof notes. The conductor conclusions below concern actual smooth primitive vertical generic-$A_1$ contractions. The cap conclusions concern the stated directly glued configurations and actual ample polarizations. No all-link Hodge application, general conic bound or horizontal conductor extension is asserted.
+
+### Full vertical conductor margin
+
+Let $f:X\to Y$ be a smooth primitive crepant type-III contraction with exceptional prime $E$, reduced integral centre $B$ and generic transverse type $A_1$. Write $g=g(\widetilde B)$, $\delta=p_a(B)-g$, and use the full normalization-conductor quantities $M$ and $\Delta$. The [irreducible-fibre theorem](../work/irreducible-cubic-fibre-conductor.md) and [reducible-fibre theorem](../work/reducible-cubic-fibre-conductor.md) now cover every singular centre point:
+
+| Normalization-section partition | Full fibre cycle | $\delta_b$ | $M_b$ | $\Delta_b$ |
+| --- | --- | --- | --- | --- |
+| $3$ | A triple line | $2$ | $4$ | $1$ |
+| $2+1$ | A doubled line and a reduced line | $2$ | $\ge3$ | $\ge1$ |
+| $1+1+1$ | Three concurrent reduced lines | $2$ | $3$ | $3$ |
+
+The first branch has a normalized split conic whose two components map isomorphically to the same reduced line, with conductor coefficient four. Its Brown–Wemyss numerical charge does not imply analytic uniqueness of the ambient germ. In the second branch, the centre is a smooth curve and an ordinary cusp meeting in length one. The third branch is an ordinary nonplanar triple point. Actual ordinary-blowup graph closures and their Jacobian tests retain the correction $G=a(a-2\rho)$ from the general normalization section; a larger incidence scheme or the original Morse section is not substituted for that chart.
+
+All singular points have $\delta_b=2$, and the smallest proved charge is $\Delta_b+4M_b\ge13$. Smooth centre points have nonnegative charge and zero delta. Consequently, without reducedness or smoothness assumptions on the conductor or special fibre,
+
+$$
+\boxed{\Delta+4M\ge\frac{13}{2}\delta,\qquad
+c_2(X)E\ge4(g-1)+\delta\ge-4,}
+$$
+
+and the exact cube and Chern formulas give
+
+$$
+\boxed{-E^3\le\frac{13}{2}c_2(X)E+18(1-g).}
+$$
+
+For a fixed smooth source with an integral ample divisor $H$, choose $C_0$ bounding $|c_2(X)D|$ by $C_0H^2D$ on the pseudoeffective cone. Since $H^2E$ is a positive integer,
+
+$$
+\boxed{(-E^3)_+\le\left(\frac{13}{2}C_0+18\right)H^2E.}
+$$
+
+This supplies the formerly missing growth input for the entire vertical class in the existing positive-sign finiteness reduction. Its constant depends on the fixed source; it is not a uniform Hodge or polarization bound. Coefficient $13/2$ is not asserted optimal, and the ordinary triple point still disproves coefficient eight pointwise. The horizontal generic-$A_2$ normalization has a different conductor formula and remains outside this conclusion, so the unrestricted prime floor and quantitative budgets are not restored.
+
+### Actual polarization in the cap program
+
+The [polarized MMP theorem](../work/rational-abelian-cap-polarized-mmp.md) chooses each smooth boundary-curve blowdown at the first absolute nef threshold of the current actual ample divisor. For a rational-Albanese abelian cap with boundary $A$, it gives
+
+$$
+0<a_1\le\cdots\le a_r\le t,\qquad
+P_W\equiv tA_W+\beta^*L,\quad L\text{ nef}.
+$$
+
+With $H=P|_A$, original normal $N$ and actual centre curves $B_i\subset A$, the boundary identity is
+
+$$
+\boxed{\frac Ht\equiv N+\beta_A^*(L/t)
++\sum_i(1-a_i/t)B_i.}
+$$
+
+Every term after $N$ is nef. This tests the full ample cone and selects the program accordingly; it does not impose these weights on an arbitrary preselected blowdown sequence. There is no uniform positive lower bound for $a_i/t$, so the formula alone does not count centres or their genus.
+
+The [ample-chamber converse](../work/boundary-blowup-ample-chamber.md) starts with an actual ample $P_0$ on a smooth threefold with smooth abelian divisor $A$, with $P_0-tA$ nef. For any realized sequence of smooth boundary-curve blowups and strictly ordered weights
+
+$$
+\boxed{t>a_1>\cdots>a_r>0,\qquad
+P_r\text{ ample}\iff P_r|_A\text{ ample}.}
+$$
+
+Intersecting, tangent and repeated centre curves are allowed. The proof checks curves, exceptional surfaces and volume by Nakai–Moishezon. The strict inequalities are essential to this statement: it does not characterize arbitrary weights or a threshold wall. It gives actual ample divisors for candidates in this chamber, without producing an unbounded compatible Calabi–Yau family.
+
+### Direct del Pezzo cap topology
+
+The [polarized defect theorem](../work/abelian-cap-polarized-defect-bound.md) assumes two directly glued rational-type caps with no internal link, a common actual ample boundary restriction, and the product normalization $C_-C_+=1$ of their Albanese fibre classes. Choose both Mori programs using that polarization and suppose both terminal models are del Pezzo fibrations. If $N_i$ are the terminal normals and $B_{ij}$ the actual blowup centres, normal matching gives $S=N_-+N_+=\sum B_{ij}$.
+
+The bound $a_{ij}\le t_i$ forces a strict convex comparison of the isotropic terminal-normal directions. An integral ample majorant then counts even square-zero elliptic centres, including repeated centres. The result is
+
+$$
+\boxed{S^2\le646,\qquad r_B\le46655,\qquad
+\sum_{i,j}(2g(B_{ij})-2)\le646.}
+$$
+
+It also gives $n_i=-N_i^2/(2d_i)<36$, where $d_i=N_iC_i\in\{1,\ldots,9\}$. Negative terminal normal squares and arbitrary actual centre classes are retained. Positive self-intersection on a rational fibre alone cannot replace the ample input: the note's numerical candidates with positive square fail on an actual effective line through the blowup points.
+
+The [terminal-cap theorem](../work/del-pezzo-abelian-cap-terminal-bound.md) turns $0\le n<M$ into the ample Cartier class $P=A+MF$ on the terminal del Pezzo cap, with $P^3\le27M$. A Demailly adjoint embedding gives finitely many Hilbert polynomials, and a globally generated twisted tangent bundle gives
+
+$$
+\boxed{b_3(W)\le2+1275968232M.}
+$$
+
+With $M=36$, each terminal cap has $b_3(W)\le45934856354$. The smooth-curve blowup formulas and the defect bound therefore give, for the two original caps,
+
+$$
+\boxed{b_2(V_-)+b_2(V_+)\le46659,
+\qquad b_3(V_-)+b_3(V_+)\le91869806664.}
+$$
+
+These deliberately coarse constants bound cap topology in the direct two-del-Pezzo-output scope. Applying them to the cohomology of a smoothing is a separate degeneration step. Internal links, conic terminal models and arbitrary rational-endpoint chains are not included.
+
+### Direct conic cap with common ramification ray
+
+The [common-ramification theorem](../work/abelian-cap-common-ramification-bound.md) treats directly glued conic-output caps with distinct connected Albanese fibre classes and a common actual ample boundary restriction. If $R_i$ is the ramification divisor of the boundary double cover, put $Q_i=R_i/4$. Assume the two nef isotropic ramification rays coincide. The fibre-class intersection may be any positive integer; a product normalization is unnecessary here.
+
+Normal matching first forces every actual centre class to lie on that common ray, so all centres are elliptic. The actual polarization then controls the anti-invariant normal directions and gives
+
+$$
+\boxed{r_B\le49,\qquad 0\le-N_i^2\le200,
+\qquad0\le\Delta_i\cdot f_i\le39.}
+$$
+
+This argument needs no upper bound on the positive blowup weights and does not assume nef terminal normals. It bounds boundary defect, terminal normal square and fibre discriminant degree. It does not deduce general conic-cap topology from these numbers; distinct ramification rays and internal-link transport remain outside the theorem.
+
+### Contraction of zero-defect K3 blocks
+
+The [zero-block theorem](../work/dlt-k3-zero-link-contraction.md) applies to the actual projective $\mathbf Q$-factorial dlt degeneration with reduced central fibre and trivial canonical class. Each zero-defect block consists of split $\mathbf Q$-ruled links over one common Du Val K3 surface. Solving the $A_m$ Cartan system modifies an actual relative ample divisor to a nef supporting class whose boundary restriction is the average of the interface ample classes. Relative base-point freeness gives a simultaneous crepant contraction of all disjoint such blocks.
+
+The target total space is $\mathbf Q$-factorial, Gorenstein and canonical; its central fibre is reduced and log canonical, and the surviving components are unchanged as varieties. The punctured family, smooth-fibre Hodge numbers and limit mixed Hodge structure are unchanged. The target need not be dlt or smooth.
+
+Proper nearby-cycle compatibility gives $R\psi_{f'}\mathbf Q\simeq Rg_{0*}R\psi_f\mathbf Q$. It transfers the exceptional-block data into the new double locus; it does not replace nearby cycles by the constant sheaf of the shorter central fibre. A block of length $m$ becomes the generic transverse germ $xy=t^{m+1}$. Its length therefore survives as thickness. At a Du Val point of the interface, a corresponding product or quotient description is not proved. Singular small-model topology and these nearby-cycle contributions still prevent a singular-chain Hodge bound.
+
+### Remaining interface
+
+The full vertical conductor margin and its fixed-source growth input are now closed. The horizontal generic-$A_2$ conductor lower bound remains the obstruction to an unrestricted prime floor and negative-cube statement. Actual polarization controls the specified direct cap configurations, but the extension to internal links, distinct conic ramification rays and general terminal conic topology remains open. The ample chamber supplies a construction criterion only for its strict weights. K3 zero blocks can be contracted, while their thickness and singular nearby cycles remain present.
+
+The source route retains $Q_D\simeq Q_4(R)\simeq\mathcal Q(Z)$ and the all-core and selected weighted bound $2w\le10+(2V-c)/4$. These are still deficit-dependent and retain their original block hypotheses. The numerical source-volume coefficients are unchanged. No absolute Hodge bound or unbounded strict projective Calabi–Yau sequence has been obtained.
+
+## Previous adjoint and cap continuation
+
+This records synchronized batch 61f78b1. Its weighted Francia budget, canonical-module duality, complete-base and spinor results, full horizontal normalization, cap reduction, projective smoothing criterion and derived K3 cap input remain valid. The current batch proves the positive margin for the entire vertical generic-$A_1$ class and bounds specified direct cap configurations. Earlier descriptions of the vertical margin as unresolved are historical. The horizontal conductor problem, absolute source bound and singular degeneration topology remain open.
 
 This continuation starts from synchronized state 23dca6f and incorporates seven completed proof notes. In the source statements, $V=H^3\ge730$, $r=h^0(X,H)$, $c=c_2(X)H$, $R=\bigoplus_{m\ge0}H^0(X,mH)$, and $|K_\Sigma|=|M|+Z$ on the smooth canonical resolution. Write $\delta_{\rm src}=V-3r=(2V-c)/4$. The exact identity $Q_D\simeq Q_4(R)\simeq\mathcal Q(Z)$ and $\operatorname{coker}\tau=0$ remain valid on the entire fixed scheme.
 
