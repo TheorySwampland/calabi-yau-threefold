@@ -178,3 +178,5 @@ The finite determinant image is now confined to four possible quotient degrees. 
 The full anti-invariant system remains birational on \(Z\), but the determinant system is a subsystem; that birationality does not transfer to \(W\). Even if its rational map has degree two, obtaining a useful involution does not establish divisorial branch positivity.
 
 The ruling exclusion above uses actual divisors on the original rank-one source. No smoothing transition, preservation of source ancestry, smoothness of the determinant image, or finiteness of its special scheme fibers is assumed.
+
+Continuation (2026-10-27): the [corrected quotient Serre bundle](general-finite-image-volume-selection.md) realizes the determinant system on the smooth quotient resolution, with a reduced nodal zero curve and a branch correction growing linearly with volume. The [finite-branch analysis](general-finite-branch-volume.md) shows that a bounded-degree finite ramified morphism would bound volume, but this specified determinant map has no regularization on a birational terminal Calabi–Yau model of the rank-one source. Its base scheme and graph discrepancy remain essential.

@@ -335,3 +335,5 @@ The known sufficient inputs also remain valid: an MM module over the chosen hens
 \]
 
 for the fixed germ in question. The odd and even quotient calculations show which discarded data must be restored; they do not establish an infinite tower, a failure of the desired quotient conclusion, or an infinite family of compact Calabi--Yau deformation classes.
+
+Continuation (2026-10-27): the [cotangent symmetric-signature theorem](general-cotangent-symmetric-signature.md) characterizes finite tensor type by positive free-summand density. The [Jacobian detector](general-cotangent-tower-stabilization.md) instead uses the actual connection and solder identity: detecting one volume-Jacobian coefficient in finite differential order forces a quotient and gives an explicit tower bound. A [cone connection inequality](general-cone-connection-discriminant.md) excludes nonquotient smooth rational bases. General detectability from all-Schur-MCM geometry and control of polar specialization remain unproved.
