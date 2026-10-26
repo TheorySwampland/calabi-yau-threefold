@@ -377,3 +377,5 @@ c_Y(D)\ge-\frac65\sum_i\max\{-DC_i,0\}
 \]
 
 This last assertion is only a positivity extension. A zero-Chern constrained limit loses its conic fixed coefficients, but can retain point-exceptional plane coefficients of negative Chern degree. The pure-conic estimate (CN12) does not control them, so no mixed real equality-to-nef conclusion is asserted here.
+
+Continuation on 2026-10-27: [the conic deformation-sheaf calculation](general-conic-rational-face-geometry.md) supplies the missing rational selector in the marked ν=2 A₁/V₄ branch under its retained ample-section and all-index-zero hypotheses. An enhancement, a rational singular component, or an unstable elliptic inertia normal bundle makes rational nef classes span the same minimal rational envelope. The [single-fiber certificate](general-single-fiber-chern-selection.md) also combines this note's all-genus real equality theorem with initially disjoint nonplane isolated point fibers, using the same two global coefficient rows. General canonical geometry and the smooth Euler-zero residual remain.
