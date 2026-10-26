@@ -16,7 +16,7 @@ The current literature input remains consistent with the supplied open status. [
 
 ## Current continuation
 
-This continuation begins from synchronized batch b190c79. Use the actual nonfibred minimum-selector source with $V=H^3\ge730$, $r=h^0(X,H)$, section ring $R=\bigoplus_{m\ge0}H^0(X,mH)$, and $|K|=|M|+Z$ on its smooth canonical resolution $\Sigma$. Twelve completed proof notes are recorded below, pending separate mathematical review. The leading theorem identifies the actual quartic quotient on the entire fixed divisor and closes the earlier global gluing gap. A narrow degree correction to the previous first-image note preserves its summarized upper bound of three.
+This continuation begins from synchronized batch b190c79. Use the actual nonfibred minimum-selector source with $V=H^3\ge730$, $r=h^0(X,H)$, section ring $R=\bigoplus_{m\ge0}H^0(X,mH)$, and $|K|=|M|+Z$ on its smooth canonical resolution $\Sigma$. The twelve-note batch was committed as fbe7ac0, including the narrow first-image degree correction. Five completed geometry follow-ups and the corresponding higher-cusp scope update are appended below and frozen for commit; all new deductions await separate mathematical review. The leading theorem identifies the actual quartic quotient on the entire fixed divisor and closes the earlier global gluing gap.
 
 ### Exact fixed quartic quotient
 
@@ -119,7 +119,7 @@ R^1g_*\mathcal O_\Sigma=\bigoplus_{i=1}^s\mathbf C_{t_i},}
 \boxed{K_T^2=V+s,\quad p_g(T)=p_g(\Sigma)+s,\quad q(T)=0.}
 $$
 
-The points $t_i$ are distinct; null curves disjoint from all cores give the other, Du Val exceptional configurations. Actual residue sections prove Cartier descent of $L$, and formal functions give length one at every core. For $s>0$, $h^1(L)=s-1$; nefness and bigness of $L$ are not used to assert its first-cohomology vanishing. The contraction is a surface construction for the chosen canonical member. It provides no family of cores, ambient threefold divisor or contraction, or absolute bound on $s$; no uniform log-canonical classification of nonreduced cores is asserted.
+The points $t_i$ are distinct; null curves disjoint from all cores give the other, Du Val exceptional configurations. Actual residue sections prove Cartier descent of $L$, and formal functions give length one at every core. For $s>0$, $h^1(L)=s-1$; nefness and bigness of $L$ are not used to assert its first-cohomology vanishing. The intrinsic-family theorem below identifies the actual core images across admissible canonical members and spreads these contractions over a suitable parameter open. It gives no absolute bound on $s$ or unrestricted ambient threefold operation; no uniform log-canonical classification of nonreduced cores is asserted.
 
 ### Mixed quartic bound
 
@@ -164,7 +164,7 @@ $$
 
 The stronger conductor inequality consequently fails for $k\ge3$ in this singular-source family. This shows that conic normalization, full-fibre conductor and a type-two centre alone do not imply it. The smooth-source hypothesis of the primitive theorem is absent.
 
-For even $k$, a smooth projective small resolution produces a crepant one-prime morphism with $-E$ relatively nef, but introduces a contracted curve of intersection zero with $E$, while the original reduced central curve has intersection $-1$. Its relative Picard rank is therefore at least two, so the morphism is not primitive. The preceding conductor data are not asserted unchanged after this resolution, and relative ampleness has been lost. No compact Calabi–Yau realization, exclusion of a different smooth primitive factor with the same centre, or classification of all such centres follows.
+For even $k$, a smooth projective small resolution produces a crepant one-prime morphism with $-E$ relatively nef, but introduces a contracted curve of intersection zero with $E$, while the original reduced central curve has intersection $-1$. Its relative Picard rank is therefore at least two, so the morphism is not primitive. The preceding conductor data are not asserted unchanged after this resolution, and relative ampleness has been lost. The ordinary-blowup theorem below now excludes every smooth primitive crepant type-III contraction for the fixed pair $(Y_k,B_k)$ with $k>1$, since it would equal this singular ordinary blowup. Other embeddings or ambient targets of the abstract centre, a compact Calabi–Yau realization and a classification of all centres remain outside the conclusion.
 
 ### Ordinary triple-centre contraction
 
@@ -224,9 +224,92 @@ If exactly one endpoint has $k=2$, unfolding gives a path with two copies of the
 
 This construction-class bound requires the actual algebraic family and smooth log-trivial SNC central fibre. It gives neither such a degeneration for every target threefold nor a bound for two rational endpoints. Singular dlt components and nontrivial central dualizing sheaf remain outside its scope.
 
+### Singular K3 link
+
+The [canonical-place theorem](../work/dlt-k3-link-canonical-place.md) treats a normal projective canonical plt pair $(V,D_0+D_\infty)$ with disjoint $\mathbf Q$-Cartier Du Val K3 boundaries, zero differents and $K_V+D_0+D_\infty\sim0$, including the internal links of the stated index-one dlt chain. Over their common smooth K3 resolution, a split ruled model is log crepant to $V$. Every divisor of $V$ exceptional over that smooth model has a boundary-curve centre and valuation weights $(a,1)$, $a\ge1$; it has no point centre on the smooth model. This does not exclude point-centred crepant extractions over the singular target itself.
+
+Finitely many ordinary blowups of those boundary curves, allowing singular curves, produce a projective Gorenstein canonical model $Y$ that is smooth near its boundaries and contains every prime divisor of $V$. The map $Y\dashrightarrow V$ is a birational contraction, possibly with small indeterminacy. Fibre scaling lifts to $Y$ and descends to an actual regular $\mathbf G_m$ action on $V$, fixing the boundaries pointwise with generic normal weights $+1,-1$.
+
+The constructed model's normal defect has not been identified with the actual target defect. A polarization from a singular K3 boundary has degree zero on its exceptional ADE curves, so a bounded degree budget and bounded ADE rank do not bound their weights. Singular small contractions and smoothing vanishing cycles also remain uncontrolled. Thus the result supplies an actual action and canonical model, not a singular-link Hodge bound.
+
+### Global elliptic first-image cohomology
+
+Let $f:W\to Y$ resolve the actual normalized complete first image, with $W\to X$ resolving the base ideal, $A$ the pulled-back hyperplane class on $Y$, $M=f^*A$, and $\mathcal T=R^1f_*\mathcal O_W$. The [global first-image theorem](../work/elliptic-line-global-cohomology.md) proves unconditionally in this source scope that
+
+$$
+\boxed{R^2f_*\mathcal O_W=0.}
+$$
+
+For $s$ pairwise disjoint smooth generically reduced rank-zero elliptic base curves with nontrivial two-torsion normal character and nonzero second normal jet, it further gives $\mathcal T\twoheadrightarrow\bigoplus_i\mathcal O_{\ell_i}$ on their entire distinct image lines, including every special point. Their lines may meet at special points. This sheaf surjection alone need not be onto on global sections.
+
+If $Y$ is additionally Cohen–Macaulay and these lines exhaust the one-dimensional support of $\mathcal T$, duality makes $\mathcal T$ pure and upgrades the quotient to an isomorphism. Then $h^1(\mathcal O_Y)=0$, $h^2(\mathcal O_Y)=s$, $h^3(\mathcal O_Y)=1$, and
+
+$$
+0\longrightarrow f_*\omega_W\longrightarrow\omega_Y
+\longrightarrow\bigoplus_i\omega_{\ell_i}\longrightarrow0.
+$$
+
+Under those two hypotheses, $h^0(\omega_Y)=1$ and the adjoint section count has the exact correction $h^0(Y,\omega_Y(nA))=h^0(W,\omega_W(nM))+(n-1)s$ for $n\ge1$. No $\mathbf Q$-Gorenstein hypothesis is required. Cohen–Macaulayness and support exhaustion have not been proved for every actual first image.
+
+Independently of those two hypotheses, let $P_i$ be the surviving adjacent prime, put $\delta_i=A^2P_i\in\{1,2,3\}$, and define here $\beta=H^3-M^3$ and $t=K_WM^2$. The corrected degree is $\delta_i=e_i\deg\nu(P_i)$; finite normalization need not be birational on that divisor. The actual fixed base coefficients give
+
+$$
+\boxed{\beta\ge s+2\sum_i\delta_i\ge3s,
+\qquad t\ge2\sum_i\delta_i.}
+$$
+
+In the high-Chern branch, the accepted $\beta\le5-j$ with $j=(c_2H-2H^3)/4\ge0$ implies $s\le1$, and a surviving curve requires $j\le2$. This counts only the selected disjoint smooth good-jet components. Singular curves, bad jets, other nonrational centres and a uniform low-Chern count remain open. The canonical correction is not identified with the primitive quartic quotient of the original source ring.
+
+### Adjacent-prime quadratic contact
+
+In the good first-image branch above, let $P$ be the adjacent index-two prime on the normalization, $P_0$ its projective image and $\Lambda=\langle P_0\rangle$. The [quadratic-contact theorem](../work/adjacent-prime-quadratic-contact.md) identifies the hyperplanes containing this span with $F_3=H^0(X,I_C^3(H))$. Every such section has order at least two along the adjacent exceptional divisor $G$. Near the generic point of the actual image line $\ell$,
+
+$$
+I_\Lambda\mathcal O_Y\subseteq\mathcal O_Y(-2P)
+=\mathcal O_Y(-K_Y),
+$$
+
+with equality exactly when the actual third normal jet is nonzero. This equality is not asserted at its special zeros along the line. The nontrivial index-two character also forces the first normal coefficient of every regular function vanishing on $P$ to vanish to order at least three along $A=D\cap G$.
+
+If the original projective image $Y_0$ is normal at the generic point of $P_0$, the plane row is impossible and every actual quadratic restriction in the integral-quadric row is zero. In the cubic-scroll row, the quadratic restriction is a multiple of the single conic relation $b_0b_2-b_1^2$. A rank-six relation with nonzero such restriction necessarily has a vertex point on $\ell$. Generic normality here is an additional hypothesis on $Y_0$, not a consequence of passing to its normalization; the plane row respects the possible finite degree of $P\to P_0$.
+
+A rank-six relation with zero restriction remains possible. If its support preserves both first jets, it retains at most one second-jet direction and maps $G$ to a line or plane. The nonnormal cubic surface row already has zero quadratic restriction. The theorem therefore identifies a constraint on the remaining relation-selection route; it neither produces a good relation nor proves that every rank-six vertex meets $\ell$.
+
+### Primitive ordinary blowup
+
+The [ordinary-blowup theorem](../work/primitive-type-iii-ordinary-blowup.md) applies to a projective birational morphism with fibres of dimension at most one, $R^1f_*\mathcal O_X=0$, $f_*\mathcal O_X=\mathcal O_Y$, and a prime effective Cartier divisor $E$ with $-E$ relatively ample and reduced integral image $B$. Lipman's relative theorem makes $\mathcal O_X(-E)$ relatively very ample, without a flatness or reduced-fibre hypothesis. Its pushforward is the actual prime ideal $\mathcal I_B$, and the resulting closed immersion identifies
+
+$$
+\boxed{f_*\mathcal O_X(-E)=\mathcal I_B,
+\qquad\mathcal I_B\mathcal O_X=\mathcal O_X(-E),
+\qquad X\simeq\operatorname{Bl}_B Y.}
+$$
+
+Every smooth primitive type-III Calabi–Yau contraction satisfies these hypotheses. The result identifies the ordinary Rees-algebra blowup itself, including singular centres. Hence the fixed higher-cusp pair $(Y_k,B_k)$ for $k>1$ has no smooth primitive crepant type-III contraction. The theorem proves generation in degree one; it gives no bound on the centre's Cohen–Macaulay type, ideal-generator count or dimension of the special-fibre linear system. Smoothness and crepancy of the actual ordinary blowup are the new inputs available for the remaining conductor inequality.
+
+### Intrinsic core family and ambient obstruction
+
+The [core-family theorem](../work/elliptic-core-family-ambient-obstruction.md) identifies the entire finite collection of actual core images intrinsically on $(X,H)$. They are exactly the lci subschemes $C\subset B$ of the complete base with $\omega_C\simeq\mathcal O_C$, $h^0(\mathcal O_C)=1$ and $HC=1$. Their reducible and nonreduced structures are retained. On every admissible normal Du Val member, the reflexive ideal of such a subscheme pulls back to an actual Francia fixed cycle; its minimal core has the same full image. Thus the collection and its pairwise disjointness are independent of the chosen member.
+
+Put $P=|H|$ and $C=\coprod_iC_i$. On the universal Cartier surface $p:\mathcal S\to P$, the adjoint sheaf $\mathcal A=\mathcal Hom(I_{C\times P/\mathcal S},\omega_{\mathcal S/P})$ is defined even over bad members. Its actual section bundle satisfies
+
+$$
+\boxed{0\longrightarrow T_P\longrightarrow p_*\mathcal A
+\longrightarrow\mathcal O_P^{\oplus s}\longrightarrow0,
+\qquad p_*\mathcal A\simeq T_P\oplus\mathcal O_P^{\oplus s}.}
+$$
+
+The splitting is not canonical. After shrinking the admissible open and a finite base change if needed, the adjoint contractions form an actual flat projective family with this pulled-back canonical section bundle. A simultaneous resolution over the full discriminant is not asserted.
+
+For $s>0$, atomicity gives $H^2E\ge r-3$ for every prime with $H^2E>0$. A projective crepant morphism from $X$ to a normal Gorenstein $K$-trivial threefold realizing a prescribed contraction with Cartier target section would force an exceptional prime with $H^2E=1$, so it is impossible. The same argument applies after $H$-trivial smooth flops with the carried hypotheses.
+
+A separate determinant obstruction excludes an unchanged compatible realization of the whole family as Cartier sections of a fixed smooth strict $K$-trivial $(X',H')$ with $H'$ nef and big. If its parameter map has $\varphi^*\mathcal O(1)=\mathcal O_P(a)$, matching canonical section bundles would give $(r+s)a=r$, impossible for integral $a\ge0$. The same exclusion holds on an open with complement of codimension at least two. An irregular nef-big ambient does not evade it: the prescribed target has $q(T)=0$, while its Cartier divisor sequence gives $q(T)=q(X')$.
+
+Divisorial parameter boundaries and covers require correction terms. For boundary degrees with greatest common divisor $d$, the necessary determinant condition becomes $(r+s)a\equiv r\pmod d$; on a complete parameter curve covered with degree $e$, an unchanged comparison requires $(r+s)a'=re$. These are necessary conditions, not exclusions of every cover or modification. Arbitrary birational maps, changes of nef chamber, divisorial boundary corrections and deformations remain possible routes; neither the actual family nor these two exclusions bounds $s$ absolutely.
+
 ### Remaining interface
 
-The global quartic gluing problem is closed: the actual quotient is precisely the intrinsic quotient of the entire fixed divisor. The remaining source issue is absolute control of fixed degree or of the count and intrinsic multiplicative contribution of Francia-containing blocks. The disjoint cores and their adjoint contraction give actual geometric objects for this problem, but neither an upper count nor an ambient threefold operation. The abelian chain with two ruled endpoints is bounded, and the mixed case reduces to that bound or two rational endpoints; no general abelian degeneration or rational-endpoint bound has been supplied. The conductor route now has a sufficient uniform margin above six for reduced conductor and the stated mixed germs. Nonreduced conductor over other non-Gorenstein centres still needs such a margin or another global growth mechanism. The previous fixed-component, first-image and qualitative boundary results retain their stated scopes. No absolute Hodge bound or unbounded strict projective Calabi–Yau sequence has been obtained, and the numerical source-volume bound is unchanged.
+The global quartic gluing problem is closed: the actual quotient is precisely the intrinsic quotient of the entire fixed divisor. The remaining source issue is absolute control of fixed degree or of the count and intrinsic contribution of Francia-containing blocks. Their full lci images are now intrinsic, and their adjoint contractions form an actual family on a suitable open. A direct crepant morphism with Cartier target section and an unchanged global ambient family are excluded; a more general birational, boundary-modified, covering or deformation operation remains open. Global first-image cohomology retains every special point of each selected good line, while its exact canonical correction still requires Cohen–Macaulayness and support exhaustion. The abelian chain with two ruled endpoints is bounded, and the mixed case reduces to that bound or two rational endpoints. Singular K3 links carry an actual torus action, while their ADE weights and singular small-model topology remain open. Every smooth primitive type-III contraction is the ordinary blowup of its reduced centre; nonreduced conductor over other non-Gorenstein centres still needs a growth estimate beyond the covered reduced-conductor and mixed-germ cases. No absolute Hodge bound or unbounded strict projective Calabi–Yau sequence has been obtained, and the numerical source-volume bound is unchanged.
 
 ## Previous fixed-cycle and conductor continuation
 

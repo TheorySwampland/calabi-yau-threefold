@@ -1,6 +1,6 @@
 # A higher cusp in a cE6 blowup
 
-Date: 2026-10-27. Status: a new explicit local family and a smoothness/primitivity obstruction, pending separate mathematical review. The construction is projective over an affine target. It gives no compact Calabi–Yau realization and does not classify all contractions with these centres.
+Date: 2026-10-27. Status: a new explicit local family and a smoothness/primitivity obstruction, pending separate mathematical review. The construction is projective over an affine target. It gives no compact Calabi–Yau realization and does not classify other embeddings or ambient targets of these abstract centres.
 
 ## Result
 
@@ -43,7 +43,7 @@ $$
 
 If $k$ is even, this singularity has a smooth projective small resolution. The resulting smooth crepant morphism $X_k\to Y_k$ still has one exceptional prime $E_k$, and $-E_k$ is relatively nef. It is not primitive: a new contracted curve $Z$ satisfies $E_kZ=0$, while the strict transform of $C_0$ satisfies $E_kC_0=-1$.
 
-Thus enlarging the cusp in the Brown–Wemyss construction does not preserve its smooth primitive blowup. For even $k$, resolving the new singularity produces exactly the additional zero-intersection curve that the primitive hypothesis forbids.
+Thus enlarging the cusp in the Brown–Wemyss construction does not preserve its smooth primitive blowup. For even $k$, resolving the new singularity produces exactly the additional zero-intersection curve that the primitive hypothesis forbids. The [ordinary-blowup theorem](primitive-type-iii-ordinary-blowup.md) further shows that, for every $k>1$, no smooth primitive crepant type-III contraction has this fixed target $Y_k$ and reduced centre $B_k$.
 
 ## The centre and hypersurface
 
@@ -270,6 +270,6 @@ This is an actual smooth projective-over-affine crepant one-prime morphism with 
 
 The $k=1$ member is the Brown–Wemyss example computed in [the cE6 note](ce6-singular-centre-conductor-charge.md). The higher members supply an explicit family in which centre complexity grows while the target remains cE$_6$. Smoothness of the ordinary blowup fails at exactly the displayed isolated cA point. For even $k$, repairing smoothness introduces a second contracted numerical direction.
 
-This does not rule out a different smooth primitive contraction with the same target or centre; that would require a factorization or classification theorem beyond the chart computation. It also does not prove that every non-Gorenstein centre is of this monomial form. The family isolates the extra geometric condition that a general conductor inequality must exploit and provides a direct test for any proposed argument that discards smoothness or primitivity.
+The [ordinary-blowup theorem](primitive-type-iii-ordinary-blowup.md), obtained from Lipman's relative very-ampleness theorem, now rules out a different smooth primitive crepant type-III contraction with the same pair $(Y_k,B_k)$ for $k>1$: any such contraction would be the singular ordinary blowup calculated here. This does not exclude a different embedding or ambient target of the abstract curve $B_k$, and it does not prove that every non-Gorenstein centre is of this monomial form. The family isolates the extra geometric condition that a general conductor inequality must exploit and provides a direct test for any proposed argument that discards smoothness or primitivity.
 
 The polynomial chart identities were checked exactly for $1\le k\le6$ with SymPy through `uv run`; equations (6)–(10) give the symbolic proof for every $k$.
