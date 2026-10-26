@@ -1,10 +1,49 @@
 # Continuation record
 
-Date: 2026-10-25. ENTRY.md was reread in full. This records the tenth natural batch after Owner resumed the exploration, closed at the requested quota threshold. The preceding batch was committed and pushed as 86a7911, and the unit was clean at this batch’s start. Owner has now explicitly requested a quota-conditioned pause after finishing the natural batch, replacing the prior unrestricted continuation instruction. Accepted input was not re-audited. The forum is closed and there is no partner unit.
+Date: 2026-10-27. Owner resumed the exploration, and ENTRY.md was reread in full. The unit was clean at the start, with repository HEAD b74d50a and the previous unit batch recorded by a0d7566. The earlier quota pause is historical; the goal is active. Accepted input and unchanged research branches were not re-audited. The forum remains closed.
 
 ## Authoritative state
 
-Current update, 2026-10-25: the unrestricted Hodge-bound proposition remains unresolved. The strongest unrestricted minimum-source estimate remains $V\le\max\{729,40d+420\}$, hence $10c\le19V+420$ for $V\ge730$, with $V=H^3$, $c=c_2(X)H$, and $d=\max\{0,(2V-c)/4\}$. This batch controls the cohomology of the complete base scheme with all its thickness, repairs further selected spinor points, and closes the marked one-prime degree-six transition program with a smooth rational centre, including off-centre nodes. Singular-centre and multiple-prime limitations remain explicit. The read-only weekly quota endpoint reached 99 percent used on 2026-10-25. This natural batch is closing for Owner’s explicitly requested pause; the live goal metadata records execution of that pause. New mathematical deductions await separate review.
+The unrestricted Hodge-bound proposition remains unresolved. The new general minimum-source bound is
+
+$$
+V\le\max\left\{729,\left\lfloor\frac{100d+1176}{3}\right\rfloor,\left\lfloor\frac{380d+3744}{11}\right\rfloor\right\},
+\qquad V=H^3,\quad c=c_2(X)H,\quad d=\max\{0,(2V-c)/4\}.
+$$
+
+Thus $c\ge2V-40$ forces $V\le729$ without a parity restriction, and every unbounded source sequence satisfies $\limsup c/V\le179/95$. For $V\ge1793$, the explicit inequality is $95c\le179V+3744$. The asymptotic coefficient formerly established only for odd gonality now holds for every source. These are new deductions from the existing minimum-source interface, pending separate mathematical review.
+
+### Birational residual
+
+The [reverse trace theorem](birational-residual-trace-petri-bound.md) uses a previously unused part of the retained curve argument: the complete moving residual of $A-E$ is birational. Its generic section span $U$ therefore generates the full function field after normalization. Applying the field-expansion lemma with $U$ as the generating factor, then using the rank of the restricted trace form, gives
+
+$$
+4(q-2)\le k+\epsilon+2h+2z\le k+3\epsilon+2h.
+$$
+
+This estimate itself does not require doubled-pencil birationality. On the actual canonical moving curve it gives $2k+5\epsilon\le b+c_0+4w-3$.
+
+### Even intermediate cover
+
+When the doubled pencil is also birational, both factors generate the field. For the actual stabilizer $F$, put $\delta=[F:K]$, $N=[L:F]$, and $\alpha=\dim_F(FU)$. If $\delta>z$, isotropy and Kneser's theorem over $F$ give $\alpha+\dim_F(FT)-1\le\lfloor N/2\rfloor$, with both summand dimensions at least two. In particular $N\ge6$.
+
+The [source synthesis](integral-stabilizer-source-volume-bound.md) retains these integral dimensions in the remaining even-$N$ quotient-five branch. It proves $k\le8w-8$, hence $3b\le34w-61$. The other high-gonality branches are smaller, and the existing low-gonality transfer gives the other affine term in the displayed volume bound. No isolated Calabi–Yau example or Hodge table is used.
+
+The [trace-split cover theorem](trace-split-cover-source-bound.md) then excludes the only potentially largest even configuration, $(N,\alpha)=(8,2)$. Here the doubled-pencil sections span a rank-three bundle on the actual intermediate curve. Trace splits off the unit line, and the remaining rank-two bundle has maximal slope at most twice the base gonality. Lange–Newstead's rank-two Clifford bound gives $q\le2\delta+9$. The actual curve inequalities then give $w\le12$, $b\le102$, and $V\le326$, contradicting the large-source range. All other even configurations satisfy a smaller integral-dimension estimate. This proves the stronger bound in the authoritative state above.
+
+### Next direction
+
+The lower-Chern source is still unbounded, and no threefold map or fibration has been produced. The trace-split note also proves that every composite complete doubled gonality pencil satisfies $h^0(2E)\le\max\{9,(k+10)/4\}$. Together with the actual residual lower bound this lowers the potential birationality threshold from $6w$ to $4w$, with an absolute cutoff of thirty-two. A source synthesis at that threshold still needs its residual and larger Castelnuovo range assembled. Further coefficient refinements alone do not cover the lower-section branch $b\le5s$; controlling its growing discrepancy or producing an actual lower-volume ambient class remains the substantive source problem. The recorded spinor correction, singular-centre, and multiple-prime interfaces remain distinct routes.
+
+### Batch checkpoint
+
+Three new proof records and the shared summaries record this continuation. Exact arithmetic checks cover the new Castelnuovo branch formulas, integral even-degree alternatives, source comparison, and the $d\le10$ consequence. The new literature input is the rank-two Clifford estimate in Lange–Newstead, arXiv:0811.4680v3, Theorem 5.2; its hypotheses are checked in the trace-split note. These checks concern the new deductions, not the entire preceding research chain. The mathematical target and the goal remain open.
+
+## Previous complete-base batch
+
+The following is the historical 2026-10-25 batch, closed at Owner's earlier quota threshold. Its strongest source estimate is superseded above, and its other conclusions retain their stated hypotheses. The later resume replaces its pause instruction.
+
+Update, 2026-10-25: the then-current minimum-source estimate was $V\le\max\{729,40d+420\}$, hence $10c\le19V+420$ for $V\ge730$. This batch controlled the complete base scheme with all its thickness, repaired further selected spinor points, and closed the marked one-prime degree-six transition program with a smooth rational centre, including off-centre nodes. Singular-centre and multiple-prime limitations remained explicit. The read-only weekly quota endpoint reached 99 percent used on 2026-10-25, and the batch closed at Owner's requested pause. Its mathematical deductions await separate review.
 
 ### Complete base scheme
 
@@ -145,7 +184,7 @@ No new source-boundary incident occurred in this batch. The preceding batch’s 
 
 ## Previous coupled-volume batch
 
-The following records completed batch 86a7911. Its unrestricted coupled source estimate remains current. Its descriptions of then-open interfaces are historical where the current continuation above supplies a further theorem.
+The following records completed batch 86a7911. Its unrestricted coupled source estimate is strengthened by the current batch. Its descriptions of then-open interfaces are historical where later records supply a further theorem.
 
 Current update, 2026-10-25: the unrestricted Hodge-bound proposition remains unresolved and the goal is active. For the actual nonfibred minimum-selector source, the strongest unrestricted estimate is now $V\le\max\{729,40d+420\}$, where $V=H^3$, $c=c_2(X)H$, and $d=\max\{0,(2V-c)/4\}$. Thus $V\ge730$ implies $10c\le19V+420$. This batch also constructs forbidden small Serre curves, removes fractional-boundary and integral point-exceptional obstructions from section lifting, and produces specified one-prime conic smoothings from actual nef endpoints. Conditional spinor and reflection results cover further explicit sectors. The hypotheses needed to cover every remaining source are still open. New deductions await separate mathematical review. The forum is closed and there is no partner unit.
 

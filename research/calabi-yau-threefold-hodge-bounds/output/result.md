@@ -1,6 +1,6 @@
 # Current research result
 
-Date: 2026-10-25. Status: the unrestricted proposition is **unresolved**. The newly accepted numerical-semiampleness and MMP inputs close the rational-nef nonabundance branch and strengthen the birational reduction; they do not yet give an absolute Hodge bound or a counterexample. The research deductions have not received a separate independent review. The AI forum is closed and there is no partner unit in this run.
+Date: 2026-10-27. Status: the unrestricted proposition is **unresolved**, and Owner has resumed the exploration. The accepted numerical-semiampleness and MMP inputs close the rational-nef nonabundance branch and strengthen the birational reduction; they do not yet give an absolute Hodge bound or a counterexample. The research deductions have not received a separate independent review. The AI forum is closed.
 
 ## Proposition
 
@@ -16,7 +16,30 @@ The current literature input remains consistent with the supplied open status. [
 
 ## Current continuation
 
-Current update, 2026-10-25: the unrestricted Hodge-bound proposition remains unresolved. The strongest unrestricted minimum-source estimate remains $V\le\max\{729,40d+420\}$, hence $10c\le19V+420$ for $V\ge730$, with $V=H^3$, $c=c_2(X)H$, and $d=\max\{0,(2V-c)/4\}$. This batch controls the cohomology of the complete base scheme with all its thickness, repairs further selected spinor points, and closes the marked one-prime degree-six transition program with a smooth rational centre, including off-centre nodes. Singular-centre and multiple-prime limitations remain explicit. The read-only weekly quota endpoint reached 99 percent used on 2026-10-25. This natural batch is closing for Owner’s explicitly requested pause; the live goal metadata records execution of that pause. New mathematical deductions await separate review.
+The [trace-split source theorem](../work/trace-split-cover-source-bound.md) now gives
+
+$$
+\boxed{
+V\le\max\left\{729,\left\lfloor\frac{100d+1176}{3}\right\rfloor,\left\lfloor\frac{380d+3744}{11}\right\rfloor\right\},
+\quad V=H^3,\quad c=c_2(X)H,\quad d=\max\{0,(2V-c)/4\}.}
+$$
+
+This applies to the established nonfibred minimum-selector source without a gonality-parity, free-selector, or spinor hypothesis. It implies
+
+$$
+\boxed{c\ge2V-40\ \Longrightarrow\ V\le729,\qquad
+\limsup_{V\to\infty}c/V\le179/95.}
+$$
+
+For $V\ge1793$, the explicit Chern inequality is $95c\le179V+3744$. The asymptotic coefficient formerly restricted to odd gonality now applies to every minimum source.
+
+The new [reverse trace theorem](../work/birational-residual-trace-petri-bound.md) uses birationality of the actual residual series to exchange the two factors in the function-field expansion argument. It proves $4(q-2)\le k+\epsilon+2h+2z$, without requiring doubled-pencil birationality for this estimate. Once both series are birational, Kneser's theorem over the actual stabilizer and trace isotropy retain integral dimensions in the even intermediate cover. The [first source synthesis](../work/integral-stabilizer-source-volume-bound.md) gives the coefficient thirty-five. The trace-split theorem then excludes its largest degree-eight configuration: the actual rank-three section bundle on the intermediate curve splits into the unit line and a rank-two bundle, whose Clifford estimate contradicts the large-source range. The remaining genus branches and the retained pencil transfer give the displayed stronger bound.
+
+The lower-Chern source still has no absolute volume bound, and the intermediate curve cover has not been extended to an ambient map or fibration. The universal Hodge proposition remains unresolved. These new deductions await separate mathematical review.
+
+## Previous complete-base continuation
+
+The following records the 2026-10-25 batch and its historical quota pause. Its source estimate $V\le\max\{729,40d+420\}$ is strengthened above. The batch controlled the complete base scheme with all its thickness, repaired further selected spinor points, and closed the marked one-prime degree-six transition program with a smooth rational centre, including off-centre nodes. Singular-centre and multiple-prime limitations remain explicit, and the other conclusions retain their stated scope.
 
 ### Complete base scheme
 
@@ -149,7 +172,7 @@ A new Hilbert calculation exposed one earlier numerical typo in [canonical maxim
 
 ## Previous coupled-volume continuation
 
-The following records completed batch 86a7911. Its unrestricted coupled source estimate remains current. Its descriptions of then-open interfaces are historical where the current continuation above supplies a further theorem.
+The following records completed batch 86a7911. Its unrestricted coupled source estimate is strengthened by the current batch. Its descriptions of then-open interfaces are historical where later records supply a further theorem.
 
 Current update, 2026-10-25: the unrestricted Hodge-bound proposition remains unresolved and the goal is active. For the actual nonfibred minimum-selector source, the strongest unrestricted estimate is now $V\le\max\{729,40d+420\}$, where $V=H^3$, $c=c_2(X)H$, and $d=\max\{0,(2V-c)/4\}$. Thus $V\ge730$ implies $10c\le19V+420$. This batch also constructs forbidden small Serre curves, removes fractional-boundary and integral point-exceptional obstructions from section lifting, and produces specified one-prime conic smoothings from actual nef endpoints. Conditional spinor and reflection results cover further explicit sectors. The hypotheses needed to cover every remaining source are still open. New deductions await separate mathematical review. The forum is closed and there is no partner unit.
 

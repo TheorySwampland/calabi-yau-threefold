@@ -2,12 +2,20 @@
 
 The task instruction is [ENTRY.md](ENTRY.md), which must be read in full when resuming. The fixed mathematical target is [Physics Atlas #2](input/02-calabi-yau-threefold-hodge-bounds.md).
 
-Current update, 2026-10-25: the unrestricted Hodge-bound proposition remains unresolved. The strongest unrestricted minimum-source estimate remains $V\le\max\{729,40d+420\}$, hence $10c\le19V+420$ for $V\ge730$, with $V=H^3$, $c=c_2(X)H$, and $d=\max\{0,(2V-c)/4\}$. This batch controls the cohomology of the complete base scheme with all its thickness, repairs further selected spinor points, and closes the marked one-prime degree-six transition program with a smooth rational centre, including off-centre nodes. Singular-centre and multiple-prime limitations remain explicit. The read-only weekly quota endpoint reached 99 percent used on 2026-10-25. This natural batch is closing for Owner’s explicitly requested pause; the live goal metadata records execution of that pause. New mathematical deductions await separate review.
+Current update, 2026-10-27: Owner resumed the exploration, and the unrestricted Hodge-bound proposition remains unresolved. Reverse field expansion, integral stabilizer dimension, and trace splitting improve the general minimum-source estimate to $V\le\max\{729,\lfloor(100d+1176)/3\rfloor,\lfloor(380d+3744)/11\rfloor\}$, where $V=H^3$, $c=c_2(X)H$, and $d=\max\{0,(2V-c)/4\}$. Thus $c\ge2V-40$ forces $V\le729$ without a gonality-parity assumption, and an unbounded source sequence has $\limsup c/V\le179/95$. The lower-Chern source and the universal Hodge bound remain open. New deductions await separate mathematical review.
 
 * [Current result](output/result.md): strongest supported conclusions and remaining obstruction.
 * [Continuation record](work/continuation.md): research direction, status, and next action.
 
 ## Current batch
+
+* [Birational residual trace bound](work/birational-residual-trace-petri-bound.md): The residual series generates the function field, so reverse expansion sharpens the Petri bound; integral dimensions constrain the actual even intermediate cover.
+* [Integral stabilizer source volume](work/integral-stabilizer-source-volume-bound.md): Resolves the remaining even-degree numerical branch and improves the unrestricted asymptotic source ratio from $19/10$ to $66/35$.
+* [Trace-split cover bound](work/trace-split-cover-source-bound.md): Actual trace splitting and a rank-two Clifford bound exclude the largest degree-eight branch, improving the unrestricted asymptotic ratio further to $179/95$; a separate lemma controls every composite complete doubled pencil.
+
+## Previous complete-base batch
+
+This batch closed on 2026-10-25 at Owner's requested quota pause. Its source estimate is superseded by the current batch above; its other conclusions retain their stated scope.
 
 * [Complete-base scheme cohomology](work/complete-base-scheme-cohomology.md): Actual vanishing sections give $H^1(Z,H)=0$ for every scheme of degree below $V/4$, retaining nilpotents and embedded points; $c>V+40$ covers the complete base.
 * [Elliptic base thickening](work/elliptic-base-thickening-vanishing.md): Semistable normal support gives vanishing at every multiplicity; the polarized split full-base case has at most two actual first-jet directions.
@@ -30,7 +38,7 @@ Current update, 2026-10-25: the unrestricted Hodge-bound proposition remains unr
 
 ## Previous coupled-volume batch
 
-The following records completed batch 86a7911. Its unrestricted coupled source estimate remains current. Its descriptions of then-open interfaces are historical where the current continuation above supplies a further theorem.
+The following records completed batch 86a7911. Its unrestricted coupled source estimate is strengthened by the current batch. Its descriptions of then-open interfaces are historical where later records supply a further theorem.
 
 * [Coupled linear deficit](work/coupled-curve-linear-deficit-bound.md): Proves the unrestricted source estimate $V\le\max\{729,40d+420\}$ and asymptotic Chern ratio $19/10$.
 * [Small-curve Serre production](work/minimum-selector-double-curve-production.md): Reduced curves of degree below $V/8$ have $H^1(H|_D)=0$; integral lci curves have $p_a\le HD$, and all source lines have genus at most one.
