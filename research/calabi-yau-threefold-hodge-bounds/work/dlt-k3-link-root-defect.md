@@ -1,6 +1,6 @@
 # Actual normal defect and exceptional root weight
 
-Date: 2026-10-27. Status: derived structural and numerical result, pending mathematical review. This note uses the regular torus action already obtained in [dlt-k3-link-canonical-place.md](dlt-k3-link-canonical-place.md). It controls divisorial weights invisible to the final boundary polarization. It does not establish bounded topology for singular small models or their smoothings.
+Date: 2026-10-27. Status: derived structural and numerical result, pending mathematical review. This note uses the regular torus action already obtained in [dlt-k3-link-canonical-place.md](dlt-k3-link-canonical-place.md). It controls divisorial weights invisible to the final boundary polarization. The resulting marked data now feed the proper marked component theorem in [dlt-k3-link-family.md](dlt-k3-link-family.md) and the bounded-central-fiber smoothing argument; the scope is recorded at the end.
 
 ## Statement
 
@@ -194,7 +194,7 @@ N_0+N_\infty+\operatorname{div}(f)=0,
 
 The two reflexive line bundles (1) now glue by inversion on their punctured parts to the standard split \(\mathbb Q\)-projective-line bundle. Locally this is \((D'\times\mathbb P^1)/\mu_r\), so it is proper over the common boundary. The transition agrees with the inclusions into \(V\) on the generic ruling, hence everywhere on the punctured overlap by separatedness. Their union is therefore a proper open subvariety of the integral variety \(V\), and equals \(V\).
 
-This classifies the component. It does not yet prove that insertion of this singular component has zero contribution to nearby cycles in an arbitrary singular total-space degeneration.
+This classifies the component. For the actual degenerations in this route, [dlt-k3-zero-link-contraction.md](dlt-k3-zero-link-contraction.md) removes zero-defect blocks while preserving the punctured family. The central-family argument does not require a separate identification of each inserted component's nearby-cycle contribution.
 
 ## Chain matching
 
@@ -354,4 +354,6 @@ This obtains a genuine ample degree budget without assuming that the original pu
 
 The source of the bound is the actual pair of boundary neighborhoods, followed by the final-normal orthogonality equations. An arbitrary effective defect on an auxiliary blown-up model would not suffice.
 
-The construction now bounds the divisorial data needed for canonical internal links, and identifies the zero-defect components. It does not bound the topology of every singular small model with that data. It also does not identify nearby-cycle contributions of a singular total space with the cohomology of its components. Those remain distinct tasks before a full singular-chain Hodge theorem can be asserted.
+The construction bounds the divisorial data needed for canonical internal links and identifies the zero-defect components. The cap-degree input and bounded square needed above are supplied by [dlt-k3-cap-degree.md](dlt-k3-cap-degree.md). The finite grid of [dlt-k3-link-polyhedral-grid.md](dlt-k3-link-polyhedral-grid.md) and its promotion in [dlt-k3-link-family.md](dlt-k3-link-family.md) then place the actual links in finitely many proper families with marked boundaries and bounded boundary data.
+
+These are proper marked component families; projective boundedness of individual internal links is not asserted. After zero-block contraction, [dlt-k3-central-smoothing-bridge.md](dlt-k3-central-smoothing-bridge.md) gives bounded shortened projective central fibers and all their projective smoothings for the distinguished initial integral ample-cap route, under its prior actual-geometric inputs. This uses polarization extension from the central fiber, without identifying nearby cycles with component cohomology. No universal degeneration-reduction claim is made.

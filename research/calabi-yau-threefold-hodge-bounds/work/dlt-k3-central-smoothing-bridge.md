@@ -1,13 +1,13 @@
-# Bounded central fiber and the remaining K3 model problem
+# Bounded central fiber and the K3 family route
 
-Date: 2026-10-27. Status: derived reduction, pending mathematical review. The central-fiber-to-smoothing statement is proved below. For the actual K3 chains, the conclusion is conditional on boundedness of the surviving component varieties. The existing bounded extraction models and divisorial budgets do not yet supply that input.
+Date: 2026-10-27. Status: derived reduction, pending mathematical review. The general central-fiber-to-smoothing statement is proved below. For the distinguished initial integral ample-cap route, [dlt-k3-link-family.md](dlt-k3-link-family.md) now supplies proper marked component families with bounded boundary data. Under the route's prior actual-geometric inputs, this gives bounded shortened projective central fibers and all their projective smoothings. It does not assert projective boundedness of the individual internal links.
 
 ## Result
 
 There are two useful implications.
 
 * A bounded family of connected reduced projective complex schemes \(F\) with \(H^2(F,\mathcal O_F)=0\) has a bounded family of smooth projective one-parameter smoothings. In particular, all Hodge numbers of those smoothings are uniformly bounded.
-* In the actual K3-chain setting of [dlt-k3-link-root-defect.md](dlt-k3-link-root-defect.md), after the contractions in [dlt-k3-zero-link-contraction.md](dlt-k3-zero-link-contraction.md), boundedness of the surviving component varieties implies boundedness of the shortened projective central fibers and hence of their smoothings. Boundary marking, gluing maps, and a common ample bundle on the glued central fiber need not be supplied as additional boundedness assumptions.
+* In the actual K3-chain setting of [dlt-k3-link-root-defect.md](dlt-k3-link-root-defect.md), after the contractions in [dlt-k3-zero-link-contraction.md](dlt-k3-zero-link-contraction.md), the proper marked link families of [dlt-k3-link-family.md](dlt-k3-link-family.md), together with the bounded cap input, give bounded shortened projective central fibers and all their projective smoothings. This uses the route's prior actual-geometric hypotheses and the distinguished initial integral ample class; projective boundedness of each internal link is not required.
 
 The second implication uses the actual varying normal classes
 
@@ -18,7 +18,7 @@ P_j=A+E_{\le j},\qquad A\text{ ample Cartier},\quad E_{\le j}\ge0,
 
 on the common minimal K3 resolution. It does not identify the polarizations or the \(P_j\) at different interfaces. The initial integral ample class in (1) is part of the distinguished-cap hypothesis of this route.
 
-Thus total-space thickness, including the exponent in \(xy=t^m\), is not an independent obstruction after boundedness of the underlying shortened central varieties is established. The remaining input is boundedness of the actual component models, or another argument that bypasses that input.
+Thus total-space thickness, including the exponent in \(xy=t^m\), is not an independent obstruction after boundedness of the underlying shortened central varieties is established. The proper marked family theorem now supplies the model input for this route. No claim is made that every strict Calabi–Yau threefold admits such a degeneration.
 
 ## Extension through every smoothing
 
@@ -78,7 +78,7 @@ Consequently \(F'\) is precisely the pushout of those components along the actua
 
 ## Boundary data from bounded component varieties
 
-Assume now that the actual surviving component varieties form a bounded projective family. The defect estimate bounds their number after zero-block contraction; the known cap families are included in this assumption when assembling the chain. Choose very ample Cartier divisors \(L_V\) from finitely many polarized families.
+This section retains a sufficient criterion under the stronger assumption that the actual surviving component varieties form a bounded projective family. The defect estimate bounds their number after zero-block contraction; the known cap families are included in this assumption when assembling the chain. Choose very ample Cartier divisors \(L_V\) from finitely many polarized families. The actual route can instead use the bounded boundary data supplied directly by the proper marked families, as recorded after (9).
 
 For an internal component,
 
@@ -130,6 +130,8 @@ Let \(\pi:S\to D\) be the minimal resolution and write \(h\) also for \(\pi^*h\)
 
 for all such polarized component boundaries. Positivity uses (1). This controls the normal degree measured by each component's own polarization; it does not require those polarizations to agree after gluing.
 
+For the actual links, [dlt-k3-link-family.md](dlt-k3-link-family.md) supplies proper marked component families whose boundary surfaces have bounded projective polarizations and satisfy (9). These are exactly the inputs used below; the boundary polarizations need not extend to a bounded ample bundle on the whole internal link.
+
 ## Degree of the actual gluing graph
 
 Fix one interface and write \(P=P_j\). Take its surface Zariski decomposition
@@ -159,7 +161,7 @@ Q^2\ge A^2\ge2.
 \tag{11}
 \]
 
-The first inequality uses nefness of \(Q\), effectiveness of \(E-N\), and ampleness of \(A\). For any pulled-back component polarization \(h\), (9) gives
+The first inequality uses nefness of \(Q\), effectiveness of \(E-N\), and ampleness of \(A\). For any pulled-back boundary polarization \(h\), (9) gives
 
 \[
 0<h\cdot Q\le h\cdot P\le C.
@@ -180,7 +182,7 @@ x\cdot y
 \tag{13}
 \]
 
-Both \(x\) and \(y\) are nef and big, so the displayed estimates apply. Equations (5), (6), and (13) bound the square of \(x+y\), which is the degree of the graph polarization on \(\Gamma_\varphi\). The graph itself is a Du Val K3 surface, with Hilbert polynomial
+Both \(x\) and \(y\) are nef and big, so the displayed estimates apply. The bounded boundary squares, supplied by (5)–(6) or directly by the proper marked families, together with (13), bound the square of \(x+y\), which is the degree of the graph polarization on \(\Gamma_\varphi\). The graph itself is a Du Val K3 surface, with Hilbert polynomial
 
 \[
 \chi(\Gamma_\varphi,\mathcal O(m,m))
@@ -208,22 +210,20 @@ The pushout along successive closed boundary embeddings exists as a scheme. One 
 
 After flattening the component and conductor families, (15) proves flatness of the pushout and compatibility with base change. It is proper over the parameter base: its finite normalization is proper, and the pushout is separated and of finite type. This yields a finite-type proper family containing all underlying shortened central schemes.
 
-A proper gluing of projective components need not itself be projective. Here the coherent vanishing supplies the extra step. Restrict the parameter space to the open locus with \(H^2(\mathcal O)=0\), and to the reduced connected fibers near the points of interest. At any projective fiber, choose an ample line bundle. Picard smoothness extends it over an étale neighborhood, and ampleness is open, so that neighborhood carries a relative ample line bundle. The images of these neighborhoods are open and cover the projective-fiber locus.
+The proper component families and their pushout need not carry relative ample line bundles. Here the coherent vanishing supplies the extra step. Restrict the parameter space to the open locus with \(H^2(\mathcal O)=0\), and to the reduced connected fibers near the points of interest. At any projective fiber, choose an ample line bundle. Picard smoothness extends it over an étale neighborhood, and ampleness is open, so that neighborhood carries a relative ample line bundle. The images of these neighborhoods are open and cover the projective-fiber locus.
 
 The parameter base is Noetherian, so this open locus is quasi-compact. Finitely many such étale neighborhoods suffice. Choose each of finite type and take a sufficiently high power of its relative ample bundle. They give finitely many projective families containing every projective fiber in the locus. In particular the actual shortened central fibers are bounded as projective varieties. This argument establishes existence of bounded compatible polarizations; it does not assume one common class on all the components at the start.
 
-Combining (4) with the smoothing argument proves the conditional implication in the opening result.
+Combining (4) with the smoothing argument proves the component-family implication. The available model input below supplies it for the distinguished initial integral ample-cap route.
 
-## Remaining model input
+## Model family input
 
-The established cap bound, defect coefficient bound, ADE root bound, and canonical divisorial weight bound provide bounded auxiliary extraction data. They bound the number of nonzero-defect components and place their divisorial geometry on controlled master models. They do not yet prove that every actual surviving canonical component variety belongs to a bounded projective family. A birational contraction from a bounded master is not, by itself, such a theorem: the target's small birational geometry and ample chamber have not been bounded.
+The cap-degree and root-defect bounds provide bounded marked K3 data and bound the number of nonzero-defect components. The actual equivariant chart choices are controlled by [dlt-k3-link-polyhedral-grid.md](dlt-k3-link-polyhedral-grid.md). The separate promotion theorem in [dlt-k3-link-family.md](dlt-k3-link-family.md) gives the sufficient model input in the following form:
 
-The precise sufficient next input is therefore:
+> The actual nonzero-defect internal links arising from these bounded data occur in finitely many proper families with marked boundaries, bounded boundary polarizations, and bounded actual normal degrees.
 
-> The actual nonzero-defect internal component varieties arising from the bounded end, defect, root, and weight data form a bounded projective family.
-
-With the inherited cap bound, this one input would complete the central-family and smoothing argument above. Separate boundedness hypotheses for boundary markings, gluing automorphism degrees, compatible central polarizations, or total-space thickness would then be unnecessary.
+This does not assert projective boundedness of the individual internal links. With the inherited cap bound, zero-block contraction, and the prior actual-geometric hypotheses, it completes the bounded-central-family and projective-smoothing conclusion for the distinguished initial integral ample-cap route. Boundary markings, gluing automorphism degrees, compatible central polarizations, and total-space thickness require no additional boundedness assumptions. There is no universal degeneration-reduction claim.
 
 There is a narrower crepancy observation that may support an alternative approach. Fix the actual two end cells, their identification in the ruled function field, and the set of prime divisorial valuations of a completed link. Two completions with those data are isomorphic in codimension one and agree on whole neighborhoods of their boundaries. On a common resolution, the pullbacks of the boundary divisors agree: a valuation centered on a boundary is measured in the same end cell, while all other valuations have coefficient zero in both pullbacks. Choosing the same rational log volume form gives \(K_V=-D_--D_+\), so the two canonical divisors have equal pullbacks as well. Thus this birational change is small and \(K\)-equivalent, supported away from the fixed end cells.
 
-That observation does not assert that all such canonical models are related by ordinary projective flops, or that their ordinary cohomology or smoothing topology is invariant. It also does not identify a bounded reference completion with exactly the required end cells. A cohomological replacement for actual-model boundedness would need an additional theorem addressing those points. The bounded-central-fiber route above avoids nearby-cycle calculations once its explicit model input is available.
+That observation does not assert that all such canonical models are related by ordinary projective flops, or that their ordinary cohomology or smoothing topology is invariant. It also does not identify a bounded reference completion with exactly the required end cells. A cohomological replacement for actual-model boundedness would need an additional theorem addressing those points. The proper marked family theorem completes the present route without invoking that replacement or a separate nearby-cycle calculation.

@@ -1,6 +1,6 @@
 # Interior parameter cutoff bound
 
-Date: 2026-10-27. Status: new general restriction theorem and exact full-scheme attachment range, pending separate mathematical review. Every interior parameter cutoff below \(\sqrt{V/8}\) has precisely its known weighted contribution, even with other positive fixed components attached. The proof uses the entire orthogonal family of prefix Francia cycles and excludes a hypothetical restriction obstruction by the actual small-nef-cycle floor.
+Date: 2026-10-27. Status: general restriction theorem and exact full-scheme attachment range, pending separate mathematical review. Every interior parameter cutoff below \(\sqrt{V/8}\) has precisely its known weighted contribution, even with other positive fixed components attached. The proof uses the entire orthogonal family of prefix Francia cycles and excludes a hypothetical restriction obstruction by the actual small-nef-cycle floor. The subsequent [all-height attachment theorem](interior-parameter-attachment-equality.md#result) proves the same quartic equality for every interior height, without this numerical threshold; the stronger general-section surjectivity proved here remains a separate conclusion.
 
 ## Result
 
@@ -213,13 +213,13 @@ $$
 
 General nonspecialness gives \(h^0(D_k,G)=k\), and (4) supplies this entire section space from \(Z\). If the complete local base ideal \((x',t^{\ell_F})\) had \(\ell_F\ge k\), its restriction to \(D_k\) would be a Cartier length-\(k\) cut \(\zeta\). All \(k\) sections would vanish on it. The line \(G|_{D_k}(-\zeta)\) has multidegree zero and at least \(k\) sections, contradicting (24). This proves (6). The torsion-free base-ideal pencil and independent weighted quotient then give (7).
 
-## The remaining interior height is quantitatively large
+## The numerical cost outside the section-lifting range
 
-If an interior truncated height \(e_N<N\) remains outside this theorem, it satisfies \(e_N\ge\sqrt{V/8}\). Since its actual weight is \(e_N\), the weighted adjoint budget forces
+An interior truncated height \(e_N<N\) outside the numerical range of this section-lifting theorem satisfies \(e_N\ge\sqrt{V/8}\). Since its actual weight is \(e_N\), the weighted adjoint budget forces
 
 $$
 V-3r\ge\sqrt{V/2}-10.
 \tag{25}
 $$
 
-This is a necessary condition for the still-untreated interior branch, not an existence assertion. Endpoint overflow remains separate, including small \(N\): the next prefix divisor in (2) does not exist when \(k=N+1\).
+This numerical condition is not an existence assertion. It no longer marks an open quartic-equality branch: the [all-height attachment theorem](interior-parameter-attachment-equality.md#result) proves \(\ell_F\le e_N\) for every interior truncated height by restricting the structure-sheaf algebra to the degree-two test cycle. Endpoint overflow remains separate, including small \(N\): the next prefix divisor in (2) does not exist when \(k=N+1\).

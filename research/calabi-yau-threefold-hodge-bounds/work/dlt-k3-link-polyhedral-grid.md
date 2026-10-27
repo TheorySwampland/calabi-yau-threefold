@@ -1,6 +1,6 @@
 # Finite polyhedral grid for a marked singular K3 link
 
-Date: 2026-10-27. Status: derived structural and fixed-data finiteness result, pending mathematical review. The result includes polyhedral vertices whose associated divisors disappear on the actual link. Promotion from fixed marked data to one finite-type family as the K3 and curve data vary is kept separate below.
+Date: 2026-10-27. Status: derived structural and fixed-data finiteness result, pending mathematical review. The result includes polyhedral vertices whose associated divisors disappear on the actual link. Promotion as the K3 and curve data vary is proved separately in [dlt-k3-link-family.md](dlt-k3-link-family.md), in the form of finite-type proper families with marked boundaries.
 
 ## Setting
 
@@ -265,12 +265,10 @@ A chart with its specified embedding of function fields can occur at most once i
 
 Thus a completion is determined by a subset of the finite chart universe; only those subsets satisfying the gluing and properness conditions are realized. This proves the fixed-marked-data finiteness statement. It also bounds the number of distinct small-model states for those data, without assuming that a generic Calabi–Yau cone theorem applies.
 
-## Family promotion still required
+## Family promotion
 
-Fixed-data finiteness is not automatically a finite-type bounding family when \(S\), the marked curves, and the line bundles vary. The finite grid removes the possibility of unbounded hidden vertex denominators or arbitrarily long subdivisions. The remaining promotion must construct the graded algebras (17), their overlap maps, and their proper gluings uniformly over the bounded marked-data families.
+Fixed-data finiteness alone does not construct a finite-type bounding family when \(S\), the marked curves, and the line bundles vary. That additional construction is supplied by [dlt-k3-link-family.md](dlt-k3-link-family.md). It forms the graded algebras (17) with simultaneous base change, their maximal common overlaps, and their proper gluings over finitely many marked-data strata. The argument uses relative base-point-freeness and finite residue modules for the two rank-one evaluations.
 
-There is a concrete route to that promotion. In rank one, only the two evaluations \(\mathfrak D(1)\) and \(\mathfrak D(-1)\) are needed. They are semiample relative to the affine Du Val quotient chart. After clearing the bounded denominator, each integral evaluation is nef on the contracted ADE curves. Contract its zero-degree ADE subset; the resulting divisor descends and is relatively ample over the original quotient. For each of the finitely many residue classes modulo the denominator, the remaining sheaf is a coherent module over this relative section ring. Relative Serre arguments can then be applied to those finitely many sheaves.
+The conclusion is a finite-type proper marked component family, with bounded boundary polarizations and normal degrees. It does not assert projective boundedness of each internal link. The end data enter the gluing argument directly, and \(H^2(\mathcal O)=0\) supplies projective families after forming the shortened central fiber, as explained in [dlt-k3-central-smoothing-bridge.md](dlt-k3-central-smoothing-bridge.md).
 
-Alternatively, a bounded pullback of an ample class from the quotient can be added to make each relative-nef evaluation globally nef and big on \(S\); on an affine chart where that pullback is trivial, this changes neither the local section algebra nor its finite generation. This requires an explicit uniform globalization estimate and a family base-change argument. Neither uniform family construction is claimed completed in this note.
-
-If such a finite-type proper marked-component family is obtained, the central-fiber route may use it directly: the end cells already supply bounded boundary data, and \(H^2(\mathcal O)=0\) on the shortened central fiber can supply projective charts after gluing. There is no need to assert that intersection cohomology alone controls smoothing vanishing cycles. The separate small-klt-map lemma in [movable-k3-cap-betti-bound.md](movable-k3-cap-betti-bound.md) remains compatible with this approach but does not replace that final family construction.
+Thus the distinguished initial integral ample-cap route has bounded shortened projective central fibers and all their projective smoothings, under its prior actual-geometric and cap inputs. This does not assert that every strict Calabi–Yau threefold admits the required degeneration. The separate small-klt-map lemma in [movable-k3-cap-betti-bound.md](movable-k3-cap-betti-bound.md) remains compatible with the route; no claim that intersection cohomology alone controls smoothing vanishing cycles is needed.
