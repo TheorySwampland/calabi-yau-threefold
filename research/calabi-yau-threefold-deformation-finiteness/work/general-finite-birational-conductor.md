@@ -63,14 +63,14 @@ For \(e\ne0\), let \(\lambda(E,\beta)\) be the local log-canonical threshold of 
 
 Thus increasingly large incidence forces a deteriorating boundary singularity on a specific adjacent model. A small threshold need not conversely imply large incidence.
 
-There is an actual contraction criterion for the coefficient in this statement. [Uehara, the proof of Lemma 1.7](https://arxiv.org/pdf/math/0312498#page=8), records that a type-III exceptional prime is normal with Du Val singularities, or is semismooth when nonnormal. Inversion of adjunction makes its ambient boundary pair respectively plt or lc. Thus, if the prime admits an actual type-III contraction on the negative-intersection side of a wall, one may take \(\epsilon=1\), giving
+If the negative-side boundary pair \((X^\circ,E^\circ)\) is actually log canonical near the exceptional locus, one may take \(\epsilon=1\). A normal Du Val boundary supplies this hypothesis by inversion of adjunction. In particular, the [direct normal-case proof](general-type-iii-singularity-correction.md#the-normal-case-survives) establishes it for a normal exceptional divisor of an actual primitive type-III contraction. In these cases,
 
 \[
 |E\beta|\le2.
 \tag{FC5a}
 \]
 
-This condition concerns a contraction morphism on that model. Being the strict transform of a divisor exceptional on some other model does not supply it.
+This is a singularity condition on the current model. A type-III contraction alone does not supply it: the [Brown–Wemyss example and its transverse calculation](general-type-iii-singularity-correction.md) have a nonnormal exceptional divisor with local threshold \(5/8\). The normal-Du-Val/nonnormal-semismooth dichotomy invoked in the proof of Uehara's Lemma 1.7 is not an unrestricted local theorem. Neither being exceptional on the current model nor being the transform of an exceptional divisor on another model replaces the stated log-canonicity hypothesis.
 
 ## Threshold collapse on a sparse family
 
@@ -137,7 +137,7 @@ At the same time, the actual Chern budget gives
 
 Equations (FC7)–(FC9) identify the geometric degeneration needed for an exceptional lift difference: conductor growth and local threshold collapse, on a family negligible for the normalized Chern tail. They do not assert that threshold collapse is impossible. The weighted logarithmic inequalities still carry the shrinking factors \(\min(a_\beta,t h_\beta)\), and no uniform coefficient \(\epsilon_i\) has been extracted from them.
 
-In particular, whenever \(|e_j|>2\), the negative-side boundary is not log canonical near the relevant exceptional locus. By (FC5a), that transform cannot be the exceptional divisor of an actual type-III contraction on that model. A surviving unbounded-incidence obstruction must lose this contraction property; fixed rational normalization type does not suffice.
+In particular, whenever \(|e_j|>2\), the negative-side boundary is not log canonical near the relevant exceptional locus. It therefore cannot be a normal exceptional divisor of an actual primitive type-III contraction. This does not prove that the transform loses every possible type-III contraction: actual nonnormal type-III exceptional divisors can fail to be log canonical. Fixed rational normalization type does not supply a positive uniform threshold.
 
 ## Finiteness over one birational target
 
@@ -336,4 +336,4 @@ The available reflection results do not create a missing birational symmetry her
 
 Finite birational group supplies the finite fixed-face support, but does not by itself bound the local thresholds of its transforms. Chern-null logarithmic transport controls weighted charges; it has not converted threshold collapse or conductor growth into a contradiction.
 
-The actual termination statements above leave two separate requirements in the general tail: produce a uniform local boundary coefficient, or prevent repeated horizontal escape from every fixed birational target. Actual type-III contractibility supplies coefficient one while it persists, so unbounded incidence must pass through its loss. Weak del Pezzo geometry closes one contained-tail case, while rational conic centers without that anticanonical positivity remain possible. Even eliminating exceptional lift ambiguity would still leave the noneffective movable accumulation problem on the reduced target.
+The actual termination statements above leave two separate requirements in the general tail: produce a uniform local boundary coefficient, or prevent repeated horizontal escape from every fixed birational target. A normal exceptional divisor of an actual primitive type-III contraction supplies coefficient one; arbitrary nonnormal type-III divisors do not. Unbounded incidence therefore leaves the normal contraction sector, but loss of every contraction has not been proved. Weak del Pezzo geometry closes one contained-tail case, while rational conic centers without that anticanonical positivity remain possible. Even eliminating exceptional lift ambiguity would still leave the noneffective movable accumulation problem on the reduced target.

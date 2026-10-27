@@ -311,3 +311,7 @@ The canonical extension on a weighted projective stack itself is the weighted Eu
 The theorem supplies root uniformization once contraction and connection transport produce the actual stack root. It does not itself construct those contractions, identify the formal neighborhood with its normal bundle, or settle exceptional divisors with triple intersections. Those remain separate geometric steps in applying the criterion to a threefold.
 
 The connection obstruction formalism used here is the usual Atiyah-class criterion from [Atiyah, *Complex analytic connections in fibre bundles*](https://www.ams.org/journals/tran/1957-085-01/S0002-9947-1957-0086359-5/S0002-9947-1957-0086359-5.pdf); the proof above supplies the additional surface argument and weighted Euler construction.
+
+## Further consequence in the thirty-ninth batch
+
+Date: 2026-10-27. The [general orbifold-root theorem](general-crepant-triple-connection.md) extends the canonical Atiyah criterion to smooth effective Fano DM surfaces with divisorial stabilizers. Divisible Campana curves replace the earlier isolated-stabilizer positivity input; a flat connection along the canonical Atiyah algebroid and finite orbifold monodromy give the same weighted Euler conclusion. The weights need not be pairwise coprime. The actual root P(1,2,4) from [the unavoidable-triple example](general-cotangent-unavoidable-triple.md) explains why that extension is needed. The one-root threefold application still requires the actual crepant contraction and logarithmic connection.

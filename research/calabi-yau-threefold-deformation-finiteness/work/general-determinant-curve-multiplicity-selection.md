@@ -349,3 +349,7 @@ where \(F_R\) is the actual full ribbon universal extension and \(E\) is the ori
 The small rational range still permits general transverse ideals and rank-zero behavior. Its bounded \(L\)-degree does not bound normal order: an \(\mathcal O\oplus\mathcal O(-2)\) normal direction can have arbitrarily late zero-weight terms. The monomial compensation theorem handles those terms favorably when its hypotheses hold, but no specialization preserving the needed Rees correction and the actual generator budget has yet been established.
 
 This theorem concerns the largest tautological degree. It does not exclude the other values of \(k\), and it does not prove a universal primitive-volume bound.
+
+## Further consequence in the thirty-ninth batch
+
+Date: 2026-10-27. The [negative-normal Segre inequality](general-determinant-negative-normal-segre.md) now uses every actual ideal power to control an isolated smooth small branch curve with normal bundle O(−1)². The [finite bundle modification](general-determinant-small-curve-ideal.md) also handles the isolated O⊕O(−2) case while preserving the full section map. Thus, absent the large-curve alternative, the small negative curve required here must be singular, of projection-contact type, or interact with another positive-dimensional base component. The exact external interaction term is retained, with no upper bound yet. [The exceptional-source involution](general-determinant-large-source-constraint.md) gives an additional d≤8h constraint but no universal volume bound.

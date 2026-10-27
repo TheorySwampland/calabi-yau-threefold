@@ -343,3 +343,7 @@ The closed-root constraint now supplies a definite singular-polar theorem and ex
 The remaining issue is still a concentration statement for derivatives. Neither the singular-polar theorem nor elementary concentration of root values gives a Radon-measure bound for the projective derivative, continuity of the necessary root–derivative pairing, or a reduction of arbitrary concentration to the classical interface case. No such product is assumed to exist here merely because the root has a Bedford–Taylor square.
 
 A successful weak lemma must use bounded root mass and closedness to exclude the nilpotent derivative defect through the high-condition-number set, while retaining the scalar cancellation in the projective equation. The current estimates do not yet provide that lemma.
+
+## Further consequence in the thirty-ninth batch
+
+Date: 2026-10-27. The [finite-root shear theorem](general-cofactor-root-compensation.md) now excludes the displayed continuous nilpotent shear on the active open set when its direction is independent of the two leaf variables and admits the specified continuous-potential finite positive closed root. Partial convolution turns finite root mass into L² mixed coefficients, and the weak closedness identities force holomorphicity. The full root-annihilation passage and an additional inverse-coefficient removability criterion are recorded explicitly. This does not settle a general measurable direction, remove every zero-coefficient set, or construct a nonzero finite cofactor part.

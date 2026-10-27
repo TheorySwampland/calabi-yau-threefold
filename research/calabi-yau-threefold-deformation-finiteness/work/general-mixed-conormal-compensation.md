@@ -388,3 +388,7 @@ The remaining direct task is a global sheaf construction or comparison which con
 -NZ_{\mathrm{hor}}
 \]
 while retaining (MC20), or which replaces their combined initial contribution by a quantity of lower asymptotic order than the bulk Chern coefficient. Relative nef preparation and a saturated conormal flag alone do not supply this step.
+
+## Further consequence in the thirty-ninth batch
+
+Date: 2026-10-27. The [local-stack compensation theorem](general-stack-conormal-compensation.md) removes the global-cover and crepant-upstairs requirements for positivity. Étale-local finite quasi-étale covers that are smooth away from isolated LCI points suffice. The auxiliary resolution is allowed to be noncrepant; point-fiber conormal squares are nonnegative even in the presence of curve-image components, and horizontal pushforward corrections have quadratic growth. This is a new actual extension of the cotangent tower, so it does not contradict the negative ordinary coarse initial coefficient calculated here. The stronger equality-to-nef conclusion under this note's original global-cover assumptions is retained. In the new mixed local-cover sector, equality only forces the stated nef square-zero restrictions on point fibers.

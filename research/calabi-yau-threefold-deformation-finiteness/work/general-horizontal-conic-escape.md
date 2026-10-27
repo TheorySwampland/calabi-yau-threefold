@@ -1,10 +1,10 @@
 # Horizontal conic escape and normalization growth
 
-Date: 2026-10-27. Status: a quantitative constraint on horizontal escape from an actual normal type-III divisor, valid for general smooth rank-one flops; a sharp restriction on preserving type-III contractibility after positive incidence; and explicit local obstructions to ordering changing targets or fixing the normalization. The deductions await independent mathematical review. Finite birational group has not been shown to exclude the required degeneration of marked ruling classes or the subsequent nonnormal tail. General attainment and deformation finiteness remain unresolved.
+Date: 2026-10-27. Status: a quantitative constraint on horizontal escape from an actual normal Du Val conic-bundle divisor, valid for general smooth rank-one flops; a sharp restriction on returning to the classical type-III sector after positive incidence; and explicit local obstructions to ordering changing targets or fixing the normalization. The deductions await independent mathematical review. Finite birational group has not been shown to exclude the required degeneration of marked ruling classes or the subsequent nonnormal tail. General attainment and deformation finiteness remain unresolved.
 
 ## Result
 
-Use the actual divergent-wall setup with zero Chern infimum from [the logarithmic budget theorem](general-positive-slope-wall-selection.md). Let \(E\) be one of the fixed prime divisors in the exposed face. On a current smooth marked model, suppose that \(E\) is normal and admits an actual type-III contraction. Let \(F\) be a general conic fiber. If a component \(C\subset E\) of the next strictly \(D\)-negative flop is horizontal for this contraction, put
+Use the actual divergent-wall setup with zero Chern infimum from [the logarithmic budget theorem](general-positive-slope-wall-selection.md). Let \(E\) be one of the fixed prime divisors in the exposed face. On a current smooth marked model, suppose that \(E\) is normal Du Val and admits an actual primitive type-III contraction whose restriction is a conic bundle over a smooth curve. Let \(F\) be a general conic fiber. If a component \(C\subset E\) of the next strictly \(D\)-negative flop is horizontal for this contraction, put
 
 \[
 p=DF,\qquad A=-DE^2,\qquad B=c_2(X)D.
@@ -18,7 +18,7 @@ The current model, its divisor transforms, and its remaining actual wall history
 \tag{HC2}
 \]
 
-Here type III means a primitive divisorial contraction of the current smooth model. A prime component of a larger simultaneous contraction is covered only when it also has this primitive contraction. This is the relative Picard-number-one hypothesis used in the conic restriction formula.
+Here type III means a primitive divisorial contraction of the current smooth model, and the normal Du Val conic-bundle condition is explicit. The [direct normal-case proof](general-type-iii-singularity-correction.md#the-normal-case-survives) shows that every normal exceptional divisor of an actual primitive type-III contraction has these properties. A prime component of a larger simultaneous contraction is covered only when it also has this primitive contraction. This is the relative Picard-number-one hypothesis used in the conic restriction formula. The same correction note explains why the older unrestricted conic and semismooth classification cannot be invoked for nonnormal type-III divisors.
 
 Both \(A\) and \(B\) tend to zero along the selected infinite history. Consequently, any cofinal succession of these actual normal-conic horizontal escapes must have
 
@@ -47,7 +47,7 @@ C'\equiv-K_S-L,
 
 where \(L\) is an effective vertical divisor specified below. These are restrictions on an actual escape, rather than existence statements for those curves.
 
-A positive-incidence contained flop can leave its transform as an actual type-III exceptional divisor only in the exceptional ordinary transition whose source surface is \(\mathbb F_3\) and whose center is its negative section. In particular, positive incidence from a normal rational type-III divisor with positive Chern intersection always loses actual type-III contractibility. This statement allows arbitrary smooth rank-one flop centers and spectra; the exceptional transition is forced to be ordinary by its numerical data.
+A positive-incidence contained flop cannot have a normal Du Val transform, hence cannot preserve an actual normal primitive type-III contraction. If the transform belongs to the classical nonnormal conic sector whose rational normalization gives cube \(7\) and Chern intersection \(-2\), the only possible transition has source \(\mathbb F_3\) and its negative section as center. Positive source Chern intersection excludes a return to this classical sector. Preservation of an arbitrary nonnormal type-III contraction is not excluded. The restricted necessity allows arbitrary smooth rank-one flop centers and spectra; its exceptional transition is forced to be ordinary by its numerical data.
 
 There is a monotone object which survives a change of target: the restrictions of \(D\) form decreasing real Cartier b-divisors on the fixed surface function field, and the \(D\)-degrees of a transported covering curve family decrease. Their coefficients have no proved positive lower bound. An explicit contained ordinary flop below introduces arbitrarily many new normalization blowups while keeping the original smooth normalization fixed across the examples. A second local example gives incomparable contraction targets with the same unique crepant exceptional valuation.
 
@@ -96,7 +96,7 @@ Substitution in (HC6) proves (HC7). Other components and other local positive ro
 
 ## The conic restriction
 
-A horizontal rational curve forces the normalization of the contraction image curve to be \(\mathbb P^1\). A normal type-III divisor has Du Val singularities and is a conic bundle over this curve. Its minimal resolution \(S\to E\) is therefore a rational ruled surface with vertical blowups.
+A horizontal rational curve forces the contraction image curve to be \(\mathbb P^1\). By the explicit normal Du Val conic-bundle hypothesis, the minimal resolution \(S\to E\) is a rational ruled surface with vertical blowups.
 
 Let
 
@@ -264,13 +264,13 @@ Equations (HC15)–(HC17) prove (HC2). They also show that a nonpositive-inciden
 
 Along any cofinal collection of such stages in the original selected history, (HC6) now proves (HC3). A finite set of integral fiber classes has only finitely many positive pairings with \(D\), separated from zero; its zero pairings cannot give a horizontal escape by (HC8). This proves the stated escape from every fixed finite set of marked fiber classes. There is no assertion that the corresponding rational rulings on a fixed surface function field are distinct.
 
-## Loss of actual type-III contractibility
+## Restriction on return to the classical type-III sector
 
-Suppose \(E\) is normal and rational, and a rank-one flop has positive \(E\)-degree and at least one old exceptional component contained in \(E\). If its transform \(E^+\) were normal and type III, it would be Du Val. Run the inverse flop, which is \(E^+\)-negative.
+Suppose \(E\) is normal Du Val and rational, and a rank-one flop has positive \(E\)-degree and at least one old exceptional component contained in \(E\). If its transform \(E^+\) were normal Du Val, run the inverse flop, which is \(E^+\)-negative.
 
-The surface argument used in [the negative-step proof](general-finite-birational-conductor.md#the-negative-step) only needs Du Val singularities and negative canonical degree on the contracted curves at this point. On a crepant resolution, the contracted configuration consists of \((-1)\)- and \((-2)\)-curves. Contracting the former leaves a Du Val image \(T_E\). The outgoing normal boundary cannot have a curve with positive canonical degree over this canonical surface, by exceptional negativity. It therefore equals \(T_E\). Applied to the inverse flop, this says that \(E\to T_E\) is finite, contradicting the old contained exceptional component. Thus \(E^+\) cannot be normal if it remains type III.
+The surface argument used in [the negative-step proof](general-finite-birational-conductor.md#the-negative-step) only needs Du Val singularities and negative canonical degree on the contracted curves at this point. On a crepant resolution, the contracted configuration consists of \((-1)\)- and \((-2)\)-curves. Contracting the former leaves a Du Val image \(T_E\). The outgoing normal boundary cannot have a curve with positive canonical degree over this canonical surface, by exceptional negativity. It therefore equals \(T_E\). Applied to the inverse flop, this says that \(E\to T_E\) is finite, contradicting the old contained exceptional component. Thus \(E^+\) cannot be normal Du Val.
 
-For a nonnormal actual type-III divisor, the normalization is a \(\mathbb P^1\)-bundle over a double cover of the image curve. Its birational rationality makes both curves rational. [Uehara, the proof of Proposition 2.4 and Remark 2.5](https://arxiv.org/pdf/math/0312498#page=11), consequently give
+Assume now that the target lies in the classical nonnormal conic sector: its normalization is a \(\mathbb P^1\)-bundle over a double cover of the smooth image curve, with the semismooth conductor used in Uehara's calculation. Its birational rationality makes both curves rational. [Uehara, the proof of Proposition 2.4 and Remark 2.5](https://arxiv.org/pdf/math/0312498#page=11), then give
 
 \[
 (E^+)^3=7,\qquad c_2(X^+)E^+=-2.
@@ -293,7 +293,7 @@ d=8,\qquad w_j=e_j=W_j=1.
 
 There is exactly one exceptional component, and the flop is ordinary: a smooth single-curve flop with this spectrum has length and width one, as in [Toda, *Non-commutative width and Gopakumar–Vafa invariants*, Example 1.2 and Remark 1.4](https://arxiv.org/pdf/1411.1505#page=2). The resolved conic surface has no vertical blowup, so \(E\) is a Hirzebruch surface. The center is a section with \(C^2=-3\), forcing \(E\simeq\mathbb F_3\) and \(C\) its negative section.
 
-Thus (HC19) is the only possible type-III-preserving positive transition. In particular, a source with \(c_2(X)E>0\) cannot preserve actual type-III contractibility under a contained positive-incidence flop. The numerical necessity does not supply a new contraction morphism in a compact example.
+Thus (HC19) is the only possible positive transition back to the stated classical type-III sector. In particular, a source with \(c_2(X)E>0\) cannot return to that sector under a contained positive-incidence flop. This does not exclude arbitrary nonnormal type-III targets: the [length-three example](general-type-iii-singularity-correction.md) does not have the semismooth local structure required above. The numerical necessity does not supply a new contraction morphism in a compact example.
 
 For an ordinary positive-incidence flop with \(E\) smooth along its center, the loss can be seen directly. On the common blowup, the old surface is unchanged, and its finite map to the new surface has
 
@@ -485,7 +485,7 @@ The opposite diagonals in (HC32) prevent either marked fan from refining the oth
 
 ## Remaining global mechanism
 
-The actual normal-conic stage is now more constrained: any contained horizontal escape consumes a square or Chern budget relative to its positive fiber degree, and repeated stages force that degree to zero. Positive incidence almost always loses type-III contractibility immediately; the sole possible preserving transition has the numerical geometry in (HC19).
+The actual normal-conic stage is now more constrained: any contained horizontal escape consumes a square or Chern budget relative to its positive fiber degree, and repeated stages force that degree to zero. Positive contained incidence loses normal type-III contractibility. A return to the classical nonnormal conic sector requires the numerical geometry in (HC19); other nonnormal type-III targets remain outside that argument.
 
 Finite birational group provides the fixed finite prime support, but has not bounded the marked ruling classes whose positive \(D\)-degrees approach zero. Once nonnormality appears, neither the normalization function field, the self-intersection of a lifted rational curve, nor the list of crepant ambient prime valuations controls conductor intersections or the residual base ideals in (HC28).
 
