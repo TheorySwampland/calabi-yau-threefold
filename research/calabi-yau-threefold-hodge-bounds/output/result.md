@@ -1,6 +1,6 @@
 # Current research result
 
-Date: 2026-10-27. Status: the unrestricted proposition is **unresolved**, and Owner's exploration remains active. A smooth K3 path is now uniformly bounded when the two ordinary cap MMPs selected by one actual ample polarization both end over points, including rigid original caps and arbitrary root multiplicities. Independently, every actual nef nonzero isotropic cap of Picard number at most three has bounded generated nef-ray degrees, giving a qualitative whole-path bound when both ends satisfy that condition. In the actual large-volume minimum-source branch, $T_R^1(-m)=0$ for $m\ge6$ and $T_R^2(-m)=0$ for $m\ge12$, without an additional Chern ceiling. A specified five-dimensional Gorenstein low-equation host produces the remaining weight-four or weight-five class and an exact Fano extension; those host properties are not produced universally. The Fitting-cycle budget restricts absorption, normal-contact coisotropic images have Hodge sum at most $42$, and the generic-period first image retains the source's middle Hodge structure. Full weighted quartic equality and the earlier scoped numerical bounds remain valid. No absolute source deficit or universal degeneration reduction is proved. New deductions await separate mathematical review. The AI forum is closed.
+Date: 2026-10-27. Status: the unrestricted proposition is **unresolved**. This completed fourteen-file batch is frozen for Owner's quota-directed pause; no new research starts until Owner resumes. For every actual weighted nonfibred minimum-selector source with $V\ge730$, the full cone has $T_R^1(-m)=0$ for all $m\ge4$, without a Chern ceiling, no-Francia or freeness hypothesis. Only negative tangent weights one through three remain, and both proposed quartic and quintic Gorenstein hosts are excluded. Smooth K3 paths are bounded for the stated point/curve, paired Picard-one conic, and nef-isotropic cap routes; coisotropic images with zero-degree correction have Hodge sum at most $42$. Full weighted quartic equality, the obstruction cutoff and earlier scoped numerical bounds remain valid. No absolute source deficit or universal degeneration reduction is proved. New deductions await separate mathematical review. The AI forum is closed.
 
 ## Proposition
 
@@ -16,7 +16,75 @@ The current literature input remains consistent with the supplied open status. [
 
 ## Current continuation
 
-This continuation starts from synchronized state 97a78a2. The frozen ten-file cut has seven new proofs and the three summaries, with no old-proof consumer edit. All seven proofs have been read in full and are integrated here. Earlier valid results remain in place, and no additional exploratory note is admitted.
+This continuation starts from synchronized state d13ac6b. The exact completed manifest has eleven new proofs and the three summaries. All eleven proofs have been read in full and accepted by root. The previously accepted seven-proof synthesis is retained with the final four theorem deltas and their scope consequences. This batch is frozen for Owner's quota-directed pause; the question remains unresolved, and no new work starts until Owner resumes. Earlier valid scope and archive bodies remain in place.
+
+### A point or curve Mori base at each K3 endpoint
+
+The [point-or-curve theorem](../work/k3-path-mori-base-curve-bound.md) extends the paired point-base result to an actual projective SNC path with smooth projective components, smooth K3 double surfaces, no triples, trivial central dualizing sheaf and rationally connected caps. The path has a proper semistable smoothing with smooth total space and strict projective Calabi–Yau general fibre. Choose **one actual ample rational divisor on the central path** and run the ordinary cap $K$-MMPs with scaling of its restrictions. If both final Mori bases have dimension at most one, the smooth fibres have uniformly bounded Hodge numbers.
+
+Point/curve and curve/curve pairs are included, with coincident or distinct induced elliptic fibrations on the boundary. The original normals may be rigid, mixed, non-nef or non-effective. The degree of the chosen ample divisor, path length, gluing maps and repeated-root multiplicities are unrestricted within this route.
+
+The joint allocation retains the pulled-back terminal base classes:
+
+$$
+A_-\equiv n_-+b_--b_+=\sum_a\lambda_ac_aC_a,\qquad
+A_+\equiv n_++b_+-b_-=\sum_a(1-\lambda_a)c_aC_a,
+\qquad0\le\lambda_a\le1.
+$$
+
+Every original occurrence is counted once across the two allocations. For a curve endpoint the base is $\mathbf P^1$, its K3 fibre class $C$ is primitive nef isotropic, and $d=nC\in\{1,\ldots,9\}$. Put
+
+$$
+\alpha=d-\frac{n^2}{2d},\qquad q=n+\alpha C,
+\qquad q\text{ nef and big},\qquad q^2=2d^2\le162.
+$$
+
+The normalized class alone does not bound the negative cube $n^2$. The new joint inequalities do. Let $V_T\ge162$ bound the terminal Fano and canonical weak Fano volumes, and put $I_0=\operatorname{lcm}(1,\ldots,20)=232792560$. Then every curve endpoint has
+
+$$
+-\frac{V_T}{2}\le\alpha\le A_0,
+\qquad A_0=\max\{I_0V_T+18,\ 36+V_T/2\}.
+$$
+
+For distinct curve rays the stronger upper bound is $27$. For coincident primitive rays, the two coefficients have sum at most $36$, so each is bounded using the other's lower bound. No common endpoint polarization or vanished base term is assumed.
+
+On the actual terminal del Pezzo threefold $W\to\mathbf P^1$, set $m_0=1+\lceil2A_0\rceil$ and $P=I_0(-K_W+m_0F_W)$. Both $P$ and $P-K_W$ are ample, and $6144P$ is very ample with uniformly bounded cube. Thus these **actual joint terminal models** form a bounded projective family and have bounded third Betti number $B_T$. The proof does not infer unrestricted del Pezzo-fibration boundedness or assume that the K3's Euler number detects every singular fibre.
+
+Effective fibre completions of $A_\pm$ give nef-big classes with bounded square and Cartier index dividing $I_0^3$. The inverse-ADE estimate bounds their full coefficient mass $M_0$ and weighted normalization genus $G_0$, retaining all repeated roots. The earlier terminal-MMP intersection-cohomology comparison gives a uniform point-step constant $Q_0$. The complete path therefore satisfies
+
+$$
+\boxed{h^{1,1}(X_t)\le3+(I_0+1)M_0,\qquad
+h^{2,1}(X_t)\le B_T+G_0+\tfrac12I_0M_0Q_0+21.}
+$$
+
+The internal restriction map cancels the unrestricted path-length terms. No shortened central fibre or replacement smoothing is needed. The separate paired conic theorem below covers two surface bases of Picard number one. Mixed pairs involving a surface base, higher-rank base terms and production of the required degeneration for every target remain outside the combined paired conclusions.
+
+### Two conic Mori bases of Picard number one
+
+The [conic-base theorem](../work/k3-conic-base-bound.md) first bounds every actual terminal conic Mori base $B$ arising from the ordinary cap program, without assuming anticanonical movability. The restriction of the Du Val anticanonical K3 boundary has generic degree two over $B$. Its Stein factorization gives a finite double cover $Y\to B$, with $Y$ a Du Val K3 surface. The reduced branch divisor yields a rationally connected half-log-canonical surface pair $(B,\frac12D)$ with $K_B+\frac12D\sim_{\mathbf Q}0$. Surface boundedness up to isomorphism in codimension one is actual boundedness, so these bases form a bounded projective family. This half-boundary lies on the base; no moving half-anticanonical boundary on the terminal threefold is assumed.
+
+The whole-path extension has an additional paired hypothesis. The two ordinary cap MMPs selected by **one actual ample central polarization** must both end in conic Mori fibrations, and
+
+$$
+\boxed{\rho(B_-)=\rho(B_+)=1.}
+$$
+
+With the same smooth projective semistable K3 path, rationally connected caps, smooth total space, no triples, trivial central dualizing sheaf and strict projective Calabi–Yau general fibre, this bounds both smoothing Hodge numbers. Original cap normals may be rigid or non-nef, and all internal links, gluing maps and repeated roots remain. This is a separate paired branch from the point-or-curve theorem.
+
+Choose bounded very ample base classes and let $q_i$ be their integral nef-big pullbacks to the common K3. The conic identity gives
+
+$$
+q_i n_i=H_{B_i}(-4K_{B_i}-\Delta_i),\qquad
+2\le q_i^2\le D_0,\qquad q_i n_i\le C_0.
+$$
+
+Picard number one makes the actual scaled base term $b_i=x_iq_i$, $x_i\ge0$. The complementary effective allocations then control the coefficients and discriminant degrees. For nonproportional $q_-,q_+$, the integral Hodge-index gap $(q_-q_+)^2\ge q_-^2q_+^2+1$ gives uniform scalar bounds. For proportional classes, the effective sum bounds the degrees; only the signed difference of base coefficients is needed, and the two coefficients are not bounded individually.
+
+The actual relative anticanonical inequality $n_iR\ge0$ on every $q_i$-null root controls the remaining root correction. The inverse-Cartan estimate bounds the entire coefficient mass and weighted normalization genus, including repeated roots, without bounding the anti-invariant parts of the normal classes or dropping exceptional-root corrections from a formal double-cover trace formula.
+
+The joint discriminant-degree bound also controls terminal topology. Away from the bounded set of singular base points and images of terminal singularities, the smooth-total-space conic equation has only nodal discriminant singularities. Over each omitted point, take a smooth local base cover and normalize. The resulting terminal Cohen–Macaulay model is equidimensional and flat, and its relatively ample $-I_0K$ has fibre degree $2I_0$, where $I_0=\operatorname{lcm}(1,\ldots,20)$. The reduced fibre is a rational tree with at most $2I_0$ components; its finite quotient has Euler characteristic between $1$ and $2I_0+1$. Thus every omitted contribution is bounded. Since $\rho(W_i)=2$ in this paired branch, $b_3(W_i)=6-e(W_i)$ is bounded.
+
+These terminal Betti, coefficient and genus bounds feed the accepted intersection-cohomology MMP comparison and cancel path length in the smooth-link formula. The proof does not assert boundedness of the conic total spaces or of threefold Milnor numbers. Base boundedness itself has no Picard-number-one condition, but the paired argument uses it essentially: higher-rank nef base terms need not be scalar multiples of one bounded class. Mixed pairs involving a surface base, the remaining higher-rank base terms, and universal degeneration production remain outside this extension.
 
 ### A Fano terminal model at each K3 endpoint
 
@@ -49,7 +117,7 @@ $$
 h^{2,1}(X_t)\le B_F+G_0+\tfrac12 I_0M_0Q_0+21.}
 $$
 
-The actual link source restrictions remove the path-length terms in the semistable formula. No shortening or new smoothing is required. If either final Mori base has positive dimension, the uncancelled base terms remain outside this proof. No degeneration or suitable pair of scaled cap programs is produced for every Calabi–Yau threefold.
+The actual link source restrictions remove the path-length terms in the semistable formula. No shortening or new smoothing is required. Curve bases are now covered by the joint allocation and terminal-polarization theorem above, which retains their base terms. The paired conic theorem also covers two Picard-one surface bases. Other surface-base combinations and production of a suitable degeneration or pair of scaled programs for every Calabi–Yau threefold remain open.
 
 ### Nef isotropic K3 caps of Picard number at most three
 
@@ -83,7 +151,36 @@ $$
 C'=2\operatorname{lcm}(1,\ldots,19)C=465585120C.
 $$
 
-An actual boundary-curve blowdown formula with bounded coefficients supplies such a trace only when its stopping nef class already has the required generator bound. No arbitrary flip transport or universal stopping class is asserted. The remaining general nef-cap case has a first all-vertical bad exit at Picard number at least four, outside the covered smooth-surface cones and good-prefix reductions. Its nonbig Weil boundary still needs a generator bound or a suitable actual trace formula.
+An actual boundary-curve blowdown formula with bounded coefficients supplies such a trace only when its stopping nef class already has the required generator bound. The relative all-vertical flip formula below now supplies an effective vertical trace, but global nefness and bounded positive degree of its residual class remain additional requirements. The new equidimensional divisorial-program theorem closes another arbitrary-rank branch. Outside these and the earlier reductions, the higher-rank all-vertical case still needs source control through flips or a bounded-degree globally nef trace, and control of surface-fibre contractions.
+
+### Equidimensional cap and a divisorial program
+
+The [equidimensional-ray theorem](../work/k3-cap-equidimensional-ray-bound.md) gives a second qualitative nef-cap branch at arbitrary Picard rank. Start from an actual smooth rationally connected cap with generated $L=-K_W$, $\nu(L)=2$, and smooth anticanonical K3 normal $mF$, $m>0$, $F$ primitive nef isotropic. Require both:
+
+* Every fibre of the actual anticanonical morphism $g:W\to Z$ has dimension one.
+* Some ordinary $K_W$-MMP has only divisorial birational steps, followed by a Mori fibre space, so its composition from $W$ to the final total space is a morphism.
+
+Then every positive-$L^2$-degree extremal nef ray has an integral globally generated representative $D$ with $0<L^2D\le C$, for a uniform qualitative constant independent of the cap Picard number. If both actual caps satisfy these hypotheses, the joint-trace and common-ray theorems bound the whole smooth K3 path through arbitrary links. The full smooth projective semistable, normal-matching, trivial-dualizing and strict-fibre hypotheses remain in force. No claim is made that every cap admits such a divisorial program.
+
+The proof separates terminal boundedness from source boundedness. A general member of $|2L|$ gives a moving half-boundary with uniformly log-canonical crepant transforms along **any** cap MMP. The final Mori bases and the actual final total spaces are bounded, including when flips occur. When the birational composition is a morphism, boundedness of the target and the actual base-polarized morphism also bounds the original smooth cap. A rational composition through flips does not justify this latter application; boundedness modulo flops is not substituted for actual boundedness.
+
+An independent theorem then starts from an actually bounded family of caps with equidimensional anticanonical maps. It bounds all-vertical birational rays even for non-Q-Gorenstein Picard-one targets. Connected anticanonical sections force the positive-degree image of a contracted fibre to be a line. Exceptional surfaces lie over such lines or the bounded genus-one discriminant; their actual rulings and the remaining one-dimensional fibre components have bounded data. For a surface contracted to a point, the proof uses its full integral cohomology restriction map, rather than assuming bounded-degree curves span every surface Néron–Severi group.
+
+These integral restriction and curve conditions cut out the one-dimensional pullback kernel of the target's Cartier classes. Finite stratification of the actual maps bounds its primitive positive $L^2$ degree, and multiplication by $1536$ makes the nef-big representative generated. The earlier horizontal, curve-target and surface-target results complete the positive-degree ray list. Surface fibres of $g$ are precisely outside this kernel argument: contracted curves can vary inside them without being components of a bounded one-dimensional fibre.
+
+The note also refines the first bad $(-2,-2)$ exit. If the next global Mori contraction is a conic bundle, the base has nef anticanonical divisor except possibly on one smooth rational curve of square $-3$ or $-4$. Its minimal model is $\mathbf P^2$ or $\mathbf F_e$ with $e\le4$; bounded Picard number bounds the inverse point blowups. This gives bounded actual models for that divisorial-program subcase, while ray control still uses the stated equidimensionality.
+
+Relative all-vertical programs do retain an effective trace even through flips:
+
+$$
+H=tmF+P_i(t)+Z_i(t),\qquad Z_i(t)\ge0,\qquad FZ_i(t)=0.
+$$
+
+The contracted root rank is at most eighteen. A uniform Cartier index and a wall denominator bound make a bounded multiple of $P_i(t)$ integral and generated **if it is globally nef**. Relative nefness alone is insufficient, and $FP_i(t)=FH$ leaves the positive degree unbounded. Thus this trace supplies no automatic bounded-degree stopping class.
+
+For an immediate birational contraction whose exceptional ruled surface contains the bad curve, its Hirzebruch index satisfies $2\le e\le6$; equidimensionality excludes $e=2$. The new centre has normal type $(-4,e-4)$, so induction confined to $(-2,-2)$ is not closed. At $e=6$ an affine $D_4$ fibre returns the model to the generated nef isotropic cap class with normal multiplicity $m+1$.
+
+Together with the rank-three, horizontal, smooth-cone and good-prefix branches, the remaining higher-rank case requires control of actual sources through flips or a globally nef residual trace of bounded positive degree, and control of contractions inside surface fibres. No universal degeneration reduction or unrestricted Hodge bound follows.
 
 ### Full weighted quartic equality
 
@@ -125,6 +222,39 @@ makes outside sections fill its first-order quotient on the full intersection sc
 
 The [earlier endpoint transgression](../work/endpoint-parameter-transgression.md) remains a valid conditional first-overflow calculation, including its three-step example. Its extra presentation and section-lifting assumptions are unnecessary for the completed endpoint theorem; the example does not assert a Calabi–Yau realization.
 
+### Universal weighted negative tangent cutoff
+
+The [universal cutoff theorem](../work/weighted-quartic-negative-tangent-cutoff.md) applies to **every actual nonfibred minimum-selector source with $V\ge730$**, including the full weighted ring with Francia cycles:
+
+$$
+\boxed{T_R^1(-m)=0\qquad(m\ge4).}
+$$
+
+No Chern ceiling, free-selector assumption or absence of Francia cycles is required. This is the full cone tangent space, including ample-model singularity directions. The only remaining negative tangent weights are one, two and three. In particular, the entire weight-five space is now zero; the earlier description of potentially obstructed weight-five vectors is only a precursor.
+
+Let $w$ be the primitive quartic count. The actual quintic multiplication map has a two-dimensional linear parameter space whose restriction surjects onto its coefficient quotient. Its rank-failure locus has dimension at most one. For each integral curve in that locus, lift to its rank-one tensor incidence and compare product-section dimensions on a smooth covering curve. If the two factor spans have dimensions $l,s$, then $l+s-1\le2s$, so its vector span has dimension at most $w+1$. Atomicity gives restriction rank at least $r-1$ on every source prime. Thus $r\ge w+3$ excludes divisorial coefficient-rank failure, including exceptional and $H$-null primes; different minors may be used at different primes.
+
+The universal quartic-constant vanishing and the local polynomial description then write an actual conormal map of weight $-m$, $m\ge4$, as
+
+$$
+\varphi=\sum_a q_a\frac{\partial}{\partial w_a},\qquad
+q_a\in\operatorname{Frac}(R)_{4-m}.
+$$
+
+The actual quintic equations and full coefficient rank remove every divisorial pole from these rational coefficients on the smooth source. Hence $q_a\in H^0(X,(4-m)H)$. At $m=4$ they are constants, giving ambient quartic translations and zero absolute cotangent class. For $m\ge5$ they vanish. This uses source normality and does not assume a global polynomial product or normality of the lower-equation ring.
+
+The complementary range is $r\le w+2$. The full quartic budget $2w\le10+V-3r$ gives, with $a=r-3$,
+
+$$
+a\le\frac{V-1}{5},\qquad
+4a-\frac{a^2}{V}-c
+\ge\frac{9V-858-1/V}{25}>0.
+$$
+
+The retained minimum-selector cDV theorem supplies the ample model's local complete-intersection property. The general full-cone HN criterion and section-cone comparison therefore kill every weight $-m$ with $m\ge4$ in this complementary range as well, without a separate Chern ceiling. The two integer ranges exhaust all sources.
+
+The earlier weighted strand, quintic kernel, host exclusion and no-Francia cutoff remain valid inputs and precursors. There is no surviving weight-four or weight-five tangent-production branch. No class in weights one through three, absolute deficit bound, source-volume bound or unrestricted Hodge bound is produced.
+
 ### The extreme resolution strand and actual tangent cutoff
 
 The [weighted-strand theorem](../work/weighted-francia-top-resolution-strand.md) uses the actual nonfibred minimum-selector ring with $V\ge730$, $r=\dim R_1$ and primitive quartic space $W$, of dimension $w=q_4(R)$. For its minimal weighted presentation $R=P/I$ and every $p\ge1$,
@@ -147,7 +277,7 @@ $$
 
 The tangent cutoff uses additional geometry. Automatic integration of a hypothetical weight-minus-six class lets the Hilbert numerator exclude its sextic constant values. Moving-curve multiplication proves $(\operatorname{ann}_Q Q_2)_1=0$, eliminating septic linear values. Radical localization and variation of the actual quadratic pencils then eliminate octic quadratic values. The weighted quartic budget also gives the already-needed vanishing for all higher weights; the retained [minimum-selector cDV theorem](../work/minimum-selector-cdv-ample-model.md#result) supplies the local-complete-intersection hypothesis of that vanishing criterion. No extra Chern ceiling, finite-base condition or reduced fixed curve is imposed.
 
-Thus the possible negative tangent window is weights **one through five**. The conditional algebraic implication $T_R^1(-6)\ne0\Rightarrow216V\le V_4$ remains valid, but its premise is empty on these actual large-volume sources. It is not a new source exit. For weights four and five only the primary obstruction can remain; the host construction below avoids even that obstruction under its own hypotheses.
+This earlier strand theorem confined the general window to weights one through five. The universal cutoff above now removes weights four and five on every actual weighted source; the remaining window is one through three. The conditional algebraic implication $T_R^1(-6)\ne0\Rightarrow216V\le V_4$ remains valid, but its premise is empty on these actual large-volume sources. It is not a new source exit. The earlier obstruction cutoff implies that only a primary obstruction could occur in weights four and five; the new universal theorem now makes both tangent spaces zero on the actual sources. The generic host construction avoids it under its own hypotheses; the current host-exclusion theorems rule out the required quartic and quintic hosts on every actual weighted source in scope.
 
 Weighted restriction also gives $\eta_2\ge2w$ and $\mu_3\ge3w$ for the primitive quadratic and cubic counts. With $s_2$ denoting the number of binary ones and $w_r=s_2(r-3)+s_2(r-2)+s_2(r-1)-5$,
 
@@ -158,9 +288,160 @@ $$
 
 This condition does not control its coordinate base. Gorenstein self-duality sends the top strand to excess at least $8w$ when $w>0$, so it does not supply the degree-one linear Koszul classes needed for balanced subsystem ranks. No nonzero negative tangent or absolute deficit bound is produced.
 
-### An actual Gorenstein host produces a Fano extension
+### The linear kernel for weight-five integration
 
-The [low-equation host theorem](../work/low-equation-gorenstein-host-extension.md) starts from the full section ring of an integral nef-big divisor on a smooth strict Calabi–Yau threefold. Require a minimal presentation with variable weights at most three and equation weights at most six, as supplied in the no-Francia minimum-selector branch. For $q\in\{4,5\}$ put
+The [quintic-kernel theorem](../work/quintic-weight-linear-integration-kernel.md) uses the same actual nonfibred minimum-selector ring with $V\ge730$, allowing the full weighted Francia quotient. Write $E_d=(I/P_+I)_d$ for its minimal equation space and $S_j=\operatorname{Tor}_2^P(R,\mathbf C)_j$ for its first-syzygy space. The new next-to-top count and obstruction detector are
+
+$$
+\boxed{\dim S_{11}=\mu_3w^2,\qquad
+T_R^2(-10)\hookrightarrow S_{10}^*.}
+$$
+
+The detector takes constant values on the weight-ten syzygies and is injective for the full ring, retaining all possible linear and quadratic values on higher syzygies. No ambient derivation has weight minus five. Quintic equation constants therefore define $\operatorname{ct}_5:T_R^1(-5)\to E_5^*$, and the primary obstruction satisfies
+
+$$
+\boxed{\kappa_2^{-1}(0)=\ker\operatorname{ct}_5.}
+$$
+
+This is equality of the sets of primary zeros; no reduced scheme structure is asserted for the quadratic obstruction equations.
+
+The zero-constant subspace has a finite linear description. Set
+
+$$
+A_6=\operatorname{Hom}(E_6,R_1),\qquad
+H_{\rm tail}=\operatorname{Hom}(E_7,R_2)\oplus\operatorname{Hom}(E_8,R_3),\qquad
+B_5=\bigoplus_{j=7}^{12}\operatorname{Hom}(S_j,R_{j-5}).
+$$
+
+Evaluate the actual first-syzygy differential on sextic values and on septic/octic values to obtain $L_6:A_6\to B_5$ and $L_{\rm tail}:H_{\rm tail}\to B_5$. The latter is injective, and
+
+$$
+\boxed{K_5=\ker\bigl(A_6\xrightarrow{L_6}B_5/\operatorname{im}L_{\rm tail}\bigr)
+\simeq\ker\operatorname{ct}_5.}
+$$
+
+Each sextic-value vector in $K_5$ has a unique full completion on the higher equations. These matrices use the actual multiplication and full first-syzygy coefficients; equation counts or Hilbert data alone do not determine the kernel.
+
+The kernel theorem gives the following exact polynomial family for every completed vector; the recovery theorem below shows that the actual kernel is zero in the full source class:
+
+$$
+\mathcal B=P[t]/(F_i-tp_i)_i,\qquad\deg t=5,
+\qquad p_i=0\quad(\deg F_i\le5).
+$$
+
+The nonzero equation values have weights one, two and three. Exact lifts of the first syzygies prove $(J_t:t)=J_t$ and flatness directly. A primary-zero class with a nonzero quintic constant would instead force $(V,r,c)=(5,5,50)$ by cyclotomic elimination, excluded in this source range. Thus the linear kernel is exactly the unobstructed weight-five locus, without a host hypothesis.
+
+The conditional nonzero-vector implication gives the canonical Gorenstein Fano extension and $125V\le V_4$. The recovery theorem below proves $K_5=0$ for every actual weighted source in scope, so that implication has empty premise here. The finite kernel description and exact integration construction remain valid, without an unconditional source bound or absolute deficit estimate.
+
+### Quintic recovery on the full weighted source
+
+The [weighted-recovery theorem](../work/quintic-equation-weighted-source-recovery.md) applies to every actual nonfibred minimum-selector ring with $V\ge730$, including primitive quartic generators from Francia cycles. Put $J_5=P\cdot I_{\le5}$ and $A_5=P/J_5$. Then
+
+$$
+\boxed{Y=\operatorname{Proj}R\hookrightarrow\operatorname{Proj}A_5
+\text{ is an isomorphism on a nonempty ambient open meeting }Y,}
+$$
+
+and consequently
+
+$$
+\operatorname{Hom}_P(I,R)\hookrightarrow\operatorname{Hom}_P(J_5,R),\qquad
+\operatorname{ct}_5:T_R^1(-5)\hookrightarrow E_5^*.
+$$
+
+The new step eliminates the quartic variables using actual quintic equations. With $W_4$ the primitive quartic space and $M_5=R_5/(R_2R_3)$, multiplication gives $R_1\otimes W_4\twoheadrightarrow M_5$. For a general two-dimensional linear parameter space $T$, actual Artin multiplication gives $\mu(T\otimes W_4)=M_5$, hence $\dim M_5\le2w$. Every nonzero linear evaluation annihilating $T$ therefore makes the quintic coefficient matrix surjective onto $W_4$. A nonvanishing minor solves all quartic variables on the actual moving section. Its projective rank-failure locus has dimension at most one; no generic-matrix assumption is used.
+
+The trace and Petri reconstruction on the full canonical member remains valid with arbitrary fixed multiplicities. The exact fixed-quotient theorem supplies the weaker identity $G_1G_3\subset G_2G_2$, even when primitive quartics are present; equality $G_4=G_2G_2$ is not assumed. This recovers the cubic-coordinate ratios, and quintic elimination recovers the quartic ratios. Source-regular local Nakayama lifts the moving-open equality to the ambient statement without regularity or purity of the low-equation ring.
+
+Combining the injective constant map with the earlier exact primary-zero criterion gives
+
+$$
+\boxed{K_5=\ker\operatorname{ct}_5=0,\qquad
+\kappa_2^{-1}(0)=\{0\}.}
+$$
+
+The latter is a set-theoretic statement. At this precursor stage, any nonzero weight-five class would have a nonzero primary obstruction. The universal cutoff now proves $T_R^1(-5)=0$ on the entire actual source class. The nonzero-kernel Fano implication remains conditional with empty premise, and there is no weight-five tangent or integration exit.
+
+Also, $A_5$ is not equidimensional of dimension five: its projective scheme has the three-dimensional source as a component and agrees with it on that open. The general weighted quintic-host dimension route is therefore excluded. No source-volume or Hodge bound follows, and the lower negative weights remain unresolved.
+
+### Quartic polynomial structure and host exclusion
+
+The [quartic-host theorem](../work/quartic-polynomial-host-exclusion.md) treats the full actual weighted minimum-selector ring with $V\ge730$. Write $P=P_0[w_1,\ldots,w_w]$, with $P_0$ generated in weights at most three and the primitive quartic variables of weight four. Minimality makes every equation of weight at most four lie in $P_0$, so
+
+$$
+A_4=C_4[w_1,\ldots,w_w],\qquad
+C_4=P_0/(P_0\cdot I_{\le4}).
+$$
+
+On a homogeneous open meeting the actual source, quintic coefficient elimination and canonical reconstruction give
+
+$$
+\boxed{(C_4)_f\simeq R_f,\qquad
+(A_4)_f\simeq R_f[u_1,\ldots,u_w],\qquad\deg u_a=4.}
+$$
+
+The source quotient is evaluation at $u_1=\cdots=u_w=0$. Its containing component has dimension $4+w$. Thus an equidimensional five-dimensional $A_4$ would force $w=1$; dimension alone does **not** exclude that remaining case.
+
+The canonical shift does exclude it. The actual ring is finite over $C_4$, using the degree-two parameter ideal. If $A_4$ were equidimensional Gorenstein of dimension five with $\omega_{A_4}=A_4(-4)$, then $C_4$ would be equidimensional Gorenstein of dimension four with trivial canonical module. Finite canonical duality gives $\operatorname{Hom}_{C_4}(R,C_4)\simeq R$. A degree-zero map has nonzero scalar value on $1$, supplies a retraction, and forces the finite birational extension to be $C_4=R$, contradicting $w=1$. No initial normality or injectivity of $C_4\to R$ is assumed.
+
+Consequently the proposed weight-four Gorenstein host is excluded on **every actual weighted source** in scope. Together with quintic recovery, both proposed host routes are closed: the quintic case fails its dimension hypothesis, while the quartic case additionally uses canonical duality when $w=1$.
+
+The visible local constant directions in the free coordinates $u_a$ are ambient quartic-variable translations and represent zero in absolute cotangent cohomology. This does not classify global deformations: a local conormal coefficient can be a degree-zero rational function, and extension across the complement remains a condition. The local product and host exclusion alone did not prove weighted $T_R^1(-4)=0$; the universal cutoff above supplies the missing global coefficient argument and the complementary HN estimate.
+
+### Quartic reconstruction and the no-Francia cutoff
+
+The [moving-trace theorem](../work/moving-canonical-trace-deformation-cutoff.md) assumes the actual nonfibred minimum selector with $V\ge730$ and no degree-one Francia subcycle in the full canonical fixed divisor. Let $R=P/I$ be its full ring, with variable weights at most three, and put $J_4=P\cdot I_{\le4}$ and $A_4=P/J_4$. The quartic equations recover a nonempty **ambient open** of the actual ample model:
+
+$$
+Y=\operatorname{Proj}R\hookrightarrow\operatorname{Proj}A_4
+\quad\text{is an isomorphism on a nonempty source open.}
+$$
+
+The proof retains the full nonreduced canonical member $D=C_0+Z$. Trace from the smooth normalization $C$ injects $H^0(C,\omega_C)$ into $H^0(D,\omega_D)$. The moving-curve bounds give gonality at least $44$ and a nonzero section after subtracting the full conductor and fixed-attachment discrepancy. Ordinary Noether and Petri on this smooth normalization yield identities $e\,w=Q_w(j(U))$ on the entire $D$, including its nilpotent fixed part. The exact equality $Q_D=Q_4(R)=0$ is essential: it expresses every degree-four section as a product of degree-two sections, which cubic generation alone would not supply.
+
+These canonical quadrics reconstruct the moving curve open. A local Nakayama argument lifts that equality to the ambient low-equation scheme using regularity of the two linear parameters **on $R$ only**. No Cohen–Macaulayness, purity or parameter regularity of $A_4$ is assumed. Consequently
+
+$$
+\operatorname{Hom}_P(I,R)\hookrightarrow\operatorname{Hom}_P(J_4,R),
+\qquad
+\boxed{T_R^1(-m)=0\quad(m\ge5).}
+$$
+
+This includes arbitrary degree-one base curves. The same ambient open occurs in $A_5=P/(I_{\le5})$, so neither $A_4$ nor $A_5$ is equidimensional of dimension five. In this actual large-volume no-Francia branch, **$K_5=0$ and the proposed Gorenstein-host dimension hypothesis is impossible**. The generic host criterion remains valid under its own hypotheses, but supplies no source-production route here.
+
+The earlier proof treated weight four when the selected complete system $|A|$ is free, using a smooth general complete-intersection curve with a halfcanonical line bundle. The all-curves canonical $N_2$ theorem at Clifford index greater than two kills its canonical weight-minus-two tangent. The halfcanonical $\mu_2$ cover is étale off the cone vertex, and depth two extends the trivialization across that vertex. This gives the stronger actual-source cutoff
+
+$$
+\boxed{|A|\text{ free}\quad\Longrightarrow\quad T_R^1(-m)=0\quad(m\ge4).}
+$$
+
+No genericity in the moduli of curves or general form of Green's conjecture is assumed. The two-section theorem below now removes this free-selector hypothesis and gives the same weight-four cutoff throughout the no-Francia branch. The universal theorem above now gives the same one-through-three window for every weighted source. No remaining tangent, smaller movable volume or absolute Hodge bound is produced.
+
+### Quartic constants without a free selector
+
+The [two-section constant theorem](../work/no-francia-quartic-constant-vanishing.md) removes the free-selector hypothesis from the no-Francia weight-four result. For every actual nonfibred minimum selector with $V\ge730$ and no degree-one Francia subcycle,
+
+$$
+\boxed{\operatorname{Hom}_P(I,R)_{-4}=0,\qquad
+T_R^1(-m)=0\quad(m\ge4).}
+$$
+
+All fixed multiplicities, singularities of the integral moving member and attachment divisors are retained. The proof applies the all-curves canonical $N_2$ theorem only to the smooth moving normalization. Its first syzygies kill the traced Petri constants. The actual discrepancy bound supplies more than two independent trace sections vanishing along the full attachment divisor; comparing two of them kills the attachment constants. Two independent surviving degree-one sections then kill the mixed linear-times-cubic quartic constants. The earlier ambient-open restriction map is injective in the no-Francia branch, so vanishing on the quartic equations kills the whole conormal map.
+
+A subsidiary conclusion holds even with primitive quartic generators:
+
+$$
+\boxed{\operatorname{ct}_4:T_R^1(-4)\longrightarrow E_4^*
+\text{ is the zero map}.}
+$$
+
+The mixed comparison needs only $G_1G_3\subset G_2^2$, already valid for the full weighted source. Minimal quartic defining equations contain no primitive quartic variable, so ambient translations act trivially on their constants and the map is well defined. However, ambient source recovery in that weighted branch uses quintics. Their degree-minus-four values are linear sections, and the proof neither kills them nor identifies all of them with ambient quartic-variable translations. This constant theorem alone did not settle the full weighted tangent space; the universal cutoff above now removes the rational-coefficient poles or applies the full HN criterion.
+
+The no-Francia negative tangent window is now only weights one, two and three, with no freeness assumption. The universal theorem above extends the same one-through-three window to every weighted source, using the quartic constant statement as an input. No remaining tangent, absolute volume bound or Hodge bound is produced.
+
+### The general Gorenstein-host criterion
+
+The [low-equation host theorem](../work/low-equation-gorenstein-host-extension.md) starts from the full section ring of an integral nef-big divisor on a smooth strict Calabi–Yau threefold. Require a minimal presentation with variable weights at most three and equation weights at most six. This general criterion is retained separately from the actual minimum-source route, where the current recovery and canonical-duality theorems exclude the required hosts. For $q\in\{4,5\}$ put
 
 $$
 J_q=P\cdot\bigoplus_{d\le q}I_d,\qquad A_q=P/J_q,\qquad N_q=I/J_q.
@@ -179,7 +460,7 @@ $$
 \boxed{64V\le V_4\quad(q=4),\qquad125V\le V_4\quad(q=5).}
 $$
 
-Bounded nef volume gives a uniform Hodge bound for the original smooth crepant sources. No Picard-rank-one or smooth ample-model assumption is added. The Gorenstein property of $R$, its low relation weights and the exact quartic count do not establish the host hypotheses. If there is no equation above weight $q$, the proposed host is only the four-dimensional ring $R$ and the criterion does not apply. Universal host production remains open.
+Bounded nef volume gives a uniform Hodge bound for the original smooth crepant sources. No Picard-rank-one or smooth ample-model assumption is added. The Gorenstein property of $R$, its low relation weights and the exact quartic count do not establish the host hypotheses. If there is no equation above weight $q$, the proposed host is only the four-dimensional ring $R$ and the criterion does not apply. In the actual large-volume no-Francia minimum-source branch, quartic reconstruction proves that neither $A_4$ nor $A_5$ has the required dimension and equidimensionality. Weighted quintic recovery excludes the five-dimensional $A_5$ premise on every actual weighted minimum source in scope. The quartic polynomial theorem additionally excludes the required Gorenstein shift of $A_4$, after dimension forces $w=1$. Thus both host proposals are unavailable throughout this actual source class. The general conditional theorem remains valid under its hypotheses elsewhere.
 
 ### Joint K3 trace and whole-path bound
 
@@ -210,7 +491,7 @@ For rank-two Mori fibre caps one can take $C=12$: a del Pezzo fibration has norm
 
 The cap's complete anticanonical morphism is generated, has connected fibres and image of minimal degree $m$ in $\mathbf P^{m+1}$: a plane, Veronese plane or rational normal scroll, allowing a cone scroll. For arbitrary endpoint Picard number, every positive-$(-K_W)^2$-degree extremal nef ray is rational and semiample. Bounded polarized morphisms supply a uniform generator degree for curve or surface targets and for Q-Gorenstein birational targets. If every such ray on both caps has one of these target types, the joint criterion gives a qualitative whole-path Hodge bound.
 
-The birational-ray theorem above extends this criterion to every cap of Picard number at most three and to the stated horizontal, smooth-surface-cone and good-prefix cases at arbitrary rank. A horizontal exceptional prime makes the pushed boundary big as a Weil divisor, which is the actual boundedness hypothesis; Q-Cartierness is unnecessary. The remaining case is an all-vertical contraction with a nonbig Weil boundary whose first bad $(-2,-2)$ exit occurs at Picard number at least four, outside those reductions. The minimal-degree anticanonical base alone does not remove it.
+The birational-ray theorem above extends this criterion to every cap of Picard number at most three and to the stated horizontal, smooth-surface-cone and good-prefix cases at arbitrary rank. A horizontal exceptional prime makes the pushed boundary big as a Weil divisor, which is the actual boundedness hypothesis; Q-Cartierness is unnecessary. The equidimensional divisorial-program theorem also bounds all those rays at arbitrary rank. Outside the combined reductions, the higher-rank all-vertical case retains the source-transfer problem through flips and the contraction problem inside surface fibres. The minimal-degree anticanonical base alone does not remove them.
 
 The note also constructs actual quadric caps for which the proposed stronger one-cap degree comparison fails as $FG\to\infty$; the ratio tends to $1/4$. Opposite normals are individually realizable, but the joint criterion excludes their large-index pairs from every projectively matched path. This is no unbounded smoothable Calabi–Yau sequence. Compatible pairs from that quadric-cap subfamily have Hodge sum at most $19211$. For a general Mori conic cap the retained correction gives $F\cdot\iota F\le144/m^2$; it does not make every ample restriction invariant or settle all other nef rays.
 
@@ -423,7 +704,51 @@ $$
 
 More generally the same conclusion holds if the singular contact locus has no divisorial inverse image. On that big open set, the actual contact map gives a movable divisor $D$ and a cotangent inclusion $\mathcal O_X((d-2)D-H)\hookrightarrow\Omega_X^1$. Minimum volume and polystability force $d\le3$. A quadric contact surface supplies a forbidden rank-three relation; degree three gives a torsion cotangent line and a finite étale cover of abelian or elliptic-times-K3 type, hence the bound. No simply connectedness or finite-base assumption is used.
 
-Above Hodge sum $42$, a coisotropic image therefore requires both dual contact surfaces to be nonnormal, with surviving divisorial singular-contact corrections. General moving spinor curves need not yield a foliation: their tangent directions can span the whole tangent space. A moving ruling also has one fixed companion hull up to its parameter line, and can have only one extra class at each low triple. It does not produce balanced subsystem ranks. The theorem does not establish coisotropicity, remove the nonnormal correction, or supply a rank-six relation on every source.
+The normalization and differential-extension theorems below sharpen the remaining case: above Hodge sum $42$, both dual contact surfaces must have ramified normalization curves with positive-degree source corrections. Immersed normalization branches and purely exceptional corrections do not leave an exception. General moving spinor curves need not yield a foliation: their tangent directions can span the whole tangent space. A moving ruling also has one fixed companion hull up to its parameter line, and can have only one extra class at each low triple. It does not produce balanced subsystem ranks. These theorems do not establish coisotropicity, remove the surviving ramified source correction, or supply a rank-six relation on every source.
+
+### Immersed contact normalization and the actual correction
+
+The [normalization theorem](../work/coisotropic-contact-normalization-ramification.md) extends the coisotropic Hodge bound to some nonnormal contact surfaces. Retain an actual genuine rank-six map with three-dimensional Hurwitz image of an integral surface $S\subset\mathbf P^3$, with arbitrary coordinate base. If the normalization differential has rank two at the generic point of every curve mapping to a curve in $S$, then
+
+$$
+\boxed{h^{1,1}(X)+h^{2,1}(X)\le42.}
+$$
+
+A conductor curve with immersed local branches, including an ordinary double curve, is permitted. The remaining condition is divisorial ramification together with an actual source correction, not the conductor alone.
+
+To state the sharper source criterion, take a smooth normalization resolution $B\to S$, contract its $h$-null $(-1)$-curves, and write $h=\rho^*\mathcal O_S(1)$. The rational contact map defines the divisor transfer $\psi(L)=\pi_*a^*L$ on a common resolution. Its tangent-direction lift to $\mathbf P(T_B)$ pulls back the tautological class to a line bundle $Z$ on $X$. The six induced Plücker sections have an actual divisorial common-zero divisor $R\ge0$, giving
+
+$$
+H=Z+2\psi(h)-R,\qquad
+\mathcal O_X\bigl(\psi(K_B+2h)-H-R\bigr)\hookrightarrow\Omega_X^1.
+$$
+
+The correction includes source divisors lying over codimension-two base loci of the tangent-line map. No hypersurface adjunction formula is substituted for the canonical class of the normalization resolution. The adjoint $K_B+2h$ is nef and semiample. Its numerically zero case gives the already excluded quadric contact images; otherwise its transfer is a nonzero integral closed-movable class.
+
+If **$R=0$**, minimum volume and cotangent polystability force the transferred class to be numerically $H$. The resulting torsion cotangent line gives a finite étale cover of abelian or elliptic-times-K3 type, proving the same bound. Every component of $R$ must lie over a curve where the normalization differential drops rank, with its lifted tangent direction in the kernel; a point contact image is excluded by the plane-image obstruction. The generic immersion hypothesis therefore implies $R=0$.
+
+The normalization argument gives $H^2\psi(K_B+2h)\le V+H^2R$ and does not identify $H^2R=0$ with $R=0$. The differential-extension theorem below nevertheless bounds the zero-degree case. Above Hodge sum $42$, both dual contact descriptions require positive-degree source corrections over ramified normalization curves. No upper bound or cancellation for those corrections, universal coisotropicity, or absolute source deficit is obtained.
+
+### Exceptional contact correction and positive degree
+
+The [differential-extension theorem](../work/coisotropic-exceptional-correction-extension.md) strengthens the sufficient contact condition to
+
+$$
+\boxed{H^2R=0\quad\Longrightarrow\quad
+h^{1,1}(X)+h^{2,1}(X)\le42.}
+$$
+
+An effective zero-degree correction need not be the zero divisor. Equality in minimum volume and cotangent slope still makes $L=\mathcal O_X(M-H)$ torsion. A finite étale cover trivializes it, and the resulting meromorphic one-form has possible poles only over the exceptional locus of the crepant ample-model contraction. The Stein factor of that cover is canonical Gorenstein. Reflexive differential extension across its klt singularities removes all those poles, producing a regular nonzero one-form and the same étale product-type Hodge bound. Multiplicities and singularities of the exceptional correction are unrestricted.
+
+For $r=h^0(H)\ge6$, the positive-prime bound then gives, writing $R=\sum m_iE_i$,
+
+$$
+\boxed{h^{1,1}(X)+h^{2,1}(X)>42
+\quad\Longrightarrow\quad
+H^2R\ge(r-3)\sum_{H^2E_i>0}m_i\ge r-3.}
+$$
+
+This applies separately to both dual contact surfaces. Each remaining obstruction therefore has a positive-degree source component over a ramified normalization curve; a purely exceptional correction is insufficient. The estimate is a lower bound and supplies no upper bound or cancellation for the two positive corrections.
 
 ### Stable evaluation hull and the source limit
 
@@ -452,7 +777,7 @@ The negative region is already destabilized by the evaluation subobject; the unc
 
 ### Sextic extension and the ambient divisor obstruction
 
-The [full-syzygy theorem](../work/sextic-linear-extension-ambient-class-obstruction.md) assumes the actual nonfibred minimum selector, $V\ge730$, and no degree-one Francia fixed subcycle. Write its full section ring as $R=P/(G_a,F_j)$, with variable weights at most three, equations $G_a$ of weight at most five and minimal sextics $F_j$. A nonzero class of weight minus five vanishes on every $G_a$ and takes $F_j$ to linear forms $\ell_j$ spanning at least two dimensions.
+The earlier [full-syzygy theorem](../work/sextic-linear-extension-ambient-class-obstruction.md) analyzed a hypothetical nonzero weight-minus-five class on the actual no-Francia minimum source with $V\ge730$. Quartic reconstruction now proves that this class cannot occur. The following construction is retained as a conditional structural consequence of that former premise: for $R=P/(G_a,F_j)$, with variables of weights at most three, lower equations $G_a$ of weights at most five and minimal sextics $F_j$, the class vanishes on every $G_a$ and takes $F_j$ to linear forms $\ell_j$ spanning at least two dimensions.
 
 The entire first-syzygy system lifts this map to the sextic ideal modulo $J=(G_a)$; in particular $F_i\ell_j-F_j\ell_i=0$ already modulo $J$. The integrated ring and the subalgebra generated by the original variables are
 
@@ -470,7 +795,7 @@ $$
 \simeq\mathcal O_{C_R}.
 $$
 
-Thus it supplies no new source Picard class, including when the source has Picard rank one. No general restriction homomorphism for arbitrary ambient Weil classes is asserted. Excluding the normalized ambient configuration or controlling its class group in codimension two and three remains necessary. The conditional Fano-extension estimate $125V\le V_4$ is unchanged; no unconditional volume or Hodge bound follows.
+Under that premise the pole supplies no new source Picard class, including at Picard rank one, and no general restriction map for arbitrary ambient Weil classes is asserted. These statements explain the failure of the ambient Picard shortcut. The new quartic reconstruction independently eliminates the hypothesized class, so this ambient configuration is no longer a live alternative on an actual source in the stated branch. The general conditional Fano estimate remains valid, but no unconditional volume or Hodge bound follows.
 
 ### Proper marked links and bounded central smoothing
 
@@ -508,7 +833,7 @@ $$
 
 The common-ray theorem also includes zero normals, but the first theorem handles a zero endpoint without any nefness condition on the other end. For distinct nonzero rays, the joint-trace theorem supplies the bounds above under its generator hypothesis, now including every pair of actual nef isotropic caps of Picard number at most three and the stated extensions at arbitrary rank.
 
-The earlier [Enriques unfolding](../work/k3-cap-enriques-unfolding.md) still reduces non-rationally-connected endpoints to rationally connected ends or Hodge sum at most forty-two. The [moving-cap theorem](../work/movable-k3-cap-betti-bound.md) still bounds each non-big moving cap's Betti numbers. These individual bounds alone do not settle paths outside the joint criterion. The higher-rank all-vertical bad-exit case outside the birational-ray reductions and other unhandled endpoint configurations remain; the whole-path problem has not been reduced to two rigid caps.
+The earlier [Enriques unfolding](../work/k3-cap-enriques-unfolding.md) still reduces non-rationally-connected endpoints to rationally connected ends or Hodge sum at most forty-two. The [moving-cap theorem](../work/movable-k3-cap-betti-bound.md) still bounds each non-big moving cap's Betti numbers. These individual bounds alone do not settle paths outside the joint criterion. The higher-rank all-vertical case outside the combined ray reductions still requires actual source control through flips or control of surface-fibre contractions. Other endpoint configurations remain; the whole-path problem has not been reduced to two rigid caps.
 
 ### Actual polarization and the retained root correction
 
@@ -537,7 +862,7 @@ $$
 D\ge0,\quad0\le E_{\rm MMP}\le tD,\quad B\text{ nef}.}
 $$
 
-The correction coefficients are the actual reciprocal scaling walls. Combining the two endpoint formulas with transport gives effective simultaneous identities; the root part cannot be treated as nef or discarded. If $B=0$, $n$ is nef and big and $NH\ge0$, the non-root part obeys $nD_{\ge0}<2n^2$. At a del Pezzo terminal model, a rational nef-big boundary class of square $2d^2\le162$ is constructed, with $1\le d\le9$. The new boundary-index argument supplies a uniform Cartier index along these programs, and the paired point-base specialization now bounds the full path. Programs with a positive-dimensional final Mori base retain additional base terms and are not covered by that theorem.
+The correction coefficients are the actual reciprocal scaling walls. Combining the two endpoint formulas with transport gives effective simultaneous identities; the root part cannot be treated as nef or discarded. If $B=0$, $n$ is nef and big and $NH\ge0$, the non-root part obeys $nD_{\ge0}<2n^2$. At a del Pezzo terminal model, a rational nef-big boundary class of square $2d^2\le162$ is constructed, with $1\le d\le9$. The new boundary-index argument supplies a uniform Cartier index along these programs, and the paired point-base specialization now bounds the full path. The point-or-curve extension now handles the additional base terms for final Mori bases of dimension one. The separate conic theorem covers two Picard-one surface bases, while other surface-base combinations remain outside these paired extensions.
 
 The [positive-degree rigid caps](../work/positive-degree-rigid-k3-cap.md) have $N_m=T-mR$, $T^2=54$, $TR=0$ and unbounded $b_2=m+2$. The [repeated-root matching theorem](../work/repeated-root-k3-matching-budget.md) chooses the actual boundary with exact lattice $U\oplus A_2(-2)$, whose unique nef isotropic class $F$ is preserved by every holomorphic gluing. If the far cap has normal $A-C$, with $A$ nef, $C\ge0$ and $A^2\le v$, then
 
@@ -593,11 +918,11 @@ $$
 
 The abelian-interface bound $h^{1,1}+h^{2,1}\le2\cdot10^{15}$ still requires an actual projective algebraic semistable degeneration over a smooth pointed curve, smooth total space, smooth projective SNC components, $\omega_{X_0}\simeq\mathcal O_{X_0}$, strict smooth connected Calabi–Yau fibres and a connected abelian double surface. All links, endpoint Mori types and cover degrees remain included. No reduction of every Calabi–Yau threefold to that class is supplied.
 
-The source route still needs an absolute Chern-deficit or selector-volume bound. Full weighted quartic equality is retained, and actual negative tangent weights are now confined to one through five. The Gorenstein-host theorem produces a class only under additional actual host hypotheses. Fitting cycles constrain absorption without producing balanced ranks or a universally suitable relation; normal-contact coisotropic images are bounded, while nonnormal contact remains. In the exact generic-period curvilinear branch, the source middle Hodge structure survives in the first image and its intersection cohomology remains the target of further control. The sextic ambient obstruction is not removed by source Picard rank one. The two point-base cap MMPs give a whole-path bound, including rigid original caps. Independently, both nef isotropic caps of Picard number at most three are now covered through arbitrary links. The general nef branch retains the first all-vertical bad exit at Picard number at least four, outside the smooth-surface-cone and good-prefix reductions. Positive-dimensional final Mori bases outside these other routes and unhandled endpoint configurations remain. The distinguished ample-cap marked-family route keeps its scope. No universal degeneration reduction, unrestricted Hodge bound or unbounded target sequence has been obtained.
+The source route still needs an absolute Chern-deficit or selector-volume bound. Full weighted quartic equality is retained. The universal weighted theorem confines negative tangent weights to one through three, with no Chern ceiling, no-Francia or freeness hypothesis. Rational quartic coefficients have been removed modulo ambient translations, and the complementary numerical range is covered by the full HN criterion. The weight-five primary-zero locus is a finite linear kernel with unique completion and exact integration, but weighted quintic recovery makes that kernel zero on every actual source in scope. The stronger universal cutoff now makes the entire weight-five tangent space zero. Only weights one through three remain for tangent production and integration. The general Gorenstein-host implication is valid, but both required hosts are excluded throughout the actual weighted class: the quintic dimension premise fails, and quartic dimension leaves only $w=1$, whose canonical shift is impossible. Fitting cycles constrain absorption without producing balanced ranks or a universally suitable relation; coisotropic images with zero-degree source correction are bounded, including generically immersive contact normalization, while both dual ramified corrections must have positive degree at least $r-3$ in the remaining case. In the exact generic-period curvilinear branch, the source middle Hodge structure survives in the first image and its intersection cohomology remains the target of further control. The former sextic ambient class is eliminated by quartic reconstruction, while its failed source-Picard shortcut remains a valid diagnostic. The paired MMP theorem gives a whole-path bound when both endpoints have point-or-curve bases, or both have Picard-one conic bases, including rigid original caps. Independently, both nef isotropic caps of Picard number at most three are covered, as is the arbitrary-rank branch with equidimensional anticanonical maps and a divisorial birational MMP at each cap. Outside these and the earlier reductions, the general nef branch retains actual-source transfer through flips, the missing bounded positive degree of a globally nef residual trace, and contractions inside surface fibres. Mixed pairs involving a surface base, higher-rank base terms outside the other routes, and unhandled endpoint configurations remain. The distinguished ample-cap marked-family route keeps its scope. No universal degeneration reduction, unrestricted Hodge bound or unbounded target sequence has been obtained.
 
 ## Previous source and contraction continuation
 
-This records synchronized batch cbe8069. Its full type-III bridge, universal floor, fifth negative tuple and corrected cube bound remain authoritative. The current account retains full weighted quartic equality and the stated first-image bounds, adds the actual tangent cutoff and conditional Gorenstein-host construction, and bounds the specified paired Fano-terminal and low-rank nef isotropic K3 routes. The broad non-Q-Gorenstein exception is narrowed by the birational-ray theorem; earlier gap wording and weaker support estimates are historical within the current stated hypotheses. No absolute source bound or universal degeneration reduction follows.
+This records synchronized batch cbe8069. Its full type-III bridge, universal floor, fifth negative tuple and corrected cube bound remain authoritative. The current account retains full weighted quartic equality and the stated first-image bounds, adds the actual tangent cutoff and conditional Gorenstein-host construction, and bounds the specified point-or-curve, paired Picard-one conic, and nef isotropic K3 routes. The broad non-Q-Gorenstein exception is narrowed by the birational-ray theorem; earlier gap wording and weaker support estimates are historical within the current stated hypotheses. No absolute source bound or universal degeneration reduction follows. The universal weighted cutoff now eliminates every negative tangent of weight at most minus four without Chern-ceiling, no-Francia or freeness assumptions. Weighted recovery and finite canonical duality also exclude the proposed quintic and quartic hosts throughout the actual source class. Earlier weaker windows, potentially obstructed weight-five alternatives and host-production proposals are historical within these scopes.
 
 This continuation starts from synchronized state 35caa54 and incorporates seven completed source and contraction notes together with eight corrected dependency notes. The current statements supersede earlier snapshots that left the universal prime floor conditional or listed only four negative-prime triples. They do not restore the disproved unrestricted smooth-centre classification.
 
