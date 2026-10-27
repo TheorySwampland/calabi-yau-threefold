@@ -1,6 +1,6 @@
 # Smoothing a paired del Pezzo contraction of low degree
 
-Date: 2026-10-14. Scope corrected: 2026-10-27. Status: a deduction, pending independent review. This note treats a projective contraction whose entire exceptional locus is one normal Gorenstein del Pezzo surface. It does not assume that the contraction is primitive. It applies to a single paired type-III contraction in [the active-facet reduction](chern-null-active-facet.md) when the paired prime is known to be normal with Du Val singularities. The active-facet calculation no longer establishes normality for every pair, so that application retains an explicit normality hypothesis.
+Date: 2026-10-14. Scope updated: 2026-10-27. Status: a deduction, pending independent review. This note treats a projective contraction whose entire exceptional locus is one normal Gorenstein del Pezzo surface. It does not assume that the contraction is primitive. The [paired-prime normality theorem](paired-prime-normality.md#result) verifies the normal Du Val hypothesis for every paired prime in [the active-facet reduction](chern-null-active-facet.md). Thus the theorem applies to the exact contraction of any single paired prime of degree one, two, or four. Simultaneous projectivity and the exact exceptional-locus hypothesis remain separate.
 
 ## Result
 
@@ -35,7 +35,7 @@ For smooth $E$, the values are explicit:
 
 The last two columns use relative Picard number two. They must not be replaced by the primitive-contraction values.
 
-The normal degree-eight case behaves differently. Its local germ is smoothable, but a single normal paired contraction is globally nonsmoothable; see [the degree-eight obstruction](degree-eight-ruling-obstruction.md). Consequently even the normal paired possibilities cannot all be removed by smoothing one exceptional surface at a time. This theorem gives no smoothing assertion for a paired prime whose normality has not been established.
+Every degree-eight paired prime is now identified with $\mathbf P^1\times\mathbf P^1$ by [paired-prime normality](paired-prime-normality.md#result). Its local germ is smoothable, but the exact contraction of a single paired prime is globally nonsmoothable; see [the degree-eight obstruction](degree-eight-ruling-obstruction.md). Consequently the paired possibilities cannot all be removed by smoothing one exceptional surface at a time. Normality does not supply an exact simultaneous projective contraction of a selected collection.
 
 ## Local equation without primitivity
 

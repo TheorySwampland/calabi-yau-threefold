@@ -2,9 +2,9 @@
 
 Date: 2026-10-14. Status: new deductions, pending independent review. The lattice calculation below does not exclude degrees $1,2,4$ for a normal exceptional prime supporting two primitive type-III contractions. It instead identifies the precise integral quotient compatible with both rulings. A separate Chern argument bounds the number of such primes annihilated by a common nonzero rational nef class. That argument does not require the nef class to be big or semiample.
 
-Scope repair: 2026-10-27. The [active-facet theorem](chern-null-active-facet.md#double-ruling) retains the cubic identities and degree list for arbitrary paired primes, but does not establish normality in the remaining vertical nonnormal case. The Chern count below also survives without normality: its nonzero-discriminant argument uses only the integral Euler characteristic and the degree list. The later surface lattice calculation retains its stated smooth-surface hypothesis.
+Scope updated: 2026-10-27. The [paired-prime theorem](paired-prime-normality.md#result) establishes normality for every paired prime. The Chern count below retains its proof using only the integral Euler characteristic and the degree list from [the active-facet calculation](chern-null-active-facet.md#double-ruling). The later surface lattice calculation still requires its stated smooth-surface hypothesis; normality alone does not supply smoothness.
 
-Let $X$ be a smooth strict projective Calabi–Yau threefold. A paired prime $E$ is an integral Gorenstein del Pezzo surface with degree $k=E^3\in\{1,2,4,8\}$, by [the active-facet calculation](chern-null-active-facet.md#double-ruling). Normality is not assumed for the budget. If $f,g\in N_1(X)$ are the whole general fibre classes of its two primitive type-III contractions, then
+Let $X$ be a smooth strict projective Calabi–Yau threefold. A paired prime $E$ is a normal rational Gorenstein del Pezzo surface with degree $k=E^3\in\{1,2,4,8\}$, by [the active-facet calculation](chern-null-active-facet.md#double-ruling) and [paired-prime normality](paired-prime-normality.md#result). The budget proof uses only the integral Gorenstein identities. If $f,g\in N_1(X)$ are the whole general fibre classes of its two primitive type-III contractions, then
 
 $$
 Ef=Eg=-2,\qquad
@@ -106,7 +106,7 @@ $$
 \tag{6}
 $$
 
-because $\chi(\mathcal O_{E_i})$ is an integer and $k_i\in\{1,2,4,8\}$ is not divisible by nine. Positivity of this particular pairing is unnecessary; its nonvanishing proves $\Gamma\ne0$. Any nonzero class of the closed cone of curves has positive intersection with an ample divisor. Thus $\Gamma H>0$, proving (3). The general integral Gorenstein del Pezzo lemma in [reduced-type-ii-budget.md](reduced-type-ii-budget.md#very-ample-weight) gives $w_i\ge3$ for very ample $H$, proving (4), including for nonnormal $E_i$. Finally, $2H^3+c_2(X)H=12\chi(\mathcal O_X(H))$ shows that $c$ is even. $\square$
+because $\chi(\mathcal O_{E_i})$ is an integer and $k_i\in\{1,2,4,8\}$ is not divisible by nine. Positivity of this particular pairing is unnecessary; its nonvanishing proves $\Gamma\ne0$. Any nonzero class of the closed cone of curves has positive intersection with an ample divisor. Thus $\Gamma H>0$, proving (3). The general integral Gorenstein del Pezzo lemma in [reduced-type-ii-budget.md](reduced-type-ii-budget.md#very-ample-weight) gives $w_i\ge3$ for very ample $H$, proving (4) without a smoothness hypothesis on $E_i$. Finally, $2H^3+c_2(X)H=12\chi(\mathcal O_X(H))$ shows that $c$ is even. $\square$
 
 In particular the common nef class in this proposition may be the active Chern-null ray itself. Under the hypotheses of [chern-null-active-facet.md](chern-null-active-facet.md#result), if that ray is not semiample and $r=\operatorname{rank}q_D$, its total active paired-prime count satisfies
 
@@ -129,7 +129,7 @@ b\le\left\lfloor\frac{3c/2-1}{4}\right\rfloor.
 \tag{8}
 $$
 
-At $c=12$ this is $b\le4$. If a degree-eight paired prime is known to be normal, the stronger geometric identification $E_i\simeq\mathbf P^1\times\mathbf P^1$ follows from the active-facet theorem; it is not used in (8).
+At $c=12$ this is $b\le4$. Every degree-eight paired prime is $\mathbf P^1\times\mathbf P^1$ by [paired-prime normality](paired-prime-normality.md#result); this geometric identification is not used in (8).
 
 ## Smooth surface model
 
@@ -304,6 +304,6 @@ $$
 \tag{18}
 $$
 
-The smooth-surface lattice calculation does not by itself establish the degree-two parity statement for every singular normal surface. Inequalities (2)–(8), including the universal count $b<c/2$, do apply to every integral Gorenstein paired prime in the stated setup, including a nonnormal one.
+The smooth-surface lattice calculation does not by itself establish the degree-two parity statement for every singular normal surface. Inequalities (2)–(8), including the universal count $b<c/2$, apply to every paired prime in the stated setup, including singular ones. The completed normality theorem does not remove the smoothness hypothesis from the later parity calculation.
 
 These local lattice conditions do not yield a uniform bound on the number of paired primes without a global input: direct sums of the displayed surface quotient models preserve all the calculated integrality and saturation conditions. The Chern budget supplies such an input once the primes share a nonzero rational nef class vanishing on them. Even then it is a bound in terms of $c_2(X)H$ for the chosen very ample divisor. It neither provides a uniform value of that degree nor proves that the residual Chern-null ray is effective or semiample.
