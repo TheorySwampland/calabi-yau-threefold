@@ -1,5 +1,7 @@
 # Rank-two null selection and a rational square ray
 
+**Dependency correction (2026-10-27).** The [type-III Euler correction](general-type-iii-euler-correction.md) restricts the earlier positive-cube and two-flop arguments for a negative-Chern prime. Any conclusion in this note using that shortcut, or the resulting universal negative-prime nullity theorem, is conditional on the required Chern and cubic bounds along its actual program; arbitrary nonnormal terminal type III is not covered by the cited classification. Assertions proved without that dependency retain their stated scope. In particular, no universal bound of two or three null flops is currently justified by that route.
+
 Date: 2026-10-23. Status: derived pseudoeffective selection criterion and rank-two intersection dichotomy; independent review remains pending. Neither the remaining scalar case nor unrestricted deformation finiteness is resolved.
 
 Subsequent update: [Euler selection](general-irrational-euler-selection.md) supplies a rational pseudoeffective direction, hence the nef endpoint here, when \(c_3(X)\ne0\) and the real class restricts amply to a smooth ample surface. In the no-negative-prime proportional-square branch, the covering-curve and null-prime alternatives remove that restriction at the cost of allowing an attained crepant divisorial contraction after at most three flops.

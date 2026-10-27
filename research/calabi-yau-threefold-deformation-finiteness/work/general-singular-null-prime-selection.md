@@ -1,5 +1,7 @@
 # Selection from an arbitrary Chern-zero prime
 
+**Dependency correction (2026-10-27).** The [type-III Euler correction](general-type-iii-euler-correction.md) restricts the earlier positive-cube and two-flop arguments for a negative-Chern prime. Any conclusion in this note using that shortcut, or the resulting universal negative-prime nullity theorem, is conditional on the required Chern and cubic bounds along its actual program; arbitrary nonnormal terminal type III is not covered by the cited classification. Assertions proved without that dependency retain their stated scope. In particular, no universal bound of two or three null flops is currently justified by that route.
+
 Date: 2026-10-23. Status: derived selector for every prime divisor in the Chern-zero face, including nonnormal primes; independent mathematical review remains pending. The argument retains the conductor and resolution corrections and controls them by surface geometry. It does not produce a Chern-zero prime from the remaining numerical assumptions, and unrestricted deformation finiteness remains unresolved.
 
 Subsequent update: the remaining [prime-free branch](general-prime-free-null-selection.md) has a uniform strict slope gap for all irreducible tangent tensor representations, persisting after every finite étale cover. In the Euler-zero case, an exact tautological threshold matches forced second-cohomology growth for displaced symmetric powers. These constraints do not produce the missing prime or foliation.

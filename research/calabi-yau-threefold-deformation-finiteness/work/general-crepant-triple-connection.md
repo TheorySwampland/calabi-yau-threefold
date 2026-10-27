@@ -1,5 +1,7 @@
 # An orbifold root beyond a triple crossing
 
+Continuation: [the actual plt-root construction](general-crepant-plt-root.md), with [weighted pole extension](general-crepant-weighted-residue.md), proves the quotient criterion for SNC crepant support with arbitrary triple intersections, assuming cotangent MCM and the actual algebraic tangent connection. Reducible non-SNC and nonnormal extraction remain open.
+
 Date: 2026-10-27. Status: a new weighted-uniformization theorem allowing divisorial stabilizers, subject to independent mathematical review. The proof uses the divisible-curve theorem of Lehmann–Tanimoto and a flat connection along the Atiyah Lie algebroid. It extends the root criterion to the orbifold surface required after contractions through a triple crossing. It does not construct those contractions for an arbitrary exceptional fiber.
 
 ## Result

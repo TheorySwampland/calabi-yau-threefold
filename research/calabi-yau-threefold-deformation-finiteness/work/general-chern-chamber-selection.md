@@ -1,5 +1,7 @@
 # Local chamber finiteness at a fibration face
 
+**Scope correction (2026-10-27).** The [type-III Euler correction](general-type-iii-euler-correction.md) leaves the unrestricted prime bound and closed-effective-cone Chern–Dickson theorem without a proof in arbitrary nonnormal type III. The local finiteness conclusions obtained here by applying that theorem, and the final affine constraint on Chern forms, must therefore be read conditionally on that input. Construction of the stated polyhedral cone and rational movable Chern descent remain separate statements. No unconditional reduction of all accumulation to irrational directions is imported from this argument.
+
 Date: 2026-10-23.
 
 Status: a derived local finiteness theorem, subject to independent mathematical review. It constructs the required polyhedral coverage near a geometric class of boundary points. It does not prove unrestricted model or deformation finiteness.

@@ -1,5 +1,7 @@
 # Chern descent on the rational movable boundary
 
+**Scope correction (2026-10-27).** The [type-III Euler correction](general-type-iii-euler-correction.md) identifies a missing singular-image/conductor contribution in the cited proof of the universal prime bound. The rational movable descent and real movable-null nefness below remain valid. The unrestricted prime bound (9), affine constraint (10), pseudoeffective length bound (11), and closed-effective-cone Chern–Dickson theorem are now conditional on an independently established prime bound for all relevant models. The displayed type-III table is justified only in the verified classical conic sector, including normal terminal divisors. No counterexample to the numerical bound itself is asserted.
+
 Date: 2026-10-23.
 
 Status: derived results for the present exploration, subject to independent mathematical review. The general deformation-finiteness problem remains open in this unit. This note uses the accepted numerical semiampleness input only in the effectivity corollary; the Chern descent and finite-chamber statements do not require that input.
@@ -104,7 +106,7 @@ and equality holds precisely when \(D\) was already nef. In particular, a movabl
 
 Let \(E\) be a prime effective divisor on a smooth projective strict Calabi–Yau threefold. Run an \(E\)-directed threefold log minimal model program, with a sufficiently small positive coefficient on \(E\), until \(E\) becomes nef or a divisorial contraction occurs. A fibre-type contraction cannot be \(E\)-negative, because its contracted curves cover the ambient variety. Before the first divisorial contraction all steps are smooth flops.
 
-If the transform of \(E\) becomes nef, its Chern intersection is nonnegative. Otherwise it is the exceptional divisor of a primitive contraction of type II or III. The relevant elementary numerical alternatives are
+If the transform of \(E\) becomes nef, its Chern intersection is nonnegative. Otherwise it is the exceptional divisor of a primitive contraction of type II or III. For type III, assume here that its geometry has independently been verified to lie in the classical conic sector over a smooth curve. Under that additional hypothesis the numerical alternatives are
 
 \[
 \begin{array}{c|c|c}
@@ -133,7 +135,7 @@ c_2(X)\cdot E\geq-6
 \tag{9}
 \]
 
-The estimate is local to the contraction classification and does not require a simple-connectivity assumption.
+This estimate is retained only for the terminal sector just specified. For arbitrary nonnormal type III, the correct identity is \(2E^3+c_2E=12(1-p_a(C))\), and no replacement for the required cube bound is proved here. The remaining sections assume a prime bound on every relevant marked model.
 
 ### One affine constraint for every marked model
 

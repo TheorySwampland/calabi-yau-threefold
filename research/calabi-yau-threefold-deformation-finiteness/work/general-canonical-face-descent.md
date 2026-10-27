@@ -1,5 +1,7 @@
 # Descent of a Chern-zero face
 
+**Dependency correction (2026-10-27).** The [type-III Euler correction](general-type-iii-euler-correction.md) restricts the earlier positive-cube and two-flop arguments for a negative-Chern prime. Any conclusion in this note using that shortcut, or the resulting universal negative-prime nullity theorem, is conditional on the required Chern and cubic bounds along its actual program; arbitrary nonnormal terminal type III is not covered by the cited classification. Assertions proved without that dependency retain their stated scope. In particular, no universal bound of two or three null flops is currently justified by that route.
+
 Date: 2026-10-23. Status: exact constrained-face descent, an actual example of strict face enlargement across a null-preserving flop sequence, and a one-flop Chern compensation lemma. New claims remain subject to mathematical review. General canonical-target positivity and deformation finiteness remain unresolved.
 
 The [history continuation](general-exceptional-history-compensation.md) now excludes the ordinary double-contact deficit after any finite history of smooth single-curve flops, under its stated endpoint hypotheses. The [product-cover selector](general-product-cover-selection.md) separately preserves every null curve, so its rational class can be transported through the entire preceding null-flop sequence. A finite abelian or K3-product cover remains an explicit hypothesis of that selector.

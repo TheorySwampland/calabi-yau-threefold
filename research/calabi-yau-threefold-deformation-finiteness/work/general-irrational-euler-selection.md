@@ -1,5 +1,7 @@
 # Euler selection along an irrational nef ray
 
+**Dependency correction (2026-10-27).** The [type-III Euler correction](general-type-iii-euler-correction.md) restricts the earlier positive-cube and two-flop arguments for a negative-Chern prime. Any conclusion in this note using that shortcut, or the resulting universal negative-prime nullity theorem, is conditional on the required Chern and cubic bounds along its actual program; arbitrary nonnormal terminal type III is not covered by the cited classification. Assertions proved without that dependency retain their stated scope. In particular, no universal bound of two or three null flops is currently justified by that route.
+
 Date: 2026-10-23. Status: a vanishing and Euler-characteristic criterion for integral approximants to a real nef class, and a rank-two selection-or-contraction consequence. These are new deductions awaiting independent review. The unrestricted deformation-finiteness problem remains unresolved.
 
 Subsequent update: [growing symmetric differentials](general-symmetric-euler-selection.md) remove the rational-rank restriction. Under ample restriction and nonzero Euler characteristic, the whole minimal rational envelope is spanned by rational nef classes. The [geometric Euler-zero continuation](general-euler-zero-geometry.md) gives separate criteria using a regular line foliation or a smooth Chern-zero prime.

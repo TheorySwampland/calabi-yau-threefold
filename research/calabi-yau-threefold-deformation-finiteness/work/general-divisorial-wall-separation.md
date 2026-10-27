@@ -1,5 +1,7 @@
 # A Hessian gap separates divisorial walls
 
+Continuation: [bounded-flop separation](general-bounded-flop-divisorial-separation.md) extends one seed-dependent neighborhood to every one-flop neighbor, and more generally to depth k with k+2 below the minimum full-face Hessian rank. The argument uses cubic rank change and covering curves, independently of the general negative-prime bound.
+
 Date: 2026-10-27. Status: a new geometric separation theorem in the smooth prime-free proportional-square residual, with a bounded-Chern finiteness consequence and a sharper small-wall alternative. The deductions await independent mathematical review. They do not prove rational selection or control infinite small contractions; unrestricted deformation finiteness remains unresolved.
 
 ## Result

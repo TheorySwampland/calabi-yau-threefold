@@ -1,5 +1,7 @@
 # Chern-zero selection on a canonical target
 
+**Dependency correction (2026-10-27).** The [type-III Euler correction](general-type-iii-euler-correction.md) restricts the earlier positive-cube and two-flop arguments for a negative-Chern prime. Any conclusion in this note using that shortcut, or the resulting universal negative-prime nullity theorem, is conditional on the required Chern and cubic bounds along its actual program; arbitrary nonnormal terminal type III is not covered by the cited classification. Assertions proved without that dependency retain their stated scope. In particular, no universal bound of two or three null flops is currently justified by that route.
+
 Date: 2026-10-23. Status: derived Chern comparison, strengthened numerical-dimension-two selection criterion, and a complete projective obstruction to unrestricted canonical Chern descent; independent mathematical review remains pending. General deformation finiteness remains unresolved.
 
 Subsequent update: the [canonical annihilator theorem and example](general-canonical-annihilator-selection.md) show that singular-curve annihilation does not preserve movable crepant pullback, even for an isolated canonical singularity: the exceptional asymptotic multiplicity can equal one half. A finite quasi-étale cover admitting a small smooth crepant resolution does give constrained positivity and a nef Chern-zero endpoint. General positivity on the annihilator remains open.

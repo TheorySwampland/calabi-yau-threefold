@@ -1,5 +1,7 @@
 # Movable Chern compensation from local LCI charts
 
+Continuation: [Jacobian fiber equality](general-jacobian-fiber-equality.md) closes the mixed-point equality gap under this note's local uniformization hypothesis: zero charge forces actual fixed support to avoid the whole fiber over each nonquotient point, including curve-image components through it. Ordinary quotient support remains.
+
 Date: 2026-10-27. Status: a derived extension of whole-movable orbifold Chern positivity from global finite isolated-LCI covers to étale-local finite isolated-LCI covers. A resolution of the pulled-back stack supplies the actual reflexive tower; it need not be crepant. A point-fiber square lemma, effective pushforward defects, and a quadratic bound on their horizontal coefficients complete the initial comparison. Mixed equality gives a precise square-zero restriction on point fibers, rather than general nefness. These deductions await independent mathematical review.
 
 ## Result

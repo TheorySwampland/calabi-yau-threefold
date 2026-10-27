@@ -1,5 +1,7 @@
 # The canonical vertex of the common-point obstruction
 
+Continuation: [the minimal-degree branch analysis](general-common-point-minimal-image-branch.md) gives either a fibration or b≤49 and L³≤98 when the actual full codimension-two base scheme is reduced. [Nonreduced trace](general-common-point-nonreduced-trace.md) identifies the remaining length problem.
+
 Date: 2026-10-26. Status: a further necessary-condition theorem for the actual expected-codimension nodal common-point sector. The line-bundle descent is a standard consequence of the basepoint-free theorem; the local complete-intersection and dual-extension deductions below connect the categorical trace algebra to the canonical ample model. The deductions await independent mathematical review. They do not prove the required upper volume bound.
 
 ## The input

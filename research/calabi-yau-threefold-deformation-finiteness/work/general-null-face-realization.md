@@ -1,5 +1,7 @@
 # Realization of a Chern-zero face
 
+**Scope correction (2026-10-27).** By the [type-III Euler correction](general-type-iii-euler-correction.md), the positive-cube implication (3), the universal negative-prime degree list, and the two-flop conclusions below require the terminal type-III contraction to lie in the independently verified classical conic sector, or a separate proof of the required Chern and cubic bounds on the encountered models. Their unrestricted form is withdrawn. Finite numerical independence of negative-Chern primes is unaffected. The later small-fixed-part rational-selection argument does not use this prime bound.
+
 Date: 2026-10-23. Status: derived finite-support, rational-selection, and birational-reduction results; independent mathematical review remains pending. The unrestricted deformation-finiteness problem remains unresolved.
 
 Subsequent update: [the canonical-target comparison](general-canonical-null-selection.md) proves that the surviving negative-Chern prime in the transverse \(\nu=2\) branch is fully null for the nef class. It therefore strengthens rational selection when no such prime exists. An explicit projective canonical target also has a movable Cartier class of Chern degree \(-16\) and primes with degrees unbounded below, so the smooth Chern induction cannot be extended to its entire movable cone. The singular-curve annihilator remains a narrower open continuation.
@@ -56,7 +58,7 @@ This concerns arbitrary prime divisors, without first making them exceptional on
 
 ### Positive cube of a negative-Chern prime
 
-We will use
+In the restricted terminal sector specified in the scope correction, we may use
 
 \[
 c_2(X)E<0\quad\Longrightarrow\quad E^3>0.

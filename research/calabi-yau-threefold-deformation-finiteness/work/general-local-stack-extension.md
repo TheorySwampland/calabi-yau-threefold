@@ -1,5 +1,7 @@
 # Gluing isolated-LCI charts across a singular curve
 
+Continuation: [the compact inertia obstruction](general-crepant-local-inertia-obstruction.md) shows that the local isolated-LCI uniformization hypothesis is not automatic even with a Q-factorial projective canonical target and smooth strict projective crepant source. Its elliptic ruled support excludes selected scalar-plane ancestry; [scalar fiber uniformization](general-scalar-fiber-uniformization.md) treats that more restrictive route.
+
 Date: 2026-10-27. Status: a derived local-to-global stack construction and a precise local-inertia obstruction. The construction needs only finite covers of étale neighborhoods, not one finite cover of the projective threefold, and preserves the ordinary orbifold second-Chern functional. The [noncrepant pushforward theorem](general-stack-conormal-compensation.md#result) uses this stack to prove whole-movable orbifold positivity in the stated smooth-crepant-source setting. Equivariant crepant chambers and a compatible global relative polarization are requirements only for the optional crepant stack resolution discussed below; they are not requirements for the gluing or that positivity theorem. Roots along divisors and finite generic gerbes do not remove the local-cover requirement while retaining the same numerical problem. These deductions await independent mathematical review.
 
 ## Result

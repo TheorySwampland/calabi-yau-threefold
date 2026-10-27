@@ -1,5 +1,7 @@
 # Geometry of the full Chern-zero face
 
+**Scope correction (2026-10-27).** The [type-III Euler correction](general-type-iii-euler-correction.md) restricts the positive-cube theorem and uniform prime bound used in the proof of negative-prime nullity. Thus the assertion that every negative-Chern prime is fully null, and its two-flop contraction consequence, are conditional on those inputs along the relevant program; they are not established here for arbitrary nonnormal terminal type III. The product structure in the explicitly assumed no-negative-prime branch and the independent section-growth lemma are unaffected by this specific dependency.
+
 Date: 2026-10-23. Status: derived nullity and product-structure theorem for the full Chern-zero face, with an independent integral section-growth estimate. These new arguments remain subject to mathematical review. The unrestricted deformation-finiteness problem remains unresolved.
 
 Subsequent update: [selection from an attained Chern curve ray](general-proportional-square-selection.md) constructs a rational nef divisor once the real nef reduction has dimension two, even if its map is only rational. The remaining numerical-dimension-two classes then all have nef dimension three. With nonzero Euler characteristic, [growing symmetric differentials](general-symmetric-euler-selection.md) reach a fibration or an attained canonical reduction in every rational rank. [Canonical face descent](general-canonical-face-descent.md) retains the additional curve constraints created by intervening flops.
