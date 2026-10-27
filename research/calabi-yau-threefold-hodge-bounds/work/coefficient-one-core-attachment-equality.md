@@ -124,7 +124,20 @@ $$
 \tag{12}
 $$
 
-For fixed \(x\) and its finite cokernel cluster, the class \(G|_B\) in (11) is unique by the cancellation theorem in [Catanese's appendix, Theorem A.1, pp. 13–14](https://people.dm.unipi.it/franciosi/lavori/aim02-038.pdf#page=13). Their parameter space has dimension at most \(\delta+1\). As in the existing [general-Picard base-point argument](fixed-cycle-francia-multiplication.md#a-general-canonical-multidegree-is-free-without-an-elliptic-equality-cycle), (12) therefore excludes all such supports for a general \(G\).
+The required incidence bound is at most \(\delta+1\); it does not require cancellation of a noninvertible ideal. Write \(\Delta\) for the cokernel cluster in (11), so that \(\mathfrak m_{x,B}G|_B\simeq I_\Delta\omega_B\). If \(x\) is regular on \(B\), its ideal is invertible. Fixed \(x,\Delta\) then determine the line class, and these pairs have dimension at most \(\delta+1\).
+
+If \(x\) is nonregular, put \(\mathcal E_x=\mathcal End_B(\mathfrak m_{x,B})\). This is a finite \(\mathcal O_B\)-algebra, equal to \(\mathcal O_B\) away from \(x\). The curve \(B\) is Gorenstein. Dualizing the ideal sequence at \(x\) gives
+
+$$
+0\longrightarrow\mathcal O_B
+\longrightarrow\mathcal Hom_B(\mathfrak m_{x,B},\mathcal O_B)
+\longrightarrow k_x
+\longrightarrow0.
+$$
+
+Since \(\mathcal O_B\subseteq\mathcal E_x\subseteq\mathcal Hom_B(\mathfrak m_{x,B},\mathcal O_B)\), the quotient \(\mathcal E_x/\mathcal O_B\) has length at most one. A line bundle \(P\) stabilizing \(\mathfrak m_{x,B}\) pulls back trivially to \(B'_x=\operatorname{Spec}_B\mathcal E_x\): in local line-bundle frames, an isomorphism \(\mathfrak m_{x,B}\otimes P\simeq\mathfrak m_{x,B}\) is given by units of \(\mathcal E_x\), whose transition identities trivialize that pullback. The stabilizer is therefore contained in \(\ker[\operatorname{Pic}(B)\to\operatorname{Pic}(B'_x)]\). The tangent space of this kernel is \(\ker[H^1(\mathcal O_B)\to H^1(\mathcal E_x)]\), of dimension at most one by the preceding length bound. Thus the stabilizer has dimension at most one, and for fixed \(x,\Delta\) the possible line classes form an empty set or a torsor under that stabilizer.
+
+Noninvertibility at \(x\) also forces \(x\in\operatorname{Supp}\Delta\). The incidence of such pairs \((x,\Delta)\) maps finitely to \(\operatorname{Hilb}^{\delta}(B)\), since its fibre is a subset of the finite support of \(\Delta\); equivalently it is contained in the universal finite cluster. Its dimension is at most \(\delta\). Adding the at-most-one-dimensional stabilizer gives the same bound \(\delta+1\). When \(\delta=0\), the nonregular case is empty. Consequently (12) excludes all these supports for a general \(G\), as required in the [general-Picard base-point argument](fixed-cycle-francia-multiplication.md#a-general-canonical-multidegree-is-free-without-an-elliptic-equality-cycle).
 
 The only remaining support is a Francia cycle:
 

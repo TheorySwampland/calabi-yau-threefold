@@ -108,7 +108,7 @@ $$
 \tag{11}
 $$
 
-The Hilbert scheme of length-$\delta$ clusters on a divisor in a smooth surface has dimension at most $\delta$. Given that cluster and $x$, cancellation of the invertible factor in (9), as in Franciosi's Appendix A, determines at most one class $G|_B$. Hence (11) places the bad classes in a proper locus of $\operatorname{Pic}^{d|_B}(B)$. There are finitely many coefficientwise subcycles $B\le D$. Pulling back these proper loci proves
+The Hilbert scheme of length-$\delta$ clusters on a divisor in a smooth surface has dimension at most $\delta$. The finite-cluster incidence bound is at most $\delta+1$, without cancelling a noninvertible ideal; its full proof is given in the [base-support calculation](coefficient-one-core-attachment-equality.md#the-support-of-the-general-base-scheme). For regular $x$, its ideal is invertible, so fixed $x$ and cokernel cluster determine the line class. For nonregular $x$, that cluster must contain $x$: these pairs form a finite incidence over the Hilbert scheme and have dimension at most $\delta$. The Picard stabilizer of $\mathfrak m_{x,B}$ has dimension at most one, because $\mathcal End(\mathfrak m_{x,B})/\mathcal O_B$ has length at most one and a stabilizing line class pulls back trivially to $\operatorname{Spec}_B\mathcal End(\mathfrak m_{x,B})$. This again gives dimension at most $\delta+1$; the nonregular case is empty if $\delta=0$. Hence (11) places the bad classes in a proper locus of $\operatorname{Pic}^{d|_B}(B)$. There are finitely many coefficientwise subcycles $B\le D$. Pulling back these proper loci proves
 
 $$
 \boxed{G\equiv K|_D\text{ general}\quad\Longrightarrow\quad
