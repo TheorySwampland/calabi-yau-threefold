@@ -1,6 +1,6 @@
 # Interior parameter attachment equality
 
-Date: 2026-10-26. Status: new exact attachment theorem for every interior truncated parameter height, pending separate mathematical review. The proof uses the image of the structure-sheaf algebra on the degree-two test cycle. It does not require general canonical-degree sections to lift onto the first failed parameter layer. In particular the previous volume threshold is unnecessary.
+Date: 2026-10-26. Status: exact attachment theorem for every interior truncated parameter height, pending separate mathematical review. The proof uses the image of the structure-sheaf algebra on the degree-two test cycle. It does not require general canonical-degree sections to lift onto the first failed parameter layer. In particular the previous volume threshold is unnecessary. The subsequent [endpoint completion](endpoint-exceptional-point-equality.md#result) supplies the complementary case and proves the full weighted quartic equality.
 
 ## Result
 
@@ -38,7 +38,7 @@ Q_4(R)\simeq\mathcal Q(Z)\simeq\mathcal Q(D),
 \tag{4}
 $$
 
-whenever no core is in the remaining endpoint-overflow case \(e_N=N<m\). Here \(D\) is the actual weighted divisor and \(w=\sum_F b_F\). If some endpoint-overflow cores remain, (3) still removes every interior truncated core from the excess in the general base-cluster upper bound.
+whenever no core is in the endpoint-overflow case \(e_N=N<m\). Here \(D\) is the actual weighted divisor and \(w=\sum_F b_F\). The subsequent [endpoint theorem](endpoint-exceptional-point-equality.md#result) supplies that final type, so (4) now holds without this restriction on the core collection.
 
 ## The degree-two test receives every general section
 
@@ -162,6 +162,6 @@ This contradicts the surjective two-dimensional restriction in (7). Hence \(\ell
 
 Finally, the [torsion-free base-ideal pencil](higher-core-base-cluster-bound.md#a-torsion-free-pencil-bounds-the-quadratic-quotient) bounds \(\dim\mathcal Q(Z)\) by the sum of these actual complete base-cluster lengths. All previously closed types already have length at most their weight, and (3) supplies that inequality for every interior truncated type. The independent [weighted restriction quotient](weighted-francia-section-lifting.md#result) has dimension \(w\). These upper and lower bounds give (4).
 
-## Remaining endpoint
+## The endpoint completion
 
-The proof stops precisely at \(e_N=N<m\): there is no primitive failed layer \(F_{e_N+1}\) in the range \(j\le N\), and the constant-image statement (11) is unavailable. Thus the endpoint case remains a separate attachment problem. The former numerical condition \(e_N\ge\sqrt{V/8}\) no longer describes an unresolved interior branch.
+The proof here stops precisely at \(e_N=N<m\): there is no primitive failed layer \(F_{e_N+1}\) in the range \(j\le N\), and the constant-image statement (11) is unavailable. The [endpoint completion](endpoint-exceptional-point-equality.md#result) instead retains the whole core block and fills the boundary at the parameter's exceptional last-root point. Hence both the interior and endpoint types now have their exact weighted contribution. The former numerical condition \(e_N\ge\sqrt{V/8}\) no longer describes an unresolved interior branch.

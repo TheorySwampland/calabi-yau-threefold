@@ -2,6 +2,8 @@
 
 Date: 2026-10-27. Status: new conditional theorem for the remaining smooth residual-curve branch, pending separate mathematical review. In the degree-two isotropic plane case, the low triple can retain a curve after the two elliptic blowups. Its actual quadratic Koszul class removes the elliptic component but retains the full residual scheme. The resulting annihilator curve has a global minimum-selector degree charge. At the attachment point, the two spinor point charges and the complete-system base ideal are determined by the order of that class. A general opposite Serre curve has local delta at most one, even when the residual curve is null and remains in the coordinate base.
 
+Within the same residual-curve hypotheses, the [subsystem-hull theorem](subsystem-spinor-hull-charge.md#result) strengthens the estimates $H[Z]\le V-1$ and at most three connected components to $H[Z]\le3V/4-1$ and at most two connected components; the original proof and weaker estimates below remain valid.
+
 ## Actual hypothesis and conclusion
 
 Work on a smooth strict Calabi–Yau threefold with an integral nef-big minimum selector $H$ in the nonfibred branch. Put

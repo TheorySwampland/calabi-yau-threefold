@@ -1,6 +1,6 @@
 # Endpoint parameter transgression
 
-Date: 2026-10-27. Status: new conditional endpoint attachment lemma and a resolved obstruction configuration, pending separate mathematical review. A failure to lift the entire first-overflow cycle does not itself enlarge the complete base cluster. Lifts of parameter multiples can supply the missing transverse term. Varying the gluing of a general line bundle proves this in a finite-intersection situation, either with a codimension-one image or with a stronger divisibility condition on the top layer. This is not an unrestricted endpoint theorem.
+Date: 2026-10-27. Status: conditional endpoint attachment lemma and a resolved obstruction configuration, pending separate mathematical review. A failure to lift the entire first-overflow cycle does not itself enlarge the complete base cluster. Lifts of parameter multiples can supply the missing transverse term. Varying the gluing of a general line bundle proves this in a finite-intersection situation, either with a codimension-one image or with a stronger divisibility condition on the top layer. The subsequent [exceptional-point theorem](endpoint-exceptional-point-equality.md#result) proves unrestricted endpoint equality; the earlier conditional argument is retained here.
 
 ## Result and exact scope
 
@@ -220,10 +220,10 @@ $$
 
 cannot vanish at $p$. If it did, (9) would make it a multiple of $t^3\sigma$, whose restriction to $T$ is zero. The impossible order-two jet would then remain. Thus (20) is nonzero at $p$, and modulo the lifted local zero of $\sigma$ it supplies a nonzero $t^3$ term. The actual complete base length is at most three, despite the absence of a useful section in the kernel of restriction to $C_3$.
 
-## Remaining endpoint issue
+## Earlier scope and endpoint completion
 
 The general lemma retains the finite-intersection presentation. It does not dispose of a residual cycle overlapping $A$ in positive dimension. When the image on $A$ has dimension $N$, it also retains the stronger divisibility condition $U|_T\subset(t^2)$; the weaker $(t)$ condition alone was proved sufficient only in codimension one.
 
 At a smooth point of $R_i$ with $i\le N-2$, the parameter has order one because $C_N$ has multiplicity at least two there. At the last root, a local lift correction can alter the first leading coefficient. The order-one assertion at every actual last-root attachment is not assumed without proof.
 
-The argument explains a specific mechanism by which positive attachments remove an apparent endpoint obstruction. It does not identify the unrestricted endpoint quotient with the weighted core quotient.
+The argument explains a specific mechanism by which positive attachments remove an apparent endpoint obstruction. The later [whole-block unit incidence](endpoint-unit-orbit-bound.md#the-incidence-argument-absorbs-the-overlap-boundary) retains additional core copies, and the [exceptional-point completion](endpoint-exceptional-point-equality.md#result) handles the last-root locus. Together these subsequent results identify the unrestricted endpoint quotient with its weighted core quotient; the finite-union hypotheses of the proof here are unchanged.

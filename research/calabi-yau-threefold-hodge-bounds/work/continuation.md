@@ -1,22 +1,27 @@
 # Continuation record
 
-Date: 2026-10-27. Immediate committed predecessor: 4e3512b. This final natural batch contains three new proofs, four narrow consumer updates and the three owned summaries. Owner's active research and team instructions remain in effect. Interior quartic equality now holds at every height, and the proper marked link construction completes the distinguished initial integral ample-cap central and projective-smoothing route under its geometric inputs. Earlier results stay in the current account; no new chronological archive block is added. The unrestricted Hodge question remains active and unresolved; new mathematics awaits separate review. Accepted input and unchanged branches were not re-audited. The forum remains closed.
+Date: 2026-10-27. Immediate committed predecessor: d7e0d59. This natural eleven-file batch contains five new proofs, three narrow consumer updates and the three owned summaries. Owner's active research and team instructions remain in effect. Full weighted quartic equality now includes every endpoint attachment in the actual large-volume branch. The subsystem hull sharpens residual support to two components, and the joint K3 criterion bounds the rank-two Mori fibre-type endpoint branch with nef isotropic normals while retaining the stated all-rank exception. The sextic ambient obstruction supplies no source Picard-rank shortcut. Earlier valid results remain in place, without a new chronological archive block. The unrestricted Hodge question remains active and unresolved; new mathematics awaits separate review. Accepted input and unchanged branches were not re-audited. The forum remains closed.
 
 ## Authoritative state
 
-An actual projective algebraic semistable K3 path now satisfies $h^{1,1}+h^{2,1}\le1208$ if its actual endpoint caps are $R_-\times\mathbf P^1$ and $R_+\times\mathbf P^1$, with $R_\pm$ smooth rational elliptic surfaces and smooth anticanonical K3 boundaries. The family retains smooth total space, smooth projective SNC components, no triple intersection, trivial central dualizing sheaf and strict smooth connected Calabi–Yau fibres. Arbitrary links are allowed; the common-ray subcase has bound $322$. A separate qualitative extension requires the stated endpoint involutions and invariance of every actual ample restriction. These hypotheses are not available for every K3 degeneration.
-
-For the actual canonical fixed scheme, with core positive multiplicities $m_i$, intrinsic weights $b_i$ and $w=\sum b_i$,
+For the actual canonical fixed scheme in the minimum-selector branch, with $V\ge730$, $KZ\le3V/10+6$, intrinsic core weights $b_i$ and $w=\sum b_i$,
 
 $$
-\boxed{w\le q_4(R)=\dim\mathcal Q(Z)\le\sum_i\beta_i\le\sum_i m_i.}
+\boxed{Q_D\simeq Q_4(R)\simeq\mathcal Q(Z)\simeq\mathcal Q(D_{\rm wt}),
+\qquad q_4(R)=w,\qquad2q_4(R)\le10+V-3r=10+\frac{2V-c}{4}.}
 $$
 
-Every interior trivial-character height $e_N<N$ now has cluster length at most its weight, without a volume threshold. Thus $\beta_i=b_i$ except for an untreated endpoint-overflow core $e_{N_i}=N_i<m_i$, where the general bound remains $\beta_i=m_i$. If no such endpoint remains, $q_4=w$ and $2q_4\le10+(2V-c)/4$. Arbitrary positive attachments and full nonreduced cores are retained. The first-overflow endpoint lemma adds the precise finite-union, onto-$C_N$ and $t$/$t^2$ alternatives below; general endpoint overflow remains open. The former volume threshold belongs only to the stronger section-restriction theorem.
+Every endpoint height, arbitrary outside tangency and the full nonreduced overlap are included. The entire core block remains in the gluing calculation. At the unique parameter-zero point on the last root, kernel and outside sections fill the second-order ideal and first-order quotient. No attachment exception remains. The prior volume threshold belongs only to stronger section restriction; the absolute source deficit is still uncontrolled.
 
-The finite first-image bound now includes the stated actual transverse curvilinear whole-base ideals. With $N$ the sum of their complete exponents, $q_*=3s_{\rm e}+k+N$ and $\beta=7s_{\rm e}+k+N$, every finite-module layer satisfies $u\le(81q_*^2+41q_*)/2\le(81\beta^2+41\beta)/2$. No equality $N=u$ or finite canonical-boundary hypothesis is used. Persistent residual curves remain outside that theorem but have a separate spinor-support charge. The stable spherical evaluation hull bounds base-curve degree by $\lfloor V/2\rfloor+3$, still proportional to the unknown source volume.
+The new joint K3 theorem treats an actual projective algebraic semistable path with smooth total space, smooth projective SNC components, no triple intersections, normally matched K3 boundaries, trivial central dualizing sheaf and strict smooth connected Calabi–Yau fibres. If both actual rationally connected caps have Picard number two, a Mori contraction of fibre type and nonzero nef isotropic normals $mF,nG$, the total actual internal defect $E$ satisfies $E^2<576$ for distinct rays, and $h^{1,1}+h^{2,1}\le B_3+43361$, with $B_3$ the uniform individual cap third-Betti bound. The common-ray theorem completes this whole endpoint branch through arbitrary links. For arbitrary Picard number, the generator argument covers curve and surface targets and Q-Gorenstein birational targets; non-Q-Gorenstein Picard-one birational nef-ray targets remain outside it.
 
-For an actual smooth-component projective semistable K3 path with trivial central dualizing sheaf and strict smooth Calabi–Yau fibres, one numerically zero endpoint normal now gives a nearby fibration and bounds the whole smoothing. Two nef endpoint normals on one isotropic ray also bound the whole path through its total defect. General distinct-ray caps outside the product or stated involution scope, and general rigid paths, remain open. In the distinguished initial integral ample-cap dlt route, actual singular links now occur in finite-type proper marked families. Bounded caps, the actual integral ample $A$, positive normals $P_j=A+E_{\le j}$ and the prior link geometry yield bounded shortened projective central families and all their projective smoothings. Projective boundedness of individual internal links and a universal degeneration reduction are not asserted.
+Under the same full semistable hypotheses, the retained product theorem gives $h^{1,1}+h^{2,1}\le1208$ for actual caps $R_-\times\mathbf P^1$ and $R_+\times\mathbf P^1$, with $R_\pm$ smooth rational elliptic surfaces and smooth anticanonical K3 boundaries, without additional boundary blowups. Arbitrary links are allowed; common rays give $322$. Its separate involution extension still requires invariance of every actual ample restriction. These hypotheses are not available for every K3 degeneration.
+
+The finite first-image bound retains the stated actual transverse curvilinear whole-base ideals. With $N$ the sum of complete exponents, $q_*=3s_{\rm e}+k+N$ and $\beta=7s_{\rm e}+k+N$, every finite-module layer satisfies $u\le(81q_*^2+41q_*)/2\le(81\beta^2+41\beta)/2$. No equality $N=u$ or finite canonical-boundary hypothesis is used. Persistent residual curves remain separate. Their full spinor annihilator has degree at most $3V/4-1$ and at most two connected components, but quotient absorption prevents automatic transfer of its charge to the complete base. Stable hull budgets remain proportional to the unknown source volume.
+
+The no-degree-one-Francia sextic branch now has a full-syzygy integration and an actual non-Q-Cartier obstruction in a saturated five-dimensional ambient normalization. Its pole class restricts trivially to the CY cone. Source Picard rank one does not remove that ambient obstruction or give a new volume bound.
+
+One numerically zero K3 endpoint normal still produces a nearby fibration and bounds the whole smoothing; two nef normals on one isotropic ray are also bounded. General rigid paths and endpoints outside the joint criterion remain open. In the distinguished initial integral ample-cap dlt route, proper marked link families, bounded caps and the actual integral ample $A$ with positive normals $P_j=A+E_{\le j}$ give bounded shortened projective central families and all their projective smoothings. Individual internal links are not asserted projectively bounded, and no universal degeneration reduction follows.
 
 The retained [paired-prime theorem](chern-null-paired-elimination.md), restored [fixed-source divisorial finiteness](infinite-contraction-fibration.md), and repaired [polyhedral](chern-null-polyhedral-reduction.md) and [high-rank](high-rank-cubic-boundary.md) consumers give a proper fibration for a simply connected source with $\rho>40$ and no small extremal contraction, without strict Chern positivity. Its earlier leading Chern-null residual was stale. This is a retained prior deduction, not a new proof. General small contractions and complex-moduli growth at bounded Picard rank remain open. The [all-type-III $\Sigma_2=\varnothing$ criterion](integral-conic-factor.md) is retained.
 
@@ -29,6 +34,48 @@ V\le\max\left\{729,\left\lfloor\frac{100d+1176}{3}\right\rfloor,
 $$
 
 The conditional $h^{1,1}+h^{2,1}\le2\cdot10^{15}$ theorem retains its actual projective algebraic semistable family over a smooth pointed curve, smooth total space, smooth projective SNC components, trivial central dualizing sheaf, strict smooth connected Calabi–Yau fibres and connected abelian double surface. All links, endpoint Mori types and cover degrees remain included. No universal degeneration reduction or unrestricted Hodge bound follows.
+
+### Full weighted quartic equality
+
+The [endpoint completion](endpoint-exceptional-point-equality.md) proves the last missing row: a trivial-character disjoint external chain with height $e_N=N\ge2$ and arbitrary core multiplicity $m>N$ has $\ell_F\le N=b_F$. Together with the earlier rows, the full quotient has $q_4=w$ and $2q_4\le10+V-3r$ throughout the actual large-volume branch.
+
+The [higher-core theorem](higher-core-base-cluster-bound.md) measures the complete cluster by $(x,t^{\ell_i})$ in $\mathbf C[[x,t]]/(t^{m_i})$ and bounds the whole multiplication cokernel by the sum of lengths. The [no-contact theorem](isolated-core-and-first-cutoff.md) gives length one at every multiplicity, including internal null components. The [coefficient-one theorem](coefficient-one-core-attachment-equality.md) gives $q_4=s$ assuming coefficient one only on core positives, without identifying this with $h^1(\mathcal O_Z)$.
+
+The [all-height interior theorem](interior-parameter-attachment-equality.md) covers $2\le e_N<N$ and $m>e_N$, retaining all positive attachments and multiplicities. The failed layer's structure-sheaf algebra restricts to constants on $D_2$; a longer cluster would collapse the section image to a line, contradicting the unconditional two-dimensional test. The [earlier cutoff theorem](interior-parameter-cutoff-bound.md) still gives the stronger section surjectivity onto actual $D_k$ for $3\le k\le N$ and $V>8(k-1)^2$. The numerical cost outside that range remains valid and is no longer an open quartic-equality case.
+
+For an endpoint write $B_j=F+R_1+\cdots+R_j$, $C_N=\sum_{j=0}^{N-1}B_j$ and $A=C_N+B_{N-1}$. Retain the entire intrinsic core block $C$, with every copy overlapping $A$, and use $Z=C+D$, $T=C\cap D$ finite. The [unit-orbit theorem](endpoint-unit-orbit-bound.md) proves both restriction from $C$ onto $A$ and a nilpotent lift of the actual parameter. Its gluing-unit incidence absorbs an arbitrary boundary vector subspace $J\subset t^2\mathcal O_T$ when the top lift lies in $t\mathcal O_T$; no ideal property of $J$ is assumed.
+
+The completion removes these divisibility hypotheses at the unique simple zero of the last-root leading coefficient. There $C=(u^\rho)$, $A=(u^2)$ and $t=uv$. Kernel sections fill every transverse cut of $C-A$ and hence the second-order boundary ideal. The generic vanishing
+
+$$
+H^1(D,G-B_{N-1}-R_{N-1})=0
+$$
+
+makes outside sections fill the first-order quotient on the entire last-root intersection scheme. The gluing differential then produces the missing top class and contradicts a longer cluster. The proof's final square-zero obstruction cycle is explicitly proved nef before applying the nef-cycle floor. The full nonreduced core, all overlap and every outside tangency or multiplicity remain; no restriction from $Z$ onto $C_N$ or $A$ is required.
+
+The [earlier endpoint transgression](endpoint-parameter-transgression.md) remains valid with its finite first-overflow presentation and section-lifting conditions, including the conditional three-step example. Those extra assumptions are no longer needed for the full endpoint theorem. The independent weighted quotient supplies the reverse inequality of dimension $w$, and the ambient-to-fixed-scheme isomorphism remains exact. No absolute core-count, intrinsic-weight or source-deficit bound follows.
+
+### Joint K3 trace and whole-path bound
+
+Under the full semistable hypotheses above, the [joint-trace theorem](nef-k3-cap-joint-trace-bound.md) assumes actual rationally connected caps with normals $mF,nG$, where $m,n>0$ and $F,G$ are primitive nef isotropic classes. Require every actual ample restriction at each end to be a positive multiple of its normal ray plus a finite nonnegative sum of integral globally generated nef classes with positive normal degrees at most $C_-$ and $C_+$. The actual endpoint polarizations remain different. Their transport inequalities and the K3 intersection form imply
+
+$$
+\boxed{mn(FG)<2C_-C_+,\qquad E^2<4C_-C_+\quad(F\ne G).}
+$$
+
+For $s=E^2>0$, the full effective defect has coefficient sum less than $74s$ and weighted normalization genus at most $3s/2$. The null ADE root contribution and arbitrary repeated components remain. With a common constant $C$, the whole smoothing has Hodge sum at most $2B_2+B_3+20+302C^2$.
+
+Both rank-two Mori fibre-type caps have $C_\pm=12$: the del Pezzo-fibre normal degree is at most eight, and the conic case over $\mathbf P^2$ has degree $12-\deg\Delta\le12$. Thus $E^2<576$; evenness gives $E^2\le574$, total internal fixed count at most $42476$ and fixed genus at most $861$. Since the cap second-Betti sum is four,
+
+$$
+\boxed{h^{1,1}+h^{2,1}\le B_3+43361.}
+$$
+
+The common-ray theorem completes this endpoint branch, including pairs of different Mori fibre types and arbitrary internal path length. Zero normals retain their stronger fibration theorem.
+
+The actual complete anticanonical map is generated with connected fibres and minimal-degree surface image: a plane, Veronese plane or rational normal scroll, allowing a cone scroll. At arbitrary endpoint Picard number, each positive-$(-K_W)^2$-degree extremal nef ray is rational and semiample. Bounded polarized morphisms give a uniform generated normal degree for curve or surface targets and Q-Gorenstein birational targets. If all positive-degree rays at both ends have those target types, the same criterion gives a qualitative whole-path bound.
+
+A birational target which is Picard one and non-Q-Gorenstein remains open. Its pushed boundary is only Weil; effectivity does not establish the big Q-Cartier boundary needed by the boundedness theorem. The anticanonical base classification does not eliminate this target. The actual quadric-cap construction disproves a stronger one-cap degree comparison, with ratio tending to $1/4$ as $FG$ grows, while the joint criterion excludes the large-index opposite-cap pairs from all projectively matched paths. It supplies no unbounded smoothable CY sequence. Compatible pairs in that quadric subfamily have Hodge sum at most $19211$. The conic involution estimate $F\cdot\iota F\le144/m^2$ retains its exceptional-root correction and does not imply invariant ample restrictions.
 
 ### Product-cap whole-path bound
 
@@ -43,33 +90,6 @@ $$
 The actual residual rank of the boundary restriction map is retained. It is not replaced by endpoint Picard-image ranks. Common rays give $A\le272$, $G_{\rm fix}\le8$ and bound $322$.
 
 The conditional extension assumes normals $mF,nG$, with $m,n\ge1$, and, at each endpoint, an involution fixing exactly two disjoint smooth elliptic fibres in its normal ray, with every actual ample boundary restriction invariant. It again gives $FG\in\{0,2\}$ and the qualitative bound $2B_2+B_3+20+284M+2M^2$. Those extra involution and restriction properties are not consequences asserted for a general nef isotropic cap.
-
-### Interior equality and conditional endpoint
-
-The [higher-core theorem](higher-core-base-cluster-bound.md) measures the complete cluster by $(x,t^{\ell_i})$ in $\mathbf C[[x,t]]/(t^{m_i})$ and bounds the full multiplication cokernel by the cluster lengths. The [no-contact theorem](isolated-core-and-first-cutoff.md) gives length one at every multiplicity, even with internal null components. The [coefficient-one theorem](coefficient-one-core-attachment-equality.md) still gives $q_4=s$ assuming coefficient one only on core positives, without identifying $q_4$ with $h^1(\mathcal O_Z)$.
-
-The [all-height attachment theorem](interior-parameter-attachment-equality.md) now gives
-
-$$
-\boxed{2\le e_N<N,\quad m>e_N\quad\Longrightarrow\quad\ell_F\le e_N=b_F}
-$$
-
-for every trivial-character external chain disjoint from the full core. All positive attachments and multiplicities remain. The structure-sheaf algebra of the actual failed layer $D_{e_N+1}$ restricts to constants on $D_2$. A longer cluster would make every section divisible by one lifted section on the failed layer, collapsing its image on $D_2$ to a line and contradicting the surjective two-dimensional test. Complete section lifting onto the failed layer is not assumed.
-
-The [earlier cutoff theorem](interior-parameter-cutoff-bound.md) retains the stronger general-section surjectivity onto actual $D_k$ when $3\le k\le N$ and $V>8(k-1)^2$. Its proof and all twenty-five formulas remain unchanged. Heights outside that section-lifting range still satisfy the recorded numerical cost $V-3r\ge\sqrt{V/2}-10$, but they no longer form an open quartic-equality branch. Only general endpoint overflow $e_N=N<m$ remains in the weight comparison.
-
-The [endpoint transgression theorem](endpoint-parameter-transgression.md) concerns the actual first-overflow cycle $A=C_N+B$, where $C_N=NF+\sum_{i=1}^{N-1}(N-i)R_i$ and $B=F+\sum R_i$. Require a presentation $Z'=A\cup D$ with no common prime component and finite intersection $T$, and general surjectivity of the complete section space onto $H^0(C_N,G)$. A reduction from a larger cycle must separately preserve those complete section spaces and the local curve at the core point.
-
-Write $R_A$ for the image on $A$ and $U$ for the two-dimensional kernel of restriction from $H^0(A,G)$ to $H^0(C_N,G)$. The parameter extends to $A$, with $H^0(A,\mathcal O_A)=\mathbf C[t]/(t^{N+1})$; this is not a flat genus-one family. Either of the following gives $\ell_F\le N$ for a general Picard class:
-
-| Divisibility on $T$ | Image requirement |
-| --- | --- |
-| $U|_T\subset tG|_T$ | $\dim R_A=N+1$ |
-| $U|_T\subset t^2G|_T$ | None |
-
-Variation of the finite gluing unit forces a top direction or its adjusted lift to occur. The stronger divisibility holds at the stated smooth attachments on $F$ or $R_i$ with $i\le N-2$, allowing multiple points. The weak condition alone is not sufficient by the proved argument when $\dim R_A=N$; order one at an arbitrary last-root attachment is not assumed. The three-step example has length at most three because a lifted $t^2$ section has nonzero top transgression, despite the missing kernel section. It is a conditional configuration calculation, not a Calabi–Yau existence assertion.
-
-The lemma does not discard overlapping residual components or replace $m>N+1$ by the first-overflow multiplicity. General endpoint overflow remains open. The independent weighted quotient and the unconditional ambient-to-fixed-scheme isomorphism remain available, and no absolute source deficit or core multiplicity is bounded.
 
 ### Actual finite residue bound
 
@@ -117,11 +137,29 @@ For $2q_*<d_{\rm im}$, the $q_*$ bound improves to $(25q_*^2+13q_*)/2$. No small
 
 The [residual-curve theorem](residual-curve-spinor-support-charge.md) uses the actual nonfibred minimum-selector source, the stated good rank-six relation, nontrivial-two-torsion elliptic geometry, and degree-two plane row whose low transformed ideal at its one reduced restricted basepoint is $(x,y)$, with the adjacent surface $(z=0)$. Its Koszul dualizing class removes only the elliptic component and remains globally nonzero on the full residual scheme.
 
-The full annihilator support $Z$ is pure Cohen–Macaulay. Every connected component has degree at least $V/4$ and actual ambient restriction rank at least $\lceil(r-1)/2\rceil$, while $H[Z]\le V-1$. Thus there are at most three components. The degree charge includes all nilpotent and null attachments; it is not a lower bound for the reduced residual branch alone.
+The full annihilator support $Z$ is pure Cohen–Macaulay. Every connected component has degree at least $V/4$ and actual ambient restriction rank at least $\lceil(r-1)/2\rceil$. The [subsystem-hull theorem](subsystem-spinor-hull-charge.md) now gives $V/4\le H[Z]\le3V/4-1$, hence at most two connected components: the low triple has full base-curve degree at most $3V/4$ and contains the degree-one elliptic component excluded from $Z$. The charge retains all nilpotent and null attachments; it is not a lower bound for the reduced residual branch alone.
 
 For an active residual class of order $\nu\ge2$, the spinor point charges are $(\nu,2)$ and the six-coordinate ideal is $(x,y,z^\nu)$. The complete ideal is $(x,y,z^{a_H})$ with $0\le a_H\le\nu$. If the class vanishes on that residual branch, the charges are $(0,2)$ and the coordinate ideal remains $(x,y)$; the complete ideal may be finite of an unbounded exponent or may retain the curve. Finite $a_H$ gives $HN\ge a_H+2$, so an $H$-null branch can occur only in the persistent-curve alternative.
 
 A general opposite Serre curve has attachment delta at most one; an actual three-coordinate family gives an ordinary node. Under the integral Serre-descent hypotheses, the Stein map is an isomorphism at the relevant points and the complete-series corrections satisfy $\eta_E|_C=0$, $\eta_F|_C\le1$, including the null branch. Finite complete exponents feed the curvilinear theorem only with its other whole-base hypotheses. No uniform relation avoiding all residual curves is produced.
+
+### Subsystem hull and quotient absorption
+
+For every $A\subset W=H^0(X,H)$ of dimension $a\ge2$, the dual evaluation cokernel and its reflexive hull are stable for $H^2$ and small ample perturbations. The full pure base curve, with all generic multiplicities, satisfies
+
+$$
+T_A=F_A/E_A=\omega_{C_A}(-H),\qquad H[C_A]\le\frac{aV}{2(a-1)}.
+$$
+
+For $A\subset A'$, the exact comparison is $0\to\mathcal O^{a'-a}\to F_{A'}\to F_A\to T_A/T_{A'}\to0$, with pure Cohen–Macaulay quotient of cycle $[C_A]-[C_{A'}]$. Thus $T_W\hookrightarrow T_A$. If the actual residual class generates $\omega_Z(-H)$ generically, then $\operatorname{Hom}(\omega_Z(-H),T_W)=0$, but its quotient image can lose most of its cycle through a sectionless intersection.
+
+If $k=h^0(T_A)\ge1$ and $M_A$ is the module generated by all those sections, the simultaneous bounds are
+
+$$
+H[M_A]_1\ge\frac{kV}{2(k+1)},\qquad(a-1)(k+1)\le r-1.
+$$
+
+For a low triple, these are precisely the actual quadratic relation classes supported on $A\cdot W$. Overlapping supports cannot be charged separately. After quotienting by the complete-base contribution, the surviving degree lower bound is only $\max\{0,c/4-10-V/[2(k+1)]\}$, ineffective in the bounded-Chern sector. A fresh Serre extension there has trivial determinant and cannot restore the minimum-selector charge. The local module loss is not asserted to be a CY realization. Moving and persistent residual configurations remain, so no absolute deficit bound follows.
 
 ### Stable evaluation and its limitation
 
@@ -137,6 +175,21 @@ $$
 This remains proportional to $V$. For a finite base of length $\ell$, the local-to-global obstruction space has dimension $h^2(\mathcal End E)=r\ell$; spherical rigidity does not force the base to disappear.
 
 The tilt statement requires ample $H$. Its actual evaluation wall is $\alpha^2+(\beta+1/2)^2=1/4$, and its BMT polynomial is $rV^2(\alpha^2+\beta^2+\beta)$. The negative region is already unstable, so neither the ordinary nor the nonnegatively corrected inequality restricts the source. A separately proved uniform strict small-positive-slope window $\epsilon_0$ for ample minimum selectors would give $V<6(1+\epsilon_0^{-1})$; the actual sheaf forces each admissible window to have $\epsilon<1/(r-1)$. No such uniform window or nef extension is supplied, and the signed deficit $V-3r$ remains uncontrolled.
+
+### Sextic ambient divisor obstruction
+
+The [ambient obstruction theorem](sextic-linear-extension-ambient-class-obstruction.md) assumes the actual nonfibred minimum selector, $V\ge730$, and no degree-one Francia fixed subcycle. In the full section ring $R=P/(G_a,F_j)$, variables have weights at most three, $G_a$ have weights at most five and $F_j$ are minimal sextics. A surviving weight-minus-five class sends $F_j$ to linear forms $\ell_j$ spanning at least two dimensions and kills $G_a$.
+
+The full first syzygies lift the sextic ideal map modulo $J=(G_a)$, giving $F_i\ell_j-F_j\ell_i=0$ already there. The integrated extension and its original-variable subalgebra are
+
+$$
+B=(P/J)[t]/(F_j-t\ell_j),\quad\deg t=5,
+\qquad S=P/(J:L^\infty),\quad L=(\ell_j).
+$$
+
+Both are five-dimensional domains and $B$ is normal. The finite normalization $\bar S$ contains a closed copy $C_R\simeq\operatorname{Spec}R$ and an actual pole divisor $D$ with $v_D(t)<0$, $D\subset V(L\bar S)$ and $\dim(D\cap C_R)\le2$. Both divisors are non-Q-Cartier at their common vertex. Ambient Q-factoriality for every compatible candidate would force $T_R^1(-5)=0$, but no such hypothesis follows from the source.
+
+The actual pole class restricts reflexively to $\mathcal O_{C_R}$. It produces no source Picard class, even for Picard rank one. Available syzygy bounds do not prove the required ambient depth or local complete-intersection structure; parafactoriality alone does not control Weil classes non-Cartier on the punctured spectrum. Excluding this normalized ambient configuration or bounding its class group in codimension two and three remains necessary. The conditional Fano bound $125V\le V_4$ is unchanged, with no new absolute source or Hodge bound.
 
 ### Proper marked singular-link family
 
@@ -170,9 +223,9 @@ $$
 h^{1,1}+h^{2,1}\le2B_2+B_3+70M+20.
 $$
 
-These estimates allow arbitrary path length and repeated fibre components. The zero-normal theorem is stronger when one end vanishes, because the other end need not be nef. Two distinct nonzero primitive nef rays still have uncontrolled positive intersection.
+These estimates allow arbitrary path length and repeated fibre components. The zero-normal theorem is stronger when one end vanishes, because the other end need not be nef. Two distinct nonzero rays are now bounded under the joint-generator criterion above, including all rank-two Mori fibre-type endpoint pairs; the non-Q-Gorenstein birational-target exception remains.
 
-The retained [Enriques unfolding](k3-cap-enriques-unfolding.md) reduces non-rationally-connected endpoints to rationally connected caps or Hodge sum at most forty-two. The [moving-cap theorem](movable-k3-cap-betti-bound.md) bounds individual non-big moving caps. Only the individual-cap topology gap is confined to rigid caps; the remaining whole-path problem still includes moving endpoints.
+The retained [Enriques unfolding](k3-cap-enriques-unfolding.md) reduces non-rationally-connected endpoints to rationally connected caps or Hodge sum at most forty-two. The [moving-cap theorem](movable-k3-cap-betti-bound.md) bounds individual non-big moving caps. Only the individual-cap topology gap is confined to rigid caps; paths outside the joint criterion still include moving endpoints.
 
 ### Actual polarization and root contribution
 
@@ -210,21 +263,21 @@ $$
 
 A nonzero nef Cartier divisor with $D|_E\equiv0$, $D^2\equiv0$, $c_2D=0$ and no effective positive multiple transports integrally with those properties to a common very general smooth fibre. The transition need not preserve no-small, rational-polyhedral or nonfibred hypotheses. It supplies no iterative elimination or new high-rank theorem.
 
-Degree eight is now always $\mathbf P^1\times\mathbf P^1$, and the exact contraction of a single pair remains globally nonsmoothable. A selected collection still requires an exact simultaneous projective contraction and a relation with every ruling-difference coefficient nonzero. The [double-ruling lattice](double-ruling-lattice.md) keeps the smooth-surface hypothesis for its lattice/parity calculation; normality alone does not supply it. The four frozen consumer edits change only scope text and links, with all forty-eight equation tags, displayed formulas and tables retained.
+Degree eight is now always $\mathbf P^1\times\mathbf P^1$, and the exact contraction of a single pair remains globally nonsmoothable. A selected collection still requires an exact simultaneous projective contraction and a relation with every ruling-difference coefficient nonzero. The [double-ruling lattice](double-ruling-lattice.md) keeps the smooth-surface hypothesis for its lattice/parity calculation; normality alone does not supply it. The earlier paired-normality consumer edits changed only scope text and links, with all forty-eight equation tags, displayed formulas and tables retained.
 
 ### Remaining direction
 
-For quartic equality, only general endpoint overflow remains, with the stated finite-gluing cases already covered. All interior parameter heights are settled. The complete first-image bound includes the prescribed actual curvilinear ideals, but persistent residual curves and other enlarged branches remain separate. The spinor support has a full-component degree charge, and the stable evaluation hull bounds base degree only in proportion to volume. Neither supplies an absolute Chern deficit or selector volume.
+The full weighted quartic equality is complete in the actual large-volume branch, with every endpoint and attachment retained. The remaining source budget is the absolute Chern deficit or selector volume. Residual support has at most two connected components, but its joint charge can be absorbed when passing to the complete-hull quotient. Persistent residual curves and enlarged first-image branches remain outside the actual curvilinear theorem. The sextic ambient obstruction restricts trivially to the source and is not removed by Picard rank one.
 
-The distinguished initial integral ample-cap dlt route now has bounded projective central families and all projective smoothings through proper marked link families. The missing global step is a reduction of arbitrary targets to such a route. The product-cap, stated involution, zero-normal and common-ray results retain their separate scopes; general remaining endpoint configurations still need control. Paired-prime normality verifies its surface applications but does not make transitions preserve the full global residual class. The retained simply connected high-rank no-small theorem leaves general small contractions and bounded-rank complex-moduli growth. No unrestricted Hodge bound or unbounded target sequence has been obtained.
+The distinguished initial integral ample-cap dlt route retains bounded central families and all projective smoothings, but arbitrary targets have not been reduced to it. The joint K3 criterion bounds the rank-two Mori fibre-type branch and the stated all-rank extension. Non-Q-Gorenstein Picard-one birational targets, other unhandled endpoint configurations and general rigid paths remain. The product-cap, involution, zero-normal and common-ray results keep their separate hypotheses. Paired-prime transitions do not preserve the full global residual class. The retained simply connected high-rank no-small theorem leaves general small contractions and bounded-rank complex-moduli growth. No unrestricted Hodge bound or unbounded target sequence has been obtained.
 
 ### Current batch checkpoint
 
-The immediate predecessor is 4e3512b. The frozen exact ten-file batch consists of the three new proofs, the four updated consumers and README.md, output/result.md and this continuation record. All three new proofs and all four scope diffs have been read in full; root has confirmed the same complete reading. Only these three summaries are edited by this synthesis. The product-cap 1208, curvilinear 81-coefficient estimate, spinor support, stable hull, paired normality and all retained source/contraction conclusions keep their scope. No later proof is admitted. All forty-seven proof references and 115 current-summary references resolve within the predecessor and this cut; all twenty-one current cut links are present. Delimiters, control characters, retained constants, archive-body preservation and whitespace checks pass. The four consumers retain all seventy-eight equation tags and all mathematical displays, including the twenty-five cutoff formulas. These are artifact checks, not mathematical certification. The original research goal remains active.
+The immediate predecessor is d7e0d59. The frozen exact eleven-file cut consists of five new proofs, three scope-only consumer updates and README.md, output/result.md and this continuation record. All five new proofs and all three consumer diffs have been read in full; root has confirmed its complete proof reading. The unit-orbit update changes only scope pointers and a heading, and the endpoint correction adds the two missing plus separators in equation (16). The two already committed Picard-stabilizer repairs change only their incidence justification. Only these three summaries are edited by this synthesis. Existing product-cap 1208, curvilinear 81-coefficient estimate, stable evaluation, paired normality, marked-family and source/contraction conclusions keep their scope. No later proof is admitted. All fifty-six proof references and 130 current-summary references, including their local anchors, resolve within the predecessor and this cut; all twenty-four current cut links are present. The three consumers retain all seventy-one equation tags, mathematical displays and tables. Delimiters, control characters, scope markers, archive bodies and whitespace checks pass; retained product-cap, finite-image and marked-family result blocks are unchanged. These are artifact checks, not mathematical certification. The original research goal remains active.
 
 ## Previous source and contraction batch
 
-This records synchronized batch cbe8069. Its complete type-III bridge, universal prime floor, fifth negative numerical tuple and corrected cube bound remain authoritative. The current account gives all-interior quartic equality and precise conditional endpoint cases, with the stated quantitative first-image bounds. Proper marked link families complete the distinguished initial integral ample-cap central and projective-smoothing route under its geometric inputs. Earlier broad gap wording is historical within these and the specified smooth-path scopes.
+This records synchronized batch cbe8069. Its complete type-III bridge, universal prime floor, fifth negative numerical tuple and corrected cube bound remain authoritative. The current account gives full weighted quartic equality in the actual large-volume branch, the sharper two-component residual bound and the stated quantitative first-image bounds. Proper marked families complete the distinguished initial integral ample-cap route, and the joint K3 criterion adds its stated whole-path bounds. Earlier gap wording and weaker component counts are historical within these scopes; no absolute source bound or universal degeneration reduction follows.
 
 For every smooth-source primitive crepant type-III contraction and every prime $F$ on every smooth projective Calabi–Yau source,
 
