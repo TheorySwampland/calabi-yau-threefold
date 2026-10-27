@@ -2,7 +2,7 @@
 
 Date: 2026-10-13. Status: a new deduction from the normal conic restriction formula and cone geometry, pending independent review. This note closes the numerical-dimension-two alternative left in [conic-hessian-accumulation.md](conic-hessian-accumulation.md). Its remaining square-zero alternative is excluded using pairwise effectivity in [nef-square-zero-contraction-finiteness.md](nef-square-zero-contraction-finiteness.md).
 
-Scope correction: 2026-10-27. The normal-divisor factor and accumulation arguments are unchanged. The former finite discard of arbitrary nonnormal divisors is restricted to the explicit conic class in [the corrected sign note](fixed-model-conic-sign-finiteness.md#nonnormal-divisor); applying the conclusions to all type-III contractions requires separate control of the other nonnormal members.
+Scope updated: 2026-10-27. The normal-divisor factor and accumulation arguments are unchanged. The [complete numerical bridge](complete-type-iii-numerical-bridge.md#fixed-source-cube-growth) now supplies the growth input for every type-III divisor. Its positive-sign consequence gives an unrestricted real-nef square-zero finiteness criterion below, while the Chern-sector theorem restores finiteness under strict Chern positivity. Neither extension assumes normality for all exceptional divisors.
 
 ## Result
 
@@ -63,7 +63,7 @@ $$
 
 The sequence is assumed normal; no finite discard of arbitrary nonnormal divisors is used. The alternative $\nu(\alpha)=2$ is impossible for this sequence.
 
-Consequently, (4) and
+The condition
 
 $$
 \{0\ne\alpha\in\operatorname{Nef}(X)_{\mathbf R}:
@@ -71,7 +71,7 @@ $$
 \tag{6}
 $$
 
-imply finiteness of all primitive type-III contractions with normal exceptional divisor on $X$. If the nonnormal members outside the explicit semismooth smooth-centre conic class are independently known to be finite, all primitive type-III contractions are then finite. Unlike the criterion in [singular-cubic-type-iii-finiteness.md](singular-cubic-type-iii-finiteness.md), (6) only excludes low-rank singular classes in the actual real nef cone. The price for this weaker normal-divisor exclusion is hypothesis (4).
+implies finiteness of all primitive type-III contractions on $X$, even without (4), by the extension at the end of this note. Unlike the criterion in [singular-cubic-type-iii-finiteness.md](singular-cubic-type-iii-finiteness.md), (6) only excludes low-rank singular classes in the actual real nef cone. Separately, (4) alone implies finiteness by the [Chern-sector theorem](chern-sector-contraction-finiteness.md). The normal proof below retains its original stronger integrality and accumulation statements.
 
 ## An integral functional from the second factor
 
@@ -213,12 +213,19 @@ $$
 
 Combining (11) and (12) forces $H\alpha^2=0$. For nef $\alpha$ this is equivalent to $\alpha^2=0$ numerically, proving (5). In particular, no infinite normal exceptional sequence under (4) can have a nef limit of numerical dimension two.
 
-If (6) holds, an infinite normal sequence would produce the forbidden class (5). Normal type-III contractions are therefore finite. Under (4), the specified nonnormal conic class is finite by the scoped Chern bound in the fixed-model sign note. Other nonnormal members require the additional finiteness hypothesis before this proves finiteness of all type-III contractions.
+If (6) holds, an infinite normal sequence under (4) would produce the forbidden class (5). This proves the original normal finiteness criterion. The complete numerical bridge gives the stronger unrestricted criterion as follows.
 
-## Remaining boundary
+## Extension to every type-III divisor
 
-Under (4), $\rho(X)>40$, and absence of a small contraction, the high-rank wall-accumulation argument implies that absence of a proper fibration forces infinitely many type-III contractions. If only finitely many nonnormal members lie outside the specified conic class, the present result then forces an actual nonzero real nef class $\alpha$ with $\alpha^2=0$ and $\operatorname{rank}q_\alpha\le2$. The numerical-dimension-two alternative is removed for that normal sequence. An infinite family in the remaining nonnormal class is not reduced to (5) by this argument.
+The [complete numerical bridge](complete-type-iii-numerical-bridge.md#fixed-source-cube-growth) verifies (G) for every primitive type-III divisor. Hence [positive-sign finiteness](type-iii-positive-sign-finiteness.md) leaves only $HE_i^2\le0$ in any infinite sequence after finite discard. The independent nef correction $E_i+2H$ gives $m_i=H^2E_i\to\infty$ and a subsequential limit $\alpha$ with
 
-Such an $\alpha$ need not be rational. Rationality would yield a semiample nef divisor with positive Chern pairing and hence a proper fibration, but no rationality assertion has been proved here. In the residual sequence, both $j_i=H\gamma_{E_i}$ and $d_i=Hf_i$ go to infinity, with $j_id_i=2m_i$.
+$$
+\alpha\text{ nef},\qquad H^2\alpha=1,\qquad
+H\alpha^2=\lim_i\frac{HE_i^2}{m_i^2}\le0.
+$$
 
-The companion [square-zero finiteness note](nef-square-zero-contraction-finiteness.md) uses the cross-intersections of distinct exceptional divisors and their ruling fibres. It rules out the simultaneous normal escape and proves normal type-III finiteness under strict Chern positivity, with the same additional nonnormal issue for an unrestricted conclusion. The present factor argument remains the arithmetic input which first forces the normal sequence to the square-zero boundary; neither note gives a uniform bound across Calabi–Yau threefolds.
+Nefness gives the reverse inequality, so $\alpha^2=0$. The [rank-two factorization without normality](type-iii-positive-sign-finiteness.md#factorization-without-normality) and closedness of the rank condition give $\operatorname{rank}q_\alpha\le2$. Thus (6) excludes every infinite type-III family, without Chern positivity or a normality hypothesis.
+
+The [Chern-sector theorem](chern-sector-contraction-finiteness.md#the-null-accumulation-locus) further gives $c_2(X)\alpha=0$ for every such accumulation point. Consequently (4) alone also excludes an infinite family. Under (4), $\rho(X)>40$, and absence of small contractions, the high-rank wall-accumulation theorem therefore forces a proper fibration. This conclusion does not require rationality of a limit class.
+
+The companion [square-zero finiteness note](nef-square-zero-contraction-finiteness.md) retains the pairwise-effectivity contradiction and records the unrestricted strict-Chern-positive conclusion. The present normal factor calculation remains the arithmetic input for that original square-zero argument; the unrestricted factor lies in the fixed half-integral dual lattice, which suffices for the later positive-sign proof. Neither route gives a uniform bound across Calabi–Yau threefolds or a smoothing statement for a nonnormal exceptional surface.

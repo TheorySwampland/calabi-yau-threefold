@@ -2,7 +2,7 @@
 
 Date: 2026-10-12. This note extends [smooth-cubic-type-iii-finiteness.md](smooth-cubic-type-iii-finiteness.md). The new input is a direct argument about low-rank Hessians near the singular locus of a cubic. The resulting conditional theorem is a deduction in this research unit, pending independent review.
 
-Scope correction: 2026-10-27. Normal-contraction finiteness is retained. The deduction forcing a low-rank singular point now assumes finiteness of the nonnormal exceptional divisors outside the explicit conic class in [the corrected sign-finiteness note](fixed-model-conic-sign-finiteness.md#nonnormal-divisor).
+Scope updated: 2026-10-27. The normal arithmetic proof is retained. The [complete numerical bridge](complete-type-iii-numerical-bridge.md#fixed-source-cube-growth) supplies a separate extension to every primitive type-III divisor, because an infinite family produces a real nef square-zero limit of Hessian rank at most two. No nonnormal finite-discard hypothesis is needed.
 
 ## Result
 
@@ -21,27 +21,22 @@ R_2=\{[v]\in\mathbf P(V_{\mathbf C}):\operatorname{rank}q_v\le2\},
 \Sigma_2=\operatorname{Sing}(V(F))\cap R_2.
 $$
 
-**Conditional finiteness theorem.** If $\Sigma_2=\varnothing$, then $X$ has only finitely many primitive type-III contractions with normal exceptional divisor. No strict Chern positivity or restriction on the base genus is needed for this finiteness statement.
+**Conditional finiteness theorem.** If $\Sigma_2=\varnothing$, then $X$ has only finitely many primitive type-III contractions, including those with nonnormal exceptional divisor. No strict Chern positivity or restriction on the base genus is needed for this finiteness statement.
 
 In particular, the conclusion holds when the projective intersection cubic has only ordinary double points and $n\ge4$. At an ordinary double point its homogeneous Hessian has rank $n-1\ge3$, so it is outside $R_2$. More generally, any collection of singularities whose local quadratic terms all have rank at least three is allowed. The singular locus need not be finite under the stated hypothesis.
 
 For smooth normal exceptional conic surfaces, finiteness bounds their numbers of singular fibres on the fixed $X$. The theorem also includes the usual normal Du Val exceptional surfaces.
 
-Combining this with [finiteness in the specified nonnormal conic class under strict Chern positivity](fixed-model-conic-sign-finiteness.md#nonnormal-divisor) gives a conditional residual statement. Assume in addition that only finitely many nonnormal type-III exceptional divisors lie outside that semismooth smooth-centre conic class. If
-
-$$
-c_2(X)D>0\quad(0\ne D\in\operatorname{Nef}(X)_{\mathbf R}),
-\qquad \rho(X)>40,
-$$
-
-and $X$ has no small extremal contraction and no proper fibration, then
+Equivalently, an infinite family of primitive type-III contractions forces
 
 $$
 \boxed{\Sigma_2\ne\varnothing.}
 \tag{1}
 $$
 
-Under the additional finiteness hypothesis, this residual branch therefore requires a complex singular point of the actual intersection cubic whose Hessian has rank at most two. Merely allowing isolated nodes does not retain that restricted branch. Without the extra hypothesis, infinitely many nonnormal divisors outside the conic class remain an alternative to (1). Statement (1) does not assert that the singular point is real or rational.
+The extension actually produces a nonzero real nef representative $\alpha$ with $\alpha^2=0$ and $\operatorname{rank}q_\alpha\le2$. The [Chern-sector accumulation theorem](chern-sector-contraction-finiteness.md#the-null-accumulation-locus) further gives $c_2(X)\alpha=0$. Rationality is not asserted. Merely allowing isolated nodes therefore cannot permit an infinite type-III family.
+
+Under strict positivity of $c_2(X)$ on the nonzero real nef cone, the sector theorem makes all primitive divisorial contractions finite without any cubic hypothesis. If additionally $\rho(X)>40$ and there is no small extremal contraction, the [wall-accumulation criterion](high-rank-cubic-boundary.md) forces a proper fibration. Thus the low-rank singular point is a necessary obstruction for an infinite family, rather than a remaining alternative in that strictly Chern-positive branch.
 
 ## A general dimension estimate
 
@@ -169,9 +164,15 @@ For clarity, the arithmetic step now applies as follows. There are finitely many
 * If $k=0$ and $C$ is nonlinear, either $c|_C=0$, leaving only the finitely many directions $C\cap V(F)$, or the residual degree-two cover has at least $2\deg C\ge4$ distinct ramified points at infinity. Indeed, at most $\deg C$ of the $3\deg C$ points in (6) can also have $c=0$. Generator-line components over common zeros contribute only finitely many fixed numerical directions.
 * The line components are finite by (8), and isolated points of $R_2$ contribute finitely many numerical directions.
 
-Siegel's theorem gives finiteness of integral numerical classes on the affine curves in the first two cases. The precise arithmetic input is [Corvaja–Zannier, Theorem 1](https://www.numdam.org/item/10.1016/S1631-073X%2802%2902240-9.pdf). Passing to a fixed finite number field for the components and normalization, and enlarging a fixed finite set of places, does not affect its application to the original integral lattice classes. This proves the theorem.
+Siegel's theorem gives finiteness of integral numerical classes on the affine curves in the first two cases. The precise arithmetic input is [Corvaja–Zannier, Theorem 1](https://www.numdam.org/item/10.1016/S1631-073X%2802%2902240-9.pdf). Passing to a fixed finite number field for the components and normalization, and enlarging a fixed finite set of places, does not affect its application to the original integral lattice classes. This proves the normal-divisor case.
 
-Under strict Chern positivity, the specified nonnormal conic class is finite. Together with the additional finiteness hypothesis for the other nonnormal members, failure of (1) would make all type-III contractions finite by the normal theorem. The [high-rank wall-accumulation argument](high-rank-cubic-boundary.md), together with finiteness of type-II contractions and the absence of small ones, then supplies the contradiction when no fibration exists. The proof does not establish finiteness of the omitted nonnormal class.
+For the unrestricted theorem, the [complete numerical bridge](complete-type-iii-numerical-bridge.md#fixed-source-cube-growth) verifies (G) for every primitive type-III divisor. The [positive-sign theorem](type-iii-positive-sign-finiteness.md) and independent nef correction $E+2H$ then give, from any infinite sequence, a nonzero nef limit $\alpha$ with
+
+$$
+\alpha^2=0,\qquad \operatorname{rank}q_\alpha\le2.
+$$
+
+Indeed, after finite discard $HE_i^2\le0$; compactness gives a nef normalized limit, and the resulting $H\alpha^2\le0$ forces $\alpha^2=0$. The rank condition is closed and holds for every type-III form, without normality. This is the [real-nef square-zero criterion](integral-conic-factor.md#extension-to-every-type-iii-divisor). Since $dF_\alpha=3\alpha^2=0$, the point $[\alpha]$ belongs to $\Sigma_2$, contrary to the hypothesis. This proves the theorem without extending the normal genus formula to arbitrary nonnormal surfaces.
 
 ## Remaining singularity
 
@@ -183,6 +184,6 @@ $$
 
 At a singular projective point, the radial direction is in the homogeneous Hessian kernel. Thus the local quadratic term has the same rank as that homogeneous Hessian; for $n=\rho(X)$ its corank is at least $n-3$ in the $n-1$ local variables. In large rank this is much more degenerate than an ordinary double point.
 
-This note does not exclude isolated singularities of that high corank, positive-dimensional low-rank singular loci, or nonlinear Hessian components meeting them. Nor does it claim that every such algebraic cubic is realizable by a Calabi–Yau threefold. It isolates the remaining singular-cubic mechanism for a normal infinite sequence. In the unrestricted strictly Chern-positive, high-rank, nonfibred branch, an infinite nonnormal sequence outside the specified conic class remains a separate possibility.
+This note does not exclude isolated singularities of that high corank, positive-dimensional low-rank singular loci, or nonlinear Hessian components meeting them. Nor does it claim that every such algebraic cubic is realizable by a Calabi–Yau threefold. It isolates a necessary singular-cubic mechanism for every infinite type-III family. The complete numerical bridge and sector theorem exclude that family under strict Chern positivity; outside that positivity hypothesis, the required real-nef point is Chern-null and need not be rational.
 
 Status: complete conditional extension as written, pending independent review. Only this new work note was created; no existing note, summary, or commit was changed.

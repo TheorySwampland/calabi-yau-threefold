@@ -2,7 +2,7 @@
 
 Date: 2026-10-14. This note allows the divisors in the reduced logarithmic construction to intersect. It gives a fixed-Chern bound for the entire active exceptional configuration of a nonsemiample extremal nef ray. The argument is a deduction from the stated primary sources and previous active-facet result, pending independent review.
 
-Scope correction: 2026-10-27. The paired primes used in the numerical bound need only be integral Gorenstein del Pezzo surfaces. Their normality is no longer inferred from the active-facet theorem; the weight estimates below do not require it. Applying this result through the polyhedral reduction retains that reduction's explicit finite-wall hypothesis.
+Scope updated: 2026-10-27. The paired primes used in the numerical bound need only be integral Gorenstein del Pezzo surfaces. Their normality is not inferred from the active-facet theorem; the weight estimates below do not require it. The complete numerical bridge restores the polyhedral reduction on a nonfibred threefold with no small contraction, without an extra finite-wall hypothesis.
 
 ## Result
 
@@ -179,7 +179,7 @@ The difference-rank refinement can retain $b\ge\operatorname{rank}q_D$ in numeri
 
 ## Remaining scope
 
-The proof bounds all prime divisors numerically trivial for a fixed nonsemiample rational nef divisor, even when those divisors intersect. Its rank conclusion additionally requires an extremal nef ray and divisorial active facets. The [polyhedral reduction](chern-null-polyhedral-reduction.md) supplies its finite-cone conclusion only with the explicit finite-wall hypothesis now retained there; nonfibredness and absence of small contractions alone do not establish that hypothesis in the uncovered nonnormal branch.
+The proof bounds all prime divisors numerically trivial for a fixed nonsemiample rational nef divisor, even when those divisors intersect. Its rank conclusion additionally requires an extremal nef ray and divisorial active facets. The [polyhedral reduction](chern-null-polyhedral-reduction.md) now supplies its finite-cone conclusion from nonfibredness and absence of small contractions in its stated rank range: the [complete numerical bridge](complete-type-iii-numerical-bridge.md#fixed-source-cube-growth) verifies the growth input needed for divisorial-wall finiteness. This restoration supplies no automatic normality or smoothing for the paired primes.
 
 A smoothing that preserves the nonsemiample divisor need not preserve extremality, rational polyhedrality, or absence of small contractions. Thus (4)–(5) cannot automatically be reapplied after such a transition. Nor is $c_2(X)H$ uniformly bounded across the unrestricted target class. The fixed-Chern estimate is substantive but does not settle the absolute Hodge-bound problem.
 

@@ -1,8 +1,8 @@
-# Normal contraction finiteness from a nef square-zero class
+# Contraction finiteness from a nef square-zero class
 
 Date: 2026-10-13. Status: a new deduction, pending independent review. The decisive input beyond the individual conic identities is nonnegative intersection of a general ruling fibre with every distinct exceptional prime divisor.
 
-Scope correction: 2026-10-27. The square-zero lemma and the normal-contraction theorem are retained. The former finite discard of every nonnormal divisor is valid only in the explicit semismooth smooth-centre conic scope recorded in [the corrected sign-finiteness note](fixed-model-conic-sign-finiteness.md#nonnormal-divisor). Unrestricted contraction finiteness is therefore conditional on finiteness of the remaining nonnormal family.
+Scope updated: 2026-10-27. The square-zero lemma and its normal-divisor proof are retained. The [complete numerical bridge](complete-type-iii-numerical-bridge.md#fixed-source-cube-growth) supplies the growth condition for every primitive type-III divisor. Together with the positive-sign and Chern-sector arguments, it restores unrestricted divisorial finiteness under strict Chern positivity, without a normality or smooth-centre assumption.
 
 ## Result
 
@@ -13,7 +13,7 @@ c_2(X)D>0\qquad(0\ne D\in\operatorname{Nef}(X)_{\mathbf R}).
 \tag{1}
 $$
 
-Then $X$ has only finitely many primitive type-III contractions with normal exceptional divisor. The explicit semismooth smooth-centre nonnormal conic family is also finite by [the scoped Chern calculation](fixed-model-conic-sign-finiteness.md#nonnormal-divisor). If only finitely many nonnormal exceptional divisors lie outside that class, then all primitive type-III contractions are finite, and so are all primitive divisorial contractions, since type-II contractions are already finite on a fixed smooth Calabi–Yau threefold. Finiteness of that additional nonnormal family is not established here.
+Then $X$ has only finitely many primitive type-III contractions, allowing arbitrary nonnormal exceptional divisors. Consequently all primitive divisorial contractions are finite, since type-II contractions are already finite on a fixed smooth Calabi–Yau threefold. The normal-divisor proof is given below, followed by the extension using the complete numerical bridge and the [Chern-sector theorem](chern-sector-contraction-finiteness.md).
 
 The new geometric statement used in the proof is independent of (1).
 
@@ -34,7 +34,7 @@ $$
 
 Thus the square-zero limit forced by the normal-divisor argument in [integral-conic-factor.md](integral-conic-factor.md) cannot support an infinite normal exceptional sequence. This closes both accumulation alternatives for that sequence under (1); no smoothness, irreducibility, or singular-locus hypothesis on the projective intersection cubic is needed.
 
-Under (1), $\rho(X)>40$, absence of small extremal contractions, and the additional finiteness hypothesis for nonnormal divisors outside the conic class, the high-rank wall-accumulation result forces a proper algebraic fibration. Without that extra hypothesis, the uncovered nonnormal family remains a residual branch. The argument also does not cover a nonzero Chern-null nef class, small contractions, or the independent bounded-Picard problem with unbounded third Betti number.
+Under (1), $\rho(X)>40$, and absence of small extremal contractions, the high-rank wall-accumulation result therefore forces a proper algebraic fibration. No additional finiteness hypothesis for nonnormal divisors is needed. The argument does not cover a nonzero Chern-null nef class, small contractions, or the independent bounded-Picard problem with unbounded third Betti number.
 
 ## Two positive curve factors
 
@@ -195,7 +195,17 @@ $$
 
 Apply the lemma to this one fixed $\alpha$. Every divisor in the infinite tail satisfies its hypotheses, while the lemma allows at most three contractions. This contradiction proves normal type-III finiteness.
 
-If the nonnormal divisors outside the specified conic class are independently known to be finite, the scoped nonnormal theorem and the published finiteness of type-II contractions give finiteness of all primitive divisorial contractions. Under the additional high-rank and no-small-contraction assumptions, the wall-accumulation theorem in [high-rank-cubic-boundary.md](high-rank-cubic-boundary.md) then makes the absence of a proper fibration impossible. This conclusion retains the independent nonnormal finiteness hypothesis.
+For arbitrary exceptional divisors, the [complete numerical bridge](complete-type-iii-numerical-bridge.md#fixed-source-cube-growth) gives $(-E^3)_+\le(\frac{13}{2}C_0+18)H^2E$. The [positive-sign argument](type-iii-positive-sign-finiteness.md) and [Chern-sector theorem](chern-sector-contraction-finiteness.md) consequently apply to all primitive type-III contractions. Compactness of the nef slice and (1) give $\varepsilon>0$ with $c_2(X)D\ge\varepsilon H^2D$ for every nef $D$. The independent correction $E+2H$ is nef outside a finite set, so, with $m=H^2E$,
+
+$$
+c_2(X)E\ge\varepsilon m-B,
+\qquad B=2\max\{c_2(X)H-\varepsilon H^3,0\}.
+\tag{12}
+$$
+
+If $m\ge2B/\varepsilon$, the divisor lies in the finite sector $c_2(X)E\ge(\varepsilon/2)m$. The remaining degrees are bounded and therefore contribute finitely many exceptional divisors by the same nef-correction compactness argument. This proves type-III finiteness without normality. Adding type-II finiteness proves the stated divisorial conclusion.
+
+Under the additional high-rank and no-small-contraction assumptions, the wall-accumulation theorem in [high-rank-cubic-boundary.md](high-rank-cubic-boundary.md) makes the absence of a proper fibration impossible.
 
 ## Scope
 
@@ -205,4 +215,4 @@ All finiteness assertions concern a fixed threefold. The argument gives no unifo
 
 ## Literature position
 
-A focused source check on 2026-10-13 found the relevant earlier partial statements, without establishing a comprehensive novelty claim. [Oguiso–Peternell, Proposition 4.6, p. 165](https://intlpress.com/api/bgcloud-front/resource/pdf/volume/1805786902546571265-1805786902546571265-5fe215890b0ca28d8e9b8695af478bbd.pdf#page=13) proves finiteness for smooth relatively minimal type-III exceptional surfaces under positive second Chern class. [Uehara, Conjecture 2.6 and Theorem 2.7, pp. 11–12](https://arxiv.org/pdf/math/0312498#page=12) states the fibre-space and nonnormal type-III cases. The latter proof uses the conic classification and is retained here only in the corrected geometric scope above. The normal theorem proved in this note is recorded as a deduction with full argument, not as an already located literature theorem or a claim of priority.
+A focused source check on 2026-10-13 found the relevant earlier partial statements, without establishing a comprehensive novelty claim. [Oguiso–Peternell, Proposition 4.6, p. 165](https://intlpress.com/api/bgcloud-front/resource/pdf/volume/1805786902546571265-1805786902546571265-5fe215890b0ca28d8e9b8695af478bbd.pdf#page=13) proves finiteness for smooth relatively minimal type-III exceptional surfaces under positive second Chern class. [Uehara, Conjecture 2.6 and Theorem 2.7, pp. 11–12](https://arxiv.org/pdf/math/0312498#page=12) states the fibre-space and nonnormal type-III cases. The latter proof uses the conic classification and is not applied to arbitrary vertical nonnormality. The unrestricted extension here instead uses the separate conductor calculations through their numerical bridge. These are research-unit deductions with recorded arguments, not an already located literature theorem or a claim of priority.

@@ -2,7 +2,7 @@
 
 Date: 2026-10-12. This is a joint deduction of the transition and exceptional-divisor branches. The geometric finiteness theorem below is a new argument in this research unit, pending independent review. Smoothness of the **projective intersection cubic** is an additional hypothesis; it is not implied by smoothness of the Calabi–Yau threefold.
 
-Scope correction: 2026-10-27. The normal-divisor theorem is unchanged. Its fibration consequence now explicitly assumes finiteness of the nonnormal exceptional divisors outside the conic class covered by [the corrected sign-finiteness note](fixed-model-conic-sign-finiteness.md#nonnormal-divisor).
+Scope updated: 2026-10-27. The normal-divisor arithmetic proof is unchanged. The [complete numerical bridge](complete-type-iii-numerical-bridge.md#fixed-source-cube-growth) supplies a separate extension to every primitive type-III divisor: an infinite family would have a real nef square-zero limit of Hessian rank at most two, contradicting smoothness of the projective cubic.
 
 ## Result
 
@@ -12,13 +12,13 @@ $$
 V=N^1(X)_{\mathbf Q},\qquad F(v)=v^3,\qquad c(v)=c_2(X)v,
 $$
 
-and assume that the projective hypersurface $V(F)\subset\mathbf P(V_{\mathbf C})$ is smooth. Then there are only finitely many primitive type-III contractions with **normal exceptional divisor** on $X$.
+and assume that the projective hypersurface $V(F)\subset\mathbf P(V_{\mathbf C})$ is smooth. Then there are only finitely many primitive type-III contractions on $X$, including those with nonnormal exceptional divisor.
 
 In particular, among the smooth exceptional conic bundles on this fixed $X$, the number $N$ of singular fibres is bounded. The theorem allows every base genus. It does not assume strict Chern positivity or the absence of small contractions. The bound is not effective and is not uniform over different intersection forms.
 
-Together with [fixed-model-conic-sign-finiteness.md](fixed-model-conic-sign-finiteness.md), this gives the following conditional consequence. Suppose $c_2(X)$ is strictly positive on the whole nonzero real nef cone, the projective intersection cubic is smooth, $\rho(X)>40$, there is no small extremal contraction, and only finitely many nonnormal type-III exceptional divisors lie outside the explicit semismooth smooth-centre conic class. Then $X$ has a proper algebraic fibration. Indeed, nonnormal members of that specified class are finite under strict Chern positivity, the additional hypothesis handles the rest, type-II contractions are finite, and [high-rank-cubic-boundary.md](high-rank-cubic-boundary.md) would force infinitely many birational walls if no fibration existed. Finiteness of the additional nonnormal family is not proved here.
+Consequently, if $c_2(X)$ is strictly positive on the whole nonzero real nef cone, $\rho(X)>40$, and there is no small extremal contraction, then $X$ has a proper algebraic fibration. Indeed, type-III contractions are finite by the theorem, type-II contractions are finite independently, and [high-rank-cubic-boundary.md](high-rank-cubic-boundary.md) would force infinitely many birational walls if no fibration existed. The later [Chern-sector theorem](chern-sector-contraction-finiteness.md) also proves divisorial finiteness under strict positivity without the smooth-cubic hypothesis.
 
-The main mechanism is the combination
+The retained normal-divisor proof uses the combination
 
 $$
 \text{rank-two Hessian locus}
@@ -200,8 +200,10 @@ This closes the elliptic-base case without assuming that a binary cubic Diophant
 
 Every normal primitive type-III divisor gives a rank-two Hessian point and satisfies (1). The isolated points of $R_2$ contribute finitely many numerical directions. The line components contribute at most two contraction rays each. Every nonlinear component contributes finitely many integral classes for each of the finitely many genera. An exceptional prime divisor is unique on its positive numerical ray. Therefore the set of normal primitive type-III contractions is finite.
 
+For arbitrary exceptional divisors, the [complete numerical bridge](complete-type-iii-numerical-bridge.md#fixed-source-cube-growth) verifies (G). The [positive-sign theorem](type-iii-positive-sign-finiteness.md) then leaves $HE_i^2\le0$ in any infinite type-III sequence after finite discard. The independent nef correction $E_i+2H$ gives a normalized limit $\alpha$ with $H^2\alpha=1$ and $\alpha$ nef. Passing to the limit in $HE_i^2/(H^2E_i)^2\le0$ gives $H\alpha^2=0$, hence $\alpha^2=0$. Thus $dF_\alpha=3\alpha^2=0$, producing a singular projective point of $V(F)$, a contradiction. The rank-two factorization also gives $\operatorname{rank}q_\alpha\le2$; the full limit argument is recorded in [the real-nef criterion](integral-conic-factor.md#extension-to-every-type-iii-divisor). This proves unrestricted type-III finiteness without applying the normal genus formula to a nonnormal divisor.
+
 For a smooth conic surface, $E^3=8(1-g)-N$, so finiteness bounds $N$ on the fixed threefold. This directly excludes the smooth-conic escape mechanism identified in [high-rank-cubic-boundary.md](high-rank-cubic-boundary.md), provided the intersection cubic is projectively smooth. The normal-surface version additionally controls Du Val exceptional surfaces.
 
-The hypothesis has subsequently been weakened in [singular-cubic-type-iii-finiteness.md](singular-cubic-type-iii-finiteness.md): the same normal-contraction finiteness holds whenever $\operatorname{Sing}(V(F))\cap R_2=\varnothing$. In particular, ordinary double points are allowed when $\rho\ge4$. Under strict Chern positivity, [the repaired reducible-cubic theorem](reducible-cubic-contraction-finiteness.md) still controls all primitive divisorial contractions, using arithmetic genus of the actual centre in its Chern bound. [Linear Hessian component finiteness](linear-hessian-contraction-finiteness.md) controls the normal sequence on linear components of $R_2$. An unrestricted fibration consequence of the latter normal theorem needs the additional nonnormal finiteness hypothesis above. Without it, the residual alternatives on an irreducible cubic include both the specified nonlinear normal sequence and nonnormal divisors outside the conic class. None of these fixed-model results gives a uniform Hodge bound across different $X$ or an effective numerical bound for $N$.
+The hypothesis has subsequently been weakened in [singular-cubic-type-iii-finiteness.md](singular-cubic-type-iii-finiteness.md): unrestricted type-III finiteness holds whenever $\operatorname{Sing}(V(F))\cap R_2=\varnothing$. In particular, ordinary double points are allowed when $\rho\ge4$. Under strict Chern positivity, [the repaired reducible-cubic theorem](reducible-cubic-contraction-finiteness.md) retains its separate arithmetic-genus proof, while the [general sector theorem](chern-sector-contraction-finiteness.md) now gives divisorial finiteness for every intersection cubic. [Linear Hessian component finiteness](linear-hessian-contraction-finiteness.md) remains an independent restriction on normal sequences. None of these fixed-model results gives a uniform Hodge bound across different $X$, establishes normality or smoothing of an arbitrary exceptional divisor, or gives an effective numerical bound for $N$.
 
 Status: complete conditional deduction as written, including the elliptic-base case, pending independent review. Only this new work note was created; no summary or commit was changed.

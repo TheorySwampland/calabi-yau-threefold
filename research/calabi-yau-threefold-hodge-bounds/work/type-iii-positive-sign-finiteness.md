@@ -1,10 +1,10 @@
 # Type-III finiteness in the positive Hodge sign
 
-Date: 2026-10-13. Scope corrected: 2026-10-27. Status: a deduction with an explicit cube-growth hypothesis, pending independent review. The factorization and square-zero lemma allow arbitrary nonnormal exceptional divisors. The finiteness argument additionally needs the growth condition below, which is verified for normal divisors, the full semismooth double-cover conic model, and the precisely specified Brown–Wemyss-germ class. The former use of the conic cube formula for every nonnormal divisor is withdrawn.
+Date: 2026-10-13. Scope updated: 2026-10-27. Status: a deduction for every primitive type-III divisor on a fixed smooth strict projective Calabi–Yau threefold, pending independent review. The factorization and square-zero lemma allow arbitrary nonnormal exceptional divisors. The [complete numerical bridge](complete-type-iii-numerical-bridge.md#fixed-source-cube-growth) supplies the required growth condition for all of them. No common smooth-centre classification is used.
 
 ## Result
 
-Let $X$ be a fixed smooth strict projective Calabi–Yau threefold and let $H$ be an ample integral divisor. Let $\mathcal F$ be a collection of primitive type-III contractions. Assume that one constant $C\ge0$ satisfies
+Let $X$ be a fixed smooth strict projective Calabi–Yau threefold and let $H$ be an ample integral divisor. Let $\mathcal F$ be the set of all primitive type-III contractions. The complete numerical bridge gives one constant $C\ge0$, depending on $(X,H)$, such that
 
 $$
 -E^3\le C H^2E\qquad(E\in\mathcal F,\ E^3<0).
@@ -18,7 +18,7 @@ $$
 \tag{1}
 $$
 
-Condition (G) holds for the union of the normal type-III divisors, the nonnormal divisors satisfying the full [semismooth conic setup](nonnormal-type-iii-budget.md#geometric-setup), and the divisors satisfying the exact [marked-germ compact charge setup](ce6-singular-centre-conductor-charge.md#a-conditional-compact-charge). Thus positive-sign finiteness is unconditional within that union. It is not established here for arbitrary other vertically nonnormal divisors. No strict Chern positivity, intersection-cubic, small-contraction or fibration hypothesis is imposed.
+One can take $C=\frac{13}{2}C_0+18$, where $|c_2(X)D|\le C_0H^2D$ on the pseudoeffective cone. Thus positive-sign finiteness holds for all primitive type-III divisors, including vertical and horizontal nonnormality. No strict Chern positivity, intersection-cubic, small-contraction or fibration hypothesis is imposed. The constant is fixed-source, not uniform across different threefolds.
 
 The mechanism is
 
@@ -269,7 +269,7 @@ $$
 \tag{13}
 $$
 
-The verification for the stated geometric classes appears below. Uehara's fixed-model bound for the semismooth conic model is not being applied to every nonnormal divisor. No strictly positive lower bound for the Chern functional is used.
+The unrestricted verification appears below through the complete numerical bridge. Uehara's fixed-model bound for the semismooth conic model is not being applied to a vertically nonnormal divisor. No strictly positive lower bound for the Chern functional is used.
 
 By the bounded-factor result, $j_i\to\infty$. Equation (6) now gives
 
@@ -287,7 +287,15 @@ We have obtained one fixed nonzero nef class satisfying (9). The square-zero lem
 
 ## Verifying the growth condition
 
-All three stated geometric classes satisfy the useful comparison
+Compactness of the pseudoeffective slice $H^2D=1$ gives $C_0\ge0$ with $|c_2(X)D|\le C_0H^2D$ for every pseudoeffective $D$. The [complete numerical bridge](complete-type-iii-numerical-bridge.md#fixed-source-cube-growth) combines the full vertical conductor estimate and horizontal gluing theorem to give
+
+$$
+(-E^3)_+\le\left(\frac{13}{2}C_0+18\right)H^2E
+$$
+
+for every primitive type-III divisor. This proves (G) in the full scope of the theorem. The following stronger comparisons for particular geometric classes remain useful, but are not required for this unrestricted verification.
+
+Normal conic divisors, the full semismooth double-cover model, and the exact marked-germ model satisfy the comparison
 
 $$
 -E^3\le2c_2(X)E.
@@ -321,10 +329,10 @@ $$
 
 This last case requires those exact analytic germs and the stated normal-conic geometry elsewhere, not merely a cE label or Kollár length three.
 
-On the tail (N), compactness of the normalized nef slice bounds the linear functional $c_2(X)E/(H^2E)$ above by a constant depending on $X,H$. Equation (15) therefore gives (G) whenever $E^3<0$. The finitely many omitted divisors can be included by increasing the constant. This proves the claimed scope without a genus bound or an unrestricted nonnormal cube formula.
+On the tail (N), compactness of the normalized nef slice bounds the linear functional $c_2(X)E/(H^2E)$ above by a constant depending on $X,H$. Equation (15) therefore gives a separate proof of (G) for these geometric classes whenever $E^3<0$. The finitely many omitted divisors can be included by increasing the constant. The unrestricted vertical case uses the complete bridge's coefficient $\frac{13}{2}$ and additive term instead; (15) is not asserted for that whole class.
 
 ## Scope
 
-The theorem controls the positive Hodge sign for every family satisfying (G), including the three specified geometric classes. It leaves arbitrary remaining vertical nonnormal types outside the proved finiteness scope, as well as the sign $HE^2\le0$ for further analysis. It gives neither an explicit count nor a uniform bound over different threefolds.
+The theorem controls the positive Hodge sign for all primitive type-III contractions on the fixed smooth source. The sign $HE^2\le0$ requires the separate [Chern-sector](chern-sector-contraction-finiteness.md) or [infinite-family fibration](infinite-contraction-fibration.md) argument. The theorem gives neither an explicit count nor a uniform bound over different threefolds, and it does not establish normality or smoothability.
 
 Its proof uses actual exceptional prime divisors, the contraction pullback, and their covering fibre cycles. An arbitrary collection of integral vectors satisfying the individual cubic and factor identities would not have the pairwise-effectivity input (11). No conclusion about the unrestricted Hodge-number boundedness question is asserted here.

@@ -1,19 +1,19 @@
 # Contraction finiteness on a Chern-positive sector
 
-Date: 2026-10-13. Scope repaired: 2026-10-27. Status: a deduction with the explicit cube-growth hypothesis below for the positive-sign family, pending independent review. The nonpositive-sign sector argument is repaired for arbitrary primitive type-III divisors by relative vanishing over their actual centre. No global strict positivity of the second Chern class is assumed.
+Date: 2026-10-13. Scope updated: 2026-10-27. Status: a deduction for all primitive type-III divisors, pending independent review. The complete numerical bridge supplies the cube-growth input for the positive-sign family. The nonpositive-sign argument uses relative vanishing over the actual centre. No global strict positivity of the second Chern class is assumed.
 
 ## Result
 
 Let $X$ be a fixed smooth strict projective Calabi–Yau threefold, let $H$ be an ample integral divisor, and let $\varepsilon>0$. Set $c(D)=c_2(X)D$.
 
-Let $\mathcal F$ be a collection of primitive type-III contractions satisfying [the cube-growth condition](type-iii-positive-sign-finiteness.md#result): for one constant $C\ge0$,
+Let $\mathcal F$ be the set of all primitive type-III contractions on $X$. The [complete numerical bridge](complete-type-iii-numerical-bridge.md#fixed-source-cube-growth) proves [the cube-growth condition](type-iii-positive-sign-finiteness.md#result): for one constant $C\ge0$ depending on $(X,H)$,
 
 $$
 -E^3\le C H^2E\qquad(E\in\mathcal F,\ E^3<0).
 \tag{G}
 $$
 
-This includes the normal, explicitly semismooth conic, and precisely marked Brown–Wemyss-germ families specified in that source. The condition is not established for arbitrary other vertically nonnormal divisors.
+One can take $C=\frac{13}{2}C_0+18$, where $|c(D)|\le C_0H^2D$ on the pseudoeffective cone. This covers normal, vertically nonnormal, and horizontally nonnormal exceptional divisors; it does not assert a common surface classification.
 
 **Exceptional-divisor sector.** Only finitely many members of $\mathcal F$ have exceptional divisor $E$ satisfying
 
@@ -30,7 +30,7 @@ $$
 \tag{2}
 $$
 
-Primitive type-II contractions may be added to the supporting-nef statement because they are already finite on fixed $X$. Condition (1) concerns the exceptional class, which is not nef. Condition (2) concerns the whole supporting nef face and is the primitive divisorial sector in [Uehara, Conjecture 2.6(i)](https://arxiv.org/pdf/math/0312498#page=12). The two conditions are different; the transfer from (2) to (1) is proved below. Without (G), both finiteness statements still hold for the subfamily with $HE^2\le0$, by the repaired argument below. No assertion about arbitrary nonprimitive contractions, small contractions, or rational polyhedrality of the target nef cone is made.
+Primitive type-II contractions may be added to the supporting-nef statement because they are already finite on fixed $X$. Condition (1) concerns the exceptional class, which is not nef. Condition (2) concerns the whole supporting nef face and is the primitive divisorial sector in [Uehara, Conjecture 2.6(i)](https://arxiv.org/pdf/math/0312498#page=12). The two conditions are different; the transfer from (2) to (1) is proved below. The nonpositive-sign proof is independent of (G), while the positive-sign proof now uses its unrestricted verification. No assertion about arbitrary nonprimitive contractions, small contractions, or rational polyhedrality of the target nef cone is made.
 
 For every sequence of distinct type-III exceptional divisors in $\mathcal F$, put $m_i=H^2E_i$. Then
 
@@ -48,7 +48,7 @@ $$
 \tag{4}
 $$
 
-Thus accumulation of a family satisfying (G) is confined to the square-zero part of the actual Chern-null nef face. An arbitrary family outside this growth condition is not reduced to (3)–(4) here.
+Thus every infinite family of primitive type-III exceptional divisors accumulates only on the square-zero part of the actual Chern-null nef face. In particular, strict positivity of $c$ on the nonzero real nef cone implies finiteness of all primitive divisorial contractions on $X$.
 
 ## The positive Hodge sign
 
@@ -59,7 +59,7 @@ HE^2>0.
 \tag{5}
 $$
 
-This permits nonnormal exceptional divisors under (G). Its proof uses the two positive curve factors of $q_E$, discreteness of the second factor, and pairwise effectivity of distinct exceptional primes. It supplies the finite positive-sign subset in the sector theorem. The former use of the semismooth cube formula for every nonnormal member is not retained.
+Its proof uses the two positive curve factors of $q_E$, discreteness of the second factor, and pairwise effectivity of distinct exceptional primes. Together with the complete bridge, it supplies the finite positive-sign subset for every primitive type-III family. The two conductor calculations verify (G) without applying the semismooth cube formula to a vertically nonnormal member.
 
 ## The nonpositive sign on a sector
 
@@ -134,7 +134,7 @@ c(E)\ge\varepsilon m-B,
 \tag{9}
 $$
 
-If $m\ge2B/\varepsilon$, this implies $c(E)\ge(\varepsilon/2)m$, placing a member of $\mathcal F$ in its already finite exceptional-divisor sector. The remaining $m$ are bounded, and therefore give finitely many exceptional divisors. Adding the finite exceptional set omitted in (8) proves (2) for $\mathcal F$. The same transfer proves the assertion without (G) for the subfamily with $HE^2\le0$. Type-II contractions are finite on fixed $X$ independently of any sector condition.
+If $m\ge2B/\varepsilon$, this implies $c(E)\ge(\varepsilon/2)m$, placing a member of $\mathcal F$ in its already finite exceptional-divisor sector. The remaining $m$ are bounded, and therefore give finitely many exceptional divisors. Adding the finite exceptional set omitted in (8) proves (2) for all primitive type-III contractions. The transfer itself does not use (G). Type-II contractions are finite on fixed $X$ independently of any sector condition.
 
 ## The null accumulation locus
 
@@ -146,7 +146,7 @@ $$
 c(E_i)\ge-2c_H.
 $$
 
-Thus $\liminf c(E_i)/m_i\ge0$ for every sequence. For a sequence in $\mathcal F$, the exceptional-divisor sector theorem, applied to every positive $\varepsilon$, gives $\limsup c(E_i)/m_i\le0$, proving (3). It follows that every normalized limit of this controlled family satisfies $c(\alpha)=0$.
+Thus $\liminf c(E_i)/m_i\ge0$ for every sequence. The exceptional-divisor sector theorem, applied to every positive $\varepsilon$, gives $\limsup c(E_i)/m_i\le0$, proving (3). It follows that every normalized limit satisfies $c(\alpha)=0$.
 
 For the fixed $H$, (5) removes only finitely many terms. Therefore $HE_i^2\le0$ eventually, and
 
@@ -156,4 +156,4 @@ $$
 
 Nefness gives the opposite inequality, so $H\alpha^2=0$. Since $H$ is ample and $\alpha$ is nef, this means $\alpha^2=0$ numerically. Finally, every type-III form $q_{E_i}$ has rank two, including in the nonnormal case; closedness of the rank-at-most-two locus gives $\operatorname{rank}q_\alpha\le2$. This proves (4).
 
-If the locus in (4) is empty, $\mathcal F$ is finite even when some other nonzero nef classes are Chern-null. An assertion about all type-III contractions additionally requires (G) for the remaining family, or its independent finiteness. No rationality or semiampleness of an arbitrary limit in (4) follows merely from the sector argument.
+If the locus in (4) is empty, all primitive type-III contractions are finite even when some other nonzero nef classes are Chern-null. Under strict Chern positivity that locus is empty, and the independent type-II finiteness theorem gives finiteness of all primitive divisorial contractions. No rationality or semiampleness of an arbitrary limit in (4) follows merely from the sector argument.

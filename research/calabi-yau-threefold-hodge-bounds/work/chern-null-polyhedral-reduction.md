@@ -1,6 +1,6 @@
 # Chern-null polyhedral reduction
 
-Date: 2026-10-13. Scope corrected: 2026-10-27. This note proves a finite-hyperplane reduction under an explicit finite-wall hypothesis, then separates rationality from effectivity. The former unrestricted deduction of that hypothesis from the absence of a fibration used contraction-finiteness inputs that do not cover vertical nonnormal exceptional divisors. The finite-hyperplane proof is retained; the unsupported automatic finite-wall step is withdrawn. The deductions are pending independent review; no literature priority is asserted.
+Date: 2026-10-13. Scope updated: 2026-10-27. The complete Type III numerical bridge restores divisorial-wall finiteness on a nonfibred threefold through the effective-nef-sum theorem. With no small contraction, the finite-hyperplane reduction then proves rational polyhedrality. Rationality remains distinct from effectivity. The deductions are pending independent review; no literature priority is asserted.
 
 ## Result
 
@@ -11,7 +11,7 @@ V=N^1(X)_{\mathbf R},\qquad C=\operatorname{Nef}(X),\qquad
 P(D)=D^3,\qquad c(D)=c_2(X)D.
 \]
 
-Suppose that $X$ has no proper algebraic fibre space structure, has no small extremal contraction, and has $\rho(X)\ge19$. Assume additionally that only finitely many primitive type-III contraction rays occur on $X$. Type-II finiteness then makes the entire set of primitive birational contraction walls finite. Under these hypotheses, $C$ is rational polyhedral. More precisely, if $f_1,\ldots,f_r$ generate the finitely many rays of primitive divisorial contractions, then
+Suppose that $X$ has no proper algebraic fibre space structure, has no small extremal contraction, and has $\rho(X)\ge19$. The [complete numerical bridge](complete-type-iii-numerical-bridge.md#fixed-source-cube-growth) verifies condition (G) for every primitive type-III contraction. The [infinite-contraction fibration theorem](infinite-contraction-fibration.md) therefore makes their set finite on this nonfibred $X$. Type-II finiteness and the absence of small contractions make the entire set of primitive birational contraction walls finite. Then $C$ is rational polyhedral. More precisely, if $f_1,\ldots,f_r$ generate the finitely many rays of primitive divisorial contractions, then
 
 \[
 \boxed{C=\{D\in V:Df_i\ge0\ (1\le i\le r),\ c(D)\ge0\}.}
@@ -36,7 +36,7 @@ H^0(X,\mathcal O_X(mD))=0\quad(m>0)
 \tag{3}
 \]
 
-after making $D$ Cartier. In particular, under the explicit finite-wall hypothesis the high-rank residual is a rational Chern-null non-effective divisor. Without that hypothesis, an infinite family of contraction walls outside the controlled conic scope remains an unresolved alternative.
+after making $D$ Cartier. In particular, the high-rank nonfibred residual with no small contraction is a rational Chern-null non-effective divisor. The numerical bridge removes the former additional infinite-nonnormal-family alternative.
 
 For $\rho(X)>36$, the whole Chern-null face
 
@@ -51,7 +51,7 @@ is nonbig. Thus, when $\rho(X)>40$ and $e(X)<0$, $Z$ is exactly one rational ray
 
 The following existing deductions are used without repeating their proofs.
 
-* Finiteness of the primitive type-III walls is an explicit hypothesis here. The argument in [infinite-contraction-fibration.md](infinite-contraction-fibration.md) constructs an effective nef divisor for an infinite family satisfying its cube-growth condition (G); the nef correction after finite discard is independent of that condition. The known normal, explicit conic and marked-germ classes satisfy (G). Its unrestricted application previously used the missing vertical nonnormal classification and is not a substitute for the present finite-wall hypothesis. Primitive type-II contractions are finite by [Uehara, Remark 1.5](https://arxiv.org/pdf/math/0312498#page=7); together with absence of small contractions, this supplies the required finite set of birational walls.
+* The [complete numerical bridge](complete-type-iii-numerical-bridge.md#fixed-source-cube-growth) gives $(-E^3)_+\le(\frac{13}{2}C_0+18)H^2E$ for every primitive type-III divisor on fixed $(X,H)$. Thus [infinite-contraction-fibration.md](infinite-contraction-fibration.md) constructs an effective integral nef divisor of zero cube from any infinite type-III family; log abundance would give a proper fibration. Nonfibredness excludes such a family. Primitive type-II contractions are finite by [Uehara, Remark 1.5](https://arxiv.org/pdf/math/0312498#page=7); together with absence of small contractions, this supplies the required finite set of birational walls.
 * [high-rank-cubic-boundary.md](high-rank-cubic-boundary.md) proves that, for $\rho\ge19$, a nonzero nef class $\alpha$ with $\alpha^3=0$ and $c(\alpha)>0$ on a nonfibred threefold has infinitely many primitive birational walls in every neighbourhood of its ray. This uses arithmetic approximation on the actual nonconical intersection cubic and rational-nef semiampleness with positive Chern pairing. It applies also when $\alpha$ is a singular point of the projective cubic.
 * The nef cone is locally rational polyhedral away from $P=0$, and its big faces are contractible. See [Nikulin–Shokurov, §4.1, pp. 34–35](https://arxiv.org/pdf/alg-geom/9401010v2#page=35). In particular, each big boundary point lies on the supporting hyperplane of a primitive birational contraction.
 * Miyaoka nonnegativity gives $c\ge0$ on $C$. The functional $c$ is not identically zero here: a smooth Calabi–Yau threefold with $c_2\equiv0$ is a finite étale quotient of an abelian threefold, hence is not simply connected. This is recalled, with the classification, in [Oguiso–Sakurai, p. 2 and Theorem 0.1](https://arxiv.org/pdf/math/9909175#page=2).
@@ -118,7 +118,7 @@ Their sum is nef, Chern-null, and nonbig, so it has numerical dimension two, a c
 
 ## Remaining issue
 
-This proof replaces the finite-polyhedral hypothesis in the rank-$40$ rationality conclusion by the explicit finite-wall hypothesis. It does not establish that hypothesis for every nonfibred model with no small contraction, or convert its rational divisor into an effective one. Even after polyhedrality, a rational nef ray of numerical dimension one and Chern degree zero need not be treated as semiample without a further theorem or an effective representative.
+This proof derives the finite-polyhedral hypothesis in the rank-$40$ rationality conclusion from nonfibredness, absence of small contractions, and the complete numerical bridge. It does not convert the resulting rational divisor into an effective one. Even after polyhedrality, a rational nef ray of numerical dimension one and Chern degree zero need not be treated as semiample without a further theorem or an effective representative.
 
 At $\rho>36$, the whole possible defect is the nonbig rational face $Z$. At negative Euler characteristic and $\rho>40$, it is a single rational square-zero ray. The associated line bundles satisfy $\chi(X,\mathcal O_X(mD))=0$ for every $m$, so Riemann–Roch alone has no positive Euler term from which to extract a section. Neither the finite cone description nor Gordan's lemma supplies that missing section.
 

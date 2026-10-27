@@ -1,14 +1,14 @@
 # A fibration from infinitely many conic contractions
 
-Date: 2026-10-13. Scope corrected: 2026-10-27. Status: a deduction for contraction families satisfying the cube-growth condition below, pending independent review. No strict Chern positivity assumption is used. The final semiampleness step applies to an explicitly effective integral nef divisor; it does not assume abundance for an arbitrary rational Chern-null nef class.
+Date: 2026-10-13. Scope updated: 2026-10-27. Status: a deduction for all primitive type-III families on a fixed smooth strict projective Calabi–Yau threefold, pending independent review. The complete numerical bridge verifies the required cube-growth condition. No strict Chern positivity assumption is used. The final semiampleness step applies to an explicitly effective integral nef divisor; it does not assume abundance for an arbitrary rational Chern-null nef class.
 
 ## Result
 
-Let $X$ be a fixed smooth strict projective Calabi–Yau threefold. Suppose an infinite collection $\mathcal F$ of primitive type-III contractions satisfies the [cube-growth condition (G)](type-iii-positive-sign-finiteness.md#result): for one ample integral $H$ and one constant $C$, every member of negative cube has $-E^3\le C H^2E$. Then $X$ admits a proper algebraic fibration.
+Let $X$ be a fixed smooth strict projective Calabi–Yau threefold. If $X$ has infinitely many primitive type-III contractions, then $X$ admits a proper algebraic fibration. Indeed, for any ample integral $H$, the [complete numerical bridge](complete-type-iii-numerical-bridge.md#fixed-source-cube-growth) verifies the [cube-growth condition (G)](type-iii-positive-sign-finiteness.md#result) on the whole collection $\mathcal F$: every member satisfies $(-E^3)_+\le(\frac{13}{2}C_0+18)H^2E$ for a fixed-source constant $C_0$.
 
-The condition holds for normal type-III divisors, the full semismooth double-cover conic model, and the exact marked Brown–Wemyss-germ class specified in that note. A nonfibred fixed $X$ therefore has only finitely many contractions in their union. Finiteness of all primitive divisorial contractions follows only if the remaining nonnormal family is also finite or satisfies (G); it is no longer an unconditional conclusion of this proof. Type-II finiteness is unchanged.
+A nonfibred fixed $X$ therefore has only finitely many primitive type-III contractions, including those with nonnormal exceptional divisor. Adding the independent type-II finiteness theorem gives finiteness of all primitive divisorial contractions on this smooth source. The nonfibred hypothesis is essential to this conclusion; it is not a finiteness statement for all contractions on an arbitrary fibred model, or for all smooth birational models at once.
 
-There is a useful conclusion without (G): an infinite family with $HE^2\le0$ for one fixed ample $H$ already forces a fibration. The proof starts directly with that family and does not need the positive-sign discard. Thus, on a nonfibred $X$, a possible residual infinite family must have $HE^2>0$ and $E^3<0$ after finite discard, and the ratios $-E^3/(H^2E)$ must be unbounded. The three specified geometric classes cannot supply that family.
+An infinite family with $HE^2\le0$ for one fixed ample $H$ already forces a fibration without using (G): the proof starts directly with that family. The numerical bridge supplies the finite positive-sign discard for an arbitrary infinite type-III family. No unresolved unbounded-ratio alternative remains within the stated smooth-source setting.
 
 The proof produces three exceptional primes $E_1,E_2,E_3$ such that
 
@@ -145,8 +145,8 @@ The effective nef divisor $A$ is semiample by threefold log abundance: for suffi
 
 ## Exact high-rank implication
 
-The theorem gives finiteness of the specified family on a nonfibred fixed $X$. If (G) covers all but finitely many type-III contractions, then all primitive divisorial walls are finite. With no small extremal contractions, all primitive birational walls are then finite. Without that coverage or a separate finite-wall hypothesis, the remaining vertical nonnormal family prevents this inference.
+The theorem gives finiteness of all primitive divisorial walls on a nonfibred fixed smooth strict projective $X$. With no small extremal contraction, all primitive birational walls are then finite. The complete numerical bridge supplies (G) for every type-III divisor, so there is no further nonnormal finite-wall hypothesis. Small contractions remain outside this finiteness assertion.
 
-Under that finite-wall hypothesis, the wall-accumulation criterion in [high-rank-cubic-boundary.md](high-rank-cubic-boundary.md) excludes every nonzero real nef class with $\alpha^3=0$ and $c_2(X)\alpha>0$ on such a nonfibred $X$ in the rank range where that criterion applies. A Chern-null nef boundary can still remain. The theorem does not by itself make an arbitrary rational nef Chern-null divisor effective or semiample.
+Under the nonfibred and no-small-contraction hypotheses, the wall-accumulation criterion in [high-rank-cubic-boundary.md](high-rank-cubic-boundary.md) excludes every nonzero real nef class with $\alpha^3=0$ and $c_2(X)\alpha>0$ in the rank range where that criterion applies. The [polyhedral reduction](chern-null-polyhedral-reduction.md) consequently applies without an extra finite-wall assumption. A Chern-null nef boundary can still remain. The theorem does not by itself make an arbitrary rational nef Chern-null divisor effective or semiample.
 
 Accordingly, the statement $\rho>40$ and no small contraction implies a fibration is not asserted here without an additional argument for that Chern-null boundary. In particular, the effective divisor $A$ constructed in this proof depends on having infinitely many actual divisorial contractions; it is unavailable merely from the existence of a rational numerical-dimension-one nef class.
