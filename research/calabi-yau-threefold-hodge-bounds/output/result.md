@@ -1,6 +1,6 @@
 # Current research result
 
-Date: 2026-10-27. Status: the unrestricted proposition is **unresolved**, and Owner's exploration remains active. The full vertical generic-$A_1$ conductor margin is now proved, including nonreduced conductor and scheme fibres, and supplies fixed-source linear negative-cube growth. The horizontal generic-$A_2$ branch remains open. Actual common polarizations bound directly glued del Pezzo-output cap topology and a specified common-ray conic defect. A strict ordered-weight chamber supplies actual ampleness, while zero-defect K3 blocks admit crepant contraction preserving the punctured family. Their transverse thickness and singular nearby cycles still require control. The prior weighted Francia estimate remains deficit-dependent; the exact quartic identity, original source-volume coefficients and qualitative boundary results are unchanged. New deductions await separate mathematical review. The AI forum is closed.
+Date: 2026-10-27. Status: the unrestricted proposition is **unresolved**, and Owner's exploration remains active. The smooth-component abelian-interface branch now satisfies $h^{1,1}(X_t)+h^{2,1}(X_t)\le2\cdot10^{15}$. This requires an actual projective algebraic semistable degeneration with smooth total space and smooth projective SNC components, trivial central dualizing sheaf, strict smooth connected Calabi–Yau fibres and a connected abelian double surface. Arbitrary internal links, all endpoint Mori types and unbounded cover degree are included. No theorem produces such a degeneration for every strict projective Calabi–Yau threefold, and singular-component degeneration topology remains outside this result. The prior vertical conductor theorem, exact quartic identity, scoped weighted budget and original source-volume coefficients are unchanged. New deductions await separate mathematical review. The AI forum is closed.
 
 ## Proposition
 
@@ -15,6 +15,144 @@ for every smooth connected complex projective threefold $X$ with $K_X\simeq\math
 The current literature input remains consistent with the supplied open status. [Engel–Filipazzi–Greer–Mauri–Svaldi, Corollary 1.2/8.3](https://arxiv.org/html/2507.00973v1) bounds the fibered class. [Filipazzi–Xu, §1.1.1](https://arxiv.org/html/2607.27048v1) explicitly identifies dimension-three middle-Betti boundedness as open. Neither statement settles the global quantifier above.
 
 ## Current continuation
+
+This continuation starts from synchronized state 8f36be9 and incorporates seven completed abelian-interface proof notes. It closes the Hodge-bound problem for the precise degeneration class below; it does not change the unrestricted quantifier in the proposition.
+
+### Uniform bound in the actual degeneration class
+
+The [uniform abelian-interface theorem](../work/abelian-interface-uniform-hodge-bound.md) assumes a projective algebraic semistable family over a smooth pointed complex curve, with smooth total space and smooth projective irreducible components of its SNC central fibre. For the nearby smooth connected fibres, require
+
+$$
+\omega_{X_0}\simeq\mathcal O_{X_0},\qquad
+K_{X_t}\simeq\mathcal O_{X_t},\qquad
+H^1(X_t,\mathcal O_{X_t})=H^2(X_t,\mathcal O_{X_t})=0,
+$$
+
+and a connected abelian double surface. Then
+
+$$
+\boxed{h^{1,1}(X_t)+h^{2,1}(X_t)\le2\cdot10^{15}.}
+$$
+
+One abelian interface propagates through the central fibre, and strictness forces a path with no triple strata. The endpoint dichotomy and actual étale unfolding reduce either to an irregular smooth cover, with Hodge sum at most forty-two, or to two rational endpoints. In the latter case the actual product-interface cover extends over the given smoothing and preserves strictness. Hodge pullback is injective, so no cover-degree bound is needed. The polarized Mori programs are run after this cover; a pre-cover extremal contraction is not assumed to remain extremal.
+
+The terminal alternatives have the following bounds. The del Pezzo result can also be proved directly without making the product cover.
+
+| Terminal or covering branch | Upper bound for $h^{1,1}+h^{2,1}$ |
+| --- | ---: |
+| Irregular étale cover | $42$ |
+| Two del Pezzo outputs | $45\,934\,949\,999$ |
+| Del Pezzo and conic outputs | $91\,869\,950\,317$ |
+| Two conic outputs | $1\,964\,546\,235\,532\,818<2\cdot10^{15}$ |
+
+The bound includes every endpoint blowup, every internal fixed curve and isolated fixed point, arbitrary path length and arbitrary endpoint normal cross terms. The constant is intentionally coarse; the result is its independence from those choices.
+
+### Actual ample transport through every link
+
+For a smooth abelian link with boundary normals $N_0+N_\infty=-F$, the [polarization-transport theorem](../work/abelian-link-polarization-transport.md) proves
+
+$$
+\boxed{H_\infty=H_0-\ell N_0-W,\qquad 0\le W\le\ell F,}
+$$
+
+where $\ell>0$ is the actual polarization degree on a ruling fibre. The inequalities are coefficientwise for effective representatives. Over the generic point of each defect curve, a regular surface model gives the successive positive fibre degrees and the strict correction weights. This supplies the divisor comparison without a global blowup factorization of the threefold link.
+
+For a path, with total internal defect $F$ and total ruling degree $L$, the actual endpoint restrictions satisfy $H_+=H_-+LN_--Z$, with $0\le Z\le LF$. Combining this with the polarized endpoint programs gives nef classes $P_i,L_i$ such that
+
+$$
+\boxed{N_-=P_-+L_+-L_-,\qquad
+N_+=P_++L_--L_+,\qquad
+S=P_-+P_+=D_-+D_++F.}
+$$
+
+Here $N_i$ are terminal normals, $D_i$ are the endpoint centre sums, and $S$ is the entire effective integral defect. The residual $L_i$ is nef and, at a conic endpoint, invariant under its actual deck involution. These identities replace the earlier direct-pair use of one common boundary class; no constant polarization is imposed after transport through the links.
+
+### Del Pezzo endpoints with arbitrary internal links
+
+The [del Pezzo chain theorem](../work/abelian-del-pezzo-chain-bound.md) uses the nef cancellation with the terminal decomposition $N_i=d_iQ_i-n_iC_i$, where $1\le d_i\le9$. The endpoint fibre classes can have any positive integral intersection. Their isotropic comparison gives an integral ample majorant and
+
+$$
+S^2\le646,\qquad H_*S\le46655,\qquad n_i<36.
+$$
+
+These now bound all endpoint and internal contributions, rather than just a directly glued pair. If $N_{\rm eff}$ counts endpoint centres and internal fixed curves plus half the isolated fixed-point count, and $G_{\rm eff}$ is the corresponding total genus, then $N_{\rm eff}\le46655$ and $G_{\rm eff}\le46978$. The established terminal del Pezzo bound applies to each end. The path cohomology calculation below gives the stated Hodge bound $45934949999$, without bounding the number of zero-defect links or the endpoint isogeny degree.
+
+### Every conic involution configuration
+
+For a conic terminal output, write $j_i$ for the actual boundary deck involution, $Q_i=R_i/4$ for its ramification ray and $U_i=h_i^*\Delta_i$ for its pulled-back discriminant. The exact identity is
+
+$$
+N_i+j_i^*N_i=16Q_i-U_i.
+$$
+
+The [Perron bound](../work/abelian-conic-perron-bound.md) covers distinct ramification rays with both off-diagonal homomorphisms nonzero. Actual nef cancellation bounds the product of their degrees by sixteen. A positive eigenform of the involution action, uniformly comparable to the integral product polarization, then bounds the combined effective divisor $S+U_-+U_+$ in integral ample degree by $88646400$.
+
+The [parabolic theorem](../work/abelian-conic-parabolic-defect-bound.md) covers a vanishing off-diagonal homomorphism, including the case where both vanish. Its integral ample class has degree at most $296$ on that combined divisor, independently of the other isogeny's degree. It also proves the terminal conic Euler formula
+
+$$
+\boxed{b_2(W)=3,\qquad
+b_3(W)=4+\Delta(\Delta+K_S)\le4+\frac{(h^*\Delta)^2}{2}.}
+$$
+
+The formula retains the reduced nodal discriminant and its double-line fibres. In the parabolic branch it gives $b_3(W)\le228$; in general it turns an ample discriminant-degree bound into a terminal topology bound without separately bounding the anti-invariant normal.
+
+Finally, if the ramification rays coincide, the same actual endpoint cancellation forces every effective defect and discriminant component onto their common ray. The unified proof extends the former direct-pair argument to all internal links and gives combined ample degree at most $829$. These cases exhaust the two-conic configurations. Thus in every such branch there is an integral ample $H$ with
+
+$$
+\boxed{H\cdot(S+U_-+U_+)\le M:=88646400.}
+$$
+
+### Mixed del Pezzo and conic output
+
+The [mixed Mori theorem](../work/abelian-mixed-mori-bound.md) symmetrizes the del Pezzo normal using the actual conic involution. It requires no virtual involution. The nef cancellation excludes the common-ray alternative, and the remaining zero-cross case is controlled by the parabolic scalar inequality. An integral ample majorant gives
+
+$$
+H_*S\le114047,\qquad S^2\le12670,
+\qquad N_{\rm eff}\le114047,\quad G_{\rm eff}\le120382.
+$$
+
+The del Pezzo normal height is less than $144$, so the terminal bound applies with that shift. Together with the conic discriminant formula, it gives $b_3(W_{\rm DP})\le183739425410$ and $b_3(W_{\rm conic})\le6339$. All internal topology corrections are included, and the final Hodge sum is at most $91869950317$. There is no remaining mixed-output numerical gap within the stated degeneration class.
+
+### Why the individual conic normal is retained
+
+The [pushforward-cap construction](../work/conic-abelian-pushforward-cap.md) realizes the anti-invariant normal term geometrically. For the branched double cover $h:C\times E\to\mathbf P^1\times E$ and any line bundle $M$, the smooth projective bundle $W=\mathbf P(h_*M)$ contains the abelian surface anticanonically and has
+
+$$
+N=M-j^*M+2R,
+\qquad b_2(W)=3,\qquad b_3(W)=4.
+$$
+
+Powers of a Poincaré line bundle give $N^2=-8m^2$. Actual ample polarizations can make this very conic contraction the terminal Mori output. Thus an individual normal square is not bounded, and $2R-N$ is not automatically nef, even though this family's topology is constant. The uniform chain theorem controls joint defect and discriminant data through actual polarization; it does not discard the anti-invariant term or construct an unbounded Calabi–Yau smoothing family.
+
+### Cancellation of path length
+
+The cohomological argument uses the actual ruling morphisms of internal links and their two sections. In the semistable weight spectral sequence, restriction and Gysin ranks cancel the contribution proportional to the number of links. Put $\beta=b_2(W_-)+b_2(W_+)\le6$ and $\gamma=b_3(W_-)+b_3(W_+)$. Then
+
+$$
+\boxed{b_2(X_t)\le\beta+N_{\rm eff}+3,}
+\qquad
+\boxed{h^{1,1}(X_t)+h^{2,1}(X_t)
+\le\frac\gamma2+N_{\rm eff}+G_{\rm eff}+\beta+8.}
+$$
+
+The second inequality also uses the exact Euler formula, since every double abelian surface has Euler number zero. It includes the interior fixed loci and does not bound or delete zero-defect links individually. For two conic outputs, nefness, adjunction and Hodge index with $H^2\ge2$ bound the right-hand side by
+
+$$
+18+2M+\frac{M^2}{4}
+=1964546235532818<2\cdot10^{15}.
+$$
+
+The other endpoint branches have the smaller constants displayed above. Finite étale Hodge pullback gives the same universal constant for the original smooth fibre.
+
+### Remaining global interface
+
+The smooth-component abelian-interface branch is now bounded under its full stated hypotheses. The earlier unknown internal-link transport, distinct conic normal, mixed-output and terminal conic-topology steps are closed in this class. The projective smoothing criterion remains available when actual components, exact normal matching and compatible ample classes are supplied, but such data cannot yield an unbounded Hodge sequence within this class.
+
+The unrestricted problem still lacks a reduction of every strict projective Calabi–Yau threefold to this kind of degeneration. Singular components, other interfaces and triple strata require separate arguments; the singular K3 nearby-cycle issue is unchanged. The original source-volume coefficients, exact quartic closure and deficit-dependent weighted Francia budget are unchanged. The full vertical generic-$A_1$ conductor theorem remains valid. This abelian batch makes no further source or contraction claim. No unrestricted Hodge bound or unbounded strict projective Calabi–Yau sequence has been obtained.
+
+## Previous vertical and cap continuation
+
+This records synchronized batch 8f36be9. Its full vertical conductor margin and fixed-source growth, polarized cap program, direct cap bounds, strict ample chamber and zero-defect K3 contraction remain valid. The current seven-note abelian batch carries actual polarization through every smooth internal link, covers all conic and mixed terminal outputs, and bounds the smoothing Hodge sum in the stated degeneration class. Earlier direct-pair restrictions and conic-topology gaps describe the historical proof boundary. This abelian batch makes no further source or contraction claim; the unrestricted source bound and singular K3 topology remain open.
 
 This continuation starts from synchronized state 61f78b1 and incorporates eight completed proof notes. The conductor conclusions below concern actual smooth primitive vertical generic-$A_1$ contractions. The cap conclusions concern the stated directly glued configurations and actual ample polarizations. No all-link Hodge application, general conic bound or horizontal conductor extension is asserted.
 

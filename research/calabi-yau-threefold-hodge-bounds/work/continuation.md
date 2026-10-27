@@ -1,29 +1,98 @@
 # Continuation record
 
-Date: 2026-10-27. This continuation starts from synchronized state 61f78b1. Eight completed proof notes and these three summaries form the exact eleven-file batch, frozen for commit. Owner's active research and team instructions remain in effect. The full vertical conductor margin leads, followed by actual-polarization cap bounds and zero-defect K3 contraction. The earlier quota pause is historical; the goal is active. Accepted input and unchanged branches were not re-audited. The forum remains closed.
+Date: 2026-10-27. This continuation starts from synchronized state 8f36be9. Seven frozen abelian-interface notes and the three owned summaries form the exact ten-file batch, frozen for commit. Owner's active research and team instructions remain in effect. The actual smooth-component abelian degeneration class now has a uniform Hodge bound; the unrestricted question remains active. Accepted input and unchanged branches were not re-audited. The forum remains closed.
 
 ## Authoritative state
 
-The unrestricted Hodge-bound proposition remains unresolved. Every smooth primitive vertical generic-$A_1$ type-III contraction now satisfies
+The new conditional theorem is
 
 $$
-\Delta+4M\ge\frac{13}{2}\delta,\qquad
-c_2(X)E\ge4(g-1)+\delta\ge-4,\qquad
--E^3\le\frac{13}{2}c_2(X)E+18(1-g).
+\boxed{h^{1,1}(X_t)+h^{2,1}(X_t)\le2\cdot10^{15}.}
 $$
 
-The proof includes nonreduced special fibres and normalization conductor. It gives linear negative-cube growth on a fixed polarized source for the entire vertical class, supplying the previously missing growth input. The horizontal generic-$A_2$ floor and growth problem remain open; an unrestricted prime floor and quantitative Chern budgets are not restored.
+Its hypotheses are an actual projective algebraic semistable degeneration over a smooth pointed complex curve, smooth total space and smooth projective SNC central components, $\omega_{X_0}\simeq\mathcal O_{X_0}$, strict smooth connected Calabi–Yau fibres, and at least one connected abelian double surface. Arbitrary smooth internal links, all endpoint Mori types, all actual normal cross terms and unbounded cover degree are retained. This closes that degeneration branch. No reduction of every strict projective Calabi–Yau threefold to this class is proved, so the unrestricted proposition remains unresolved.
 
-An MMP chosen with the actual ample polarization now bounds the boundary blowup contribution for directly glued del Pezzo-output caps, and terminal boundedness completes their cap-topology bound. A common-ramification-ray direct conic pair has bounded centre count, normal square and discriminant degree, without a general conic-topology conclusion. A strict ordered-weight chamber converts boundary ampleness into actual threefold ampleness. Zero-defect K3 blocks contract crepantly in the given family, preserving its smooth fibres, but the resulting singular transverse thickness and nearby cycles remain to be controlled.
+The proof combines actual polarization transport, uniform defect and discriminant degree, terminal cap topology, and cancellation of path length in the semistable spectral sequence. The sharper branch bounds are $45934949999$ for two del Pezzo outputs, $91869950317$ for mixed output, and $1964546235532818$ for two conic outputs; an irregular étale cover gives forty-two. The required finite étale covers are actual covers of the given smoothing, and Hodge pullback makes their degree irrelevant. Singular components, other interfaces and triple strata remain outside the theorem.
 
-The exact quartic closure remains $Q_D\simeq Q_4(R)\simeq\mathcal Q(Z)$, with $\operatorname{coker}\tau=0$. The all-core and selected weighted estimate remains $2w\le10+(2V-c)/4$, with its prior weight-one and selected-block hypotheses. It is not absolute when the Chern deficit grows. The retained source bound is
+The previous vertical generic-$A_1$ margin $\Delta+4M\ge13\delta/2$ and fixed-source linear negative-cube growth remain valid. This abelian batch makes no further source or contraction claim. The exact source identity $Q_D\simeq Q_4(R)\simeq\mathcal Q(Z)$, $\operatorname{coker}\tau=0$, and scoped weighted estimate $2w\le10+(2V-c)/4$ remain available. The retained source bound is
 
 $$
 V\le\max\left\{729,\left\lfloor\frac{100d+1176}{3}\right\rfloor,\left\lfloor\frac{380d+3744}{11}\right\rfloor\right\},
 \qquad V=H^3,\quad c=c_2(X)H,\quad d=\max\{0,(2V-c)/4\}.
 $$
 
-Thus $c\ge2V-40$ still forces $V\le729$, every unbounded source sequence has $\limsup c/V\le179/95$, and $V\ge1793$ gives $95c\le179V+3744$. The first-image duality and scoped point-defect removal, intrinsic core family, no-Francia cubic embedding, projective abelian smoothing criterion, bounded K3 cap input and scoped Hodge bound of forty-two remain available. Qualitative boundary rationality, nonvanishing, finite programs, finite coefficient fans and eventual nefness of $E+2H$ remain independent inputs. New deductions await separate mathematical review.
+Thus $c\ge2V-40$ still forces $V\le729$, every unbounded source sequence has $\limsup c/V\le179/95$, and $V\ge1793$ gives $95c\le179V+3744$. The first-image, core-family, no-Francia, cap-degree, zero-link and qualitative boundary results retain their preceding scopes. No pending source or contraction refinement is included. The new mathematics remains pending separate review.
+
+### Exact abelian theorem
+
+The [uniform theorem](abelian-interface-uniform-hodge-bound.md) starts from the actual family with the authoritative hypotheses. The earlier interface argument makes its central graph an abelian path with no triple strata. Étale unfolding handles a ruled endpoint, giving either an irregular smooth cover or a path with two rational endpoints. The product-interface cover of the latter extends over the prescribed smoothing and preserves strictness. Polarized endpoint programs are run after this cover; their pre-cover extremality is not assumed to persist.
+
+The complete argument covers both del Pezzo outputs, mixed output, and every pair of conic outputs. Neither individual endpoint Betti numbers before compatibility nor the number of zero-defect links is assumed bounded. Hodge injectivity under the actual covers transfers the bound to the original smooth fibre.
+
+### Polarization through every internal link
+
+The [transport theorem](abelian-link-polarization-transport.md) proves $H_\infty=H_0-\ell N_0-W$, $0\le W\le\ell F$ for the actual ample restrictions of a smooth link with $N_0+N_\infty=-F$. The comparison is coefficientwise and uses the regular surface model over each generic defect curve; no global threefold blowup factorization is needed. Along the path, $H_+=H_-+LN_--Z$ with $0\le Z\le LF$.
+
+Combining this with the actual polarized endpoint programs gives nef $P_i,L_i$ and the exact cancellation
+
+$$
+N_-=P_-+L_+-L_-,\qquad N_+=P_++L_--L_+,
+\qquad S=P_-+P_+=D_-+D_++F.
+$$
+
+The integral effective $S$ includes every endpoint centre and every internal normal defect with its multiplicity. The conic residual is invariant under its actual deck involution. A common constant transported polarization is no longer required.
+
+### Del Pezzo chain
+
+The [del Pezzo path theorem](abelian-del-pezzo-chain-bound.md) works on the original interface, allowing any positive intersection of the two endpoint elliptic classes. Actual nef cancellation gives $S^2\le646$, integral ample degree at most $46655$, and terminal normal heights below thirty-six. Hence the total effective topology count is at most $46655$ and the total genus correction at most $46978$. The existing terminal del Pezzo bound and the path-length cancellation give $h^{1,1}+h^{2,1}\le45934949999$ for arbitrary smooth internal links. Neither a product-cover degree nor a link count is bounded or needed.
+
+### Conic degree and topology
+
+The [Perron theorem](abelian-conic-perron-bound.md) treats distinct ramification rays with both off-diagonal involution homomorphisms nonzero. On the actual product-interface cover, nef cancellation gives the degree-product bound sixteen. A uniformly controlled positive eigenform yields an integral ample degree at most $88646400$ for $S+U_-+U_+$, where $U_i$ is the pulled-back discriminant.
+
+The [parabolic theorem](abelian-conic-parabolic-defect-bound.md) treats a vanishing off-diagonal homomorphism, including both zero, and gives the stronger combined degree bound $296$ independently of the other isogeny's degree. It also proves for a smooth terminal conic cap
+
+$$
+b_2(W)=3,\qquad b_3(W)=4+\Delta(\Delta+K_S)
+\le4+(h^*\Delta)^2/2.
+$$
+
+The reduced nodal discriminant and the double-line fibres are retained. The parabolic terminal bound is $228$; the displayed general formula handles the other conic branches. Coincident ramification rays are treated in the unified theorem using the same all-link cancellation, with combined ample degree at most $829$. Thus the three cases exhaust all conic configurations, including arbitrary anti-invariant normal terms.
+
+### Mixed output
+
+The [mixed theorem](abelian-mixed-mori-bound.md) uses the actual conic involution to symmetrize the del Pezzo normal, with a parabolic scalar argument for zero cross-intersection. It gives integral ample defect degree at most $114047$, square at most $12670$, effective count at most $114047$ and genus correction at most $120382$. The terminal del Pezzo height is below $144$, and the terminal third Betti bounds are $183739425410$ and $6339$. The resulting Hodge sum is at most $91869950317$. All smooth internal links are included, and no virtual involution or unresolved mixed terminal-topology step remains in this class.
+
+### Actual anti-invariant normal
+
+The [pushforward construction](conic-abelian-pushforward-cap.md) gives $W=\mathbf P(h_*M)$ for an actual abelian double cover $h:C\times E\to\mathbf P^1\times E$. It contains the abelian surface anticanonically, with $N=M-j^*M+2R$. Poincaré powers give $N^2=-8m^2$, while $b_2=3$ and $b_3=4$ remain constant. Actual polarizations can select this conic contraction as the terminal model. Therefore a single anti-invariant normal cannot be discarded or bounded from its ramification alone; the completed theorem controls the joint effective defect and discriminants through compatibility.
+
+### Topological cancellation
+
+Let $N_{\rm eff}$ count endpoint centres and internal fixed curves plus half the isolated fixed-point count, and let $G_{\rm eff}$ be their total genus contribution. For terminal sums $\beta=b_2(W_-)+b_2(W_+)\le6$ and $\gamma=b_3(W_-)+b_3(W_+)$, actual internal rulings and their two sections give
+
+$$
+b_2(X_t)\le\beta+N_{\rm eff}+3,
+\qquad
+h^{1,1}(X_t)+h^{2,1}(X_t)
+\le\gamma/2+N_{\rm eff}+G_{\rm eff}+\beta+8.
+$$
+
+Restriction and Gysin ranks cancel the unbounded path length in the semistable weight spectral sequence; the Euler identity includes all fixed-locus corrections. For two conic outputs, the combined effective divisor has integral ample degree at most $M=88646400$. Nefness, adjunction and Hodge index give the final bound $18+2M+M^2/4=1964546235532818<2\cdot10^{15}$. The other branches are smaller.
+
+### Remaining direction
+
+The smooth-component abelian-interface branch is closed under the full authoritative hypotheses. Do not retain internal-link polarization, general conic normal, mixed-output or terminal conic-topology gaps within that class. The projective smoothing criterion remains useful for realizing compatible data, but those data cannot produce an unbounded Hodge sequence in this class.
+
+The unrestricted problem instead needs a valid degeneration reduction or an argument for the remaining classes. Singular components, other interfaces, triple strata and singular K3 nearby cycles remain separate. This abelian batch makes no further source or contraction claim. No unrestricted Hodge bound or unbounded strict projective Calabi–Yau sequence has been obtained.
+
+### Current batch checkpoint
+
+Seven frozen abelian-interface proof notes and these three summaries form the exact ten-file batch from 8f36be9. All seven inputs have been read, and all forty-seven local proof dependencies are committed or in the manifest. No proof or historical pointer file is edited. Artifact checks concern links and formatting only; the mathematics awaits separate review. Source-volume coefficients and unrelated branch scopes are unchanged, and the unrestricted research goal remains active.
+
+## Previous vertical and cap batch
+
+This records synchronized batch 8f36be9. Its full vertical conductor margin and fixed-source growth, polarized cap program, direct cap bounds, strict ample chamber and zero-defect K3 contraction remain valid. The current abelian batch extends the direct cap calculations through every smooth internal link, covers all conic and mixed outputs, and proves a uniform smoothing Hodge bound in the stated degeneration class. Earlier direct-pair restrictions and conic-topology gaps are historical within that class. This abelian batch makes no further source or contraction claim; the unrestricted source bound and singular K3 topology remain open.
 
 ### Irreducible vertical fibre
 
@@ -100,7 +169,7 @@ The conductor route should now retain the complete vertical margin and focus on 
 
 The source route still needs to turn the deficit-dependent Francia budget into an absolute bound or an operation preserving the selector hypotheses. The exact quotient, general attachment restrictions and no-Francia deformation window remain as previously stated. No absolute Hodge bound or unbounded strict projective Calabi–Yau sequence has been obtained.
 
-### Current batch checkpoint
+### Prior batch checkpoint
 
 Eight frozen new proof notes and the three owned summaries form the exact eleven-file batch from 61f78b1. Every input has been read; each local proof dependency is committed or belongs to this manifest. No other proof or historical pointer file is included. Artifact checks concern links and formatting only; the mathematical deductions await separate review. The exact quartic closure and numerical source-volume coefficients are unchanged, and the research goal remains active.
 
