@@ -1,6 +1,6 @@
 # Current research result
 
-Date: 2026-10-27. Status: the unrestricted proposition is **unresolved**, and Owner's exploration remains active. A full fixed-scheme cluster bound now controls arbitrary positive attachments and proves the exact weighted quartic count in four core cases. In the distinguished ample-cap dlt K3 route, bounded actual surviving component varieties would bound every smoothing; this model input remains open. Moving non-big K3 caps have bounded Betti numbers, but whole paths still need global matching and defect control. The complete-base first-image modification is Gorenstein, with its finite defect measured by canonical residues. The full type-III bridge, universal prime floor, fifth negative numerical alternative, conditional abelian Hodge bound and source-volume coefficients are unchanged. New deductions await separate mathematical review. The AI forum is closed.
+Date: 2026-10-27. Status: the unrestricted proposition is **unresolved**, and Owner's exploration remains active. The full fixed-scheme cluster bound now gives the exact weighted quartic count also for every no-contact core and the first genuine parameter cutoff, retaining arbitrary positive attachments. In the distinguished ample-cap dlt K3 route, bounded actual surviving component varieties would bound every smoothing; this model input remains open. Moving non-big K3 caps have bounded Betti numbers, but whole paths still need global matching and defect control. The complete-base first-image modification is Gorenstein, with its finite defect measured by canonical residues. The full type-III bridge, universal prime floor, fifth negative numerical alternative, conditional abelian Hodge bound and source-volume coefficients are unchanged. New deductions await separate mathematical review. The AI forum is closed.
 
 ## Proposition
 
@@ -16,18 +16,18 @@ The current literature input remains consistent with the supplied open status. [
 
 ## Current continuation
 
-This continuation starts from synchronized state e66d3e0 and incorporates nine completed proof notes. The source results refine the remaining attachment and finite-defect problems. The K3 results distinguish bounded smoothings from bounded actual central models, and individual-cap topology from compatibility of an entire path.
+This continuation retains the nine-note synthesis committed as 9edf0b6 and adds the isolated-core and first-cutoff theorem. The current exact four-file addendum contains that new note and the three summaries. The existing K3, canonical-residue and type-III conclusions keep their scope.
 
 ### A full quartic bound from the actual base cluster
 
-On the actual canonical resolution, let $K^2=V\ge730$, $|K|=|M|+Z$, and let $F_i$ be all minimal Francia cores. Write $m_i$ for the coefficient of the unique positive prime of $F_i$ in $Z$, and $b_i$ for its known intrinsic weight. Set $w=\sum b_i$. The [higher-core theorem](../work/higher-core-base-cluster-bound.md) proves
+On the actual canonical resolution, let $K^2=V\ge730$, $|K|=|M|+Z$, and let $F_i$ be all minimal Francia cores. Write $m_i$ for the coefficient of the unique positive prime of $F_i$ in $Z$, and $b_i$ for its known intrinsic weight. Set $w=\sum b_i$. The [higher-core theorem](../work/higher-core-base-cluster-bound.md), with the isolated-core and first-cutoff refinement below, gives
 
 $$
 \boxed{w\le q_4(R)=\dim\mathcal Q(Z)
 \le\sum_i\beta_i\le\sum_i m_i,}
 $$
 
-where $\beta_i=1$ if $m_i=1$, if the core has a nontrivial-character external chain, or if it is a rational-overlap core; in every other case $\beta_i=m_i$. All other positive components, their intersections and every fixed multiplicity remain in $Z$.
+where $\beta_i=1$ for coefficient one, no contact with the canonical-null locus, a nontrivial-character external chain or rational overlap. For a trivial-character external chain with $e_{N_i}=2<N_i$ and $m_i>2$, put $\beta_i=2$; in every other case put $\beta_i=m_i$. All other positive components, their intersections and every fixed multiplicity remain in $Z$.
 
 For a general line bundle of canonical multidegree on the full curve, the complete base is supported at one general smooth point of each core positive prime. Its actual completed ideal is
 
@@ -38,14 +38,18 @@ $$
 
 These curvilinear clusters need not be Cartier. A pencil for the globally generated rank-one torsion-free base ideal bounds the full multiplication cokernel by $\sum\ell_i$. Actual degree-two test cycles give $\ell_i=1$ for nontrivial-character external chains and rational overlaps, including all torsion orders and arbitrary multiplicities. Thus non-Cartier structure does not create a separate unmeasured multiplication term.
 
+The [isolated-core and first-cutoff theorem](../work/isolated-core-and-first-cutoff.md) adds $\ell_F=1$ at every multiplicity when $FR=0$ for every canonical-null prime $R$. The full core may still contain null components. For a trivial-character external chain with $e_N=2<N$ and $m>2$, it gives $\ell_F\le2=b_F$. Complete restriction to the actual test cycles $2F$ and $D_3$ proves these bounds; a possible obstruction would produce a nef square-zero cycle of canonical degree four, excluded in the actual source.
+
 If every core satisfies one of the following rows, the upper bound matches the independent weighted restriction quotient:
 
 | Core condition | Multiplicity | Quartic weight |
 | --- | --- | --- |
 | Core positive prime of coefficient one | $m_i=1$ | $b_i=1$ |
+| No contact: $F_iR=0$ for every canonical-null prime | Arbitrary | $b_i=1$ |
 | External chain with nontrivial actual character | Arbitrary | $b_i=1$ |
 | Rational overlap with the active null chain | Arbitrary | $b_i=1$ |
 | Trivial-character external chain with full parameter weight | $m_i\le e_{N_i}$ | $b_i=m_i$ |
+| Trivial-character first cutoff $e_{N_i}=2<N_i$ | $m_i>2$ | $b_i=2$ |
 
 For the actual disjoint weighted divisors $D_i\le Z$, one therefore has
 
@@ -57,7 +61,7 @@ $$
 
 No disjoint decomposition of the entire fixed support is assumed. The [coefficient-one theorem](../work/coefficient-one-core-attachment-equality.md) gives the particularly simple conclusion $q_4(R)=s$, where $s$ is the number of minimal cores, assuming coefficient one only on their positive primes. Higher-section positive components and all other parts of $Z$ may be nonreduced and attached. This does not identify $q_4$ with the whole $h^1(\mathcal O_Z)$.
 
-The remaining cases for the general weighted equality are a no-contact core with $m_i>1$ and a trivial-character external chain whose weight $b_i=\min(m_i,e_{N_i})$ is strictly smaller than $m_i$. The intrinsic weights and their independent lower quotient are already known; the missing step is to improve the global cluster length to that weight in these cases. The existing identity $Q_D\simeq Q_4(R)\simeq\mathcal Q(Z)$, with $\operatorname{coker}\tau=0$, remains in force. No absolute multiplicity, core count or Chern-deficit bound is obtained.
+The remaining cases for the general weighted equality are trivial-character external blocks with $b_i<m_i$ outside the first cutoff $e_{N_i}=2<N_i$, including endpoint overflow $e_{N_i}=N_i<m_i$. The next truncated prefix $D_{N_i+1}$ is not an available cycle at that endpoint. The intrinsic weights and their independent lower quotient are already known; the missing step is to improve the global cluster length to that weight in these cases. The existing identity $Q_D\simeq Q_4(R)\simeq\mathcal Q(Z)$, with $\operatorname{coker}\tau=0$, remains in force. No absolute multiplicity, core count or Chern-deficit bound is obtained.
 
 ### Canonical residues measure the finite first-image defect
 
@@ -160,11 +164,11 @@ $$
 
 The abelian-interface bound $h^{1,1}+h^{2,1}\le2\cdot10^{15}$ still requires an actual projective algebraic semistable degeneration over a smooth pointed curve, smooth total space, smooth projective SNC components, $\omega_{X_0}\simeq\mathcal O_{X_0}$, strict smooth connected Calabi–Yau fibres and a connected abelian double surface. Arbitrary links, endpoint Mori types and cover degree remain included. No reduction of every Calabi–Yau threefold to that class is available.
 
-The source route retains two unresolved global cluster cases, the absence of a bound on the Chern deficit, and the finite residue obstruction with its additional $H^2(Y,A)$ term. The distinguished dlt K3 route needs bounded actual component models. The smooth-cap route needs actual endpoint-polarization matching and total-defect control even when endpoint Betti numbers are individually bounded. General compatible rationally connected paths remain open. No unrestricted Hodge bound or unbounded sequence in the target class has been obtained.
+The source route retains the uncovered truncated trivial-character clusters, including endpoint overflow, the absence of a bound on the Chern deficit, and the finite residue obstruction with its additional $H^2(Y,A)$ term. The distinguished dlt K3 route needs bounded actual component models. The smooth-cap route needs actual endpoint-polarization matching and total-defect control even when endpoint Betti numbers are individually bounded. General compatible rationally connected paths remain open. No unrestricted Hodge bound or unbounded sequence in the target class has been obtained.
 
 ## Previous source and contraction continuation
 
-This records synchronized batch cbe8069. Its full type-III bridge, universal floor, fifth negative tuple and corrected cube bound remain authoritative. The current cluster theorem closes positive attachments in the four stated core cases; the residue theorem proves Gorensteinness upstairs in the same entire-base branch. Earlier singular-nearby-cycle language is refined to actual component-model boundedness in the distinguished ample-cap route, without a global K3 conclusion. Moving-cap topology bounds do not replace whole-path matching and defect control.
+This records synchronized batch cbe8069. Its full type-III bridge, universal floor, fifth negative tuple and corrected cube bound remain authoritative. The current cluster theorems close positive attachments in the stated exact core cases; the residue theorem proves Gorensteinness upstairs in the same entire-base branch. Earlier singular-nearby-cycle language is refined to actual component-model boundedness in the distinguished ample-cap route, without a global K3 conclusion. Moving-cap topology bounds do not replace whole-path matching and defect control.
 
 This continuation starts from synchronized state 35caa54 and incorporates seven completed source and contraction notes together with eight corrected dependency notes. The current statements supersede earlier snapshots that left the universal prime floor conditional or listed only four negative-prime triples. They do not restore the disproved unrestricted smooth-centre classification.
 
