@@ -1,8 +1,140 @@
 # Continuation record
 
-Date: 2026-10-27. This continuation starts from synchronized state 8f36be9. Seven frozen abelian-interface notes and the three owned summaries form the exact ten-file batch, frozen for commit. Owner's active research and team instructions remain in effect. The actual smooth-component abelian degeneration class now has a uniform Hodge bound; the unrestricted question remains active. Accepted input and unchanged branches were not re-audited. The forum remains closed.
+Date: 2026-10-27. This continuation starts from synchronized state 35caa54. Seven frozen new proof notes, eight updated dependency notes and the three owned summaries form the exact eighteen-file batch, frozen for commit. Owner's active research and team instructions remain in effect. The complete type-III and prime-floor consequences are restored, with the additional possible negative tuple retained. The unrestricted Hodge question remains active and unresolved. Accepted input and unchanged branches were not re-audited. The forum remains closed.
 
 ## Authoritative state
+
+For every smooth-source primitive crepant type-III contraction and every prime $F$ on every smooth projective Calabi–Yau source,
+
+$$
+\boxed{c_2(X)E\ge-4,\quad E^3\le8,\qquad c_2(X)F\ge-6.}
+$$
+
+Fixed-source linear negative-cube growth now covers both generic types. The numerical canonical-program, prime-rank, discriminant and Chern-direction consequences are restored. The necessary negative-prime list has five triples,
+
+$$
+\boxed{(F^3,c_2F,\chi(\mathcal O_F))
+\in\{(9,-6,1),(8,-4,1),(7,-2,1),(1,-2,0),(-5,-2,-1)\}.}
+$$
+
+The fifth alternative is numerically allowed, with no asserted realization or smoothing. It has no preceding negative flop. The cube floor at Chern degree $-2$ is $-5$; all other recorded cube bounds and the positive-Chern Wall estimate retain their values. Earlier four-tuple lists and conditional-floor statements must be read with this correction, without reviving the unrestricted smooth-centre classification.
+
+Every individual minimal Francia core now has its intrinsic quartic weight, including reducible and nonreduced cores and the rational-overlap case. Simultaneous lifting retains these weights independently even with outside positive attachments. With $w$ their total,
+
+$$
+\boxed{w\le q_4(R)\le h^1(\mathcal O_Z)\le KZ,\qquad
+2w\le10+\frac{2V-c}{4}.}
+$$
+
+The first inequality is a lower quotient statement, not a general equality. The exact ambient-to-fixed-scheme identity remains $Q_D\simeq Q_4(R)\simeq\mathcal Q(Z)$, with $\operatorname{coker}\tau=0$. Upper localization across other positive attachments remains open. The source estimate is unchanged:
+
+$$
+V\le\max\left\{729,\left\lfloor\frac{100d+1176}{3}\right\rfloor,
+\left\lfloor\frac{380d+3744}{11}\right\rfloor\right\},
+\qquad V=H^3,\quad c=c_2(X)H,\quad d=\max\{0,(2V-c)/4\}.
+$$
+
+Thus $c\ge2V-40$ still forces $V\le729$, every unbounded source sequence has $\limsup c/V\le179/95$, and $V\ge1793$ gives $95c\le179V+3744$. There is no absolute deficit, core-count or source-volume bound.
+
+The earlier bound $h^{1,1}+h^{2,1}\le2\cdot10^{15}$ remains valid for an actual projective algebraic semistable degeneration over a smooth pointed curve, with smooth total space, smooth projective SNC components, $\omega_{X_0}\simeq\mathcal O_{X_0}$, strict smooth connected Calabi–Yau fibres and a connected abelian double surface. All smooth links, endpoint Mori types and cover degrees are included. No reduction of every Calabi–Yau threefold to this class is supplied. Singular K3 nearby cycles and the unrestricted question remain open. New mathematics awaits separate review.
+
+### Full conductor bridge
+
+The [complete type-III bridge](complete-type-iii-numerical-bridge.md) uses the exhaustive generic $A_1/A_2$ alternatives. In the vertical branch, with $g=g(\widetilde B)$ and $\delta=p_a(B)-g$, the full-fibre theorem gives
+
+$$
+x=\Delta+4M\ge13\delta/2,\qquad
+c_E\ge4(g-1)+\delta,\qquad
+-E^3\le13c_E/2+18(1-g).
+$$
+
+Every singular centre point has delta two. Nonreduced conductors and fibres remain included. The [horizontal gluing theorem](horizontal-type-iii-conductor-gluing.md) instead proves that the vertical conductor vanishes and the centre is smooth. Actual ruling curves and the simple contraction-algebra classification yield the smooth reduced Hilbert germ; the conductor square gives actual node and pinch local rings. No uniqueness of divisorial geometry from the algebra is invoked. For the connected double cover of genus $g'$, $c_E=6g'-4g-2\ge-2$ and $-E^3\le2c_E$.
+
+The terminating effective-prime program then supplies floor $-6$ on every smooth model, including every repair prime. For fixed integral ample $H$ and $|c_2D|\le C_0H^2D$ on the pseudoeffective cone,
+
+$$
+(-E^3)_+\le\left(13C_0/2+18\right)H^2E
+$$
+
+holds for every primitive type-III prime. This is a fixed-source constant, not an absolute one. The former full type-III growth gap is closed; coefficient eight is still not a valid pointwise vertical conductor bound.
+
+### Corrected negative-prime and rank consequence
+
+The [short-path theorem](negative-chern-prime-short-path.md) gives total weighted negative-flop cost at most two. The possible $(-5,-2,-1)$ endpoint has $g=0$, $\delta=2$, $M=3$ and $\Delta=1$, so both initial and terminal Chern degree are $-2$ and its cost is zero. Its centre has arithmetic genus two. Separate type-II transition hypotheses remain; no transition for this new possibility is supplied.
+
+The [rank theorem](nonmovable-prime-intersection-rank.md) holds for every nonmovable prime:
+
+$$
+c_E\ge2\operatorname{rank}B_E-8,\qquad E^3\le9,\qquad
+E^3\ge\begin{cases}
+-5,&c_E=-2,\\
+9-(c_E/2+3)^3,&c_E\ne-2.
+\end{cases}
+$$
+
+Equality forces a plane endpoint or the normal cube-eight type-III endpoint: $c_E=-4$ forces the vertical conductor and degeneration charge to vanish. The [discriminant theorem](prime-discriminant-chern-denominator.md) consequently gives a square discriminant at equality and improves the Chern lower bound by two for a nonsquare discriminant, including a nontrivial integral radical. On the recorded Wall model $c_E=12\sigma(E)>0$, so $Q(E,E)\le(2\rho+240)\sigma(E)^2$ is unchanged. These do not give an all-source rank bound.
+
+### Restored dependency
+
+The [canonical program](canonical-boundary-rationality.md) now has the prime floor for every negative-support and repair term. With its recorded $Q$, $s(L)$ and $\Lambda_X(L)=c_2L+6s(L)$, the lower-step count is at most $\lfloor Qs(L)\rfloor+\lfloor Q\Lambda_X(L)/2\rfloor$. The independent qualitative boundary argument remains available. The [sequential pullback theorem](sequential-weil-pullback-fixed-support.md) also regains the surviving-prime cube bound nine, with all its coefficient and cohomology hypotheses retained.
+
+The [integral Chern split](integral-movable-chern-selection.md) makes divisibility greater than six imply Chern nonnegativity on the full pseudoeffective cone. The [minimal-Chern reduction](minimal-chern-section-reduction.md) selects a fixed prime of degree $-6,-4$ or $-2$, without an extra endpoint restriction. Its short directed path preserves the minimizer except for the recorded cube-one exchange. The [Chern-direction criterion](chern-direction-minimum-criterion.md) has its mixed margin, but still needs a nontrivial integral candidate with positive square and cube and sufficient Euler characteristic. Exceptional corrections, common denominators and an absolute movable selector remain uncontrolled.
+
+### Full-core weight and independent lifting
+
+The [minimal-core parameter theorem](minimal-core-parameter-weight.md) retains the complete genus-one core, even with rational positive prime and nonreduced null part. For an external $A_{N-1}$ chain disjoint from that core, trivial actual character gives weight $b=\min(m,e_N)$ with $2\le e_N\le N$; no contact or nontrivial character gives weight one. Its divisor $D_b$ has $KD_b=-D_b^2=b$, trivial dualizing sheaf and actual algebra $\mathbf C[t]/(t^b)$.
+
+The [rational-overlap theorem](rational-overlap-francia-quartic-bound.md) covers the complementary active chain overlapping the core's null part. Its full intrinsic quartic quotient is one-dimensional for every actual fixed block containing the core. Although its first cohomology can have dimension two, the product calculation on the finite Cartier section removes the extra class. It needs no degree-two trivial-dualizing replacement, which does not exist in that configuration.
+
+Thus every individual minimal-core null block is accounted for. Let $D=\sum D_i\le Z$ be the disjoint weighted divisors, taking the minimal core itself in every weight-one case. The [simultaneous lifting theorem](weighted-francia-section-lifting.md) proves $H^1(Z-D,qK-D)=0$ and $R_q\twoheadrightarrow H^0(D,qK)$ for all $q\ge2$. Hence
+
+$$
+Q_4(R)\twoheadrightarrow\bigoplus_i\mathcal Q(D_i),\qquad
+\dim\mathcal Q(D_i)=b_i,
+$$
+
+even with arbitrary other positive attachments. The targets are rank-one modules over their actual fat-point algebras; no such algebra action on the entire source is claimed. The adjoint contraction has $K_T^2=V+w$, $p_g(T)=r-1+w$ and those nonrationality modules. Equality $q_4=w$ holds under the stated disjoint full-support decomposition with no-Francia residual part. General injectivity, absolute $w$ and ambient lifting remain open.
+
+### Small modification of the complete first image
+
+The [canonical modification](first-image-small-canonical-modification.md) requires a section-atomic source with $r\ge122$, birational complete first map, and the entire base consisting of disjoint smooth generically reduced rank-zero elliptic curves and ordinary simple points. The prescribed two curve blowups and one point blowup must resolve the actual complete system. These are substantive whole-base hypotheses.
+
+Relative abundance gives $W\xrightarrow{h}Y^\dagger\xrightarrow{p}Y$, with $p$ projective and small over finitely many points, $Y^\dagger$ log canonical and Cohen–Macaulay, $K_{Y^\dagger}$ $p$-ample and $K_W+D=h^*K_{Y^\dagger}$. Its elliptic image lines are disjoint at all points and map isomorphically onto the old lines. The finite non-Cohen–Macaulay module of $Y$ is exactly
+
+$$
+\mathcal T_0=R^1p_*\mathcal O_{Y^\dagger}.
+$$
+
+The non-$\mathbf Q$-Gorenstein locus of $Y$ is exactly the image of $\operatorname{Exc}(p)$, whereas its non-Cohen–Macaulay locus may be smaller. The morphism $p$ is an isomorphism exactly when $Y$ is $\mathbf Q$-Gorenstein, or when $K_W+D$ is numerically trivial over $Y$. Neither this criterion nor divisor atomicity proves that it is an isomorphism. The defect length, exceptional-curve count and Cartier index are not bounded by this argument. Pullback preserves the old sections and volume but is merely nef and big if $p$ is nontrivial. This is not a competing Calabi–Yau selector, and it does not cover residual adjacent base, nonreduced cores or the trivial-character branch.
+
+### Finite coordinate Artin charge
+
+The [isotropic-plane theorem](isotropic-plane-artin-base-charge.md) keeps the nontrivial-two-torsion elliptic setting, an actual good rank-six relation, zero adjacent-span restriction and one second-jet direction. After two blowups, require the actual low-coordinate base to be finite near the exceptional pair. Its plane image has degree one or two; its full Artin length $n$ need not equal the restricted length one or two.
+
+One spinor hull is free near the elliptic curve and the opposite point charge is $4+n$. Distinct restricted simple points give $\delta_{\rm res}=0$ regardless of $n$; an infinitely near pair gives $\delta_{\rm res}\le\lfloor n/4\rfloor$. Under the existing integral Serre-descent hypotheses, $\eta_E=0$, $\eta_F\le2+\delta_{\rm res}$ and $4\eta_F\le t_{F,p}+4$. The finite-base hypothesis excludes null attachments near this component.
+
+Resolving that same actual coordinate base gives
+
+$$
+\widehat H^3=H^3-7-n,\qquad
+K_{\widehat X}\widehat H^2=6+2n-2\delta_{\rm res}\ge6+3n/2.
+$$
+
+These are partial-resolution identities; global nefness and unrelated base are not supplied. A residual curve retains the full unmixed dualizing module and does not give the free-hull or no-null-correction conclusions. The coordinate length is not automatically a complete-system or first-image-module length. Neither a uniform bound on it nor existence of a suitable finite-base relation is established.
+
+### Remaining direction
+
+Use the full conductor floor and fixed-source growth as established inputs; do not return to the obsolete unrestricted smooth-centre argument or the old four-tuple list. The source route now needs upper localization across positive attachments, an absolute Chern-deficit bound or a valid ambient selector operation. The small first-image modification identifies the finite obstruction without bounding it. The spinor result charges a finite coordinate base, while the positive-dimensional alternative and transfer to the complete system remain open.
+
+The [abelian-interface theorem](abelian-interface-uniform-hodge-bound.md) closes its stated smooth-component degeneration class. A reduction to that class, singular K3 nearby cycles and other degeneration strata remain separate. No unrestricted Hodge bound or unbounded sequence in the target class has been obtained.
+
+### Current batch checkpoint
+
+Seven frozen new notes, eight updated dependency notes and these three summaries form the exact eighteen-file batch from 35caa54. All seven new notes and all eight dependency diffs have been read. The fifteen proof files have 113 local Markdown references, all committed or inside this manifest. Only these three summaries are edited by this synthesis. Artifact checks concern links and formatting; the mathematics awaits separate review. Source-volume coefficients and the actual abelian theorem are unchanged. No further attachment or K3 exploration is included, and the original research goal remains active.
+
+## Previous abelian-interface batch
+
+This records synchronized batch 35caa54. Its uniform smooth-component abelian theorem remains valid. The current source and contraction batch restores the full prime floor and extends weighted-core and first-image control. Earlier snapshot restrictions on those inputs are historical; the fifth negative tuple and corrected cube floor govern every use of the older list.
 
 The new conditional theorem is
 
@@ -86,7 +218,7 @@ The smooth-component abelian-interface branch is closed under the full authorita
 
 The unrestricted problem instead needs a valid degeneration reduction or an argument for the remaining classes. Singular components, other interfaces, triple strata and singular K3 nearby cycles remain separate. This abelian batch makes no further source or contraction claim. No unrestricted Hodge bound or unbounded strict projective Calabi–Yau sequence has been obtained.
 
-### Current batch checkpoint
+### Prior batch checkpoint
 
 Seven frozen abelian-interface proof notes and these three summaries form the exact ten-file batch from 8f36be9. All seven inputs have been read, and all forty-seven local proof dependencies are committed or in the manifest. No proof or historical pointer file is edited. Artifact checks concern links and formatting only; the mathematics awaits separate review. Source-volume coefficients and unrelated branch scopes are unchanged, and the unrestricted research goal remains active.
 
@@ -1403,11 +1535,14 @@ They do not prove $P(\eta)=0$ or integration. The first nontrivial extension ord
 For every actual nonmovable prime $E$, the [intersection-rank theorem](nonmovable-prime-intersection-rank.md) gives
 
 $$
-\operatorname{rank}B_E\le\frac{c_2E}{2}+4,\qquad
-9-\left(\frac{c_2E}{2}+3\right)^3\le E^3\le9.
+\operatorname{rank}B_E\le\frac{c_2E}{2}+4,\qquad E^3\le9,\qquad
+E^3\ge\begin{cases}
+-5,&c_2E=-2,\\
+9-(c_2E/2+3)^3,&c_2E\ne-2.
+\end{cases}
 $$
 
-Directed flop contributions and the type-II/type-III endpoints supply these bounds. They yield a new restriction-nefness route to effectivity. Under its actual restriction hypothesis, the [Riemann–Roch minimum criterion](wall-minimum-geometric-exclusion.md) produces a movable competitor $D$ satisfying
+The current complete conductor bridge supplies these bounds and corrects the lower cube bound at Chern degree $-2$. The positive-Chern Wall calculation below is unchanged. Directed flop contributions and the type-II/type-III endpoints yield the restriction-nefness route to effectivity. Under its actual restriction hypothesis, the [Riemann–Roch minimum criterion](wall-minimum-geometric-exclusion.md) produces a movable competitor $D$ satisfying
 
 $$
 V\le\operatorname{vol}(D)\le D^3+\left(\frac{c_2D}{2}\right)^3.
@@ -1459,7 +1594,7 @@ The quadratic Petri loss and general-section normality are closed interfaces. A 
 * [First jet and finite window](canonical-section-first-jet-and-finite-window.md): A split first surface jet yields an actual quadratic source tangent; the actual first nontrivial order is at most six.
 * [Primary jet annihilation](canonical-surface-extension-jet-dichotomy.md): The split-jet source tangent satisfies $s\eta=sP(\eta)=0$; integration remains unproved.
 * [Mixed-HN thickening](mixed-hn-numerical-pullback-thickening.md): Bounds exceptional coefficients relative to numerical pullback, which itself remains uncontrolled.
-* [Nonmovable-prime rank](nonmovable-prime-intersection-rank.md): Bounds intersection rank by $c_2E/2+4$ and the cubic between $9-(c_2E/2+3)^3$ and nine.
+* [Nonmovable-prime rank](nonmovable-prime-intersection-rank.md): Bounds intersection rank by $c_2E/2+4$ and the cubic above by nine; the lower bound is $-5$ at $c_2E=-2$ and $9-(c_2E/2+3)^3$ otherwise.
 * [Geometric minimum exclusion](wall-minimum-geometric-exclusion.md): An actual effectivity criterion excludes the formal Wall family's unbounded designated-minimum realization.
 * [Single-divisor smoothing count](single-divisor-smoothing-null-prime-decrease.md): An actual smooth-rational-centre smoothing decreases the null-prime count with arbitrary other carried primes.
 * [Multiple-divisor smoothing count](multiple-divisor-smoothing-null-prime-decrease.md): One smooth rational centre suffices for count decrease when a joint contraction actually smooths.

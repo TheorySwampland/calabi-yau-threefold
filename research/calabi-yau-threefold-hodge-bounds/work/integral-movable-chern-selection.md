@@ -1,6 +1,6 @@
 # Integral movable selection and Chern-null recurrence
 
-Date: 2026-10-22. Scope corrected: 2026-10-27. Status: deductions concerning the sufficient selection criterion of [small-wall-nef-trace-production.md](small-wall-nef-trace-production.md), pending independent review. The recurrence and closed-movable statements are unchanged. Only the extension from movable to all pseudoeffective divisors is now conditional on a prime Chern floor, following [the Type III source correction](pseudoeffective-chern-flop-bound.md#the-prime-divisor-chern-floor).
+Date: 2026-10-22. Scope corrected: 2026-10-27. Status: deductions concerning the sufficient selection criterion of [small-wall-nef-trace-production.md](small-wall-nef-trace-production.md), pending independent review. The recurrence and closed-movable statements are unchanged. The extension from movable to all pseudoeffective divisors is restored by the [universal prime Chern floor](complete-type-iii-numerical-bridge.md#the-universal-prime-floor).
 
 ## Result
 
@@ -21,7 +21,7 @@ There are two different arithmetic difficulties near an irrational nef null dire
 
 The second statement holds on every fixed $X$ admitting the indicated real class and for every initial integral ample divisor. It is a general recurrence theorem, not an example computation.
 
-There is also a separate divisibility obstruction. In the nonfibred residual class of Picard rank greater than $36$, all nonzero rational closed movable classes have strictly positive Chern degree. The divisibility of the integral functional $c$ is therefore a lower bound for every candidate in (1). If the additional prime-floor hypothesis $c(E)\ge-6$ holds for every prime on the chosen model, divisibility greater than six forces $c$ to be nonnegative on the **entire pseudoeffective divisor cone**. That all-prime hypothesis is not established in unrestricted Type III scope.
+There is also a separate divisibility obstruction. In the nonfibred residual class of Picard rank greater than $36$, all nonzero rational closed movable classes have strictly positive Chern degree. The divisibility of the integral functional $c$ is therefore a lower bound for every candidate in (1). The universal prime floor $c(E)\ge-6$ makes divisibility greater than six force $c$ to be nonnegative on the **entire pseudoeffective divisor cone**.
 
 ## The positive-Chern direction
 
@@ -171,17 +171,17 @@ In particular, a uniform criterion (1) on prescribed starting models requires $m
 
 The divisibility $m_X$ is not invariant under flops. If the selection is allowed on any smooth flop model, the corresponding necessary quantity is the minimum of $m_{X'}$ over those models, which exists because the values are positive integers. No bound for this minimum is asserted here.
 
-For this section's extension to the effective cone, assume
+For this section's extension to the effective cone, use the established floor
 
 $$
 (\mathrm{PF}_X)\qquad c(E)\ge-6\quad\text{for every prime divisor }E\subset X.
 $$
 
-The [corrected prime-divisor Chern-floor proof](pseudoeffective-chern-flop-bound.md#the-prime-divisor-chern-floor) verifies this for primes with its specified endpoint geometry, but leaves arbitrary vertically nonnormal Type III endpoints untreated. Under this explicit assumption,
+The [complete numerical bridge](complete-type-iii-numerical-bridge.md#the-universal-prime-floor) proves $(\mathrm{PF}_X)$ on every smooth model. Therefore
 
 $$
 \boxed{
-(\mathrm{PF}_X)\ \text{and}\ m_X>6\quad\Longrightarrow\quad
+m_X>6\quad\Longrightarrow\quad
 c(E)\ge0\text{ for every prime }E
 \quad\Longrightarrow\quad
 c\ge0\text{ on }\overline{\operatorname{Eff}}^1(X).}
@@ -190,9 +190,9 @@ $$
 
 The first implication uses that $c(E)$ is a multiple of $m_X$; the second follows by positive linear combinations and closure. By the divisor–curve duality of [Boucksom–Demailly–Păun–Peternell, Theorems 2.2 and 2.4](https://arxiv.org/pdf/math/0405285#page=6), this places $c_2(X)$ in the closed movable **curve** cone.
 
-Conversely, a negative-Chern prime for which the floor is known forces the divisibility on that model to be at most six. A negative prime outside the covered endpoint class does not give that bound by the present argument. Even a covered negative prime does not itself produce a small positive-Chern movable divisor: its movable positive part may vanish. Thus the conditional prime-floor split still leaves the movable selection problem intact.
+Conversely, any negative-Chern prime forces the divisibility on that model to be at most six. Such a prime does not itself produce a small positive-Chern movable divisor: its movable positive part may vanish. Thus the prime-floor split still leaves the movable selection problem intact.
 
-If the minimum divisibility over the birational class exceeds six and $(\mathrm{PF}_{X'})$ holds on every smooth flop model $X'$, conclusion (12) holds on every such model. Numerical dual-cone membership alone does not supply an effective curve representative. Without the floor assumption, this all-model conclusion remains unproved here.
+If the minimum divisibility over the birational class exceeds six, conclusion (12) holds on every smooth flop model. Numerical dual-cone membership alone does not supply an effective curve representative.
 
 ## What an actual small contraction does not supply
 
@@ -209,7 +209,7 @@ Consequently a class numerically supported only in a relative direction, with $P
 
 ## Next geometric requirement
 
-The two approximation regimes have different precise limitations. Positive-Chern null rays allow only finitely many bounded-Chern lattice candidates locally. Chern-null rays admit exact bounded-Chern ample recurrence, but its leading cubic is positive and unbounded; taking movable differences is excluded in the high-rank nonfibred residual. These conclusions require no prime floor. Large divisibility imposes the further all-prime nonnegativity branch (12) only under $(\mathrm{PF}_X)$.
+The two approximation regimes have different precise limitations. Positive-Chern null rays allow only finitely many bounded-Chern lattice candidates locally. Chern-null rays admit exact bounded-Chern ample recurrence, but its leading cubic is positive and unbounded; taking movable differences is excluded in the high-rank nonfibred residual. These conclusions require no prime floor. The universal prime floor makes large divisibility impose the further all-prime nonnegativity branch (12).
 
 There is now a sufficient symmetry mechanism: [birational-unipotent-fibration.md](birational-unipotent-fibration.md) proves that an infinite-order birational self-map of spectral radius one produces a nonzero integral closed movable class of volume zero, hence a fibred smooth flop model and the known Hodge bound. Arbitrary small-wall accumulation does not supply that self-map. The same note proves that a nonfibred model whose Chern-null nef face spans at most one dimension has finite regular automorphism group, further restricting symmetry-based selection in that sector.
 

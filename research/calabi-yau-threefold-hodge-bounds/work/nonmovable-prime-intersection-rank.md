@@ -1,10 +1,10 @@
 # Intersection rank of a nonmovable prime
 
-Date: 2026-10-25. Scope corrected: 2026-10-27. Status: conditional deduction from the directed prime program and smooth flop formula, pending separate mathematical review. The Chern-only rank and cube bounds require the endpoint hypothesis below. The unrestricted path rank identity and the rank at a primitive endpoint remain valid. The [Type III source correction](pseudoeffective-chern-flop-bound.md#the-prime-divisor-chern-floor) leaves arbitrary vertically nonnormal endpoints outside the recorded Chern-formula proof; it does not itself disprove these inequalities.
+Date: 2026-10-25. Scope corrected: 2026-10-27. Status: deduction from the directed prime program, smooth flop formula and [complete Type III numerical bridge](complete-type-iii-numerical-bridge.md), pending separate mathematical review. The rank and cube bounds now cover every nonmovable prime. The cube lower bound is corrected to $-5$ at Chern degree $-2$; the original lower bound remains valid at every other Chern degree.
 
 ## Result
 
-Let $X$ be a smooth strict projective Calabi–Yau threefold and $E\subset X$ a prime divisor whose numerical class is outside $\overline{\operatorname{Mov}}^1(X)$. Assume that a strictly $E$-negative program reaches a primitive endpoint which is type II, normal type III, or a nonnormal type III endpoint with the full smooth-centre semismooth double-cover conic description in [the corrected formula note](nonnormal-type-iii-budget.md#geometric-setup). This is the **endpoint hypothesis**; generic transverse type alone does not imply it. On $N^1(X)_{\mathbf R}$ define
+Let $X$ be a smooth strict projective Calabi–Yau threefold and $E\subset X$ a prime divisor whose numerical class is outside $\overline{\operatorname{Mov}}^1(X)$. On $N^1(X)_{\mathbf R}$ define
 
 $$
 B_E(D_1,D_2)=E D_1D_2,
@@ -22,12 +22,16 @@ c_2(X)E\ge2r_E-8.}
 \tag{2}
 $$
 
-No primitivity or normality of the original prime, deformation persistence, or polarization hypothesis is required beyond the stated endpoint hypothesis. A nonmovable determinant prime can therefore satisfy the theorem before it is exposed, provided its eventual endpoint has the specified geometry. Without that geometry, the universal assertion (2) is not established here.
+No primitivity or normality of the original prime, deformation persistence, or polarization hypothesis is required. The complete vertical and horizontal Chern bounds supply every primitive endpoint. A nonmovable determinant prime can therefore satisfy the theorem before it is exposed.
 
 The same program gives the companion cube bound
 
 $$
-\boxed{9-\left(\frac{c_E}{2}+3\right)^3\le E^3\le9.}
+\boxed{E^3\le9,\qquad E^3\ge
+\begin{cases}
+-5,&c_E=-2,\\
+9-\left(\dfrac{c_E}{2}+3\right)^3,&c_E\ne-2.
+\end{cases}}
 $$
 
 The proof gives a more informative path estimate. If a strictly $E$-negative flop program first exposes a primitive contraction to a point, then
@@ -46,7 +50,7 @@ r_E-2\le k\le\frac{c_E-c_{E_*}}2,
 \tag{4}
 $$
 
-Here $k$ is the number of strictly negative primitive flop steps. The right sides retain the multiplicity weights of every step; they do not identify a flop with one ordinary curve. Without the endpoint hypothesis, the inequalities involving $k$ and the actual value $c_{E_*}$ still hold, but the stated lower bound for that endpoint Chern value is not supplied by this proof.
+Here $k$ is the number of strictly negative primitive flop steps. The right sides retain the multiplicity weights of every step; they do not identify a flop with one ordinary curve. The endpoint floors in (3)–(4) are supplied without a normality restriction by the complete numerical bridge.
 
 ## Directed program
 
@@ -61,7 +65,7 @@ X=X_0\dashrightarrow X_1\dashrightarrow\cdots
 \tag{5}
 $$
 
-whose sole exceptional prime is the transform $E_*$. These are the same directed-program inputs used in the [prime Chern-floor theorem](pseudoeffective-chern-flop-bound.md#the-prime-divisor-chern-floor). This argument also follows the prime-divisor discussion in [Wilson, *Boundedness questions for Calabi–Yau threefolds*, §2](https://arxiv.org/html/1706.01268v8#S2).
+whose sole exceptional prime is the transform $E_*$. These are the directed-program inputs used in the [universal prime Chern floor](complete-type-iii-numerical-bridge.md#the-universal-prime-floor). This argument also follows the prime-divisor discussion in [Wilson, *Boundedness questions for Calabi–Yau threefolds*, §2](https://arxiv.org/html/1706.01268v8#S2).
 
 The numerical divisor spaces along (5) are identified by strict transform. At step $j$, orient the primitive integral contracted curve class $\eta_j$ so that
 
@@ -137,20 +141,20 @@ $$
 
 so $\operatorname{rank}B_{E_*}\le2$. This is the required rank statement for a contraction to a curve; it does not incorrectly make every pulled-back class a radical vector.
 
-Within the endpoint hypothesis, the recorded Chern formulas give
+The complete endpoint Chern bounds give
 
 $$
 \begin{array}{c|c|c}
 \text{Endpoint}&\operatorname{rank}B_{E_*}\text{ at most}
 &c_{E_*}\text{ at least}\\\hline
 \text{Type II}&1&-6\\
-\text{Normal type III}&2&-4\\
-\text{Specified semismooth conic type III}&2&-2.
+\text{Vertical generic-}A_1\text{ type III}&2&-4\\
+\text{Horizontal generic-}A_2\text{ type III}&2&-2.
 \end{array}
 \tag{12}
 $$
 
-For the last row, the specified connected double-cover formula is $c_{E_*}=6g'-4g-2$; Hurwitz gives the bound for every base genus in that geometric scope. The formulas and their primary references are recorded in the [corrected prime Chern-floor proof](pseudoeffective-chern-flop-bound.md#the-prime-divisor-chern-floor). No rational-base assumption is imposed, but the smooth-centre normalization and conductor hypotheses must be checked. This row does not cover an arbitrary vertically nonnormal Type III exceptional divisor.
+For the vertical row, the conductor margin gives $c_{E_*}\ge4(g-1)+\delta\ge-4$, including a singular centre and vertically nonnormal exceptional surface. For the horizontal row, the gluing theorem proves the smooth-centre double-cover formula $c_{E_*}=6g'-4g-2$, and Hurwitz gives the floor $-2$. The [complete numerical bridge](complete-type-iii-numerical-bridge.md#result) explains why these exhaust the generic types.
 
 Combining (9) with the first two rows gives, respectively,
 
@@ -161,24 +165,22 @@ r_E\le2+\frac{c_E+4}{2}.
 \tag{13}
 $$
 
-Both are exactly (2). An endpoint in the specified nonnormal conic class gives the slightly stronger path-dependent estimate $r_E\le c_E/2+3$.
+Both are exactly (2). A horizontal generic-$A_2$ endpoint gives the slightly stronger path-dependent estimate $r_E\le c_E/2+3$.
 
 ## Cube bound
 
-The endpoint formulas also imply
+The endpoint formulas in [the complete numerical bridge](complete-type-iii-numerical-bridge.md#result) give
 
 $$
-\boxed{-2c_{E_*}-3\le E_*^3\le9.}
+\boxed{E_*^3\le9,\qquad E_*^3\ge
+\begin{cases}
+-2c_{E_*}-3,&\text{type II or horizontal type III},\\
+-\dfrac{13}{2}c_{E_*}-18,&\text{vertical type III}.
+\end{cases}}
 \tag{14}
 $$
 
-For type II, $E_*^3=d\le9$ and $c_{E_*}=12-2d$, so $d+2c_{E_*}=24-3d\ge-3$. For normal type III, the formulas in the Chern-floor theorem give $E_*^3+2c_{E_*}=3\delta\ge0$. For the specified nonnormal conic type III case they give
-
-$$
-E_*^3+2c_{E_*}=3+9g'-12g\ge0:
-$$
-
-this is immediate for $g=0$, while $g'\ge2g-1$ gives the bound $6g-6\ge0$ for $g\ge1$. The upper cube bounds in the three cases are $9$, $8$ and $7$. Thus (14) allows arbitrary base genus within the stated endpoint class, not unrestricted nonnormality.
+For type II, $E_*^3=d\le9$ and $c_{E_*}=12-2d$, so $d+2c_{E_*}=24-3d\ge-3$. Horizontal type III has the stronger inequality $E_*^3+2c_{E_*}\ge0$. For vertical type III, its bound $-E_*^3\le\frac{13}{2}c_{E_*}+18(1-g)$ implies (14) because $g\ge0$. The upper cube bounds in these three cases are $9$, $7$ and $8$. The vertical inequality retains all conductor corrections.
 
 Expand the coefficients $n_{j,d}$ as repetitions and let the resulting positive integers be $u_i=d a_j$. Equations (7)–(8) and the cubic flop formula give
 
@@ -188,7 +190,7 @@ E_*^3-E^3=\sum_i u_i^3\le S^3.
 \tag{15}
 $$
 
-Put $m=c_E/2+3$. The prime floor and parity make $m$ a nonnegative integer, and $0\le S\le m$. For $m\ge2$, (14)–(15) yield
+Put $m=c_E/2+3$. The prime floor and parity make $m$ a nonnegative integer, and $0\le S\le m$. For a type-II or horizontal endpoint and $m\ge2$, (14)–(15) yield
 
 $$
 \begin{aligned}
@@ -207,18 +209,34 @@ m^3-S^3-4(m-S)
 =(m-S)(m^2+mS+S^2-4)\ge0.
 $$
 
-For $m=0,1$, the [negative-prime classification](negative-chern-prime-short-path.md#result) gives respectively $(c_E,E^3)=(-6,9),(-4,8)$, which satisfy the same bound. Since every negative flop increases the cube of $E$, (14) also gives the upper bound. Therefore
+For a vertical endpoint, its Chern floor gives $0\le S\le m-1$. Equations (14)–(15) instead give
 
 $$
-\boxed{9-\left(\frac{c_E}{2}+3\right)^3\le E^3\le9.}
+E^3\ge21-13m+13S-S^3.
+$$
+
+For $m\ge4$, the difference between this expression and $9-m^3$ is
+
+$$
+12+(m-S)(m^2+mS+S^2-13)\ge0.
+$$
+
+For $m=3$, checking the allowed integers $S=0,1,2$ gives the same lower bound. Finally the [complete negative-prime list](negative-chern-prime-short-path.md#result) gives cube $9$ when $m=0$, cube $8$ when $m=1$, and cubes in $\{-5,1,7\}$ when $m=2$. The new possible vertical triple $(-5,-2,-1)$ is why the old lower bound $1$ at $c_E=-2$ is not restored. Since every negative flop increases the cube of $E$, (14) also gives the upper bound. Therefore
+
+$$
+\boxed{E^3\le9,\qquad E^3\ge
+\begin{cases}
+-5,&c_E=-2,\\
+9-\left(\dfrac{c_E}{2}+3\right)^3,&c_E\ne-2.
+\end{cases}}
 \tag{17}
 $$
 
-The lower estimate uses the entire weighted Chern cost, not just the number of flops. It does not require an ordinary-flop or rational-base assumption, but does retain the endpoint hypothesis.
+The lower estimate uses the entire weighted Chern cost, not just the number of flops. It requires neither an ordinary-flop or rational-base assumption nor an endpoint normality hypothesis.
 
 ## Equality and effective support
 
-If equality holds in (2), every inequality contributing to (13) must be an equality. A point endpoint then has $E_*^3=9$, $k=r_E-1$, and $a_jN_j=1$ at every step. A curve endpoint must be normal with $E_*^3=8$, $k=r_E-2$, and again $a_jN_j=1$ at every step. Therefore $a_j=1$, $n_{j,1}=1$, and all other $n_{j,d}$ vanish. The cubic formula consequently gives, in either case,
+If equality holds in (2), every inequality contributing to (13) must be an equality. A point endpoint then has $E_*^3=9$, $k=r_E-1$, and $a_jN_j=1$ at every step. A curve endpoint has $c_{E_*}=-4$; the [equality case of the complete endpoint bound](complete-type-iii-numerical-bridge.md#negative-endpoint-and-the-remaining-numerical-possibility) forces it to be normal with $E_*^3=8$. Then $k=r_E-2$, and again $a_jN_j=1$ at every step. Therefore $a_j=1$, $n_{j,1}=1$, and all other $n_{j,d}$ vanish. The cubic formula consequently gives, in either case,
 
 $$
 \boxed{E^3=10-r_E,
@@ -237,7 +255,7 @@ D=\sum_{i=1}^s b_iE_i,
 \qquad [E_i]\notin\overline{\operatorname{Mov}}^1(X).
 $$
 
-Assume that each $E_i$ satisfies the endpoint hypothesis. Rank subadditivity and (2) then give
+Rank subadditivity and (2) give
 
 $$
 \boxed{\operatorname{rank}B_D
@@ -269,7 +287,7 @@ $$
 
 so $s$ is a positive integer. On $\ker\sigma$ the form $B_E$ is $-sQ$, which is negative definite, while $B_E(H,H)=6\rho s>0$. Consequently $B_E$ has signature $(1,\rho-1)$ and full rank $\rho$.
 
-For every nonmovable prime satisfying the endpoint hypothesis, (2) now gives
+For every nonmovable prime, (2) gives
 
 $$
 \boxed{\sigma(E)\ge
@@ -294,6 +312,6 @@ Q(E,E)
 \tag{22}
 $$
 
-This bound holds for every nonmovable prime satisfying the endpoint hypothesis, without first making the complex structure general. An application needing the estimate for all relevant primes must check that hypothesis for all of them or prove the estimate independently. The [geometric minimum-exclusion argument](wall-minimum-geometric-exclusion.md) also records a separate very-general rigid-prime derivation; its Type III input must be justified within its own scope after the source correction. The current note does not supply unrestricted endpoint coverage for that application.
+Here $c_E=12s>0$, so the corrected $c_E=-2$ alternative in (17) does not arise. Thus (22) holds for every nonmovable prime on the displayed model, without first making the complex structure general. It supplies the numerical prime bound used in [the geometric minimum-exclusion argument](wall-minimum-geometric-exclusion.md); the separate very-general and classification claims there retain their own hypotheses.
 
-The conditional conclusion is an actual geometric restriction on a possible realization. The rank-one correction identity (7), path estimate (9), and primitive endpoint rank bounds (10)–(11) do not use the disputed Chern classification and remain valid without the endpoint hypothesis. In particular, the absence of a primitive divisorial contraction on the displayed full-rank Wall model for $\rho\ge3$ still follows from those rank statements alone. The numerical prime bounds do not declare the Wall data unrealizable or bound all Calabi–Yau Picard numbers. A bound on $c_2(X)H$ also does not bound the Chern degree of the prime needed in (2).
+The conclusion is an actual geometric restriction on a possible realization. The rank-one correction identity (7), path estimate (9), and primitive endpoint rank bounds (10)–(11) use no endpoint normality classification. In particular, the absence of a primitive divisorial contraction on the displayed full-rank Wall model for $\rho\ge3$ still follows from those rank statements alone. The numerical prime bounds do not declare the Wall data unrealizable or bound all Calabi–Yau Picard numbers. A bound on $c_2(X)H$ also does not bound the Chern degree of the prime needed in (2).

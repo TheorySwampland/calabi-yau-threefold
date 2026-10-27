@@ -1,8 +1,8 @@
 # Rational boundary and a finite canonical divisor program
 
-Date: 2026-10-22. Scope corrected: 2026-10-27. Status: qualitative deduction restored by [the independent big-divisor and boundary-lattice proof](big-divisor-boundary-rationality.md), pending separate review. Rationality, nonvanishing and existence of a finite canonical program require no prime Chern floor. The numerical length bound below retains its floor hypothesis after the [Type III source correction](pseudoeffective-chern-flop-bound.md#the-prime-divisor-chern-floor). The original floor-dependent derivation is preserved in that numerical scope. No universal Hodge bound is asserted.
+Date: 2026-10-22. Scope corrected: 2026-10-27. Status: qualitative and quantitative deduction, pending separate review. Rationality, nonvanishing and existence of a finite canonical program have the independent [big-divisor and boundary-lattice proof](big-divisor-boundary-rationality.md). The [complete Type III numerical bridge](complete-type-iii-numerical-bridge.md#the-universal-prime-floor) now supplies the universal prime floor and restores the numerical length bound below. The numerical derivation keeps its floor dependence explicit. No universal Hodge bound is asserted.
 
-Continuation: the independent boundary proof also restores the qualitative conclusion of [uniform-sigma-lattice-fan.md](uniform-sigma-lattice-fan.md), which strengthens the common denominator below to discrete coefficient slopes and finite rational Zariski fans on rational polyhedral subcones. Its claimed bound on the number of lower-model steps by $\lfloor Q(c_2(X)+8H^2)h^*D/2\rfloor$ must likewise retain the floor input used to control the negative part. This divisorial fan does not control all small nef chambers.
+Continuation: the independent boundary proof also restores the qualitative conclusion of [uniform-sigma-lattice-fan.md](uniform-sigma-lattice-fan.md), which strengthens the common denominator below to discrete coefficient slopes and finite rational Zariski fans on rational polyhedral subcones. Its bound on the number of lower-model steps by $\lfloor Q(c_2(X)+8H^2)h^*D/2\rfloor$ also has its required prime-floor input from the new bridge. This divisorial fan does not control all small nef chambers.
 
 ## Result
 
@@ -14,7 +14,7 @@ $$
 
 with $X$ a smooth strict projective Calabi–Yau threefold. Let $D$ be any rational pseudoeffective divisor on $Y$. No effective representative, movable hypothesis, or initial nef certificate is assumed.
 
-For the numerical bound (4) only, impose the following **floor hypothesis**: on every smooth crepant source occurring in the directed programs considered below, each prime with positive coefficient in the pulled-back negative part, including every prime in an effective repair, has Chern degree at least $-6$. It suffices to assume $c_2(V)E\ge-6$ for every prime on every smooth flop model $V$ of $X$. A sufficient geometric endpoint condition for an individual prime is given in the [corrected floor note](pseudoeffective-chern-flop-bound.md#the-prime-divisor-chern-floor); a generic transverse $A_1$ or $A_2$ label alone does not supply it. Brown–Wemyss's singular-centre example invalidates the old unrestricted classification proof, but does not itself disprove the numerical floor.
+The numerical bound (4) uses the following **floor input**: on every smooth crepant source occurring in the directed programs considered below, each prime with positive coefficient in the pulled-back negative part, including every prime in an effective repair, has Chern degree at least $-6$. The [complete numerical bridge](complete-type-iii-numerical-bridge.md#the-universal-prime-floor) proves this for every prime on every smooth flop model. Its vertical and horizontal conductor arguments replace the failed unrestricted smooth-centre classification; the generic-$A_1$ centre may still be singular.
 
 **Canonical divisor-program theorem.** By [the independent boundary proof](big-divisor-boundary-rationality.md#result), there exists a finite choice of sequence of primitive projective $D$-negative divisorial contractions and small flops
 
@@ -25,7 +25,7 @@ $$
 
 through $\mathbf Q$-factorial canonical $K$-trivial threefolds, ending with a nef divisor $D_N$. Each model has a smooth projective crepant source $h_i:X_i\to Y_i$, with every $X_i$ obtained from $X$ by smooth flops. Under accepted numerical semiampleness, $D_N$ is semiample. The rational section ring is preserved along (1), and $D$ is rational-linearly equivalent to an effective rational divisor.
 
-Under the floor hypothesis, there is a bound on the number of lower steps depending on the initial smooth pullback and a common Cartier multiplier. Put
+Under the floor input, there is a bound on the number of lower steps depending on the initial smooth pullback and a common Cartier multiplier. Put
 
 $$
 L=h^*D,\qquad
@@ -44,7 +44,7 @@ Q=q_0I_\rho.
 \tag{3}
 $$
 
-Under the floor hypothesis, every sequence of actual strictly $D$-negative primitive steps in this category has
+Under the floor input, every sequence of actual strictly $D$-negative primitive steps in this category has
 
 $$
 \boxed{
@@ -54,7 +54,7 @@ N\le
 \tag{4}
 $$
 
-The independent qualitative proof gives, without the floor hypothesis,
+The independent qualitative proof gives, without the floor input,
 
 $$
 \boxed{Qa_j\in\mathbf Z_{\ge0}\quad\text{for every }j,}
@@ -67,13 +67,13 @@ If $D$ is closed movable on $Y$, no divisorial step occurs in (1). The restored 
 
 ## Input and invariant
 
-The original numerical proof below combines three ingredients. Its prime floor is now conditional. Qualitative termination and rationality instead follow from [big-divisor boundary rationality](big-divisor-boundary-rationality.md): finite BCHM programs give interior denominators, lattice convexity gives boundary denominators, and the rational smooth movable positive part gives nonvanishing before the ordinary effective-boundary program is run. The following derivation of the explicit step budget retains the floor hypothesis.
+The numerical proof below combines three ingredients. Its prime floor is now supplied by the complete numerical bridge. Qualitative termination and rationality instead follow from [big-divisor boundary rationality](big-divisor-boundary-rationality.md): finite BCHM programs give interior denominators, lattice convexity gives boundary denominators, and the rational smooth movable positive part gives nonvanishing before the ordinary effective-boundary program is run. The following derivation of the explicit step budget uses that established floor input.
 
-* The stated floor hypothesis gives $c_2(V)E\ge-6$ for the negative-part and repair primes actually used. The [corrected prime Chern-floor proof](pseudoeffective-chern-flop-bound.md#the-prime-divisor-chern-floor) verifies it for its specified endpoint class; it does not cover arbitrary vertically nonnormal Type III endpoints.
-* The [closed-movable Chern inequality](small-wall-nef-trace-production.md#nonnegative-chern-pairing-on-the-closed-movable-cone) gives $c_2(V)P\ge0$ for every real closed movable class. Together with the floor hypothesis on the support of $N_\sigma(A)$, this gives $\Lambda_V(A)\ge0$ for the pseudoeffective classes used here.
+* The [universal prime floor](complete-type-iii-numerical-bridge.md#the-universal-prime-floor) gives $c_2(V)E\ge-6$ for all negative-part and repair primes actually used, including vertically nonnormal Type III endpoints.
+* The [closed-movable Chern inequality](small-wall-nef-trace-production.md#nonnegative-chern-pairing-on-the-closed-movable-cone) gives $c_2(V)P\ge0$ for every real closed movable class. Together with the floor input on the support of $N_\sigma(A)$, this gives $\Lambda_V(A)\ge0$ for the pseudoeffective classes used here.
 * [Canonical-small-flop lifting](canonical-small-flop-lifting.md) supplies smooth crepant sources on both sides of every canonical small flop. Its section-algebra argument can direct the upper flops by the trace of a specified relatively ample target divisor.
 
-The second ingredient and the assumed floor imply the nonnegativity needed in (4):
+The second ingredient and the prime floor imply the nonnegativity needed in (4):
 
 $$
 \Lambda_V(A)
@@ -214,13 +214,13 @@ Consequently every nontrivial lower step has either a nonzero repair or at least
 
 ## Termination and existence of the next step
 
-The mass $s$ is nonnegative and decreases only at repairs. There can be at most $\lfloor Qs(L)\rfloor$ nonzero repairs. Under the floor hypothesis, the quantity $\Lambda$ is nonnegative by (6), does not increase at repairs, and decreases by at least $2/Q$ at every strictly negative upper flop. There can therefore be at most $\lfloor Q\Lambda_X(L)/2\rfloor$ such upper flops. The preceding paragraph proves the lower-step bound (4).
+The mass $s$ is nonnegative and decreases only at repairs. There can be at most $\lfloor Qs(L)\rfloor$ nonzero repairs. Under the floor input, the quantity $\Lambda$ is nonnegative by (6), does not increase at repairs, and decreases by at least $2/Q$ at every strictly negative upper flop. There can therefore be at most $\lfloor Q\Lambda_X(L)/2\rfloor$ such upper flops. The preceding paragraph proves the lower-step bound (4).
 
 It remains to verify that the program can advance whenever the current $D_i$ is not nef. Choose a curve of negative $D_i$-degree and a small rational ample perturbation $D_i+\epsilon H$ still negative on that curve. This is a big rational class, so a sufficiently small effective representative gives a klt boundary. Its cone and contraction theorem supplies a negative primitive extremal ray. The ray is also $D_i$-negative, since $H$ is ample.
 
 Pseudoeffectivity excludes a fiber-type contraction. A divisorial step has a $\mathbf Q$-factorial canonical target with compatible zero canonical divisor, and its smooth crepant source is obtained by composition. A small step has the usual klt flip; because the underlying canonical class is zero, this is a canonical flop. Relative Picard number one makes the strict transform of $D_i$ ample on the flipped side. Its smooth crepant lift exists by the cited lifting theorem.
 
-Thus another step exists until nefness is reached. Under the floor hypothesis, bound (4) prevents an infinite choice of steps. Without that hypothesis, existence of a finite choice is supplied by the independent boundary proof rather than this numerical argument. This argument does not assume that $D$ was already a log boundary; the big boundaries are used only to produce the individual actual contractions.
+Thus another step exists until nefness is reached. The established floor input and bound (4) prevent an infinite choice of strictly negative steps. The independent boundary proof supplies existence of a finite choice without using this numerical argument. This argument does not assume that $D$ was already a log boundary; the big boundaries are used only to produce the individual actual contractions.
 
 ## Semiampleness and rationality
 
@@ -259,4 +259,4 @@ The independent denominator theorem excludes irrational exceptional $\sigma$ coe
 
 More generally, suppose the original smooth nonfibered $X$ has rational polyhedral closed pseudoeffective cone. Small maps preserve that cone, and the pushforward of a rational polyhedral cone under a crepant divisorial morphism is rational polyhedral. The pushforward equals the target pseudoeffective cone: one inclusion follows from pushforward of effective approximations, and the other from pullback of pseudoeffective classes. Its optimal canonical endpoint is consequently rank one by the restored qualitative theorem.
 
-Neither (15) nor this rank-one reduction supplies a uniform polarization or bounds the geometry of all rank-one canonical targets. The independent proof restores rational nonvanishing and a finite terminating choice for each rational pseudoeffective divisor, but not the Chern-based numerical budget (4), a universal prime floor, or an absolute Hodge bound.
+Neither (15) nor this rank-one reduction supplies a uniform polarization or bounds the geometry of all rank-one canonical targets. The independent proof supplies rational nonvanishing and a finite terminating choice for each rational pseudoeffective divisor. The new conductor bridge separately supplies the prime floor and numerical budget (4). Neither supplies an absolute Hodge bound.

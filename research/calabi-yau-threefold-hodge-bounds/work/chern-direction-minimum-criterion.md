@@ -1,6 +1,6 @@
 # A Chern direction for a minimum selector
 
-Date: 2026-10-25. Scope corrected: 2026-10-27. Status: a geometric restriction criterion and a conditional integral competing-class test, pending separate mathematical review. The direct mixed-intersection criterion remains independent of the prime Chern floor. Its specialization to the distinguished Chern direction requires the explicit floor hypothesis below; the unrestricted floor is not established after [the Type III source correction](pseudoeffective-chern-flop-bound.md#the-prime-divisor-chern-floor). The positive-cube hypothesis is also retained.
+Date: 2026-10-25. Scope corrected: 2026-10-27. Status: a geometric restriction criterion and an integral competing-class test, pending separate mathematical review. The direct mixed-intersection criterion remains independent of the prime Chern floor. Its specialization to the distinguished Chern direction is restored by the [universal prime floor](complete-type-iii-numerical-bridge.md#the-universal-prime-floor). The integral-candidate and positive-cube hypotheses remain.
 
 ## Result
 
@@ -10,13 +10,13 @@ $$
 H^2E>0\qquad\text{for every prime divisor }E\subset X.
 $$
 
-For the Chern-direction test, assume in addition the current-model floor
+For the Chern-direction test, use the current-model floor
 
 $$
 (\mathrm{PF}_X)\qquad c_2(X)E\ge-6\quad\text{for every prime divisor }E\subset X.
 $$
 
-Only this model is used; no floor on other flop models is needed. The [corrected floor proof](pseudoeffective-chern-flop-bound.md#the-prime-divisor-chern-floor) supplies sufficient endpoint conditions for a prime, but does not prove $(\mathrm{PF}_X)$ without restriction. A generic transverse $A_1$ or $A_2$ label is not a substitute for those conditions. The independent geometric criterion (4)–(9) below assumes its mixed inequality directly and remains valid without $(\mathrm{PF}_X)$.
+The [complete numerical bridge](complete-type-iii-numerical-bridge.md#the-universal-prime-floor) proves $(\mathrm{PF}_X)$ for every smooth source. The argument here only uses the chosen model. The independent geometric criterion (4)–(9) below assumes its mixed inequality directly.
 
 Put
 
@@ -303,4 +303,4 @@ $$
 
 Every point of the open segment from $H$ to $K$ has the uniform mixed positivity in (10). The proof converts that actual effective-divisor information into nefness on a general surface and then into sections of the integral candidate itself.
 
-Once $(\mathrm{PF}_X)$, or the required mixed margin by another argument, is available, the remaining task is to produce a nontrivial integral point on this segment with positive surface square, positive cube, and Euler characteristic at least two. The bound on $c/V$ alone does not supply such a point or control $U^3$. Without the floor, the mixed margin (10) is an additional unresolved geometric requirement. If $c_2=(c/V)H^2$, then $U=0$ and this construction gives no alternative class. The direct criterion (4)–(9), the rational inverse $F$, and the intersection identities (11) survive this scope correction independently.
+The universal floor supplies the mixed margin (10). The remaining task is to produce a nontrivial integral point on this segment with positive surface square, positive cube, and Euler characteristic at least two. The bound on $c/V$ alone does not supply such a point or control $U^3$. If $c_2=(c/V)H^2$, then $U=0$ and this construction gives no alternative class. The direct criterion (4)–(9), the rational inverse $F$, and the intersection identities (11) survive this scope correction independently.
