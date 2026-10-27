@@ -1,6 +1,6 @@
 # Chern-null polyhedral reduction
 
-Date: 2026-10-13. Scope updated: 2026-10-27. The complete Type III numerical bridge restores divisorial-wall finiteness on a nonfibred threefold through the effective-nef-sum theorem. With no small contraction, the finite-hyperplane reduction then proves rational polyhedrality. Rationality remains distinct from effectivity. The deductions are pending independent review; no literature priority is asserted.
+Date: 2026-10-13. Scope updated: 2026-10-27. The complete Type III numerical bridge restores divisorial-wall finiteness on a nonfibred threefold through the effective-nef-sum theorem. With no small contraction, the finite-hyperplane reduction proves rational polyhedrality. The previously recorded [paired-prime elimination](chern-null-paired-elimination.md) then closes the high-rank branch; the rational Chern-null ray below is an intermediate contradiction setup, not a remaining case. The deductions are pending independent review; no literature priority is asserted.
 
 ## Result
 
@@ -36,7 +36,7 @@ H^0(X,\mathcal O_X(mD))=0\quad(m>0)
 \tag{3}
 \]
 
-after making $D$ Cartier. In particular, the high-rank nonfibred residual with no small contraction is a rational Chern-null non-effective divisor. The numerical bridge removes the former additional infinite-nonnormal-family alternative.
+after making $D$ Cartier. These are intermediate consequences of assuming nonfibredness. The nonbig-facet argument and the previously recorded paired-prime elimination, applied below, make that assumption impossible when $\rho(X)>40$. Thus a smooth simply connected projective Calabi–Yau threefold with $\rho(X)>40$ and no small extremal contraction admits a proper algebraic fibration, without a strict-Chern-positivity assumption.
 
 For $\rho(X)>36$, the whole Chern-null face
 
@@ -45,7 +45,7 @@ Z=C\cap c^\perp
 \tag{4}
 \]
 
-is nonbig. Thus, when $\rho(X)>40$ and $e(X)<0$, $Z$ is exactly one rational ray and every nonzero class on it has numerical dimension one. This last assertion uses the numerical-dimension-two deduction in [exceptional-surface.md](exceptional-surface.md). It does not prove effectivity of that ray.
+is nonbig. Thus, in the intermediate contradiction setup with $\rho(X)>40$ and $e(X)<0$, $Z$ is exactly one rational ray and every nonzero class on it has numerical dimension one. This assertion uses the numerical-dimension-two deduction in [exceptional-surface.md](exceptional-surface.md). It does not prove effectivity of that ray; the final paired-prime elimination excludes the setup itself and does not require $e(X)<0$.
 
 ## Input and scope
 
@@ -116,18 +116,18 @@ HD_1D_2>0,\qquad H(D_1+D_2)^2>0.
 
 Their sum is nef, Chern-null, and nonbig, so it has numerical dimension two, a contradiction. Therefore $\dim Z=1$. Nonzero $Z$ was supplied by the rank-$40$ theorem, proving the asserted unique rational numerical-dimension-one ray. All other nonzero nef classes are big, because any nonbig class has zero Chern pairing by (7).
 
-## Remaining issue
+## Completion of the high-rank branch
 
-This proof derives the finite-polyhedral hypothesis in the rank-$40$ rationality conclusion from nonfibredness, absence of small contractions, and the complete numerical bridge. It does not convert the resulting rational divisor into an effective one. Even after polyhedrality, a rational nef ray of numerical dimension one and Chern degree zero need not be treated as semiample without a further theorem or an effective representative.
+The finite-hyperplane proof derives rational polyhedrality from nonfibredness, absence of small contractions, and the complete numerical bridge. Rationality alone does not convert the resulting divisor into an effective one. The further argument is the already recorded [paired-prime elimination](chern-null-paired-elimination.md), whose finite-cone theorem uses Chern localization, prime/ray incidence, and divisorial induction. It does not use an exhaustive smooth-centre classification, normality of every exceptional prime, or the former unrestricted conic cube formula.
 
-At $\rho>36$, the whole possible defect is the nonbig rational face $Z$. At negative Euler characteristic and $\rho>40$, it is a single rational square-zero ray. The associated line bundles satisfy $\chi(X,\mathcal O_X(mD))=0$ for every $m$, so Riemann–Roch alone has no positive Euler term from which to extract a section. Neither the finite cone description nor Gordan's lemma supplies that missing section.
+At $\rho>36$, the possible extra dual ray in (2) is supported by the nonbig face $Z$. The [nonbig-facet theorem](chern-null-facet-fibration.md) excludes $Z$ being a facet on a nonfibred $X$. Hence $c\ge0$ is redundant in (1), and every extremal ray of the Mori cone is an actual primitive divisorial contraction. This verifies the initial hypothesis of the finite-cone paired-prime theorem.
 
-The further [nonbig-facet argument](chern-null-facet-fibration.md) treats a higher-dimensional boundary case: under its stated hypotheses, a nonbig facet yields an effective nef divisor by a Perron–Frobenius combination of exceptional divisors and hence a fibration. This forces $Z$ to have codimension at least two in the present high-rank nonfibred branch, but still leaves smaller faces and the single square-zero ray described above.
+That theorem proves that every nonzero nef class is big: its inherited restriction makes a hypothetical nonbig face without a repeated prime produce an effective nef nonbig divisor by Perron–Frobenius. It then proves that every proper two-dimensional Mori face is big and contracts a globally unique neighbouring prime while preserving a chosen repeated-prime pair. The induction reaches the impossible rank-two configuration. Its use of the original smooth source and of big supporting classes is explicit in the recorded proof.
 
-That note also proves that a reducible intersection cubic, rational polyhedral nef cone, and absence of small contractions force a fibration when $\rho\ge4$. Therefore the present nonfibred, no-small-contraction branch with $\rho\ge19$ has an irreducible intersection cubic. This removes the earlier global strict-Chern-positivity assumption from the reducible-cubic exclusion: the new step is the finite cone description, followed by an effective nef sum of its exceptional divisors.
+For $\rho>40$, the resulting absence of a nonzero nef cubic-zero class contradicts Nikulin–Shokurov's rank theorem. Thus the high-rank no-small-contraction branch is closed. This restores the deduction already recorded in the paired-prime note; the new numerical bridge repairs its former finite-wall dependency. No general numerical-dimension-one semiampleness statement is inferred.
 
-The [active-facet calculation](chern-null-active-facet.md) further confines each rational Chern-null extremal nef ray. Orbifold Chern localization makes every incident exceptional prime numerically trivial for its divisor $D$. If $r=\operatorname{rank}q_D$, non-effectivity then requires at least $r$ exceptional primes with two distinct type-III rulings when $\nu(D)=1$, or at least $r-1$ when $\nu(D)=2$. These primes are integral Gorenstein del Pezzo surfaces of degree $1,2,4$, or $8$; normality requires the additional hypothesis in that calculation and is not automatic for an arbitrary pair. The same count gives $r\le\lfloor(\rho-1)/2\rfloor$ in numerical dimension one and $r\le\lfloor(\rho+1)/2\rfloor$ in numerical dimension two. Thus the remaining negative-Euler ray requires a definite exceptional configuration in addition to its square-zero and Chern-null equations. Contracting a paired ruling surface creates a small contraction on an intermediate singular model, so absence of small contractions on the original $X$ does not remove it.
+The [active-facet calculation](chern-null-active-facet.md) remains a useful intermediate description: Chern localization makes every incident exceptional prime numerically trivial for $D$, and non-effectivity forces repeated type-III rulings. The final induction contracts primes outside a preserved pair. It does not contract one ruling of that pair and assume the intermediate model has no small contractions; that operation can create small curves. Nor does the induction need the normality or smoothing of the paired surface.
 
-A source distinction matters for any further attempt to eliminate a prime exceptional divisor supporting two divisorial rays. In [Nikulin–Shokurov, the proof of Lemma 1.3.4, PDF p. 13](https://arxiv.org/pdf/alg-geom/9401010v2#page=13), the inequality needed to eliminate such a configuration uses that every face has Kodaira dimension three. Absence of a proper fibration does not establish this for a noncontractible face supported by a non-effective nef divisor. The printed wording of Basic Theorem 1.3.2 should therefore not be used here as a shortcut across that gap. This note uses the rational-null conclusion of Theorem 0.1′, whose finite-polyhedral hypothesis has been verified, and does not assert that every face is contractible. The source does explicitly put smooth Calabi–Yau threefolds in its class LT in §4.1; failure to check the null face, rather than failure of that class membership, is the unresolved point in this proposed shortcut.
+The source distinction is retained precisely. The proof of [Nikulin–Shokurov, Lemma 1.3.4](https://arxiv.org/pdf/alg-geom/9401010v2#page=13) needs bigness for the two-dimensional faces used in its intersection comparison. The [recorded neighbour argument](chern-null-paired-elimination.md#the-repaired-paired-ray-neighbour) supplies those faces by its preceding lemma, rather than assuming every face is big from nonfibredness. Definition 1.3.1 and §4.1 preserve class LT under the divisorial contractions used there, without an exceptional-normality hypothesis. The broader small-contraction and bounded-Picard-rank moduli branches remain outside this conclusion.
 
 Status: complete deduction as written, conditional on the cited research-unit results and pending independent review. No commit or forum communication was made.
