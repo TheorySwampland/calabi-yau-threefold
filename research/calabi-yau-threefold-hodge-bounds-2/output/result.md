@@ -1,6 +1,6 @@
 # General Hodge bound and the remaining selection problem
 
-Date: 2026-10-28. Status: **the unrestricted proposition remains unresolved**. The current general reduction uses the intrinsic extraction support of a finite subfield, or the Kodaira dimension of its normal closure. The initial norm-sign and log-smoothness restrictions have been removed. A second route controls which nodal relations a simultaneous coalescence can absorb. The new derivations await separate mathematical review. No counterexample to the specified proposition has been constructed.
+Date: 2026-10-28. Status: **the unrestricted proposition remains unresolved**. The current results identify extraction and normal-closure obstructions as divisors on the smooth Calabi–Yau source, give an exact fibration criterion, and distinguish sufficient selected-cover bounds from a false bound for arbitrary closures. The new derivations await separate mathematical review. No counterexample to the stated Hodge-bound proposition has been constructed.
 
 ## Target and authority
 
@@ -12,125 +12,137 @@ $$
 
 for every smooth connected complex projective threefold with $K_X\simeq\mathcal O_X$ and $H^1(X,\mathcal O_X)=H^2(X,\mathcal O_X)=0$. No polarization, degree, fibration, or fundamental-group bound is an input.
 
-[ENTRY.md](../ENTRY.md) was read in full. The supplied papers are used directly under the authority and exact hypotheses specified in [input/README.md](../input/README.md). The prior unit and research-cache attempt retain their recorded evidence status; they are read-only inputs, and their old pauses and route restrictions do not govern this unit.
+[ENTRY.md](../ENTRY.md) and [input/README.md](../input/README.md) govern the research. The three supplied papers are adopted directly under their original hypotheses; their accepted conclusions are not independently audited here. The prior unit and research-cache attempt retain their recorded evidence status. Actual semiampleness of rational nef divisors and the sufficiency of bounded minimum integral movable volume are inherited reductions, not new resolutions of the problem.
 
-The old unit already used the identical numerical-semiampleness input. Consequently, actual semiampleness of rational nef divisors and the sufficiency of bounded minimum movable volume are inherited reductions, not new resolutions of the question.
+## Intrinsic extraction on the smooth source
 
-## Nonbig extraction support
+Put $F=\mathbf C(X)$ and choose a finite subfield $K\subset F$, of degree $e=[F:K]$. On a smooth projective model $S$ of $K$, let $E_S$ be the reduced union of images of normalization primes whose centres on $X$ have codimension at least two. Every exceptional sheet is included, even over a target divisor with zero or positive canonical norm coefficient.
 
-[extraction-support-bound.md](../work/extraction-support-bound.md) strengthens the first batch's [norm-boundary criterion](../work/volume-reduction.md). For a dominant rational map $X\dashrightarrow S$ of finite degree $e$, normalize the smooth projective target in $\mathbf C(X)$ and let $E_S$ be the reduced union of images of all normalization primes whose centres on $X$ have codimension at least two. Mixed sheets and images with zero or positive norm coefficients are included.
-
-The new theorem gives two alternatives.
-
-* If $\kappa(S,E_S)$ is one or two, $X$ has a smooth fibred flop model. No degree bound or rational connectedness of $S$ is needed.
-* For fixed $M$, if $e\le M$, $S$ is rationally connected, and $E_S$ is nonbig, the integral movable-volume minimum and both Hodge numbers are uniformly bounded in terms of $M$.
-
-There is no initial normal-crossing assumption. After resolving the target, take $F$ to be the strict transform of $E_S$ plus every target-exceptional divisor. Then $\kappa(F)=\kappa(E_S)$. For the signed norm boundary $\Gamma$, set
+[Finite target saturation](../work/extraction-production.md) represents every source prime divisorially on one smooth target $S_*$. It attains
 
 $$
-B=\Gamma^++\frac{F}{2e},\qquad
-N=\Gamma^-+\frac{F}{2e}.
-$$
-
-The pair is uniformly $1/(2M)$-lc, $K+B\sim_{\mathbf Q}N$, and $N$ has exactly the support $F$. The supplied MMP and abundance contract all of $F$ in Iitaka dimension zero. Existing boundedness of rationally connected log Calabi–Yau targets and equality of transferred section rings then give bounded integral movable volume. In positive nonmaximal Iitaka dimension, every omitted normalization prime becomes vertical over the semiample base. Horizontal prime inequalities force section functions to be constant on the proper generic fibre, producing a fibred smooth flop model.
-
-Thus neither the size of the extraction support nor the sign of its norm coefficient needs a separate bound. Producing a suitable bounded-degree map remains an unresolved requirement.
-
-## A finite target-selection procedure
-
-[extraction-production.md](../work/extraction-production.md) makes the target-model issue intrinsic. For a fixed subfield $K\subset\mathbf C(X)$, extract on the target the restricted valuations of the finitely many source divisors that it contracts. The resulting smooth target $S_*$ has every source prime represented divisorially and attains
-
-$$
-\boxed{\kappa_{\rm exc}(X/K)
+\kappa_{\mathrm{exc}}(X/K)
 =\min_{S'}\kappa(S',E_{S'})
-=\kappa(S_*,E_{S_*}).}
+=\kappa(S_*,E_{S_*}),
 $$
 
-The minimum ranges over all smooth projective models of the same field $K$. Every higher target preserves this value. Consequently big extraction support on a saturated target cannot be repaired by any birational change of the target; changing the subfield remains a possible operation.
+and every higher target preserves this value. Thus changing the target model cannot remove intrinsic bigness for a fixed subfield.
 
-A smaller finite extraction list suffices for the minimum. Only target valuations whose every extension is represented on $X$ can improve it. On a log-smooth norm model these are among monomial valuations over positive-boundary strata with primitive weights summing to at most $e$. If $s_2,s_3$ count its codimension-two and codimension-three strata, there are at most $s_2\binom e2+s_3\binom e3$ candidates. This count depends on the actual boundary; it is not a uniform bound on all sources.
-
-The map-production problem is therefore to find a rationally connected subfield of uniformly bounded degree with $\kappa_{\rm exc}<3$. It no longer includes an open-ended search over smooth models of a fixed subfield.
-
-## Normal closure and the remaining general-type branch
-
-[non-general-type-normal-closure.md](../work/non-general-type-normal-closure.md) gives a second criterion. Let $L$ be the normal closure of $\mathbf C(X)/K$. A smooth projective model of $L$ has nonnegative Kodaira dimension because it carries the pulled-back source volume form.
-
-* If $\kappa(L)$ is one or two, $X$ has a fibred smooth flop model. More generally this holds for any finite Galois extension $L/\mathbf C(X)$ with either of those Kodaira dimensions.
-* If $\kappa(L)=0$, the degree $[\mathbf C(X):K]$ is bounded, and $K$ has a rationally connected model, the source Hodge numbers and integral movable-volume minimum are uniformly bounded.
-
-The normal closure may be divisorially ramified over the original source. The proof constructs a regular finite-group good model using the supplied ordinary pair MMP on its quotient. On this model the source volume form vanishes only vertically over the canonical base; a horizontal valuation satisfies
+[The source-boundary theorem](../work/big-extraction-geometry.md) defines $D_{\mathrm{mix}}\subset X$ as the reduced union of source prime divisors whose restricted $K$-valuation also has an extension exceptional over $X$. It proves
 
 $$
-\operatorname{ord}\Omega=rA_X(v)-1=0,
+\boxed{\kappa_{\mathrm{exc}}(X/K)=\kappa(X,D_{\mathrm{mix}}).}
 $$
 
-so it is unramified and represented on $X$. This supplies the fibration in positive nonmaximal Kodaira dimension. At Kodaira dimension zero the form has zero divisor everywhere, and the bounded rationally connected quotient yields an integral movable divisor on $X$.
+The proof identifies the ring of regular functions on $X\setminus D_{\mathrm{mix}}$ with the integral closure of the corresponding ring on $S_*\setminus E_{S_*}$. Every component of $D_{\mathrm{mix}}$ maps with degree at most $e-1$ to an uniruled surface; the source component need not itself be uniruled. Purely exceptional target support contributes no source component.
 
-On a source-saturated target, the product of all conjugate volume forms dominates a positive multiple of the full pullback of $E_{S_*}$. Hence
+The [full extraction-support criterion](../work/extraction-support-bound.md) now has an intrinsic source formulation.
 
-$$
-\boxed{\kappa_{\rm exc}(X/K)\le\kappa(L).}
-$$
+* If $\kappa(X,D_{\mathrm{mix}})$ is one or two, $X$ has a fibred smooth flop model. No bound on $e$ or rational connectedness of $K$ is needed.
+* For fixed $M$, if $e\le M$, $K$ has a rationally connected model, and $D_{\mathrm{mix}}$ is nonbig, the minimum integral movable volume and both Hodge numbers are uniformly bounded in terms of $M$.
 
-The intrinsic big-extraction branch therefore has general-type normal closure. The converse is not asserted. No uniform bound for the canonical volume of that general-type closure has been obtained, and no suitable bounded-degree subfield has been constructed for every $X$.
+No initial normal-crossing condition or norm-sign assumption is required. A weighted covering-curve intersection criterion gives a geometric sufficient condition for nonbigness of $D_{\mathrm{mix}}$, but those inequalities are not known universally.
 
-## A restriction on coalescing nodal circuits
+## Galois branch support
 
-[cone-topology.md](../work/cone-topology.md) gives a new consequence of the inherited local estimate $\mu\ge n^2$ for an isolated cDV singularity admitting a smooth small resolution.
-
-Suppose a smooth proper family of resolved threefolds carries small contractions in which $N$ nearby ordinary nodes, with exceptional-class rank $R$, coalesce into $s$ isolated cDV clusters. Require disjoint controlled Milnor neighbourhoods, topologically trivial smooth resolved neighbourhoods, and no entering or escaping singularities. Then
+Let $L/F$ be any finite Galois extension, and let $B_L\subset X$ be the reduced divisorial branch support of the finite normalization of $X$ in $L$. [The branch-support theorem](../work/orbifold-tensor-descent.md) proves
 
 $$
-\boxed{s\ge\left\lceil\frac{R^2}{2N-R}\right\rceil.}
+\boxed{\kappa(L)=\kappa(X,B_L).}
 $$
 
-If the node classes form a circuit, meaning that their only relation has full support, and $R\ge3$, every central cluster must remain a single ordinary node. A nonnodal cluster would create a relation supported on a proper subset, or would contain the whole circuit and violate the displayed inequality.
-
-Thus controlled coalescence cannot convert a high-rank circuit into nonnodal local complexity while retaining a smooth simultaneous small resolution. Other changes of contraction, singular resolved fibres, new singularities, and divisorial transitions remain outside this obstruction.
-
-The stronger nonnodal transition budget $r-r_0\le2g$ was already proved in the old unit, where $r$ is the Picard loss, $g$ the gain in $h^{2,1}$, and $r_0$ the node-curve rank. It is credited and reused. The old bounded-algebraic-endpoint theorem already handles arbitrary node ranks for its allowed backward transition closure; the unrestricted missing step there is reaching such an endpoint.
-
-[circuit-relation-budget.md](../work/circuit-relation-budget.md) now identifies the exact conversion of relations:
+Here $\kappa(L)$ means the Kodaira dimension of a smooth projective model, and $\kappa(X,0)=0$. The assertion allows singular branch divisors and noncanonical finite normalizations. If $B_L\ne0$, $d=[L:F]$, and $t=\operatorname{lct}(X,B_L)$, it also proves
 
 $$
-0\longrightarrow\bigoplus_iK_i\longrightarrow K
-\longrightarrow K_{\rm cent}\longrightarrow0.
+\boxed{
+d(t/2)^3\operatorname{vol}_X(B_L)
+\le\operatorname{vol}(L)
+\le d\operatorname{vol}_X(B_L).
+}
 $$
 
-For nodal smoothing gain $q=\dim K$, put $F(q)=q+\lfloor(1+\sqrt{1+8q})/2\rfloor$. Every absorbed local relation is generated by relations supported on at most $F(q)$ nodes; the quotient by all such short-support relations survives centrally. Enlarging a rank-$R\ge3$ circuit and moving every original node into nonnodal clusters requires at least $\lceil(R+1)/2\rceil$ additional independent relations. Adding independent nodes does not suffice. This constrains the proposed production mechanism without proving universal relation generation or bounded endpoint reachability.
+The positive threshold $t$ belongs to the chosen branch divisor; no uniform lower bound is asserted.
 
-## A direct estimate from an integral polarization
-
-[global-boundedness.md](../work/global-boundedness.md) proves that a normally generated very ample divisor $A$ of degree $d=A^3$ satisfies
+When $L/K$ is the normal closure of $F/K$, the earlier [normal-closure comparison](../work/non-general-type-normal-closure.md) combines with the two source identities to give
 
 $$
-h^{1,1}(X)\le9d+30,
+\boxed{
+\kappa(X,D_{\mathrm{mix}})
+\le\kappa(L)
+=\kappa(X,B_L).
+}
+$$
+
+The inequality is one-sided. Big extraction forces a general-type closure, but a general-type closure need not have big extraction support.
+
+If $\kappa(L)=1$ or $2$, the same earlier theorem gives a fibred smooth flop model of $X$ for any finite Galois extension $L/F$, without a degree bound or lower rationally connected quotient. If $\kappa(L)=0$, a bounded-degree rationally connected subfield gives bounded source Hodge numbers and integral movable volume. The remaining closure branch is exactly big $B_L$.
+
+## Selected canonical volume and its limitation
+
+[The normalized-volume theorem](../work/normal-closure-volume.md) gives a sufficient criterion in the general-type branch. If one can choose for every source a finite Galois general-type extension $L/F$ with
+
+$$
+\boxed{\frac{\operatorname{vol}(L)}{[L:F]}\le V}
+$$
+
+for one uniform $V$, then the sources are birationally bounded and hence Hodge bounded. This implication needs neither a bound on $[L:F]$ nor a further rationally connected quotient. It follows from bounded birational plurilogcanonical systems for smooth global quotients and the inherited bounded-birational-model theorem for strict Calabi–Yau threefolds.
+
+For this source class, existence of such selected covers is equivalent to birational boundedness; degree-two covers suffice in the converse. This is a stronger target than the original Hodge-number bound. No equivalence with Hodge boundedness is claimed.
+
+The same note proves that degree alone cannot control every closure. There is one fixed smooth strict projective Calabi–Yau threefold $X$ and rational subfields $K_m\subset F$ with
+
+$$
+[F:K_m]=4,\qquad
+\operatorname{Gal}(L_m/K_m)=D_8,\qquad
+[L_m:F]=2,
 \qquad
-h^{2,1}(X)\le\binom{d+7}{5}(25d+15).
+\operatorname{vol}(L_m)\longrightarrow\infty,
 $$
 
-The argument combines Riemann–Roch, a smooth hyperplane section, regularity of the ideal sheaf, and the normal sequence. It needs no separate Chern-number bound. A fixed multiple $6144H$ of any ample Cartier divisor $H$ is very ample and normally generated by the stated effective base-point-free and regularity arguments, giving the explicit sufficient estimate
+where $D_8$ has order eight and $L_m$ is the normal closure. The construction varies rational maps from the fixed source and bounds the actual smooth canonical volume from below; it does not use the uncorrected ramification cube of a singular normalization.
+
+Thus fixed degree, bounded Galois group, and fixed source Hodge numbers do not bound arbitrary closure volumes. The fixed source already has a degree-two map to the rational threefold $(\mathbf P^1)^3$ and is fibred. The counterfamily therefore leaves open selecting minimum-degree or otherwise optimized maps, particularly in the nonfibred residual class; it does not prove that degree minimization succeeds. It is not a counterexample to the original proposition.
+
+## Exact trace of a rational fibration
+
+[The section-field theorem](../work/horizontal-surface-production.md) treats an actual rational map $X\dashrightarrow T$ with $1\le t=\dim T\le2$. Take a smooth graph resolution $a:W\to X$, its connected Stein fibration $g:W\to T$, and a very ample Cartier divisor $H$ on the base. Let
 
 $$
-h^{1,1}(X)+h^{2,1}(X)
-\le\Psi(6144^3H^3),
+D=a_*g^*H,\qquad Y=W_\eta,
+$$
+
+and let $R\subset Y$ be the reduced restriction of all horizontal $a$-exceptional primes. The integral divisor $D$ is movable, and its section field satisfies
+
+$$
+\boxed{
+I(D)=\operatorname{Frac}\bigcup_{m\ge0}H^0(Y,mR),
 \qquad
-\Psi(d)=9d+30+\binom{d+7}{5}(25d+15).
+\kappa(X,D)=t+\kappa(Y).
+}
 $$
 
-The degree remains an input. No uniform upper bound for a selected integral ample or movable volume has been obtained. Rescaling a rational class to small volume does not supply that missing integral bound.
+The equality uses all source divisorial inequalities on a genuine graph resolution and needs no finite-generation assumption on the pole algebra. If $t+\kappa(Y)<3$, the supplied MMP and abundance produce a fibred smooth flop model, hence a uniformly Hodge-bounded source.
 
-## Nef and automorphism reduction
+For a curve base, generic surface Kodaira dimension zero or one yields respectively a surface or genus-one fibration after flops; generic surface general type makes $D$ big. For a surface base, a genus-one generic curve gives the bounded fibred sector, whereas genus at least two makes $D$ big. A weighted valence condition on the actual generic-surface canonical support produces the nongeneral-type branch in a geometric subcase. Neither that condition nor a suitable rational fibration has been produced for every source.
 
-[nef-reduction.md](../work/nef-reduction.md) consolidates the bounded rational-nef and $c_2$-null sectors, with provenance distinguished from the current deductions. It also shows how an infinite-order automorphism of spectral radius one produces an integral nef class with zero cube, and how an infinite automorphism group in Picard number at most three gives a rational point in the nef $c_2$-null face. These classes lie in the already bounded fibred or classified birational $c_2$-contraction sector.
+## Supporting mechanism
 
-Outside those sectors, any remaining nef $c_2$-null face is cube-zero, contains no nonzero effective real class, and has irrational linear span. A real cube-zero class furnished by a high-Picard theorem is not automatically rational. The Picard-one case has no nonzero nonbig nef class at all and remains a central part of the problem.
+The [completed route synthesis](../work/team-route.md) records precise hypotheses, provenance, and limits of the supporting deductions.
 
-## Next general step
+* Atomic projections with bounded degree and sufficiently small linear spans of extraction surfaces have rigid whole extraction support. The actual weighted parameter map has extraction dimension zero but degree exactly $4H^3$, so its degree condition remains circular.
+* Favorable Galois rational maps specialize from geometric generic to special fibres in smooth strict Calabi–Yau families with finite fundamental group. Controlled map deformations preserve extraction dimension; arbitrary source deformations are not covered.
+* An actual hyperelliptic rational curve fibration produces a degree-two Galois rationally connected map and a uniform Hodge bound independent of genus. An arbitrary low-gonality covering family still needs a descent argument.
+* Bounded logarithmic complexity of suitable compact smoothing families, together with terminal Hodge bounds, bounds entire small cDV transition chains. Uniform completion and endpoint reachability are additional unresolved inputs.
+* Exceptional-divisor cancellation reduces direct Hodge transfer to invariant intersection cohomology and specified source-contracted divisors. It supplies no uniform bound for those data.
 
-The highest-value continuation is to construct a rationally connected subfield of uniformly bounded degree with nonbig intrinsic extraction support, or control the remaining big-support/general-type-normal-closure case. Current parallel work studies canonical-form representations, cubic resolvents, divisor geometry, specialization of maps, direct Hodge transfer, and the bridge to earlier minimum-selector projections.
+The first batch's [explicit polarization estimate](../work/global-boundedness.md), [nef reduction](../work/nef-reduction.md), and [nodal circuit obstruction](../work/circuit-relation-budget.md) remain valid in their stated scope. The local Milnor estimate, stronger nonnodal transition budget, and bounded-algebraic-endpoint theorem are inherited results rather than new discoveries.
 
-A second route is direct control of the primitive integral volume or middle cohomology in the remaining nonfibred class, including Picard number one. On the transition route, a universal bounded-endpoint theorem is still missing, and the circuit result rules out only one particular coalescence shortcut.
+## Remaining general step
 
-The [continuation record](../work/continuation.md) identifies the completed files, research-team organization, and remaining tasks. The original research goal remains active.
+The central task is still to produce uniformly controlled geometric data for every source.
+
+1. Select a rationally connected subfield of uniformly bounded degree with nonbig intrinsic source boundary $D_{\mathrm{mix}}$, or prove a different boundedness alternative for its big branch.
+2. Select a general-type Galois cover with uniformly bounded normalized canonical volume, or directly bound primitive integral movable volume or middle cohomology. Minimum-degree or otherwise optimized maps remain possible directions; a bound for every closure of a bounded-degree map is false.
+3. Produce suitable nongeneral-type rational fibrations or bounded-complexity compact transition completions and bounded endpoints.
+
+The nonfibred Picard-one class remains part of the unresolved problem. Its classical obstruction excludes a universal forward-transition route to only fibred endpoints; an enlarged endpoint class must contain primitive sources. Semiampleness of a given ample class and rigidity of a selector on a fixed source do not supply the missing uniform selection. The [continuation record](../work/continuation.md) preserves the current research target and workspace boundary.
