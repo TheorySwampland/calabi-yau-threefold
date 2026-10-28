@@ -1,6 +1,6 @@
 # 研究状态
 
-更新：2026-10-28。已整合第十一批 6 篇冻结笔记；后续探索继续。
+更新：2026-10-28。已整合第十二批 6 篇冻结笔记；后续探索继续。
 
 ## 判定
 
@@ -8,17 +8,23 @@
 
 固定版本前序研究给出的 \(\eta\) 变形不变性及其与有界性、精确变形有限性的等价，仍按原证据状态保留。[来源记录](source.md)、[前序路线归属](work/predecessor-route-map.md)、[接续归属](work/predecessor-continuation-map.md)及[秩二墙归属](work/predecessor-wall-map.md)区分给定论文、继承结果及本批推导。全部新论证尚待独立复核。
 
-本批把原有界源上的例外曲线次数准则推广到任意可约小纤维，并给两条独立重数论证及一般 intrinsic fiberwise Behrend 界。另一方向取得实际五阶 lens-space 退化与重数 gcd 判据，明确了无界 cyclic affine 输入怎样产生无限变形类。普遍曲线次数界、无界 affine 输入及其余选择子机制仍缺；未得到普遍体积界或无限紧致变形类的反例。
+本批精确检验新的四维有界性与 moduli-index 接口，证明 elliptic product 完整保留未知 \(\eta\)，并排除秩一上的一类广义纤维化生产。Affine 方向实际构造任意阶 Hopf cyclic 作用，却由全局极化障碍关闭该机制，并给完整 semistable 家庭的 Hodge-line cap 判据。普遍选择子和带正极化的无界 affine 输入仍缺；未得到普遍体积界或无限紧致变形类的反例。
 
-## 第十一批结果
+## 第十二批结果
 
 | 结果 | 论证 | 适用范围与缺口 |
 | --- | --- | --- |
-| 有界光滑 strict CY3 源族中，任意射影小 flop 的全部约化例外分量若在所选原源极化下次数有界，则联合源／flop 整 cubic 与 \(c_2\) 张量类型有限。秩二自由商因而有界。 | [可约小纤维次数定理](work/reducible-flop-degree.md)。 | 允许任意可约纤维；由 restricted roots 和相对 stable-map 分量虚次数控制局部重数。不预设所有 flop 源有界，尚未产生普遍例外分量次数界。 |
-| 对任意非零局部计数，\(0<n_\beta^{\mathrm{def}}\le m_\beta=n_\beta^{\mathrm{sh}}\)，其中 \(m_\beta\) 为完整绝对 Hilbert 孤立点长度。另有任意射影有限型复族的 intrinsic fiberwise Behrend 可构造性及分量并加权 Euler 有限值定理。 | [sheaf／Hilbert 重数](work/reducible-gv-sheaf.md)、[纤维 Behrend 界](work/fiberwise-behrend-bound.md)。 | Hilbert 不等式独立于稳定映射证明；未断言 \(n^{\mathrm{def}}=n^{\mathrm{sh}}\)。Behrend 结论不需 POT，也不把总空间函数限制误作纤维内在函数。 |
-| 常底 Dwork quintic 的自由 \(C_5\) 商给实际 \(\operatorname{Sk}=L(5,2)\)、光滑纤维 \(\pi_1=C_5\)。半线性底变换商有同一 skeleton，却有单连通 quintic 纤维和中心重数 gcd 五。 | [实际 affine 商](work/affine-cover-realization.md)、[重数与拓扑](work/affine-cover-topology.md)。 | 两个都是紧致射影模型；后者排除从未控重数 skeleton 直接推断光滑纤维扭群。只得到固定五阶实例，没有无界族。 |
-| 退化的中心 dlt 约化支撑若有阶 \(m\) 的 lens dual complex，则 \(m\mid g\exp H_1(X_t,\mathbf Z)\)，\(g\) 为中心分量重数 gcd。完整正/simple polarized affine lens 数据及标准光滑局部模型可重构 strict 射影 CY3 和连通 étale cyclic 覆盖。 | [拓扑判据](work/affine-cover-topology.md)、[重构接口](work/affine-cover-reconstruction.md)。 | \(g=1\) 时纤维 \(H_1\) 满射到 \(C_m\)，故无界阶会给无限变形类。缺少的是具有无界自由 cyclic 对称的实际相容 affine 数据；任意 lens 三角剖分不够。 |
-| 自由 cyclic 作用阶 \(m\) 满足 \(m\mid\iota_t(Y)\lvert\mathrm{GL}_{b_2}(\mathbf F_3)\rvert\)，\(t=\exp\operatorname{Tor}H^2\)、\(\iota_t=\gcd_L\chi(L^t)\)。全局 toric 四维边界的自由 cyclic 阶至多十二；proper log CY 四维对给统一 dual-complex 群阶界。 | [cyclic 指标与全局障碍](work/affine-cover-realization.md)。 | cyclic 指标是继承 Euler-index 机制的细化；无界阶不能停留在有限个覆盖变形类。proper-pair 定理不适用于未经构造紧化的相对或形式退化。 |
+| Filipazzi–Xu 的新定理给已存在的相对三维 lc-trivial fibration 统一 moduli b-Cartier 指数，零边界时无需给定 Betti 界。实际 compact product 却满足 \(\eta_4(X\times E)=4\eta(X)\)、\(\mathbf B=\mathbf M=0\)。 | [全局存在性重评](work/global-existence-reassessment.md)、[精确 primary 接口](work/global-primary-boundedness-scan.md)。 | 新论文是普通 primary source。指数一不产生低体积极化；固定 \(E\) 的这些产品有界仍等价于原 \(\eta\) 问题。 |
+| klt、\(K_V\sim_{\mathbf Q}0\) 的射影四维 elliptic lift 若基底双有理于目标 \(X\)，则 crepant birational 于 orbibundle，且 \(H^0(V,\Omega_V^{[3]})\ne0\)。 | [elliptic lift](work/global-primary-boundedness-scan.md)。 | 任意 normal dominant rational lift 都拉回非零三形式，不能进入要求所有 quasi-étale cover 上中间 reflexive forms 消失的四维有界性部门。 |
+| \(\rho(X)=1\) 时，其任意 normal projective 双有理模型上，都不存在正维低维底的有效广义伴随 anti-nef fibration，若 b-part 为 absolute nef real Cartier b-divisor 且伴随为 real Cartier。 | [相对伴随生产障碍](work/global-boundary-production.md)。 | 使用继承的 Amerik–Campana general-type 纤维输入；例外误差无须有效。一般 ample pencil 的纤维有正典范体积，给定 MMP／abundance 不把它变成 CY 纤维化。 |
+| 对每个 \(m\)，明确 Hopf seam 给实际 integral-affine \(S^3\) 与自由 \(C_m\) 作用，商为 \(L(m,1)\)，但均无严格凸 multivalued PL 极化。更一般，所述两 product-solid-torus 块的有极化粘合只给 \(S^2\times S^1\) 或 \(S^3\)。 | [cyclic 构造与极化障碍](work/affine-cyclic-construction.md)、[完整 holonomy](work/affine-solid-torus-holonomy.md)。 | 平坦 collar 与可延拓 longitudinal 导数使边界 period 矩阵正对角，seam 只能为带符号对角或交换。不是任意 affine 三球或任意自由作用的阶界。 |
+| 光滑总空间的非 isotrivial semistable 射影 CY3 家庭 \(f:V\to C\)，令 \(\lambda=f_*\omega_{V/C}\)，则 \(R(V,K_V+F_p)\simeq R(C,K_C+\lambda+p)\)。所选纤维的 good-relative-minimal-model log CY cap 存在当且仅当 \(C=\mathbf P^1\)、\(\deg\lambda=1\)。 | [Hodge-line cap 判据](work/affine-hodge-cap.md)。 | 保留 reduced SNC 纤维、完整底曲线与实际家庭。一般 canonical-bundle 公式保留 discriminant；底变换可破坏相容 cap 而保留局部 skeleton，不能由此排除所有无关 proper pairs。 |
+
+## 全局生产接口
+
+[全局重评](work/global-existence-reassessment.md)把新指数信息与极化生产分开：固定 elliptic \(E\) 的产品最小四次体积精确为 \(4\eta(X)\)，其 fibration 的 moduli b-divisor 已为零。反向 elliptic lift 的基底若双有理于 \(X\)，继承的 anti-nef rigidity 与 Filipazzi–Xu orbibundle 引理使它落在排除部门；拉回三形式又直接排除严格中间形式消失。所查近期 period、截面算法、dataset transition 和纤维化有界性均保留原 family、degree 或实际 fibration 输入，未制造普遍有界表示。
+
+[广义伴随论证](work/global-boundary-production.md)先在光滑修改上以 \(K_W\ge0\) 迫使例外除子垂直，再以秩一 ample 方向得矛盾；任意 normal 双有理模型则用一般纤维的 general type 与 absolute nef b-part，令任意符号的例外误差在交数中消失。它不假设 crepant boundary 有效，也不处理 generically finite maps 或另一变形类。三篇给定论文仍按原权威及量词使用；[新增 2026 论文](work/global-primary-boundedness-scan.md)均为普通来源，局部接口失败没有排除所有其它生产机制。
 
 ## 核部门与支持边界
 
@@ -26,13 +32,7 @@
 
 [转置曲线](work/kernel-quotient-fiber.md)的一般成员光滑整，数值类为 \(\gamma\)，且 \(H\gamma\le K\)。[属二排除](work/kernel-genus-two-exclusion.md)和[阿贝尔曲面下降](work/kernel-abelian-descent.md)使[普通两步估计](work/kernel-curve-quotient.md)覆盖全部 \(b\ge1\)：nef 实类 \(N\) 满足 \(H^2N\le18(H\gamma)^2(N\gamma)\)，所有共同点行列式满足 \(H^2L_x\le36bK^2\)。全部共同点复形已在同一个原参数标记中有界。
 
-此前已关闭全部 \(b\ge1\) 的光滑整、无残余非共同点支持。令 \(e=H\gamma\le K\)，并选共同嵌入 \(Y\subset\mathbf P^N\)。[固定分量预算](work/source-fixed-tangent-divisor.md)与[参数 Hessian](work/source-fixed-tangent-hessian.md)给出
-
-\[
-B(e)=2e(e-3)_++\frac{e^2}{4}+2(N+2)e,
-\qquad
-H^2S\le18e^2\bigl(3e+2b+B(e)\bigr).
-\]
+此前已关闭全部 \(b\ge1\) 的光滑整、无残余非共同点支持。令 \(e=H\gamma\le K\)，并选共同嵌入 \(Y\subset\mathbf P^N\)。[固定分量预算](work/source-fixed-tangent-divisor.md)与[参数 Hessian](work/source-fixed-tangent-hessian.md)给 \(B(e)=2e(e-3)_++e^2/4+2(N+2)e\) 及 \(H^2S\le18e^2(3e+2b+B(e))\)。
 
 在[固定切向曲线论证](work/source-fixed-tangent-curve.md)中，源节点与参数判别式 Hessian 分别处理：后者为零使重数一分量垂直，非零时给法次数界。[属二补充](work/source-genus-two-surface.md)用第一 jet 束给 \(S+3H\) nef。[正规支持推广](work/source-normal-residual.md)以 \(\operatorname{Jac}(S)\omega_S(3H)\) 的全局生成得到同一 nef 平移；无需假设正规奇点有理、典范或 lc。
 
@@ -96,9 +96,15 @@ H^2S\le18e^2\bigl(3e+2b+B(e)\bigr).
 
 [重构接口](work/affine-cover-reconstruction.md)保留有限相容 toric 分解、positive/simple integral-affine 数据、严格凸 integral multivalued polarization、gluing 数据及保证光滑 generic fiber 的标准三维局部模型。lens 的 \(H^2(B,\mathbf C^\times)=0\)、中间复上同调消失和定向性分别处理极化粘合、strict 性与对偶化；有限 étale 覆盖可随 proper 形式光滑化提升。楼上自由 affine cyclic 作用的极化取轨道和即可整下降，不需除群阶或预设等变 scattering。未构造具有无界群阶的这些完整输入。
 
+[新的 Hopf 构造](work/affine-cyclic-construction.md)已实现其中的无界自由 affine 作用：用 Gross 的 focus-focus disk，取 longitudinal 周期 \(mn\)，以 \((x,y,z)\mapsto(x,-y,mx-z)\) 粘合两个 product solid tori，完整平移 holonomy 相容，得到 \(S^3\) 及自由 \(C_m\) 商 \(L(m,1)\)。但 longitudinal 向量成为全局平行周期方向，闭轨道在实 \(H_1\) 中为零。对 multivalued PL 函数沿该方向求导后，常数转移可消去，而严格凸性迫使每次穿墙斜率上升，违反周期性；故任意相容有限 toric 分解上都不存在严格极化。
+
+更强的边界 period 论证不要求两条 longitudinal 向量拼成全局向量：两个 product 块各有平坦 cylindrical collar，且 longitudinal 导数跨奇异集把局部 affine 函数变成局部常数时，严格极化给 \(Q_i=\operatorname{diag}(a_i,b_i)>0\)。\(Q_1=A^{\mathsf T}Q_2A\) 与 \(\det A=-1\) 迫使 seam 为带符号对角或交换，只能得到 \(S^2\times S^1\) 或 \(S^3\)，排除该机制中阶大于一的 polarized lens。另在保持两块的 product cyclic 作用假设下，[局部 holonomy 论证](work/affine-solid-torus-holonomy.md)给阶 \(1,2,3,4,6\)；任意 skew 作用、非 product 块或非平坦 collar 不在此范围。
+
 新的 cyclic Euler-index 细化为 \(m\mid\iota_t(Y)\lvert\mathrm{GL}_{b_2}(\mathbf F_3)\rvert\)，其中 \(t=\exp\operatorname{Tor}H^2(Y,\mathbf Z)\)、\(\iota_t=\gcd_L\chi(Y,L^t)\)。不假设覆盖单连通。若整线丛 \(L\) 被全作用固定，则 \(m\mid\gcd(\chi(Y,L),L^3)\)。它细化继承的自由作用指标界，说明有限个覆盖变形类上不能通过改极化或细分制造无界 cyclic 阶。
 
 全局 toric 四维边界的自由 cyclic 作用忠实进入 \(\mathrm{GL}_4(\mathbf Z)\)，故阶只可能为 \(1,2,3,4,5,6,8,10,12\)。若 lens dual complex 还能作为 proper log CY 四维对的边界 dual complex，Moraga 定理又给群阶统一界。相对 proper／形式退化不自动有这种紧化。未解决的反例路线须真正构造变动的 positive/simple affine 三球、无界自由 cyclic 对称及相容极化，并绕过这两个全局部门。
+
+[Hodge-line cap 判据](work/affine-hodge-cap.md)针对已给定的完整 semistable 射影家庭，保留光滑总空间、连通纤维及 reduced SNC 条件。\(K_{V/C}=f^*\lambda+E\)、\(E\ge0\) 垂直且不含整条纤维，给 \(f_*\mathcal O_V(rE)=\mathcal O_C\) 及精确 log-canonical ring。非 isotrivial 时，good relative minimal model 给一条所选纤维的 proper log CY cap，当且仅当 \(C=\mathbf P^1\)、\(\deg\lambda=1\)；此时至少有三个奇异纤维。一般 lc-trivial cap 另保留 \(\deg M_C+\sum_{q\ne p}b_q=1\)。有限底变换可使所选 log 度为正而局部 skeleton 不变，故不兼容某个完整家庭的 cap，不等于该 skeleton 不能出现在其它 proper pair 中。
 
 ## 原始极化与 Serre 边界
 
@@ -124,17 +130,11 @@ H^2S\le18e^2\bigl(3e+2b+B(e)\bigr).
 
 若直径有界、\(d_i\to\infty\) 且极限奇异集有限，则继承四周期结果给 \([\omega^2]=0\)。任意全局 \(d\lambda=\omega^2\) 却必须满足 \(\|\lambda\|_{L^q(\cup_p A_p(r))}\ge c_qr^{-5+6/q}\)，所以不存在在所有孤立端均属 \(L^{6/5}\) 的全局原函数，\(L^2\) 环带总能量至少为 \(cr^{-4}\)。这量化了所需 Hodge 逆的障碍；普通 exactness 或 intersection-cohomology 比较不自动给受控逆。resolved conifold 与旋转 Eguchi–Hanson 的实际 Ricci-flat 对照均有非零二周期而平方类为零，但分别缺少单点度量完成或紧致孤立端条件，不能充作目标反例。
 
-另一个独立机制只需[实际孤立解消 cap](work/crepant-cap-model.md)、固定核心及归一化 Kähler 周期下界。[整边界证明](work/crepant-cap-boundary.md)以实分解定理给边界限制的实满射；例外 SNC 曲面与 blowup 公式证明 \(H_3(W,\mathbf Z)\) 无扭，再由对偶性把它提升为整满射。若全部补域属于此类，Mayer–Vietoris 使 \(H^2(X_i,\mathbf Z)\to H^2(K,\mathbf Z)\) 满射。持续非零核心二周期迫使自由核心格秩一，原始 \(H_i\) 限制为 \(\pm h\)，从而 \(d_i\le(|\langle h,S\rangle|/p_0)^3\)。这允许 germ、模型和附着任意变化。
-
-该机制要求原逼近域上有实际 proper Kähler 解消态射，并取孤立解析 germ 的小邻域原像。完整光滑 bubble 是仿射空间的射影 crepant 解消，不足以识别任意大截断为这种 cap；光滑仿射二次曲面的截断就给非满射例子。独立的[固定 germ 定理](work/crepant-germ-finiteness.md)给固定正规 \(\mathbf Q\)-Gorenstein germ 上射影 \(\mathbf Q\)-factorial terminal crepant 模型有限性，解析情形可缩小邻域；它不对所有 germ 一致，也不计任意非射影修改。主次数界已不依赖模型数、固定 germ 或 link 的 \(H^1\) 限制。
-
-[有限整限制数据准则](work/adapted-ade-carrier.md#finite-integral-restriction-profile)继续覆盖另一类情形：固定核心、有限标记整限制同态与一个周期正下界给 \(d_i\le(N/p_0)^3\)。[闭 ADE 综合](work/adapted-ade-period.md)、[原承载论证](work/metric-curve-locus.md)及[根局部系统](work/metric-curve-topology.md)保留。对[整 \(H^1,H^2\) 为零的增强 cap](work/ade-enhancement-profile.md)，[整拼接](work/ade-enhancement-cohomology.md)和[边界标记](work/ade-enhancement-boundary.md)仍只需每个补域的一条受控接缝，不需统一 cap 数或 Milnor 数。
-
-[允许 cap \(H^2\ne0\) 的拼接定理](work/ade-cap-profile-extension.md)则保留完整外侧分面图与有限局部整 \(H^1,H^2\) 图。[扩张代数](work/ade-cap-extension-algebra.md)利用 ADE 接口使 Mayer–Vietoris 左端映射 \(c\) 满射，同态提升的变化可由源自同构吸收，剩余仅有限 \(\operatorname{Ext}^1(P,\ker c)\) 歧义。固定标记孤立解析 germ 的[实际 Milnor 家庭](work/ade-cap-analytic-family.md)，加上相容分面、接口和全局边界标记，可提供这些图；非 LCI 的 \(b_2=2\) cap 因而允许。此处不能沿用较弱的单接缝假设。
-
-[解析提取](work/metric-local-cap-extraction.md)仍有三层区别。尺度 \(r_i\le C d_i^{-1/6}\) 的带基点极限可用整重标定得到正规解析结构；中间尺度尚未由此处理。原逼近域若确有共同盒中的收敛 hypersurface 方程和横截分面，可识别为标记 Milnor cap；正则核心环带上收敛全纯坐标可给接缝同位。若整个紧序列实际属于一个有限维 proper flat 解析家庭，则有限拓扑类型界定原始立方。切锥代数性、一个解析极限或一个完整 bubble 均不自动提供这些原域与家庭数据。
-
-[单尺度 bubble](work/adapted-ade-bubble.md)、[局部抵消](work/ade-period-regularity.md)与[条件周期定理](work/metric-ade-period.md)继续区分实际投影和正规化周期；[四维格承载](work/metric-lattice-selection.md)保留其核心假设。任意相关极限的几何提取、持续非零核心二周期及普遍归一化直径界仍未获得。
+| 其余几何输入 | 保留结果与边界 |
+| --- | --- |
+| [实际解消 cap](work/crepant-cap-model.md)、[整边界](work/crepant-cap-boundary.md)、[固定 germ](work/crepant-germ-finiteness.md) | 孤立正规 germ 的足够小实际 proper Kähler 解消 cap 给整 \(H^2\) 边界满射；固定核心和持续非零周期使原始限制为 \(\pm h\)，从而界定 \(d_i\)，允许 germ、模型和附着变化。任意 smoothing cap 或完整 bubble 截断不自动满足前提。固定 \(\mathbf Q\)-Gorenstein germ 的射影 \(\mathbf Q\)-factorial terminal crepant 模型另有有限性，解析情形可缩小邻域；不对 germ 一致，也非主次数界所需。 |
+| [有限整限制图](work/adapted-ade-carrier.md#finite-integral-restriction-profile)、[闭 ADE](work/adapted-ade-period.md)、[承载](work/metric-curve-locus.md)、[根系](work/metric-curve-topology.md)、[增强 cap](work/ade-enhancement-profile.md)、[整拼接](work/ade-enhancement-cohomology.md)、[标记](work/ade-enhancement-boundary.md)、[非零 cap](work/ade-cap-profile-extension.md)、[扩张代数](work/ade-cap-extension-algebra.md)、[Milnor 家庭](work/ade-cap-analytic-family.md) | 固定核心、有限标记整限制图和周期正下界给 \(d_i\le(N/p_0)^3\)。整 \(H^1=H^2=0\) 的增强 cap 只需每补域一条受控接缝；非零 \(H^2\) 情形保留完整外侧分面及有限局部整图。ADE 接口满射吸收自由提升歧义，剩余有限 Ext 歧义；实际 Milnor 家庭还需相容分面、接口和全局标记。 |
+| [局部解析提取](work/metric-local-cap-extraction.md)、[单尺度 bubble](work/adapted-ade-bubble.md)、[局部抵消](work/ade-period-regularity.md)、[条件周期](work/metric-ade-period.md)、[四维格承载](work/metric-lattice-selection.md) | 尺度 \(r_i\le Cd_i^{-1/6}\) 给正规解析极限；实际收敛方程和横截分面才识别原域为标记 Milnor cap，有限维 compact proper flat 家庭另给原始立方界。中间尺度、实际投影／正规化周期比较及持续核心周期仍需提取；锥代数性和单个 bubble 不补这些前提。 |
 
 ## 保留路线
 
@@ -154,12 +154,12 @@ H^2S\le18e^2\bigl(3e+2b+B(e)\bigr).
 1. 非零低维切向像：从实际 mixed-Hom 模块取得有限型带标记展示或一般法弧 \(T^1\) 长度界，处理接触残余的零 Hessian、高 symbolic 阶数及一般非 Cartier／混合残余。纯点代数形式性已确定，不能替代混合数据。
 2. 实际度量提取：从一般孤立端推出有界 primitive 所需的局部几何或估计，排除平方原函数的临界集中；非孤立奇异集与普遍归一化直径界仍缺。
 3. 未受控收缩墙：在原有界覆盖上控制约化例外分量次数或相邻判别式；可约局部重数在给定次数下已受控。高秩仍需相容标记或新的支撑选择，薄实区间不能替代有界 Chern 成本的整 crossing 类。
-4. Affine cyclic 实现：构造有无界自由 cyclic 对称的完整 positive/simple affine 数据、相容极化及光滑局部模型；保持约化或有界 multiplicity gcd，并区分相对重构与 proper log CY 紧化。
+4. Affine cyclic 实现：在上述 product-block／product-action 范围之外寻找无界自由 cyclic 对称的完整 positive/simple 极化数据及光滑局部模型；保持约化或有界 multiplicity gcd，完整家庭的 Hodge 度不能由局部 skeleton 替代。
 
-精确 GV／sheaf 计数相等仍未宣称，但已不阻碍本批次数准则。高秩节点指标、真正的 Serre 属数下降、典范光滑扩张、一般极小模型及对称幂／nef 面估计仍是开放的替代路线。这些是研究选择，不是接续任务必须逐项完成的额外要求。
+精确 GV／sheaf 计数相等仍未宣称，但已不阻碍给定次数下的重数控制。高秩节点指标、真正的 Serre 属数下降、典范光滑扩张、一般极小模型及对称幂／nef 面估计仍是开放的替代路线。这些是研究选择，不是接续任务必须逐项完成的额外要求。
 
 ## 记录边界
 
-本页整合第十一批 6 篇冻结笔记，并通过分组链接保留此前成果。前十批提交依次为 17c1367、288410f、61957cf、80c3b8e、3830830、8e9aa74、1b8fbc3、d544311、c5f7e30、b8605f4。Lacia 按入口组织整合，团队遵守 Owner 的并发与层级限制。
+本页整合第十二批 6 篇冻结笔记，并通过分组链接保留此前成果。前十一批提交依次为 17c1367、288410f、61957cf、80c3b8e、3830830、8e9aa74、1b8fbc3、d544311、c5f7e30、b8605f4、7fad0ae。Lacia 按入口组织整合，团队遵守 Owner 的并发与层级限制。
 
 来源定位、前序检索及局部代数检查只支持其明确用途；文档检查覆盖链接与格式。本批没有追加独立数学审计，未变结果没有重新复核。全部新论证尚待独立复核，普遍选择子上界和实际无限紧致变形族仍未得到，整体研究目标继续推进。
