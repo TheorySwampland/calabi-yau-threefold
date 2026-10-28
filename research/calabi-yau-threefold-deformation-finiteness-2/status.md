@@ -1,6 +1,6 @@
 # 研究状态
 
-更新：2026-10-28。已整合第七批 11 篇冻结笔记；后续探索继续。
+更新：2026-10-28。已整合第八批 9 篇冻结笔记；后续探索继续。
 
 ## 判定
 
@@ -12,18 +12,17 @@
 
 固定版本前序研究给出的 \(\eta\) 变形不变性及其与有界性、精确变形有限性的等价，仍按原证据状态保留。[来源记录](source.md)、[前序路线归属](work/predecessor-route-map.md)及[接续归属](work/predecessor-continuation-map.md)区分给定论文、继承结果及本批推导。全部新论证尚待独立复核。
 
-本批将源支持界推进到允许任意残余的混合切向类型，证明正规支持的统一 nef 平移，并以全局节点判别式控制零切向系统的全部系数。三次型选择已允许指定除子收缩墙；有界低秩源的一次任意小收缩及实际带标记的 ADE 增强填充也得到有界性结论。一般非零低维切向像、未受控收缩墙与任意极限的几何提取仍开放，未得到普遍体积界或无限紧致变形类的反例。
+本批给出三种原始次数控制：光滑 link 切锥条件下的极限四周期；实际孤立解消 cap 的整边界满射；以及允许非零 cap \(H^2\) 的有限标记图拼接。前两者分别避开极限射影性和固定 cap 模型计数。一般奇异 link、实际填充提取、统一直径及其余代数路线仍未解决，未得到普遍体积界或无限紧致变形类的反例。
 
-## 第七批结果
+## 第八批结果
 
 | 结果 | 论证 | 适用范围与缺口 |
 | --- | --- | --- |
-| 正规整 Cartier 支持有 \(S+3H\) nef。实际核部门中，非零切向系统、适当相交残余及 \(A^2\ge0\) 的支持有界，含零属数荷情形。 | [正规支持](work/source-normal-residual.md)。 | 平移本身只需光滑 \(K\)-平凡 \(Y\)、很丰沛 \(H\) 和正规 \(S\)，不要求有理或 lc 奇点。非正规支持及负 \(A^2\) 不由此自动解决。 |
-| 切向系统非零的部分 \(B\) 有界，即推出全部零系统分量的系数有界；每个分量为零系统或二维切向像时，全支持与点对象有界。 | [全局节点判别式](work/source-passive-residual.md)、[混合支持](work/source-normal-residual.md)。 | 允许非正规、可约、多重支持及任意残余，不预设 \(HC\) 或 \(HD_P\) 界。当前剩余集中在非零、像维数至多一的分量；\(B\) 有界仍是一般系数定理的条件。 |
-| 正规整 \(S\) 上整个残余 \(C\) 若为 Cartier 曲线，则 \(2SC=(A-C)C\)、\(SC\le K^2/16\)；\(A^2\ge0\) 分支有界。 | [被包含 Cartier 残余](work/source-contained-cartier.md)、[外部残余曲线](work/source-residual-cycle.md)。 | 要求非零实际切向系统。环境中的 lci 包含不推出在奇异 \(S\) 上 Cartier；一般被包含或混合残余、负 \(A^2\) 仍保留。 |
-| 有限整三次型的集合若每个 big 初等墙均为点除子墙或 \(E^3=0\) 的整反射曲线除子墙，则有界。 | [收缩墙与反射选择](work/contraction-cubic-induction.md)、[除子收缩格](work/contraction-divisorial-lattice.md)。 | 任意 Picard 秩，无需 \(c_2\)、单连通性、锥猜想或目标体积界。一般小收缩墙和 \(E^3\ne0\) 的曲线除子墙仍不在定理范围。 |
-| 有界且 \(\rho\le2\) 的光滑源，其一次任意射影小收缩目标、同目标上的光滑射影小 crepant 模型及光滑化均有界。 | [一般小收缩](work/contraction-small-lattice.md)。 | 允许孤立 cDV 奇点；每个光滑不可约秩二源族至多有两个目标最小 ample Cartier 立方。未控制任意长 flop 链或任意高秩源。 |
-| 实际穿孔底 ADE 丛加上 \(H^1(Q,\mathbf Z)=H^2(Q,\mathbf Z)=0\) 的 cap，在每个补域控制一条外侧接缝即可给有限整限制数据及原始次数界。 | [增强填充](work/ade-enhancement-profile.md)、[整上同调](work/ade-enhancement-cohomology.md)、[接缝标记](work/ade-enhancement-boundary.md)。 | 保留固定核心、有限个实际接缝同位类和归一化周期正下界；不需统一 cap 数或 Milnor 数。任意极限提取、非零 cap \(H^2\) 及失控接缝仍在本批之外。 |
+| 秩一 CY3 的归一化 Ricci-flat 度量直径有界时，若一个紧 GH 极限的每个奇点都有至少一个光滑 link 切锥，则该子序的原始次数有界。 | [全局度量提取](work/metric-global-extraction.md)、[无极化解析边界](work/metric-unpolarized-analytic.md)。 | 由有限径向端构造非零紧四周期，无需极限射影性或固定 cap 家庭。逆否只给一个没有光滑 link 切锥的点，实际奇异集仍可孤立。 |
+| 正规孤立复三维 germ 的实际 proper Kähler 解消 cap 有整满射 \(H^2(W,\mathbf Z)\to H^2(\partial W,\mathbf Z)\)。全部补域为此类时，秩一序列的固定核心与持续非零归一化二周期给原始次数界。 | [解消 cap](work/crepant-cap-model.md)、[整边界限制](work/crepant-cap-boundary.md)。 | 解消须在穿孔 germ 上同构，并取足够小的实际解消邻域。无需 germ／模型有限、link 的 \(H^1\) 条件、crepancy 或附着控制；任意平滑化 cap 不满足该满射结论。 |
+| 固定完整外侧边界分面与有限局部整 \(H^1,H^2\) 图，足以控制含非零 \(H^2\) 和扭群的 cap 拼接限制。 | [非零 cap 上同调](work/ade-cap-profile-extension.md)、[扩张代数](work/ade-cap-extension-algebra.md)、[标记解析家庭](work/ade-cap-analytic-family.md)。 | 保留全部映射、固定目标标记和 ADE 接口相容性；比上一批零上同调 cap 的单接缝条件更强。任意 link 或未标记 germ 类型不能替代这些数据。 |
+| 一个固定正规 \(\mathbf Q\)-Gorenstein germ 的射影 \(\mathbf Q\)-factorial terminal crepant 模型只有有限个，按固定目标上的同构计。 | [固定 germ 模型](work/crepant-germ-finiteness.md)。 | 非空时目标自动 canonical；解析情形允许缩小邻域。结论不对所有 germ 一致，也不计任意非射影修改；解消 cap 的主次数定理已不依赖此计数。 |
+| 归一化 Ricci-flat、直径有界的 \(d_i\to\infty\) 序列中，尺度 \(r_i\le C d_i^{-1/6}\) 的带基点极限解析；实际收敛方程与横截分面可给标记 Milnor cap，实际紧 proper flat 解析家庭则给有限原始立方。 | [局部 cap 提取](work/metric-local-cap-extraction.md)、[全局家庭准则](work/metric-global-extraction.md#what-an-actual-compact-family-would-give)。 | 这些是不同的充分条件。解析极限不自动使原逼近域成为同一家庭，\(d_i^{-1/6}\ll r_i\ll1\) 的中间尺度及边界标记仍需提取。 |
 
 ## 核部门与支持边界
 
@@ -39,19 +38,19 @@ B(e)=2e(e-3)_++\frac{e^2}{4}+2(N+2)e,
 H^2S\le18e^2\bigl(3e+2b+B(e)\bigr).
 \]
 
-在[固定切向曲线论证](work/source-fixed-tangent-curve.md)中，源节点与参数判别式 Hessian 分别处理：后者为零使重数一分量垂直，非零时给法次数界。[属二补充](work/source-genus-two-surface.md)用第一 jet 束给 \(S+3H\) nef。本批将该平移推广到任意正规整 \(S\)：\(\operatorname{Jac}(S)\omega_S(3H)\) 全局生成，基点仅在有限奇点处，所以 \(\omega_S(3H)\) nef；无需假设奇点有理、典范或 lc。
+在[固定切向曲线论证](work/source-fixed-tangent-curve.md)中，源节点与参数判别式 Hessian 分别处理：后者为零使重数一分量垂直，非零时给法次数界。[属二补充](work/source-genus-two-surface.md)用第一 jet 束给 \(S+3H\) nef。[正规支持推广](work/source-normal-residual.md)以 \(\operatorname{Jac}(S)\omega_S(3H)\) 的全局生成得到同一 nef 平移；无需假设正规奇点有理、典范或 lc。
 
-一般支持中，[约化零支撑定理](work/source-singular-tangent.md)保留 \(P\gamma=0\) 及其有界嵌入族。新的全局节点判别式在整个零系统分量并集上给首非零法项，证明 \(Q_{ij}=HP_iP_j\) 负定。约化支撑有界使 \(Q\) 只有有限种；实际 Chern 恒等式 \(\gamma=i_*c_1(\lambda)-S^2+[C]\) 又给 \(HS^2\ge-e\)。因此非零系统部分 \(B\) 有界便控制所有零系统系数，允许被包含残余；\(HC\) 和 \(HD_P\) 随后才成为有界量。
+一般支持中，[约化零支撑定理](work/source-singular-tangent.md)保留 \(P\gamma=0\) 及其有界嵌入族。[全局节点判别式](work/source-passive-residual.md)证明 \(Q_{ij}=HP_iP_j\) 负定。有限种 \(Q\) 与实际 Chern 恒等式给出的 \(HS^2\ge-e\)，使非零系统部分 \(B\) 有界便控制所有零系统系数，允许被包含残余；\(HC\) 和 \(HD_P\) 随后才成为有界量。
 
 若所有非零系统分量的切向像二维，在删去零系统并集的开集上应用[实际 flat-limit 计算](work/source-excess-fiber.md)，只保留移动曲线即得 \(H^2B\le K^2\)，从而关闭任意混合支持。无需在整个多重支持上假设正则截面。[扩张代数](work/source-multiple-tangent.md)的预算 \(0\le\dim\operatorname{Ext}^1(Q,T)-h^0(\mathcal O_S)\le1\) 与[conductor 修正](work/source-conductor-tangent.md)继续保留。
 
-正规整支持、非零切向系统中，\(S\gamma=2b_A-A^2+SC\)。适当相交残余有交长界；整个残余在 \(S\) 上 Cartier 时则有 \(SC\le K^2/16\) 及 \(b_A\ge\lceil b/2\rceil\)。两类的 \(A^2\ge0\) 分支因此有界，负 \(A^2\) 仍是缺口。没有全支持正则截面时，外部残余 \(C_{\mathrm{out}}\) 仍以全重数保留在普通极限中，故 \(HC_{\mathrm{out}}\le K\)；被包含残余可以在局部模型中离开极限，不能据此断言全 \(HC\le K\)。该模型不是紧致核反例。
+正规整支持、非零切向系统中，\(S\gamma=2b_A-A^2+SC\)。适当相交残余有交长界；[整个残余在 \(S\) 上 Cartier](work/source-contained-cartier.md) 时则有 \(SC\le K^2/16\) 及 \(b_A\ge\lceil b/2\rceil\)。两类的 \(A^2\ge0\) 分支有界，负 \(A^2\) 仍是缺口。[外部残余](work/source-residual-cycle.md)以全重数保留在普通极限中，故 \(HC_{\mathrm{out}}\le K\)；被包含残余可以在局部模型中离开极限，不能据此断言全 \(HC\le K\)。该模型不是紧致核反例。
 
 更一般的[点对象窗口](work/point-object-moduli.md)仍是充分条件；[行列式极化](work/point-determinant-polarization.md)已给有界体积的实际 big movable 线丛，其 nef 符号仍集中在非平坦曲线处。[低切向像](work/source-low-tangent-image.md)、[铅笔约束](work/source-pencil-completion.md)及[可动比较](work/source-pencil-movability.md)作为上述闭合的输入保留。完整特殊点对象界和任意 CY3 上的实际核存在性均未证明。
 
 ## 三次型与收缩边界
 
-[无收缩三次型准则](work/finite-action-position.md)和[等变固定锥](work/finite-action-fixed-cone.md)仍保留。本批改用 \(F>0\) 且 Hessian 有 Lorentz 符号的域：点除子墙位于 Hessian 退化集；允许的 \(E^3=0\) 曲线除子墙是整三次型反射镜面。整群作用适当使完整镜面排列局部有限，有限路径跨镜给腔传递，再从有限个三次型域选整 ample 类。实际收缩曲线 \(EC=-1\) 或 \(-2\) 保证反射整性；没有恢复无条件 Type-III Chern 界。
+[无收缩三次型准则](work/finite-action-position.md)和[等变固定锥](work/finite-action-fixed-cone.md)已由[反射墙定理](work/contraction-cubic-induction.md)推广：点除子墙位于 Hessian 退化集；允许的 \(E^3=0\) 曲线除子墙是整三次型反射镜面。在 \(F>0\) 的 Lorentz Hessian 域中，局部有限镜面排列与腔传递给有限立方选择。实际收缩曲线 \(EC=-1\) 或 \(-2\) 保证反射整性；没有恢复无条件 Type-III Chern 界。
 
 此论证允许无限镜面，但保留全部 big 初等墙的类型假设。等变版也要求实际固定锥的相应边界条件，自由商再用 norm 立方 \(|G|^2A^3\)。[整 Cartier 下降](work/contraction-divisorial-lattice.md)通过两个相邻的大生成倍数证明：光滑 crepant 源上相对数值平凡的 Cartier 类直接下降，目标拉回格饱和。目标子格的位置及限制三次型仍需几何控制；形式例子 \(F=6xyz\) 的饱和平面可有无界限制判别式，未被实现为实际收缩。
 
@@ -87,17 +86,21 @@ H^2S\le18e^2\bigl(3e+2b+B(e)\bigr).
 
 ## 整拼接与度量边界
 
-[有限整限制数据准则](work/adapted-ade-carrier.md#finite-integral-restriction-profile)设秩一 \(X_i\) 含同一个固定核心 \(K\)，补域的 \(H^2(W_i,\mathbf Z)\to H^2(\partial K,\mathbf Z)\) 在固定目标标记中只有有限种含扭同态。若核心上一个固定整二循环的归一化 Kähler 周期有共同正下界 \(p_0\)，整 Mayer–Vietoris 将原始极化放入有限个秩一核，给出 \(d_i\le(N/p_0)^3\)。只有有理维数或未标记抽象群有限并不够。
+度量结论取秩一 Ricci-flat Kähler 形式 \([\omega_i]=d_i^{-1/3}H_i\)、\(\int\omega_i^3=1\)，并额外给定直径界。新的光滑 link 准则使极限奇点孤立且有限，并给弱径向锥坐标。各端有 \(\omega_\infty=d\theta\)、\(|\theta|=O(r)\)；截断后得到紧支撑闭二形式 \(\eta\)，满足 \(\int\eta\wedge\omega_\infty^2=\int\omega_\infty^3>0\)。紧四周期因此非零，再用[已有整四周期量化](work/metric-selector.md#four-period-quantization)界定 \(d_i\)。无需极限解析性或射影性。
 
-此前[闭 ADE 综合](work/adapted-ade-period.md)已从实际闭管拓扑得到这些有限数据，保留[原承载论证](work/metric-curve-locus.md)及[根局部系统计算](work/metric-curve-topology.md)。本批新增穿孔闭曲面上的实际 ADE 丛与 cap 拼接：若每个 cap 的整 \(H^1,H^2\) 为零，则 cap 杀掉横截不变类，而边界圈恢复 \(H^2(W,\mathbf Z)=\mathbf Z\beta\)，底可有任意属。
+所以在直径有界而 \(d_i\to\infty\) 的序列中，每个紧 GH 极限都须有一个奇点不具任何光滑 link 切锥。这不强迫实际奇异曲线：真正局部 Ricci-flat 孤立 germ \(u^p+x^2+y^2+z^2=0\) 可有同一 \(\mathbf C\times A_1\) 切锥而 Milnor 数无界。一般奇异 link 的端尚未由本批径向论证处理。
 
-一条实际外侧接缝 \(\iota:E\hookrightarrow\partial W\) 给出完整整公式 \(\beta|_{\partial W}=\pm\iota_!\eta\)，其中 \(\eta\) 是 \(H^1(E,\mathbf Z)=\mathbf Z\) 的原始生成元。每个补域只要有一条接缝落在固定有限个带余定向环境同位类中，就有有限限制数据；不要求统一 cap 数、Milnor 数或根格标记。连同固定核心和周期下界，这给原始次数界。
+另一个独立机制只需实际孤立解消 cap、固定核心及归一化 Kähler 周期下界。实分解定理给边界限制的实满射；例外 SNC 曲面与 blowup 公式证明 \(H_3(W,\mathbf Z)\) 无扭，再由对偶性把它提升为整满射。若全部补域属于此类，Mayer–Vietoris 使 \(H^2(X_i,\mathbf Z)\to H^2(K,\mathbf Z)\) 满射。持续非零核心二周期迫使自由核心格秩一，原始 \(H_i\) 限制为 \(\pm h\)，从而 \(d_i\le(|\langle h,S\rangle|/p_0)^3\)。这允许 germ、模型和附着任意变化。
 
-模型 \(q(z)-u^{2m}=\varepsilon\) 的实际乘积 Milnor box 具有平凡 \(\mathbf{RP}^3\) 侧边界丛、\(2m\) 个 Morse 点、\(H^1=H^2=0\) 及 \(H_3=\mathbf Z^{2m-1}\)。固定正则边界环带上实际投影的 \(C^1\) 收敛足以控制接缝同位类；仅有度量收敛或固定总边界微分同胚类型不够。一般 cap 的 \(H^2\ne0\)、非孤立填充或失控接缝尚未进入本批定理。
+该机制要求原逼近域上有实际 proper Kähler 解消态射，并取孤立解析 germ 的小邻域原像。完整光滑 bubble 是仿射空间的射影 crepant 解消，不足以识别任意大截断为这种 cap；光滑仿射二次曲面的截断就给非满射例子。独立的固定 germ crepant 模型有限性仍有价值，但主次数界已不依赖模型数、固定 germ 或 link 的 \(H^1\) 限制。
 
-[单尺度 bubble 论证](work/adapted-ade-bubble.md)另保留真实完整 \(\mathbf C\times\mathrm{ALE}\) 极限、同尺度存活根及实际投影的非恒定全局 Lipschitz 极限。[局部抵消](work/ade-period-regularity.md)与[条件周期定理](work/metric-ade-period.md)继续表明纤维完备性不自动给周期正规化。新 cap 拼接定理使用其明确拓扑与接缝假设，没有从任意横截切锥推出它们。
+[有限整限制数据准则](work/adapted-ade-carrier.md#finite-integral-restriction-profile)继续覆盖另一类情形：固定核心、有限标记整限制同态与一个周期正下界给 \(d_i\le(N/p_0)^3\)。[闭 ADE 综合](work/adapted-ade-period.md)、[原承载论证](work/metric-curve-locus.md)及[根局部系统](work/metric-curve-topology.md)保留。对[整 \(H^1,H^2\) 为零的增强 cap](work/ade-enhancement-profile.md)，[整拼接](work/ade-enhancement-cohomology.md)和[边界标记](work/ade-enhancement-boundary.md)仍只需每个补域的一条受控接缝，不需统一 cap 数或 Milnor 数。
 
-[原度量选择](work/metric-selector.md)和[四维格承载](work/metric-lattice-selection.md)仍保留各自直径与核心假设。当前缺口是从任意相关极限提取完整填充及有限整限制数据，尤其处理增强点、开放分层与额外拓扑；没有普遍直径界、普遍填充提取或普遍原始次数界。
+允许 cap \(H^2\ne0\) 的新拼接定理则保留完整外侧分面图与有限局部整 \(H^1,H^2\) 图。ADE 接口使 Mayer–Vietoris 左端映射 \(c\) 满射，同态提升的变化可由源自同构吸收，剩余仅有限 \(\operatorname{Ext}^1(P,\ker c)\) 歧义。固定标记孤立解析 germ 的实际 Milnor 家庭，加上相容分面、接口和全局边界标记，可提供这些图；非 LCI 的 \(b_2=2\) cap 因而允许。此处不能沿用较弱的单接缝假设。
+
+解析提取仍有三层区别。尺度 \(r_i\le C d_i^{-1/6}\) 的带基点极限可用整重标定得到正规解析结构；中间尺度尚未由此处理。原逼近域若确有共同盒中的收敛 hypersurface 方程和横截分面，可识别为标记 Milnor cap；正则核心环带上收敛全纯坐标可给接缝同位。若整个紧序列实际属于一个有限维 proper flat 解析家庭，则有限拓扑类型界定原始立方。切锥代数性、一个解析极限或一个完整 bubble 均不自动提供这些原域与家庭数据。
+
+[单尺度 bubble](work/adapted-ade-bubble.md)、[局部抵消](work/ade-period-regularity.md)与[条件周期定理](work/metric-ade-period.md)继续区分实际投影和正规化周期；[四维格承载](work/metric-lattice-selection.md)保留其核心假设。任意相关极限的几何提取、持续非零核心二周期及普遍归一化直径界仍未获得。
 
 ## 保留路线
 
@@ -115,13 +118,13 @@ H^2S\le18e^2\bigl(3e+2b+B(e)\bigr).
 ## 当前推进
 
 1. 非零低维切向像：控制剩余支持，特别是正规支持的负 \(A^2\) 及一般非 Cartier／混合被包含残余；零系统附件已由判别式定理控制。
-2. 实际度量提取：建立填充与边界标记，处理非零 cap \(H^2\)、非孤立情形及全局无极化极限。
+2. 实际度量提取：处理奇异 link 的端，构造原逼近域上的解消映射或标记填充家庭，并控制持续核心周期与归一化直径。
 3. 未受控收缩墙：处理 \(E^3\ne0\) 的曲线除子墙、高秩小收缩及任意长 flop 链，不能预设其目标三次型或极化有界。
 
-非 LCI cap 扩展、全局极限提取和 crepant cap 模型的后续笔记尚未纳入本批结论。高秩节点指标、真正的 Serre 属数下降、典范光滑扩张、一般极小模型及对称幂／nef 面估计仍是开放的替代路线。这些是研究选择，不是接续任务必须逐项完成的额外要求。
+有界局部 potential 的后续笔记尚未纳入本批结论。高秩节点指标、真正的 Serre 属数下降、典范光滑扩张、一般极小模型及对称幂／nef 面估计仍是开放的替代路线。这些是研究选择，不是接续任务必须逐项完成的额外要求。
 
 ## 记录边界
 
-本页整合第七批 11 篇冻结笔记，包含四篇源支持笔记及接续归属记录，并通过链接保留此前成果。前六批提交依次为 17c1367、288410f、61957cf、80c3b8e、3830830、8e9aa74。Lacia 按入口组织整合，团队遵守 Owner 的并发与层级限制。
+本页整合第八批 9 篇冻结笔记，并通过链接保留此前成果。前七批提交依次为 17c1367、288410f、61957cf、80c3b8e、3830830、8e9aa74、1b8fbc3。Lacia 按入口组织整合，团队遵守 Owner 的并发与层级限制。
 
 来源定位、前序检索及局部代数检查只支持其明确用途；文档检查覆盖链接与格式。本批没有追加独立数学审计，未变结果没有重新复核。全部新论证尚待独立复核，普遍选择子上界和实际无限紧致变形族仍未得到，整体研究目标继续推进。
