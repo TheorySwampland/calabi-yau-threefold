@@ -66,7 +66,7 @@ $$
 
 Neither field inclusion in (5) reverses. In particular, (4) descends to $X$ precisely when its coordinate field is contained in $\mathbf C(X)$; geometrically, it must be constant on general $q$-fibres. Gonality of the curves does not impose that condition. The base coordinates already fail to descend when distinct family members through a general point have distinct parameters.
 
-Taking traces or elementary symmetric functions of the coordinates gives rational functions on $X$, but one still has to prove that suitably chosen functions are algebraically independent, control the degree of the generated subfield, and identify a rationally connected three-dimensional target. None of those statements follows merely from (3)–(5). No impossibility theorem for every possible use of bounded correspondences is claimed here; the immediate covering-family argument has exactly this missing descent step.
+For two dominant generically finite maps from a common incidence space to $X$ and a threefold $S$, of degrees $a$ and $d$ respectively, the full cycle trace automatically defines a generically finite map $X\dashrightarrow Z\subset\operatorname{Sym}^a(S)$ whose degree $\delta$ divides $d$, by the [exact trace-factorization theorem](covering-correspondence-descent.md#full-cycle-trace-factorization). Thus the full trace field has transcendence degree three. What remains missing is rational connectedness of the trace image $Z$ and descent of the fibrewise correspondence to an appropriate rational quotient; these do not follow from the degree factorization.
 
 The standard inequalities
 

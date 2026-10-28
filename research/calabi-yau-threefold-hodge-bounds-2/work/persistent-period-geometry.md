@@ -200,7 +200,7 @@ $$
 \pi\ell C(h)\bigl(12+\max\{\rho-h,0\}\bigr)+6E_-.}
 $$
 
-No sign is assumed for the other slopes. For isolated rational boundary fibres, the proved bound $\max\{-a_s,0\}\le\alpha_s^{1,2}\le h$ recovers an explicit error term. For general semistable boundary fibres, the formula alone does not eliminate $E_-$: [Eriksson–Freixas i Montplet–Mourougane, Corollary 7.9](https://arxiv.org/pdf/1809.05452v2) expresses $12a_s$ in the Kulikov case as $\chi(D^{(2)})-6Q$, where $Q$ counts quadruple points. No nonnegativity claim is inferred from that expression.
+For isolated rational boundary fibres, the proved bound $\max\{-a_s,0\}\le\alpha_s^{1,2}\le h$ recovers an explicit error term. The subsequent [Kulikov boundary theorem](kulikov-boundary-charge.md) proves that $a_s\ge0$ for projective semistable Kulikov germs with smooth total space and simple normal crossings central fibre: the stratum expression $12a_s=\chi(D^{(2)})-6Q$ equals the sum of nonnegative Euler characteristics of the double-surface complements. The same sign descends when such a model exists after finite base change and agrees with the original smooth fibres. Thus this boundary class contributes zero to $E_-$. General semistable germs without the stated Kulikov condition retain the explicit negative allowance.
 
 ## Missing production statement
 

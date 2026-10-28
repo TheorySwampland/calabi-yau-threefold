@@ -162,7 +162,7 @@ The larger rational subspace $\ker p(T)$ does exist, but its remaining conjugate
 
 Thus (14) is an arithmetic obstruction occurring within the actual geometric spectral data. It is not a construction of a Calabi–Yau counterexample. A rational nef class elsewhere in the full Chern-null face remains possible and would close this branch by the earlier reduction.
 
-The complementary [rank-four dynamic analysis](rank-four-dynamic-cubic.md) examines the first nonreciprocal residual possibility: a totally real cubic field. Its normal form and group restriction should be read with the precise status and hypotheses recorded there.
+The complementary [rank-four dynamic analysis](rank-four-dynamic-cubic.md) identifies a totally real cubic-field normal form. The 2026-10-28 continuation [A geometric escape from the cubic-field sector](cubic-field-geometric-escape.md) places its cyclic residual in the bounded birational $c_2$-contraction sector. Consequently $\rho\le4$ with infinite automorphism group is now covered, pending separate mathematical review; the higher-degree obstruction above remains relevant beyond that rank-four closure.
 
 ## The selection gap
 
@@ -170,6 +170,6 @@ This route now removes quadratic dynamical degree, in every Picard rank, from an
 
 The inherited [cubic-lattice obstruction](../../calabi-yau-threefold-hodge-bounds/work/cubic-lattice-obstruction.md) already shows why lattice integrality, Riemann–Roch congruences, mixed nef positivity, and the Hodge signature alone cannot provide an absolute small-volume or small-Chern selector. That formal obstruction is not a geometric realization theorem. No new formal lattice is introduced here.
 
-For the full target one still needs an actual geometric production statement: a rational nonbig nef class, a uniformly controlled integral polarization, or a contraction/smoothing with a uniform Hodge budget. In the remaining dynamic case, the most precise missing statement is control of the extra conjugate directions in the rational spectral block, or a separate reason why the full Chern-null face has rational span. Semiampleness starts after that selection step.
+For the full target one still needs an actual geometric production statement: a rational nonbig nef class, a uniformly controlled integral polarization, or a contraction/smoothing with a uniform Hodge budget. In the remaining higher-rank dynamic case, the most precise missing statement is control of the extra conjugate directions in the rational spectral block, or a separate reason why the full Chern-null face has rational span. Semiampleness starts after that selection step.
 
 All statements here concern an actual biregular automorphism of one smooth model. A general birational selfmap need not preserve that model's cubic or second Chern functional. If a smooth birational model satisfies the theorem, its Hodge bound passes to $X$ by birational invariance of the Hodge numbers of smooth Calabi–Yau threefolds.

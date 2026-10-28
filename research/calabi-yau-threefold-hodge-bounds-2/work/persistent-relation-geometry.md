@@ -179,6 +179,26 @@ $$
 
 This weaker completion requirement allows general boundary fibres only at the price of a uniform bound on their total negative BCOV contribution. An arbitrary compactification does not provide that bound automatically.
 
+## Potential Kulikov boundary
+
+The subsequent [Kulikov boundary theorem](kulikov-boundary-charge.md) removes the negative allowance for a concrete additional class. A projective semistable Kulikov germ with smooth total space and reduced SNC central fibre satisfies
+
+$$
+12a_s=\sum_{i<j}e(D_{ij}\setminus B_{ij})\ge0.
+$$
+
+The sign also holds if such a model exists after a finite base change and agrees with the original family on smooth fibres. The reduction degree is unrestricted. Thus the nodal chain theorem (2) remains valid when the unselected singular fibres of each completion are nodal or admit such Kulikov reductions; the completion need not be entirely nodal.
+
+For an arbitrary selected small cDV transition, assume its completion has smooth total space at the selected fibre and every other singular germ is nodal or admits the indicated Kulikov reduction. The same theorem gives
+
+$$
+\mu_Z\le\pi\ell P(h')\bigl(12+\max\{\rho'-h',0\}\bigr)+6h'.
+$$
+
+Consequently the small-transition chain bound (5) holds with the smaller shift $c_0=12+6H$. This extension allows reducible unselected boundary fibres with triple curves and quadruple points, without an extra negative BCOV budget.
+
+There is an explicit recognition criterion on a smooth projective semistable germ. For one relatively ample divisor $A$, the finitely many inequalities $K_{\mathcal Y/C}D_iA^2\ge0$ on all central components force its relative canonical evaluation divisor to vanish, by the weighted graph-Laplacian argument in the linked proof. In particular a smooth semistable relative minimal model is Kulikov. The supplied MMP results do not guarantee that a produced minimal model retains smooth total space and an SNC fibre, so this criterion does not assert universal Kulikov reduction.
+
 ## Relation quotient and circuit consequence
 
 For the selected nodal target, $K\subset\mathbb Q^N$ is the exceptional-curve relation space, $q=\dim K$, and
@@ -243,6 +263,6 @@ independently of the number of nodes. Numerical semiampleness or abundance appli
 
 ## Remaining production requirement
 
-The new sufficient condition is a uniform compact-smoothing complexity bound with isolated rational boundary, or a uniform complexity and negative BCOV budget for general boundary. It is not supplied by the existence of a local smoothing, semistable reduction, or the numerical semiampleness theorem. A universal Hodge argument along this route still needs a bounded endpoint class that every target can reach and a way to construct the required compact completions, or an independent estimate for their complexity.
+The new sufficient condition is a uniform compact-smoothing complexity bound with isolated rational boundary or with the stated potential Kulikov boundary, or a uniform complexity and negative BCOV budget for general boundary. It is not supplied by the existence of a local smoothing, semistable reduction, or the numerical semiampleness theorem. A universal Hodge argument along this route still needs a bounded endpoint class that every target can reach and a way to construct the required compact completions, or an independent estimate for their complexity.
 
 This is a genuine global condition on families containing the transitions. It controls all nodes, including the coordinates supporting the persistent relation quotient, without assuming those relations can be made local. No universal completion theorem or unrestricted Hodge bound is claimed.

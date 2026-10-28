@@ -2,6 +2,8 @@
 
 Date: 2026-10-28. Status: new deduction about the actual intersection cubic and numerical automorphism action, with complete arguments below; pending separate mathematical review. This is a necessary form for a remaining sector, not a construction of a Calabi–Yau threefold or an exclusion of that sector.
 
+Continuation, 2026-10-28: [A geometric escape from the cubic-field sector](cubic-field-geometric-escape.md) now places the cyclic residual described below in the uniformly bounded birational $c_2$-contraction sector. Thus $\rho\le4$ with infinite automorphism group belongs to the bounded sector, pending separate mathematical review. The valid conditional norm-form derivation below is retained; its description of the cyclic case as unresolved predates this continuation.
+
 Let $X$ be a smooth strict projective Calabi–Yau threefold in the stated problem, with $\rho(X)=4$. Put
 
 $$
