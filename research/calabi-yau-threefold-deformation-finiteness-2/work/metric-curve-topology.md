@@ -1,0 +1,292 @@
+# Fourth-homology transport across an ADE curve tube
+
+Date: 2026-10-28. Status: local-system calculation and conditional metric degree bound, awaiting independent review.
+
+## Result
+
+A smooth tube of ADE fillings over a closed curve has two distinct sources of second cohomology: the base curve and invariant transverse root classes. Killing all root invariants leaves the base class. The exact boundary sequence identifies that remaining class with the relative fundamental class of a transverse four-dimensional fiber.
+
+This gives a stronger carrier criterion than requiring the tube's entire \(H^2\) to vanish. With a controlled compact core and uniformly Lipschitz tube projections to base curves of area bounded below, coarea supplies transverse fibers of bounded mass. Either fourth homology is already carried by the core, or a bounded integer combination of these fibers can be capped inside the core. In both cases the primitive ample cube is bounded.
+
+The metric result does not assume a fixed boundary-fibration marking. Its hypotheses still require actual smooth bundles over closed curves, zero invariant root space, and uniform bounds on their projections. It does not treat enhancement points, intersecting singular strata, or an open base curve.
+
+## Fiber and monodromy
+
+Let
+
+\[
+\pi:W\longrightarrow C
+\]
+
+be a smooth locally trivial bundle of compact oriented four-manifolds with boundary, over a connected closed oriented real surface. Write \(F\) for its fiber, \(M=\partial W\), and \(L=\partial F\). The structure group preserves the fiber orientation and boundary.
+
+Assume \(F\) is a compact ADE Milnor or resolution fiber. The properties used below are
+
+\[
+H^q(F;\mathbf Q)=0\quad(q\notin\{0,2\}),
+\qquad H^0(F;\mathbf Q)=\mathbf Q,
+\]
+
+and \(L\) is a rational homology three-sphere. The intersection pairing on
+
+\[
+R=H_2(F;\mathbf Z)/\operatorname{torsion}
+\]
+
+is the negative Cartan pairing. These facts, including the equality of the underlying smooth Milnor and resolution manifolds, are recalled in [Ohta–Ono, *Simple singularities and topology of symplectically filling 4-manifold*, §1, pp. 575–576](https://ems.press/content/serial-article-files/42843?nt=1).
+
+Let \(\mathcal R\) be the root local system on \(C\), and let
+
+\[
+I=H^0(C;\mathcal R_{\mathbf Q})
+\tag{1}
+\]
+
+be its invariant space. Monodromy preserves the integral negative-definite pairing, so its image is finite. Averaging over that image identifies rational invariants with rational coinvariants. No such integral identification is asserted.
+
+## Exact cohomology sequence
+
+All groups in this section have rational coefficients. The ordinary and relative fiber cohomology are concentrated in degrees
+
+\[
+H^*(F):0,2,
+\qquad H^*(F,L):2,4,
+\qquad H^*(L):0,3.
+\]
+
+The base has real dimension two, so the relevant Serre spectral sequences have no possible nonzero differential. They give
+
+\[
+H^2(W,M)\simeq I,
+\qquad
+0\longrightarrow H^2(C)
+\xrightarrow{\pi^*}H^2(W)
+\longrightarrow H^0(C;\mathcal R_{\mathbf Q}^*)
+\longrightarrow0,
+\tag{2}
+\]
+
+and
+
+\[
+H^2(M)\simeq H^2(C)\simeq\mathbf Q,
+\qquad H_3(M)\simeq\mathbf Q.
+\tag{3}
+\]
+
+The relative-to-absolute map on a fiber,
+
+\[
+H^2(F,L)\longrightarrow H^2(F),
+\]
+
+is the nondegenerate Cartan intersection map \(R_{\mathbf Q}\to R_{\mathbf Q}^*\). It is monodromy equivariant. Therefore the map \(H^2(W,M)\to H^2(W)\) is injective, and its image projects isomorphically onto the rightmost group of (2).
+
+Restriction to the boundary yields the canonical splitting
+
+\[
+\boxed{
+H^2(W)=\pi^*H^2(C)\oplus
+\ker\bigl[H^2(W)\longrightarrow H^2(M)\bigr],
+}
+\tag{4}
+\]
+
+where the second summand is the image of \(H^2(W,M)\simeq I\). Indeed, restriction identifies the first summand with \(H^2(M)\), while the relative summand lies in its kernel and has the required dimension.
+
+Poincaré–Lefschetz duality translates (4) into
+
+\[
+\boxed{
+0\longrightarrow H_4(W)\simeq I
+\longrightarrow H_4(W,M)
+\xrightarrow{\partial}H_3(M)\simeq\mathbf Q
+\longrightarrow0.
+}
+\tag{5}
+\]
+
+The positive relative fiber class \([F]\in H_4(W,M)\) maps to the boundary fiber class \([L]\in H_3(M)\), which is nonzero. In particular, if \(I=0\),
+
+\[
+H_4(W,M)=\mathbf Q[F],\qquad
+\partial[F]=[L],\qquad
+H^2(W)=\pi^*H^2(C)\ne0.
+\tag{6}
+\]
+
+Thus zero root invariants do not imply the vanishing used in [the point-filling carrier theorem](metric-lattice-selection.md). Instead, the surviving obstruction has one explicit relative generator and one explicit boundary image.
+
+For comparison, \(H^4(W)\simeq H^2(C;\mathcal R_{\mathbf Q}^*)\) is a coinvariant group, identified with the invariant space by the finite monodromy pairing. Also \(H^3(W)\simeq H^1(C;\mathcal R_{\mathbf Q}^*)\) can be large even when \(I=0\). The argument does not discard that third cohomology.
+
+## Meaning of monodromy cancellation
+
+If monodromy preserves the positive chamber generated by the irreducible exceptional curves of a resolution, it permutes those curves. The sum of their classes is a nonzero invariant. Hence \(I=0\) is impossible in that chamber-preserving situation.
+
+The underlying smooth four-manifold alone does not specify such a chamber. Picard–Lefschetz transformations in a smoothing can act by Weyl transformations, which can have no invariant vector. The existing [finite diagonal model](../../calabi-yau-threefold-deformation-finiteness/work/primitive-collapse-curvature.md#a-finite-monodromy-model) already demonstrates actual cancellation in a noncompact geometric setting; it is not reproduced as a new example here.
+
+An integral caution remains. For the \(A_r\) root lattice
+
+\[
+R=\{(x_0,\ldots,x_r)\in\mathbf Z^{r+1}:\sum x_j=0\},
+\]
+
+let \(\sigma\) cyclically permute the coordinates. Then
+
+\[
+R^{\langle\sigma\rangle}=0,
+\qquad R_{\langle\sigma\rangle}\simeq\mathbf Z/(r+1).
+\tag{7}
+\]
+
+For the second assertion, the classes of all consecutive roots become equal in the coinvariants, and their sum gives the relation \((r+1)a=0\). The resulting cyclic group has the indicated order, equivalently \(|\det(1-\sigma)|=r+1\) on the root space. Thus rational cancellation need not remove integral torsion. The capping argument below deals with torsion in the fixed global core rather than assuming that (5) is an integral short exact sequence with primitive generators.
+
+## The global boundary map
+
+Let \(X\) be a member of the problem's class with \(\rho(X)=1\). Decompose it as
+
+\[
+X=K\cup W_1\cup\cdots\cup W_m,
+\qquad K\cap W_a=M_a=\partial W_a,
+\]
+
+with collared disjoint boundaries. Suppose each \(W_a\to C_a\) satisfies the preceding bundle hypotheses and has zero root invariant space.
+
+Excision and (6) identify the relevant part of the pair sequence as
+
+\[
+H_4(K;\mathbf Q)\longrightarrow H_4(X;\mathbf Q)
+\xrightarrow{\delta}\mathbf Q^m
+\xrightarrow{B}H_3(K;\mathbf Q),
+\tag{8}
+\]
+
+where the \(a\)-th standard basis vector corresponds to \([F_a]\) and
+
+\[
+B(e_a)=[L_a]\quad\text{in }H_3(K;\mathbf Q).
+\tag{9}
+\]
+
+Since \(H_4(X;\mathbf Q)\) has dimension one,
+
+\[
+\dim\ker B\le1.
+\tag{10}
+\]
+
+If \(B\) is injective, fourth homology is carried by \(K\). Otherwise its kernel is a line, and a nonzero rational relation among the boundary fiber classes lifts to the nonzero global fourth-homology class.
+
+For one tube this is particularly transparent. If \([L]\ne0\) in \(H_3(K;\mathbf Q)\), the core carries all fourth homology. If \([L]=0\), a positive integer multiple of \(L\) bounds an integral four-chain in \(K\), and capping the corresponding multiple of the transverse fiber gives a nonzero global integral four-cycle. The local second cohomology in (6) therefore does not by itself prevent a degree bound; what matters is controlling the masses of the relative fiber and its cap.
+
+## Uniform filling on a fixed core
+
+**Lemma.** Fix a compact smooth Riemannian manifold \((K,h)\), possibly with boundary. For each \(B<\infty\), there is \(J_K(B)<\infty\) such that every integral three-cycle \(z\) with
+
+\[
+\operatorname{Mass}_h(z)\le B,
+\qquad[z]=0\text{ in }H_3(K;\mathbf Z)
+\]
+
+bounds an integral four-chain of \(h\)-mass at most \(J_K(B)\). Moreover only finitely many integral homology classes in \(H_3(K;\mathbf Z)\) have representatives of mass at most \(B\).
+
+**Proof.** For the second statement, choose smooth closed three-forms representing a basis dual to the free integral homology lattice. Their comass bounds and the mass bound constrain the integer periods to finite sets. The torsion subgroup of \(H_3(K;\mathbf Z)\) is finite.
+
+For the filling assertion, fix a finite smooth triangulation of \(K\). The Federer–Fleming deformation theorem moves \(z\) to an integral simplicial cycle \(P\), through an integral four-chain \(Q\), with
+
+\[
+\operatorname{Mass}_h(P)+\operatorname{Mass}_h(Q)
+\le C_K\operatorname{Mass}_h(z).
+\tag{11}
+\]
+
+This is the fixed-triangulation form of the integral deformation theorem in [Federer–Fleming, *Normal and integral currents*, Annals of Mathematics 72 (1960), 458–520](https://doi.org/10.2307/1970227). It follows by radial deformation through the simplices; a fixed collar first pushes chains off the boundary if needed. Integer coefficients are preserved. Because the triangulation is finite and its simplex volumes are positive, only finitely many \(P\) satisfy the bound in (11). Each such \(P\) that occurs here is nullhomologous. Choose one integral simplicial filling for each of these finitely many cycles. Their masses have a finite maximum. Adding the deformation chain \(Q\) proves the assertion. ∎
+
+The lemma uses a fixed compact core, not a uniform filling theorem for the varying entire threefolds. It also distinguishes integral nullhomology from rational nullhomology; the latter requires clearing the fixed core's torsion.
+
+## Coarea produces a carrier without a fixed boundary marking
+
+**Theorem.** Let \(X_i\) be Picard-number-one members of the problem's class, with primitive ample \(H_i\), \(d_i=H_i^3\), and Kähler metrics satisfying
+
+\[
+[\omega_i]=d_i^{-1/3}H_i,
+\qquad\operatorname{Vol}_{g_i}(X_i)=1/6.
+\]
+
+Suppose the following data exist:
+
+1. A fixed compact oriented six-manifold \((K,h)\) with boundary \(M_1\sqcup\cdots\sqcup M_m\), and embeddings \(f_i:K\hookrightarrow X_i\) with \(f_i^*g_i\le L^2h\).
+2. Complementary components \(W_i^a\) with \(\partial W_i^a=f_i(M_a)\), each a smooth ADE filling bundle \(\pi_i^a:W_i^a\to C_i^a\) over a closed connected oriented Riemannian surface.
+3. Zero invariant root space for every bundle, a common Lipschitz bound \(\operatorname{Lip}(\pi_i^a)\le\Lambda\), and \(\operatorname{Area}(C_i^a)\ge A_0>0\).
+
+Then the primitive degrees \(d_i\) are bounded by a constant depending only on \(K,h,L,\Lambda,A_0\). The boundary fibrations need not be identified with fixed fibrations on \(M_a\), and no bound on the genera of \(C_i^a\) is assumed.
+
+**Proof.** Write \(F_{i,y}^a=(\pi_i^a)^{-1}(y)\), and let \(L_{i,y}^a\) be its boundary pulled back to \(M_a\) by \(f_i\). The smooth coarea formula gives
+
+\[
+\int_{C_i^a}\operatorname{Mass}_{g_i}(F_{i,y}^a)\,dA(y)
+\le\Lambda^2\operatorname{Vol}_{g_i}(W_i^a).
+\tag{12}
+\]
+
+On the boundary, \(\pi_i^a\circ f_i\) is \(\Lambda L\)-Lipschitz with respect to \(h\). A second coarea formula gives
+
+\[
+\int_{C_i^a}\operatorname{Mass}_{h}(L_{i,y}^a)\,dA(y)
+\le(\Lambda L)^2\operatorname{Vol}_{h}(M_a).
+\tag{13}
+\]
+
+The two-dimensional Jacobian is at most the square of the Lipschitz constant in both formulas. Markov's inequality allows a point \(y_i^a\) satisfying both
+
+\[
+\operatorname{Mass}_{g_i}(F_i^a)
+\le\frac{4\Lambda^2}{6A_0}=:P,
+\qquad
+\operatorname{Mass}_{h}(L_i^a)
+\le\frac{4(\Lambda L)^2\operatorname{Vol}_h(M_a)}{A_0}=:Q_a.
+\tag{14}
+\]
+
+Indeed, each failure set has at most one quarter of the base area. Regard \(L_i^a\) as an integral three-cycle in \(K\). The lemma shows that only finitely many tuples
+
+\[
+\bigl([L_i^1],\ldots,[L_i^m]\bigr)
+\in H_3(K;\mathbf Z)^m
+\tag{15}
+\]
+
+can occur. For each tuple, form the rational map \(B\) in (8).
+
+If \(\ker B=0\), the core carries nonzero fourth homology. The fixed-core mass argument in [metric lattice selection, Proposition 2](metric-lattice-selection.md#a-compact-metric-core) bounds \(d_i\) uniformly.
+
+Otherwise \(\ker B\) has dimension one by (10). For each of the finitely many tuples, choose a nonzero integral vector \(a=(a_1,\ldots,a_m)\) spanning this rational kernel. Let \(t\) kill the torsion subgroup of \(H_3(K;\mathbf Z)\), with \(t=1\) if it is trivial. The integral cycle
+
+\[
+z_i=\sum_a ta_a L_i^a
+\]
+
+is integrally nullhomologous in \(K\), and has uniformly bounded \(h\)-mass by (14). The filling lemma provides \(Q_i\) in \(K\) with \(\partial Q_i=z_i\) and uniformly bounded mass. Now
+
+\[
+Z_i=\sum_a ta_a F_i^a-(f_i)_*Q_i
+\tag{16}
+\]
+
+is an integral four-cycle in \(X_i\), of uniformly bounded \(g_i\)-mass. Its image in \(H_4(X_i,K_i;\mathbf Q)\) is the nonzero vector \(ta\), so its real homology class is nonzero. The calibration gap
+
+\[
+\operatorname{Mass}_{g_i}(Z_i)\ge\tfrac12d_i^{1/3}
+\]
+
+therefore bounds \(d_i\). Finitely many tuples in (15) permit one common bound. ∎
+
+The capping multiplier comes from the fixed core's homology and the finitely many boundary classes of bounded mass. No uniform integral invariants-to-coinvariants index for the ADE root lattice is silently assumed. Additional complementary components with \(H^2=0\) contribute no relative fourth homology and can be included without changing the argument.
+
+## Geometric boundary of the result
+
+The parent [curve-locus note](metric-curve-locus.md) addresses when rank one and a nonzero boundary Kähler period force the invariant root space to vanish. The theorem above treats the remaining base-class obstruction once that vanishing is known. The two ingredients have different hypotheses: boundary-period positivity is topological and Kähler, while the coarea argument requires actual uniformly Lipschitz projections on the whole filling domains.
+
+Knowing only that the regular limit is transversely modeled on \(\mathbf C^2/\Gamma\) does not construct those projections. A singular stratum with enhancement points is not a smooth bundle of one fixed ADE fiber. An open stratum also lacks the closed-base calculation (2)–(6), and its ends can carry extra relative data. Neither case is absorbed by calling its generic monodromy Weyl monodromy.
+
+The result supplies a concrete sufficient bridge through monodromy cancellation: bounded transverse fiber mass together with controlled core filling replaces the stronger requirement \(H^2(W)=0\). The remaining extraction problem is to obtain the bundle and projection hypotheses from arbitrary Ricci-flat degeneration, or to extend the carrier argument across the extra topology at enhancement points and open ends.

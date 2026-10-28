@@ -6,7 +6,7 @@ The [input record](input/README.md) governs the source hierarchy. The [Atlas pro
 
 The three supplied OpenAI manuscripts are copied at `1581d4cbdd69a0faf34b2089614fe2a814316a6a` and may be adopted under their original hypotheses:
 
-| Manuscript | Use through the third batch |
+| Manuscript | Use through the fourth batch |
 | --- | --- |
 | [Numerical Semiampleness of Nef Adjoint Divisors](input/openai/numerical-semiampleness/main.tex), 2026-10-03 | Theorem `thm:main` and Corollary `cor:cy` for rational nef divisors; rational null selectors give fibrations. The actual jet construction is explored for possible quantitative reuse. |
 | [Log abundance in characteristic zero](input/openai/log-abundance/main.tex), 2026-09-24 | Rational log abundance on geometric generic minimal models. |
@@ -79,8 +79,19 @@ The Hartshorne–Serre criterion and the third batch's universal ribbon construc
 
 The arithmetic width inequalities, exact excess-fiber calculation, and finite compatibility equations are derived in their notes. Their hypotheses concern actual nef faces, actual incidence kernels, and actual projective extension data. No purely numerical model is promoted to an algebraic CY3 realization.
 
+## Fourth-batch primary source
+
+| Source | Exact use and retained boundary |
+| --- | --- |
+| Lehmann, *On Eckl's pseudo-effective reduction map*, Theorem 3.1 and the precise quotient statements cited in [kernel quotient fiber](work/kernel-quotient-fiber.md) | Generic quotients of the actual flat curve family with open evaluation. The quantitative [two-step argument](work/kernel-curve-quotient.md) distinguishes ordinary chains from compact Chow chains and does not apply a curve-family theorem to arbitrary higher-dimensional special fibers. The multiplicity and mixed-volume bounds are derived directly at the retained kernel scope. |
+| Ohta–Ono, *Simple singularities and topology of symplectically filling 4-manifold*, §1, pp. 575–576 | ADE filling topology and its nonsingular root pairing in [metric curve topology](work/metric-curve-topology.md). Actual monodromy and the base cohomology class remain in the calculation. |
+| Eells–Sampson, *Harmonic mappings of Riemannian manifolds*, §3; Federer–Fleming, *Normal and integral currents*, Annals of Mathematics 72 (1960) | Bochner propagation for a genuine holomorphic tube projection to a nonpositively curved base, and bounded integral fillings in a fixed controlled core. No projection or uniform core is inferred from an arbitrary metric limit. |
+| Bakker–DeVleming–Filipazzi–Laza–Li–Svaldi–Wang–Zhao, *Deformations of fibered Calabi–Yau varieties*, arXiv:2604.14024, Theorems 1.1 and 1.2 | Persistence of actual projective connected-fiber morphisms, including birational contractions, under the specified source deformations; [conifold source selector](work/conifold-source-selector.md). This is an additional primary research input, without the special authority of the three supplied manuscripts. The note transports nodal configurations, not every smoothing class. |
+
+The [contraction-polarization theorem](work/conifold-polarization-index.md) uses MST Theorem 6 with the actual big boundary and supplied pullback class. Its finite-type rigid-curve argument controls the integral lattice inclusion, rather than inferring saturation from rational cohomology or local analytic node type. It does not replace a bound on the target's ample cube by a bound on the source's minimum nef-big cube.
+
 ## Verification boundary
 
 New proofs state their hypotheses and distinguish direct deductions, retained research input, standard source theorems, and the external corrected preprint. Focused algebra and source-statement checks do not certify the general geometric arguments. No new independent review task was used, and this record is a synthesis rather than an audit.
 
-The completed third-batch result is summarized in [status](status.md). Its expanded team used 12 research route leads with focused child branches, under Owner's cap of 32 concurrent agents and three levels including the root. The current kernel-curve-quotient, metric-curve-locus, and conifold-polarization-index followups remain in progress; their unfinished claims are excluded. The searches support the specific cited statements, not a fresh exhaustive certification of the unrestricted problem's open status.
+The completed fourth-batch result is summarized in [status](status.md). The expanded team used 12 research route leads with focused child branches, under Owner's cap of 32 concurrent agents and three levels including the root. The current genus-two kernel, low-tangent-image, and ADE-period followups remain in progress; their unfinished claims are excluded. The searches support the specific cited statements, not a fresh exhaustive certification of the unrestricted problem's open status.
