@@ -1,6 +1,6 @@
 # 研究状态
 
-更新：2026-10-28。已整合第二十二批 8 篇冻结笔记；后续探索继续。
+更新：2026-10-28。已整合第二十三批 9 篇冻结笔记；后续探索继续。
 
 ## 判定
 
@@ -8,17 +8,17 @@
 
 固定版本前序研究给出的 \(\eta\) 变形不变性及其与有界性、精确变形有限性的等价，仍按原证据状态保留。[来源记录](source.md)、[前序路线归属](work/predecessor-route-map.md)、[接续归属](work/predecessor-continuation-map.md)及[秩二墙归属](work/predecessor-wall-map.md)区分给定论文、继承结果及本批推导。全部新论证尚待独立复核。
 
-本批把有界源自由商推进至商 Picard 数至多三、源秩不限；残余非初等作用进一步分为四／八维 Clifford 情形与零 cubic 的 totally-real trace 退化。共同点 nodal ideal-kernel 格式则被证明不能用于任何 \(\rho=1\) 原三维簇。原始 cone 的实际度数四十四例子否定普遍 strictly negative smoothing／光滑 Fano 延拓，却具有 canonical Gorenstein cap；所述 primitive 范围的普遍 canonical cap 生产仍开放，主命题继续未解决。
+本批把任意完整支持的节点分支分为三类：两条 ordinary 分支沿用阶数界，两条 \(\Sigma\) 分支给精确有效接触线，剩余一条 \(\Sigma\)／一条 ordinary 分支由实际切向次数 \(j\) 度量。simple elementary transform 精确识别该次数，未界定它。active/passive 完成准则进一步集中到 residual Euler／原端点限制上同调及同一 mixed-branch 变化，保留 \(-2D\)；一般完整支持与主命题继续未解决。
 
-## 第二十二批结果
+## 第二十三批结果
 
 | 结果 | 论证 | 适用范围与缺口 |
 | --- | --- | --- |
-| 任意秩的代数有界 strict CY3 源，其商 \(\rho\le3\) 的全部自由有限商精确变形有限；代数有界性另沿用既有 \(\eta\)/MST。 | [实际核心几何](work/quotient-actual-core-geometry.md)。 | 非初等残余满足 \(\dim V^G\ge m\dim L^G+w\ge4\)。\(w=1\) 分支用前序 fixed-support selector，保留待复核状态；quotient rank 沿实际 action local system 不变，没有把所选 special 源的条件充作 generic 假设。 |
-| 任意源秩的残余非初等核心，若 \(F\vert_E\ne0\)，则 \(\dim L\in\{4,8\}\)，分别要求 compact \(\mathrm{SU}(2)\) 重数因子或 \(D_4\) 因子的完整 \(S_3\) Galois triality。零 cubic 部门有 totally-real field trace 描述及共同无界 ample-test trace 比。 | [Hodge–Clifford](work/quotient-core-cubic.md)、[covariance](work/quotient-clifford-covariance.md)、[pseudoeffective 退化](work/quotient-core-pseudoeffective.md)。 | \(E\) 在 actual character-kernel 下 rationally irreducible、complexification multiplicity-free。有限 \(G\) 的 pseff 截面仅张成 proper subspace；这一步也保留 fixed-support selector。未实现或排除例外核心，未证明一般实际有限子群共轭有限性。 |
-| 处处 connected reduced nodal、一般 smooth 的 common-point curve-ideal equivalence 必有 \(\rho(X)=\rho(Y)\ge2\)。一次 locally free spherical twist／inverse 不能把 point ideal 变成 shifted rank-one curve-defect sheaf；\(\operatorname{Pic}X=\mathbf Z[H]\) 时任何 curve-ideal equivalence 都不能有 scheme-theoretic CI fiber。 | [核生产与 Picard 秩](work/global-ideal-kernel-production.md)。 | 参数侧 nef-big 非 ample 是前序输入，HKR 秩传输及两项测试为本批推导。共同点排除不需 bounded \(Y\)、\(b\) 界或 codim-two 条件；没有排除一般 no-common-point kernels、higher-rank/complex 中间 twist 或非 CI 曲线。 |
-| full primitive cone 的 actual strictly negative smoothing 等价于 normal bundle \(H\) 的 smooth ample／anticanonical Fano 延拓；negative klt fiber 版本等价于 canonical Gorenstein Fano cap，\((-K_W)^4=H^3\)。 | [分次延拓](work/primitive-cone-graded-extension.md)、[Fano cap 主篇](work/primitive-cone-fano-extension.md)。 | degree-one base change 保留 full ring 与原始 \(H\)，不要求 degree-one generation。需要实际变形纤维，不能以非零 negative \(T^1\) 代替；canonical Gorenstein Fano fourfold 满足 \(\epsilon=1\) 的 BAB 前提，但普遍生产尚未证明。 |
-| 实际单连通 \(\operatorname{Pic}X=\mathbf Z[H]\)、\(H^3=44\) 的 \(V_{22}\) 双覆盖，其 primitive cone 无 strictly negative smoothing，亦无该 normal bundle 的 smooth Fano cap；同一例子有两处 canonical 奇点的 canonical Gorenstein cap。 | [实际非延拓例](work/primitive-cone-nonextension.md)、[有限自由持续与 canonical 构造](work/primitive-cone-fano-extension.md)。 | 基底负权 \(T^1\) 消失与 finite-free 持续阻止 smooth fiber，奇点不逃离原 germ；下权消失保留至少两条独立 quadrics。没有 all-conical 或任意 mixed-weight smoothing 结论，也没有否定普遍 canonical cap。 |
+| 原节点两分支都在 \(\Sigma\) 时，任意 reducible／nonreduced full \(S\) 上的 intrinsic tangent line 满足 \(\mathcal A\vert_R\simeq\mathcal O_R(C\cap R)\)，并有 \(\lambda\vert_R\simeq\mathcal O_R\)。 | [两分支完成](work/source-two-branch-support.md)、[实际 incidence](work/source-two-branch-incidence.md)。 | \(R\not\subset C\)，所有实际 tangent sections 沿 \(R\) 为零；接触为有效 Cartier。线恒等式不需原 regular section，不要求两 source arcs 的水平除子覆盖 \(S\)。 |
+| 一条 \(\Sigma\) 分支留下 actual ordinary tangent map，\(j=\deg\tau_R^*\mathcal O(1)\)，且 \(\deg\mathcal A\vert_R=\delta_R-j\)。在 reduced full support／regular section 的专化范围，source-conormal family 是行列式阶数恰一的 elementary transform，quotient line 的 degree 正是 \(j\)。 | [mixed 切向线](work/source-two-branch-local.md)、[residual 专化](work/source-residual-specialization.md)、[simple node](work/source-residual-specialization-node.md)。 | 有界 horizontal degree 与 \(\delta_R\) 不给 \(j\) 上界；首个 residual jet 杀掉所需 node kernel。局部 nodal 模型和 quasiprojective ribbon 只反驳简化接口，不是紧致实际核的无界反例。 |
+| 两个一般 regular tangent members 的完整 primary ideals 不同时，可由饱和 comparison kernel 界定 \(\mathcal O_R(-S)\)。局部三个平滑标记确实保留 \(\Sigma\) 分量及整条 attaching-node 路径。 | [primary variation 与标记边界](work/source-two-branch-support.md)、[垂直 module](work/source-residual-specialization-algebra.md)。 | uniform kernel 估计保留 bounded curves／full primary 条件。三个 completed-DVR lifts 未给 bounded algebraic classifying graph；proper moduli、ramification 抵消或行列式阶数一都不能补该全局界。 |
+| 写 \(S=D+R_a\)、\(A=A_{R_a}\)，完整支持有界归结于 \(\chi(\mathcal O_C)-A^2+\mathfrak q_{\rm mix}(S)\) 的统一上界。\(\mathfrak q_{\rm mix}\) 只来自完全移除 passive 素分量上的 one-\(\Sigma\)/one-ordinary pencil。 | [active/passive 完成准则](work/source-active-passive-completion.md)、[精确交数](work/source-active-passive-intersection.md)。 | shared passive 限制与 passive-contained residual 全重数已控。统一 residual Euler 与指定 mixed tangent-map degree 界足够，但均未一般证明；\(\lambda\vert_{R_a}=\omega_{R_a}(A+2D)\) 的修正不能删掉。 |
+| 原 tangent section 的 annihilator／cokernel 有界，且 \(h^0(\mathcal O_S)\le w+B\)、\(\chi(\mathcal O_C)\le SC\le w+\delta+B\)。\(D=0\) 时新的精确计算改进任意残余为 \(SC\le B_0+h^0(\mathcal O_S)+1\)。 | [原 extension algebra](work/source-active-passive-algebra.md)。 | \(w=h^0(R_a,\mathcal O_{R_a}(-D-A))\)、\(\delta=h^1(D,\mathcal O_D(-R_a))\) 保留原 endpoints；它们不自动有界，也不能把 \(R_a\) 当作新点对象支持。新 \(D=0\) 改进记在本笔记，旧冻结文件未改。 |
 
 ## 全局生产接口
 
@@ -36,25 +36,25 @@
 
 ## 核部门与支持边界
 
-本节始终保留[实际理想核输入](work/source-point-object.md)、处处平坦的原节点曲线族、指定余维二梯度共同点及 \(1\le b\le49\) 的有界参数部门。[任意残余完成](work/source-mixed-residual-structure.md)关闭 full integral \(S\)，[多重单素支撑](work/source-nonreduced-branch-jet.md)进一步关闭全部 \(S=mP\)：允许 nonnormality、任意 fixed multiplicity 与 residual nilpotents。regular 时每个 fixed prime 下界给 \(A^2\ge-aK\)，全 passive 部门另用旧定理；这些结论不生产普遍实际核。
+本节保留[实际理想核输入](work/source-point-object.md)、处处 flat nodal 原曲线、指定余维二梯度共同点及 \(1\le b\le49\) 的 bounded 参数部门；该格式的秩一生产排除仍有效。[任意 residual 的 integral 完成](work/source-mixed-residual-structure.md)及[任意 \(mP\) 完成](work/source-nonreduced-branch-jet.md)保持闭合。[新 regular-section 准则](work/source-two-branch-support.md)允许任意 reducibility、nonnormality、full multiplicity 与 residual：每个 exterior fixed prime 若无未受控的一条 \(\Sigma\)／一条 ordinary 分支，或被现有 primary／conormal 条件覆盖，则完整支持有界。
 
-[scheme duality](work/source-mixed-residual-duality.md)保留 \(Z=C\cap S\) 的 pure curve \(Z_1\) 与零维 torsion：\(\mathcal K(A)=\omega_{Z_1}\)，\(SC=A[Z_1]+2\chi(\mathcal O_{Z_1})+\ell_0\)。[完整 residual line](work/source-mixed-residual-line.md)由有界 \(SC\) 控制 full \(C\)、\(\omega_C\) 及 \(\mathcal O_C(S)\)，给 \(R\subset C\) 时 \(AR\ge-(w+q)HR\)。[函数代数预算](work/source-nonreduced-budget.md)把全部 \(H^0(\mathcal O_S)\) 忠实限制到 bounded \(A\)；[实际 tangent lift](work/source-nilpotent-extension-algebra.md)提升到 \((I_C\otimes\mathcal O_S)(A)\)，给 sharp \(SC\le2(B_0+B_1+1)\)。两者保留所有 Tor 与 nilpotent，只在 whole-support regular section 范围使用。
+[两条 \(\Sigma\) 分支](work/source-two-branch-incidence.md)固定横截 source germs，以非退化 mixed Hessian 平凡化 source-gradient kernel，给 \(\lambda|_R=\mathcal O_R\)、\(\mathcal A|_R=\mathcal O_R(D_R)\)，其中 \(D_R=C\cap R\) 是完整有效 Cartier 接触；无需 regular section 或水平除子覆盖。[一条固定分支](work/source-two-branch-local.md)则给 \(\deg\mathcal A|_R=\delta_R-j_R\)，\(j_R=\deg[R\to\mathbf P(T_xX/U)]\ge0\)。不同 full tangent primary ideals 的饱和比较可界定 support conormal；未覆盖时所有一般 tangent members 可共享同一完整 primary ideal。局部三标记保留旧 node path，但 bounded global pointed graph 尚缺。
 
-[passive 分离](work/source-nonreduced-passive-separation.md)无需原 regular section：负定 passive matrix 与 \(d=HA_R+HC-HD^2\) 界定最大共同 vanishing \(D\)，而 \(\omega_{A_R}=\lambda|_{A_R}(-2D)\) 及实际 charge 界定 divided lci curve。由此所有 full 支持有 \(HC\le K\) 与统一 \(S+qH\) nef，不能删掉 \(-2D\) 或把原 function algebra 换成 \(H^0(\mathcal O_R)\)。在 \(S=mP\) 的 regular 部门，源弧专化为 \(rP\)，generic residual 的首个非零 symbolic jet 阶数 \(\le K\) 给 \(S_\eta R\le aHR\)，再用 \(m/r\le K\) 控制完整 \(SR\)。它允许传输后 residual unit 消失。
+在 reduced full support／regular section 的专化范围，[actual elementary transform](work/source-residual-specialization.md)有 \(0\to\mathcal E\to\mathcal O_{\overline R\times T}^{2}\to i_*\mathcal J\to0\)，\(\mathcal J=\nu^*\mathcal O_R(-A+D_R)\)，degree 恰为 \(j_R\)。[simple-node 计算](work/source-residual-specialization-node.md)把 determinant order 固定为一，仍不界定 quotient degree 或 residual saturation order；[垂直 module](work/source-residual-specialization-algebra.md)说明平坦化可丢掉 \(\mathcal O_D(-Z)\otimes\mathbf C[t]/(t^e)\) 这一 surface-supported 数据。局部／quasiprojective 对照不是紧致核反例。原[partial transport](work/source-reducible-transport.md)、[full primary colon](work/source-reducible-tangent-factor.md)和[conormal 条件](work/source-reducible-conormal.md)继续界定已保留素分量的 cross contact，不能自动补 omitted self-normal degree。
 
-[reduced reducible 传输](work/source-reducible-transport.md)只保留实际子除子 \(B\le S\)。若 fixed prime \(R\not\subset D=S-B\)，[完整 primary subcurve](work/source-reducible-tangent-factor.md)的 bounded colon 呈示与 conormal determinant 界定 cross contact \(DR\)，不用假设 \(B=S\) 或 arc tangent 在整个 \(D\) regular。[conormal 推广](work/source-reducible-conormal.md)保留 coefficient-one 的 \(DR\le2\)、generic reduced/activity 及 omitted 分支的 residual 控制；最后仍缺 \(R\subset D\) 的 self-normal \(DR\) 和一般 crossing。普通分支继续用[stable-map 保留](work/source-stable-map-tail.md)、[有界展示](work/source-stable-map-presentation.md)与[完整路径](work/source-tail-hilbert-limit.md)；新旧[源传输](work/source-noncartier-multiple-hessian.md)及[正规范围完成](work/source-noncartier-multiple.md)按各自 full-support 假设使用。
+[active/passive 统一准则](work/source-active-passive-completion.md)以[精确交数](work/source-active-passive-intersection.md)保留 \(S=D+R_a\)、\(\lambda|_{R_a}=\omega_{R_a}(A+2D)\)，把剩余量写为 \(\chi(\mathcal O_C)-A^2+\mathfrak q_{\rm mix}(S)\)。完全移除的 passive mixed pencil 与 active mixed fixed curves 都由同一切向变化次数控制；同类两分支及 shared passive 限制已控。[原 algebra](work/source-active-passive-algebra.md)界定 annihilator，留下 \(w=h^0(R_a,\mathcal O_{R_a}(-D-A))\) 与 \(\delta=h^1(D,\mathcal O_D(-R_a))\)，不能移用新支持的 extension 预算。若 \(D=0\)，任意残余新上界为 \(B_0+h^0(\mathcal O_S)+1\)，与[忠实函数限制](work/source-nonreduced-budget.md)合并后统一；一般 \(w\)、residual Euler 与 mixed variation 仍开放。
 
 | 保留工具 | 结果及现在的作用范围 |
 | --- | --- |
 | [转置曲线](work/kernel-quotient-fiber.md)、[属二排除](work/kernel-genus-two-exclusion.md)、[阿贝尔曲面下降](work/kernel-abelian-descent.md)、[普通两步估计](work/kernel-curve-quotient.md) | \(e=H\gamma\le K\)，nef 实类满足 \(H^2N\le18e^2(N\gamma)\)，共同点行列式满足 \(H^2L_x\le36bK^2\)。全部共同点复形有界；它们继续提供新支持定理的定量接口。 |
 | [固定分量预算](work/source-fixed-tangent-divisor.md)、[参数 Hessian](work/source-fixed-tangent-hessian.md)、[固定切向曲线](work/source-fixed-tangent-curve.md)、[属二第一 jet](work/source-genus-two-surface.md)、[正规 Jacobian](work/source-normal-residual.md) | 原无残余光滑支持定理保留；源节点 Hessian 与参数判别式不同。\(S+3H\) nef 的正规推广无需 rational、canonical 或 lc 奇点。 |
-| [约化零支撑](work/source-singular-tangent.md)、[全局节点判别式](work/source-passive-residual.md)、[flat limit](work/source-excess-fiber.md)、[扩张代数](work/source-multiple-tangent.md)、[conductor](work/source-conductor-tangent.md) | \(HP_iP_j\) 负定与 \(HS^2\ge-e\) 使 active 部分有界便控制 passive 系数；全部 active 切向像二维时 \(H^2B\le K^2\)，可处理相应混合支持。扩张维数预算继续有效。 |
-| [非零铅笔](work/source-nonzero-pencil.md)、[symbolic 判别式](work/source-pencil-discriminant.md)、[残余铅笔](work/source-pencil-residual.md)、[contained Cartier](work/source-contained-cartier.md)、[外部残余](work/source-residual-cycle.md) | 系数一 conductor、固定阶 jet 与 \(S\gamma=2b_A-A^2+SC\) 是新二分的输入。whole-contained-Cartier 情形有 \(-K^2/12\le SC\le K^2/16\) 及有界 residual conormal data。新 mixed-duality 已补齐 integral／单素支撑的任意残余；单独 \(HC_{\rm out}\le K\) 仍不足以处理一般多素支持。 |
-| [稳定标记](work/source-marked-presentation.md)、[mixed-module 支持](work/source-mixed-module-bound.md)、[残余 integrability](work/source-residual-integrability.md) | 原 genus \(2\le g\le G\)、unpointed 稳定化保留节点的阶数界及实际 \(\operatorname{Ext}^1\) 维二闭合仍有效。它们过去留下的光滑 proper-residual 唯一 extension、ordinary reducible 与完全固定分支现由新定理关闭；一般 ordinary integrality 没有被强化。 |
+| [约化零支撑](work/source-singular-tangent.md)、[全局节点判别式](work/source-passive-residual.md)、[flat limit](work/source-excess-fiber.md)、[扩张代数](work/source-multiple-tangent.md)、[conductor](work/source-conductor-tangent.md)、[passive 分离](work/source-nonreduced-passive-separation.md) | \(HP_iP_j\) 负定与 \(HS^2\ge-e\) 使 active 部分有界便控制 passive 系数；全部 active 切向像二维时 \(H^2B\le K^2\)，可处理相应混合支持。扩张维数预算继续有效。 |
+| [非零铅笔](work/source-nonzero-pencil.md)、[symbolic 判别式](work/source-pencil-discriminant.md)、[残余铅笔](work/source-pencil-residual.md)、[contained Cartier](work/source-contained-cartier.md)、[外部残余](work/source-residual-cycle.md) | 系数一 conductor、固定阶 jet 与 \(S\gamma=2b_A-A^2+SC\) 是新二分的输入。whole-contained-Cartier 情形有 \(-K^2/12\le SC\le K^2/16\) 及有界 residual conormal data。[scheme duality](work/source-mixed-residual-duality.md)与[完整 residual line](work/source-mixed-residual-line.md)已补齐 integral／单素支撑的任意残余；单独 \(HC_{\rm out}\le K\) 仍不足以处理一般多素支持。 |
+| [稳定标记](work/source-marked-presentation.md)、[mixed-module 支持](work/source-mixed-module-bound.md)、[残余 integrability](work/source-residual-integrability.md) | 原 genus \(2\le g\le G\)、保留节点阶数界与实际 \(\operatorname{Ext}^1\) 维二闭合继续有效。[stable-map 保留](work/source-stable-map-tail.md)、[有界展示](work/source-stable-map-presentation.md)及[完整路径](work/source-tail-hilbert-limit.md)控制 both-ordinary 分支；[原 tangent lift](work/source-nilpotent-extension-algebra.md)的旧预算未被改写，一般 ordinary integrality 未强化。 |
 | [完整点代数](work/source-point-algebra.md)、[Koszul 形式性](work/source-point-formality.md)、[实际局部对照](work/source-point-local-model.md) | 点代数为 exterior、可取全部高 \(m_n=0\)，但不指定 incidence 判别式。mixed-Hom 为完成的 \(I_{\mathcal Z}^{\vee}\)，节点 \(T^1\) 法弧长度是 symbolic 阶数。对角 twist 与非 proper pagoda 只排除从无标记点代数恢复任意标记阶数，不是本实际核部门反例。 |
 | [多重 conormal 比较](work/source-noncartier-multiple-algebra.md)、[active conductor](work/source-active-conductor-local.md) | 固定 embedded double curve 可有任意大局部 support defect，不能替代实际 transport。若 \(S\) 沿 \(R\) generically singular 且首个 conormal map 秩一，其核精确为 \(\mathcal O_R(-S)\)；重数二／三自动满足，\(\operatorname{ord}_R(h)>\operatorname{ord}_R(I_A)\) 另给高阶版本，允许 \(R\subset C\)。在 reduced fixed cycle 前提下另有 transverse normalization correction \(\le K+b\)，未界定全部 conductor。 |
 
-[点对象窗口](work/point-object-moduli.md)、[行列式极化](work/point-determinant-polarization.md)、[低切向像](work/source-low-tangent-image.md)、[铅笔约束](work/source-pencil-completion.md)及[可动比较](work/source-pencil-movability.md)继续保留。[非正规 integral 完成](work/source-active-normalization.md)、[Cartier movement](work/source-conductor-movement.md)及其 cross-note 依赖继续有效。剩余集中于多个 reduced support primes 的 omitted/self-normal/crossing 数据，以及无原 regular section 时带精确 passive 扭转的 active intersections 和原 full function algebra；完整特殊点对象界仍未证明；该共同点格式的普遍存在已被秩一排除，更广 kernel 生产另需输入。
+[点对象窗口](work/point-object-moduli.md)、[行列式极化](work/point-determinant-polarization.md)、[低切向像](work/source-low-tangent-image.md)、[铅笔约束](work/source-pencil-completion.md)及[可动比较](work/source-pencil-movability.md)继续保留。[非正规 integral 完成](work/source-active-normalization.md)、[Cartier movement](work/source-conductor-movement.md)及其 cross-note 依赖继续有效。[源传输](work/source-noncartier-multiple-hessian.md)与[正规完成](work/source-noncartier-multiple.md)的原范围保留。剩余集中于一条 \(\Sigma\)／一条 ordinary 的 actual tangent degree，以及无原 regular section 时的 residual Euler／原端点限制上同调；完整特殊点对象界仍缺。共同点格式的普遍存在已被秩一排除，更广 kernel 生产另需输入。
 
 ## 三次型与收缩边界
 
@@ -153,7 +153,7 @@
 
 ## 当前推进
 
-1. 核支持与生产：保留格式的 full integral／单素支撑与 regular-budget 结果继续推进多素支撑余项；该共同点格式已排除所有秩一原三维簇，不能作为直接普遍生产。探索 no-common-point 或不同 kernel 类型时须重新建立所需几何输入。
+1. 核支持与生产：重点控制 mixed one-\(\Sigma\)/ordinary 切向次数 \(j\)，以及 passive 分离后的 residual Euler 或原端点限制量 \(w\)。局部三标记缺 bounded global graph；elementary-transform 阶数一不界定 quotient degree。共同点格式仍排除秩一，更广生产另需新几何。
 2. 度量选择与提取：统一控制类内 \(\Delta\) 或其 canonical 中心；复结构变化不改变 \(R\)。同时从一般孤立端提取有界 primitive，处理非孤立奇异集。没有实际 \(R\)-逃逸序列，已有逐类紧性不提供统一常数。
 3. 未受控商与收缩：有界源商秩至多三已闭合，源秩六／七两条路径仍分开保留。继续处理四／八维 Clifford 核的实际几何、totally-real trace 退化与一般实际共轭；秩三 mixed big 边及 singular-cubic 算术仍是独立问题。
 4. Affine cyclic 实现：在上述 product-block／product-action 范围之外寻找完整 positive/simple finite-lens 极化数据；普遍 normal cap 桥已被 type A 例子否定，有限 lens 的实现或排除不能由该例子、Brown 猜想或未识别的 Pfaffian smoothing 代替。
@@ -163,6 +163,6 @@
 
 ## 记录边界
 
-本页整合第二十二批 8 篇冻结笔记，并通过分组链接保留此前成果。前二十一批提交依次为 17c1367、288410f、61957cf、80c3b8e、3830830、8e9aa74、1b8fbc3、d544311、c5f7e30、b8605f4、7fad0ae、2f651a7、be2fa1a、bc34ea1、96c17ba、f8e6231、9178960、1ef4063、ef06c73、8b5604d、41e0cd2。Lacia 按入口组织整合，团队遵守 Owner 的并发与层级限制。
+本页整合第二十三批 9 篇冻结笔记，并通过分组链接保留此前成果。前二十二批提交依次为 17c1367、288410f、61957cf、80c3b8e、3830830、8e9aa74、1b8fbc3、d544311、c5f7e30、b8605f4、7fad0ae、2f651a7、be2fa1a、bc34ea1、96c17ba、f8e6231、9178960、1ef4063、ef06c73、8b5604d、41e0cd2、3444641。Lacia 按入口组织整合，团队遵守 Owner 的并发与层级限制。
 
 来源定位、前序检索及局部代数检查只支持其明确用途；文档检查覆盖链接与格式。本批没有追加独立数学审计，未变结果没有重新复核。全部新论证尚待独立复核，普遍选择子上界和实际无限紧致变形族仍未得到，整体研究目标继续推进。
