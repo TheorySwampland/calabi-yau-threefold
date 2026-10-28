@@ -1,81 +1,83 @@
-# Active production-route handoff
+# Active residual-production handoff
 
-Date: 2026-10-28. Batch baseline: `54d18002e5380ae9095ef8c9e8b8866ae6fce63d`. **The goal is active and the unrestricted Hodge-bound proposition remains unresolved.** Owner's historical quota pause was completed and explicitly superseded by the renewed exploration instruction; it does not trigger another stop.
+Date: 2026-10-28. Batch baseline: `609cf1773a8a4d7a0fdd5e1fb350764e020797eb`; preceding research checkpoint: `e4b61cc`. **The goal is active and the unrestricted Hodge-bound proposition remains unresolved.** Owner's historical quota pause was completed and superseded by the renewed exploration instruction. It does not trigger another stop.
 
-ENTRY.md and the preceding handoff were reread. Read [result.md](../output/result.md) first, then [production-geometry-route.md](production-geometry-route.md) for the exact current scope and proof-note links. [geometry-route.md](geometry-route.md) preserves the preceding fifteen-path batch at the baseline above; [adjoint-route.md](adjoint-route.md) retains the earlier invariant and field reductions. New deductions await separate mathematical review. No old proof audit was added. Input authority remains [the three adopted papers](../input/README.md).
+ENTRY.md and the full preceding handoff were reread. Read [result.md](../output/result.md), then [residual-production-route.md](residual-production-route.md) for detailed scopes and proof links. [production-geometry-route.md](production-geometry-route.md) preserves the preceding nineteen-note research batch and its frozen manifest. New deductions await separate mathematical review. No old proof audit was added. Input authority remains [the three adopted papers](../input/README.md).
 
-## Strongest completed operation
+## Strongest completed production
 
-* **Two-generator conductor:** a smooth scroll surface defect produces an actual genus-one fibration. For the isolated terminal small ample model, the construction first Cartierizes the full inverse conductor, then uses $H$-trivial smooth flops. This sector is fibred and bounded. Cone support is excluded when its inverse vertex is regular; the singular cone vertex remains.
-* **One-generator conductor:** for the stated smooth Picard-one, ample minimum, smooth elliptic inverse-line-conductor sector, the actual conductor projection has degree $1\le e\le4$, no contracted prime, and full extraction-image support of $\kappa_{\rm exc}=0$ after every target-resolution contribution is included. Its RC target branch is Hodge bounded. Degree one and proper non-RC fields remain.
-* **Nonordinary cubic branch:** an ample half-branch with isolated singularities resolved as a smooth branch surface after one point blowup gives the canonical finite cubic bounded sector, even with singular/reducible tangent curves. The new cluster theorem excludes arbitrary-depth nonempty sequences of even high centres with reduced tangents and separated exceptional incidence, followed by its stated low-point termination.
-* **Marked residual boundary:** $\Lambda=\Delta-d^{-1}q_*Z$ is automatically $1/d$-sub-lc and $K_Q+\Lambda\sim_{\mathbf Q}C$, with $\kappa(C)=0$. Effectivity plus positive marking of every full branch prime outside $C$ gives bounded normalized normal-closure volume and source Hodge numbers, allowing nonzero excess. These hypotheses remain unproduced.
-* **Projective orbifold equality:** if the actual canonical endpoint has $\widehat c_2(Z)B=0$ for one ample Cartier $B$, its class-group defect vanishes, $R(F)\le185{,}794{,}496$, and the source Hodge sum is at most $185{,}794{,}514$. No Cartier-rank or October premise is used.
-* **Final quartic quotient:** under the same actual nodal antipodal-involution setup, $G=C_4$ or $V_4$ gives
-  $s(X)\le4s(Z)+2(r-r_G)$,
-  with $r=\rho_{\rm Cartier}(W)$. An already produced Picard-one Galois quartic trace–socle field also gives $\mu_{\rm mov}(Z)\le\lfloor V/4\rfloor$. A common Wilson/group endpoint is not produced.
-* **Zero canonical charge:** an attained adjoint minimum with $K_T^\Omega L^2=0$ transports integrally to a smooth Calabi–Yau model with $\mu_{\rm mov}=\mu_{\rm adj}$; in the nonfibred class its cube is at most $729$.
-* **Integral adjoint operation:** rounded vanishing orders give actual smaller admissible disjoint presentations for trace divisibility $t\ge3$, and $t\ge2$ for point-only presentations. The same class has genuine nef indecomposability at a minimum. The pencil gives $\tau_{\rm nef}\le1$ but $\tau_{\rm big}\ge A^3/(3A^2S)$; a nef-big candidate descends smoothly when it has no canonical-negative null curve.
+* The actual cone-module calculation closes the singular $g=2$ surface defect. Combined with the smooth-scroll fibration, the residual small-model first image is normal in codimension one at arbitrary Picard rank; lower-dimensional defects remain.
+* Every proper $e>1$ line-conductor output is Hodge bounded in the exact smooth $X,D$, ample minimum, Picard-one scope with $V\ge730$. Only the birational output remains there.
+* Deleting twenty points from the current construction, or twenty-one from the older reserve-$186$ version, gives actual field inclusion and $v<8p_g-16$. A retained quartic field gets a ruled generic image; degree two is bounded. Properness is not forced.
+* The invariant quartic selector generates the exact common-frame field and an actual Cartier quotient retaining $H$. Bounded inherited cube $w$, equivalently bounded degree-one defect $g_P$, bounds the source without a degree input. Neither bound nor extra symmetry is produced universally.
+* Type-A zero canonical charge is absorbed on the finite normal closure. An effective $\Lambda$ model is still required; reverse type B remains.
+* The first integral-nef adjoint wall is a produced smooth curve contraction. Small crepant walls have finite smooth relative flops. A shared-section configuration of at least three $\mathbb F_1$ divisors also has an actual projective flop and Chern correction. None is a universal completed endpoint.
 
-## The decisive cubic reconciliation
+## Boundary direction that must not be confused
 
-On the actual common generic pencil graph,
+Zero transposition orientations are
 $$
-C|_T=H_T,\qquad Z|_S=Z_{\rm canonical},\qquad
-h_*(Z|_S)=2B_T+P_T\ne0.
+\mathrm A:(A_u,A_r)=(1,2),\quad\text{form orders }(1,1,1);
+\qquad
+\mathrm B:(2,1),\quad\text{orders }(3,0,0).
 $$
-Thus the current cubic **nonruled** $p_g=q=0$ image sector with source $p_g\ge30$ necessarily has nonzero horizontal $q_*Z$. This includes the general-type and properly elliptic cases. The old zero-excess conditional theorem remains correct but has an empty hypothesis in this sector. Do not continue trying to enforce it universally there.
+Type A carries source branch on \(X\). Type B is the reverse extracted orientation and remains in the full target branch support. The known three-form algebra cannot absorb type B with vanishing greater than canonical degree at every prime. Other pluricanonical generators are not excluded.
 
-The new marked-boundary theorem keeps its authored actual RC degree range $2\le d\le4$; no degree-nine extension has been proved. It allows nonzero excess by controlling the entire surviving branch support, and does **not** produce a canonical $K$-trivial finite intermediate source in that case.
+The new source relation \(B_+\sim B_0+2A\), \(N\sim B_+-A\), removes direct-zero source support from the upper volume comparison. Nonbig \(B_+\) gives a genuine fibred source. It does not justify transferring source sections to a bounded target divisor: type-B valuations can turn codimension-two source poles into divisorial poles.
 
-Resolving the full branch support together with $\operatorname{Supp}\Lambda$ makes every actual cubic source branch prime divisorial on the selected target. Its coefficient is $1/3$ or zero. The zero case is birationally ruled with an ordinary curve-blowup companion. This resolves hidden source-branch visibility, not effectivity, marking, component count or degree. Effectivity may be lost under that resolution; the two constructions need their hypotheses on the same model.
+On a prepared **effective** target, direct-zero support \(T_A\) is separated from other full branch and has \(\kappa(T_A)\le1\). The actual contraction-or-fibration program additionally needs \(T_A\cap\operatorname{Supp}C=\varnothing\). Not being a component of \(C\) does not imply that disjointness. The contraction alternative can retain type B; the fibration alternative has normal-closure Kodaira dimension one and is bounded.
 
-## Remaining quantity and scope
+General effectivity of \(\Lambda\) and reverse type-B control remain open. Higher branch resolution can lose effectivity. The earlier zero-excess theorem is still valid but unavailable in the actual cubic nonruled \(p_g=q=0\) sector with source \(p_g\ge30\), where the common-pencil fixed divisor forces nonzero horizontal excess. Do not revive that empty gate. The Hurwitz rational multiplier caveat remains in force.
 
-* **Map selection:** bounded field degree and attained weighted $\beta_{\min}$ suffice even with extraction retained. The Cremona operation does not force a decreasing quadruple or identify every local minimum with the global one.
-* **Elliptic target:** the actual torsor index divides $a=L\cdot G$; in degree four, $a\le18\eta$ and a rational field preserving both base coordinates has source index at most $72\eta$. The image excess, cubic fixed divisor and total variation remain unbounded by this argument.
-* **Projective charge:** primitive negative-Chern point divisors admit a simultaneous nef correction and an $O(V^{1/4})$ count, including singular or nonnormal surfaces. Other primes and $R(F)=\operatorname{def}_{\rm Cl}+t_{\rm pt}+t_0$ remain uncontrolled at positive-orbifold-Chern endpoints.
-* **Curve centre:** any admissible finite disjoint smooth-or-nodal family on the first packing has $\liminf\delta_{\rm fin}/V^{3/4}\ge101/64$. A one-step subscale reduction needs multiplicity at least four at almost every packed point. Overlapping and higher-multiplicity constructions remain unproduced.
-* **Transport and metric:** a rank-one reflexive sheaf cannot carry nonzero node degree through smoothing. Actual-minimum conifold limits defeat a fixed $E_2$ cost per core. These are limitations, not bounded high-volume sectors or unbounded-Hodge examples.
+## Exact residual gate
 
-The conductor hypotheses differ: the two-generator smooth-scroll construction allows the isolated terminal small model and arbitrary Picard rank; the one-generator projection needs Picard number one, ample minimum and smooth inverse conductor. Full-conductor identification is proved on the smooth scroll, not at the remaining singular cone vertex.
+* The proper conductor closure does not cover nonample $H$, singular or nonreduced inverse conductor, or higher Picard rank. For $e=1$, diagonal jet surjectivity and **rational singularities** are proved; the function field remains Calabi–Yau, not RC. Its admissible repair needs the actual reduced disjoint $M$-null base-curve ideal and need not attain $\mu_{\rm adj}$.
+* **Complete $|H|$ is already birational for the actual residual minimum with $V\ge730$.** Hence $A_{\rm full}=U_{\rm full}$ and $R_{\rm full}=F$. The full-system cubic/elliptic proper alternatives are empty; partial deletion is the new operation.
+* The common quotient is in the separate standard graded Noether-frame sector. Its $g_P$ is degree-one defect, not quadratic-generator count. A smaller minimum on another crepant target does not bound the inherited $w$; selector-changing chains are not automatically aligned.
+* The first adjoint curve contraction leaves the pushed original adjoint negative on its new centre. Point repair still needs generation, nef target adjoint and finite fibres; an attached null curve can violate the latter. Relative nefness is not global nefness.
+* For the point midpoint, $J\le\omega\le728$ gives $\nu<5096$; otherwise the second adjoint is not pseudoeffective and a repair must discard a canonical plane. Every admissible dominating refinement over the original packed points with unchanged trace retains the entire initial gap, regardless of overlap or intermediate nefness.
+* The positive-orbifold denominator gap needs the actual endpoint pairing $C=c_2(X)F^*B$. The source ratio $c_2H/V\to0$ gives neither that comparison nor an absolute small value. Point and class-group charge remain even when the denominator is one.
 
-The orbifold equality is the endpoint pairing after subtracting transverse ADE curve charge; $c_2H/V\to0$ does not imply it. The quartic correction requires Cartier rank on the **same** nodal target. Both nef-big conditions remain mandatory at the adjoint minimum; rounding is restricted to disjoint presentations, and point repairs require the stated generation and finite-fibre hypotheses.
+## Selection limitation to retain
 
-The odd-centre local nef obstruction is not a projective cubic-cover counterexample. The Hurwitz rational multiplier caveat remains. Earlier hidden-symmetry and deformation restrictions are frozen; shifted $\beta_{1,3}$ counts total-degree-four ideal relations. The optional October middle-Hodge premise remains unadopted and is used by no current theorem.
+Smooth deformation and flops preserve the full nef-model \((D^3,c_2D)\) spectrum. In the atomic range \(7c<2V-24\), they cannot create an ample minimum at a pair absent on every previous smooth flop model. This does not compare spectra across a singular extremal transition.
+
+The fixed quintic example has a globally minimized **fixed-field** branch degree \(\beta_{\min}=53606>4e\), \(e=13377\), and a negative trace prime that survives every Cremona reparametrization. A degree-five finite projection with branch degree twenty uses an **incomparable replacement subfield**. It is not a reparametrization or an intermediate-field operation. This fixed small-volume source is not a residual unbounded-Hodge family; the example does not disprove bounded selected branch degree in the strict class. The separate abelian countermechanism is nonstrict and has constant Hodge numbers.
+
+Earlier endpoint equality sectors remain valid. The optional October middle-Hodge premise remains unadopted and unused. Shifted \(\beta_{1,3}\) still counts total-degree-four ideal relations, separately from algebra-generator degree.
 
 ## Frozen current manifest
 
 | Route | Mathematical path |
 | --- | --- |
-| Two-generator conductor | [conductor-model-production.md](conductor-model-production.md) |
-| Actual line-conductor projection | [projection-source-production.md](projection-source-production.md), [integral-lift-production.md](integral-lift-production.md) |
-| Nonordinary cubic branch | [nonordinary-branch-production.md](nonordinary-branch-production.md), [nonordinary-branch-surface.md](nonordinary-branch-surface.md) |
-| Effective marked boundary | [excess-boundary-production.md](excess-boundary-production.md) |
-| Projective orbifold equality | [global-hodge-charge.md](global-hodge-charge.md), [orbifold-flat-hodge-charge.md](orbifold-flat-hodge-charge.md) |
-| Final quartic quotient | [quotient-endpoint-production.md](quotient-endpoint-production.md) |
-| Integral adjoint model | [adjoint-model-production.md](adjoint-model-production.md), [canonical-section-production.md](canonical-section-production.md), [adjoint-pencil-production.md](adjoint-pencil-production.md) |
-| Singular curve centre | [singular-centre-production.md](singular-centre-production.md) |
-| Rational map selection | [rational-map-selection.md](rational-map-selection.md) |
-| Elliptic target | [elliptic-target-production.md](elliptic-target-production.md), [elliptic-canonical-cover-constraint.md](elliptic-canonical-cover-constraint.md) |
-| Projective point charge | [projective-resolution-charge.md](projective-resolution-charge.md) |
-| Transport and metric limitation | [node-polarization-production.md](node-polarization-production.md), [minimal-polarization-metric.md](minimal-polarization-metric.md) |
+| Singular conductor | [singular-conductor-production.md](singular-conductor-production.md) |
+| Proper and birational conductor field | [conductor-field-production.md](conductor-field-production.md), [birational-conductor-production.md](birational-conductor-production.md) |
+| Partial jet deletion | [elliptic-excess-production.md](elliptic-excess-production.md), [jet-adjoint-excess-control.md](jet-adjoint-excess-control.md) |
+| Common quotient | [common-quotient-production.md](common-quotient-production.md) |
+| Boundary absorption and ruled support | [effective-boundary-production.md](effective-boundary-production.md), [ruled-branch-production.md](ruled-branch-production.md) |
+| Adjoint wall and point repair | [adjoint-wall-production.md](adjoint-wall-production.md), [adjoint-crepant-wall.md](adjoint-crepant-wall.md), [positive-charge-repair.md](positive-charge-repair.md) |
+| Primitive and overlapping model | [primitive-adjoint-production.md](primitive-adjoint-production.md), [overlapping-centre-production.md](overlapping-centre-production.md) |
+| Projective residual charge | [residual-resolution-production.md](residual-resolution-production.md), [orbifold-positive-charge.md](orbifold-positive-charge.md) |
+| Deformation spectrum | [transition-polarization-production.md](transition-polarization-production.md), [transition-cone-specialization.md](transition-cone-specialization.md) |
+| Fixed-field test | [branch-degree-production.md](branch-degree-production.md) |
 
-These nineteen frozen mathematical notes plus [production-geometry-route.md](production-geometry-route.md), [result.md](../output/result.md), and this continuation are exactly twenty-two paths. Root owns the scoped commit and synchronization; volume owns the single aggregate structural check. Synthesis edits no mathematical note and makes no commit. Earlier and separately assigned paths are excluded.
+These eighteen frozen mathematical paths plus [residual-production-route.md](residual-production-route.md), [result.md](../output/result.md), and this continuation are exactly twenty-one paths. The metric route produced no new note in this batch. Root owns the scoped commit and synchronization; volume owns the single aggregate structural pass. Synthesis edits no mathematical note and makes no commit.
 
 ## Active next step
 
-1. Produce effective complete branch marking, or a controlled operation on negative and visible zero-coefficient branch support.
-2. Treat the singular cone vertex, higher defects, and the birational or non-RC outcomes of the actual conductor projection.
-3. Control positive canonical charge at a primitive or overlapping minimum; cross the identified nef or null-locus obstruction on an actual smooth model.
-4. Bound positive-orbifold-Chern residual charge and the complementary exceptional inventory.
-5. Bound a selected $\beta_{\min}$, elliptic image excess or forced cubic fixed divisor, retaining target variation.
-6. Extend the branch-cluster construction beyond its proved incidence conditions, or produce the required finite action and compatible quotient endpoint.
+1. Produce an effective \(\Lambda\) model and control reverse type B; the direct-zero canonical absorption is already complete.
+2. Solve the birational conductor case through actual base geometry or a useful field change; treat lower-dimensional defects and \(g\ge3\).
+3. Retain a useful proper field after partial deletion, or bound an actual common quotient's inherited Cartier cube or \(g_P\).
+4. Remove old canonical planes or complete the later adjoint-wall repair with both global nef-big conditions.
+5. Control the positive-Chern residual inventory beyond the produced common-section configuration.
+6. Construct a better rational subfield or a controlled singular transition when fixed-field or smooth-deformation methods cannot improve the objective.
 
-These are open constructions, not assumed operations. Consult root's current assignment before duplicating them. The completed batch neither resolves nor pauses the active goal.
+These are open constructions. Distinguish a produced operation from a restated conditional gate, and do not create a new note for every no-result. Consult root's current assignment before duplicating a route. The completed batch neither resolves nor pauses the active goal.
 
-## Workspace
+## Workspace and depth
 
-Write only within this unit and temporary directories. Authorized predecessor Hodge and research-cache sources are read-only; concurrent deformation-finiteness contents are excluded. Do not read AGENTS2.md or modify AGENTS.md. Preserve unrelated changes. The maximum remains thirty-two concurrent agents and three levels including root; the current batch filled that allocation, so new delegation requires checking available capacity and root's assignment. Synthesis has no children. On interruption, reread ENTRY.md and resume the active authorized task.
+Write only within this unit and temporary directories. Authorized predecessor Hodge and research-cache sources are read-only; concurrent deformation-finiteness contents are excluded. Do not read AGENTS2.md or modify AGENTS.md. Preserve unrelated work.
 
-The end-of-batch audit after `e4b61cc` found one completed fourth-level agent, `/root/selector_projection/weighted_projection_degree/ruled_quartic_geometry`. This exceeded Owner's depth limit; all subagents were terminal when inspected. Future assignments must state the depth explicitly: root is level one, each lead is level two, and its specialist is level three. **Specialists must not spawn agents.** The affected lead and specialist were notified; requests for additional specialization must return to the lead or root.
+The maximum is thirty-two concurrent agents and **three levels including root**: root is level one, each lead level two, and its specialist level three. **Level-three specialists must not spawn agents.** Independent theorem and metric leads have no children; synthesis has no children. The fourth-level breach recorded after `e4b61cc` was addressed in `609cf17`; the affected lead and specialist were reminded. Additional specialization must return to the lead or root, with capacity and depth checked first.
+
+After interruption, reread ENTRY.md and resume the active authorized task.
