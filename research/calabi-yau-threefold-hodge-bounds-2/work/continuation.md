@@ -2,7 +2,18 @@
 
 Date: 2026-10-28. The unit's full entry and authoritative input list have been read. The original uniform Hodge-sum proposition remains unresolved and active.
 
-## Completed batch
+## Current general reduction
+
+The second batch strengthens the original rational-map result and makes its remaining obstruction intrinsic.
+
+* [extraction-support-bound.md](extraction-support-bound.md): nonbig reduced support of **all** extraction images suffices. It removes the norm-sign and initial SNC assumptions. Iitaka dimension one or two produces a fibred smooth flop model without a uniform degree bound or an RC target.
+* [extraction-production.md](extraction-production.md): a finite source-divisor saturation attains $\kappa_{\rm exc}(X/K)$, the minimum over all smooth target models of the fixed subfield. Fully represented toroidal valuations give a smaller finite candidate list. Big support on a saturated target cannot be repaired by changing the target model.
+* [non-general-type-normal-closure.md](non-general-type-normal-closure.md): a normal closure of Kodaira dimension at most two gives a bounded source for bounded-degree RC maps. The positive-Kodaira-dimension implication applies to every finite Galois extension of the source field. The intrinsic support dimension is at most the Kodaira dimension of the normal closure.
+* [circuit-relation-budget.md](circuit-relation-budget.md): exact local-to-global relation sequence, a persistent quotient under controlled coalescence, and the additional relation cost of converting an enlarged circuit into nonnodal clusters.
+
+These are new derivations pending separate review. The general map criterion remains conditional on producing an appropriate bounded-degree subfield. Do not describe the general-type remainder as impossible or as a constructed unbounded-Hodge family.
+
+## First batch
 
 * [volume-reduction.md](volume-reduction.md): new rational-map criterion using the signed norm boundary, a target MMP, and control of the prime divisors not represented on the smooth Calabi–Yau source. The nonbig negative-part case splits into Iitaka dimension zero and a positive-dimensional fibration. The proof of the latter uses regular functions on the generic fibre and tolerates surviving vertical extracted primes.
 * [cone-topology.md](cone-topology.md): new coalescence inequality and rigidity of nodal circuits of rank at least three under the stated simultaneous-resolution hypotheses. The local Milnor estimate and stronger nonnodal transition budget are inherited and retain their earlier review status.
@@ -22,11 +33,17 @@ The authorized research-cache attempt was read from its result entry at commit `
 
 ## Immediate research target
 
-1. For a bounded-degree rational map to a rationally connected threefold, find a geometric way to choose a log smooth target on which the whole negative norm divisor is nonbig. The full pullback being exceptional over $X$ is a sufficient zero-Iitaka condition; finite-normalization support alone need not imply it.
-2. Control extracted primes whose norm coefficient is nonnegative. The signed coefficient formula averages all sheets, so positivity of the norm boundary by itself does not eliminate extraction. A bounded alternative to total exclusion would also be useful.
-3. Investigate the big-negative-part branch without assuming an upper bound for its degree or coefficients. The accepted MMP terminates but does not, by itself, supply a uniform volume ceiling in this branch.
+1. Produce a rationally connected subfield of uniformly bounded degree with $\kappa_{\rm exc}<3$. The target model is now obtained by finite saturation; initial SNC and norm-sign restrictions are no longer gaps.
+2. Investigate the intrinsic big-support branch and its general-type normal closure. The accepted MMP terminates but does not, by itself, supply an upper volume bound. Distinguish a bound for a selected map or cover from a claim about every such cover.
+3. Use the primitive canonical-form orbit, ramification profiles, source divisor geometry, or minimum-selector projections to obtain a bounded alternative. The positive-Iitaka horizontal-prime argument is available for any actual suitable map.
 4. For global transition selection, use the inherited bounded-endpoint theorem directly. The new circuit result shows that controlled coalescence cannot remove the high-rank full-support circuit problem; it does not prohibit other target changes.
 5. Retain the nonfibred Picard-one case explicitly in any purported global argument. Semiampleness of a given ample class is already automatic there.
+
+## Research team
+
+Owner explicitly instructed Lacia to act as research lead, delegate more aggressively, and allow subagents to spawn their own subagents. The hard limits are thirty-two concurrent agents and three levels including root. The current allocation is fourteen root-level research agents, each permitted one level-three child; those children must not spawn. This leaves capacity for coordination changes without exceeding the limit.
+
+The lead chooses routes, reconciles their results and provenance, and integrates completed proofs. Independent audits remain minimized. Use the live collaboration tool to determine actual agent status; this allocation record does not prove that any process is still running.
 
 ## Workspace boundary
 
