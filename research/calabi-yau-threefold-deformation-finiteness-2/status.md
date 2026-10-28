@@ -1,6 +1,6 @@
 # 研究状态
 
-更新：2026-10-28。已整合第二十五批 9 篇冻结笔记；后续探索继续。
+更新：2026-10-28。已整合第二十六批 7 项冻结成果：1 篇论证及 6 份脚本／证书；后续探索继续。
 
 ## 判定
 
@@ -8,16 +8,15 @@
 
 固定版本前序研究给出的 \(\eta\) 变形不变性及其与有界性、精确变形有限性的等价，仍按原证据状态保留。[来源记录](source.md)、[前序路线归属](work/predecessor-route-map.md)、[接续归属](work/predecessor-continuation-map.md)及[秩二墙归属](work/predecessor-wall-map.md)区分给定论文、继承结果及本批推导。全部新论证尚待独立复核。
 
-本批关闭保留 common-point nodal ideal-kernel 部门的全部完整支持界：实际 Fourier–Mukai 消失控制原端点限制，bounded point atlas 保留全部节点分支并界定 smoothing order，继而控制 passive pencil、残余与切向交数。全体变换点对象有界；该部门的精确变形有限性另沿用前序 relative-generator 实现定理。该格式仍不能覆盖秩一，普遍核生产及主命题继续未解决。
+本批给出实际光滑 strict、Picard 数一、次数十七的 Tonoli CY3，其 full section ring 全部负权 \(T^1\) 消失，因而不存在 normal bundle 为指定 \(rH\)、任意 \(r\ge1\) 的 canonical Gorenstein Fano cap。这否定该范围的逐纤维 prescribed-polarization 普遍 cap 生产；未证明单连通、Picard 无挠或整条精确变形类无 capped 代表。前批完整核部门仍已闭合，主命题继续未解决。
 
-## 第二十五批结果
+## 第二十六批结果
 
 | 结果 | 论证 | 适用范围与缺口 |
 | --- | --- | --- |
-| 全部 noncommon 完整 Cartier 支持有统一 \(H^2S\) 界，允许 reducibility、nonreducedness、共同切向除子及任意残余；连同 common-point complexes，全体实际变换点对象有界。 | [完整支持完成](work/source-full-support-completion.md)、[点对象完成](work/point-object-moduli.md)。 | 保留处处 flat nodal、一般 smooth、指定 codim-two gradient common point、bounded \((Y,H)\) 与 \(1\le b\le49\)。精确变形有限性另沿用待复核的 relative-generator／非分离实现定理；不生产任意 CY 的该核。 |
-| 实际 \(H^0(M_x)=H^1(M_x)=0\)，故 noncommon torsion line 有 \(H^0(T)=H^1(T)=0\)，且 \(w=h^0(R,T\vert_R)=h^1(D,\lambda_D)\) 统一有界；原 \(h^0(\mathcal O_S)\)、\(h^1(\mathcal O_S)\) 也有界。 | [divided restriction](work/source-divided-restriction.md)、[FM/direct image](work/source-divided-hom.md)、[passive 全层](work/source-divided-cohomology.md)。 | rational nodal 总空间、Kollár 分解与 simplicity 给 inverse-image triangle；不需 transposed map 平坦或 \(p_*\omega_{\mathcal Z}\) 局部自由。此输入本身不界定 \(h^2(\mathcal O_S)\)，也不把 \(\delta=h^1(D,\mathcal O_D(-R))\) 认作 \(w\)。 |
-| point sheaves 先在去掉有限 source 集的 \(X^\circ\) 上有界；bounded scalar-rigidified étale atlas 的 all-coordinate Galois cover 给原节点阶数 \(k\le D B_{\rm at}\)，从而 \(j_R\le aHR\)，并控制 bounded passive prime 的 discriminant order。 | [mixed degree](work/source-mixed-branch-degree.md)、[generic \(\Sigma\)](work/source-generic-nonflat-bound.md)、[point atlas](work/source-bounded-point-atlas.md)。 | \(\dim\operatorname{Sing}(e)\le2\) 与 full-divisor preservation 先建立 atlas 输入；\(\operatorname{Fitt}_1\) 保留 incidence，有限 harmonic cover 保留完整路径。坏节点处不需 regular full section，不假设 bounded source graph、moduli separated 或三标记向 \(Y\) 的有界延拓。 |
-| regular full support 上 \(h^0(I_A(S))=1\)、指定 graded Hom 有界，且 \(-A^2=h^0(\omega_S)+O(1)\)；固定 rational branch 的全部 attaching divisor 在 normalized 参数曲线上恒定，可选三个全局 product marks。 | [独立 cohomology 路线](work/source-node-kernel-cohomology.md)、[独立三标记路线](work/source-three-mark-bound.md)。 | 前者的 endpoint Ext 只界定 obstruction differential 的 kernel，不界定 rank；后者的 bounded separating ideal 仍是额外条件。两篇是独立副产物，均不作为 atlas 定理输入。 |
+| 实际光滑 \(k=9\) Tonoli strict CY3 有 \(H^3=17\)、\(c_2H=50\)、\((h^{1,1},h^{2,1})=(1,23)\)，且 \(H\) 生成 \(\operatorname{Pic}X/\operatorname{tors}\)。 | [实际构造与 Hodge 计算](work/primitive-tonoli-canonical-test.md)。 | 非空 characteristic-zero rank open 与同一不可约族的 smooth open 相交。\(h^{1,1}=1\) 是本批推导，原论文 Remark 5.18 只是预期；有限域 witness 未宣称光滑，\(\pi_1\) 与 Picard torsion 未定。 |
+| 精确 minor 给 \(h^0(N)=71\)、\(h^0(N(-1))=7\) 且全由 translations 生成；\(h^0(N(-m))=0\) 对 \(m\ge2\)。punctured full cone／Atiyah 计算给 \((T^1_R)_k=H^1(T_X(kH))=0\) 对全部 \(k<0\)。 | [完整负权论证](work/primitive-tonoli-canonical-test.md#passage-to-the-full-cone)、[三脚本与三证书](work/primitive-tonoli-certificate/)。 | 模 \(32003\) 的非零 minors 配合多项式秩上界，未用 floating-point 判断。\(h^0(2H)=31>28=\dim\operatorname{Sym}^2H^0(H)\)，故必须用 full section ring；非 projective-normal embedding 没有被忽略。 |
+| 所有 actual strictly negative graded deformations 均为 product；任意 \(r\ge1\) 的 full \(rH\)-cone 均无 negative klt deformation，故无 normal bundle 为 \(rH\) 的 canonical Gorenstein Fano cap。 | [负权刚性与 nonextension](work/primitive-tonoli-canonical-test.md#negative-rigidity-and-canonical-nonextension)。 | 正权基底的逐阶 cotangent 消失提升为实际代数刚性，不只是一阶测试。未排除 \(rH\) 的任意 torsion twist、另一精确变形代表的 cap、simply-connected 子类的普遍生产或 mixed-weight smoothing／fillability。 |
 
 ## 全局生产接口
 
@@ -104,6 +103,7 @@
 | 路线 | 保留结果与缺口 |
 | --- | --- |
 | [negative extension](work/primitive-cone-graded-extension.md)、[实际非延拓](work/primitive-cone-nonextension.md)、[finite-free/Fano](work/primitive-cone-fano-extension.md)、[局部 cap 生产](work/primitive-canonical-production.md) | negative smooth／klt fiber 分别等价于保留 \(H\) 的 smooth／canonical Gorenstein Fano cap。\(d=44\) 双覆盖无前者却有两处 canonical 奇点的后者；finite-free 持续不等于 all-conical，mixed-weight smoothing 未定。新 \(d=10\)、Brauer-\(2\) 例有 smooth cap；一般局部像余维 \(h^{2,1}(W)\)、纤维维数 \(h^{3,1}(W)\)，\(b_3(W)=0\) 给全邻域生产，本例选择维数九。每精确类一个兼容 canonical cap 代表即可用四维 \(\epsilon=1\) BAB 界定 \(d\)，跨类覆盖仍缺；未把 smooth-pair 局部论证推广至 singular cap。 |
+| [Tonoli 全负权刚性](work/primitive-tonoli-canonical-test.md)、[精确证书](work/primitive-tonoli-certificate/) | 实际 \(k=9\) 光滑 strict CY3 有 \(d=17,c_2H=50,(h^{1,1},h^{2,1})=(1,23)\)，\(H\) 原始模挠。exact minors 与 characteristic-zero smooth/rank opens 给完整 normal cohomology；full-ring puncture 处理非 projective-normality，全部负权 \(T^1\) 消失。无 normal \(rH\) 的 canonical cap，任意 \(r\ge1\)；但 \(\pi_1\)、Picard torsion、torsion-twisted normal line、同一精确类的其它 capped 代表及任意 mixed-weight smoothing 均未定。 |
 | [原始 link](work/primitive-link-realization.md)、[奇点子类](work/primitive-link-singularity.md)、[contact/cap](work/primitive-link-contact.md) | 单连通、\(\operatorname{Pic}=\mathbf Z[H]\) 时，\(T=\operatorname{Tor}H_2\) 给 \(\pi_2L=T\)、\(\lvert\operatorname{Tor}H^4L\rvert=d\lvert T\rvert^2\)。lci／MJ-lc 原始 cone 有 \(d\le47\)；实际 \(d=42\) Grassmannian cone 非 lci，其 link 为 2-connected 且有 Stein filling。相同 cooriented contact link 排除 klt/canonical 替代，不排除 smoothing；一般 Weinstein cap 仅为 symplectic，代数 Fano cap 仍需生产。 |
 | [原始呈示](work/primitive-ring-realization.md)、[分次与 root](work/primitive-ring-algebra.md) | 原 \(H\)-分次的生成／关系次数 \(\le16/32\)，\(d\ge2\) 时 \(\le12/24\)；四个权 \(m\) 参数的自由秩 \(m^4d\)，Artin socle \(4m\)。\(d\ge2\) 时 \(d/6\le\mu\le81d+3\)、\(c_2H\le36d+12\)。\(M_1^{[121]}\simeq B(1)\) 保留 primitive root；Artin smoothing 不给 cone smoothing，也不控制生成元数量。 |
 | [Gorenstein unprojection](work/primitive-ring-realization.md)、[射影表示](work/primitive-ring-projective.md) | smooth Picard-one 截面环的 height-one graded Gorenstein 商理想为主，正次数 unprojection 不能留在该范围。令 \(M=121H,v=M^3,C=c_2M,e=h^0(M)-4,h=h^{2,1}\)，则 \(3e+2\le v\le6e+24\)、\(2\delta=v^2-35v+7C+2-2h\)、\(3C-10v+1\le h\le10v+C+1\)。小 projective target 留下缺陷或失去 linear normality，conductor／adjunction 类不提供更小整选择子。 |
@@ -158,12 +158,12 @@
 2. 度量选择与提取：统一控制类内 \(\Delta\) 或其 canonical 中心；复结构变化不改变 \(R\)。同时从一般孤立端提取有界 primitive，处理非孤立奇异集。没有实际 \(R\)-逃逸序列，已有逐类紧性不提供统一常数。
 3. 未受控商与收缩：有界源商秩至多三已闭合，源秩六／七两条路径仍分开保留。推进 movable null 面的 rational 选择、固定负类／radical 极限及保持核心的 real flop tail；有理端点与有限 cost 尚不能界定原商。四／八维 Clifford 几何、有限标记到作用图的界、秩三 mixed big 边及 singular-cubic 算术仍需输入。
 4. Affine cyclic 实现：在上述 product-block／product-action 范围之外寻找完整 positive/simple finite-lens 极化数据；普遍 normal cap 桥已被 type A 例子否定，有限 lens 的实现或排除不能由该例子、Brown 猜想或未识别的 Pfaffian smoothing 代替。
-5. 原始 cone 与 canonical 实现：以每个所需精确类至少一个兼容 canonical Gorenstein cap 代表为生产目标。度数十的 torsion 例给 smooth cap 与完整局部邻域；度数四十四仍否定 smooth-cap 普遍性，却有 canonical cap。局部开放性未给跨类覆盖；contact、高 Veronese conical 性及负权结论均不排除任意 mixed-weight smoothing。
+5. 原始 cone 与 canonical 实现：逐个 prescribed-polarized Picard-one fiber 的普遍 canonical cap 已被次数十七 Tonoli 例否定，所有指定 \(rH\) 同样受阻。继续处理尚足够的每精确类 capped 代表生产，并厘清 torsion twist 与 simply-connected 范围；度数十的局部生产及度数四十四的 canonical cap 继续保留。不要把本例扩成全变形类无 cap 或任意 mixed-weight smoothing 排除。
 
 一般刚性部门仍需超出已闭合商实现的机制；固定 rational Hodge 数据与 canonical 退化均未给统一选择子。精确 GV／sheaf 计数相等仍未宣称，但已不阻碍给定次数下的重数控制。高秩节点指标、真正的 Serre 属数下降、一般极小模型及对称幂／nef 面估计仍是开放的替代路线。这些是研究选择，不是接续任务必须逐项完成的额外要求。
 
 ## 记录边界
 
-本页整合第二十五批 9 篇冻结笔记，并通过分组链接保留此前成果。前二十四批提交依次为 17c1367、288410f、61957cf、80c3b8e、3830830、8e9aa74、1b8fbc3、d544311、c5f7e30、b8605f4、7fad0ae、2f651a7、be2fa1a、bc34ea1、96c17ba、f8e6231、9178960、1ef4063、ef06c73、8b5604d、41e0cd2、3444641、c218fa9、034ff28。Lacia 按入口组织整合，团队遵守 Owner 的并发与层级限制。
+本页整合第二十六批 1 篇论证与 6 份计算脚本／证书，并通过分组链接保留此前成果。前二十五批提交依次为 17c1367、288410f、61957cf、80c3b8e、3830830、8e9aa74、1b8fbc3、d544311、c5f7e30、b8605f4、7fad0ae、2f651a7、be2fa1a、bc34ea1、96c17ba、f8e6231、9178960、1ef4063、ef06c73、8b5604d、41e0cd2、3444641、c218fa9、034ff28、14b8c33。Lacia 按入口组织整合，团队遵守 Owner 的并发与层级限制。
 
 来源定位、前序检索及局部代数检查只支持其明确用途；文档检查覆盖链接与格式。本批没有追加独立数学审计，未变结果没有重新复核。全部新论证尚待独立复核，普遍选择子上界和实际无限紧致变形族仍未得到，整体研究目标继续推进。
