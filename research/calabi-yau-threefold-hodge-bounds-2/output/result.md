@@ -1,161 +1,89 @@
-# A finite endpoint and the remaining canonical contribution
+# Actual conductor reduction and the surviving boundary
 
-Date: 2026-10-28. **The unrestricted Hodge-bound proposition remains unresolved, and the goal is active.** The new batch proves uniform boundedness in the ample ordinary-branch cubic sector, constructs a finite canonical endpoint when the actual adjoint excess is contracted, and produces a nodal quotient with an exact source-Hodge comparison. It also closes the Enriques target-production gap and identifies more precise obstacles at the adjoint minimum and crepant resolution. No projective Calabi–Yau counterexample has been constructed. New deductions await separate mathematical review.
+Date: 2026-10-28. Batch baseline: `54d1800`. **The unrestricted Hodge-bound proposition remains unresolved, and the goal is active.** The strongest new results are actual conductor operations, a larger bounded nonordinary cubic sector, and a marked-boundary criterion that permits the nonzero excess now proved necessary in the cubic nonruled case. Several endpoint equalities also give bounded sectors. No projective Calabi–Yau counterexample has been constructed. New deductions await separate mathematical review.
 
-Owner's earlier quota pause was completed and explicitly superseded by the renewed exploration instruction. This geometry batch follows `7d1d1c3`.
+Owner's historical quota pause was completed and superseded by the renewed exploration instruction.
 
-## Target and authority
+## Target and record
 
-The target is an absolute constant $B$ such that
+The target is an absolute bound for $h^{1,1}(X)+h^{2,1}(X)$ on smooth connected complex projective threefolds with $K_X\simeq\mathcal O_X$ and $H^1(X,\mathcal O_X)=H^2(X,\mathcal O_X)=0$.
+
+[ENTRY.md](../ENTRY.md) and [input authority](../input/README.md) govern the work. [production-geometry-route.md](../work/production-geometry-route.md) contains the detailed synthesis and nineteen-note manifest; [continuation.md](../work/continuation.md) gives the resume boundary. The preceding [geometry](../work/geometry-route.md) and [adjoint](../work/adjoint-route.md) records retain their valid results and scopes.
+
+## Actual conductor reduction
+
+Both constructions use the actual free minimum selector in the residual range $V=H^3\ge730$, $0\le c_2(X)H\le2V$.
+
+[The two-generator conductor theorem](../work/conductor-model-production.md) turns a divisorial defect supported on a **smooth rational normal scroll** into an integral effective nef divisor on a smooth Calabi–Yau flop model:
 $$
-h^{1,1}(X)+h^{2,1}(X)\le B
+(D^+)^3=0,\qquad (D^+)^2H^+=2(t-3)>0.
 $$
-for every smooth connected complex projective threefold with $K_X\simeq\mathcal O_X$ and $H^1(X,\mathcal O_X)=H^2(X,\mathcal O_X)=0$.
+It works for ample $H$, and for the established isolated terminal Gorenstein small ample model through actual Cartierization and $H$-trivial smooth flops. Log abundance gives a genus-one fibration, placing the source in the inherited fibred bounded class. Cone support is excluded when its inverse vertex is regular on the ample model. The singular cone vertex and higher or lower-dimensional defects remain.
 
-[ENTRY.md](../ENTRY.md) and [input authority](../input/README.md) govern the work. [geometry-route.md](../work/geometry-route.md) contains the detailed current synthesis; [continuation.md](../work/continuation.md) records the resume boundary. The preceding [adjoint synthesis](../work/adjoint-route.md) preserves the earlier minimum, field, and deformation results. The optional external October rank premise remains separate from the three adopted inputs.
-
-## A bounded ordinary-branch cubic sector
-
-[The mixed ordinary-point theorem](../work/mixed-ordinary-branch.md) treats a non-Galois cubic rationally connected field $K\subset\mathbf C(X)$. Let its $S_3$ normal closure give the original source double cover
+For a **one-generator line conductor**, additionally assume $H$ ample, $\rho(X)=1$, and its full inverse conductor $D$ smooth elliptic. [Projection from the actual conductor ideal](../work/projection-source-production.md) gives
 $$
-q:Z\to X,\qquad q_*\mathcal O_Z=\mathcal O_X\oplus N^{-1},\qquad B\in|2N|.
+W=\operatorname{Bl}_D X,\qquad M=\pi^*H-E,\qquad
+M^3=V-6,\qquad 1\le e\le4.
 $$
-If $N$ is ample and every singularity of the reduced branch $B$ is an ordinary isolated point, then every multiplicity is at most five. Arbitrarily many low points and arbitrary mixtures of multiplicities two through five are allowed.
+It contracts no prime divisor. The exceptional surface is the only prime over its low-span image. [The support argument](../work/integral-lift-production.md) consequently proves $\kappa_{\rm exc}=0$, retaining every exceptional divisor of a smooth target resolution. **If this actual target is rationally connected, the source is uniformly Hodge bounded.** Degree one and proper non-RC targets remain; properness and rational connectedness are not forced.
 
-The surviving original normalization $Z$ is canonical, and $K_Z=q^*N$ is ample. Consequently it is the canonical model of the normal-closure field, the full $S_3$ action is regular, and the original $X$ has an **actual finite degree-three morphism** to $Z/S_3$, a rationally connected target. The established norm-pair theorem gives a uniform source-Hodge bound and a bound for the normal-closure canonical volume.
+## A larger nonordinary cubic sector
 
-Nonordinary tangent cones, positive-dimensional branch singularities, and nonample half-branch bundles remain outside this theorem.
+[The one-blowup extension](../work/nonordinary-branch-surface.md) treats the actual non-Galois cubic RC normal closure with ample half-branch bundle and isolated branch singularities. If one point blowup at each singularity makes its strict branch surface smooth, tangent curves may be singular or reducible and tangency is allowed. All multiplicities are at most five; the original normalization is canonical and yields an actual finite cubic RC quotient of the original source. The inherited Hodge and normal-closure-volume bounds follow.
 
-## Contracted adjoint excess gives an actual finite canonical endpoint
+[The cluster theorem](../work/nonordinary-branch-production.md) also permits arbitrarily deep finite high-point sequences, provided multiplicities are even and at least six, tangent curves are reduced, centres avoid intersections of earlier exceptional primes, and the final low points satisfy the stated one-blowup condition. Any nonempty high cluster is impossible. Odd high centres, repeated tangent components, exceptional-intersection centres, positive-dimensional singularity and nonample half-branch remain outside the theorem.
 
-[The new branch construction](../work/rc-branch-production.md) uses the actual original jet-adjoint field $R\subset F=\mathbf C(X)$, assumed rationally connected with $2\le[F:R]\le4$. Principalizing a general original pencil inside its actual section image produces a smooth target $Q$, a common source resolution $q:W\to Q$, and effective divisors with
+## Necessary excess and its marked-boundary replacement
+
+[The cubic fixed-divisor theorem](../work/elliptic-canonical-cover-constraint.md) and [the common-pencil comparison](../work/excess-boundary-production.md) prove that the actual cubic nonruled canonical-image sector with target $p_g=q=0$ and source jet-surface $p_g\ge30$ has **nonzero horizontal $q_*Z$** in
 $$
-K_W^\Omega=q^*C+Z,\qquad h^0(Q,mC)=1\quad(m\ge0).
+K_W^\Omega=q^*C+Z.
 $$
+The old zero-excess conditional theorem remains correct, but its hypothesis is empty in this sector.
 
-The theorem proves boundedness under the concrete global condition
+The new replacement, in the authored degree-two-through-four actual RC pencil setup, is
 $$
-\boxed{q_*Z=0.}
+\Lambda=\Delta-\frac1d q_*Z,\qquad
+A_{Q,\Lambda}(u)\ge1/d,\qquad
+K_Q+\Lambda\sim_{\mathbf Q}C,\qquad \kappa(C)=0.
 $$
-On the finite Stein source $V=\operatorname{Norm}_F(Q)$, this makes $V$ canonical and $K_V^\Omega=p^*C$. Its effective averaged branch pair is $1/d$-lc and satisfies $K_Q+\Delta\sim_{\mathbf Q}C$, with $\kappa(C)=0$. An ordinary good log MMP contracts all of $C$ and extracts no target primes.
+Here $\Delta$ is the averaged branch divisor. **If $\Lambda\ge0$ and every full branch prime outside $C$ has positive $\Lambda$-coefficient on the same model**, a good log MMP contracts $C$. Bounded fully marked log Calabi–Yau geometry bounds the normalized normal-closure volume and then the source Hodge numbers. Nonzero excess is permitted; no canonical $K$-trivial finite source is claimed when it survives.
 
-Normalization over the resulting target gives a finite degree-$d$ model
+There is also an actual cubic preparation: resolving the full branch support together with $\operatorname{Supp}\Lambda$ makes every original source branch prime divisorial on the target. Its coefficient is $1/3$ or zero; the zero case has an ordinary curve-blowup companion and a birationally ruled source prime. This preparation can lose effectivity and leaves zero-coefficient branch unmarked. Neither required hypothesis is universally produced.
+
+## Exact endpoint control
+
+* [Orbifold equality](../work/global-hodge-charge.md), with [the quantitative proof](../work/orbifold-flat-hodge-charge.md): for an actual projective crepant resolution $F:X\to Z$, vanishing $\widehat c_2(Z)B=0$ for one ample Cartier $B$ gives
+  $$
+  \boxed{R(F)\le185{,}794{,}496,\qquad
+  h^{1,1}(X)+h^{2,1}(X)\le185{,}794{,}514.}
+  $$
+  The class-group defect vanishes. This uses projective abelian-quotient uniformization and cohomological McKay, without a Cartier-rank or external middle-Hodge bound. The original minimum ratio $c_2(X)H/H^3\to0$ does not imply that endpoint equality.
+
+* [Final quartic quotient](../work/quotient-endpoint-production.md): on the stated nodal model with $G=C_4$ or $V_4$ and normal antipodal involution,
+  $$
+  s(X)\le4s(Z)+2(r-r_G)\le4s(Z)+2(r-1),
+  $$
+  where $s=h^{1,1}+h^{2,1}$, $r=\rho_{\rm Cartier}(W)$, and $r_G=\dim\operatorname{Pic}(W)_{\mathbf Q}^G$. An actual Picard-one Galois quartic trace–socle field gives both $\mu_{\rm mov}(Z)\le\lfloor V/4\rfloor$ and $s(X)\le4s(Z)$. The action and a common Wilson/group endpoint are not universally produced.
+
+* [Zero canonical charge](../work/adjoint-model-production.md): an attained adjoint minimum with $K_T^\Omega L^2=0$ transports to an **integral** nef-big Cartier class on a smooth Calabi–Yau model with $\mu_{\rm mov}=\mu_{\rm adj}$. Outside the already bounded fibred class, this value is at most $729$. Positive canonical charge remains the general case.
+
+## Further actual operations and remaining quantities
+
+[Canonical-support rounding](../work/canonical-section-production.md) produces smaller admissible integral pairs for disjoint curve-and-point presentations with trace divisible by at least three, and for point-only presentations with trace divisible by at least two. It also proves genuine nef indecomposability of the adjoint at a minimum in that model class. Primitive traces and overlapping centres remain.
+
+[The adjoint pencil](../work/adjoint-pencil-production.md) supplies $\operatorname{vol}(A-tS)\ge a-3td$. If $M=A-S$ is nef-big and has no canonical-negative null curve, actual smooth point blowdowns give a smaller admissible pair. At a minimum,
 $$
-V_0\longrightarrow Q_0
+\tau_{\rm nef}(A;S)\le1,\qquad \tau_{\rm big}(A;S)\ge a/(3d).
 $$
-with $V_0$ canonical, Cartier $K_{V_0}^\Omega=0$, and **every prime of $V_0$ represented on the original smooth $X$**. These are precisely the source-model conditions required by the existing finite canonical RC boundedness argument. Both its nonzero-boundary and zero-boundary cases are covered.
+The model note gives additional single-point integral repairs under explicit generation and finite-fibre hypotheses. No uniform canonical ratio $\theta$ or general repair is produced.
 
-The condition allows nonzero excess contracted to curves or points of $Q$; it is not $Z=0$, and checking a generic pencil fibre alone is insufficient. No theorem makes the remainder $q_*Z$ vanish universally or bounds its discrepancy-weighted horizontal degree.
+[Map selection](../work/rational-map-selection.md) defines an attained weighted branch-degree minimum $\beta_{\min}(F/K)\ge4[F:K]$. Bounded field degree and bounded $\beta_{\min}$ suffice for Hodge boundedness even with extracted primes. A concrete Cremona operation decreases it under a corrected multiplicity inequality, but that inequality is not forced.
 
-No uniform-ramification or normal-closure Kodaira-dimension claim follows from the pulled-back canonical divisor: the rational multiplier in Hurwitz can have different orders on different sheets. The new averaged-boundary argument is the valid construction.
+[The elliptic target theorem](../work/elliptic-target-production.md) controls the actual arithmetic torsor using $a=L\cdot G$, with $\operatorname{ind}(E)\mid a$. In the quartic case $a\le18\eta$ and the compatible rational-field degree is at most $72\eta$, where $\eta$ is the actual image-degree excess. This remains nonabsolute, with total variation uncontrolled.
 
-## A nodal quotient now has a source-Hodge comparison
+[The projective point-charge correction](../work/projective-resolution-charge.md) counts primitive point divisors with negative $c_2$-pairing and $H^2E>0$, allowing singular and nonnormal exceptional surfaces. Its bound is $O(c/\sqrt V)=O(V^{1/4})$, not absolute. The positive-orbifold-Chern residual charge and complementary exceptional classes remain.
 
-[The nodal construction](../work/nodal-quotient-production.md) starts with a nodal Cartier-$K$-trivial model $W$ admitting a projective smooth small resolution in the source's flop class. A finite volume-preserving group $G$ must contain a normal involution $J$ fixing every node with tangent action $-\operatorname{id}$.
+The remaining transport attempts have precise limitations: [disjoint smooth-or-nodal centres](../work/singular-centre-production.md) satisfy $\liminf\delta_{\rm fin}/V^{3/4}\ge101/64$; [rank-one reflexive sheaves](../work/node-polarization-production.md) cannot carry nonzero node degree through smoothing; and [nodal metric limits](../work/minimal-polarization-metric.md) can have unbounded scale-invariant curvature with finite Chern energy. None supplies an unbounded-Hodge projective family or removes the required global geometry.
 
-The involution may have fixed curves in $W_{\rm reg}$. Blowing up those curves and all nodes, then quotienting by $J$, produces a smooth strict Calabi–Yau $U$. The arbitrary residual group $G/J$ acts regularly on $U$; its McKay resolution gives a smooth projective crepant model of $W/G$. Full-group lifting to the original small resolution is unnecessary.
-
-The exact Hodge calculation gives
-$$
-\boxed{
-h^{1,1}(X)+h^{2,1}(X)
-\le2(\rho(W)-1)+h^{1,1}(U)+2h^{2,1}(U).
-}
-$$
-Here $\rho(W)$ is the Cartier Picard rank. Rank one removes the correction, even when the smooth source has larger Picard rank.
-
-With the specified actual Cartier polarization and section space, integral movable volume decreases to at most $V/2$ on $U$ and $V/|G|$ on the final quotient model. The action and polarization are not universally produced, and the Hodge comparison is with the intermediate $U$, not automatically with the final residual quotient.
-
-## The Enriques target gap is closed in its stated sector
-
-[The zero-plurigenus target theorem](../work/zero-plurigenus-target.md) treats the actual canonical-image field
-$$
-\mathbf C(t)\subset R\subset F,\qquad [F:R]\le4,
-$$
-where $R$ is rationally connected and its geometric generic surface is nonruled with $p_g=q=0$.
-
-When that surface has Kodaira dimension zero, an actual terminal model $Y\to\mathbf P^1$ satisfies
-$$
-K_Y\sim_{\mathbf Q}-\lambda G,\qquad 0<\lambda\le2.
-$$
-Eight general fibres give an effective $1/2$-klt log Calabi–Yau boundary. The existing fixed-discrepancy theorem makes these target fields birationally bounded.
-
-Independently, [the Enriques descent theorem](../work/enriques-target-descent.md) produces a generated nef-big line bundle over the original field $\mathbf C(t)$, of square at most $168$. Hence
-$$
-\boxed{\mathbf C(t,u,v)\subset R,\qquad
-[F:\mathbf C(t,u,v)]\le672.}
-$$
-This actual finite field inclusion preserves $t$. The birationally bounded target model and the explicit rational degree are separate outputs; neither controls source extraction or branch data.
-
-The properly elliptic sector only yields the rational Iitaka-base field $\mathbf C(t,u)$ and a genus-one function field over it. Its torsor, multiple fibres, and variation remain uncontrolled.
-
-## A bounded rational degree still requires a suitable model
-
-[The degree-to-bound theorem](../work/bounded-rational-degree.md) applies to a degree-$d\le D$ map to $\mathbf P^3$. On its smooth graph, $M=g^*\mathcal O(1)$ has $M^3=d$. A fixed system $|rK_W+sM|$, with dimension-only $r,s$, is birational.
-
-A uniform bound for this fixed adjoint volume would therefore suffice. So would a bounded integer $a$ with $aM-K_W$ pseudo-effective, or a finite klt $K$-numerically-trivial normalization over $\mathbf P^3$. The existing general-type canonical-image bound $D=29700$ and new Enriques bound $D=672$ do not supply those extra conditions.
-
-There is an actual obstruction to imposing a uniform threshold on arbitrary chosen maps: triangular Cremona reparametrization preserves a fixed source, rational subfield, and field degree, but forces $a\ge4(n-1)$ on every graph of the $n$-th map. This does not refute an existential theorem choosing a better map.
-
-## The attained adjoint minimum isolates the remaining canonical growth
-
-Retain
-$$
-\mu_{\rm adj}(X)=\min L^3,\qquad
-T\text{ smooth projective birational to }X,\qquad
-L,\ A=L-K_T\text{ integral nef-big}.
-$$
-The previous dimension-only system $|6144L|$ is generated and birational. A uniform bound for this minimum would bound the source Hodge sum. Its alternatives are $A^3<729$, covering curves $AC\le2$, or moving surfaces $A^2S\le35$.
-
-[The small-cube theorem](../work/adjoint-small-volume.md) proves $L^3\le(A^3)^3$ for the stated single smooth complete-intersection curve blowup. Simultaneous disjoint centres of that type, with optional disjoint points, cannot attain the minimum when any curve occurs. In general $h^0(A)\le A^3+3$, so a hypothetical large minimum with small $A^3$ must obtain many sections from the effective canonical divisor scheme.
-
-Actual admissible pairs with $A^3=8$ and $L^3\to\infty$ show why attained minimality matters. They have a fixed underlying Calabi–Yau source and are not minima.
-
-[The moving-surface theorem](../work/adjoint-low-degree-family.md) produces a connected rational pencil whenever
-$$
-d=A^2S\le35,\qquad A^3>d^2.
-$$
-Its actual generic surface satisfies
-$$
-\operatorname{vol}(K_Y)
-\le35(1+2\theta)^2,\qquad
-\theta=\frac{K_TA^2}{A^3}.
-$$
-All base-resolution corrections are accounted for. A bounded $\theta$ gives a uniformly Hodge-bounded sector; no uniform bound for $\theta$ is proved. At a minimum, $A^3>1225$ suffices for this pencil reduction. The low-degree covering-curve alternative remains open.
-
-[The positive-canonical centre theorem](../work/positive-canonical-centre.md) further shows that one admissible curve blowup after the first point packing retains a positive canonical gap of order at least $V^{1/2}$. A smooth original curve image retains the stronger $V^{3/4}$ scale. Same-polarization complete intersections and curves of nonnegative square on a fixed smooth source surface fail the actual adjoint nef test. The residual singular-image centres and successive operations remain unproduced.
-
-## The remaining Picard charge has a precise form
-
-At the actual Wilson endpoint $F:X\to Z$, Cartier $\rho(Z)\le13$ and
-$$
-h^{1,1}(X)=\rho(Z)+t(F)+\operatorname{def}_{\rm Cl}(Z).
-$$
-[The new Hodge decomposition](../work/wilson-contraction-charge.md) shows that every curve-centred exceptional prime with positive-genus Stein base contributes that genus to $h^{2,1}(X)$. The residual charge is therefore
-$$
-\boxed{R(F)=\operatorname{def}_{\rm Cl}(Z)+t_{\rm pt}+t_0,}
-$$
-where $t_0$ counts rational Stein bases. Neither changing the crepant resolution of a fixed target nor a bound for middle Hodge number removes this residual contribution.
-
-A noncompact $K$-trivial family has Cartier rank one, two singular points, zero class-group defect and middle cohomology, but arbitrarily large point-centred crepant charge. This demonstrates the need for global projective input; it is not a projective Calabi–Yau counterexample.
-
-## Node activation and its divisor cost
-
-[The node-circuit theorem](../work/node-circuit-production.md) produces an actual transition when a further small contraction meets retained node points; its middle-Hodge gain is at least the number met, with a quadratic lower bound when several meet one new singularity.
-
-A different mechanism occurs in every existing complete projective $N$-node circuit: an intermediate target has $N-2$ independent persistent nodes, while contracting two disjoint curves away from them changes the target and permits a smoothing with gain one. This does not construct circuits of arbitrary size, and the intermediate ample polarization is not automatically the source minimum.
-
-[The integral detector theorem](../work/node-divisor-production.md) identifies the obstruction to degree-one node detectors with the finite Brauer kernel
-$$
-\Lambda^{\rm sat}/\Lambda
-\simeq\ker[\operatorname{Br}'(Y)\to\operatorname{Br}'(X)].
-$$
-Node flops do not remove it. Even when it vanishes, effectivity in a useful degree range is separate; sufficiently positive twists give no atomicity constraint. The new minimum-volume flop inequalities also exclude certain pairs of proposed globally nef-big unit detectors. No uniform circuit rank, coloop count, or effective twist is produced.
-
-## Remaining general step
-
-The central open constructions are control of the actual excess $q_*Z$, canonical contribution at the adjoint minimum, a suitable model of a bounded-degree rational map, and the projective residual charge $R(F)$. The properly elliptic torsor and universal production of the nodal action remain additional branches.
-
-The earlier proper-field symmetry and graded-deformation restrictions remain in [adjoint-route.md](../work/adjoint-route.md). The external [October top-form rank consequence](../work/conditional-top-form-hodge-bound.md) is still conditional on an unadopted premise and controls only $h^{2,1}$; no current result depends on it.
-
-The absolute Hodge-sum bound is not proved. The active exploration continues from these produced models and explicit remaining quantities.
+The main next steps are effective complete branch marking, useful targets for the residual conductor projections, the singular cone vertex, positive canonical charge at a general minimum, and positive-orbifold-Chern Picard charge. The optional [October middle-Hodge premise](../work/conditional-top-form-hodge-bound.md) remains unadopted; no current theorem depends on it.

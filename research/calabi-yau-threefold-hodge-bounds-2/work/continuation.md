@@ -1,74 +1,79 @@
-# Active geometry-route handoff
+# Active production-route handoff
 
-Date: 2026-10-28. Batch baseline: `7d1d1c3`. **The goal is active and the unrestricted Hodge-bound proposition remains unresolved.** Owner's renewed exploration instruction superseded the completed historical quota pause. That old pause does not trigger another stop.
+Date: 2026-10-28. Batch baseline: `54d18002e5380ae9095ef8c9e8b8866ae6fce63d`. **The goal is active and the unrestricted Hodge-bound proposition remains unresolved.** Owner's historical quota pause was completed and explicitly superseded by the renewed exploration instruction; it does not trigger another stop.
 
-ENTRY.md was reread. Read [result.md](../output/result.md) and [geometry-route.md](geometry-route.md) for the current geometry batch. [adjoint-route.md](adjoint-route.md) preserves the previous twenty-two-path batch, committed and synchronized as `7d1d1c3209b8234f3e60e6877133dc41a18f5f62`. New deductions await separate mathematical review; no old proof audit was added. Input authority remains [the three adopted papers](../input/README.md).
+ENTRY.md and the preceding handoff were reread. Read [result.md](../output/result.md) first, then [production-geometry-route.md](production-geometry-route.md) for the exact current scope and proof-note links. [geometry-route.md](geometry-route.md) preserves the preceding fifteen-path batch at the baseline above; [adjoint-route.md](adjoint-route.md) retains the earlier invariant and field reductions. New deductions await separate mathematical review. No old proof audit was added. Input authority remains [the three adopted papers](../input/README.md).
 
-## Strongest current result
+## Strongest completed operation
 
-* **Ordinary cubic branch:** for an actual non-Galois cubic RC field, ample half-branch bundle and only ordinary isolated branch singularities force every multiplicity to be at most five. The original normalization is then its canonical model; the full $S_3$ action gives an actual finite degree-three RC quotient of the original smooth source. The established norm-pair theorem bounds source Hodge numbers and normal-closure canonical volume.
-* **Contracted adjoint excess:** principalizing the original general pencil in the actual adjoint image gives $K_W^\Omega=q^*C+Z$, with $C,Z\ge0$ and $h^0(mC)=1$. If the global divisor $q_*Z$ vanishes, an averaged-branch log MMP contracts $C$. Its finite normalization is canonical Cartier-$K=0$, every prime is represented on the original $X$, and the finite canonical RC theorem gives boundedness.
-* **Nodal quotient:** a normal antipodal involution in a finite volume-preserving group gives an actual smooth crepant intermediate $U$ after blowing up nodes and fixed curves. Arbitrary residual groups are allowed. The exact comparison gives
-  $h^{1,1}(X)+h^{2,1}(X)\le2(\rho_{\rm Cartier}(W)-1)+h^{1,1}(U)+2h^{2,1}(U)$.
-  With the actual Cartier/section hypotheses, movable volume is at most $V/2$ on $U$ and $V/|G|$ on the final quotient.
-* **Enriques target:** the actual RC field with geometric generic $p_g=q=0,\kappa=0$ surface has a birationally bounded target model. Separately, an actual descended Enriques line bundle gives $[F:\mathbf C(t,u,v)]\le672$, preserving $t$. The properly elliptic branch retains a genus-one torsor and uncontrolled multiple fibres.
-* **Adjoint surface:** if $d=A^2S\le35$ and $A^3>d^2$, the moving surfaces give an actual connected rational pencil with
-  $\operatorname{vol}(K_Y)\le35(1+2\theta)^2$,
-  $\theta=K_TA^2/A^3$.
-  A fixed bound for $\theta$ bounds the source Hodge sum. All base-resolution corrections are retained.
-* **Small adjoint cube:** the stated single complete-intersection curve blowup satisfies $L^3\le(A^3)^3$; disjoint presentations with any such curve cannot attain the minimum. General $h^0(A)\le A^3+3$ locates the remaining large section contribution on the canonical divisor. Actual pairs with $A^3=8,L^3\to\infty$ are explicitly nonminimal.
-* **Positive canonical centre:** one admissible curve blowup after first packing retains a positive gap of order $V^{1/2}$; a smooth source image retains the $V^{3/4}$ scale. Same-polarization complete intersections and nonnegative-square curves on a fixed smooth source surface fail the global adjoint nef test.
-* **Crepant charge and node:** positive-genus Stein bases have a middle-Hodge cost, leaving $R(F)=\operatorname{def}_{\rm Cl}(Z)+t_{\rm pt}+t_0$. Further small contractions meeting old nodes have a Hodge cost. An existing complete projective circuit also gives an actual target change away from those nodes with gain one. Integral node detectors have an exact finite Brauer obstruction and a separate effective-twist problem.
+* **Two-generator conductor:** a smooth scroll surface defect produces an actual genus-one fibration. For the isolated terminal small ample model, the construction first Cartierizes the full inverse conductor, then uses $H$-trivial smooth flops. This sector is fibred and bounded. Cone support is excluded when its inverse vertex is regular; the singular cone vertex remains.
+* **One-generator conductor:** for the stated smooth Picard-one, ample minimum, smooth elliptic inverse-line-conductor sector, the actual conductor projection has degree $1\le e\le4$, no contracted prime, and full extraction-image support of $\kappa_{\rm exc}=0$ after every target-resolution contribution is included. Its RC target branch is Hodge bounded. Degree one and proper non-RC fields remain.
+* **Nonordinary cubic branch:** an ample half-branch with isolated singularities resolved as a smooth branch surface after one point blowup gives the canonical finite cubic bounded sector, even with singular/reducible tangent curves. The new cluster theorem excludes arbitrary-depth nonempty sequences of even high centres with reduced tangents and separated exceptional incidence, followed by its stated low-point termination.
+* **Marked residual boundary:** $\Lambda=\Delta-d^{-1}q_*Z$ is automatically $1/d$-sub-lc and $K_Q+\Lambda\sim_{\mathbf Q}C$, with $\kappa(C)=0$. Effectivity plus positive marking of every full branch prime outside $C$ gives bounded normalized normal-closure volume and source Hodge numbers, allowing nonzero excess. These hypotheses remain unproduced.
+* **Projective orbifold equality:** if the actual canonical endpoint has $\widehat c_2(Z)B=0$ for one ample Cartier $B$, its class-group defect vanishes, $R(F)\le185{,}794{,}496$, and the source Hodge sum is at most $185{,}794{,}514$. No Cartier-rank or October premise is used.
+* **Final quartic quotient:** under the same actual nodal antipodal-involution setup, $G=C_4$ or $V_4$ gives
+  $s(X)\le4s(Z)+2(r-r_G)$,
+  with $r=\rho_{\rm Cartier}(W)$. An already produced Picard-one Galois quartic trace–socle field also gives $\mu_{\rm mov}(Z)\le\lfloor V/4\rfloor$. A common Wilson/group endpoint is not produced.
+* **Zero canonical charge:** an attained adjoint minimum with $K_T^\Omega L^2=0$ transports integrally to a smooth Calabi–Yau model with $\mu_{\rm mov}=\mu_{\rm adj}$; in the nonfibred class its cube is at most $729$.
+* **Integral adjoint operation:** rounded vanishing orders give actual smaller admissible disjoint presentations for trace divisibility $t\ge3$, and $t\ge2$ for point-only presentations. The same class has genuine nef indecomposability at a minimum. The pencil gives $\tau_{\rm nef}\le1$ but $\tau_{\rm big}\ge A^3/(3A^2S)$; a nef-big candidate descends smoothly when it has no canonical-negative null curve.
 
-## Exact boundary of the new construction
+## The decisive cubic reconciliation
 
-The RC pair is $1/d$-lc, hence klt; do not replace this with a strict $1/d$-klt assertion. The condition is global $q_*Z=0$, not generic-fibre vanishing or $Z=0$. The residual divisor can have mixed-sheet or pure-extraction support.
+On the actual common generic pencil graph,
+$$
+C|_T=H_T,\qquad Z|_S=Z_{\rm canonical},\qquad
+h_*(Z|_S)=2B_T+P_T\ne0.
+$$
+Thus the current cubic **nonruled** $p_g=q=0$ image sector with source $p_g\ge30$ necessarily has nonzero horizontal $q_*Z$. This includes the general-type and properly elliptic cases. The old zero-excess conditional theorem remains correct but has an empty hypothesis in this sector. Do not continue trying to enforce it universally there.
 
-The previously withdrawn implication from $K_V^\Omega=p^*C$ to equal ramification indices or $\kappa$ of the normal closure equal to zero remains excluded. Hurwitz has an extra $\operatorname{div}(u)$, with $u\in F^*$ need not descending. The valid new argument uses averaged discrepancies and the ordinary effective-boundary log MMP.
+The new marked-boundary theorem keeps its authored actual RC degree range $2\le d\le4$; no degree-nine extension has been proved. It allows nonzero excess by controlling the entire surviving branch support, and does **not** produce a canonical $K$-trivial finite intermediate source in that case.
 
-The nodal Hodge comparison is with the actual intermediate $U$, and its correction is Cartier rank on the same nodal target. Neither the group action/polarization nor a final-quotient-to-$U$ Hodge comparison is automatic.
+Resolving the full branch support together with $\operatorname{Supp}\Lambda$ makes every actual cubic source branch prime divisorial on the selected target. Its coefficient is $1/3$ or zero. The zero case is birationally ruled with an ordinary curve-blowup companion. This resolves hidden source-branch visibility, not effectivity, marking, component count or degree. Effectivity may be lost under that resolution; the two constructions need their hypotheses on the same model.
 
-The Enriques target bound does not bound the height of the chosen pencil on a bounded image, and the rational degree $672$ does not control source extraction. The earlier general-type rational degree $29700$ has the same source-model gap. A bounded fixed graph-adjoint volume, a bounded pseudo-effective threshold $aM-K_W$, or a nonextracting finite canonical endpoint would suffice. Cremona reparametrization makes the threshold arbitrarily large for a fixed source and fixed field; it does not refute selecting a better map.
+## Remaining quantity and scope
 
-The noncompact quotient family with unbounded point charge is not a projective Calabi–Yau counterexample. The projective circuit construction assumes an existing circuit and produces no arbitrarily large family. Newly selected intermediate polarizations do not inherit source minimum atomicity.
+* **Map selection:** bounded field degree and attained weighted $\beta_{\min}$ suffice even with extraction retained. The Cremona operation does not force a decreasing quadruple or identify every local minimum with the global one.
+* **Elliptic target:** the actual torsor index divides $a=L\cdot G$; in degree four, $a\le18\eta$ and a rational field preserving both base coordinates has source index at most $72\eta$. The image excess, cubic fixed divisor and total variation remain unbounded by this argument.
+* **Projective charge:** primitive negative-Chern point divisors admit a simultaneous nef correction and an $O(V^{1/4})$ count, including singular or nonnormal surfaces. Other primes and $R(F)=\operatorname{def}_{\rm Cl}+t_{\rm pt}+t_0$ remain uncontrolled at positive-orbifold-Chern endpoints.
+* **Curve centre:** any admissible finite disjoint smooth-or-nodal family on the first packing has $\liminf\delta_{\rm fin}/V^{3/4}\ge101/64$. A one-step subscale reduction needs multiplicity at least four at almost every packed point. Overlapping and higher-multiplicity constructions remain unproduced.
+* **Transport and metric:** a rank-one reflexive sheaf cannot carry nonzero node degree through smoothing. Actual-minimum conifold limits defeat a fixed $E_2$ cost per core. These are limitations, not bounded high-volume sectors or unbounded-Hodge examples.
 
-The attained adjoint minimum still requires BOTH $L$ and $L-K_T$ nef-big. Small cube alone does not bound $L^3$. The one-step centre estimates do not iterate unchanged.
+The conductor hypotheses differ: the two-generator smooth-scroll construction allows the isolated terminal small model and arbitrary Picard rank; the one-generator projection needs Picard number one, ample minimum and smooth inverse conductor. Full-conductor identification is proved on the smooth scroll, not at the remaining singular cone vertex.
 
-## Retained earlier gate
+The orbifold equality is the endpoint pairing after subtracting transverse ADE curve charge; $c_2H/V\to0$ does not imply it. The quartic correction requires Cartier rank on the **same** nodal target. Both nef-big conditions remain mandatory at the adjoint minimum; rounding is restricted to disjoint presentations, and point repairs require the stated generation and finite-fibre hypotheses.
 
-The proper Noether-field construction still requires actual hidden frame symmetry. The original birational canonical-adjoint case is concretely realized and has not been eliminated. The single-generator line-conductor deformation and specified flag-lift restrictions remain in their frozen notes.
-
-Shifted $\beta_{1,3}$ counts total-degree-FOUR ideal relations; cubic annihilator relations remain allowed, and algebra-generator degree is separate. The optional external October rank premise remains unadopted and conditional. Even a middle-Hodge bound would leave the residual Picard charge; no current theorem depends on it.
+The odd-centre local nef obstruction is not a projective cubic-cover counterexample. The Hurwitz rational multiplier caveat remains. Earlier hidden-symmetry and deformation restrictions are frozen; shifted $\beta_{1,3}$ counts total-degree-four ideal relations. The optional October middle-Hodge premise remains unadopted and is used by no current theorem.
 
 ## Frozen current manifest
 
-Twelve mathematical paths belong to this checkpoint:
-
-| Route | Path |
+| Route | Mathematical path |
 | --- | --- |
-| Adjoint minimum geometry | [adjoint-small-volume.md](adjoint-small-volume.md), [adjoint-low-degree-family.md](adjoint-low-degree-family.md), [positive-canonical-centre.md](positive-canonical-centre.md) |
-| RC branch | [mixed-ordinary-branch.md](mixed-ordinary-branch.md), [rc-branch-production.md](rc-branch-production.md) |
-| Nodal quotient | [nodal-quotient-production.md](nodal-quotient-production.md) |
-| Crepant charge | [wilson-contraction-charge.md](wilson-contraction-charge.md) |
-| Node relation and divisor | [node-circuit-production.md](node-circuit-production.md), [node-divisor-production.md](node-divisor-production.md) |
-| Zero-plurigenus target | [zero-plurigenus-target.md](zero-plurigenus-target.md), [enriques-target-descent.md](enriques-target-descent.md) |
-| Rational degree | [bounded-rational-degree.md](bounded-rational-degree.md) |
+| Two-generator conductor | [conductor-model-production.md](conductor-model-production.md) |
+| Actual line-conductor projection | [projection-source-production.md](projection-source-production.md), [integral-lift-production.md](integral-lift-production.md) |
+| Nonordinary cubic branch | [nonordinary-branch-production.md](nonordinary-branch-production.md), [nonordinary-branch-surface.md](nonordinary-branch-surface.md) |
+| Effective marked boundary | [excess-boundary-production.md](excess-boundary-production.md) |
+| Projective orbifold equality | [global-hodge-charge.md](global-hodge-charge.md), [orbifold-flat-hodge-charge.md](orbifold-flat-hodge-charge.md) |
+| Final quartic quotient | [quotient-endpoint-production.md](quotient-endpoint-production.md) |
+| Integral adjoint model | [adjoint-model-production.md](adjoint-model-production.md), [canonical-section-production.md](canonical-section-production.md), [adjoint-pencil-production.md](adjoint-pencil-production.md) |
+| Singular curve centre | [singular-centre-production.md](singular-centre-production.md) |
+| Rational map selection | [rational-map-selection.md](rational-map-selection.md) |
+| Elliptic target | [elliptic-target-production.md](elliptic-target-production.md), [elliptic-canonical-cover-constraint.md](elliptic-canonical-cover-constraint.md) |
+| Projective point charge | [projective-resolution-charge.md](projective-resolution-charge.md) |
+| Transport and metric limitation | [node-polarization-production.md](node-polarization-production.md), [minimal-polarization-metric.md](minimal-polarization-metric.md) |
 
-The three synthesis paths are [geometry-route.md](geometry-route.md), [result.md](../output/result.md), and this continuation: exactly fifteen paths. All twelve mathematical notes are frozen. Earlier mathematical notes and any separately assigned future work are excluded. Root owns the scoped commit and synchronization; volume owns the single aggregate structural check. Synthesis makes no commit.
+These nineteen frozen mathematical notes plus [production-geometry-route.md](production-geometry-route.md), [result.md](../output/result.md), and this continuation are exactly twenty-two paths. Root owns the scoped commit and synchronization; volume owns the single aggregate structural check. Synthesis edits no mathematical note and makes no commit. Earlier and separately assigned paths are excluded.
 
 ## Active next step
 
-1. Produce vanishing or a controlled contraction of the actual global excess $q_*Z$, or bound its discrepancy-weighted horizontal degree.
-2. Control the canonical term at the attained adjoint minimum: small-cube section surplus, moving-surface $\theta$, or the covering-curve branch.
-3. Produce a qualifying singular-image curve centre or another operation beyond the proved one-step obstructions, retaining both global nef conditions.
-4. Bound the projective residual charge $R(F)$, or construct a node target change with bounded circuit and effective-divisor cost.
-5. Select one bounded-degree rational map with controlled graph adjoint, or resolve the properly elliptic torsor branch.
-6. Produce the required nodal action and Cartier data on a common useful endpoint, with control of its intermediate quotient.
+1. Produce effective complete branch marking, or a controlled operation on negative and visible zero-coefficient branch support.
+2. Treat the singular cone vertex, higher defects, and the birational or non-RC outcomes of the actual conductor projection.
+3. Control positive canonical charge at a primitive or overlapping minimum; cross the identified nef or null-locus obstruction on an actual smooth model.
+4. Bound positive-orbifold-Chern residual charge and the complementary exceptional inventory.
+5. Bound a selected $\beta_{\min}$, elliptic image excess or forced cubic fixed divisor, retaining target variation.
+6. Extend the branch-cluster construction beyond its proved incidence conditions, or produce the required finite action and compatible quotient endpoint.
 
-An additional scope question is whether the conditional RC endpoint argument extends from its authored degree-at-most-four setup to the other actual RC branches of degree at most nine. No such extension belongs to this batch; controlling the pushforward excess takes priority over repeating rigidity of $C$ or target boundedness.
-
-These are directions, not assertions that the missing constructions exist. Consult root's current assignment before duplicating a route. The completed batch does not resolve or pause the active research goal.
+These are open constructions, not assumed operations. Consult root's current assignment before duplicating them. The completed batch neither resolves nor pauses the active goal.
 
 ## Workspace
 
-Owner's limits remain thirty-two concurrent agents and three levels including root. Write only within this unit and temporary directories. Authorized predecessor Hodge and research-cache sources are read-only; concurrent deformation-finiteness work is excluded. Do not read AGENTS2.md or modify AGENTS.md. Preserve unrelated and separately assigned changes. Synthesis has no children. After interruption, reread ENTRY.md and continue the active authorized task.
+Write only within this unit and temporary directories. Authorized predecessor Hodge and research-cache sources are read-only; concurrent deformation-finiteness contents are excluded. Do not read AGENTS2.md or modify AGENTS.md. Preserve unrelated changes. The maximum remains thirty-two concurrent agents and three levels including root; the current batch filled that allocation, so new delegation requires checking available capacity and root's assignment. Synthesis has no children. On interruption, reread ENTRY.md and resume the active authorized task.
