@@ -1,57 +1,65 @@
-# Pause handoff
+# Active model-route handoff
 
-Date: 2026-10-28. Current batch baseline: 7c2b350. The unrestricted Hodge-bound proposition is unresolved. ENTRY.md was reread in full; new deductions await separate mathematical review.
+Date: 2026-10-28. Batch baseline: 876fc24. **The goal is active and the unrestricted Hodge-bound proposition remains unresolved.** Owner explicitly reactivated the goal after the completed quota pause; root confirmed active status. The old 99-percent reading is historical and does not trigger another automatic pause.
 
-Owner requested work until roughly one percent of the weekly quota remained, then completion of this natural batch and a pause. The official reading at **2026-10-28T17:43:05Z** was **99% used over 10080 minutes**. Exploration stopped then. Root owns commit/synchronization, the goal-pause update, and the live-agent check. **Do not resume research automatically; wait for Owner.**
+ENTRY.md was reread in full. New arguments await separate mathematical review; unchanged inputs were not audited. Read [result.md](../output/result.md) and [model-route.md](model-route.md). Earlier [remainder](remainder-route.md), [feedback](feedback-route.md), [core](core-route.md), [production](production-route.md), and [residual](residual-route.md) records retain their valid scopes. The three supplied papers remain adopted under [input authority](../input/README.md).
 
-Read [result.md](../output/result.md) and [remainder-route.md](remainder-route.md). [feedback-route.md](feedback-route.md) retains the preceding batch; [core-route.md](core-route.md), [production-route.md](production-route.md), and [residual-route.md](residual-route.md) retain earlier results. Supplied papers remain accepted under [input authority](../input/README.md), without a new proof audit.
+## Strongest current result
 
-## Current strongest result
+* The original Galois canonical-field branch of degree $d\ge2$ has $V<\max\{128,27d^2+3\}^4$, at arbitrary Picard number. The same bound holds under the actual étale-normal-closure gate. The one-fewer-point version uses $27d^2+4$.
+* For that specified one-fewer-point system, outside inherited bounded alternatives and $V\ge73^{12}$, the actual complete adjoint field is the whole source field OR an uniruled field of degree two through nine. Finite fundamental group gives an RC target. The birational case remains prominent; bounded RC degree alone does not bound the source.
+* Every isolated terminal Gorenstein small ample model now has the intrinsic Euler–Chern transfer, without global smoothing: for very ample $A$, $e(X)+6c_A\ge\sigma+Q(d,c_A)$, where $\sigma=\sum(\mu+n)$ and $Q\ge0$. Universal $16A_0$ gives $e+96c_0\ge\sigma+Q$; the explicit free-selector sector has $2A_0$ very ample and coefficient twelve. The local charge absorbs the relative Picard rank, leaving Cartier $\rho(Y)$ and volume dependence.
+* An actual finite smooth-source map with descended volume form now produces a smooth projective crepant Calabi–Yau model of the new field and an integral big movable class of volume at most $V/d$. Rounding removes the old Cartier-index obstruction. General production of the finite smooth endpoint remains open.
+* For a cubic RC field with branch smooth off a nonempty finite ordinary non-klt set, nef corrected adjoint plus either an even point or ample half-branch forces closure Kodaira dimension one or two and a bounded fibred source. No orbit-divisor normality or descended surface involution is assumed.
+* Nonbirational inner projection under the stated atomic/no-line hypotheses produces a finite Fano quotient and a bounded source. Weighted inverse-form reducibility extends the free Picard-one bounded sector to nonstandard rings, with the bounded-Chern alternative giving Hodge sum at most $541$. Neither a centre nor factorization is forced universally.
 
-* For an actual minimum $H$, $V=H^3$ and $c=c_2H$, the inherited residual bound is $c+12j<32V^{3/4}-332$ outside Hodge-$42$ and bounded quadratic-quotient alternatives. Every fixed positive $c/V$ sector is bounded; an escaping sequence has $c/V\to0$. The actual jet-adjoint canonical field has degree at most nine.
-* New: a nonbirational outer-point projection of a free birational complete system with normal image produces a canonical Gorenstein Fano target of degree $2\le e\le5$. It bounds the actual $H^3$ by $144$, or $27$ when $e=3$. A useful centre is not universally produced.
-* New: every residual minimum with $V\ge168^4$ has a SMALL ample contraction to an isolated terminal Gorenstein model, with $H^k(X)\simeq IH^k(Y)$ and $c=\widehat c_2(Y)A$. No singular Euler inequality or absolute intersection-Hodge bound is proved.
-* New: the one-fewer-point jet map has $H^2R_{\rm ctr}<23V^{3/4}<V$ for $V\ge73^{12}$. Each contracted prime is rigid outside the fibred bounded sector and admits smooth flops followed by one crepant divisorial contraction. General map alignment, simultaneous contraction, integral volume decrease, and index control are missing.
-* New: free birational $H$ with $V>h^0(H)-3$ has full ring generated in degrees one and two. The second Veronese is standard; in Picard number one, $2H$ is very ample and $h^{2,1}\le6c$ for $c>0$. The quadratic-generator count is not bounded.
+## Exact remaining distinction
 
-## Low-degree field and graded gate
+The positive-genus non-Galois cubic has canonical moving-part deficit at most thirty. The unit-coefficient fixed-part theorem, no-source-prime result, and étale-closure packing close this branch for the specified large-volume system. The remaining nonuniruled degree-four cases use the canonical index cover and subgroup packing; no general index-one claim is made.
 
-In the positive-geometric-genus canonical-image case, the source volume form descends to the actual lower field, which has a $K$-trivial minimal model. Exact discrepancy gives quasi-étaleness only when no prime is extracted over the original source; normal-closure purity additionally needs smallness. The proposed quotient-orbit jet contradiction stopped before these geometric and varying-field gates.
+The canonical nonuniruled target and the cubic RC target are different fields. Canonical normalization plus actual volume-form descent produces a finite nonextracting endpoint, but does not automatically make the original normal closure étale or the finite intermediate source smooth.
 
-An actual finite realization gives an integral Weil $B$ with $q^*B\sim H$, $dB$ Cartier, and $B^3=V/d$. Degree two and Picard number one gives a genuine finite endpoint. Cartier $B$ plus a projective crepant resolution would decrease volume on a NEW field; index two only guarantees cube $4V$. No Hodge transfer or general degree-three/four realization is supplied. The generated fallback has canonical degree one.
+The specified one-fewer-point jet field has no contracted source prime in any Picard rank at the stated large threshold and has intrinsic extraction dimension three. Contracting source support cannot repair that same field. Earlier individual crepant contractions remain valid in their stated sectors.
 
-Standard Picard-one sources escaping established Hodge bounds enter fixed Hilbert strata with no reducible concise quartic. Additive disjoint-block quartics are now excluded by cubic annihilator generators as well. Do not seek either forbidden target. Irreducible graph quartics exist with the required Artinian Hilbert vectors, but source-syzygy compatibility, an integral/canonical lift, and actual source-family incidence are unproved. A full sign-equivariant integral lift is impossible.
+Global smoothing requires a node relation with every coefficient nonzero modulo the nonordinary-fibre span. Models without nodes are smoothable. Nodal failures persist under small polarized source deformations. None of this is needed for the intrinsic Chern transfer.
+
+## Graded source and corrected convention
+
+Shifted $\beta_{1,3}$ means ideal relations of total degree FOUR. Cubic annihilator relations are allowed; absence of primitive cubic algebra generators is a separate statement. The previous summaries were corrected in place, with dated provenance in remainder-route.
+
+Graph and quadratic Gorenstein Artinian targets remain available, but no smooth or integral lift through the prescribed source is proved. The reduced flag target's nonzero obstruction space is not a failed-smoothing theorem. The actual trace-socle construction produces a finite canonical target and a smaller Cartier cube only when its selected field is proper; degree one can return the original source.
+
+## Separate conditional premise
+
+[conditional-top-form-hodge-bound.md](conditional-top-form-hodge-bound.md) assumes OpenAI's October 5, 2026 uniform-slc-index manuscript, Theorem 5.1, and records its extra companion dependencies. These are NOT among the three adopted inputs and their proof chain was not reviewed. Conditional on that rank theorem, BTT/local Torelli gives an absolute $h^{2,1}$ bound and the same middle intersection-Hodge bound. It does not bound $h^{1,1}$ or complete the Hodge-sum task. No main model/field/graded result depends on it.
 
 ## Frozen manifest
 
-Fifteen new mathematical files and one earlier-note coefficient/scope update are frozen:
+Twenty-one new notes are frozen:
 
 | Route | Path |
 | --- | --- |
-| Bounded outer projection | [full-image-symmetry-production.md](full-image-symmetry-production.md) |
-| Small ample model | [nef-model-hodge-transfer.md](nef-model-hodge-transfer.md) |
-| Contracted source prime | [contracted-source-prime.md](contracted-source-prime.md), [source-prime-volume-descent.md](source-prime-volume-descent.md) |
-| Actual contraction family | [source-contraction-family.md](source-contraction-family.md), [product-subsystem-contraction.md](product-subsystem-contraction.md) |
-| Canonical field | [low-degree-canonical-core.md](low-degree-canonical-core.md), [canonical-field-descent.md](canonical-field-descent.md), [nonuniruled-cover-purity.md](nonuniruled-cover-purity.md) |
-| Generated canonical image | [generated-canonical-image.md](generated-canonical-image.md) |
-| Graded source and target | [nonstandard-selector-production.md](nonstandard-selector-production.md), [irreducible-apolar-production.md](irreducible-apolar-production.md), [available-graded-endpoint.md](available-graded-endpoint.md) |
-| Surface extension | [canonical-surface-extendability.md](canonical-surface-extendability.md) |
-| Chern theorem application | [chern-tangent-bridge.md](chern-tangent-bridge.md) |
-| Earlier coefficient update only | [normalized-positivity-hodge.md](normalized-positivity-hodge.md) |
+| Original canonical field | [canonical-image-finite-production.md](canonical-image-finite-production.md), [polarized-canonical-quotient.md](polarized-canonical-quotient.md), [nonextracting-field-production.md](nonextracting-field-production.md), [cubic-branch-canonical-budget.md](cubic-branch-canonical-budget.md) |
+| Intrinsic local charge | [small-resolution-euler-charge.md](small-resolution-euler-charge.md), [cdv-elephant-defect.md](cdv-elephant-defect.md) |
+| Singular-model inequality | [small-model-chern-bound.md](small-model-chern-bound.md), [terminal-model-theorem-bridge.md](terminal-model-theorem-bridge.md) |
+| Actual polarized smoothing | [small-model-deformation.md](small-model-deformation.md), [small-model-smoothing-criterion.md](small-model-smoothing-criterion.md) |
+| New-field volume and Hodge | [aligned-source-contraction.md](aligned-source-contraction.md), [quadratic-quotient-hodge-descent.md](quadratic-quotient-hodge-descent.md), [quotient-polarization-index.md](quotient-polarization-index.md) |
+| Source support and cubic branch | [contracted-support-alignment.md](contracted-support-alignment.md), [cubic-nonextracting-model.md](cubic-nonextracting-model.md), [conductor-field-descent.md](conductor-field-descent.md) |
+| Inner projection | [inner-projection-finite-quotient.md](inner-projection-finite-quotient.md) |
+| Graded source | [quadratic-apolar-target.md](quadratic-apolar-target.md), [quadratic-generator-production.md](quadratic-generator-production.md), [quadratic-graded-lift.md](quadratic-graded-lift.md) |
+| Conditional external consequence | [conditional-top-form-hodge-bound.md](conditional-top-form-hodge-bound.md) |
 
-The synthesis paths are [remainder-route.md](remainder-route.md), [result.md](../output/result.md), and this continuation: nineteen intended paths in total. No commit was made by synthesis. Root controls staging and synchronization.
+The authorized earlier-summary correction is [remainder-route.md](remainder-route.md). The three current synthesis paths are [model-route.md](model-route.md), [result.md](../output/result.md), and this continuation: twenty-five intended paths in total. No commit was made by synthesis. Root owns staging and synchronization; the volume lead owns aggregate structural validation.
 
-The cubic-point branch has no new file; its limited conductor identity and exact unresolved gluing gate are preserved in remainder-route. The boundary-charge branch has no new result or artifact. No unfinished proposal is promoted to a theorem.
+## Next priority
 
-## Resume boundary
+1. Address the birational canonical-image case without iterating unchanged source trace, or control models of the remaining RC fields.
+2. Produce a proper finite field or a smooth finite endpoint where the new integral descent theorem applies.
+3. Control Cartier Picard rank or an absolute intersection-Hodge/Chern quantity on the small ample model.
+4. Lift an admissible graded target through the actual source component; preserve the corrected relation convention and distinguish nonzero obstruction space from obstruction to a chosen smoothing.
 
-1. Address an actual finite or extraction-controlled low-degree field; volume-form descent alone is insufficient.
-2. Use an endpoint available in the actual graded stratum and compatible with source syzygies; no forbidden reducible or additive-block target.
-3. Align an individual crepant source contraction with the field map and control the resulting integral class.
-4. Seek direct intersection-Hodge or Chern control on the small ample model.
+The goal remains active. Do not revive the completed pause or repeat the closed relative-trace, packing, generated-degree-one, forbidden-target, or same-field support-repair loops.
 
-Do not restart the already closed relative-trace, normalization, packing, or generated-degree-one loops. All exploration is stopped for the requested pause.
+## Workspace
 
-## Workspace and authority
-
-Owner's limits remain thirty-two concurrent agents and three levels including root. Write only in this unit and temporary directories; authorized predecessor and research-cache inputs are read-only. Do not read AGENTS2.md or modify AGENTS.md. Other units have concurrent work: stage only the exact intended paths. The synthesis agent has no children. Root must check every live agent and record the requested goal pause after finishing this batch. After Owner resumes, reread ENTRY.md in full before continuing.
+Owner's limits remain thirty-two concurrent agents and three levels including root. Write only within this unit and temporary directories; authorized predecessor and research-cache inputs are read-only. Do not read AGENTS2.md or modify AGENTS.md. Other units have concurrent work, so stage only the exact intended paths. Synthesis has no children. After interruption, reread ENTRY.md in full and continue under Owner's renewed request.

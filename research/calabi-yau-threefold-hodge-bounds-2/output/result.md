@@ -1,69 +1,118 @@
-# Hodge-bound result at the quota pause
+# Canonical-field and small-model progress
 
-Date: 2026-10-28. **The unrestricted Hodge-bound proposition remains unresolved.** No counterexample has been constructed. The completed batch gives a new bounded projection sector, an exact small-model Hodge transfer, and actual operations at contracted source primes. New arguments await separate mathematical review.
+Date: 2026-10-28. **The unrestricted Hodge-bound proposition remains unresolved.** This batch bounds the original Galois and étale-closure canonical-field cases, transfers the Euler–Chern inequality to terminal small models without smoothing, and produces new finite-field and graded-source operations. No counterexample has been constructed. New arguments await separate mathematical review.
 
-Owner requested a pause after finishing the current batch when roughly one percent of the weekly quota remained. The official reading at **2026-10-28T17:43:05Z** reported **99% used over 10080 minutes**. Exploration has stopped; this is the pause handoff, not a completed-goal declaration. Resume requires Owner's instruction.
+**The goal is active.** Owner explicitly reactivated it after commit 876fc24, and root confirmed that status. The earlier quota pause was completed and is historical; its old 99-percent reading does not trigger another pause.
 
 ## Target and authority
 
 The target is an absolute integer $B$ with $h^{1,1}(X)+h^{2,1}(X)\le B$ for every smooth connected complex projective threefold with $K_X\simeq\mathcal O_X$ and $H^1(X,\mathcal O_X)=H^2(X,\mathcal O_X)=0$.
 
-[ENTRY.md](../ENTRY.md) and [input authority](../input/README.md) govern the work. Supplied papers retain their accepted hypotheses and evidence status. [remainder-route.md](../work/remainder-route.md) records this batch, [feedback-route.md](../work/feedback-route.md) preserves the preceding synthesis, and [continuation.md](../work/continuation.md) gives the compact resume boundary. No extra independent audit was added.
+[ENTRY.md](../ENTRY.md) and [input authority](../input/README.md) govern the research. [model-route.md](../work/model-route.md) gives this batch's detailed synthesis; [continuation.md](../work/continuation.md) records the handoff. The preceding [remainder](../work/remainder-route.md) and [feedback](../work/feedback-route.md) records preserve earlier valid results. The additional external premise discussed below has not been added to the adopted input authority.
 
-## Strongest inherited source feedback
+## The original canonical field has a sharper alternative
 
-For an actual nef-big minimum movable-volume selector $H$ outside the fibred smooth flop class, put $V=H^3$ and $c=c_2(X)H$. The preceding [jet-adjoint theorem](../work/jet-surface-canonical-field.md) proves, outside its Hodge-$42$ and bounded quadratic-quotient alternatives,
+Let $H$ be the actual integral nef-big minimum movable-volume selector outside the fibred smooth flop class, with $V=H^3$ and $c=c_2(X)H$. The inherited source estimate
 $$
-c+12j<32V^{3/4}-332\qquad(V\ge20^4).
+c+12j<32V^{3/4}-332
 $$
-Thus every fixed positive ratio $c\ge\varepsilon V$ is Hodge bounded, and an escaping sequence has $c/V\to0$. The actual canonical-image field has degree at most nine; degrees five through nine have uniruled targets, while degree one and the remaining low-degree image cases persist.
+holds outside its stated bounded alternatives. Every fixed positive $c/V$ sector is therefore Hodge bounded.
 
-Actual standard Picard-one minima with reducible inverse quartic are [uniformly Hodge bounded](../work/apolar-selector-geometry.md). The rank-four quadratic-factor case gives $54\le c\le90$ and Hodge sum at most $271$ without a volume bound. Standard Picard-one sources escaping the established Hodge bounds enter fixed Hilbert strata in which no reducible concise quartic exists. That target is not an unfinished lifting task.
-
-## A new bounded outer-projection sector
-
-[The outer-projection theorem](../work/full-image-symmetry-production.md) assumes that the complete $|H|$ is free and birational with normal projective image. A nonbirational projection from an outer point then gives a finite flat monogenic map of degree $2\le e\le5$ onto a canonical Gorenstein Fano threefold, and
+For the actual full jet and adjoint system, [finite quotient production](../work/canonical-image-finite-production.md) now proves
 $$
-\boxed{H^3\le\frac{72e}{(e-1)^3}\le144,\qquad e=3\Longrightarrow H^3\le27.}
+\boxed{F/R\text{ Galois of degree }d\ge2
+\quad\Longrightarrow\quad
+V<\max\{128,27d^2+3\}^{\,4}.}
 $$
-This constructs an actual RC quotient and uniformly bounds the source. Normality of the projective image suffices; standard generation of the full ring is unnecessary. A useful outer centre is not produced universally. Inner projections, nonnormal images, and nonmonogenic maps remain outside the result.
+This applies at arbitrary Picard number. It preserves the original selector and uses a rational Cartier quotient polarization without paying its index in the volume. The finite polarized automorphism group resolves the dependence of the quotient on the very-general jet points.
 
-## The large-volume ample model is small
+[The non-Galois extension](../work/nonextracting-field-production.md) gives the same bound when the normal closure is étale over the original source. For the specified one-fewer-point system the constant is $\max\{128,27d^2+4\}$, giving $247^4$ in degree three.
 
-[The orbifold Chern comparison](../work/nef-model-hodge-transfer.md) shows that a divisorial ample contraction of a section-atomic minimum forces $7c\ge2V-24$. Combined with the existing Chern feedback, every remaining selector with $V\ge168^4$ has a small ample contraction $X\to Y$, with isolated terminal Gorenstein target, and
+The [cubic fixed-part theorem](../work/cubic-branch-canonical-budget.md) closes the remaining nonuniruled cubic case for that system: a branch component would force $\dim U-3\le v-M_{\rm can}^2\le30$, while the actual large-volume system has more sections and contracts no source prime. The other nonuniruled cases use the canonical index cover and the subgroup form of the packing bound.
+
+Consequently, outside the inherited bounded alternatives and for $V\ge73^{12}$,
 $$
-\boxed{H^k(X,\mathbf Q)\simeq IH^k(Y,\mathbf Q),\qquad c=\widehat c_2(Y)A.}
+\boxed{R=F\quad\text{or}\quad
+R\text{ is uniruled with }2\le[F:R]\le9.}
 $$
-This removes all divisorial Hodge corrections at arbitrary Picard number. It does not extend the smooth jet-bundle Euler inequality to singular $Y$ or bound its intersection Hodge numbers absolutely.
+In the finite-fundamental-group residual class the second target is rationally connected. **The birational case $R=F$ remains.** A bounded-degree RC map also does not by itself give the required Hodge bound.
 
-## An actual contracted source prime admits a crepant operation
+## The singular-model Chern transfer is proved
 
-For the full jet system with one fewer point, [the source-prime budget](../work/contracted-source-prime.md) gives
+For a projective smooth small crepant resolution $f:X\to Y$ of isolated terminal Gorenstein singularities, define
 $$
-H^2R_{\rm ctr}<23V^{3/4}<V\qquad(V\ge73^{12}),
+\sigma(Y)=\sum_p(\mu_p+n_p),
 $$
-outside Hodge-$42$, including nonnormal and $H^2$-null primes. In Picard number one this particular map has no contracted source prime and has intrinsic extraction dimension three.
+with $\mu_p$ the threefold Milnor number and $n_p$ the number of reduced exceptional curve components. The [intrinsic class identity](../work/small-resolution-euler-charge.md) gives
+$$
+e(X)=e_{\rm vir}(Y)+\sigma(Y),\qquad H^k(X)\simeq IH^k(Y).
+$$
+It requires no global smoothing. Chern–Mather Euler has a different correction and is not substituted for virtual Euler.
 
-[The ensuing operation](../work/source-prime-volume-descent.md) proves that a prime $D$ with $H^2D<V$ is rigid outside the fibred bounded sector and can be contracted after smooth flops to a Gorenstein canonical $K$-trivial model. It does not provide simultaneous contraction, general alignment with the original map, a finite target realization, a smaller integral selector, or an index bound. An [actual nonminimum family](../work/source-contraction-family.md) also shows that contracting an ample source divisor can leave big mixed-sheet support.
+For very ample Cartier $A$ on $Y$, put $d=A^3$ and $c_A=c_2(X)f^*A$. [The full principal-parts argument](../work/small-model-chern-bound.md) proves
+$$
+\boxed{e(X)+6c_A\ge\sigma(Y)+Q(d,c_A),}
+$$
+where $Q(d,c_A)=20d(1-s)^2(1+2s)\ge0$ and $s=\sqrt{1-c_A/(10d)}$. Its direct sum estimate is
+$$
+h^{1,1}(X)+h^{2,1}(X)
+\le\frac{4d+14c_A}{3}-\frac{\sigma(Y)+Q(d,c_A)}2.
+$$
 
-## The low-degree field requires a finite model
+For an arbitrary ample Cartier selector on the small model, $16A$ is very ample, giving $e(X)+96c\ge\sigma+Q(4096V,16c)$. In the stated free-selector sector, the earlier quadratic-generation theorem gives $2A$ very ample and improves this to $e(X)+12c\ge\sigma+Q(8V,2c)$. The [relative Picard correction](../work/terminal-model-theorem-bridge.md) is absorbed by the local charge, leaving the Cartier Picard rank of $Y$. The remaining sum estimate still depends on volume.
 
-[The canonical-core argument](../work/low-degree-canonical-core.md) proves zero irregularity of the original jet surface. In its positive-geometric-genus canonical-image case, $\Omega_X$ descends to the actual lower field, whose smooth model has $(h^{1,0},h^{2,0},h^{3,0})=(0,0,1)$ and Kodaira dimension zero.
+## Actual smoothing has its own exact criterion
 
-[The discrepancy identity](../work/nonuniruled-cover-purity.md), $A_X(v)=rA_Q(u)$, identifies the missing normalization gate: quasi-étaleness is equivalent to having no prime extracted over the original source. Normal-closure purity also needs the stated smallness control. Volume-form descent alone proves neither condition.
+[The global smoothing theorem](../work/small-model-smoothing-criterion.md) requires a relation with every node coefficient nonzero, modulo the span of exceptional curves over nonordinary points. The empty relation is allowed, so a model without nodes is smoothable. [The polarized construction](../work/small-model-deformation.md) extends the given ample class and preserves its cube and second-Chern pairing.
 
-Given an actual finite realization, [divisor descent](../work/canonical-field-descent.md) gives an integral Weil $B$ with $q^*B\sim H$, $dB$ Cartier, and $B^3=V/d$. Degree two in Picard number one supplies such a quotient. Cartier $B$ and a projective crepant resolution would give volume $V/2$ on the new field; Cartier index two only guarantees cube $4V$. No Hodge transfer or universal degree-three/four realization is proved. The generated 1536-multiple fallback has [canonical degree exactly one](../work/generated-canonical-image.md).
+For an actual smoothing and exceptional homology-span rank $k$,
+$$
+h^{1,1}(X)=h^{1,1}(Y_t)+k,\qquad
+h^{2,1}(X)=h^{2,1}(Y_t)+k-\sigma(Y)/2.
+$$
+Purely nodal failures of the relation persist under small polarized deformations of the smooth source. The intrinsic Chern theorem above does not assume this smoothing criterion holds.
 
-## The actual graded remainder is narrower
+## A finite smooth-source endpoint gives integral volume descent
 
-[Quadratic generation](../work/nonstandard-selector-production.md) gives $R=\mathbf C[R_1,R_2]$ for free birational $H$ with $V>h^0(H)-3$. The second Veronese embeds the ample model projectively normally. For Picard number one, $2H$ is very ample and $h^{2,1}\le6c$ for $c>0$, including nonstandard rings. The quadratic-generator count and the source minimum remain unbounded.
+[The aligned finite-model theorem](../work/aligned-source-contraction.md) assumes an actual finite map from a smooth strict Calabi–Yau source, descent of its volume form, and the actual section space generating the lower field. It produces a smooth projective crepant Calabi–Yau model $Z$ of that field. Rounding the descended integral Weil polarization and removing its fixed part gives
+$$
+\boxed{\mu_{\rm mov}(Z)\le
+\lfloor\mu_{\rm mov}(X)/d\rfloor<\mu_{\rm mov}(X).}
+$$
+No Cartier or Galois hypothesis is required. This removes the previous index obstruction at the finite smooth-source endpoint; a singular finite intermediate source is not automatically covered.
 
-[Additive block quartics](../work/irreducible-apolar-production.md) are also excluded as actual standard residual targets by their unavoidable minimal cubic annihilator generators. [Irreducible graph quartics](../work/available-graded-endpoint.md) realize the residual Hilbert vectors as Artinian algebras, but full source-syzygy compatibility, a non-equivariant integral/canonical lift, and incidence with the prescribed source component are unproved. Their full sign symmetry cannot survive an integral four-parameter lift.
+[The quadratic calculation](../work/quadratic-quotient-hodge-descent.md) also gives $h^{1,1}(X)+h^{2,1}(X)\le2(h^{1,1}(Z)+h^{2,1}(Z))-2$ in Picard number one, without separately bounding fixed-curve genera. Bare iteration does not give a uniform bound and need not preserve Picard number one.
 
-## What remains
+The [canonical-normalization construction](../work/nonextracting-field-production.md) and [negative-branch criterion](../work/cubic-nonextracting-model.md) produce other finite nonextracting canonical endpoints. Their remaining smoothness and polarization gates are retained.
 
-The [mixed Gaussian calculation](../work/canonical-surface-extendability.md) identifies a necessary failure of surjectivity for actual CY extensions but supplies no volume bound. The [tangent-incidence theorem application](../work/chern-tangent-bridge.md) concerns a sixfold retaining the source's middle Hodge structure; it yields no threefold RC map, and its polarized Hodge-sum estimate still grows with volume.
+## A new ordinary cubic RC sector is bounded
 
-The cubic-point conductor and nonrational defect remain uncontrolled; the smooth double-plane replacement theorem does not extend automatically across them. The boundary-charge investigation produced no new aggregate absorption. The earlier exact relative-trace, normalization, cube-reset, and metric-packing limitations remain in force.
+[Global contact at the orbit divisor](../work/conductor-field-descent.md) treats a non-Galois cubic RC field whose branch is smooth off a nonempty finite set of ordinary non-klt points. If its corrected adjoint is nef and either one multiplicity is even or the half-branch bundle is ample, then $1\le\kappa(L)\le2$ and the source belongs to the fibred bounded sector.
 
-The next substantive step must control the finite-model or extraction gate, an actual admissible graded endpoint, alignment of a crepant source contraction, or intersection-Hodge/Chern geometry on the small ample model. No further automatic research is authorized at this pause.
+This removes the earlier normality and conductor escape in that nef sector; no descended surface involution is assumed. For ample half-branch and general-type closure, an actual branch-contained rational curve supplies a negative extremal ray with deficit at most six. It gives a first projective operation, not yet a new RC field. This RC target is distinct from the nonuniruled canonical field analyzed above.
+
+## Projection and graded operations retain their gates
+
+[An inner projection](../work/inner-projection-finite-quotient.md) from the stated very ample atomic source, at a point on no contained line, gives a bounded source sector whenever it is nonbirational: its degree is two or four and a target contraction produces a finite map from the original source to a uniformly $1/4$-lc $\mathbf Q$-Fano threefold. No useful centre is universally produced.
+
+[Weighted inverse-form reducibility](../work/quadratic-generator-production.md) extends the standard apolar bounded sector to the actual free nonstandard source setup. In Picard number one it gives Hodge-$42$, bounded volume, or $46\le c\le90$ with Hodge sum at most $541$. Its separate linear-presentation theorem confines a single quadratic normalization defect to the stated vertex, point, or genus-one double-curve alternatives. It does not bound the general quadratic-generator count.
+
+[The trace-socle construction](../work/quadratic-graded-lift.md) produces an actual canonical finite target from four linear normalization parameters and a section with nonzero fourth socle power. A proper field gives a smooth crepant endpoint of smaller Cartier cube; the field may equal the original one. A normal raw five-section image gives a bounded source sector. The reduced flag target has a quantified obstruction-space cost, which is not a proof that smoothing fails.
+
+**Syzygy correction:** shifted $\beta_{1,3}$ counts ideal relations of total degree four. Cubic annihilator relations are allowed; absence of primitive cubic ring generators is a different theorem. [Graph and quadratic Artinian targets](../work/quadratic-apolar-target.md) remain candidates, with no smooth or integral lift through the prescribed source proved.
+
+The [whole-support alignment theorem](../work/contracted-support-alignment.md) also closes one former loop: at large volume the specified one-fewer-point jet map has no contracted source prime in any Picard rank and has intrinsic extraction dimension three. Source contraction does not repair that same field.
+
+## Separate conditional external premise
+
+[The conditional Hodge note](../work/conditional-top-form-hodge-bound.md) assumes Theorem 5.1 of OpenAI's *Uniform indices for semi-log-canonical log Calabi–Yau pairs*, October 5, 2026. That manuscript and its October 3 companion are outside the three adopted inputs; their proof chain has not been reviewed here.
+
+Under that additional rank assertion, local Torelli and a very-general full deformation give
+$$
+h^{2,1}(X)\le\max\{21,\lfloor(R_3-2)/2\rfloor\},
+$$
+and the same conditional bound for $ih^{2,1}(Y)$. **This is not an unrestricted established bound under the unit's adopted premises.** Even accepting the extra theorem leaves $h^{1,1}$ uncontrolled. No main result above depends on it.
+
+## Remaining general step
+
+The active remainder includes the birational canonical-image case, controlled models for the remaining RC fields, actual proper finite fields and admissible graded lifts, and absolute intersection-Hodge or Cartier-Picard control on the small ample model. The new bounded sectors and model constructions narrow the problem, but the requested uniform Hodge-sum proposition is not decided.
