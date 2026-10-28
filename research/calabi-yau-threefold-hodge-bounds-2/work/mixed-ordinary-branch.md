@@ -1,0 +1,331 @@
+# Mixed ordinary branch points
+
+Date: 2026-10-28. Status: new extension of the ordinary-point exclusion, with complete derivations below, pending separate mathematical review. This is next-batch work following commit be2fa1a. The frozen note [branch-ray-field-change.md](branch-ray-field-change.md) is unchanged.
+
+## Result
+
+Let $X$ be a strict smooth projective Calabi–Yau threefold, let $F=\mathbf C(X)$, and let $K\subset F$ be a non-Galois cubic subfield with a rationally connected projective model. Let $L/K$ be its $S_3$ normal closure. Write
+
+$$
+q:Z=\operatorname{Norm}_{L}(X)\longrightarrow X,\qquad
+q_*\mathcal O_Z=\mathcal O_X\oplus N^{-1},\qquad
+B\in|2N|
+\tag{1}
+$$
+
+for the normal double cover of the original smooth source and its reduced branch divisor.
+
+Assume $N$ is ample and every singularity of $B$ is an ordinary isolated point: its leading homogeneous equation cuts out a smooth curve in the exceptional plane. Points of multiplicity two through five are allowed, in any number.
+
+**Theorem.** Every branch singularity has multiplicity at most five. Consequently:
+
+* The original normalization $Z=\operatorname{Norm}_{L}(X)$ has canonical singularities.
+* The full $S_3$ action is regular on $Z$, and the original source admits a finite degree-three morphism
+  $X\to Q=Z/S_3$ to a normal projective rationally connected threefold.
+* These sources have a uniform Hodge bound; their normal-closure canonical volumes are uniformly bounded.
+
+The exclusion step assumes that there is at least one point of multiplicity at least six and derives a contradiction. The all-low-multiplicity conclusion uses the canonical normalization of the **original $X$**, followed by the degree-three rationally connected norm-pair theorem. It is not inferred from canonicity of an unspecified cover alone.
+
+## Separate the two birational models
+
+List the branch singularities as $p_i$, with multiplicities $m_i\ge2$, and put
+
+$$
+I_{\mathrm{high}}=\{i:m_i\ge6\},\qquad
+I_{\mathrm{low}}=\{i:2\le m_i\le5\}.
+$$
+
+Suppose for contradiction that $I_{\mathrm{high}}\ne\varnothing$.
+
+The actual source model for the canonical cover is the blowup of the high points only:
+
+$$
+\pi_{\mathrm h}:W_{\mathrm h}
+=\operatorname{Bl}_{\{p_i:i\in I_{\mathrm{high}}\}}X
+\longrightarrow X.
+$$
+
+For $i\in I_{\mathrm{high}}$, write $m_i=2r_i+\epsilon_i$, where $\epsilon_i\in\{0,1\}$, and set $a_i=r_i-2>0$. Define
+
+$$
+A_{\mathrm h}=\pi_{\mathrm h}^*N-
+\sum_{i\in I_{\mathrm{high}}}a_iE_i.
+\tag{2}
+$$
+
+We use a second model only to prove nefness on the branch surface. Blow up the remaining low points:
+
+$$
+\rho:\widehat W\longrightarrow W_{\mathrm h},\qquad
+\widehat\pi=\pi_{\mathrm h}\rho,\qquad
+\widehat A=\rho^*A_{\mathrm h}
+=\widehat\pi^*N-\sum_{i\in I_{\mathrm{high}}}a_iE_i.
+\tag{3}
+$$
+
+Thus $\widehat W$ is the blowup of all branch singularities, but $\widehat A$ has no exceptional subtraction at a low point. In particular,
+
+$$
+\widehat A|_{E_i}=
+\begin{cases}
+a_i\mathcal O_{\mathbf P^2}(1),&i\in I_{\mathrm{high}},\\
+\mathcal O_{\mathbf P^2},&i\in I_{\mathrm{low}}.
+\end{cases}
+\tag{4}
+$$
+
+One must not replace $\widehat A$ by the canonical divisor expression obtained by normalizing the double cover over the all-point blowup. At multiplicities two and three that different expression contains a positive exceptional correction and has negative degree on the exceptional plane. It is not the pullback in (3).
+
+## The smooth auxiliary branch surface
+
+The ample divisor $B$ is connected by Kodaira vanishing applied to its divisor sequence. Distinct components would either be disjoint or meet along a singular curve. Since its singularities are isolated, connectedness makes $B$ irreducible.
+
+Let $S\subset\widehat W$ be its strict transform. The ordinary tangent-cone hypothesis makes $S$ smooth and transverse to every exceptional plane. Set
+
+$$
+D_i=S\cap E_i.
+$$
+
+The $D_i$ are disjoint smooth plane curves of degree $m_i$, with
+
+$$
+D_i^2=-m_i,\qquad
+g(D_i)=\frac{(m_i-1)(m_i-2)}2,\qquad
+K_S\cdot D_i=m_i(m_i-2).
+\tag{5}
+$$
+
+Write $P=\widehat A|_S$. Adjunction gives
+
+$$
+\boxed{
+2P\sim
+K_S+
+\sum_{i\in I_{\mathrm{high}}}(2+\epsilon_i)D_i+
+\sum_{i\in I_{\mathrm{low}}}(m_i-2)D_i.
+}
+\tag{6}
+$$
+
+The low-point coefficients are therefore
+
+$$
+\begin{array}{c|cccc}
+m_i&2&3&4&5\\ \hline
+m_i-2&0&1&2&3.
+\end{array}
+\tag{7}
+$$
+
+Moreover,
+
+$$
+P\cdot D_i=
+\begin{cases}
+a_i m_i>0,&i\in I_{\mathrm{high}},\\
+0,&i\in I_{\mathrm{low}}.
+\end{cases}
+\tag{8}
+$$
+
+The multiplicity-three coefficient one is retained throughout the argument. It is not replaced by the coefficient-two hypothesis of the previous surface lemma.
+
+## Nefness with the coefficient-one component
+
+Let $\Delta_S$ denote the effective divisor on the right of (6), so $2P=K_S+\Delta_S$ numerically. Suppose $P$ is not nef and choose a $P$-negative extremal ray $R$ of $\overline{\operatorname{NE}}(S)$.
+
+If $\Delta_S\cdot R<0$, extremality forces $R$ to be generated by one of its components. Indeed, all other irreducible curves have nonnegative intersection with $\Delta_S$; an ample-normalized compact cone slice separates these remaining curve classes from the finite list of boundary rays. This contradicts (8). Hence
+
+$$
+K_S\cdot R=2P\cdot R-\Delta_S\cdot R<0.
+\tag{9}
+$$
+
+Use the ordinary surface cone and contraction theorem with boundary zero; [Fujino, *On minimal model theory for algebraic log surfaces*, Theorem 5.5](https://www.math.kyoto-u.ac.jp/~fujino/GMRLC7.pdf) is one primary reference. The coefficients in $\Delta_S$ are not treated as a log boundary.
+
+There are three possible targets.
+
+* For a birational contraction, adjunction makes its exceptional curve $C$ a $(-1)$-curve with $K_S\cdot C=-1$. Since $C$ is not a boundary component, $\Delta_S\cdot C\ge0$, and
+  $2P\cdot C=-1+\Delta_S\cdot C\ge-1$.
+  But a negative intersection with integral Cartier $P$ would give $2P\cdot C\le-2$. This is impossible. In particular a coefficient-one intersection gives degree zero, not a negative ray.
+* For a contraction to a curve, the general fibre $G$ is $\mathbf P^1$, with $K_S\cdot G=-2$. Choose one high index $i$. Equation (5) gives $K_S\cdot D_i>0$, so $D_i$ is not contracted by the $K_S$-negative ray. It is horizontal and $D_i\cdot G\ge1$. Its coefficient in $\Delta_S$ is at least two. Therefore $2P\cdot G=-2+\Delta_S\cdot G\ge0$, a contradiction. Additional multiplicity-three components cannot weaken this inequality.
+* For a contraction to a point, $\rho(S)=1$, contrary to the negative self-intersection of a high $D_i$.
+
+Thus
+
+$$
+\boxed{P=\widehat A|_S\text{ is nef}.}
+\tag{10}
+$$
+
+The nonempty high set is essential in the ruling case. It supplies a horizontal component with coefficient at least two.
+
+## Global nefness and strict bigness on the high-point model
+
+A curve on $\widehat W$ contained in an exceptional plane has nonnegative $\widehat A$-degree by (4); a curve contained in $S$ has nonnegative degree by (10).
+
+For any remaining curve $\widetilde C$, its image $C\subset X$ is not contained in $B$. Local intersection multiplicity yields
+
+$$
+2N\cdot C=B\cdot C
+\ge\sum_i m_i\operatorname{mult}_{p_i}C.
+$$
+
+Consequently
+
+$$
+\begin{aligned}
+\widehat A\cdot\widetilde C
+&=N\cdot C-
+\sum_{i\in I_{\mathrm{high}}}a_i\operatorname{mult}_{p_i}C\\
+&\ge
+\sum_{i\in I_{\mathrm{high}}}
+\left(2+\frac{\epsilon_i}{2}\right)\operatorname{mult}_{p_i}C
++
+\sum_{i\in I_{\mathrm{low}}}\frac{m_i}{2}\operatorname{mult}_{p_i}C
+\ge0.
+\end{aligned}
+\tag{11}
+$$
+
+Thus $\widehat A$ is nef. Since it is the pullback of $A_{\mathrm h}$, nefness descends to $W_{\mathrm h}$.
+
+There is also an effective rational representative
+
+$$
+\widehat A\sim_{\mathbf Q}
+\frac12 S+
+\sum_{i\in I_{\mathrm{high}}}
+\left(2+\frac{\epsilon_i}{2}\right)E_i
++
+\sum_{i\in I_{\mathrm{low}}}\frac{m_i}{2}E_i.
+\tag{12}
+$$
+
+Nefness gives $\widehat A^2\cdot S\ge0$. Its square on a high exceptional plane is $a_i^2$, and on a low exceptional plane it is zero. Therefore
+
+$$
+\boxed{
+A_{\mathrm h}^3=\widehat A^3
+\ge
+\sum_{i\in I_{\mathrm{high}}}
+\left(2+\frac{\epsilon_i}{2}\right)a_i^2>0.
+}
+\tag{13}
+$$
+
+The actual corrected adjoint $A_{\mathrm h}$ is nef and big.
+
+## Canonicity on the actual partial cover
+
+Let $q_{\mathrm h}:Y_{\mathrm h}\to W_{\mathrm h}$ be normalization in $L$. At a blown-up high point its branch is the strict transform plus $E_i$ exactly when $m_i$ is odd. These are simple-normal-crossing half-branch data and give canonical double-cover singularities.
+
+At an unblown low point, one verifies canonicality without replacing the actual model. Blow up that point only for the discrepancy calculation. The crepant half-branch sub-boundary has coefficient $1/2$ on the strict transform and exceptional coefficient
+
+$$
+\frac{m_i}{2}-2
+=
+-1,\ -\frac12,\ 0,\ \frac12
+\quad\text{for }m_i=2,3,4,5,
+\tag{14}
+$$
+
+respectively. The tangent-cone hypothesis gives a log smooth model and every coefficient is less than one. The original half-branch pair is therefore klt. Finite-cover discrepancies make its normal double cover klt, and its Gorenstein property makes it canonical.
+
+Thus $Y_{\mathrm h}$ is canonical everywhere, including the retained low points, and
+
+$$
+\boxed{K_{Y_{\mathrm h}}=q_{\mathrm h}^*A_{\mathrm h}.}
+\tag{15}
+$$
+
+Its canonical ring is the smooth canonical ring of $L$. Equations (13)–(15) give a projective canonical contraction to $Y_{\mathrm{can}}$ and $\kappa(L)=3$.
+
+Only high-point primes are exceptional over $X$ on $Y_{\mathrm h}$. The low points have not been blown up on this actual model, so auxiliary low exceptional primes do not enter the orbit argument.
+
+## The surviving high-point orbit gives the contradiction
+
+For each high point, the exceptional prime of $Y_{\mathrm h}$ survives on its canonical model, because $A_{\mathrm h}|_{E_i}=a_i\mathcal O(1)$ is ample. Every canonical-model prime has a strict transform on $Y_{\mathrm h}$, and all the primes exceptional over $X$ there are individually $H=\operatorname{Gal}(L/F)$-stable.
+
+The orbit argument of [the global contact theorem](conductor-field-descent.md#producing-the-contact-divisor-on-the-canonical-model) now applies to a high point.
+
+* For an even high multiplicity, its exceptional double plane has stabilizer $H$. At multiplicity six this uses the preserved polarization on its K3 normalization; for larger even multiplicity it uses its canonical double-plane map.
+* For an odd high multiplicity, its inertia group is $H$ and its decomposition group is also $H$.
+
+The other two orbit primes are exchanged by $H$ and hence cannot be among the source-exceptional high primes. They are represented by a prime divisor $D$ on the original smooth $X$ and are unramified. The global standard anti-invariant section $s\in H^0(X,N)$ then gives
+
+$$
+b-s^2=d_D^{\,c}u,
+\qquad
+c=
+\begin{cases}
+2,&\text{even high point},\\
+5,&\text{odd high point}.
+\end{cases}
+\tag{16}
+$$
+
+The restriction $s|_D$ is nonzero. Every zero of it lies in $\operatorname{Sing}(B)$ by differentiating (16). This singular locus is finite, including the low points. A nonzero line-bundle section on the integral surface $D$ cannot have a nonempty zero set supported only at finitely many points. Hence $s|_D$ is nowhere zero and
+
+$$
+N|_D\simeq\mathcal O_D.
+$$
+
+This contradicts the ampleness of $N$. No normality or rational-singularity assumption on $D$ is used.
+
+Thus $I_{\mathrm{high}}$ is empty. This proves the multiplicity-at-most-five assertion.
+
+## The boundedness conclusion and its exact quotient
+
+Now every branch singularity has multiplicity at most five. Applying the local calculation (14) at every point proves that the **original** normal double cover
+
+$$
+Z=\operatorname{Norm}_{L}(X)
+$$
+
+is canonical. Its canonical bundle is
+
+$$
+K_Z=q^*N,
+$$
+
+which is ample because $N$ is ample and $q$ is finite. Thus $Z$ itself is the projective canonical model of $L$. The full $S_3$ action on the field canonical ring is regular on this model.
+
+Taking finite quotients gives
+
+$$
+X=Z/H\longrightarrow Q=Z/S_3,
+\qquad \deg(X/Q)=3.
+\tag{17}
+$$
+
+The quotient by $H$ is the original $X$, since it is the fixed-field quotient of its finite normalization. The field of $Q$ is the given $K$, so $Q$ is rationally connected.
+
+The canonical norm boundary for (17) is effective. At a target prime its coefficient is
+
+$$
+\gamma=1-\frac13\sum_i f_i,
+$$
+
+where the $f_i$ are the residue degrees of the source primes. The norm identities give
+
+$$
+K_Q+\Gamma\sim_{\mathbf Q}0,\qquad
+A_{Q,\Gamma}(v)\ge\frac13,
+$$
+
+and every positive coefficient is $1/3$ or $2/3$. The boundary is nonzero here: otherwise core-freeness of $H$ makes the full closure unramified in codimension one, contradicting the ample canonical bundle of $Z$.
+
+[Chen–Di Cerbo–Han–Jiang–Svaldi, Theorem 1.6](https://arxiv.org/pdf/1804.09127) supplies log boundedness modulo flops of these rationally connected pairs. On a bounded small target model, normalize in $F$ and pull back a bounded very ample divisor. All its prime inequalities are represented on the original finite source $X$, so section transfer gives a bounded integral big movable divisor on $X$. The established movable-volume argument yields the uniform Hodge bound.
+
+This is precisely the finite rationally connected norm-pair mechanism, or equivalently [Theorem A of the canonical-normalization note](cubic-residual-bound.md#result) with degree bound three. Its branch-support argument also bounds $\operatorname{vol}(L)$. Since $K_Z=q^*N$ is ample, this volume is $2N^3$.
+
+Both the fixed degree-three rationally connected field and the canonical normalization of the original source are used. Canonicity of an arbitrary double cover alone is not a boundedness assertion.
+
+## Scope and the two-model distinction
+
+The auxiliary all-point resolution is used only for the smooth surface calculation. The actual high-point model retains the multiplicity-two through five cover singularities as canonical singularities. This distinction is what permits nefness to descend without introducing the spurious negative exceptional directions at multiplicities two and three.
+
+The theorem covers any finite mixture of ordinary isolated branch points, with arbitrary number of low points. It excludes every multiplicity at least six and places the surviving class in the previously established canonical finite-quotient bounded sector.
+
+It does not cover a nonordinary tangent cone, a positive-dimensional branch singular locus, or a nonample half-branch line bundle. The original unrestricted Hodge question still requires a mechanism for those remaining configurations.
