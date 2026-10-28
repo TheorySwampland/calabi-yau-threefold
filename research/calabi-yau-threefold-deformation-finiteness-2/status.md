@@ -1,6 +1,6 @@
 # 研究状态
 
-更新：2026-10-28。已整合第十九批 9 篇冻结笔记；后续探索继续。
+更新：2026-10-28。已整合第二十批 6 篇冻结笔记；后续探索继续。
 
 ## 判定
 
@@ -8,17 +8,17 @@
 
 固定版本前序研究给出的 \(\eta\) 变形不变性及其与有界性、精确变形有限性的等价，仍按原证据状态保留。[来源记录](source.md)、[前序路线归属](work/predecessor-route-map.md)、[接续归属](work/predecessor-continuation-map.md)及[秩二墙归属](work/predecessor-wall-map.md)区分给定论文、继承结果及本批推导。全部新论证尚待独立复核。
 
-本批将有界源的全部自由有限商推进至源 Picard 数至多五：generic 实际作用只需有限个 actual-Aut 共轭类，精确变形有限性直接成立，代数有界性继承既有变形谱。实际核方向用源分支传输、bounded tangent ideal 的 nef shift 及 Cartier moving pairing，关闭全部完整整支持的 proper-residual 部门，包括非正规支持和任意固定重数。可约／非约化完整支持及一般 contained／mixed residual 仍有缺口；主命题继续未解决。
+本批的 Lorentz 核表示论把有界源自由商推进至源 \(\rho\le6\)；进一步沿用固定版本、尚待复核的 surface-duality／small-fixed-part 几何输入，推进至 \(\rho\le7\)。精确变形有限性与继承的代数有界性升级保持分开。原始 cone 方向给 lci 子类 \(d\le47\)，并以实际度数四十二的非 lci 可光滑例子界定该子类边界；link 扭群和 contact 障碍未给普遍体积界，主命题继续未解决。
 
-## 第十九批结果
+## 第二十批结果
 
 | 结果 | 论证 | 适用范围与缺口 |
 | --- | --- | --- |
-| 代数有界 strict CY3 源集合若 \(\rho\le5\)，其全部自由有限商只有有限个精确 smooth-projective 变形类，并由继承输入升级为代数有界与实际 \(G\)-linearized ample 立方界。 | [实际共轭与商家庭](work/quotient-irrational-action.md)。 | 商秩、基本群及除子墙不限。generic 实际共轭代表和共轭自同构只需在 good open 铺展；没有假设 generic \(\operatorname{Hom}(G,\operatorname{Aut})\) 有限，代数有界性升级沿用固定版本 \(\eta\)/MST。 |
-| infinite Aut、完整 Chern-null 面无非零 rational 点时，Lorentz 射影作用有有限核和离散像；面 span 二维则 actual Aut virtually cyclic。源秩五迫使二维。任意秩另有 \(\dim\operatorname{Ann}(W_\gamma+\mathbf Qc_2)\le3\) 准则。 | [无理面动力学](work/quotient-irrational-cone.md)、[实际表示](work/quotient-irrational-representation.md)。 | 后一准则给包含所有有限子群的 canonical finite normal subgroup，不把 Aut 当作 arithmetic group。一般 \(\rho\ge6\)、面 span 至少三维且 annihilator 至少四维仍未控制；离散性不等于 cocompactness 或有限 torsion 共轭。 |
-| 全部完整整支持、proper residual（允许空）的实际点对象有界，不要求正规性、fixed cycle 约化或任何固定素分量 Cartier。 | [非正规完成](work/source-active-normalization.md)、[conductor 与 movement](work/source-conductor-movement.md)、[源分支传输](work/source-noncartier-multiple-hessian.md)。 | 非零系统上用 \(S+qH\) nef、\(A^2\ge-aK\) 与 proper \(SC\) 界；零系统由既有 passive 定理覆盖。完整支持须 integral multiplicity one，不由局部模型推断一般可约或非约化结论。 |
-| 正规整完整支持的 proper residual 与 whole-contained-Cartier residual 两部门均闭合，全部固定素分量的 Cartier 限制已移除。若固定素分量 \(R\not\subset C\) 的原分支位于 \(\Sigma\)，则任意重数下 \(AR\ge0\)。 | [任意多重素分量](work/source-noncartier-multiple.md)、[实际 conormal 传输](work/source-noncartier-multiple-hessian.md)。 | 普通分支用已冻结的完整节点厚度界，其余用实际源弧，均不需高阶 Hessian 或 Cartier index 界。局部固定 double curve 的无界 conormal defect 只是比较模型，不是紧致核反例。 |
-| 存在 whole-support regular tangent section 时，bounded \(I_A\) 给统一 \(S+qH\) nef；proper residual 满足 \(SC\le h^0(\mathcal O_S)+B_0+1\)，约化 \(S\) 时 \(h^0\le K\)。 | [统一 nef shift](work/source-active-normalization.md)、[局部 conormal 工具](work/source-active-conductor-local.md)。 | 可约支持还需每个 fixed prime 的局部、ordinary-branch 或 compatible source-arc 界；非约化时保留 global function algebra。没有 seminormal／slc 断言，也未补 passive 分量上的 regular section 或一般 mixed residual。 |
+| 在 infinite-Aut、完整零面无非零 rational 点的残余中，non-elementary actual Lorentz 核 \(L\) 绝对不可约并落在 canonical rational \(K\) 内，\(k=\dim K\ge2\dim L\ge6\)。因此有界 strict 源 \(\rho\le6\) 的全部自由有限商精确变形有限。 | [实际群与家庭](work/quotient-hyperbolic-action.md)、[rational envelope](work/quotient-lorentz-representation.md)。 | 这是不使用新增前序几何 selector 的表示论路径；不要求 Aut arithmetic、有限生成或 ambient semisimple。代数有界性仍另用继承 \(\eta\)/MST；任意秩的 family 准则须在每个 \(H^3\)-action stratum 的 common geometric generic 源验证。 |
+| 在同一 non-elementary 残余中，rational common product ray 时，Lorentz 核的 rational envelope 至少有三个共轭 simple summands，\(k\ge3\dim L\ge9\)；由此有界源自由商推进至 \(\rho\le7\)。 | [cubic 核几何](work/quotient-hyperbolic-core.md)、[秩七推论](work/quotient-hyperbolic-action.md)。 | 该加强沿用前序 `8fd695b` 的 surface-duality 与固定支撑 small-fixed-part 引理，保留待复核证据状态；没有恢复普遍 Type-III Chern 界。秩八必要残余配置不是实际反例，所选 special fibers 的条件不能替代 generic-stratum 假设。 |
+| 对单连通 strict CY3、\(\operatorname{Pic}(X)=\mathbf Z[H]\) 的原始 cone link，令 \(T=\operatorname{Tor}H_2(X,\mathbf Z)\)，则 \(\pi_1L=0\)、\(\pi_2L=T\)、\(\lvert\operatorname{Tor}H^4L\rvert=d\lvert T\rvert^2\)。 | [整 link 计算](work/primitive-link-realization.md)、[Brauer 对照](work/primitive-link-singularity.md)。 | 2-connectivity 恰需 \(T=0\)。实际 Picard-one、单连通、Brauer \(\mathbf Z/2\) 的例子否定自动消除该扭群；抽象 linking 数据未被宣称全部可实现。 |
+| 在上述原始 cone 范围，lci 迫使 embedding dimension \(\le8\)、\(2d+c_2H\le96\) 与 \(d\le47\)；MJ-log-canonical 与 lci 等价。实际 \(\operatorname{Gr}(2,7)\) 线性截面的 \(d=42\) cone 非 lci 且可光滑，其 link 为 2-connected 并有 Stein filling。 | [奇点界](work/primitive-link-singularity.md)、[实际 Grassmannian 实现](work/primitive-link-realization.md)。 | 这是有界的真实子类及边界例子。四十二次例子的非零纤维是实际 Fano fourfold complement，没有自动 lci 推论、普遍 cone smoothing 或无界 CY 族。 |
+| 同一 cooriented contact link 不能由 normal isolated canonical 或 klt algebraic singularity 替代；若另有 Weinstein filling，可合成闭 symplectic 八维 cap，\([\Omega]=c_1(TM)\)、\(c_1(TM)^4=d\)。 | [contact 与 filling](work/primitive-link-contact.md)。 | 不排除 smoothing／Milnor filling。一般 cap 只得到 symplectic 结构；与原 complex cap 相容的 Kähler／algebraic compactification 是额外输入，不能直接应用 BAB 得统一次数界。 |
 
 ## 全局生产接口
 
@@ -60,19 +60,19 @@
 
 ## 三次型与收缩边界
 
-现有两个有界源范围：[秩二商定理](work/quotient-exceptional-degree.md)允许源秩任意；[实际共轭定理](work/quotient-irrational-action.md)允许商秩任意，只需源 \(\rho\le5\)。两者均给全部自由有限商有界及实际 \(G\)-linearized ample 立方界，基本群不限。普遍有界源生产、任意 flop 模型及更高源秩的剩余商部门仍缺。
+[秩二商定理](work/quotient-exceptional-degree.md)仍允许源秩任意。[Lorentz 家庭定理](work/quotient-hyperbolic-action.md)给源 \(\rho\le6\) 的任意商；使用下述继承几何 selector 则扩至 \(\rho\le7\)。精确变形有限性由实际家庭得到，代数有界性与实际 \(G\)-linearized ample 立方界另沿用 \(\eta\)/MST。商秩、基本群与 divisorial 墙不限，普遍有界源和任意 flop 模型仍缺。
 
-任意秩的非零 rational nef Chern-null sector 已由[零面定理](work/quotient-null-face.md)全局界定：nonbig 类用给定 numerical semiampleness 与 fibered 定理，big 类用精确 \(c_2\)-收缩分类。rational-null 存在性在自由覆盖与商之间等价。[零熵选择](work/quotient-null-dynamics.md)给 \(D^2=c_2D=0\)，其 norm 可 big，商 fibration 不自动跟随；旧秩四反射／数值平凡机制仍为有效的更强局部结论。
+任意秩的非零 rational nef Chern-null sector 已由[零面定理](work/quotient-null-face.md)全局界定：nonbig 类用给定 numerical semiampleness 与 fibered 定理，big 类用精确 \(c_2\)-收缩分类。[零熵选择](work/quotient-null-dynamics.md)给 \(D^2=c_2D=0\)，其 norm 可 big；[秩五实际共轭桥](work/quotient-irrational-action.md)及旧秩四数值平凡机制继续保留。
 
-新 family bridge 只要求 geometric generic 源的实际自由 \(G\)-作用有有限个 actual-Aut 共轭类。有限个代表铺展为参考 quotient families；generic 共轭自同构在共同 finite cover 的 good open 铺展，给实际 closed quotient 同构，再由同一个 connected smooth projective action neighborhood 连接原特殊商。不要求 generic Hom 有限或共轭在特殊点延拓。有限 \(H^3\)-action strata 与群阶界给精确变形有限性，代数有界性另沿用固定版本 \(\eta\)/MST。
+Family bridge 要求每个有限 \(H^3\)-action stratum 的 common geometric generic 源满足实际共轭准则。有限个 generic 代表及实际 conjugator 只需在 finite cover 的 good open 铺展；一个 closed quotient 与参考纤维同构，再由 connected smooth projective action neighborhood 连接原特殊商。不要求 generic Hom 有限、conjugator 延拓到特殊点或条件代数可构造；仅在所选 special fibers 验证条件不足。
 
-在 infinite-Aut、完整零面无 rational 点的残余中，[Lorentz 作用](work/quotient-irrational-cone.md)有有限核与离散像；无限阶 \(f\) 满足 \(\ell(f)=\tfrac12\log(d_1d_2)>0\)。面 span \(S\) 二维时 actual Aut virtually cyclic，源秩五由大面 rationality 与 reciprocal-quadratic 论证强制此情形。[表示准则](work/quotient-irrational-representation.md)另在任意秩定义 \(W=W_\gamma+\mathbf Qc_2\)、\(K=\operatorname{Ann}W\)：若 \(\dim K\le3\)，存在包含全部有限子群的 canonical finite normal subgroup。两条路线给实际共轭有限性，不假设 Aut arithmetic。
+令 \(S\) 为完整零面 span，\(K=\operatorname{Ann}(W_\gamma+\mathbf Qc_2)\)。[表示论](work/quotient-lorentz-representation.md)在 non-elementary 情形用 actual nef Perron rays 生成绝对不可约 Lorentz 核 \(L\)，以 field-conjugate characters 将它放入 \(K\)，再由 Grassmannian descent 得 \(k\ge2\dim L\ge6\)。因此 \(k\le5\) 强制 actual Aut virtually cyclic；结合已得[有限核与离散性](work/quotient-irrational-cone.md)，给实际有限子群共轭有限性。[旧表示准则](work/quotient-irrational-representation.md)在 \(k\le3\) 还给包含全部有限子群的 finite normal subgroup。
 
-[旧零面几何](work/quotient-null-face-geometry.md)的共同 product ray、大面 rationality 与无 divisorial contraction 时的 nef 专化继续保留；\(X_3\) 的 irrational minimal face 仍不是完整零面反例。一般残余现在始于源 \(\rho\ge6\)，并可同时有 \(\dim S\ge3,\dim K\ge4\)；离散 Lorentz 作用尚未给 compact quotient 或有限 torsion 共轭。原[秩二变形桥](work/quotient-degree-deformation.md)不直接运输受 Wilson/Weyl 修正的 source \(H^2\)，[tensor-orbit 对照](work/quotient-degree-fixed-point.md)仍只否定受限 orbit 选择，未否定商有界。
+[几何加强](work/quotient-hyperbolic-core.md)对同一 non-elementary 情形，在 rational \(\gamma\) 时排除只有两个 conjugate simple summands：它们使 envelope cubic 为零，新的 rational-square-ray selector 再产生 rational nef null 类。该 selector 沿用 `8fd695b` 的 surface duality 与 fixed-prime small-fixed-part 引理，保留待复核状态；常数依赖固定素因子，不需普遍 Type-III Chern 界。于是 rational \(\gamma\)、\(k\le8\) 也给虚循环性，秩七全覆盖。秩八残余必要条件包括 irrational \(\gamma\)、\(\dim W_\gamma=2\)、\(c_2\in W_\gamma\)、\(k=6,\dim L=3,F|_K=0\) 及 actual invariant signature \((1,5)\) form；没有实际例子或任意秩结论。[旧面几何](work/quotient-null-face-geometry.md)、[秩二变形桥](work/quotient-degree-deformation.md)与[tensor-orbit 对照](work/quotient-degree-fixed-point.md)的原范围保留。
 
 [秩三实际支撑](work/rank-three-divisorial-selector.md)在有限整 cubic 类型及 \(\Delta_F\ne0\) 下给有限 marked 除子平面。Type III 的 \(\mathbf ZE\oplus\Lambda_W\) 指标至多二，使 [Cascini–Tasin reduced triples](work/ternary-divisorial-lattice.md)适用于实际非正规除子与奇异像；固定 Chern 数据后例外交数与像 genus 也有限。三个独立 rational linear factors 的 split cubic 另有有限性，但形式 cuspidal 数据可有无限支撑平面；后者没有 compact CY 实现。
 
-[有限面几何](work/ternary-divisorial-geometry.md)在两 divisorial 面的 big 交射线，或一个面两侧皆零立方时选择整 nef-big 类；没有 small contraction 时这些部门已穷尽。固定 \(c\) 且该面含非零 Chern-null nef 类、\(c|_W\ne0\) 也给有界部门。剩余每个除子面都有 big 边，且全部额外相邻 elementary 面为 small；有限支撑平面与精确 Cartier 下降不控制此边在平面内的位置。一般 singular-cubic 算术与混合边选择仍缺，已有 \(\rho\le5\) 有界源自由商证明不依赖这一步。
+[有限面几何](work/ternary-divisorial-geometry.md)在两 divisorial 面的 big 交射线，或一个面两侧皆零立方时选择整 nef-big 类；没有 small contraction 时这些部门已穷尽。固定 \(c\) 且该面含非零 Chern-null nef 类、\(c|_W\ne0\) 也给有界部门。剩余每个除子面都有 big 边，且全部额外相邻 elementary 面为 small；有限支撑平面与精确 Cartier 下降不控制此边在平面内的位置。一般 singular-cubic 算术与混合边选择仍缺，已有有界源自由商证明不依赖这条秩三 divisorial 选择。
 
 | 保留工具 | 结果及现在的作用范围 |
 | --- | --- |
@@ -104,6 +104,7 @@
 
 | 路线 | 保留结果与缺口 |
 | --- | --- |
+| [原始 link](work/primitive-link-realization.md)、[奇点子类](work/primitive-link-singularity.md)、[contact/cap](work/primitive-link-contact.md) | 单连通、\(\operatorname{Pic}=\mathbf Z[H]\) 时，\(T=\operatorname{Tor}H_2\) 给 \(\pi_2L=T\)、\(\lvert\operatorname{Tor}H^4L\rvert=d\lvert T\rvert^2\)。lci／MJ-lc 原始 cone 有 \(d\le47\)；实际 \(d=42\) Grassmannian cone 非 lci，其 link 为 2-connected 且有 Stein filling。相同 cooriented contact link 排除 klt/canonical 替代，不排除 smoothing；一般 Weinstein cap 仅为 symplectic，代数 Fano cap 仍需生产。 |
 | [原始呈示](work/primitive-ring-realization.md)、[分次与 root](work/primitive-ring-algebra.md) | 原 \(H\)-分次的生成／关系次数 \(\le16/32\)，\(d\ge2\) 时 \(\le12/24\)；四个权 \(m\) 参数的自由秩 \(m^4d\)，Artin socle \(4m\)。\(d\ge2\) 时 \(d/6\le\mu\le81d+3\)、\(c_2H\le36d+12\)。\(M_1^{[121]}\simeq B(1)\) 保留 primitive root；Artin smoothing 不给 cone smoothing，也不控制生成元数量。 |
 | [Gorenstein unprojection](work/primitive-ring-realization.md)、[射影表示](work/primitive-ring-projective.md) | smooth Picard-one 截面环的 height-one graded Gorenstein 商理想为主，正次数 unprojection 不能留在该范围。令 \(M=121H,v=M^3,C=c_2M,e=h^0(M)-4,h=h^{2,1}\)，则 \(3e+2\le v\le6e+24\)、\(2\delta=v^2-35v+7C+2-2h\)、\(3C-10v+1\le h\le10v+C+1\)。小 projective target 留下缺陷或失去 linear normality，conductor／adjunction 类不提供更小整选择子。 |
 | [Serre 曲线存在](work/serre-curve-existence.md)、[属数下降](work/serre-genus-descent.md) | 稳定秩二束、唯一截面和实际 lci ribbon 给 \(1+d/8\le\gamma_H(X)\le1+100d\)。最低属数统一界仍等价于秩一体积问题。 |
@@ -145,7 +146,7 @@
 | [周期选择](work/birational-period-selection.md)、[双有理有界表示](work/birational-upgrade.md)、[变形腔运输](work/deformation-chamber-transport.md) | 给定 \(\eta\) 界时周期纤维统一有限；有界光滑代表已得。所有几何一般纤维极小模型的共同 \(\eta\) 界可原值传至特殊纤维，但一般模型的该界仍未证。 |
 | [对数稳定性](work/logarithmic-stability.md)、[对称幂](work/logarithmic-exterior.md) | 实际 Atiyah 子对象排除所需的一段稳定区。精确渐近 tilt 半稳定假设可移除修正 BMT 误差；普通斜率稳定性不推出它，且保留光滑原始除子假设。 |
 | [等变轨道](work/equivariant-orbit-selector.md)、[选择复形](work/equivariant-selector-complex.md) | 固定射线定位或不变 clique 仍是收缩部门的候选机制；全局粗稠密及自动弱 systolicity 已有紧致反例。 |
-| [商锥选择](work/quotient-cone-selection.md)、[Wilson 延拓](work/quotient-wilson-extension.md) | norm／Chern 切片条件准则保留；有界源的秩二商现已闭合，无需普遍例外次数界。源秩至多五的全部自由商也已闭合；更高源秩的实际 torsion 共轭与 rational-null 选择、普遍源生产及 conductor-sensitive Type-III 输入仍未统一解决。 |
+| [商锥选择](work/quotient-cone-selection.md)、[Wilson 延拓](work/quotient-wilson-extension.md) | norm／Chern 切片条件准则保留；有界源的秩二商现已闭合，无需普遍例外次数界。表示论已关闭源秩至多六的全部自由商，继承几何 selector 再扩至七；更高源秩的实际 torsion 共轭与 rational-null 选择、普遍源生产及 conductor-sensitive Type-III 输入仍未统一解决。 |
 | [算术选择](work/arithmetic-selector.md)、[nef 格宽](work/nef-lattice-width.md) | 实际最小 nef 面有宽度／判别式下降准则；所需宽度下界、调整判别式上界及一、二维面机制仍缺。 |
 | [一般存在性输入](work/general-existence-input.md) | anti-nef 广义伴随的刚性结果保留；固定体积或非典范有界性没有通过已检查接口制造新整选择子。 |
 
@@ -155,14 +156,14 @@
 
 1. 核支持与生产：完整整 proper-residual 部门及正规 whole-contained-Cartier 部门已闭合。推进可约分支／完整支持相容性、非约化 global function algebra、缺 regular section 的 active/passive 组合及一般 contained／mixed residual；普遍实际核仍缺。
 2. 度量选择与提取：统一控制类内 \(\Delta\) 或其 canonical 中心；复结构变化不改变 \(R\)。同时从一般孤立端提取有界 primitive，处理非孤立奇异集。没有实际 \(R\)-逃逸序列，已有逐类紧性不提供统一常数。
-3. 未受控商与收缩：既有秩二商、源秩至多五的任意商及 rational-null 部门保持闭合。推进更高维 Lorentz 域的实际有限子群共轭、一般 rational-null 问题、秩三 divisorial–small big 边与 singular-cubic 算术；普遍有界源及任意 flop 模型仍缺。
+3. 未受控商与收缩：区分表示论的源秩六闭合与继承几何输入下的秩七闭合。继续处理秩八以上实际 Lorentz 群的有限子群共轭、一般 rational-null、秩三 mixed big 边及 singular-cubic 算术；generic-stratum 假设不能由个别 special fibers 代替。
 4. Affine cyclic 实现：在上述 product-block／product-action 范围之外寻找完整 positive/simple finite-lens 极化数据；普遍 normal cap 桥已被 type A 例子否定，有限 lens 的实现或排除不能由该例子、Brown 猜想或未识别的 Pfaffian smoothing 代替。
-5. 原始环与 canonical 实现：原分次生成／关系次数已有界，仍需用实际几何控制生成元数量 \(\mu\) 或体积 \(d\)。光滑 Picard-one 内的正次数 unprojection 已受阻；唯一 canonical 延拓的 smooth locus 与经奇异中间模型的实现仍开放。
+5. 原始 cone 与 canonical 实现：lci 子类已有次数界，一般非 lci 仍缺几何选择。探索实际 primitive link 的 Weinstein filling 与相容代数 cap，同时控制环生成元数量及唯一 canonical 延拓的 smooth locus；contact 替代障碍不能用来排除 smoothing。
 
 一般刚性部门仍需超出已闭合商实现的机制；固定 rational Hodge 数据与 canonical 退化均未给统一选择子。精确 GV／sheaf 计数相等仍未宣称，但已不阻碍给定次数下的重数控制。高秩节点指标、真正的 Serre 属数下降、一般极小模型及对称幂／nef 面估计仍是开放的替代路线。这些是研究选择，不是接续任务必须逐项完成的额外要求。
 
 ## 记录边界
 
-本页整合第十九批 9 篇冻结笔记，并通过分组链接保留此前成果。前十八批提交依次为 17c1367、288410f、61957cf、80c3b8e、3830830、8e9aa74、1b8fbc3、d544311、c5f7e30、b8605f4、7fad0ae、2f651a7、be2fa1a、bc34ea1、96c17ba、f8e6231、9178960、1ef4063。Lacia 按入口组织整合，团队遵守 Owner 的并发与层级限制。
+本页整合第二十批 6 篇冻结笔记，并通过分组链接保留此前成果。前十九批提交依次为 17c1367、288410f、61957cf、80c3b8e、3830830、8e9aa74、1b8fbc3、d544311、c5f7e30、b8605f4、7fad0ae、2f651a7、be2fa1a、bc34ea1、96c17ba、f8e6231、9178960、1ef4063、ef06c73。Lacia 按入口组织整合，团队遵守 Owner 的并发与层级限制。
 
 来源定位、前序检索及局部代数检查只支持其明确用途；文档检查覆盖链接与格式。本批没有追加独立数学审计，未变结果没有重新复核。全部新论证尚待独立复核，普遍选择子上界和实际无限紧致变形族仍未得到，整体研究目标继续推进。
