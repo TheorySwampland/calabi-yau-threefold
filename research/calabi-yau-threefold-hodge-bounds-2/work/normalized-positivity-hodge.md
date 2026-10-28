@@ -145,7 +145,7 @@ $$
 \tag{9}
 $$
 
-Thus the current batch's full-kernel selector feedback $c\le120V^{3/4}-36$, under its stated nonfibred, high-volume, nonbounded-alternative hypotheses, gives only $E_2(g)=O(V^{5/12})$. The statement $c/V\to0$ concerns average squared curvature in the unnormalized metric of volume proportional to $V$; it is not small curvature after fixing volume.
+Thus the [full-kernel selector feedback](normal-selector-feedback.md#result) $c<48V^{3/4}-36$, for $V\ge27^4$ outside its Hodge-$42$ alternative, gives only $E_2(g)=O(V^{5/12})$. The statement $c/V\to0$ concerns average squared curvature in the unnormalized metric of volume proportional to $V$; it is not small curvature after fixing volume.
 
 An estimate $c=O(V^{1/3})$ would bound this normalized $L^2$ energy, but it would still supply neither a diameter bound nor the higher-curvature hypothesis in the metric Betti theorems below. In real dimension six, the scale-invariant full-curvature integral is $\int|\operatorname{Rm}|^3$. An $L^2$ bound does not give an upper $L^3$ bound by Hölder. The degeneration above also has fixed $c_2H$ and fixed $V$, hence bounded normalized $L^2$ energy, while its diameter diverges.
 
