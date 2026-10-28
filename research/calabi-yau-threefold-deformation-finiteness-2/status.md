@@ -1,104 +1,109 @@
 # Research status
 
-Updated: 2026-10-28. Completed result through the second exploration batch; an expanded third batch is in progress.
+Updated: 2026-10-28. Completed result through the third exploration batch; three focused followups remain in progress.
 
 ## Verdict
 
-**Unresolved.** No proof or counterexample to the exact [deformation-finiteness proposition](input/56-calabi-yau-threefold-deformation-finiteness.md) has been obtained. The research goal remains active. The main missing assertion is a uniform upper bound for
+**Unresolved.** No proof or counterexample to the exact [deformation-finiteness proposition](input/56-calabi-yau-threefold-deformation-finiteness.md) has been obtained. The research goal remains active. The central missing assertion is a uniform upper bound for
 
 \[
 \eta(X)=\min\{L^3:L\text{ an integral nef-big line bundle on }X\}.
 \]
 
-The pinned predecessor proves deformation invariance of this minimum and equivalence of its uniform boundedness with the target. That is retained at its recorded research evidence status. The [source record](source.md) specifies the dependency and authority boundaries.
+The pinned predecessor's deformation invariance and boundedness equivalence for \(\eta\) remain retained research inputs at their recorded evidence status. The [source record](source.md) fixes those dependencies and the authority of the three supplied papers. All new deductions below have written arguments and await independent review.
 
-The second batch controls selectors after a volume cutoff is supplied, extends boundedness of finite quotients, and develops actual curve, section, and point-object mechanisms. It supplies no universal cutoff. All new deductions below have written arguments and await independent review. No task was assigned to re-prove or independently audit the three supplied papers.
+The third batch supplies primitive subcanonical curves on every rank-one member, uniform extension rigidity at index \(121\), a conditional transport theorem for entire birational classes, and a local algebraic node construction with arbitrary exceptional Cartier degree index. None supplies a uniform primitive-volume bound or an actual infinite compact deformation family.
 
 ## Latest result
 
 | Result | Argument | Scope and remaining gap |
 | --- | --- | --- |
-| For each \(\kappa\), a uniform finite \(N(\kappa)\) bounds automorphism orbits of integral nef-big numerical classes with cube at most \(\kappa\), on every strict CY3. Infinitely many ample returns of a cubic lattice isometry force a power to be geometric. | [Integral boundary selection](work/integral-boundary-selection.md). | Bounded-pair and period-map inputs control an existing range of polarizations; they do not make that range nonempty uniformly. |
-| All free finite quotients of bounded covers with Picard number at most two are bounded. The same holds when the full integral cubic–Chern stabilizer is finite, with additional rank-three and arbitrary-rank criteria. | [Equivariant cubic selection](work/equivariant-cubic-selection.md). | The source collection must already be bounded. Infinite stabilizers leave an equivariant nef-cone problem. |
-| Free quotients of any bounded source collection have finitely many integral cubic and Chern data. All rank-one quotients are bounded, even when their covers have higher Picard number. | [Quotient numerical data](work/quotient-numerical-data.md). | Finite numerical data is not promoted to deformation finiteness in higher quotient rank. |
-| The rank-one volume target is equivalent to bounding canonical surfaces of Picard number one, canonical divisibility \(20\), property \(N_2\), and an actual smooth threefold extension. Their degree is \(8000\eta(X)\). | [Canonical section](work/section-extension.md). | A uniform cotangent vanishing and an exact extension-defect formula are obtained; degree-sensitive control of the smooth-extension locus is missing. |
-| An actual primitive subcanonical lci curve gives \(H^3\le8(p_a(C)-1)\) through a stable Hartshorne–Serre bundle. | [Curve selector](work/stability-selector.md#an-unconditional-geometric-selector). | No uncorrected BMT inequality is needed. Existence of such curves with bounded genus is unproved. |
-| Every primitive effective divisor in the rank-one positive-Chern sector gives a stable torsion-free logarithmic sheaf, including singular divisors. The corrected BMT theorem yields an explicit linear Hodge bound in terms of \(\eta\). | [Stability test](work/stability-selector.md#a-logarithmic-cotangent-test). | The external preprint's error term prevents the proposed upper volume bound. The uncorrected inequality remains an additional hypothesis. |
-| Integral divisorial transposed fibers with properly meeting residual lci curves and a two-dimensional tangent-system image have bounded degree and bounded actual point objects. A conditional whole-point-family completion theorem follows. | [Source point object](work/source-point-object.md). | Pencil or higher-order systems, nonintegral fibers or contained residual components, and simultaneous control at additional common points remain. |
+| Every rank-one member has a stable rank-two bundle of determinant \(H\) and an actual lci Serre ribbon with \(HC=200\eta\), \(p_a(C)=100\eta+1\). | [Universal Serre curve](work/serre-curve-existence.md). | Actual lci existence is settled; the minimum genus still needs a uniform bound. Reducedness and smoothability are not asserted. |
+| At index \(121\), every rank-one member has a canonical section with one projective extension direction, unique smooth projective extension, and unobstructed full canonical cone. Intrinsic negative-weight extension compatibility has quadratic and cubic equations. | [Fixed-index extension](work/fixed-index-extension.md). | Uniform vanishing removes an uncontrolled extension threshold. Matrix size and the affine smoothness test still grow with primitive degree. |
+| Bounded \(\eta\) gives uniformly finite ordinary period fibers. Birationally bounded collections have bounded smooth representatives; a bound on all geometric-generic minimal models then bounds all special-fiber models without enlarging it. | [Period selection](work/birational-period-selection.md), [deformation transport](work/deformation-chamber-transport.md). | The bound on every generic minimal model is an explicit unproved hypothesis, not a consequence of bounding one representative. |
+| Algebraic node germs admit relative projective smooth small resolutions whose exceptional line-bundle degrees are exactly \(m\mathbf Z\), for arbitrary \(m\). Unbounded global saturation index would create homological torsion distinguishing smooth endpoints. | [Counterexample mechanism](work/counterexample-mechanism.md), [realization boundary](work/conifold-torsion-realization.md). | The local sources are not compact. Compact projective CY realization, a projective contraction, and the smoothing relation remain missing. |
+| The nonpencil degree bound extends to arbitrary effective Cartier divisorial fibers and arbitrary residual lci curves; it is enough that the tangent image be two-dimensional on every reduced component. | [Excess fiber](work/source-excess-fiber.md), [pencil constraint](work/source-pencil-completion.md). | Low-dimensional tangent image remains. In the integral residual-free pencil case, extension dimension is \(1\) or \(2\); intrinsic surface budgets do not bound its embedding degree. |
+| A uniformly lower-bounded first-tilt window for all actual point objects bounds the entire source sector. Actual determinant line bundles have uniformly bounded movable volume and need nefness only on the nonflat curve locus. | [Point-object moduli](work/point-object-moduli.md), [determinant polarization](work/point-determinant-polarization.md). | The heart window or the prescribed whole-family stability/nefness condition is not constructed. All actual-kernel and bounded-parameter hypotheses remain. |
+| The logarithmic Atiyah subobject creates an actual forbidden stability region. Symmetric-power amplification would remove the corrected BMT error under a precise asymptotic tilt-stability premise. | [Logarithmic stability](work/logarithmic-stability.md), [symmetric power](work/logarithmic-exterior.md). | Slope stability does not prove the premise. The amplification statement assumes a smooth primitive divisor; simple twist and regularization shortcuts are excluded. |
+| Equivariant small polarizations reduce to actual finite-subgroup conjugacy, a finite-group fixed-locus distance condition, or invariant cliques in a controlled polarization graph. | [Equivariant orbit](work/equivariant-orbit-selector.md), [selector complex](work/equivariant-selector-complex.md). | A compact Enriques example disproves global coarse density and automatic weak systolicity. The weaker fixed-locus or dismantlable-hull condition remains open. |
+| Norm polarizations on quotients of bounded sources have uniformly bounded Chern degree. A bounded positive-index Chern slice gives bounded quotients; rank-two escape is forced toward the rational line \(c_2=0\). | [Quotient cone](work/quotient-cone-selection.md), [Wilson boundary](work/quotient-wilson-extension.md). | Nef attainment and the persistent-prime/conductor package are not proved. No unrestricted Type-III lower bound is restored. |
+| Normalized four-period quantization obstructs projective isolated limits at unbounded primitive degree. A controlled core carrying nonzero fourth homology bounds that degree. | [Metric selector](work/metric-selector.md), [metric lattice](work/metric-lattice-selection.md). | Normalized diameter and the homology-carrier hypotheses are additional. Canonical non-LCI fillings can have nonzero second cohomology. |
+| A minimum selector's actual nef-face lattice gives an exact width/discriminant inequality and a descent criterion. | [Arithmetic selector](work/arithmetic-selector.md), [nef width](work/nef-lattice-width.md). | A lower normalized-width bound and upper adjusted-discriminant bound are missing; face dimensions one and two require another mechanism. |
+| An anti-nef generalized adjoint in a smooth \(K\)-trivial birational class forces zero boundary, numerically zero nef part, and a canonical \(K\)-trivial model. | [General existence input](work/general-existence-input.md). | Noncanonical boundedness, fixed-volume results, and prescribed large-volume stability conditions do not manufacture a new integral selector through the examined interfaces. |
 
-## Orbit and quotient control
+## Primitive construction
 
-For every \(\kappa\), bounded log pairs supply an ample completion of each given nef-big \(L\) with \(L^3\le\kappa\): some integral ample \(H\) satisfies \((H+L)^3\le C(\kappa)\). Szendrői's ample orbit theorem and a Hodge-index lattice ellipsoid give the fixed-variety orbit result. Algebraicity of the relevant period maps supplies uniformity over all \(X\):
+The universal monad gives a locally free slope-stable rank-two bundle with determinant \(H\), \(c_2=200H^2\), and one section. Its zero scheme is a double ribbon on a smooth complete intersection, with the required global identity \(\omega_C\simeq H|_C\). For the minimum arithmetic genus \(\gamma_H(X)\) of all such nonempty lci curves,
 
 \[
-\#\bigl(\{L\text{ integral nef-big}:0<L^3\le\kappa\}/\operatorname{Aut}(X)\bigr)
-\le N(\kappa).
+1+\frac{\eta(X)}8\le\gamma_H(X)\le1+100\eta(X).
 \]
 
-Thus a bounded-cube sequence escaping in a fixed marking is, after a subsequence, an actual automorphism orbit. Its normalized limit has zero cube and zero Chern pairing. The earlier Enriques example with \(\eta=6\) is now explicitly organized into two numerical automorphism orbits. Its irrational limit still has no birational NQC weak decomposition.
+This resolves the earlier existence qualification but leaves a quantitative genus problem equivalent to the rank-one volume problem. Smoothing a fixed ribbon preserves arithmetic genus and cannot by itself supply the required decrease.
 
-For a free quotient \(p:Y\to X\) of degree \(n\), write \(P\) for the numerical deck-group image and \(M=p^*\Lambda_X\). The norm gives
+Uniform cotangent vanishing now holds for every ample integral \(H\), in any Picard rank:
 
 \[
-n\Lambda_Y^P\subseteq M\subseteq\Lambda_Y^P,
+H^i(X,\Omega_X^1(kH))=0\ (i>0,k\ge81),
 \qquad
-F_X=F_Y|_M/n,
-\qquad c_X=c_Y|_M/n.
+H^i(X,\Omega_X^2(kH))=0\ (i>0,k\ge121).
 \]
 
-Bounded sources give bounded group order and finitely many source tensors. Arithmetic finite-subgroup conjugacy and the displayed lattice sandwich then give finitely many quotient tensors. Rank one turns the primitive positive generator into an ample selector. Arithmetic conjugacy is used only to identify numerical data; it is not assumed to preserve the nef cone or realize a geometric conjugacy.
+Thus a very general \(S\in|121H|\) in rank one has canonical divisibility \(121\), \(K_S^2=121^3\eta(X)\), and the stated extension and cone-deformation package. For an intrinsic regular canonical \(N_2\) surface, negative-weight extension compatibility reduces to quadratic and cubic conditions, followed by an actual smoothness test. Neither unbounded obstruction order nor generic absence of cone smoothings can provide the missing bound. The remaining issue is the size and smoothness of compatible presentations at fixed divisibility.
 
-The separate finite-stabilizer method bounds actual norm polarizations in every quotient rank. It covers all source ranks at most two. At rank three with \(c_2\ne0\), it covers \(c_2\nmid F\); when \(F=c_2Q\), it also covers a definite or rationally split restriction \(Q|_{\ker c_2}\). Indefinite rationally anisotropic and rank-one quadratic restrictions remain outside that method. These are numerical residual sectors, not asserted counterexamples.
+The logarithmic route has a new geometric limitation: if \(d=H^3>c_2H/2\), an actual Atiyah subobject excludes the needed small-volume \(\bar\beta\)-stability. The forward spherical twist leaves every ordinary first tilted heart; the stable inverse extension increases the discriminant. For a smooth primitive divisor, actual semistability of \(\operatorname{Sym}^{m_j}G\) at \((\alpha_j,0)\) with \(m_j\to\infty\) and \(\alpha_j/m_j\to0\) would instead imply \(6d(2e-c)\le5c^2\), where \(c=c_2H\) and \(e=-c_3/2\). That asymptotic premise remains unproved, and ordinary slope stability does not replace it.
 
-## Primitive geometry
+## Birational and source completion
 
-For rank-one \(X\), with primitive ample \(H\), the actual curve condition
+The period theorem bounds ordinary isomorphism classes with a specified integral third-cohomology Hodge structure and supplied \(\eta\le\kappa\), uniformly in the period. It therefore counts bounded-height models in any birational class. A birationally bounded collection also has bounded smooth representatives. The new transport theorem gives the next implication:
 
 \[
-\omega_C\simeq H|_C,
-\qquad C\subset X\text{ nonempty and lci},
+\sup_{Z\in\operatorname{Min}(Y_{\bar\eta})}\eta(Z)\le V
+\quad\Longrightarrow\quad
+\eta(Z_s)\le V
+\text{ for every smooth minimal model of every fiber.}
 \]
 
-gives a slope-stable rank-two bundle of determinant \(H\). Ordinary Bogomolov–Gieseker yields \(H^3\le4H\cdot C=8(p_a(C)-1)\). A bounded-genus existence theorem would therefore supply the required rank-one selector. Formal Chern data and complete-intersection curves do not provide this condition.
+This uses actual finite-flop deformations and the retained deformation invariance of \(\eta\). It does not prove the generic supremum finite, require one neighborhood for infinitely many flop sequences, or assert reverse specialization of all generic models.
 
-The logarithmic test uses an actual torsion-free extension \(0\to\Omega_X^1\to G_D\to\mathcal O_D\to0\) for a primitive effective divisor. It retains its exact Chern character without replacing it by a reflexive hull. With \(d=H^3\), \(c=c_2H\), and \(e=h^{2,1}-1\), uncorrected BMT would give \(d(3e-2c)\le2c^2\). The externally sourced corrected theorem instead adds \(3\mathsf C d\sqrt{4d^2+6dc}\), which permits large \(d\). Its valid positive consequence is
+Within the inherited actual-kernel sector \(b\le49\), the excess-colon calculation removes reduction, integrality, normality, and proper-residual-intersection assumptions from the nonpencil bound. If every reduced divisorial component has a two-dimensional first-order tangent image, its full multiplicity is included in \(H^2S\le K^2\), and all corresponding point objects are bounded. Remaining low-dimensional tangent components have not been shown bounded. The pencil note gives extension dimension at most two only in its integral residual-free setting, and its surface budgets require a smooth basepoint-free pencil.
 
-\[
-h^{2,1}(X)\le1+\bigl(109080+9600\sqrt{2428}\bigr)\eta(X)
-\qquad(\rho(X)=1).
-\]
+A more general sufficient condition is now independent of those fiber classifications: one \(B\) such that every actual transformed point \(A_x\) belongs to some \(\operatorname{Coh}_H^{\beta_x}(Y)\) with \(\beta_x\ge-B\), in the original bounded parameter marking. This bounds all special supports and complexes; no semistability is required. Existence of that one-sided heart window is unproved. The determinant route supplies genuine bounded-volume big movable line bundles, with remaining nefness signs on the finitely many curve components of the nonflat locus. Arbitrarily changing the Hilbert index or the parameter marking does not establish those signs.
 
-This is a source-dependent Hodge estimate in terms of the unknown volume, not a bound on that volume or a claim of the strongest such Hodge estimate.
+## Quotient, metric, and arithmetic boundary
 
-The section route represents every rank-one member by a very general \(S\in|20H|\), with \(K_S^2=8000H^3\), canonical divisibility \(20\), and an actual smooth extension. It proves \(H^2(X,\Omega_X^1(40H))=0\) for every ample \(H\), in any Picard rank, and records the section multiplication maps governing extension defects. Sufficiently high sections on one fixed threefold have a unique extension direction and remain extendable under all small deformations; their large canonical degree alone cannot establish nonextendability. Fixing the divisibility prevents that Veronese increase from being mistaken for primitive-degree escape.
+For quotients of bounded covers, the exact identity \(c_2(X)\operatorname{Nm}_p(H)=c_2(Y)H\) gives a Chern-degree bound without controlling polarization displacement. Together with finite quotient tensors, finiteness of the cubic supremum on the positive-index slice \(c_2=1\) supplies a volume bound. The rank-two sign test is explicit; in its unbounded branch selected ample rays approach a rational Chern-null line in a fixed numerical marking. No common nef cone or attainment of that ray is supplied. The attempted Wilson extension removes uniform Picard torsion but retains an unproved persistent-conic or conductor-sensitive replacement lemma; normalization genus cannot replace arithmetic genus.
 
-## Actual source completion
+For finite group actions, the useful metric hypothesis concerns **some point of each fixed-ray locus** being within uniformly bounded Hilbert distance of a low-cube integral ample ray. Global coarse density of such rays is false on an actual compact example. The polarization graph has uniform local bounds and an invariant-clique volume bound, but connectivity would already require finite generation of the numerical automorphism group, and an invariant dismantlable hull has not been constructed.
 
-The inherited bounded-parameter sector retains the complete actual ideal-kernel hypotheses and \(1\le b\le49\). For an integral divisorial transposed fiber \(S_x\), its torsion line is \(\omega_{S_x}\otimes\lambda_x^{-1}\), where \(\lambda_x\) is nef. If no component of the residual lci curve \(C_x\) lies in \(S_x\), source tangent directions produce actual flat limits \(C_x\cup A_v\) with bounded Hilbert polynomial. Nodal conormal positivity bounds the constituent Euler characteristics. A two-dimensional tangent-system image then gives \(H^2S_x\le K^2\) by Hodge index; the residual curves and full special point objects are bounded in the original parameter frame as well.
+The Ricci-flat route normalizes \([\omega]=d^{-1/3}c_1(H)\), \(\int\omega^3=1\). With an additional diameter bound \(D\), nonflat rank-one members satisfy \(a(D)\le c_2H/d^{1/3}\le b(D)\). A bounded-mass integral four-cycle with nonzero real class, or a controlled core carrying one, bounds \(d\). Vanishing second cohomology of complementary fillings is sufficient to retain that carrier. It holds for isolated complete-intersection Milnor fillings but fails for an explicit canonical del Pezzo cone smoothing. Neither a universal normalized diameter bound nor a universal carrier theorem is established.
 
-Every additional common point whose full gradient degeneracy scheme has codimension two has the same \(b\). Its bounded flat-limit curves and cohomology jump constrain its polarization \(L_x\), but boundedness of \((Y,L_x)\) after changing identifications does not imply a simultaneous bound for \(H^2L_x\). The completion theorem retains that simultaneous bound, or uniqueness of the distinguished common point, together with integral divisorial fibers, no contained residual component, and a nonpencil tangent system at every other nonflat point.
+The arithmetic descent uses the rational span of a minimum selector's minimal nef face, whose dimension can be much smaller than \(\rho(X)\). In face dimension at least three, uniform lower normalized width and upper divisibility-adjusted Hodge discriminant give a volume bound. Neither estimate follows from integrality or primitivity, and the low-dimensional face cases remain.
 
-The unclosed alternatives are now explicit: tangent systems composed with a pencil or requiring higher-order motion; nonintegral divisorial fibers or residual components contained in them; uncontrolled additional common-point polarizations; or a divisorial node locus lying generically in the reducible-curve boundary. The cohomological exclusions constrain the residual-free pencil case and the additional polarizations without constructing an unbounded sequence.
+## Counterexample boundary
 
-## Retained initial reduction
+The local construction retains the standard analytic node and ordinary flop length while changing the algebraic Picard image: exceptional line-bundle degrees are \(m\mathbf Z\). Relative projectivity over a local algebraic base does not make the source a compact projective CY3.
 
-* [Numerical twist](work/numerical-twist.md) gives an explicit quartic spectral factor at every Picard rank and an attained optimized spectral value quantitatively equivalent to \(\eta\). Its deformation invariance uses the pinned spectrum theorem. [Twist selection](work/twist-selection-obstruction.md) shows that the optimized geometric value is not a derived invariant and that universal positive-twist quasi-unipotence fails.
-* [Real nef boundary](work/real-nef-boundary.md) identifies birational NQC weak decomposition, finite rational-nef presentation, and numerical real effectivity for a nef class under the accepted input. A nonzero cube-zero class satisfying them forces a fibration; a bare real limit need not satisfy them.
-* [Birational upgrade](work/birational-upgrade.md) gives bounded movable section rings on birationally bounded smooth sources. Rank one makes their divisors ample; higher rank retains the choice of nef chamber.
-* [Finite-cover descent](work/finite-cover-descent.md) supplies the group-order bound, norm estimate, and numerical-kernel reduction used above. [Quantitative positivity](work/quantitative-positivity.md) isolates the integral exponent obstruction to direct large-volume reuse of the supplied semiampleness jet construction.
+For an actual compact projective nodal transition with exceptional subgroup \(I\subset H_2(Y,\mathbf Z)\), integral surgery gives \(H_2(X,\mathbf Z)=H_2(Y,\mathbf Z)/I\); if \(H_2(Y,\mathbf Z)\) is torsion-free, the smoothing's torsion is \(I^{\mathrm{sat}}/I\). Unbounded saturation indices in actual projective contractions admitting the full-support smoothing relation would distinguish infinitely many smooth endpoints. No such compact sequence is constructed. Finite contraction orbits, in particular the source's nef-cone conjecture, obstruct this strategy from that fixed source. Singular transitions are used only as a proposed construction of endpoints, never as allowed smooth deformation equivalences.
 
-## Next direction
+## Retained reduction
 
-1. Construct bounded-genus primitive subcanonical curves or their actual rank-two bundles. This would bound the rank-one volume without a conjectural stability inequality.
-2. Control the smooth-extension locus at fixed canonical divisibility, retaining actual syzygies, multiplication maps, and extension compatibility rather than only surface Chern numbers.
-3. Improve the third-character estimate for the distinguished logarithmic sheaf using its actual extension structure. The generic corrected BMT error is too large.
-4. Close the specified point-object alternatives, especially tangent pencils and simultaneous control at extra common points, or obtain a general period/chamber selector for bounded birational presentations.
-5. Convert finite quotient tensors or bounded polarization orbit counts into an equivariant nef selector in higher rank. Arithmetic conjugacy alone does not perform this conversion.
+The [numerical twist](work/numerical-twist.md) and [integral orbit](work/integral-boundary-selection.md) results retain their supplied-cutoff quantifiers. The [real-nef equivalence](work/real-nef-boundary.md) still requires finite effectivity/NQC presentation; irrational limits do not automatically supply it. [Bounded birational presentations](work/birational-upgrade.md), [finite-cover descent](work/finite-cover-descent.md), [finite stabilizers](work/equivariant-cubic-selection.md), and [quotient numerical data](work/quotient-numerical-data.md) remain available with their stated source hypotheses. The earlier [jet obstruction](work/quantitative-positivity.md) and [geometric twist obstruction](work/twist-selection-obstruction.md) are unchanged.
 
-These are research choices rather than additional requirements on a continuation. Metric, arithmetic, general-existence, and counterexample routes are also being explored in the expanded team. Their unfinished findings are not included among the completed results above.
+## Next decisive task
+
+1. Decrease the genus in the universal primitive Serre construction while preserving the actual dualizing-bundle identity and lci structure, or bound its minimum genus by a different mechanism.
+2. Bound smooth extension presentations at fixed index \(121\), or isolate a uniform geometric obstruction in the now finite quadratic/cubic compatibility and affine smoothness test.
+3. Prove the exact asymptotic symmetric-power tilt premise, exhibit its actual wall, or obtain a stronger estimate for the distinguished logarithmic sheaf by another route.
+4. Bound all geometric-generic minimal models of the finite smooth representative families, or construct the whole-point-family heart window/determinant nefness in the actual source sector.
+5. Establish an equivariant fixed-locus or fixed-clique selector, or prove nef attainment/conductor control in the residual quotient Chern-null sector.
+6. Supply normalized metric diameter and controlled fourth-homology carriers, or the width/discriminant estimates on actual minimum nef faces.
+7. Realize the unbounded local node-degree mechanism in compact projective CY contractions with the required global lattice and smoothing data.
+
+These are current research choices, not additional requirements on a continuation. Followups on kernel curve quotients, metric singular-curve loci, and conifold polarization-index bounds are in progress; their unfinished claims are excluded from this completed record.
 
 ## Organization and verification
 
-The root entry was reread in full on continuation and again at Owner's request. Owner directed the main agent to act as research lead and delegate more aggressively, with up to 32 concurrent agents and at most three levels including the root. The expanded third batch uses route leads and focused child branches; the root coordinates, integrates dependencies, and chooses subsequent directions.
+The root entry was reread in full. Owner directed the root to act as research lead and delegate more aggressively. The expanded batch used 12 research route leads and focused child branches, at most three levels including the root, within the cap of 32 concurrent agents. The root coordinates, integrates dependencies, and selects subsequent directions.
 
-The first batch is recorded in commit `17c1367`. This page consolidates the six completed second-batch notes and retains their explicit hypotheses. Proof-note checks cover the relevant source statements and focused algebra; documentation checks cover links and formatting. No independent mathematical audit is claimed. The universal selector bound and an actual infinite deformation family are both still absent, so the research objective remains incomplete and active.
+The first and second batches are recorded in commits `17c1367` and `288410f`. This page consolidates the completed third-batch notes. Source-statement and focused algebra checks support their specified uses; documentation checks cover links and formatting. No independent mathematical audit is claimed. The universal selector bound and an actual infinite compact deformation family remain absent, so the full research objective is incomplete and active.
