@@ -1,6 +1,6 @@
-# Sublinear production and the remaining Hodge-bound gap
+# Source feedback and the remaining Hodge bound
 
-Date: 2026-10-28. Status: **the unrestricted Hodge-bound proposition remains unresolved**. The latest results produce sublinear generic-surface volume and actual RC-map degree from the source minimum, and bound a zero-irregularity cubic branch sector through global pluricanonical extension. New deductions await separate mathematical review. No counterexample to the stated proposition has been constructed.
+Date: 2026-10-28. Status: **the unrestricted Hodge-bound proposition remains unresolved**. This batch proves new Hodge-bounded source sectors, constructs a canonical-image subfield from the actual minimum system, and controls the full branch and extraction support of the selected map. It also proves precise limitations of the proposed recovery operations. All new deductions await separate mathematical review. No counterexample to the stated proposition has been constructed.
 
 ## Target and authority
 
@@ -10,141 +10,124 @@ $$
 h^{1,1}(X)+h^{2,1}(X)\le B
 $$
 
-for every smooth connected complex projective threefold with $K_X\simeq\mathcal O_X$ and $H^1(X,\mathcal O_X)=H^2(X,\mathcal O_X)=0$. No polarization, covering-degree, fibration, or fundamental-group bound is an input.
+for every smooth connected complex projective threefold with $K_X\simeq\mathcal O_X$ and $H^1(X,\mathcal O_X)=H^2(X,\mathcal O_X)=0$. No polarization, map-degree, fibration, or fundamental-group bound is an input.
 
-[ENTRY.md](../ENTRY.md) and [input/README.md](../input/README.md) govern the research. The supplied papers are adopted under their original hypotheses without independent audit. The [production record](../work/production-route.md) and [residual record](../work/residual-route.md) preserve prior valid results. The [current core record](../work/core-route.md) states the new scope and provenance.
+[ENTRY.md](../ENTRY.md) and [input/README.md](../input/README.md) govern the research. The supplied papers remain adopted under their original hypotheses without independent audit. [feedback-route.md](../work/feedback-route.md) gives this batch's detailed result and scope; the [continuation](../work/continuation.md) records the handoff. Earlier valid results remain in the [core](../work/core-route.md), [production](../work/production-route.md), and [residual](../work/residual-route.md) records.
 
-## Actual sublinear production from the minimum
+## General source feedback
 
-Let $X$ lie outside the fibred smooth flop class, and let $H$ be its actual integral nef-big minimum positive integral movable-volume selector. Set $V=H^3$. A uniform bound for $V$ would imply the Hodge bound, although movable-volume boundedness is a stronger target.
+Let $H$ be an actual integral nef-big minimum positive integral movable-volume selector on a smooth flop model outside the fibred class. Put
 
-For $V\ge160000$, put
+$$
+V=H^3,\qquad c=c_2(X)H.
+$$
+
+For $V\ge20^4$, the [adjoint-section construction](../work/jet-surface-canonical-field.md) uses
 
 $$
 m=\lfloor V^{1/4}\rfloor,\qquad
-N_{\rm surf}=\left\lfloor\frac{V-12}{m(m+1)(m+2)}\right\rfloor,
-\qquad
-N_{\rm map}=\left\lfloor\frac{V-36}{m(m+1)(m+2)}\right\rfloor.
+N=\left\lfloor\frac{V-186}{m(m+1)(m+2)}\right\rfloor,\qquad
+j=h^1(X,H\otimes I_Q^m).
 $$
 
-[The selected-pencil theorem](../work/selector-volume-deficit.md) constructs an actual connected pencil with integral trace exactly $H$ and general-type generic surface of canonical volume $v$ satisfying
+Outside the inherited Hodge-sum-$42$ and bounded quadratic-quotient alternatives, it proves
 
 $$
-\boxed{0<v\le V-mN_{\rm surf}(m-2)^2<10V^{3/4},
-\qquad \tau\le2/m,}
+\boxed{c+12j<32V^{3/4}-332.}
 $$
 
-where $\tau$ is its actual canonical base threshold.
+Thus **every fixed positive Chern-ratio sector $c\ge\varepsilon V$ is uniformly Hodge bounded**. Outside those bounded alternatives, its volume is less than $\max\{20^4,(32/\varepsilon)^4\}$. Any sequence escaping all Hodge bounds must therefore have $V\to\infty$ and $c/V\to0$.
 
-Independently, [the selected-map theorem](../work/minimum-degree-production.md) gives
+The independent [complete-kernel theorem](../work/normal-selector-feedback.md), using a reserve of six sections, gives $c+12j<48V^{3/4}-36$ for $V\ge27^4$ with only the Hodge-$42$ alternative. Its actual rational map to $\mathbf P^3$ has degree less than $4V^{3/4}$. The two statements use different point counts; their superabundances are not identified.
+
+Neither theorem assumes freeness of $|H|$, normality of its first image, or generation of the fat-point ideal. They retain every additional base condition. The residual Chern estimate also implies full negative-cone rigidity, $T^1_{R(X,H)}(-k)=0$ for all $k\ge1$, once $V\ge256^4$ outside the stated bounded alternatives.
+
+## An actual canonical subfield
+
+For the complete high-jet space $U$ and its full base ideal $\mathfrak b$, the multiplier-ideal space
+
+$$
+A=H^0(X,H\otimes\mathcal J(\mathfrak b))
+$$
+
+contains $U$ and supplies the complete canonical sections of the resolved generic pencil surface. That surface has canonical volume $0<v<8V^{3/4}$ and geometric genus at least $30$. The [adjoint proof](../work/jet-adjoint-section-field.md) consequently constructs the actual global field
 
 $$
 \boxed{
-h^{1,1}(X)+h^{2,1}(X)\le42
-\quad\text{or}\quad
-\operatorname{irr}(X)\le V-N_{\rm map}(m-2)^3\le10V^{3/4}.
+K_{\rm jet}\subseteq R=\mathbf C(a/a_0:a\in A)\subseteq\mathbf C(X),
+\qquad [\mathbf C(X):R]\le9.
 }
 $$
 
-The second alternative is an actual dominant rational map to $\mathbf P^3$. **Neither theorem assumes freeness of $|H|$.**
+The index divides the degree over $K_{\rm jet}$. In degrees five through nine the target is uniruled, hence rationally connected in the inherited finite-fundamental-group residual class; the infinite-fundamental-group source class is already bounded.
 
-The constructions use the inherited covering-curve degree theorem and moving-surface floor to obtain simultaneous degree bounds at very general source points. Published Ein–Küchle–Lazarsfeld and finite-point Küchle positivity then make the required point-blowup divisor nef. Dimension counts produce actual high-jet sections without assuming their ideal is generated. Normalization-conductor corrections and old base curves are retained. The map argument uses the inherited arbitrary-six-section surface-image theorem, not a quadric relation.
+Degree one remains possible, and degrees two through four retain their image conditions. Thus this is a source-linked canonical subfield, **not a universal bounded-degree RC field**. The bounded quadratic alternative above follows when its canonical-surface inequality forces degree two onto a ruled image.
 
-These are tighter quantitative reductions, not a solution. The trace remains $H$, the selected degree still grows with $V$, and the new map's extraction and normalization are uncontrolled. A small generic-surface volume is not a smaller integral divisor volume on $X$. No iteration on the unchanged trace has been justified.
+## A direct Hodge bound from the actual inverse quartic
 
-## A zero-irregularity cubic sector is bounded
+[The apolar theorem](../work/apolar-selector-geometry.md) treats Picard rank one with an actual minimum $H$ whose four-linear-parameter Artinian reduction is generated in degree one. This implies generation of the full ring and very ampleness of $H$ on the smooth source. Mere normality of the first image is insufficient.
 
-[The rational-centre theorem](../work/zero-irregularity-cubic-centre.md) assumes a non-Galois cubic RC subfield $K\subset F=\mathbf C(X)$ and its $S_3$ normal closure $L$. Write the normalization over the original smooth source as
-
-$$
-q:Z\to X,\qquad q_*\mathcal O_Z=\mathcal O_X\oplus N^{-1},
-\qquad B\in|2N|.
-$$
-
-Require disjoint smooth connected curves $C_i$ such that $B$ is smooth off their union and, after their simultaneous blowup, the strict branch $B_1$ is smooth and transverse to each exceptional $E_i$, with $B_1\cap E_i\to C_i$ finite étale of degree $m_i\ge2$. Assume every centre with $m_i\ge3$ is rational; multiplicity-two centres may have arbitrary genus.
-
-Then all multiplicities are even, the normalized blowup $Z_1$ is smooth projective, and
+If the concise inverse quartic of that actual reduction is reducible, then
 
 $$
-\boxed{R(Z,\omega_Z)=R(Z_1,K_{Z_1})=R(L).}
+\boxed{
+h^{1,1}+h^{2,1}\le42,\qquad
+V<120^4,\qquad\text{or}\qquad54\le c\le90.
+}
 $$
 
-The sources are uniformly birationally and Hodge bounded, and closure canonical volume is uniformly bounded. General-type closure and resolvent geometric genera are bounded as well. There is **no hypothesis on $q(L)$**, so this includes zero irregularity and original normalizations that are not klt. Multiplicities, centre count, and branch degree are not bounded inputs.
-
-At a rational centre of multiplicity $2r\ge4$, the actual geometry forces
-$N_{C/X}\simeq\mathcal O(-1)^{\oplus2}$ and $N|_C\simeq\mathcal O(-r)$. Every section of $N^a$ then vanishes to order at least $ar$, absorbing the entire pluricanonical correction. Stabilizer invariants give the section ring of $B$; a small klt multiple and the supplied MMP produce a nonextracting canonical $K$-trivial projective source model finite over the RC quotient.
-
-The principal proof is entirely projective. It does not use Albanese geometry or assume that individual analytic flops are projective. Positive-genus high-multiplicity centres, collisions, nonordinary branches, and point-centred defects remain outside the theorem.
-
-## Generic divisorial normalization is small in the free sector
-
-[The free-selector structure theorem](../work/free-selector-production.md) assumes a free minimum in the nonfibred class, with
+The entire stated sector is uniformly Hodge bounded. In the last alternative,
 
 $$
-0\le c=c_2(X)H\le2V,\qquad
-n=h^0(X,H)-3\ge241.
+\boxed{h^{2,1}\le270,\qquad h^{1,1}+h^{2,1}\le271,}
 $$
 
-Let $\nu:Y=\operatorname{Proj}R\to T=\operatorname{Proj}\mathbf C[R_1]$ be the finite normalization of the actual complete first image. For its generic divisorial defect lengths $\ell_i$ and corresponding generic scheme-fibre lengths $m_i$,
+without a proved volume bound. The linear-algebra argument permits overlapping quadratic factors. The direct Hodge estimate uses the actual very-ampleness hypothesis and the cited Chern inequality.
+
+There is a firm restriction on deforming toward this sector. Write the Artinian Hilbert vector as $(1,a,b,a,1)$, so $b=4a+22-c/2$. If $a\ge70$, $b>3a-2$, and $c>90$, **the entire fixed Hilbert stratum contains no reducible concise quartic**. Standard Picard-one sources escaping the established Hodge bounds eventually enter this range. A fixed-Hilbert-vector Artinian deformation cannot reach that particular target, even before its lifting obstruction is considered.
+
+## The selected image does not restore a smaller source class
+
+The [full extraction calculation](../work/high-jet-extraction.md) now controls all residual-base valuations. For the actual selected map, the reduced branch and extraction-image union on $\mathbf P^3$ has degree at most $40V^{3/4}$. This is a quantitative bound for the whole support, while its intrinsic nonbigness and the original-source normal closure's canonicality remain unproved.
+
+Three recovery tests now have exact answers:
+
+* [Relative pluricanonical recovery](../work/crepant-volume-recovery.md): every connected pencil with movable source trace $D$ has moving trace exactly $2nD$ in its complete relative $n$-canonical system. For the minimum pencil, the recorded $|5K_{\rm rel}|$ image can have degree at most $750v$, but its source hyperplane trace is $10H$ with volume $1000V$.
+* [Normalization of the jet ring](../work/normal-selector-feedback.md#why-normalizing-the-jet-image-does-not-lower-the-source-minimum): the small moving ring is already normal and is strictly contained in the full source ring with the same fraction field. The source ring is not finite or integral over it. Its normalized projective image retains a nonzero canonical extraction divisor and is not a new $K$-trivial source.
+* [A cube-one reset](../work/iterated-degree-production.md): actual point blowups carry nef-big $L$ with $L^3=1$, while every $|kL|$ for $1\le k\le H^3+1$ still has surface image. Growing multiples on a fixed source therefore disprove uniform generically finite generation from blowup cube alone.
+
+The generated-pencil construction also realizes exact recovery costs at the $V^{3/4}$ scale. It does not construct an unbounded minimum-CY family or refute every possible additional reverse inequality with exponent below $4/3$; such an estimate could itself prove boundedness.
+
+Making the point-blowup system uniformly ample and taking general finite projections gives an [actual nonempty map family](../work/jet-map-family-production.md), but every member has intrinsic extraction dimension three and noncanonical original-source normal closure. The [generic branch calculation](../work/jet-projection-branch-defect.md) proves non-log-canonicity at the selected points. This excludes that regularization procedure, not every map from the original high-jet system.
+
+## A cubic replacement has a concrete gate
+
+Two new constructions can yield an actual better field, under explicit geometric conditions.
+
+[Full-image cubic promotion](../work/new-frame-cubic-production.md) builds a field of index exactly one or three from a free birational complete system and a reduced section pair. Properness is equivalent to invariance of the **full actual dualizing-image ideal** under a specified order-three matrix. Success gives a regular cubic quotient of the canonical ample model and a uniform source Hodge bound, without assuming canonical upper normalization. The universal conic relation alone does not force success.
+
+[Ordinary-point production](../work/cubic-point-production.md) proves that a smooth ample double-plane divisor branched in degree at least eight gives a quadratic RC field. For a genuine cubic RC presentation with branch smooth off a nonempty finite set of ordinary non-klt points, its corrected adjoint cannot be ample. In the nef-big case an even point of multiplicity at least eight produces a source orbit divisor birational to a double plane. If that divisor is ample, normal, and has rational singularities, the quadratic replacement applies. A Picard-one source with minimum RC degree three must retain a nonnormal or nonrational defect there.
+
+These conditions are not universally produced. The independent [map-variation obstruction](../work/ample-branch-field-production.md) shows that fixed-resolution cubic morphism families preserve their embedded lower field, and a change preserving the two general projection coordinates cannot give a distinct cubic field.
+
+## Direct Hodge comparison and actual lifting
+
+The [pencil Hodge-trace theorem](../work/jet-pencil-hodge-trace.md) constructs a pencil in the same minimum class whose reduced original base has first Betti number less than $50V^{3/4}$. Its exact mixed-Hodge graph sequence separates this original-base correction from the source summand. Source trace removes it; later resolution Jacobians and trace-surviving conductor or intersection cohomology remain uncontrolled.
+
+[The canonical boundary theorem](../work/non-toroidal-charge-control.md) gives
 
 $$
-\boxed{\sum_i\ell_i\le9,\qquad
-m_i\le\ell_i+1\le10,\qquad
-\sum_i(m_i-1)\le9.}
+\kappa_{\rm BCOV}\ge-\frac23h^{2,1}
 $$
 
-Nilpotents and residue degrees are included. Also $7c>10V+180$ gives codimension-one normality, and total defect nine forces $c\le28$.
+for every normal canonical central fibre in smooth total space, including arbitrary singular curves and enhancement points. This replaces an unknown negative boundary allowance by a Hodge-controlled term. The aggregate estimate still contains unknown Hodge numbers and base complexity, with no absorption argument. Reducible dlt and singular-total-space boundary remain outside its scope unless the specified comparison is produced.
 
-These are lengths in a birational normalization, not degrees of RC maps. Support degrees, curve and point defects, and the already normal endpoint remain uncontrolled. No Cohen–Macaulay or canonical hypothesis on $T$ is assumed.
+[Full graded multiplication tables](../work/graded-endpoint-production.md) give genuine flat projective Gorenstein families. Their exact Artinian lifting obstruction is identified, and its vanishing gives local actual lifting through the smooth source. No universal vanishing or suitable endpoint is proved. This degree-zero route differs from the negative full-cone tangent that vanishes in the residual range.
 
-## What zero irregularity does and does not control
-
-[The exact trace theorem](../work/zero-irregularity-trace.md) shows that the uncontrolled $\mathcal O(1)$ terms in the closure's relative canonical bundle survive trace to the actual source orbit pencil:
-
-$$
-g_*\omega_{W/\mathbf P^1}
-\simeq\mathcal O(2)\oplus
-\mathcal O(1)^{\oplus(p_g(F_{\rm gen})-1)}.
-$$
-
-They are genuine generic-surface canonical forms, rather than removable resolution noise. No separate ordinary-$H^3(X)$ contribution is inferred from this equality.
-
-The anti-invariant canonical sheaf is $N\otimes\mathcal J(X,B/2)$, and the source orbit ratio is exactly $g_0^2/b$, coming from an actual pencil in $|2N|$ after common divisors are removed. No controlled relation between this trace and the minimum $H$ is proved. In particular, a general free birational $H$-section already has birational canonical map and cannot be substituted for a cubic or quartic orbit surface.
-
-There is another bounded $q(L)=0$ sector for **general-type** $L$, retaining two extra hypotheses: its **complete** canonical image is a curve, and a terminal minimal model is Gorenstein. Then
-
-| $p_g(L)$ | Closure canonical volume | Actual generic source-surface canonical volume |
-| --- | --- | --- |
-| $2$ | $\le64$ | $\le256$ |
-| $3$ | $\le128$ | $\le144$ |
-
-These imply a uniform source Hodge bound. The standard pencil alone is not the complete-image hypothesis; the finite double normalization's automatic Gorenstein property is not Gorensteinness of a minimal model.
-
-For ample $N$, zero-dimensional non-klt defects already have $q(L)=0$. Thus the Picard-one isolated-defect condition gives no missing branch-response surjectivity or singularity bound.
-
-## New obstructions to the proposed bridges
-
-The [core record](../work/core-route.md) gives the exact hypotheses and proofs behind these restrictions.
-
-* For a fixed quadratic cover in the reduced-zero atomic minimum tie, every square-equivalent reduced-pole representative is $cf$ or $c/f$. Extra anti-invariant forms give only the old class or its double, whose half-branch operation returns the old class. This does not exclude a genuinely new extension or cubic field.
-* For a supplied generic-curve quotient, the degree of a section-ratio field is its full horizontal pole sum. Removing common contact can increase degree; it is not automatically an untwisting operation.
-* A normal projective Q-Gorenstein family with reduced integral intermediate central source and smooth $K$-trivial generic source forces the central source already to be canonical and nonextracting. This obstructs the specified coefficient-smoothing proposal, not arbitrary deformation of the upper general-type closure.
-* In Picard rank one, precisely when a divisor subtraction would have negative Chern degree, the restriction map on sections is an isomorphism. The dynamic section-surplus mechanism does not transfer to a single numerical ray.
-* The stated generalized log-CY birational endpoint and scalar trace-algebra interpolation operations cannot produce a new primitive endpoint. Arbitrary source-changing gluing or tensor deformation remains a different problem.
-
-## Universal SNC Kulikov production is false
-
-[The boundary obstruction](../work/non-toroidal-completion.md) proves that a punctured CY3 family with top-Hodge logarithmic exponent $\beta_{\rm top}=0$ and nonzero BCOV slope has no potential smooth projective semistable SNC Kulikov model, even after arbitrary finite base change and generic birational replacement.
-
-Every nontrivial smooth-total-space nodal degeneration has
-$\beta_{\rm top}=0$ and $\kappa_{\rm BCOV}=N/6>0$. These already have reduced plt/dlt relatively $K$-trivial models. Therefore a universal conversion of such dlt models into smooth SNC Kulikov or reduced full-toroidal models is impossible.
-
-The prior strict-toroidal production theorem remains valid under its stronger hypotheses. Positive nodal BCOV charge and the existing mixed nodal/potential-Kulikov completion class are unaffected. Uniform completion complexity and control of general non-toroidal boundary charge remain open.
+Finally, [normalized numerical packing](../work/normalized-positivity-hodge.md) does not imply Ricci-flat diameter or noncollapse: a fixed-minimum quintic degeneration already disproves that implication while its Hodge numbers stay fixed. Choosing controlled deformation representatives remains open. The [logarithmic point-packing calculation](../work/local-positivity-feedback.md) likewise has zero discriminant charge per point and restores the original source cube upon descent.
 
 ## Remaining general step
 
-The new sublinear constructions suggest a concrete next test: convert the selected relative-canonical image or RC-map degree into a genuinely smaller integral source volume, or control the new map's actual extraction or normalization. Qualitative boundedness in $v$, or iteration on unchanged $H$, does not accomplish this.
+The surviving problem includes low-Chern-ratio sources, irreducible or nonstandard actual inverse forms, uncontrolled low-degree canonical images or RC-cover singularities, and full-image symmetries not forced by section existence.
 
-The central residual includes ample branch on Picard-one sources with point or nonordinary defects, the free/no-Francia normal endpoint with $\lambda=\delta$, uncontrolled relative canonical ranks, and the fixed-cover parity tie. The rational-curve extension theorem and the minimum-selector constructions have not yet been connected by a controlled cubic source presentation.
-
-Earlier nonbig-support, canonical-normalization, weighted-residue, irregular-cover, numerical-surface, and dynamic bounds remain in force in their stated scope. Direct Hodge routes remain relevant because birational and movable-volume boundedness are stronger than the original target. The [continuation record](../work/continuation.md) preserves the active handoff.
+Further progress must control an invariant that survives return to the source: an absolute Chern or Hodge bound, a successful field replacement, a controlled operation at a genuinely contracted source prime, or an actual endpoint available in the relevant graded stratum. The new source feedback and direct bounded sectors narrow this problem substantially, but they do not decide the unrestricted proposition.

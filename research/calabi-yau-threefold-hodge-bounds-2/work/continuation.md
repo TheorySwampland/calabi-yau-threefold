@@ -1,84 +1,67 @@
 # Continuation record
 
-Date: 2026-10-28. This core-focused batch started from d178348. ENTRY.md was reread in full. The unrestricted uniform Hodge-bound proposition remains unresolved and active; all new deductions await separate mathematical review.
+Date: 2026-10-28. This batch started from 7e68658. ENTRY.md was reread in full. The unrestricted uniform Hodge-bound proposition remains unresolved and active. New deductions await separate mathematical review.
 
-Read [result.md](../output/result.md) for the current concise outcome and [core-route.md](core-route.md) for this batch's exact scope. [production-route.md](production-route.md) and [residual-route.md](residual-route.md) retain prior valid results. The supplied papers remain directly adopted under [input authority](../input/README.md); unchanged proofs were not independently audited.
+Read [result.md](../output/result.md) for the outcome and [feedback-route.md](feedback-route.md) for detailed scope. The [core](core-route.md), [production](production-route.md), and [residual](residual-route.md) records retain earlier valid results. Supplied papers remain directly adopted under [input authority](../input/README.md); unchanged proofs were not independently audited.
 
-## Strongest current production
+## Strongest current result
 
-* [selector-volume-deficit.md](selector-volume-deficit.md): for an actual integral nef-big minimum outside the fibred smooth flop class, $V=H^3\ge160000$ produces a connected pencil with trace $H$ and $0<v<10V^{3/4}$. Freeness is unnecessary. Set $m=\lfloor V^{1/4}\rfloor$ and $N=\lfloor(V-12)/(m(m+1)(m+2))\rfloor$; the sharper bound is $v\le V-mN(m-2)^2$, with $\tau\le2/m$.
-* [minimum-degree-production.md](minimum-degree-production.md): in the same general nef-minimum range, either the Hodge sum is at most $42$ or an actual map to $\mathbf P^3$ has degree at most $10V^{3/4}$. Its point count uses $V-36$, supplying at least six high-jet sections. The surface alternative uses the inherited arbitrary-six-section theorem, not a quadric relation. No extraction or normal-closure control is obtained.
-* The positivity dependencies are essential: the inherited covering-family theorem gives $V\le27(HC)^3$, moving surfaces give $H^2S\ge V$, and common very-general degree floors then satisfy Ein–Küchle–Lazarsfeld and finite-$N$ Küchle positivity. A divisor/span floor alone would not suffice. No Nagata-type assumption or higher-jet generation is used. The inherited theorem retains its prior evidence status.
-* [zero-irregularity-cubic-centre.md](zero-irregularity-cubic-centre.md): a cubic RC presentation is uniformly bounded when its reduced double branch is smooth off disjoint ordinary curves, one blowup has smooth strict branch with transverse finite étale direction covers, every multiplicity-at-least-three centre is rational, and multiplicity-two centres may have arbitrary genus. All multiplicities turn out even. Negative normal-bundle jet vanishing forces every global normal-cover pluriform to extend, so $R(Z,\omega_Z)=R(L)$ despite local non-klt singularities. A small-boundary MMP gives a nonextracting projective canonical $K$-trivial source model finite over the RC quotient. The proof is entirely projective, has no irregularity hypothesis, and bounds source Hodge/birational type and closure volume.
-* [free-selector-production.md](free-selector-production.md): for a free nonfibred minimum with $0\le c_2H\le2V$ and $n=h^0(H)-3\ge241$, total generic divisorial normalization-defect length is at most nine and each generic scheme fibre has length at most ten, including nilpotents. The underlying normalization is birational; these lengths are not RC-map degrees. Support degrees, curve/point defects, and the normal endpoint remain.
-* [zero-irregularity-trace.md](zero-irregularity-trace.md): the invisible $\mathcal O(1)$ terms survive relative canonical trace and count actual generic-surface canonical forms. A separate bounded sector requires general-type $L$, complete canonical image a curve, and a Gorenstein terminal minimal model: $p_g(L)=2,3$ gives closure volume at most $64,128$ and actual generic source-surface volume at most $256,144$, respectively. The standard pencil is not the complete-image hypothesis; the finite double normalization's Gorenstein property is not the minimal-model hypothesis.
+* For an actual nef-big minimum $H$ outside the fibred smooth flop class, write $V=H^3$ and $c=c_2H$. The reserve-186 adjoint jet system gives $c+12j<32V^{3/4}-332$ for $V\ge20^4$, outside Hodge-$42$ and bounded quadratic-quotient alternatives. Thus every fixed positive ratio $c\ge\varepsilon V$ is Hodge bounded, and every escaping sequence has $c/V\to0$. Its full negative cone tangent vanishes once $V\ge256^4$.
+* Independently, the reserve-36 complete jet kernel gives $c+12j<48V^{3/4}-36$ and an actual RC-map degree below $4V^{3/4}$ for $V\ge27^4$, with only the Hodge-$42$ alternative. The two systems have different $j$. The full reduced branch/extraction union has degree at most $40V^{3/4}$; all residual base valuations are included.
+* The adjoint space $A=H^0(H\otimes\mathcal J(\mathfrak b))$ contains the complete jet space and defines an actual global canonical-image field $R\supset K_{\rm jet}$ with $[\mathbf C(X):R]\le9$. Degrees five through nine have uniruled target, hence RC in the finite-fundamental-group residual class. Degree one remains possible; the other low-degree image conditions are not automatically supplied.
+* Actual Picard-one minima with standard Artinian reduction and reducible inverse quartic are uniformly Hodge bounded. Either Hodge sum is at most $42$, $V<120^4$, or $54\le c\le90$; the last case gives Hodge sum at most $271$ without a volume bound. Standard Artinian generation implies full-ring generation and actual very ampleness.
+* The explicit full-image symmetry test constructs a field of index one or three. Properness gives a regular cubic quotient and Hodge boundedness without canonical upper normalization. It requires invariance of the entire actual dualizing-image ideal, not just the universal conic equation.
 
-The new sublinear estimates are actual constructions, but not a smaller integral source class or a uniform absolute degree. The pencil trace remains $H$. The earlier free birational/atomic triple-point estimate remains valid for $h^0(H)\ge12$; it is superseded as the high-volume headline by the general nef theorem.
+## Exact surviving obstruction
 
-## Exact surviving core
+Every complete relative $n$-canonical system of a connected pencil with trace $D$ has moving source trace exactly $2nD$. Thus the small relative-canonical image of the minimum pencil still traces $2nH$. The normalized small jet ring is already normal, and the full source ring is not finite over it; its projective model retains a nonzero canonical extraction divisor. An intrinsic nonbig repair of the selected field requires a genuinely contracted source prime with the stated high-span curve image.
 
-The constructed source-minimum pencil and the cubic canonical-orbit pencil have not been identified. The latter is explicitly $\langle g_0^2,b\rangle\subset H^0(X,2N)$ after common divisors are removed; its trace has no controlled comparison with the minimum $H$. A general free birational $H$-section has birational complete canonical map, so cubic/quartic orbit-fibre assumptions cannot be transplanted to it.
+Actual generated pencils realize the critical recovery cost, but no unbounded minimum-CY family is constructed. They do not refute every possible additional reverse estimate below exponent $4/3$. By contrast, cube-one blowups obtained from arbitrary growing free multiples on a fixed source do disprove uniform generically finite generation from nef cube alone.
 
-The central cover remainder includes ample branch on Picard-one sources with point or nonordinary defects. For ample $N$,
-$q(L)=h^1(X,N\otimes(\mathcal O_X/\mathcal J(X,B/2)))$; a zero-dimensional non-klt defect already has $q(L)=0$. That condition does not supply branch-response surjectivity or bound the local correction.
+Regularizing the point blowup by an ample free multiple and finite projection gives an actual family with intrinsic extraction dimension three; generic source normalizations are non-lc at the selected points. This does not exclude the original maps with nonfinite graph geometry.
 
-The free/no-Francia endpoint with $\lambda=\delta$, normal first-image endpoint, uncontrolled relative canonical ranks, and fixed-cover reduced-zero parity tie remain. Neither the sublinear degree nor the nine-defect theorem bounds these automatically.
+## Fixed graded stratum
 
-## New obstruction handoff
+For the actual Hilbert vector $(1,a,b,a,1)$, $b=4a+22-c/2$. If $a\ge70$, $b>3a-2$, and $c>90$, its entire concise-quartic stratum has no reducible form. Standard Picard-one sources escaping the established Hodge bounds eventually enter this range. Do not seek a reducible quartic there by a fixed-Hilbert-vector deformation.
 
-| Route | Exact outcome and limit |
+Full graded multiplication tables do give actual flat projective Gorenstein families. The exact reduction obstruction $\delta:T^1(A)_0\to T^2(R/S,S_+R)_0$ controls lifting; $\delta=0$ gives local actual lifting through the smooth source. Its universal vanishing and another suitable endpoint are unproved. This degree-zero route is distinct from negative full-cone tangents.
+
+## Other new route
+
+* Ordinary cubic branch points: under the nonempty finite ordinary non-klt point hypothesis, the corrected adjoint on their blowup cannot be ample. In the nef-big even-point case an orbit gives a source divisor birational to a double plane. Ample normal rational-singularity divisors yield an actual quadratic RC replacement, so a Picard-one minimum-cubic source must retain a nonnormal or nonrational defect. Arbitrary nonordinary points remain outside the theorem.
+* Fixed-resolution cubic morphism families preserve their embedded lower field. Preserving the general projection surface field also forbids a distinct cubic replacement; special residual-pencil constructions have their separate genus and half-canonical hypotheses.
+* The actual lowered-order jet pencil has reduced base $b_1<50V^{3/4}$. Its original-base mixed-Hodge correction splits off under source trace; later Jacobians and trace-surviving conductor/intersection cohomology are not bounded.
+* Normal canonical central fibres in smooth total space satisfy $\kappa_{\rm BCOV}\ge-2h^{2,1}/3$, including singular curves and enhancement points. The aggregate node allowance is explicit but still depends on Hodge numbers and base complexity. Reducible dlt or singular-total boundary needs an actual comparison.
+* Normalized positivity does not imply Ricci-flat diameter or noncollapse: a fixed-minimum quintic degeneration disproves that implication with constant Hodge numbers. Controlled deformation representatives remain possible but unproduced. Point packing also has zero logarithmic discriminant charge; its semiample adjoint restores the original source trace.
+
+## Frozen author manifest
+
+These nineteen mathematical paths are final for this batch:
+
+| Route | Path |
 | --- | --- |
-| [Parity tie](parity-tie-production.md) | A fixed quadratic cover with reduced zero/pole members in one atomic class supplies only $cf$ or $c/f$ as same-class reduced-pole representatives. In Picard one this exhausts minimum-volume representatives even with torsion. Anti-invariant forms and the fixed $S_3^2$ frame do not produce another minimum selector or cubic target. A genuinely new extension/frame is not excluded. |
-| [Ratio degree](complete-system-untwisting.md) | For a supplied actual generic-curve quotient, the candidate section-ratio degree is the full weighted horizontal pole sum. Better source contact can increase this degree. Quotient existence and horizontality are not produced from a bad valuation. |
-| [Intermediate family](cubic-map-family-production.md), [branch obstruction](cubic-branch-obstruction-space.md) | The stated projective Q-Gorenstein smoothing of an integral intermediate source already forces it nonextracting and canonical. This is not an obstruction to arbitrary upper-closure deformation. Exact Atiyah/log-tangent and actual-cubic compatibility obstructions remain; no lower bound for the actual response rank is supplied. |
-| [Static Chern](static-chern-production.md) | In rank one, $0<m<k$ gives $H^0(X,mH)\simeq H^0(S,mH|_S)$ for $S\equiv kH$, including torsion and nonsmooth $S$. There is no negative-Chern section surplus along that single numerical ray. |
-| [Non-cone endpoint](non-cone-endpoint-production.md) | Effective generalized log-CY birational endpoint data force zero boundary and canonical $K=0$, hence the original model in Picard one. The two-scalar trace-algebra deformation is associative only on the isotrivial rescaling locus; its special fibre is nonreduced. Conductor-bearing slc components cannot retain a dominating smooth $K$-trivial source component. Arbitrary tensor deformation and source-changing gluing remain outside these obstructions. |
-| [Non-toroidal completion](non-toroidal-completion.md) | $\beta_{\rm top}=0$ and nonzero BCOV slope exclude every potential smooth projective semistable SNC Kulikov model, including finite-base-change and generic birational variants. Nontrivial smooth-total-space nodal germs give an entire counterclass. Thus universal dlt-to-SNC-Kulikov/toroidal production is false, not merely unproved. Direct positive nodal charge, mixed nodal/Kulikov completions, and the strict-toroidal theorem remain valid. |
+| Complete-kernel feedback | [normal-selector-feedback.md](normal-selector-feedback.md) |
+| Adjoint canonical field | [jet-surface-canonical-field.md](jet-surface-canonical-field.md), [jet-adjoint-section-field.md](jet-adjoint-section-field.md) |
+| Apolar source and actual lift | [apolar-selector-geometry.md](apolar-selector-geometry.md), [graded-endpoint-production.md](graded-endpoint-production.md) |
+| Full extraction | [high-jet-extraction.md](high-jet-extraction.md) |
+| Source recovery and iteration | [crepant-volume-recovery.md](crepant-volume-recovery.md), [iterated-degree-production.md](iterated-degree-production.md), [local-positivity-feedback.md](local-positivity-feedback.md) |
+| Actual finite-map family | [jet-map-family-production.md](jet-map-family-production.md), [jet-projection-branch-defect.md](jet-projection-branch-defect.md) |
+| Original-base Hodge trace | [jet-pencil-hodge-trace.md](jet-pencil-hodge-trace.md) |
+| Canonical boundary charge | [non-toroidal-charge-control.md](non-toroidal-charge-control.md), [canonical-vanishing-charge.md](canonical-vanishing-charge.md) |
+| Metric bridge | [normalized-positivity-hodge.md](normalized-positivity-hodge.md) |
+| Cubic point gate | [cubic-point-production.md](cubic-point-production.md) |
+| Fixed-field variation | [ample-branch-field-production.md](ample-branch-field-production.md), [ample-branch-map-variation.md](ample-branch-map-variation.md) |
+| New cubic promotion | [new-frame-cubic-production.md](new-frame-cubic-production.md) |
 
-The general Moishezon canonical-ring criterion in [nonklt-field-change.md](nonklt-field-change.md) and certificate in [nonklt-adjoint-contraction.md](nonklt-adjoint-contraction.md) globalize an actual supplied small source modification. The rational-centre theorem does not depend on projectivity of analytic flops; its principal argument already stays projective.
-
-[low-degree-surface-field.md](low-degree-surface-field.md) and [low-degree-generic-map-descent.md](low-degree-generic-map-descent.md) give conditional cyclic-cubic character descent and a free-canonical cyclic-quartic alternative: descent or generic volume at most eighteen. The required geometric Galois/uniruled image is not supplied universally. Klein-four twists and non-Galois generic cubic images retain their stated gaps.
-
-No independent direct-Hochschild or generator-algebra bound was produced. The compactification search also supplied no uniform Hodge degree, boundary degree, or family-lifting cover. Repeated known gaps were not assigned extra notes.
+The three synthesis paths are [result.md](../output/result.md), this continuation, and [feedback-route.md](feedback-route.md). Earlier phase records were preserved. No commit was made by the synthesis helper.
 
 ## Next priority
 
-1. Convert the selected relative-canonical image degree or actual RC-map degree into a genuinely smaller integral source volume, or control the new map's extraction/normalization. The degree is now sublinear in $V$, but still unbounded.
-2. Obtain an actual controlled relation between the source-minimum system and the cubic presentation, rather than identify their distinct pencils formally.
-3. Address ample-branch point/nonordinary defects on finite-automorphism, especially Picard-one, sources; escape the fixed-cover parity tie or control the remaining $\lambda=\delta$ source.
-4. Keep direct Hodge estimates open: birational and movable-volume boundedness are stronger than the target. Qualitative boundedness in $v$ or iteration on unchanged $H$ is not a new step.
-5. Treat non-toroidal boundary charge or select an adequate completion directly. Universal smooth SNC Kulikov replacement is no longer an available strategy.
-
-## Frozen batch manifest
-
-The author mathematics is final in these seventeen paths:
-
-* [complete-system-untwisting.md](complete-system-untwisting.md)
-* [cubic-branch-obstruction-space.md](cubic-branch-obstruction-space.md)
-* [cubic-map-family-production.md](cubic-map-family-production.md)
-* [cubic-resolvent-geometry.md](cubic-resolvent-geometry.md)
-* [free-selector-production.md](free-selector-production.md)
-* [low-degree-generic-map-descent.md](low-degree-generic-map-descent.md)
-* [low-degree-surface-field.md](low-degree-surface-field.md)
-* [minimum-degree-production.md](minimum-degree-production.md)
-* [non-cone-endpoint-production.md](non-cone-endpoint-production.md)
-* [non-toroidal-completion.md](non-toroidal-completion.md)
-* [nonklt-adjoint-contraction.md](nonklt-adjoint-contraction.md)
-* [nonklt-field-change.md](nonklt-field-change.md)
-* [parity-tie-production.md](parity-tie-production.md)
-* [selector-volume-deficit.md](selector-volume-deficit.md)
-* [static-chern-production.md](static-chern-production.md)
-* [zero-irregularity-cubic-centre.md](zero-irregularity-cubic-centre.md)
-* [zero-irregularity-trace.md](zero-irregularity-trace.md)
-
-The cubic-resolvent note has one intentional correction: for $C_3$ inertia, the decomposition group is also $C_3$ and the residue degree is one, replacing the earlier possibility of two. The valuation formula and other recorded results were not changed.
-
-The synthesis paths are [result.md](../output/result.md), this continuation, and [core-route.md](core-route.md). Earlier phase records were preserved. No commit was made by the synthesis helper.
+1. Use the actual canonical subfield or full-image symmetry test to control the remaining source, rather than reapply a sublinear construction to unchanged $H$.
+2. Address irreducible or nonstandard actual inverse forms, or another endpoint available in the actual Hilbert stratum. The forbidden reducible target above is not a pending lifting task.
+3. Control the required contracted source prime or the remaining ordinary/nonordinary branch defect, retaining its nonnormal and nonrational possibilities.
+4. Pursue direct Hodge control through trace-surviving cohomology, an aggregate boundary estimate that actually absorbs its unknown terms, or a controlled deformation representative for the metric route.
 
 ## Authority and workspace
 
-Owner authorized at most thirty-two concurrent agents and three levels including root. This batch involved fourteen mathematical leads, at most one active specialist child per lead, root, and synthesis: thirty distinct participants. No claim is made that every slot was simultaneously active.
-
-Write only within this unit and temporary directories. Authorized prior-unit and research-cache inputs are read-only. Other units may have concurrent edits or commits; stage only the exact intended current-unit paths. Do not read AGENTS2.md or modify AGENTS.md. No further source audit is required for this handoff.
-
-After interruption, reread ENTRY.md in full before continuing. The original research goal remains active and is not marked complete by this batch.
+Owner authorized at most thirty-two concurrent agents and three levels including root. Write only within this unit and temporary directories; authorized predecessor and research-cache inputs are read-only. Do not read AGENTS2.md or modify AGENTS.md. Other units may have concurrent edits or commits: stage only the exact intended current-unit paths. Root retains commit and synchronization ownership; the volume lead owns the aggregate structural check. After interruption, reread ENTRY.md in full before continuing.
