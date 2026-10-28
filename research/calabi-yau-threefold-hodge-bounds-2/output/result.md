@@ -1,107 +1,117 @@
-# Closing conductor branches and controlling residual geometry
+# Model production and Hodge control
 
-Date: 2026-10-28. Batch baseline: `609cf17`. **The unrestricted Hodge-bound proposition remains unresolved, and the goal is active.** This batch closes the singular two-generator surface defect and every proper output of the stated smooth line-conductor projection. It also produces an actual partial jet-field change, an exact common Cartier quotient, and a canonical-divisor comparison absorbing one class of zero-boundary branch. New deductions await separate mathematical review. No unbounded-Hodge projective Calabi–Yau family has been constructed.
-
-Owner's historical quota pause was completed and superseded by the renewed exploration instruction.
+Date: 2026-10-28. Batch baseline: b151f8f. **The unrestricted Hodge-bound proposition remains unresolved, and the goal is active.** This batch gives a sublinear estimate for the full Hodge sum in terms of the actual minimum volume. It also constructs new effective cubic boundaries, finite-field and point-model changes, and polarization transfers across singular transitions, while proving that several retained point-repair procedures cannot work. New deductions await separate mathematical review. No unbounded-Hodge strict projective Calabi–Yau family has been constructed.
 
 ## Target and record
 
-The target is an absolute bound for $h^{1,1}(X)+h^{2,1}(X)$ on smooth connected complex projective threefolds with $K_X\simeq\mathcal O_X$ and $H^1(X,\mathcal O_X)=H^2(X,\mathcal O_X)=0$.
+The target is one absolute bound for $h^{1,1}(X)+h^{2,1}(X)$ on every smooth connected complex projective threefold with $K_X\simeq\mathcal O_X$ and $H^1(X,\mathcal O_X)=H^2(X,\mathcal O_X)=0$. No auxiliary polarization, fibration or degree bound is an input.
 
-[ENTRY.md](../ENTRY.md) and [input authority](../input/README.md) govern the work. [residual-production-route.md](../work/residual-production-route.md) contains the detailed synthesis and eighteen-note manifest; [continuation.md](../work/continuation.md) gives the resume boundary. The preceding [production synthesis](../work/production-geometry-route.md) retains the earlier bounded endpoint sectors and constructions.
+[ENTRY.md](../ENTRY.md) and [input authority](../input/README.md) govern the work. [model-production-route.md](../work/model-production-route.md) contains this batch's detailed synthesis, exceptional-charge lemma and eighteen-note mathematical manifest. [continuation.md](../work/continuation.md) records the resume boundary; the preceding [residual synthesis](../work/residual-production-route.md) retains the earlier completed sectors. Owner's historical quota pause was fulfilled and superseded by the renewed exploration instruction.
 
-## Two conductor branches are closed
+## A sublinear bound for the full Hodge sum
 
-[The singular-conductor theorem](../work/singular-conductor-production.md) excludes the remaining rational normal scroll cone on the isolated terminal Gorenstein small ample model. The **actual** two-generator module determines the full inverse-conductor algebra; its embedding dimension is at least $t\ge119$, while the ambient terminal hypersurface has embedding dimension at most four.
-
-Combined with the existing smooth-scroll genus-one fibration, this proves:
+For the actual high-volume residual nef minimum, outside the inherited Hodge-sum-$42$ alternative and with $V=H^3\ge168^4$, [the positive-Hodge theorem and its new corollary](../work/positive-hodge-production.md#full-hodge-sum-corollary-on-the-same-model) prove
 $$
-\boxed{g=2\ \Longrightarrow\ \text{the complete first image is normal in codimension one}}
+\boxed{h^{1,1}(X)+h^{2,1}(X)
+<36\,243\,581\,184\,V^{3/4}.}
 $$
-in the remaining nonfibred small-model sector, at arbitrary Picard rank. The source is the actual free minimum with $V\ge730$ and $0\le c_2H\le2V$. Curve, point and affine-vertex defects and $g\ge3$ remain; neither $S_2$ nor full normality follows.
+The construction first gives $h^{1,1}(X)<18\,121\,789\,440\,V^{3/4}$. An actual smooth surface and perverse weak Lefschetz retain every source class, including non-Cartier source classes on the small target; a mod-two isotropic argument needs no torsion-free hypothesis. The already established inequality $e(X)+96c_2(X)H\ge0$ then controls $h^{2,1}$ on the **same model and polarization**. No middle-cohomology injection or optional October premise is used.
 
-[The conductor-field theorem](../work/conductor-field-production.md) closes every **proper** outcome $e>1$ of the actual degree-at-most-four line-conductor projection, within its exact scope: smooth $X$, smooth elliptic full inverse conductor $D$, ample free minimum with $V=H^3\ge730$, $\rho(X)=1$, and one primitive quadratic generator.
+The sharper formula retains the point correction $-2N-57\,026$. This proves that the Hodge sum divided by $V$ tends to zero along any hypothetical residual sequence with $V\to\infty$. No uniform bound for the minimum volume has been proved, and no new numerical constant is assigned to the lower-volume alternatives. The displayed estimate is therefore not an absolute Hodge bound.
 
-Every proper output is uniruled. In the finite-fundamental-group remainder it is RC, so the established full extraction-support calculation $\kappa_{\rm exc}=0$ gives a uniform Hodge bound. Infinite fundamental group was already bounded. **Only $e=1$ remains in this source sector.** Properness is not forced, and this closure is not transferred to a nonample selector, singular conductor or higher Picard rank.
+## An effective cubic sector and two further bounded sectors
 
-## An actual partial deletion improves the canonical-field alternatives
-
-[Deleting twenty prescribed points](../work/elliptic-excess-production.md) from the current one-fewer-point construction, retaining the full multiplier ideal and choosing a new general pencil, gives
+[The trace-division construction](../work/cubic-effectivity-production.md) improves the actual cubic residual boundary using the common divisorial zero of its finite-duality trace functional:
 $$
-0<v<29V^{3/4},\qquad v<8p_g-16,\qquad
-R_{\rm old}\subseteq R_{\rm new}\subseteq F,\qquad
-d_{\rm new}\mid d_{\rm old}.
+q^*B\le Z,\qquad C^*=C+B,\qquad
+Z^*=Z-q^*B\ge0,\qquad \Lambda^*=\Lambda+B.
 $$
-The [companion](../work/jet-adjoint-excess-control.md) uses twenty-one deletions from the older reserve-$186$ count.
+It preserves the $1/3$-sub-lc bound and exceptional rigidity. Every three-cycle coefficient becomes positive. If each remaining negative prime has no sheet represented on the original source, raising its coefficient to zero and running the good MMP produces an actual effective norm boundary $\Gamma_0\ge0$. General effectivity is still open; the external mixed profiles survive the local trace constraints.
 
-An old quartic field becomes $F$, becomes quadratic with $V<256^4$, or remains the **same field** with a newly produced ruled geometric generic canonical image. An old cubic field is unchanged or becomes $F$; its fixed-divisor problem can persist. A ruled generic image is not asserted to give a bounded rational target.
-
-The distinction from deleting everything is essential: **the complete $|H|$ map is already birational for the actual residual minimum with $V\ge730$**. Its full adjoint field is $F$. The new result is the finite partial operation, not a proper-field construction from the complete system.
-
-## A common quotient preserves the original Cartier polarization
-
-In the separate standard graded Picard-one Noether-frame sector with finite fundamental group, [the common-quotient theorem](../work/common-quotient-production.md) proves that an invariant quartic selector generates exactly
+[Reverse type B](../work/reverse-branch-production.md) is now identified exactly by source curves with
 $$
-K_P=\mathbf C(Y)^{\Gamma_P}.
+\operatorname{ord}_C b=2\operatorname{ord}_C s+3
 $$
-The actual map $X=Y/\Pi\to T_P=Y/\Gamma_P$ is finite quasi-étale, and an ample Cartier $A_P$ satisfies $q_P^*A_P=H$. The target is canonical Cartier-$K=0$, has Cartier Picard rank one and a smooth crepant model.
+in the actual double-cover data $y^2=b$ and anti-invariant section $s$. Even generic multiplicity along every branch singular curve excludes it. With ample half-branch bundle, the stated global contact criterion also excludes it for reduced transverse multiplicities $2,3,5$, or the specified coprime branch/section jets. Combined with an effective model, these criteria give uniform source Hodge bounds through the earlier type-A absorption theorem. Ordinary quadruple contact and higher common-tangent contact remain.
 
-A bound for the **actual inherited** cube $w=A_P^3$ bounds the source without any input covering-degree bound:
+[The split quartic-cover construction](../work/subfield-replacement-production.md) closes another exact sector: a finite complete canonical quartic cover, exact canonical pullback, geometrically split algebra, smooth minimal-degree scroll target, $q=0$ and $p_g\ge30$. Normality forces scroll invariant at most two and produces a normal quadratic subalgebra over the original pencil field. The resulting **actual degree-two RC quotient of the original source** gives the inherited Hodge bound. In the current retained jet setting, its involution fixes the actual adjoint field and gives the sharper $V<256^4$. The general residual quartic image is not proved to satisfy these geometric hypotheses.
+
+[The common-defect theorem](../work/common-defect-production.md) retains the actual finite common quotient and original Cartier class. A nonbirational projection from any actual subspace containing the original four-frame and of bounded codimension $k$ bounds the inherited cube $w$, its degree-one normalization defect $g_P$, and the source Hodge numbers in terms of $k$. The projection is automatically finite, of degree at most $6(k+4)$. The original source minimum cancels the preceding covering degree in the RC branch; the nonuniruled character calculation gives $w\le12(k+1)$. Complete and codimension-one nonbirational images must be RC. No such useful projection is produced for every high-defect source.
+
+## Actual conductor geometry and its remaining base condition
+
+For the specified three-generator incidence of constant kernel rank one on the whole parameter plane, [the higher-conductor theorem](../work/higher-conductor-production.md) produces an actual nef-big Cartier divisor and a nonempty simultaneous contraction of prime divisors to points, away from the conductor. This excludes that sector in Picard rank one.
+
+The [new synthesis lemma](../work/model-production-route.md#a-three-generator-conductor-forces-positive-exceptional-charge) further proves that one actual point-exceptional prime satisfies
 $$
-\deg(q)\,|\pi_1(X)|=|\pi_1(T_{\rm reg})|
+\boxed{c_2(X^+)E>2(H^+)^2E.}
 $$
-is uniformly bounded through polarized target boundedness and finite topological types. For the actual degree-one normalization correction,
+It uses the kernel of cup product with the produced nef divisor and the negativity lemma. No primitivity, smoothing, inventory bound or minimum-volume descent follows automatically.
+
+In the separate smooth Picard-one birational line-conductor case, [the scheme-fibre theorem](../work/conductor-base-production.md) classifies every full small fibre as a reduced line, smooth conic, two transverse lines, or planar double line, with no embedded points. A reduced canonical-degree-one fibre has intrinsic inverse-canonical ideal $(x,t^n)$; actual local algebraic contractions realize arbitrary $n$. Thus reduced fibres do not imply a reduced base ideal.
+
+If all nontrivial fibres are reduced degree-one lines and the **whole global** anticanonical base ideal equals the intrinsic relative ideal, smooth principalization gives an actual admissible pair
 $$
-g_P=h^0(T_P,A_P)-4,\qquad
-\boxed{g_P+1\le w\le6(g_P+4).}
+L^3=V-6,\qquad (L-K)^3=V-24,\qquad
+L-K\text{ free and big},\qquad \sum n_i\le8.
 $$
-Thus bounded $g_P$ suffices; $g_P=0$ gives $w\le24$.
+That global equality, the second-jet rank and the other fibre ideals remain open. Generation of the canonical module does not generate its dual.
 
-The quotient is proper exactly when $\Gamma_P>\Pi$. Neither extra symmetry nor bounded $g_P$ is universally produced. Same-frame chains collapse to one finite map; a smaller minimum chosen on another crepant model does not bound this inherited cube.
-
-## Type A is absorbed; reverse Type B and effectivity remain
-
-[The effective-boundary comparison](../work/effective-boundary-production.md) starts with an **already effective** residual $\Lambda$ and its good log MMP. Zero transposition components have two source-discrepancy orientations:
-
-* Type A: $(A_{\rm unram},A_{\rm ram})=(1,2)$, with conjugate-form orders $(1,1,1)$.
-* Type B: $(2,1)$, with orders $(3,0,0)$.
-
-On the finite normal closure, write $K_Y\sim_{\mathbf Q}E_A+E_B+T_+$, where $T_+$ lies over positively marked support. The cubic alternating product of the three source forms vanishes at least four times along $E_A$, giving
+[The second-conductor subsystem](../work/conductor-selector-production.md) nevertheless gives an actual field without a base-generation hypothesis:
 $$
-\boxed{4(E_B+T_+)-K_Y\sim_{\mathbf Q}\text{an effective divisor}.}
+U_2=H^0(X,\mathcal I_D^2(H)),\qquad
+1\le[F:K_2]\le6
 $$
-This removes the entire type-A contribution from the canonical-volume budget without contracting or marking it. If reverse type B is absent or separately bounded, the normalized-cover theorem gives source Hodge boundedness.
+outside the Hodge-sum-$42$ alternative. All base corrections are retained. Rank at least four, scalar nontrivial two-torsion normal bundle, and generic normality of the **total image** along the exceptional surface force properness. Those conditions are not universal, and a proper second field has no new RC or extraction bound here.
 
-The known three-form algebra cannot give the same absorption at type B: some valuation has vanishing at most the polynomial's canonical degree. Additional canonical generators are not excluded. An intrinsic rational pencil locates the remaining type-B pole divisor but does not bound it. **General effectivity of $\Lambda$ is still unproduced.**
+## A new point model and two impossible retained repairs
 
-[The ruled-branch operation](../work/ruled-branch-production.md) splits the source branch into zero and positive parts $B_0+B_+$ and produces
+[The point-replacement construction](../work/point-model-replacement.md) first moves an admissible weighted configuration to very general points. For maximum weight $M$ and $V\ge8M^3$, it replaces all old points by
 $$
-B_+\sim B_0+2A,\qquad N\sim B_+-A,\qquad A\ge0.
+m=\lfloor V/M^3\rfloor-3
 $$
-If $B_+$ is nonbig, its movable pencil gives a bounded fibred source. On the same effective normal-crossing target, the direct-zero support is separated from other branch and has Iitaka dimension at most one. If this support is nonempty and disjoint from $\operatorname{Supp}C$, an actual program contracts it or produces a fibration with normal-closure Kodaira dimension one. That incidence condition is not automatic; reverse type B remains in the contraction alternative.
-
-The preceding necessity of nonzero horizontal $q_*Z$ in the actual cubic nonruled sector remains valid. Type-A absorption permits that excess; it does not restore the empty zero-excess gate.
-
-## Adjoint operations now have explicit endpoints and obstructions
-
-[The first-wall theorem](../work/adjoint-wall-production.md) uses the actual pencil with $A^2S\le35$. At an attained minimum with $A^3>1330$, nefness of $M=A-S$ makes that pencil free and forces the first $K+M$-negative contraction to be a **smooth curve blowdown**. It preserves integral nef-big $M_1$ and the smaller adjoint section volume, but the pushed original adjoint is negative on the new $M_1$-null centre. The [small crepant-wall construction](../work/adjoint-crepant-wall.md) gives actual projective contractions and finite smooth relative flops; global nefness remains a separate requirement.
-
-[The point repair](../work/positive-charge-repair.md) handles the stated generated E3/E4/E5 endpoints without generation of twice the target adjoint. It preserves integrality and subtracts $s_5/2$ from the target adjoint cube. Finite fibres, the nef target adjoint and the simultaneous point-ideal condition remain necessary. An attached null curve can obstruct exactly that finite-fibre condition.
-
-[The primitive midpoint](../work/primitive-adjoint-production.md) is a genuinely smaller generated nef-big integral class. If $J=\sum r_i^2\le\omega=A^3\le728$, then $L^3<5096$. Otherwise its second adjoint is not pseudoeffective, so a smooth repair must discard an original canonical plane. Nef indecomposability is already automatic in the primitive Picard-one point sector.
-
-[The overlap theorem](../work/overlapping-centre-production.md) excludes every admissible smooth dominating refinement supported over the original packed points with unchanged trace:
+new points of weight $M$. Both new integral nef-big conditions hold. It lowers the adjoint objective exactly when
 $$
-\delta_{\rm final}\ge\delta_{\rm initial}>3V^{3/4}.
+m(M-2)^3>\sum_i(r_i-2)^3.
 $$
-No intermediate nefness or disjointness is needed. Crossing curves, a changed trace or a nondominating model remains necessary.
+The resulting distribution inequality constrains attained minima, but does not exclude every equal-weight or small-$V/M^3$ configuration.
 
-## Remaining global charge and selection
+For arbitrary overlapping blowup chains with unchanged source trace, [the crossing-curve theorem](../work/crossing-centre-production.md) shows that a source curve through a packed point with $H^1(C,\mathcal O_C(H))\ne0$ has $HC\ge V/4$ and receives only zero extraction weights. A nonzero-weight crossing centre must therefore have $HC<V/4$ and vanishing $H^1$. This does not eliminate zero-weight steps or produce a new descent.
 
-[An actual common-section configuration of at least three $\mathbb F_1$ divisors](../work/residual-resolution-production.md) produces a projective flop to disjoint planes and a simultaneous nef Chern correction. Its count is still $O(V^{1/4})$, and arbitrary rational-base configurations are not forced into this form. [The positive-orbifold denominator theorem](../work/orbifold-positive-charge.md) gives a discrete gap only after one endpoint Chern pairing is separately controlled; it does not bound the whole residual inventory.
+[Finite adjoint continuation](../work/adjoint-continuation-production.md), with [the null-incidence proof](../work/adjoint-null-incidence.md), now reaches an actual singular E3/E4/E5 endpoint under the stated large-cube hypothesis. Its complete pencil forces an external $M$-null curve meeting the exceptional surface:
+$$
+(kM-tE)C<0\qquad(k,t>0).
+$$
+Thus the isolated-point repair fails for **every multiple** of this retained class; this is a proved obstruction, not merely missing generation.
 
-[The deformation theorem](../work/transition-polarization-production.md), with [its spectrum companion](../work/transition-cone-specialization.md), shows that smooth deformation and flops cannot create a cheaper numerical minimum. In the atomic low-Chern sector they cannot create an ample minimum of that same pair if none existed on a prior flop model. This gives no comparison across a singular transition.
+For the actual birational conductor ring, [canonical endpoint rigidity](../work/generated-endpoint-production.md) likewise forces every terminal nef positive-adjoint model over the same generated target back to the original $W$. No terminal model has a finite fibre over its defective point. The Francia candidate has numerical cube $V-1$ but unchanged full section ring and volume $V$, with negative degree on an attached curve. A different class or a repair of the full base configuration is still required.
 
-[The fixed-field test](../work/branch-degree-production.md) uses one fixed small-volume smooth quintic with $e=13377$ and $\beta_{\min}=53606>4e$, despite global minimization over Cremona coordinates. The same source admits an **incomparable** degree-five subfield with branch degree twenty. This is actual subfield replacement, not reparametrization. It refutes universal descent to zero extraction within a fixed field, not a uniform selected-branch bound or the strict Hodge proposition.
+## Rational field production retains the old branch cost
 
-The remaining main constructions are effective $\Lambda$ and reverse type-B control, the birational line-conductor branch, lower-dimensional and higher-generator defects, bounded inherited quotient data, positive-charge adjoint repair and the positive-orbifold-Chern residual inventory. The optional October middle-Hodge premise remains unadopted and unused.
+[The retained quartic field](../work/ruled-target-production.md), with [descent over the actual pencil field](../work/ruled-rational-surface-descent.md), now contains a rational subfield of source degree four or eight, preserving the pencil coordinate. A conic projection can add exactly eight reduced ramification points while retaining all old horizontal branch values without collision.
+
+The exact boundary change is
+$$
+\Lambda'=\Delta_q+\tfrac12q_*\Lambda.
+$$
+Generic projection therefore keeps old negative coefficients as $\lambda/2$. A prescribed degree-two negative-support condition permits a different effective generic boundary, but no vertical control follows.
+
+The exact split quartic sector above also produces an **incomparable** rational subfield of index $48$, $84$ or $120$. In the general primitive quartic case, however, Castelnuovo–Severi shows that any field escaping $R$ over the fixed conic base has degree at least $1+\lceil(2a+1)/3\rceil$. For ruling degree $a\ge11$, a degree-at-most-eight escape must change that base. Original branch, fixed part, coefficient height and source extraction remain the global requirements.
+
+## Singular transitions now have a polarization comparison
+
+For an actual small transition, [movable specialization](../work/singular-transition-production.md) gives
+$$
+\boxed{\mu(X)\le v+\lfloor c'/2\rfloor^3}
+$$
+from an endpoint nef pair $(v,c')$. Its directed-flop cost is controlled by the endpoint Chern pairing.
+
+With smooth total space, [rational transfer](../work/singular-polarization-comparison.md) also handles fixed divisorial specialization: it produces a rational nef-big source class with the exact endpoint pair. If $d$ is its least integral denominator, then $\mu(X)\le d^3v$; the denominator is supported on at most the Picard drop many crepant divisors, but is not bounded here. Every actual projective nodal full transition admits a transverse representative with the same endpoint spectrum, so this result covers that class. A separate circuit theorem proves that nearby global perturbation cannot split its node discriminants into distinct fibres.
+
+[Individual primitive exposure](../work/global-configuration-production.md) is also produced for every crepant exceptional prime through finite smooth directed flops, with an exact arithmetic-irregularity budget. Ordinary zero-cost steps, simultaneous exposure, rational ADE inventory and class-group defect remain uncontrolled. The original polarization is not a common unchanged budget through those operations.
+
+## Remaining global step
+
+The main remaining tasks are to control external cubic mixed sheets and reverse contact; produce the full conductor base ideal or a useful proper second field; bound higher-generator and point-exceptional charge; obtain a useful common projection; control retained-field branch and coefficient height; complete a model change with both global nef-big conditions; and bound singular-transition denominators or the original minimum volume.
+
+The optional October middle-Hodge premise remains unadopted and unused. The completed constructions and obstructions do not resolve or pause the fixed research goal.
