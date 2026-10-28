@@ -165,7 +165,7 @@ If the inequality is strict, the leading terms of $\Omega_{r,1}$ and $\Omega_{r,
 
 ### Inertia of order three
 
-The inertia action is transitive on the three cubic sheets. There is a unique cubic source valuation, with ramification index three and residue degree one; write its discrepancy as $A$. The residue degree of $L/K$ can be two, but that does not change the cubic valuation or the calculation. Formula (12) gives
+The inertia action is transitive on the three cubic sheets. There is a unique cubic source valuation, with ramification index three and residue degree one; write its discrepancy as $A$. The residue degree in $L/K$ is also one: tame inertia is central in its decomposition group because its tangent eigenvalues lie in the fixed constant field $\mathbf C$, and the centralizer of $C_3$ in $S_3$ is $C_3$. Formula (12) gives
 
 $$
 \operatorname{ord}_P\Omega_i=A-1
