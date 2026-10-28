@@ -1,6 +1,6 @@
 # 研究状态
 
-更新：2026-10-28。已整合第十五批 6 篇冻结笔记；后续探索继续。
+更新：2026-10-28。已整合第十六批 4 篇冻结笔记；后续探索继续。
 
 ## 判定
 
@@ -8,17 +8,16 @@
 
 固定版本前序研究给出的 \(\eta\) 变形不变性及其与有界性、精确变形有限性的等价，仍按原证据状态保留。[来源记录](source.md)、[前序路线归属](work/predecessor-route-map.md)、[接续归属](work/predecessor-continuation-map.md)及[秩二墙归属](work/predecessor-wall-map.md)区分给定论文、继承结果及本批推导。全部新论证尚待独立复核。
 
-本批证明：有界 strict CY3 覆盖的全部秩二自由有限商有界，覆盖的 Picard 数和基本群不限，并得到实际 \(G\)-linearized ample 立方选择子。先前小墙次数缺口因此不再阻挡该商部门。实际理想核方向又界定稳定化保留节点的 symbolic 阶数，并关闭固定端点 \(\operatorname{Ext}^1\) 维二的光滑 proper-residual 移动部门。更高商秩、任意 flop 模型、普遍有界源及被删除 rational tails 仍未受控；主命题继续未解决。
+本批证明实际阿贝尔商 crepant 解消部门的刚性同构有限性；K3×E 商的实际解消有到 \(\mathbf P^1\) 的 fibration，其输出有限性继承已知纤维化有界性，刚性另给 Picard 二十与 CM 限制。固定 rational CM Hodge 结构仍容许无限整周期，但没有 CY3 实现。刚性 polarized 代数曲线族不能出现真正奇异的正规 canonical、\(K\sim_{\mathbf Q}0\) 中心。一般刚性有限性与主命题均未解决。
 
-## 第十五批结果
+## 第十六批结果
 
 | 结果 | 论证 | 适用范围与缺口 |
 | --- | --- | --- |
-| 任意代数有界光滑 strict CY3 源集合的全部秩二自由有限商代数有界，且每个实际作用有 \(G\)-linearized ample 线丛，立方由原源集合统一控制。 | [秩二商有界性](work/quotient-exceptional-degree.md)、[变形桥](work/quotient-degree-deformation.md)。 | 源 Picard 数与基本群不限。残余 action stratum 上用 quotient nef 专化迫使 generic source Aut 有限，再用继承的 \(H^3\)/CDK／étale 参数论。没有假设任意例外曲线次数界或所有 flop 源有界。 |
-| 实际自由 \(\mathbf Z/4\) tetraquadric 例子有 Chern-positive nef 锥、秩二商和有限完整实 tensor 群 \(S_4\)，但某个 ample 类的 tensor orbit 没有 invariant 点，实际自同构共轭也不修复。 | [tensor-orbit 反例](work/quotient-degree-fixed-point.md)。 | 它仅否定受限 orbit 选择；商仍有立方十二的实际 ample 线丛，不是商有界性的反例，也不要求新正面定理保留给定极化的 tensor orbit。 |
-| 在保留的实际共同点 ideal-kernel 部门，原曲线 genus 有 \(2\le g\le G\)，coarse 稳定化映射 \(Y\to\overline M_g\) 有界，固定 Cartier 倍的总稳定判别式次数有界。 | [稳定标记](work/source-mixed-module-bound.md)、[有界 presentation](work/source-marked-presentation.md)。 | 有界数据来自实际 ordinary Hilbert incidence，不是任意 \(Y\to\overline M_g\) 映射。只控制经迭代 rational-tail pruning 后仍存的节点；bridge 参数乘积保留其阶数，最终像为 stable node 本身不够。 |
-| 正规整、非零切向支持的 proper-residual 部门，若每个固定分量的所选原节点在 pruning 后保留，则 symbolic 阶数及支持、点对象有界。整个 contained Cartier 残余也可与其内部 normal-data 界合并。 | [实际支持后果](work/source-mixed-module-bound.md)。 | 一般原 \(C_y\)、\(y\in R\)，整即足够。被删除尾部节点、原不稳定展开与嵌入尚未有界；一般 mixed／非 Cartier 残余不并入结论。 |
-| 完整光滑整支持、非空 proper residual、\(M\ne0\) 且实际固定端点 \(\dim\operatorname{Ext}^1(Q,T)=2\) 时，extension 曲线给 \(R^2=j-e-2+\delta\ge j-2\)，关闭剩余横向零 Hessian 分支。 | [残余 integrability](work/source-residual-integrability.md)。 | 无需 stable-node 假设。剩余 moving 逃逸须为唯一 extension；\(e=j\) 时可落入 ordinary reducible locus，只有 \(N_{R/Y}=\mathcal O(-1)^2\) 或 \(\mathcal O\oplus\mathcal O(-2)\)、\(\delta\le2\)，尚未排除。\(M=0,b_A=0\) 另留。 |
+| 任意阿贝尔三维簇 \(A\) 与有限 affine 群 \(G\) 的商，若有实际 projective crepant 解消为 rigid strict CY3，则所有输出只有有限个复同构类。 | [阿贝尔商实现](work/rigid-abelian-realization.md)。 | 不预设极化、群阶或 CM 场，允许 translation subgroup 与正维 fixed locus。保留固定目标 crepant 模型定理的证据状态；不包括失去该实际 morphism 的全部 birational partners。 |
+| 实际 \(X\to(S\times E)/G\) 的 rigid strict crepant 解消有 \(\mathbf P^1\) fibration；输出有限。载体满足 \(\rho(S)=20\)、\(j(E)\in\{0,1728\}\)，且 \(T(S)\) 的 Hodge 自同态环为相应二次 CM 场的 maximal order。 | [K3–elliptic 实现](work/rigid-k3-elliptic-realization.md)。 | 输出有限性继承 EFGMS；载体限制为本批推导。没有断言一般 rigid CY3 有此表示，也未由 maximal order 固定整个整二次型。 |
+| 同一 polarized rational CM 秩二 weight-three Hodge 结构内有无限两两不同构的 unimodular 整周期格，其自同态 order 判别式无界。 | [算术实现边界](work/rigid-arithmetic-realization.md)。 | 无 CY3 实现，也不指定同一模形式的相容整 Galois 格。rigidity 只给某数域定义，所引 modularity 要求 \(\mathbf Q\)；CM newform 有限性与 arithmetic twists 不能代替复几何计数。 |
+| 平坦 projective polarized 代数曲线族的穿孔纤维若为 rigid strict CY3，整正规 canonical、\(K\sim_{\mathbf Q}0\) 的 scheme-theoretic 中心必光滑，有限底变换后的局部族为 product。 | [刚性 canonical 退化](work/rigid-geometric-selection.md)。 | 不要求总空间 \(\mathbf Q\)-Gorenstein、孤立奇点或小解消。真正奇异 canonical CY3 的这类 smoothing 必有 \(h^{2,1}\ge1\)；lc cone、非正规或非约化中心、无极化度量极限与实 Kähler 类变化不在结论内。 |
 
 ## 全局生产接口
 
@@ -26,7 +25,15 @@
 
 [广义伴随论证](work/global-boundary-production.md)先在光滑修改上以 \(K_W\ge0\) 迫使例外除子垂直，再以秩一 ample 方向得矛盾；任意 normal 双有理模型则用一般纤维的 general type 与 absolute nef b-part，令任意符号的例外误差在交数中消失。它不假设 crepant boundary 有效，也不处理 generically finite maps 或另一变形类。三篇给定论文仍按原权威及量词使用；[新增 2026 论文](work/global-primary-boundedness-scan.md)均为普通来源，局部接口失败没有排除所有其它生产机制。
 
-[整个 CY3 的 cone](work/global-cone-nonsmoothing.md)给另一统一生产障碍。对任意 \(H\) 和 \(m\ge121\)，既有 \(\Omega^1,\Omega^2\) 消失使 \(T^1(k)\simeq H^1(X,T_X(kmH))=0\) 对所有 \(k\ne0\) 成立；Coughlan–Sano 的形式光滑性与实际半通用 germ 的开像使每个小变形仍来自 polarized base 的 cone。零权重可变，故不要求 \(X\) 刚性；顶点始终有 log discrepancy 零的提取，无法成为 klt Fano 四维纤维。光滑 quintic 已在 \(m\ge11\) 满足此结论。此前原始 torsion-twist 例子仍为继承成果；本批新处是统一阈值，并未制造更小极化的选择。
+[整个 CY3 的 cone](work/global-cone-nonsmoothing.md)给另一统一生产障碍。对任意 \(H\) 和 \(m\ge121\)，既有 \(\Omega^1,\Omega^2\) 消失使 \(T^1(k)\simeq H^1(X,T_X(kmH))=0\) 对所有 \(k\ne0\) 成立；Coughlan–Sano 的形式光滑性与实际半通用 germ 的开像使每个小变形仍来自 polarized base 的 cone。零权重可变，故不要求 \(X\) 刚性；顶点始终有 log discrepancy 零的提取，无法成为 klt Fano 四维纤维。光滑 quintic 已在 \(m\ge11\) 满足此结论。此前原始 torsion-twist 例子仍为继承成果；第十三批得到统一阈值，并未制造更小极化的选择。
+
+## 刚性实现边界
+
+这里 rigid 指 \(h^{2,1}=0\)，不限制 Picard 数；其精确 smooth deformation 类就是一个复同构类。[阿贝尔商机制](work/rigid-abelian-realization.md)先去除纯平移核，再用有限 \(\mathrm{GL}_6(\mathbf Z)\) 群类型、\(H^1(A,T_A)^G=0\) 选出的孤立 invariant complex structure 与有限 \(H^1(G,A)\simeq H^2(G,\Lambda)\) 控制商目标；保留的固定目标 crepant 模型定理控制其实际解消。[K3×E 机制](work/rigid-k3-elliptic-realization.md)则给实际 \(\mathbf P^1\) fibration，沿用 fibered 有界性；\(\chi+\bar\chi\) rational projector 给 \(\rho(S)=20\) 和 \(\mathbf Q(i)\)／\(\mathbf Q(\sqrt{-3})\) maximal-order 限制。两者均保留 actual projective crepant morphism，不涵盖任意双有理伙伴。
+
+[算术边界](work/rigid-arithmetic-realization.md)区分数域下降、\(\mathbf Q\) 上 weight-four modularity 与固定 rational period 的整实现：在同一 polarized rational CM 空间中，\(L_m=m^{-1}\mathbf Z+m\mathbf Z\omega\) 为 unimodular 格，其 Hodge endomorphism order 的 conductor 为 \(m^2\)。这些无限整周期尚未实现为 CY3 的 \(H^3\)，也不带同一 Galois 表示的整相容性。一般数域与 non-CM 部门、整周期选择及每个周期的几何实现数仍需控制；同一复簇的 arithmetic twists 不构成反例。
+
+[退化边界](work/rigid-geometric-selection.md)从实际 flat polarized 代数曲线族出发，以有限底变换平凡化刚性 generic fiber，再由中心非 uniruled、余维一同构及 ample section ring 得局部 product。中心须整正规 canonical 且 \(K\sim_{\mathbf Q}0\)，总空间不另假设 \(\mathbf Q\)-Gorenstein。故真正奇异中心的光滑化不是 rigid，尽管其 crepant 解消可以 rigid。该结论不限制实 Kähler 类变化或任意 GH 极限，也未界定不同刚性极化分量的数目、\(h^{1,1}\) 或 \(\eta\)。
 
 ## 核部门与支持边界
 
@@ -48,7 +55,7 @@
 
 [完整点代数](work/source-point-algebra.md)利用实际 Fourier–Mukai 等价，给 \(R\operatorname{Hom}(M_x,M_x)\simeq(\bigwedge T_xX,0)\)。[Koszul 形式性证明](work/source-point-formality.md)保留 exterior 乘法、Calabi–Yau trace 与结合变形的交换子关系；可取所有 \(m_n\)、\(n\ge3\)，均为零的模型。非零三重 Yoneda trace 来自迭代二元乘法。完成的源局部环由此恢复，但普通点代数并不指定 incidence 判别式。
 
-将 \(M_x\) 与几何点对象 \(\mathcal O_y\) 耦合后，通用 mixed-Hom 复形是完成的 \(P^\vee\)，其中 \(P=I_{\mathcal Z}\)。其 \(H^1\) 的 annihilator 正是 \(I_{\mathcal Z}\)，所选节点的相对 \(T^1\) 为 \(\widehat{\mathcal O}_Y/(\Delta)\)；一般法弧上该模块的长度就是所需 symbolic 阶数。共同 Noetherian 基上的带标记形式展示会给统一非零阶数界；本批获得其稳定化部分，完整原 incidence 展示仍缺。
+将 \(M_x\) 与几何点对象 \(\mathcal O_y\) 耦合后，通用 mixed-Hom 复形是完成的 \(P^\vee\)，其中 \(P=I_{\mathcal Z}\)。其 \(H^1\) 的 annihilator 正是 \(I_{\mathcal Z}\)，所选节点的相对 \(T^1\) 为 \(\widehat{\mathcal O}_Y/(\Delta)\)；一般法弧上该模块的长度就是所需 symbolic 阶数。共同 Noetherian 基上的带标记形式展示会给统一非零阶数界；第十五批获得其稳定化部分，完整原 incidence 展示仍缺。
 
 [有界 stable mark](work/source-marked-presentation.md)从原 ordinary Hilbert incidence 得原曲线 \(2\le g\le G\)，再由指定 generic coarse map 的 graph closure 得有界 \(Y\to\overline M_g\)，并控制一个固定 Cartier 倍的总 stable boundary。经迭代 rational-tail pruning 后仍存的节点，其 symbolic normal order 因而统一有界；bridge 链的 smoothing 参数相乘，阶数相加。被剪掉的 side-tail 节点即使最终落到 stable node，也不被该乘积检测。
 
@@ -153,10 +160,10 @@
 4. Affine cyclic 实现：在上述 product-block／product-action 范围之外寻找完整 positive/simple finite-lens 极化数据；普遍 normal cap 桥已被 type A 例子否定，有限 lens 的实现或排除不能由该例子、Brown 猜想或未识别的 Pfaffian smoothing 代替。
 5. Canonical 几何实现：控制唯一延拓的实际 smooth locus，寻找超出 root CM／Hilbert 值、\(N_2\)、\(\beta=1\) 及已算 VHS 恒等式的统一几何输入；固定 \(d=5\) 的节点校准没有排除大次数。
 
-精确 GV／sheaf 计数相等仍未宣称，但已不阻碍给定次数下的重数控制。高秩节点指标、真正的 Serre 属数下降、一般极小模型及对称幂／nef 面估计仍是开放的替代路线。这些是研究选择，不是接续任务必须逐项完成的额外要求。
+一般刚性部门仍需超出已闭合商实现的机制；固定 rational Hodge 数据与 canonical 退化均未给统一选择子。精确 GV／sheaf 计数相等仍未宣称，但已不阻碍给定次数下的重数控制。高秩节点指标、真正的 Serre 属数下降、一般极小模型及对称幂／nef 面估计仍是开放的替代路线。这些是研究选择，不是接续任务必须逐项完成的额外要求。
 
 ## 记录边界
 
-本页整合第十五批 6 篇冻结笔记，并通过分组链接保留此前成果。前十四批提交依次为 17c1367、288410f、61957cf、80c3b8e、3830830、8e9aa74、1b8fbc3、d544311、c5f7e30、b8605f4、7fad0ae、2f651a7、be2fa1a、bc34ea1。Lacia 按入口组织整合，团队遵守 Owner 的并发与层级限制。
+本页整合第十六批 4 篇冻结笔记，并通过分组链接保留此前成果。前十五批提交依次为 17c1367、288410f、61957cf、80c3b8e、3830830、8e9aa74、1b8fbc3、d544311、c5f7e30、b8605f4、7fad0ae、2f651a7、be2fa1a、bc34ea1、96c17ba。Lacia 按入口组织整合，团队遵守 Owner 的并发与层级限制。
 
 来源定位、前序检索及局部代数检查只支持其明确用途；文档检查覆盖链接与格式。本批没有追加独立数学审计，未变结果没有重新复核。全部新论证尚待独立复核，普遍选择子上界和实际无限紧致变形族仍未得到，整体研究目标继续推进。
