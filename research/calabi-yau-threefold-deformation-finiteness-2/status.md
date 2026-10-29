@@ -1,6 +1,6 @@
 # 研究状态
 
-更新：2026-10-28。已整合第二十八批 2 篇冻结笔记；后续探索继续。
+更新：2026-10-28。已整合第二十九批 1 篇冻结笔记；后续探索继续。
 
 ## 判定
 
@@ -8,14 +8,14 @@
 
 固定版本前序研究给出的 \(\eta\) 变形不变性及其与有界性、精确变形有限性的等价，仍按原证据状态保留。[来源记录](source.md)、[前序路线归属](work/predecessor-route-map.md)、[接续归属](work/predecessor-continuation-map.md)及[秩二墙归属](work/predecessor-wall-map.md)区分给定论文、继承结果及本批推导。全部新论证尚待独立复核。
 
-本批排除 Tonoli 指定 full cone 的任意 nearby analytic／formal klt deformation 与 smoothing，包括 mixed weights：analytic versal family 上的加权提取持续保留 discrepancy \(-1\) 的光滑 CY 除子。另把 cap 局部生产推进到明确的 singular cotangent／isolated-lci／给定 crepant-resolution 部门。Tonoli 的 marked polarization branch 因而排除这些开放生产部门，整类其它 cap 与普遍生产仍未解决；次数四十四例子的 mixed-weight 问题保持原状。
+本批证明：klt 四维簇中的 smooth connected ample Cartier \(K_X=0\) boundary 自动给出 exact \(-K_W=X\)、canonical Gorenstein Fano ambient 与 strict boundary；lci 再给 boundary 单连通及 Picard 无挠。因此整个 exact unpolarized Tonoli 类均不能有 klt-lci、\(b_3(W)=0\) 的该类 cap。实际 \(\mathbf P^4/C_5\) Fermat cap 显示 non-lci 时 topology 不能照搬；正 \(b_3\) lci 与其它 non-lci 特殊 cap 仍未排除，主命题继续未解决。
 
-## 第二十八批结果
+## 第二十九批结果
 
 | 结果 | 论证 | 适用范围与缺口 |
 | --- | --- | --- |
-| canonical Gorenstein Fano fourfold cap 的相对 obstruction 为 \(\operatorname{Ext}^2(L_W,\omega_W)=H^2(\Omega_W^{[1]})^\vee\)；该群消失给任意 Cartier-pair deformation 的 formal smoothness 与实际开放像。isolated-lci 四维情形有 \(H^2(\Omega_W^1)\hookrightarrow\operatorname{Gr}_F^1H^3(W)\)，故 \(b_3(W)=0\) 足够。 | [singular cap 局部生产](work/canonical-cap-local-deformation.md)。 | 保留 smooth strict ample boundary 及其附近 smooth ambient。另给实际 smooth projective crepant resolution \(Y\to W\)、\(b_3(Y)=0\) 可构造全邻域 cap family，但不声称全部 singular-pair deformations formal smooth。未证明 \(b_3(W)=0\) 对任意 non-lci 足够；Tonoli 后果限于 transported marked line，不抹去 torsion twists。 |
-| smooth strict CY3 的 isolated full cone 若全部负权 \(T^1\) 为零，则任意 nearby analytic／formal deformation 都有光滑 Cartier CY exceptional divisor \(E\)，\(N_E=-H_E\)；normal \(\mathbf Q\)-Gorenstein fiber 上 discrepancy 为 \(-1\)，normal fiber 亦 nonrational，故无 klt deformation 或 smoothing。 | [nonnegative deformation 与持续提取](work/primitive-nonnegative-deformation.md)。 | Hauser analytic versality 与 flat saturated weighted extraction 覆盖任意 classifying map。Tonoli full ring 的权为 \(1^7,2^3\)，最小关系为 \(3^{16},4^6\)，另给 embedding dimension 十的 nonsmoothing 检验。次数四十四有负权 \(T^1\)，不满足前提；未排除 unrelated filling、torsion twist 或整类其它 cap。 |
+| normal projective klt fourfold \(W\) 在 smooth connected ample Cartier \(X\) 附近 smooth，且 \(\omega_X\simeq\mathcal O_X\)，则 \(\omega_W=\mathcal O_W(-X)\)、\(W\) canonical Gorenstein Fano，且 \(h^1(\mathcal O_X)=h^2(\mathcal O_X)=0\)。 | [cap 指标定理](work/canonical-cap-index-topology.md)。 | 先以 formal-neighborhood／duality 证 Picard restriction 单射，得 \(\mathbf Q\)-linear relation；再由原 full-ring regular quotient 和 torsor descent 恢复 \(K_W\) 的实际 Cartier index 一。没有把 \(\mathbf Q\)-linear anticanonical relation 直接当作 Gorenstein，也未预设 boundary strict。 |
+| 若上述 \(W\) 另为 lci，则 \(\pi_1^{\rm top}(X)=\pi_1^{\rm \acute et}(X)=1\)、Picard 无挠，无需 \(b_3\) 前提。结合局部 cap 生产，整个 exact unpolarized Tonoli 类排除所有 klt-lci、\(b_3(W)=0\) 的 ample Cartier cap。 | [topology 与 class-level consequence](work/canonical-cap-index-topology.md)。 | SGA 2 仅先给 étale Lefschetz，再用 SGA 1／Beauville 得 topological 结论；假想 cap 供应 Tonoli polarization 运输，未独立算其 \(\pi_1\)。实际 non-lci \(\mathbf P^4/C_5\) cap 有 \(b_3(W)=0\)、Fermat boundary \(\pi_1=C_5\)，阻止任意 non-lci 泛化。 |
 
 ## 全局生产接口
 
@@ -102,8 +102,8 @@
 
 | 路线 | 保留结果与缺口 |
 | --- | --- |
-| [negative extension](work/primitive-cone-graded-extension.md)、[实际非延拓](work/primitive-cone-nonextension.md)、[finite-free/Fano](work/primitive-cone-fano-extension.md)、[smooth cap 生产](work/primitive-canonical-production.md)、[singular cap 生产](work/canonical-cap-local-deformation.md) | negative smooth／klt fiber 分别对应保留 \(H\) 的 smooth／canonical Gorenstein cap。\(d=44\) 无前者却有两处 canonical 奇点的后者；其 mixed-weight smoothing 仍未定。\(d=10\)、Brauer-\(2\) 例有 smooth cap；smooth 局部像余维 \(h^{2,1}(W)\)、纤维维数 \(h^{3,1}(W)\)，\(b_3(W)=0\) 给开放像，本例选择维数九。singular cap 的 \(H^2(\Omega_W^{[1]})=0\)，或 isolated-lci 的 \(\operatorname{Gr}_F^1H^3=0\)，给任意 pair 的 formal smoothness；给定 smooth projective crepant \(Y\)、\(b_3(Y)=0\) 则以 flat full Proj、index 一及 crepancy 构造 cap family。均不生产任意 cap，每精确类一个兼容代表的跨类覆盖仍缺。 |
-| [Tonoli 全负权刚性](work/primitive-tonoli-canonical-test.md)、[full-ring 证明](work/primitive-tonoli-canonical-test.md#passage-to-the-full-cone)、[nonextension](work/primitive-tonoli-canonical-test.md#negative-rigidity-and-canonical-nonextension)、[证书](work/primitive-tonoli-certificate/)、[精确类 cap](work/primitive-cap-deformation-class.md)、[任意 deformation](work/primitive-nonnegative-deformation.md) | 实际 \(k=9\) smooth strict CY3 有 \(d=17,c_2H=50,(h^{1,1},h^{2,1})=(1,23)\)，\(H\) 原始模挠；\(h^{1,1}\) 为新推导，finite-field witness 未宣称 smooth。full ring 处理 \(h^0(2H)=31>28\)，排除本 fiber 的全部 normal \(rH\) cap；新 weighted extraction 进一步排除指定 full cone 的任意 mixed-weight klt deformation／smoothing，normal fibers 保持 nonrational。整精确类仍无 smooth \(b_3=0\) cap，其它 smooth cap 须 index 一、volume 十七及 \(1\le h^{2,1}\le23\)；marked branch 又排除上述开放 singular-cap 部门。\(\pi_1\)、Picard torsion 未独立确定，剩余特殊 cap、torsion twist 与 unrelated filling 未排除。 |
+| [negative extension](work/primitive-cone-graded-extension.md)、[实际非延拓](work/primitive-cone-nonextension.md)、[finite-free/Fano](work/primitive-cone-fano-extension.md)、[smooth 生产](work/primitive-canonical-production.md)、[singular 生产](work/canonical-cap-local-deformation.md)、[指标／topology](work/canonical-cap-index-topology.md) | negative smooth／klt fiber 对应保留 \(H\) 的 smooth／canonical Gorenstein cap；任意所述 klt ample Cartier \(K_X=0\) cap 自动 strict 且 exact \(-K_W=X\)。\(d=44\) 无 smooth cap 却有 canonical cap，mixed-weight smoothing 未定；\(d=10\)、Brauer-\(2\) 例有 smooth cap。smooth 局部像余维 \(h^{2,1}(W)\)、纤维维数 \(h^{3,1}(W)\)，本例开放生产且选择维数九。singular \(H^2(\Omega_W^{[1]})=0\) 或 isolated-lci \(\operatorname{Gr}_F^1H^3=0\) 给任意 pair 的 formal smoothness；给定 crepant smooth projective \(Y\)、\(b_3(Y)=0\) 只另构造实际 cap family。lci boundary 单连通；non-lci Fermat \(\mathbf P^4/C_5\) cap 的 \(b_3=0,\pi_1(X)=C_5\) 是实际范围对照。每类一个兼容 cap 的普遍生产仍缺。 |
+| [Tonoli 全负权刚性](work/primitive-tonoli-canonical-test.md)、[full-ring 证明](work/primitive-tonoli-canonical-test.md#passage-to-the-full-cone)、[nonextension](work/primitive-tonoli-canonical-test.md#negative-rigidity-and-canonical-nonextension)、[证书](work/primitive-tonoli-certificate/)、[精确类 cap](work/primitive-cap-deformation-class.md)、[任意 deformation](work/primitive-nonnegative-deformation.md) | 实际 \(k=9\) smooth strict CY3 有 \(d=17,c_2H=50,(h^{1,1},h^{2,1})=(1,23)\)，\(H\) 原始模挠；\(h^{1,1}\) 为新推导，finite-field witness 未宣称 smooth。full ring 处理 \(h^0(2H)=31>28\)，排除本 fiber 的全部 normal \(rH\) cap；weighted extraction 另排除指定 full cone 的任意 mixed-weight klt deformation／smoothing，normal fibers 保持 nonrational。新 topology 运输把 klt-lci、\(b_3(W)=0\) cap 排除扩至整 exact unpolarized 类；仍可能的 smooth cap 须 Fano index 一、volume 十七及 \(1\le h^{2,1}\le23\)，其它 marked 开放生产排除也保留。\(\pi_1\)、Picard torsion 未独立确定，正 \(b_3\) lci、其它 non-lci 特殊／torsion 分支及 unrelated filling 未排除。 |
 | [原始 link](work/primitive-link-realization.md)、[奇点子类](work/primitive-link-singularity.md)、[contact/cap](work/primitive-link-contact.md) | 单连通、\(\operatorname{Pic}=\mathbf Z[H]\) 时，\(T=\operatorname{Tor}H_2\) 给 \(\pi_2L=T\)、\(\lvert\operatorname{Tor}H^4L\rvert=d\lvert T\rvert^2\)。lci／MJ-lc 原始 cone 有 \(d\le47\)；实际 \(d=42\) Grassmannian cone 非 lci，其 link 为 2-connected 且有 Stein filling。相同 cooriented contact link 排除 klt/canonical 替代，不排除 smoothing；一般 Weinstein cap 仅为 symplectic，代数 Fano cap 仍需生产。 |
 | [原始呈示](work/primitive-ring-realization.md)、[分次与 root](work/primitive-ring-algebra.md) | 原 \(H\)-分次的生成／关系次数 \(\le16/32\)，\(d\ge2\) 时 \(\le12/24\)；四个权 \(m\) 参数的自由秩 \(m^4d\)，Artin socle \(4m\)。\(d\ge2\) 时 \(d/6\le\mu\le81d+3\)、\(c_2H\le36d+12\)。\(M_1^{[121]}\simeq B(1)\) 保留 primitive root；Artin smoothing 不给 cone smoothing，也不控制生成元数量。 |
 | [Gorenstein unprojection](work/primitive-ring-realization.md)、[射影表示](work/primitive-ring-projective.md) | smooth Picard-one 截面环的 height-one graded Gorenstein 商理想为主，正次数 unprojection 不能留在该范围。令 \(M=121H,v=M^3,C=c_2M,e=h^0(M)-4,h=h^{2,1}\)，则 \(3e+2\le v\le6e+24\)、\(2\delta=v^2-35v+7C+2-2h\)、\(3C-10v+1\le h\le10v+C+1\)。小 projective target 留下缺陷或失去 linear normality，conductor／adjunction 类不提供更小整选择子。 |
@@ -158,12 +158,12 @@
 2. 度量选择与提取：统一控制类内 \(\Delta\) 或其 canonical 中心；复结构变化不改变 \(R\)。同时从一般孤立端提取有界 primitive，处理非孤立奇异集。没有实际 \(R\)-逃逸序列，已有逐类紧性不提供统一常数。
 3. 未受控商与收缩：有界源商秩至多三已闭合，源秩六／七两条路径仍分开保留。推进 movable null 面的 rational 选择、固定负类／radical 极限及保持核心的 real flop tail；有理端点与有限 cost 尚不能界定原商。四／八维 Clifford 几何、有限标记到作用图的界、秩三 mixed big 边及 singular-cubic 算术仍需输入。
 4. Affine cyclic 实现：在上述 product-block／product-action 范围之外寻找完整 positive/simple finite-lens 极化数据；普遍 normal cap 桥已被 type A 例子否定，有限 lens 的实现或排除不能由该例子、Brown 猜想或未识别的 Pfaffian smoothing 代替。
-5. 原始 cone 与 canonical 实现：Tonoli 指定 full cone 的任意 klt deformation／smoothing 现已排除，整精确类仍无 smooth \(b_3=0\) cap，marked branch 另排除所证开放 singular-cap 部门。继续处理 proper jump locus 中未覆盖的 singular cap／正 \(b_3\) smooth cap 及 torsion-polarization 范围；nonzero obstruction space 不等于实际有 obstruction。度数十局部生产、度数四十四 canonical cap 保留，后者的 mixed-weight smoothing 仍开放。
+5. 原始 cone 与 canonical 实现：Tonoli 指定 full cone 的任意 klt deformation／smoothing 已排除，整个 exact unpolarized 类进一步排除 klt-lci、\(b_3(W)=0\) cap。继续处理 proper jump locus 中正 \(b_3\) lci 与其它 non-lci 特殊／torsion 分支；实际 Fermat 商例阻止把 lci topology 推到所有 cap，nonzero obstruction space 也不等于实际有 obstruction。度数十局部生产及度数四十四 canonical cap 保留，后者的 mixed-weight smoothing 仍开放。
 
 一般刚性部门仍需超出已闭合商实现的机制；固定 rational Hodge 数据与 canonical 退化均未给统一选择子。精确 GV／sheaf 计数相等仍未宣称，但已不阻碍给定次数下的重数控制。高秩节点指标、真正的 Serre 属数下降、一般极小模型及对称幂／nef 面估计仍是开放的替代路线。这些是研究选择，不是接续任务必须逐项完成的额外要求。
 
 ## 记录边界
 
-本页整合第二十八批 2 篇冻结笔记，并通过分组链接保留此前成果。前二十七批提交依次为 17c1367、288410f、61957cf、80c3b8e、3830830、8e9aa74、1b8fbc3、d544311、c5f7e30、b8605f4、7fad0ae、2f651a7、be2fa1a、bc34ea1、96c17ba、f8e6231、9178960、1ef4063、ef06c73、8b5604d、41e0cd2、3444641、c218fa9、034ff28、14b8c33、6549148、713f3c2。Lacia 按入口组织整合，团队遵守 Owner 的并发与层级限制。
+本页整合第二十九批 1 篇冻结笔记，并通过分组链接保留此前成果。前二十八批提交依次为 17c1367、288410f、61957cf、80c3b8e、3830830、8e9aa74、1b8fbc3、d544311、c5f7e30、b8605f4、7fad0ae、2f651a7、be2fa1a、bc34ea1、96c17ba、f8e6231、9178960、1ef4063、ef06c73、8b5604d、41e0cd2、3444641、c218fa9、034ff28、14b8c33、6549148、713f3c2、0eaec8b。Lacia 按入口组织整合，团队遵守 Owner 的并发与层级限制。
 
 来源定位、前序检索及局部代数检查只支持其明确用途；文档检查覆盖链接与格式。本批没有追加独立数学审计，未变结果没有重新复核。全部新论证尚待独立复核，普遍选择子上界和实际无限紧致变形族仍未得到，整体研究目标继续推进。
