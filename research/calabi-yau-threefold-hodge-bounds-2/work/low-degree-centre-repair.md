@@ -242,7 +242,7 @@ $$
 The frozen one-step gap identity and the exceptional nef inequality in [positive-canonical-centre.md](positive-canonical-centre.md#the-necessary-curve-data) give
 
 $$
-\delta_b\ge\delta_0+left(3-\frac2t\right)q-6b^2s.
+\delta_b\ge\delta_0+\left(3-\frac2t\right)q-6b^2s.
 \tag{20}
 $$
 

@@ -1,88 +1,96 @@
-# Source-field repair and Hodge control
+# Source production and Hodge control
 
-Date: 2026-10-28. Batch baseline: bd9e8da. **The unrestricted Hodge-bound proposition remains unresolved, and the goal is active.** The strongest new results are a uniform minimum-volume comparison across the specified singular transitions, Hodge boundedness for actual proper fields of fixed section codimension and quadratic-generator count in the Picard-one free-minimum class, and exclusion of every three-generator surface-incidence component dominating its parameter plane. New deductions await separate mathematical review. No unbounded-Hodge strict projective Calabi–Yau family has been constructed.
+Date: 2026-10-28. Batch baseline: f2a94a1. **The unrestricted Hodge-bound proposition remains unresolved, and the goal is active.** This batch produces one canonical degeneration to a birationally primitive endpoint for every source, extends a direct Hodge estimate to actual curve-and-point blowups, and bounds a new birational field sector through a genuine source-divisor contraction. New deductions await separate mathematical review. No unbounded-Hodge strict projective Calabi–Yau family has been constructed.
 
 ## Target and record
 
-The target is one absolute bound for $s(X)=h^{1,1}(X)+h^{2,1}(X)$ on every smooth connected complex projective threefold with $K_X\simeq\mathcal O_X$ and $H^1(X,\mathcal O_X)=H^2(X,\mathcal O_X)=0$. No polarization, fibration or degree bound is an input.
+The target is one absolute bound for $s(X)=h^{1,1}(X)+h^{2,1}(X)$ on every smooth connected complex projective threefold with $K_X\simeq\mathcal O_X$ and $H^1(X,\mathcal O_X)=H^2(X,\mathcal O_X)=0$. No polarization, fibration or degree bound is an input. Bounding a minimum volume is one sufficient approach, rather than a stronger substitute for this target.
 
-[ENTRY.md](../ENTRY.md) and [input authority](../input/README.md) govern the work. [global-repair-route.md](../work/global-repair-route.md) contains the detailed synthesis, precise scope of every construction, and nineteen-note mathematical manifest. [continuation.md](../work/continuation.md) records the active handoff. The preceding [model-production synthesis](../work/model-production-route.md) retains the earlier results. Owner's historical quota pause was fulfilled and superseded by the renewed exploration instruction.
+[ENTRY.md](../ENTRY.md) and [input authority](../input/README.md) govern the work. [source-production-route.md](../work/source-production-route.md) contains the detailed synthesis, bounded-principalization lemma and eighteen-note mathematical manifest; [continuation.md](../work/continuation.md) records the active handoff. The preceding [global repair](../work/global-repair-route.md) retains its earlier results and scopes. Owner's historical quota pause was fulfilled and superseded by the renewed exploration instruction.
 
-## A singular transition has a uniform reverse volume comparison
+## One actual primitive endpoint requires one comparison factor
 
-[Integral-Weil movable extraction](../work/transition-denominator-repair.md) gives a universal constant $C_3=m_3^3$ such that
+The [general canonical-degeneration comparison](../work/transition-endpoint-production.md) gives
 $$
-\boxed{\mu(X)\le C_3\mu(W)}
+\boxed{\mu(X)\le C_3\mu(W),\qquad C_3=m_3^3\text{ universal},}
 $$
-for every actual projective small transition covered by the existing rational-transfer theorem: isolated terminal Gorenstein central model, smooth projective small crepant resolution, and projective smoothing with smooth total space. Every actual projective nodal full transition has an applicable transverse representative with the same endpoint numerical spectrum. No universal replacement is asserted for nonnodal cDV transitions.
+whenever an actual projective degeneration has normal irreducible Gorenstein canonical $K$-trivial central fibre birational to $X$ and smooth general fibre $W$. The old isolated-singularity and smooth-total-space restrictions are removed. An integral Weil polarization on the produced central nef model gives an actual integral movable-big divisor in the original source field.
 
-The construction produces an actual integral movable-big divisor on the original source, up to smooth flops. It uses the integral Weil polarization on the produced canonical target and its birational linear system, then rounds down its pullback and removes the fixed divisor. Thus no Cartier denominator must be cleared. If the transition is induced by a source-minimizing polarization, the comparison is two-sided:
+[Gross's endpoint construction with modern MMP inputs](../work/gross-primitive-endpoint-production.md) supplies one such canonical degeneration to some smooth birationally primitive endpoint $B$ for every source, after smooth source flops. An algebraic representative preserves the endpoint's smooth deformation type and minimum; primitiveness is not assumed to be deformation invariant. Thus
 $$
-\boxed{\mu(W)\le\mu(X)\le C_3\mu(W).}
+\boxed{\mu(X)\le C_3\mu(B)}
 $$
-The [exact Cartier-transfer problem](../work/transition-cartier-extension.md) remains confined to point-centred corrections over finitely many non-lci points; it is separate from this volume bound. The extracted class need not preserve the endpoint Chern pairing. No bounded endpoint or uniform transition-chain length is produced.
+uses the constant once, without a factor growing with the number of intermediate contractions. No compression of every prescribed deformation zigzag is asserted.
 
-## A proper field with fixed codimension and generator count is bounded in the stated Picard-one class
+The endpoint remains uncontrolled. It is not reduced to Picard number one, and a bound for its Hodge numbers would not by itself bound its minimum volume. The retained high-volume source estimate $s(X)<36\,243\,581\,184\,\mu(X)^{3/4}$ remains a parameter-dependent bound.
 
-The [proper-field theorem and fixed-generator extension](../work/second-conductor-repair.md#a-fixed-quadratic-generator-count) retain a smooth strict Picard-one source with ample free actual minimum $H$, $V=H^3\ge730$, and $0\le c_2(X)H\le2V$. Fix
+## An actual curve-and-point objective directly bounds the Hodge sum
+
+[The direct-Hodge theorem](../work/direct-hodge-production.md) starts with an integral nef-big trace $H$ having its stated small crepant terminal Gorenstein ample presentation. It need not be a minimum. Blow up one disjoint union of smooth curves and points, and suppose both
 $$
-g=\dim(R_2/R_1^2),\qquad R=\bigoplus_{n\ge0}H^0(X,nH),
+L=\pi^*H-\sum_i a_iF_i-\sum_j b_jE_j,
+\qquad L-K_T
 $$
-and a codimension bound $k$. Every actual unscaled subsystem $U\subset H^0(X,H)$ of codimension at most $k$ whose field is proper of degree between two and six satisfies
+are integral nef-big. After deleting zero $L$-weight centres, let $N$ count the remaining centres and put $\nu=L^3$. Then
 $$
-\boxed{s(X)\le C(k,g).}
+\boxed{s(X)\le3\,625\,470\,240\,\nu+57\,022-2N.}
 $$
-No line-conductor hypothesis is needed for this extension. The full weighted ring bounds the entire base scheme, including nilpotents and embedded points. The conormal argument then controls every extraction image, including target-resolution divisors. The complementary nonuniruled branch is bounded by actual residue and cyclic-character calculations.
+The new ample contraction is proved small. Every curve genus is retained, and an old $H$-null rational curve may itself be a centre. This is direct control by the supplied objective, without first bounding $H^3$.
 
-In the one-generator elliptic line-conductor sector, **every proper second conductor field is therefore bounded**, without a second-jet rank, generic-normality or global inverse-canonical-generation hypothesis. The same conclusion applies to every proper corrected third-field output in its proved codimension-$168$ and codimension-$17$ fibre sectors. The all-proper constants are not evaluated numerically; the sharper numbers $553$, $12169$ and $1297$ concern their respective nonuniruled sectors.
+For an arbitrary smooth admissible model, the separate estimate $c_2(T)L\le12\nu+36$ is also proved. It does not alone control source Hodge numbers when a divisorial contraction loses source classes. Overlapping or infinitely near presentations and control by the smaller residual cube $(L-K_T)^3$ alone remain outside the direct theorem.
 
-This theorem does not produce properness, bound growing $g$, or handle every source outside the stated Picard-one free-minimum scope. The actual second and third systems can still be birational.
+## An actual source-divisor contraction bounds the birational field branch
 
-## Three-generator dominant-plane surface incidence is impossible
+[The contracted-prime theorem](../work/birational-divisor-production.md) retains a smooth strict Picard-one source with ample free actual minimum, $V\ge730$, $0\le c_2H\le2V$, fixed quadratic-generator count $g$ and fixed section codimension $k$. An actual unscaled subsystem of degree one through six has a uniformly Hodge-bounded source if it contracts a genuine source prime to a curve or point.
 
-The [module-growth theorem](../work/higher-conductor-repair.md) uses the actual free source minimum with $V\ge730$, $0\le c_2H\le2V$, and $r=h^0(H)\ge122$. If $g=3$ and a surface-incidence component dominates the full parameter plane, the source's degree-three module budget forces
+The new birational proof equates the complete pole rings of contracted source support and extracted target support. At large section count the latter is rigid, while a nonzero source prime at Picard number one is ample. The contradiction does not require that prime to be normal. A general birational subsystem contracting no source prime is not covered.
+
+The [three-generator parameter construction](../work/conductor-parameter-production.md) proves total reduced parameter degree at most seven. Total degree five through seven produces an actual codimension-at-most-36 divisor-contracting subsystem, so both its proper and birational outputs are now bounded. In the remaining high-volume Picard-one surface sector, with $c_2H<V+24$, exactly one parameter curve of degree three or four remains, with one reduced nonnormal inverse prime
 $$
-\boxed{r\le82,}
+D\equiv H,\qquad [\mathbf C(D):\mathbf C(Z)]=2.
 $$
-a contradiction. This excludes arbitrary rank jumps as well as the earlier constant-kernel case.
+An actual lift $D\to S$ to the smooth ruled incidence surface would automatically be finite flat and force $c_2H=4V+36(1-p)$ with $p\le3$, contradicting $V\ge730$. That morphism lift is still unproduced. Lower-dimensional defects, higher-dimensional parameter loci and growing $g$ remain separate.
 
-The remaining surface components are ruled by actual ambient lines over proper parameter curves. A parameter line gives an inverse divisor cycle of degree below $V$; a parameter conic does so when $c_2H<V+24$, including the high-volume residual range. At Picard rank one both are excluded, leaving parameter degree at least three. That degree, lower-dimensional defects and growing generator count remain uncontrolled.
+## Fixed codimension cannot reach the global adjoint minimum
 
-The earlier [constant-kernel contraction and integral-Weil consequence](../work/conductor-weil-bound.md) remain valid conditional constructions. The stronger source incompatibility now excludes that particular surface sector when the full degree-three source data are imposed.
-
-## An actual point objective directly controls the full Hodge sum
-
-On the actual residual source minimum with its small crepant terminal Gorenstein ample presentation, suppose a blowup of distinct points supplies both integral nef-big divisors
+[The retained-section lower bound](../work/third-system-descent.md#a-minimum-requires-growing-source-codimension) shows that every big Cartier class retaining a codimension-$k$ source subsystem with three-dimensional image satisfies
 $$
-A_T=\pi^*H-\sum r_iE_i,\qquad
-L_T=A_T+K_T=\pi^*H-\sum(r_i-2)E_i,\qquad r_i\ge2.
+\operatorname{vol}(D)\ge V/6-k-3.
 $$
-For $\nu=L_T^3$, the [weighted point-Hodge theorem](../work/adjoint-hodge-bound.md) proves
+The existing actual point construction has $\mu_{\rm adj}(X)\le8V^{3/4}+32V^{5/8}$ for $V^{1/4}\ge1600$. Therefore a competitor at that minimum retaining the subsystem must have
 $$
-\boxed{s(X)\le3\,624\,680\,928\,\nu+57\,022.}
+\boxed{k\ge V/6-8V^{3/4}-32V^{5/8}-3.}
 $$
-An attained adjoint minimum can replace $\nu$ only when it has this actual point presentation. General curve and infinitely near centres are not included.
+Fixed-codimension conductor systems cannot lower the global adjoint minimum at large $V$, even if a nef repair preserving their sections is found.
 
-The [optimized point replacement](../work/point-capacity-repair.md) constructs such an objective with
+They still give actual field selections. [The first conductor adjoint](../work/conductor-global-generation.md) is big with complete volume between $V-24$ and $V-6$ and has a movable multiple of degree at most eight. Corrected systems now exist in every fixed canonical order for all reduced irreducible fibres, including rank-one conics; every proper output is bounded. No bounded order forces properness. The [bounded-principalization lemma](../work/source-production-route.md#a-bounded-whole-base-admits-bounded-principalization-data) also controls stages and coefficients for the whole fixed-$(k,g)$ base, but does not identify those coefficients with canonical discrepancies or prove nefness.
+
+## Cubic and quartic source production
+
+For the cubic field, [source-incidence removal](../work/horizontal-sheet-production.md) constructs an actual effective norm-boundary endpoint whenever its directed graph has no cycle, allowing intersections with the horizontal rigid divisor. All surviving centres lie in the actual source-pencil base locus; the remaining cycles are not controlled. Separately, [the exact global ordinary quadruple Type-B contact](../work/contact-source-transfer.md) is impossible when the half-branch class is ample and the four normal directions remain distinct along the entire projective contact curve. Generic contact with collisions, higher tangency and the nonample case remain.
+
+For the quartic field, [normal-closure transfer](../work/normal-closure-source-transfer.md) now constructs an actual integral movable birational divisor $D_X$ on the original source. A finite relative MMP supplies a positive compatibility number $\tau$ such that
 $$
-\nu<8V^{3/4}+32V^{5/8}\qquad(V^{1/4}\ge1600).
+\mu(X)\le\operatorname{vol}(D_X)
+\le(\tau^{-1}+hm_3)^3\frac{\operatorname{vol}(\mathscr L)}h,
+\qquad h=[\mathscr L:F]\le6.
 $$
-It excludes every fixed maximum-weight range below $(3/4)V^{1/4}$ at a sufficiently large attained point minimum. The high-weight complement remains.
+No uniform lower bound for $\tau$ is proved. The [fixed-source double-cover construction](../work/quotient-mmp-volume-transfer.md) shows why natural pushforward and bounded group order alone cannot remove this loss; it is not a counterexample to source-minimum or Hodge boundedness.
 
-The earlier simpler full-Hodge estimate remains valid on the recorded high-volume residual scope $V=\mu(X)\ge168^4$, outside the separate bounded alternatives:
+[The intrinsic quartic fixed-part theorem](../work/quartic-fixed-part-production.md) also produces a canonical finite generic-surface model and a reflexive algebra over the actual singular image when its pushed fixed part vanishes. A specified multiplication coefficient then decides a sufficient quadratic-subfield sector. Neither vanishing is universal, and finite-order changes or scalar absorption do not repair a positive retained fixed part while preserving the generated canonical frame.
+
+[A ramified finite image](../work/ramified-target-section-bound.md) of the smooth Picard-one minimum source has an actual canonical Gorenstein Fano index cover and at most $39$ inherited first sections. This bounds the target section count independently of the source covering degree. It does not produce a successful common frame, and quasi-étale noncanonical uniruled targets remain outside this new estimate.
+
+## Remaining direct Hodge and model requirement
+
+[The full crepant inventory](../work/global-hodge-inventory.md) now has the exact formula
 $$
-\boxed{s(X)<36\,243\,581\,184\,V^{3/4}.}
+h^{2,1}(X)=ih^{2,1}(Z)+\sum_Eq_{\rm geom}(E),
 $$
-Neither estimate is absolute because no uniform minimum-volume or point-objective bound has been proved.
+including point-centred exceptional primes. Every exceptional surface is birationally ruled. The unpaid divisor inventory is therefore the class-group defect plus the number of rational exceptional primes. Neither that inventory nor the target middle intersection cohomology is bounded here.
 
-## Further actual repair and its production requirement
+[Weighted nodal whole-fibre repair](../work/null-fibre-production.md) produces both nef conditions, including at E5, for the specified intersecting and nonreduced ideals when the actual generated system and nef target adjoint are supplied. Those global inputs are not produced by the retained two-section pencil.
 
-The [whole conductor base](../work/global-conductor-repair.md) now has degree at most $324$ in a fixed embedding, bounding its intrinsic widths without assuming global base-ideal equality. The [second canonical subtraction](../work/adjoint-class-repair.md) constructs another actual degree-at-most-six field in the stated line and smooth-conic sectors. Global base-ideal equality, the missing conic cases and birational output still require a model change.
+[Point-supported replacement](../work/high-weight-point-production.md) preserves the ordinary valuations at retained points, but comparison with the old canonical gap additionally requires every old point to remain and every ordinary weight to be at least its old value. [The nodal-overlap construction](../work/overlap-centre-production.md) retains a gap of at least $(1/4+o(1))V^{3/4}$ for its actual equal-weight connected curve blocks. Decreased point weights, relocation, and unequal or more singular overlapping centres are not excluded by these statements.
 
-For the cubic field, [separation of the horizontal divisor from external negative support](../work/mixed-sheet-repair.md) produces an effective actual norm boundary. [Projective ordinary-curve geometry](../work/reverse-contact-repair.md) excludes reverse type B in its full stated configuration; ordinary quadruple contact separately produces an integral nef-big $D$ with $6D^3<N^3\le8D^3$ and a crepant point contraction. The half-branch class $N$ is not assumed to be the source minimum. General intersecting mixed support and more singular contact remain.
-
-For the quartic field, the [actual global branch and normal-closure canonical volume](../work/ruled-height-repair.md) have $O(V^{3/4})$ bounds, and the complete generic image is normal with rational singularities. The [canonical algebra](../work/jet-relative-canonical-height.md) has actual source generators of degree at most eight and relations of degree at most sixteen, with controlled jet orders but a number of variables not uniformly controlled here. [Perfect finite duality on a compatible Hirzebruch target](../work/quartic-algebra-repair.md) produces a quadratic intermediate without the old splitting or minimal-degree assumptions. Its fixed-part and compatible-target requirements are not universal, and the normal-closure volume has not been transferred to the original minimum.
-
-The [full common-projection algebra](../work/common-projection-repair.md) supplies an exact success test and a larger sufficient projection sector, but no successful frame for every source. It also excludes one-point projection as a repair of the smooth standard high residual. [Whole null-fibre principalization](../work/null-configuration-repair.md) now gives both global nef conditions, including E5, when the entire reduced transverse fibre and nef target adjoint are supplied. The [canonical-surface unprojection and cap](../work/canonical-pair-repair.md) are actual projective constructions, but their relevant flat-centre lift is impossible and no alternate Calabi–Yau smoothing is produced.
-
-The remaining global task is to produce a controlled proper field or a smaller admissible source model in the birational and growing-generator cases, or a bounded transition endpoint. The optional October middle-Hodge premise remains unadopted and unused. The completed constructions do not resolve or pause the fixed research goal.
+The remaining task is to control the primitive geometry or these direct Hodge contributions, and to produce the missing source-field and admissible-model operations in the birational, nonnormal and growing-generator cases. The optional October middle-Hodge premise remains unadopted and unused. This batch neither resolves nor pauses the fixed research goal.
