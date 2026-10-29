@@ -1,6 +1,6 @@
 # 研究状态
 
-更新：2026-10-28。已整合第二十九批 1 篇冻结笔记；后续探索继续。
+更新：2026-10-28。已整合第三十批 3 篇冻结笔记；后续探索继续。
 
 ## 判定
 
@@ -8,14 +8,14 @@
 
 固定版本前序研究给出的 \(\eta\) 变形不变性及其与有界性、精确变形有限性的等价，仍按原证据状态保留。[来源记录](source.md)、[前序路线归属](work/predecessor-route-map.md)、[接续归属](work/predecessor-continuation-map.md)及[秩二墙归属](work/predecessor-wall-map.md)区分给定论文、继承结果及本批推导。全部新论证尚待独立复核。
 
-本批证明：klt 四维簇中的 smooth connected ample Cartier \(K_X=0\) boundary 自动给出 exact \(-K_W=X\)、canonical Gorenstein Fano ambient 与 strict boundary；lci 再给 boundary 单连通及 Picard 无挠。因此整个 exact unpolarized Tonoli 类均不能有 klt-lci、\(b_3(W)=0\) 的该类 cap。实际 \(\mathbf P^4/C_5\) Fermat cap 显示 non-lci 时 topology 不能照搬；正 \(b_3\) lci 与其它 non-lci 特殊 cap 仍未排除，主命题继续未解决。
+本批保留完整 eligible incidence ideal 作 target deformation transport：每个固定 source 变形类 \(\alpha\) 在其 occurrence locus 有 target-uniform \(K_\alpha\)，每个不可约 target base 的一个 very general fiber 同时代表所有 occurring \((\alpha,d)\)。跨类统一次数仍缺。genus-two 残余现给原 \(Y\to\mathbf P^1\) 的有界 abelian-surface pencil；whole-fiber part 与满足额外前提的 vertical regular support 可控，原 \(X\) 的 map 仍仅 rational，主命题继续未解决。
 
-## 第二十九批结果
+## 第三十批结果
 
 | 结果 | 论证 | 适用范围与缺口 |
 | --- | --- | --- |
-| normal projective klt fourfold \(W\) 在 smooth connected ample Cartier \(X\) 附近 smooth，且 \(\omega_X\simeq\mathcal O_X\)，则 \(\omega_W=\mathcal O_W(-X)\)、\(W\) canonical Gorenstein Fano，且 \(h^1(\mathcal O_X)=h^2(\mathcal O_X)=0\)。 | [cap 指标定理](work/canonical-cap-index-topology.md)。 | 先以 formal-neighborhood／duality 证 Picard restriction 单射，得 \(\mathbf Q\)-linear relation；再由原 full-ring regular quotient 和 torsor descent 恢复 \(K_W\) 的实际 Cartier index 一。没有把 \(\mathbf Q\)-linear anticanonical relation 直接当作 Gorenstein，也未预设 boundary strict。 |
-| 若上述 \(W\) 另为 lci，则 \(\pi_1^{\rm top}(X)=\pi_1^{\rm \acute et}(X)=1\)、Picard 无挠，无需 \(b_3\) 前提。结合局部 cap 生产，整个 exact unpolarized Tonoli 类排除所有 klt-lci、\(b_3(W)=0\) 的 ample Cartier cap。 | [topology 与 class-level consequence](work/canonical-cap-index-topology.md)。 | SGA 2 仅先给 étale Lefschetz，再用 SGA 1／Beauville 得 topological 结论；假想 cap 供应 Tonoli polarization 运输，未独立算其 \(\pi_1\)。实际 non-lci \(\mathbf P^4/C_5\) cap 有 \(b_3(W)=0\)、Fermat boundary \(\pi_1=C_5\)，阻止任意 non-lci 泛化。 |
+| 实际 eligible ideal kernel 可随任意小 target deformation 作 étale-local 运输，完整 incidence geometry 与普通次数 \(d\) 保持。固定 \(\alpha\) 的最小 eligible degree 在 occurrence locus 上有界为 \(K_\alpha\)；一个 very general target 同时代表全部 occurring \((\alpha,d)\)。 | [次数选择](work/ideal-kernel-degree-selection.md)、[完整 ideal 运输](work/ideal-kernel-degree-normalization.md)。 | Morimura 先延拓指定 perfect kernel，再恢复 flat rank-one ideal、全 nodal family 与 no-common-point 条件。Noetherianity 只逐 \(\alpha\) 给界；不保持原 source 的同构类、不降低原 kernel 次数，也未给跨类统一 \(K\)。固定两 factors 时 \(\operatorname{Ext}^1(I_{\mathcal Z},I_{\mathcal Z})=HH^1(X)=0\)。 |
+| 给定 \(d\le K\)，genus-two 且 two-step 不 dominant 的 quotient 延拓为原 \(f:Y\to\mathbf P^1\)，general fiber \(F\) abelian 且 \(H^2F\le d^2/2\)。全部 null primes vertical 且有界；实际 \(S=S'+f^*B\)、\(S'\ge0\) 时 \(\deg B\le HA\le K\)。 | [原 parameter fibration 与支持](work/ideal-kernel-genus-two-quotient.md)、[综合](work/ideal-kernel-degree-selection.md)。 | whole-fiber bound 用 full regular tangent curve 的 purity／simplicity。若完整 \(S\) vertical、原 full section regular 且有统一 \(S+qH\) nef，再得全部重数的支持界。\(X\dashrightarrow\mathbf P^1\) 仍 rational；horizontal／nonregular passive 情形未完成，数值 fiber 分解不等于所需实际有效分解。 |
 
 ## 全局生产接口
 
@@ -50,9 +50,9 @@
 | [稳定标记](work/source-marked-presentation.md)、[mixed-module 支持](work/source-mixed-module-bound.md)、[残余 integrability](work/source-residual-integrability.md) | 原 genus \(2\le g\le G\)、保留节点阶数界与实际 \(\operatorname{Ext}^1\) 维二闭合继续有效。[stable-map 保留](work/source-stable-map-tail.md)、[有界展示](work/source-stable-map-presentation.md)及[完整路径](work/source-tail-hilbert-limit.md)控制 both-ordinary 分支；[原 tangent lift](work/source-nilpotent-extension-algebra.md)的旧预算未被改写，一般 ordinary integrality 未强化。 |
 | [完整点代数](work/source-point-algebra.md)、[Koszul 形式性](work/source-point-formality.md)、[实际局部对照](work/source-point-local-model.md) | 点代数为 exterior、可取全部高 \(m_n=0\)，但不指定 incidence 判别式。mixed-Hom 为完成的 \(I_{\mathcal Z}^{\vee}\)，节点 \(T^1\) 法弧长度是 symbolic 阶数。对角 twist 与非 proper pagoda 只排除从无标记点代数恢复任意标记阶数，不是本实际核部门反例。 |
 | [多重 conormal 比较](work/source-noncartier-multiple-algebra.md)、[active conductor](work/source-active-conductor-local.md) | 固定 embedded double curve 可有任意大局部 support defect，不能替代实际 transport。若 \(S\) 沿 \(R\) generically singular 且首个 conormal map 秩一，其核精确为 \(\mathcal O_R(-S)\)；重数二／三自动满足，\(\operatorname{ord}_R(h)>\operatorname{ord}_R(I_A)\) 另给高阶版本，允许 \(R\subset C\)。在 reduced fixed cycle 前提下另有 transverse normalization correction \(\le K+b\)，未界定全部 conductor。 |
-| [无共同点 partner](work/no-common-point-kernel-bound.md)、[Picard-one incidence](work/no-common-point-incidence-bound.md)、[Hodge／spherical pair](work/no-common-point-hodge-bound.md) | 给定 bounded \((Y,H)\)、ordinary degree \(d\le K\) 与 generic smooth integral transpose，rank one 排除 passive prime；纯性与 simplicity 给 \(h^0(I_A(S))=1\)，bounded \(A\) 与 Riemann–Roch 给完整 \(H^2S\le mH^3\)。ordinary two-step dominance 时另可运输前述 full-support 证明；transposed genus \(\ge3\) 自动满足，允许正次数 stable maps 的原 genus \(0,1\)。全部 sheaves 有界及 exact-class 结论保留 realization 依赖；次数、伙伴和 kernel 未生产，高秩 genus-two quotient 未排除。 |
+| [无共同点 partner](work/no-common-point-kernel-bound.md)、[Picard-one incidence](work/no-common-point-incidence-bound.md)、[Hodge pair](work/no-common-point-hodge-bound.md)、[次数选择](work/ideal-kernel-degree-selection.md)、[ideal 运输](work/ideal-kernel-degree-normalization.md)、[genus-two quotient](work/ideal-kernel-genus-two-quotient.md) | 给定 bounded \((Y,H)\)、\(d\le K\)、generic smooth integral transpose，rank one 的 purity／simplicity 给 \(h^0(I_A(S))=1\) 及 \(H^2S\le mH^3\)；two-step dominant 部门也完成全部 sheaves，transposed genus \(\ge3\) 自动适用，原 positive-degree stable maps 可含 genus \(0,1\)。新 full-ideal transport 给逐 source 类 \(K_\alpha\) 及 very-general-target 选择归结，未给跨类界。剩余 genus two 现有原 \(Y\to\mathbf P^1\)、\(H^2F\le d^2/2\) 与 bounded vertical null primes；whole-fiber part \(\deg B\le HA\)，完整 vertical regular \(S\) 在统一 nef shift 下有界。原 \(X\) map、horizontal／nonregular passive 支持及统一次数仍开放。 |
 
-[点对象窗口](work/point-object-moduli.md)、[行列式极化](work/point-determinant-polarization.md)、[低切向像](work/source-low-tangent-image.md)、[铅笔约束](work/source-pencil-completion.md)及[可动比较](work/source-pencil-movability.md)继续保留。[非正规 integral 完成](work/source-active-normalization.md)、[Cartier movement](work/source-conductor-movement.md)及其 cross-note 依赖继续有效。[源传输](work/source-noncartier-multiple-hessian.md)与[正规完成](work/source-noncartier-multiple.md)的原范围保留。共同点部门的完整支持已完成，且该格式仍排除秩一；新无共同点部门只在上述显式 bounded-degree／rank-or-chain 前提下完成。更广生产、一般高秩 genus-two 情形、较坏 original fibers 及其它 kernel 类型仍需输入。
+[点对象窗口](work/point-object-moduli.md)、[行列式极化](work/point-determinant-polarization.md)、[低切向像](work/source-low-tangent-image.md)、[铅笔约束](work/source-pencil-completion.md)及[可动比较](work/source-pencil-movability.md)继续保留。[非正规 integral 完成](work/source-active-normalization.md)、[Cartier movement](work/source-conductor-movement.md)及其 cross-note 依赖继续有效。[源传输](work/source-noncartier-multiple-hessian.md)与[正规完成](work/source-noncartier-multiple.md)的原范围保留。共同点部门已完成且仍排除秩一；无共同点结果保留 bounded-degree／rank-or-chain 输入。逐类 \(K_\alpha\) 不给跨类 selector，genus-two 的原 \(Y\) fibration 不把原 \(X\) 变成 fibered model；全部 horizontal／nonregular 支持、更广生产及较坏 original fibers 仍需输入。
 
 ## 三次型与收缩边界
 
@@ -154,7 +154,7 @@
 
 ## 当前推进
 
-1. 核生产与 ordinary degree：共同点部门保持闭合；无共同点的 Picard-one 或 two-step dominant 部门已完成给定次数后的全部支持界。重点生产实际 kernel、bounded partner 与统一 \(H\gamma\) 界；spherical pair 的 rank gap 未受 Ext／\(H^3\) 控制，高秩 genus-two quotient 仍是独立缺口。
+1. 核生产与 degree selector：在 finitely many very general targets 上，选择每个 occurring source 变形类的一个 eligible bounded-degree 代表；现有 \(K_\alpha\) 仅逐类，local transport 保持次数且 fixed-factor kernel rigid，未提供下降。genus-two 原 \(Y\) pencil 已建立，继续处理原 \(X\) rational map、horizontal 支持及无 regular full section 的 passive 情形；不能把 vertical 条件完成写成全 genus-two 定理。
 2. 度量选择与提取：统一控制类内 \(\Delta\) 或其 canonical 中心；复结构变化不改变 \(R\)。同时从一般孤立端提取有界 primitive，处理非孤立奇异集。没有实际 \(R\)-逃逸序列，已有逐类紧性不提供统一常数。
 3. 未受控商与收缩：有界源商秩至多三已闭合，源秩六／七两条路径仍分开保留。推进 movable null 面的 rational 选择、固定负类／radical 极限及保持核心的 real flop tail；有理端点与有限 cost 尚不能界定原商。四／八维 Clifford 几何、有限标记到作用图的界、秩三 mixed big 边及 singular-cubic 算术仍需输入。
 4. Affine cyclic 实现：在上述 product-block／product-action 范围之外寻找完整 positive/simple finite-lens 极化数据；普遍 normal cap 桥已被 type A 例子否定，有限 lens 的实现或排除不能由该例子、Brown 猜想或未识别的 Pfaffian smoothing 代替。
@@ -164,6 +164,6 @@
 
 ## 记录边界
 
-本页整合第二十九批 1 篇冻结笔记，并通过分组链接保留此前成果。前二十八批提交依次为 17c1367、288410f、61957cf、80c3b8e、3830830、8e9aa74、1b8fbc3、d544311、c5f7e30、b8605f4、7fad0ae、2f651a7、be2fa1a、bc34ea1、96c17ba、f8e6231、9178960、1ef4063、ef06c73、8b5604d、41e0cd2、3444641、c218fa9、034ff28、14b8c33、6549148、713f3c2、0eaec8b。Lacia 按入口组织整合，团队遵守 Owner 的并发与层级限制。
+本页整合第三十批 3 篇冻结笔记，并通过分组链接保留此前成果。前二十九批提交依次为 17c1367、288410f、61957cf、80c3b8e、3830830、8e9aa74、1b8fbc3、d544311、c5f7e30、b8605f4、7fad0ae、2f651a7、be2fa1a、bc34ea1、96c17ba、f8e6231、9178960、1ef4063、ef06c73、8b5604d、41e0cd2、3444641、c218fa9、034ff28、14b8c33、6549148、713f3c2、0eaec8b、9980537。Lacia 按入口组织整合，团队遵守 Owner 的并发与层级限制。
 
 来源定位、前序检索及局部代数检查只支持其明确用途；文档检查覆盖链接与格式。本批没有追加独立数学审计，未变结果没有重新复核。全部新论证尚待独立复核，普遍选择子上界和实际无限紧致变形族仍未得到，整体研究目标继续推进。
