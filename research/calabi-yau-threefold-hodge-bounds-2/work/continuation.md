@@ -1,158 +1,96 @@
-# Active residual-source handoff
+# Quota frontier handoff
 
-Date: 2026-10-28. Batch baseline: 8620a6a. **The goal is active and the unrestricted Hodge-bound proposition remains unresolved.** Owner's current instruction is to continue until the weekly remainder is about 1%, then finish the natural batch, pause the goal and check every subagent.
+Date: 2026-10-28. Focused batch baseline: f74f431. **The unrestricted Hodge-bound proposition is unresolved. The weekly quota threshold has been reached, and no new research branch may start in this batch.**
 
-The recorded official account/rateLimits/read snapshot at 2026-10-29T01:32:11Z reports 94% used in the 10080-minute weekly window, or about 6% remaining. Root monitors this pending threshold; work continues now. A natural batch may finish before the threshold, and further research continues while the remainder is still above it. Do not substitute an older quota reading for this current status.
+## Current stopping instruction
 
-The live read-only monitor is PTY session 8976, running uv run python /tmp/lacia-weekly-quota-monitor.py. It reads the official endpoint every two minutes, writes only the sanitized quota state to /tmp/hodge-current-weekly-quota.json, and exits when weekly use reaches 99%. Root must poll the live session and distinguish a running observation timeout from completion. A stale state file is not a terminal signal. After the threshold and natural batch completion, root pauses the goal and confirms that all subagents have stopped.
+Owner instructed Lacia to continue until weekly remainder is about 1%, finish that natural batch, pause the goal and check every subagent. The official account/rateLimits/read observation at **2026-10-29T01:52:27.494380Z** reports **99% used, 1% remaining** in the 10080-minute weekly window.
 
-Read [ENTRY.md](../ENTRY.md) in full when resuming, then [result.md](../output/result.md) and [residual-source-route.md](residual-source-route.md). The latter is the current detailed synthesis. [source-production-route.md](source-production-route.md) and [global-repair-route.md](global-repair-route.md) preserve the preceding batches. The three supplied papers retain their accepted status under [input authority](../input/README.md). All new deductions await separate mathematical review; structural artifact checks do not certify them.
+The read-only quota monitor was PTY session 8976, running uv run python /tmp/lacia-weekly-quota-monitor.py, with sanitized state at /tmp/hodge-current-weekly-quota.json. It exited with code zero after that threshold observation. It is terminal; the earlier 94% and 95% snapshots are obsolete.
 
-The target remains an absolute Hodge bound. Movable-volume, admissible-adjoint and polarized-adjoint bounds are sufficient routes, not stronger replacement objectives. No unbounded-Hodge source family has been constructed.
+The current instruction is to finish only this focused natural batch. No new mathematical branch or child is authorized. Root owns the final scoped commit, synchronization, all-agent check and update_goal pause. **This handoff records the requested pause as pending those root completion actions, not as already applied.** An observation timeout or stale state file is not substituted for the confirmed terminal monitor result.
 
-## Main completed change
+After a later explicit resume, reread [ENTRY.md](../ENTRY.md) in full, then [result.md](../output/result.md) and [quota-frontier-route.md](quota-frontier-route.md). The preceding [residual-source-route.md](residual-source-route.md) is committed in f74f431. All new deductions await separate mathematical review; the aggregate artifact pass is structural.
 
-* **The nonnormal three-generator surface remainder is closed.** [The actual fractional-pencil theorem](nonnormal-ruling-descent.md) gives $r\le19$, contrary to $r\ge122$, from the true restriction-space budget. [The independent rank-jump theorem](nonnormal-incidence-production.md) produces an actual point or line projection of codimension at most two contracting the source prime, with degree at most six. Neither needs a morphism from the nonnormal divisor to the smooth incidence surface. Lower-dimensional defects and growing generator count remain. The [reduced conductor square](conductor-square-production.md) is a structural construction in this closed sector, not a new surviving gate.
-* **A supplied noncanonical quasi-étale target is enough.** [The strengthened theorem](quasietale-target-production.md) needs only an actual finite quasi-étale $X\to S$, normal noncanonical $S$, and finite ordinary $\pi_1(X)$. It allows arbitrary source Picard number and needs no minimizing-pullback or polarization descent. It bounds the whole degree, finite fundamental-group order and integral movable minimum, giving birational and Hodge boundedness. Actual boundedness of every original small model is not asserted.
-* **The arbitrary admissible carrier preserves the whole source.** [The general theorem](hodge-carrier-production.md) requires both final integral nef-big classes and the actual small ample trace. It proves source-prime noncontraction, split injections of source $H^2,H^3$ into the carrier's intersection cohomology, the exact degree-two restriction kernel, and a linear bound for the full source Picard number. Full Hodge control still needs a middle-cohomology or source-Chern estimate.
-* **Unequal all-crossing nodal overlap is fully paid.** [The weighted geometry](weighted-overlap-production.md) gives the old asymptotic gap without equal weights and makes every curve-exceptional prime visible. Its [Hodge companion](hodge-carrier-production.md#the-actual-unequal-weight-nodal-overlap) retains all curve genera, controls the source Chern pairing and gives a direct full Hodge bound. The controlled attachment forest extends only the gap theorem automatically.
-* **The same canonical degeneration compares middle Hodge numbers.** [The central comparison](rational-inventory-production.md) proves $IH^3(Y)\hookrightarrow\operatorname{Gr}_3^W H^3_{\rm lim}(B)$ in the actual crepant Calabi–Yau degeneration. It yields a direct endpoint Hodge comparison with every exceptional-prime and class-group cost retained. It is not a general frontier-Hodge claim.
-* **The new minimum changes the adjoint gate.** [The attained invariant](adjoint-endpoint-generation.md) is $\beta=\min\operatorname{vol}(K_T+M)$ with $M$ integral nef-big; the adjoint need not be nef. Bounded $\beta$ implies source Hodge boundedness. At a secondary-normalized minimizer, $\dim\phi_{|M|}\le2$, and either $M^3<27$ or a moving degree-at-most-three surface pencil occurs. Small $M^3$ alone has not supplied a bound for $\beta$.
-* **Growing canonical order on the retained positive-width ladder is excluded.** [The marked-width theorem](section-loss-production.md) permits arbitrary smooth dominating refinements and subsequent smooth crepant small modifications. Both final nef conditions force a linear objective floor above the actual point objective, even with arbitrarily many centres and growing section loss. A genuinely changed polarization, exceptional weighting, ring or non-dominating model is still possible.
-* **Finite contact collision has an actual source operation.** [The contact theorem](contact-degeneration-production.md) bounds the minimal elliptic residue of any smooth generic ordinary quadruple curve by $g\le1$ and discriminant degree at most $24$. Its stated clean ample-half-branch scope gives explicit projective crepant contractions, hence cannot occur at Picard number one. The raw nonminimal collision, higher jet data and full source inventory remain.
-* **One actual quartic surface sector is bounded.** [The discriminant theorem](quartic-discriminant-production.md) makes the actual $P_0=0$ image $1/4$-lc and rationally factorial and its discriminant eigenmodules acyclic. Under the additional actual Du Val and nef-big anticanonical hypotheses, normality controls nonnef roots, the square-root gap contradicts the source jet surplus, and the source is Hodge bounded. Those surface hypotheses are not inferred from $1/4$-lc.
+## Fixed target and accepted input
 
-## The completed surface scope
+The target remains one absolute bound for $s(X)=h^{1,1}(X)+h^{2,1}(X)$ on all smooth strict projective Calabi–Yau threefolds. Volume minima are sufficient routes, not stronger replacement objectives. No unbounded-Hodge family has been constructed.
 
-The closed sector is the retained smooth strict Picard-one source with ample free primitive minimum, $V\ge730$, $r\ge122$, $c_2H<V+24$, three quadratic generators, and one parameter curve of degree three or four whose full inverse cycle is one reduced prime $D\equiv H$ of generic degree two. The earlier degree-five-through-seven construction and normal/line/conic exclusions retain their scopes.
+The three supplied papers retain the authority specified in [input/README.md](../input/README.md). The optional October middle-Hodge premise remains unadopted and unused. The established central intersection-Hodge comparison has its own Calabi–Yau semistable proof.
 
-For a general actual primitive inverse prime, a true budget
+## The new main frontier
+
+The attained polarized-adjoint invariant is
 $$
-\dim(W+tW)\le r+4g-4
+\beta(X)=\min_{T,M}\operatorname{vol}_T(K_T+M),
 $$
-gives $r\le8g-5$ in the finite-fundamental-group case. This does not produce the required prime, nonconstant parameter or restriction-space identity for every higher-generator module.
+with smooth projective $T$ birational to $X$ and integral nef-big $M$. Minimize $a=M^3$ among its minimizers.
 
-The conductor square gives a finite $S_2$ intermediate model with exact source conductor $\mathcal O_X(-D)$ and an integral Cohen–Macaulay conductor surface. It retains $H$ and $R_1$. It does not transfer the old linear presentation, prove flatness, normalize the conductor surface or extend the field involution. Those properties are not needed to close the stated surface sector.
+[polarized-adjoint-wall.md](polarized-adjoint-wall.md) closes the former large-$a$ degree-at-most-three pencil branch by producing an actual point with Seshadri constant at least one. The neutral point blowup preserves the complete adjoint ring and lowers $a$. It gives $1\le a\le26$.
 
-## The new adjoint normalization
+[small-nef-adjoint-volume.md](small-nef-adjoint-volume.md) extends the point production to every effective nef-big divisor, including fixed, reducible and nonreduced representatives. The final result, superseding the intermediate $h^0(M)\le1$, is
+$$
+\boxed{M^3=1\quad\text{or}\quad
+2\le M^3\le26,\qquad H^0(T,M)=0.}
+$$
+At cube one the point blowup has zero cube and is not a big competitor. Small $M^3$ alone has not supplied a bound for $\beta$; no actual family showing failure of such a bound is claimed. The old large-cube pencil wall is no longer a surviving task.
 
-Define
-$$
-\beta(X)=
-\min_{\substack{T\text{ smooth projective birational to }X\\
-M\text{ integral nef-big}}}
-\operatorname{vol}_T(K_T+M).
-$$
-Birkar volume DCC gives an actual minimizer and Birkar–Zhang gives a universal birational multiple. The comparison is only
-$$
-1\le\beta(X)\le\mu_{\rm adj}(X).
-$$
-No equality or reverse linear bound has been proved.
+The general relation remains $\beta\le\mu_{\rm adj}$. [minimal-point-adjoint-geometry.md](minimal-point-adjoint-geometry.md) proves equality only if a global $\beta$-minimizer is actually presented by a simultaneous distinct-point blowup of a smooth Calabi–Yau model. Contracting all weights at most two produces both admissible nef-big classes and preserves the entire ring. Its secondary cube rises; the discarded-point count and retained canonical gap are not controlled by the present argument.
 
-Minimize $a=M^3$ among the minimizers. The actual point operation $M'=\pi^*M-E$ preserves the complete adjoint ring and lowers $a$ whenever it is nef-big. Thus $a>1$ forces $\epsilon(M;x)<1$ at every point. The resulting alternative is
-$$
-a<27
-\quad\text{or}\quad
-1\le M^2S\le3,\quad h^0(T,S)=2,\quad MS^2=0
-$$
-for an actual complete connected moving surface pencil in the large-$a$ branch. The pencil is not asserted free.
+## Source Hodge and conductor change
 
-Any integral nef decomposition $M=P+Q$ with $P$ nef-big and $Q$ nonzero gives strict $\beta$ descent. The remaining wall is failure of nefness of the needed subtraction, not failure to make its adjoint nef. At a normalized minimizer the first system has image dimension at most two, so universal unscaled generation is not a viable next premise.
+| New mechanism | Achieved scope | Retained gate |
+| --- | --- | --- |
+| [Canonical-weight tower](source-chern-transfer.md) | Arbitrary smooth point/curve blowup tower, even overlapping or infinitely near, with final $L\sim_{\mathbf Q}\pi^*H-\lambda K$ and both nef-big conditions: exact source-Chern transfer and $c_2(X)H\le12L^3+36$ | Proportional weighting and actual final positivity are inputs; other weights can have negative correction |
+| [Rational leaf](exceptional-chern-geometry.md) | Arbitrarily weighted disjoint rational leaves, each attached once to the all-crossing nodal core: $c_2(X)H\le(37/3)L^3+36$ | Nonleaf/intersecting attachments, triples, nonnodal and general infinitely near weights |
+| [Growing generator](growing-generator-geometry.md) | Any projective surface normalization defect in the retained Picard-one minimum gives $r\le8g-5$ and $s(X)\le288g-179$ | No upper bound for $g$; lower-dimensional defects and $S_2$ remain |
+| [Weighted normal geometry](primitive-quadratic-normal-bundle.md) | Smooth elliptic line-conductor, one quadratic generator: actual smooth double-cover ambient and, when $c_3(X)>-18H^3$, a negative normal quotient curve outside the conductor | No degree bound, field or model operation from that curve; worse conductor types excluded |
+| [Canonical support](conductor-canonical-support.md) | In the source-prime-preserving remainder, all curve-centred canonical-modification primes are counted by an integral charge, at most $18\Delta+9\Delta^2$ | Point-centred rational squared degrees, their count, Cartier index and middle intersection cohomology |
 
-Small $a$ leaves $\operatorname{vol}(K_T+M)$ uncontrolled. The new invariant is a sufficient source-boundedness route; no absolute upper bound is proved.
-
-## Exact direct Hodge control
-
-For any smooth admissible model with the same small ample trace,
+The two Chern results give full Hodge bounds only with the same actual small terminal Gorenstein ample trace required by the existing carrier theorem. Their constants are respectively
 $$
-h^{1,1}(X)+r_L\le2\,417\,113\,856\,\nu+46\,080,
-\qquad \nu=L^3,
-$$
-where
-$$
-r_L=\#\operatorname{Supp}K_T^\Omega
--\#\{\text{carrier divisors contracted to points}\}\ge0.
-$$
-The carrier's source $H^3$ has no source-prime loss. This does not alone bound $IH^3$ of the carrier.
-
-For the actual all-crossing unequal-weight nodal presentation, with the original small terminal Gorenstein trace,
-$$
-c_2(X)H\le c_2(T)L\le12\nu+36,
-$$
-$$
-IH^3(Z)\simeq H^3(X)\oplus\bigoplus_iH^1(C_i)(-1),
+s(X)\le4\,834\,228\,288\,\nu+93\,888-2r_L
 $$
 and
 $$
-\boxed{s(X)\le4\,834\,228\,288\,\nu+93\,888-2r_L.}
+s(X)\le4\,834\,228\,304\,\nu+93\,888-2r_L,\qquad\nu=L^3.
 $$
-The earlier disjoint-centre estimate remains valid in its smaller scope with its own sharper constant. Arbitrary rational attachments, nonnodal/triple intersections and unrestricted infinitely near centres still need their Chern comparison.
+No bound for $\nu$ or universal presentation of a minimizer is supplied.
 
-The retained high-volume estimate on its residual source minimum remains
-$$
-s(X)<36\,243\,581\,184\,\mu(X)^{3/4}.
-$$
-The primitive-endpoint volume comparison uses one factor, $\mu(X)\le C_3\mu(B)$, without an accumulated chain-length cost. No uniform bound for the endpoint parameter has been proved.
+For generator growth, the theorem treats all generic ranks and all inverse prime classes; the nonconstant parameter and true restriction-space budget are produced in rank one. Every $g\le15$ is surface-free at $r\ge122$. The complementary regime has $g\ge(r+5)/8$ and remains possible. Normality in codimension one alone is not normality.
 
-## The direct primitive inventory
+The positive complete canonical-adjoint attempt has no new note. Its retained permanence limitation is that the birational source field and source primes already seen by the projection survive, while the pushed class is a positive multiple $maH$. It does not make a proper subfield or a smaller source class. An extension of the source field is not a subfield of it.
 
-For the same actual canonical central fibre $Y$ and smooth endpoint $B$, the new comparison is
+## Actual contraction cost and field operation
+
+* [Clean contact](collision-minimalization.md) now gives the complete comparison $s(X)\le\rho(Y)+ih^{2,1}(Y)+9$ for the same supplied clean crepant contraction, including class-group defect at most eight. The cost is at most two outside the rational Du Val del Pezzo point case. In the elliptic-contact point case with rational resolution, raw discriminant degree is at most $216$ and nonminimal scaling degree at most $18$. A smoothing of this same $Y$, when supplied, gives $s(X)\le s(X_\eta)+9$. Neither a smoothing nor a count of operations is produced.
+* [Critical polar companion](critical-polar-cycle-geometry.md) is produced from the actual lc critical identity-cycle valuation under generic full-quartic squarefreeness. If the represented prime is normal with rational singularities, its source program gives a bounded fibred branch or an actual crepant contraction. Outside the fibred branch, its minimal elliptic discriminant degree is at most twelve. The full trace still contains all higher-centre components, and the generic/normality hypotheses remain.
+* [Primitive inventory selection](primitive-inventory-selection.md) produces a minimal-face contraction of one low-degree del Pezzo fibre plus the forced nodes in the stated disjoint inventory. The same obstruction supplies their smoothing relation. Degrees at most four are excluded on a primitive source, including degree four by its explicit two-stage global deformation argument. With $t$ del Pezzo surfaces and $u$ remote node fibres, relative rank is at most $5t+u$ and class-group defect at most $4t+u$. No bound for the counts or endpoint is proved.
+* [One nef quartic root](quartic-target-selection.md) on the supplied exact smooth geometrically rational target produces a compatible Hirzebruch target using only polarization-null contractions. The original coefficient vanishes and the actual quadratic intermediate gives $V<256^4$ in the jet scope. Exact smooth-target production, root nefness and positive intrinsic fixed part remain.
+* [Universal curve contraction](universal-curve-contraction.md) and its [companion](universal-curve-germ.md) produce smooth equivariant blowdown and all four source descents for a disjoint universally exceptional orbit $E\simeq\mathbb F_e$, $e>0$, $E|_E=-S+bf$, $e+b\ge0$. Nef pushforward and the same canonical-volume budget survive even with negative total normal degree and base curves. Overlapping/balanced/positive-genus orbits, both normal summands negative and global transfer threshold remain.
+* [Even-involution field](finite-target-selection.md) uses a supplied smooth very-ample endpoint and small anti-symplectic involution with the actual trivial fibre characters. Its full odd system has exact base sixteen reduced points and gives an even-degree proper field of degree at most twelve for $V>432$. It does not construct the initial involution or endpoint, prove finiteness from the original source, or bound target volume. Its section codimension grows.
+
+The independent general primitive-cost route produced no new artifact. Its same-degeneration formula
 $$
 s(X)\le s(B)+\operatorname{def}_{\rm Cl}(Y)
-+\sum_E(1+q_{\rm geom}(E)).
++\sum_E(1+q_{\rm geom}(E))
 $$
-It controls central $IH^{2,1}$ by the endpoint; it does not bound the endpoint, class-group defect, rational-prime count or nonrational irregularity sum. A separately chosen Wilson endpoint is not automatically this $Y$.
+remains intact. No additional Hodge monotonicity, inventory bound or endpoint selection was inferred.
 
-[The primitive absorption theorem](primitive-geometry-production.md) gives $N\le K_E^2-5$ only for the actual entire common-point fibre, supplied projective relative flops and resulting smooth del Pezzo surface. It does not manufacture a common target for an arbitrary inventory. The negative section of a point-contracted $\mathbb F_1$ need not admit a projective isolated flop.
+## Remaining frontier for a later authorized resume
 
-## Produced model and retained gate
+The principal general problem is the canonical contribution at the small normalized nef cube. Other concrete remaining quantities are growing generator count and lower-dimensional defect, point-centred canonical extraction, source-Chern transfer outside the proved weights, and the endpoint/count cost after the actual contractions.
 
-| Route | Actual new output | Remaining gate |
-| --- | --- | --- |
-| [Small adjoint image](point-relocation-production.md) | If $A^3\le B$ and $|A|$ is birational, a bounded smooth representative carries $Q=K+6P$ with both $Q,Q-K$ nef-big and bounded $Q^3$ | Produce birationality or the sufficient actual section count; fewer sections, lower-dimensional image and a proper field remain |
-| [Whole conductor base](conductor-finite-model-production.md) | Intrinsic bounded Segre defect $\delta$, total Rees multiplicity at most $\delta$, actual finite normal image, and compatible canonical modification with $P^3=V-\delta$, $P^2K\le3\delta$, ample integral Weil $K+7P$ | The finite normal image itself need not be canonical; new $P$-null extraction, index and middle intersection cohomology remain uncontrolled; no absolute volume descent |
-| [Positive-width ladder](section-loss-production.md) | Every covered final pair $L=nM-jK$, $L-K$ has $L^3\ge(V-6)/(56+40\sqrt2)$, even after arbitrary dominating refinements and smooth crepant small changes | A successful minimum competitor must leave the retained-polarization ladder; zero width and other fibre types are separate |
-| [Cubic source cycle](cubic-cycle-production.md) | Normal-jet matrix removal contracts spectral-subcritical negative blocks; two moving-polar criteria give effective norm models and exclude reverse B, hence Hodge bounds | General critical curves, nonnegative polar degree, failed polar discrepancy bounds and surviving spectral blocks |
-| [Cubic finite contact](contact-degeneration-production.md) | Everywhere ordinary odd contact is excluded with ample half-branch; generic quadruple contact has $g\le1$, minimal discriminant degree at most $24$; the clean scope gives actual crepant contractions; odd-contact genus is charged to discriminant multiplicity | Raw nonminimal collision and jet data, singular/nonample contact, full-trace inventory and source-invariant transfer through the canonical endpoint |
-| [Quartic discriminant](quartic-discriminant-production.md) | For the supplied canonical weak-del-Pezzo actual target with $P_0=0$, $2p-\delta\le C\sqrt{p+1}$ or an original-field quadratic intermediate; the source jet surplus makes the sector Hodge bounded | Produce/control $P_0$, a suitable actual target or coefficient vanishing outside this surface class |
-| [Quartic point removal](transfer-threshold-production.md), [companion](quartic-threshold-ray.md) | All positive ordinary point planes on the smooth common cover contract equivariantly; all four source maps, the same $D_X$ and canonical-volume bound survive with finite base locus | No uniform $\tau_{\rm pt}$; remaining curve genus, full conductor, negative canonical fixed-part intersection and singular or non-plane rays |
-| [Supplied finite target](quasietale-target-production.md) | $e|\pi_1(X)|\le N_J$ and $\mu_{\rm mov}(X)\le N_JM_J$ with no polarization descent | Produce the actual finite noncanonical quasi-étale target; the proof does not create a common frame |
+The critical polar and quartic operations require their actual generic, normality, root or orbit inputs; those inputs are not universally produced. The previously closed three-generator surface sector and supplied noncanonical quasi-étale target sector remain closed in their recorded scopes. The old positive-width retained canonical ladder is still excluded, including arbitrary dominating refinements.
 
-For the positive-width ladder, the unscaled order is $j\le3$. The stronger cube floor $V-96$ belongs only to the original intrinsic or stated crepant-small model; it is not transported across arbitrary noncrepant refinements. The valid general floor uses both final nef conditions. It already exceeds the actual point objective when $V^{1/4}\ge1600$.
+These are recorded research options, not authorization to start another branch now. Owner's reached quota instruction requires this batch's closure and pause.
 
-For the quartic point operation,
-$$
-(M^{\rm pt})^3=M^3+\sum_Pb_P^3
-\le m_3^3\operatorname{vol}(\mathscr L).
-$$
-The cumulative charge has no multiplicative stage factor. The new finite-base system is nef, not necessarily generated. Its norm still pushes to the original $D_X$. No comparison $\tau_{\rm pt}\ge\tau$ is asserted for arbitrary choices of MMP.
+## Exact batch and ownership
 
-The cubic weighted operation requires the full source trace, including represented primes above higher target centres. A block with spectral radius at least one does not prove nonconstant sections exist. Complete pole removal and reverse-B exclusion are separate until the stated moving-polar criterion supplies both.
+The [frozen manifest](quota-frontier-route.md#frozen-mathematical-manifest) contains fifteen new mathematical paths. Together with quota-frontier-route.md, output/result.md and this continuation, the exact focused batch has eighteen paths. The expected inventory is /tmp/hodge-quota-frontier-expected-manifest.json; the validator/root will provide the final checked manifest.
 
-## Current next construction
+No old mathematical file is modified. The preceding seventeen-note/twenty-path residual-source batch is committed at f74f431. Synthesis owns only the current three record files, makes no commit and has no children. Root must perform the one aggregate link, formatting and manifest pass, scoped commit/synchronization, all-agent check, then the requested goal pause. Do not treat the structural pass as mathematical certification.
 
-1. Use the new $\beta$ normalization to control its canonical-volume contribution or the actual degree-at-most-three pencil's integral nef wall. Do not demand unscaled generation at a normalized minimizer.
-2. Control the produced primitive endpoint and the remaining exceptional/class-group inventory directly. The new middle-Hodge comparison removes one unknown but leaves genuine divisor costs.
-3. Address lower-dimensional normalization defects, larger parameter loci and growing generator count. The completed three-generator surface branch no longer needs a ruling lift.
-4. Produce a different actual source class, weighting or model when pursuing a global adjoint competitor. Growing canonical order on the same positive-width all-line polarization is already excluded, including arbitrary dominating refinements.
-5. Remove the remaining cubic spectral obstruction, control nonminimal collision/jet data, or transfer the complete source invariant through the actual clean-contact contraction. Generic companions cannot replace the full trace above higher target centres.
-6. Control the quartic fixed part, actual target/coefficient data outside the supplied canonical weak-del-Pezzo sector, or the remaining transfer threshold after the produced point-plane removal.
-7. Produce a useful finite target or common frame. Once an actual noncanonical quasi-étale target exists, the finite-fundamental-group Hodge sector is closed without a descended minimum.
+The active unit is /Users/Reiko/Project/Research/calabi-yau-threefold/research/calabi-yau-threefold-hodge-bounds-2. Work outside this unit is restricted to temporary storage and the registered read-only predecessor/cache sources. Do not read AGENTS2.md or concurrent deformation-finiteness contents, modify AGENTS.md, or reset, clean, move or stage another unit's work.
 
-These are research choices, not additional requirements that every continuation must complete. The optional October middle-Hodge premise remains unadopted and unused. The new central comparison has its own proved Calabi–Yau/semistable argument and does not adopt that premise.
-
-## Record boundary and ownership
-
-The current batch is based on 8620a6a. Its [frozen manifest](residual-source-route.md#frozen-mathematical-manifest) contains seventeen new mathematical paths; together with the three synthesis records the scoped batch has twenty paths. The preceding batch's one authorized old mathematical backslash correction was already committed at the baseline; it is not a current editing authorization. This batch makes no old mathematical-file changes.
-
-Synthesis owns only [residual-source-route.md](residual-source-route.md), [result.md](../output/result.md), and this handoff. Root owns the exact scoped commit, remote synchronization and one aggregate link/format/manifest pass. Synthesis makes no commit and spawns no children. Do not create an extra note for an unchanged no-result or repeat an old proof audit.
-
-Preserve concurrent repository work. Do not reset, check out, clean, move or stage another unit's changes. Work only in the active unit and temporary directories; registered predecessor Hodge and research-cache sources are read-only. Concurrent deformation-finiteness contents are excluded.
-
-## Workspace and depth
-
-The active unit is /Users/Reiko/Project/Research/calabi-yau-threefold/research/calabi-yau-threefold-hodge-bounds-2. Exploration agents must not read AGENTS2.md or modify AGENTS.md.
-
-The maximum is thirty-two concurrent agents and three levels including root: root is level one, a lead is level two, and its specialist is level three. Level-three specialists must not spawn. Further specialization returns to root for capacity and depth coordination.
-
-After interruption, reread ENTRY.md and this active record. The current pending quota instruction controls the eventual pause. A completed natural batch alone does not pause the goal while the latest monitored weekly remainder remains above the requested threshold.
+The team ceiling remains thirty-two concurrent agents and three levels including root. All level-three specialists must not spawn. At the current quota boundary every mathematical branch is stopping; no new child or branch is authorized. After the final all-agent check, the root's goal state and final report determine the completed pause.
