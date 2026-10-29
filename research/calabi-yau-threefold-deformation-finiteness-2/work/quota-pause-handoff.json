@@ -1,0 +1,220 @@
+{
+  "version": 4,
+  "unit": "research/calabi-yau-threefold-deformation-finiteness-2",
+  "role": "Root Lacia, research lead. Address user Owner.",
+  "goal": "PAUSED by explicit Owner request at approximately1% weekly quota after finishing naturalbatch34. Original unrestricted finiteness objective UNRESOLVED.",
+  "entry": "ENTRY fullyread at start of currentcontinuation; previousgoalturnPROGRESS (31/32commits).",
+  "commit": "9dc243e",
+  "pushed": true,
+  "lastCompletedBatch": 34,
+  "commitsThisTurn": [
+    "d191ff7 (33,pushed)",
+    "9dc243e (34,pushed)"
+  ],
+  "sharedMain": "Other-thread f2a94a1 and8620a6a ancestors untouched; explicitownpathscommit/exacthashpush noforce.",
+  "currentBatch": null,
+  "currentPaths": [],
+  "recorder": "Completed34; idle.",
+  "checks": "34 exact4scope/diff/mechanicalPASS committed9dc243e; no rootedits.33d191ff7pushed. Weeklyremaining2%, Ownerconditionalpauseatabout1% imminent; liveleadssentwrapupinstructions.",
+  "liveLeads": {
+    "global_existence_reassessment": "COMPLETED frozen canonical-cap-higher-lifting253 for33; rootfullread/mechPASS. FormalboundarysmoothiffambientDefunobstr atb3zero; localunobstrfunctorssufficewithoutglobaltolocalT1onto viaFriedmanhigherδ; finiteisolatedLCIcoverskillDBdefectbyKimtrace. Universalhigherproductionstillopen.",
+    "general_existence_input": "COMPLETED frozen canonical-cap-obstructed-ambient298 for34, rootFULLscope/mechPASS. Noactualwitness; explicitArtinnonnegativeparameter-weightgradedcone→projectiveW via b_a→b_a z^a, z1recoversgerm; ordinarynonlifttransfersglobalevenwithoutpolarization/z/grading. V smoothFano3 Lveryample FULLstandardR,−K=rL⇒WcanonicalGorFano4 b3zero smoothstrictantiKCY3. Needactualnegativeweightobstvalue, notT2dimensions. ToricisolatedGor≥4rigid; productexamplesSingcurvenoteligible. Scratch /tmp/lacia-fano-cone-obstruction/ don'tstage.",
+    "birational_period_selection": "Paused/interrupted at Owner request. Previous task context: ACTIVE newhorizontal-realization outside33. SeekACTUALPPabelianCY3fibration/relative theta+zero(-1,-1)sectionflop that keepsFULLincidenceidealkernel and eflatconnectedreducednodal, or sourcepencil lci basecurve geometry/negativeA³ boundfromtargetK. GenericcurveagreementNOTeligibility; candidatecompactifiedgenus2Jacobianofrationalsurfaceχ1not suppliedexample.2childrenmodels/fullkernel andpencilbirational. Frozen33kernel3rootcheckedunchanged.",
+    "primitive_cone_smoothing": "COMPLETED frozen finite-cover-mixed-deformation461 for33; rootfullread/mechPASS. Intrinsic finitefree→finiteperfectUmap/flatclustersingtheorem; standardFano3negativeT1zero gives smoothversalbaseviaT2nonneg/Nakano. Degree44ARBITRARYnonsmoothable; actualmixedfamilylosesoriginalcovermap butcanonical/kltdeformationstill. GeneralV22fullT2zero optionalbyproduct. CYbaseseparatesmoothhull+extractiontotalsing, a0/a0gradedfinitefreecasevacuous.",
+    "real_nef_boundary": "Paused/interrupted at Owner request. Previous task context: ACTIVE fixed-centerpositivityoutside33; 2children clifford_covariance periodicprime(normalization/conductor) andselector_complex projectionactualnef/mov/psefcone. GoalD_Hpsef⇒fibration viaequivariantZariski orchooseampleHcenterpsef/mov, noRR/cubic-onlyeffectivity. Frozen33reflection3rootcheckedunchanged.",
+    "metric_global_extraction": "Paused/interrupted at Owner request. Previous task context: ACTIVE FOLLOWON actual[ω]periodzero in rational/canonical normalisolatedRFKpointcompletion evennonanalQfactorial.2children analyticlocalCl/resolution-current vscontrolled2cyclemass/weightedL2/RCD. Frozenmetric-isolated-end-exactness.mdrootFULLscope/mechPASS (authoronly2spacingfixEq9). Priorlemma existingupperboundedpotential→Lipschitz;actualnormalCM+exactness→potential;algebraizablerationalANALQfactorial=>H²0. Newgeneralperiodbridgeunproved, [ω²]0insufficient.",
+    "counterexample_mechanism": "Paused/interrupted at Owner request. Previous task context: NewACTIVE unbounded non-KählerCY3families projectivitybridge, up2children primaryactualfamilies/invariants vsanyprojectivedeformationcriterion. b2>0; Friedmanb2zeroalreadyexcludeddoNotrepeat. Needactualinfiniteprojectiveclassesorpreciseinvariantobstruction, notnonKählercounterexample; proposedunbounded-smoothing-projectivity.md."
+  },
+  "constraints": "32 concurrency, max3levels includingroot; ENTRY exploration minimal independentaudit; don't readAGENTS2/unrelatedhodge-bounds-2. Unit/tempwritesonly, pinnedread-onlysources. No TypeIII c2E bound revival.",
+  "temp": "Download/cache directory moved to system Trash. Persistent handoff is work/quota-pause-handoff.json.",
+  "next": "Do not resume research without Owner. On explicit resume, read ENTRY.md and this handoff; inspect the four saved checkpoint notes and interrupted-agent handoffs before integrating any new result. Completed research batches end at 34.",
+  "pendingPackets": {},
+  "quotaControl": "Actual account/rateLimits/read: weekly10080min used99%,remaining1%; goalpaused. Allsubagentschecked; 8runningagentsinterrupted,1becamecompletedbeforeinterrupt; no runningdescendant remains.",
+  "goalStatus": "paused",
+  "interruptedAgents": [
+    "/root/birational_period_selection",
+    "/root/birational_period_selection/cap_boundary_profile",
+    "/root/counterexample_mechanism",
+    "/root/counterexample_mechanism/conifold_torsion_realization",
+    "/root/counterexample_mechanism/nodal_period_index",
+    "/root/metric_global_extraction",
+    "/root/real_nef_boundary",
+    "/root/real_nef_boundary/selector_complex"
+  ],
+  "runningSubagentsAfterCheck": 0,
+  "pendingLateWork": {
+    "horizontal": "Parent+capchild interrupted. Modelchild completed ideal-kernel-horizontal-model.md: actualsmoothprojectiveCYcompactifiedJacobian, sectionnormalO(-1)^2/projectiveflop. Full Hecke equivalence and postflop eligibleideal/nodalflatfamily remainunconfirmed byroot. Parenthad a concrete Quot1/Arinkin route; don'tpromoteunfinishedclaim.",
+    "fixedCenter": "quotient-center-prime.md completed/frozen bychild. PseudoeffectiveD_H +infiniteB_E+nontrivialfreefiniteG⇒originalnefν1K3fibration viaσnegativeprimeuniruled/rational/freeactionobstruction. Parentandconechildinterruptedwhile saving synthesis. Check actualfiles onresume; no rootreview.",
+    "metric": "Parent interrupted; bothchildren completed handoffs. RationalKahlerray peaksection proof is candidate, NOTfullywritten/established: veryweakL2subsolution→Moser/heatkernel bound andgradient proof remains. Otherchild has conditional weightedcycleperiodcriterion: twoholcoordinateJacobians→0; periodszeroifgeneratorshaveboundedcanonicalweightedarea, actualA_(2k−1) sphereexamples. Nochildnewfiles; preserveagentfinalmessages.",
+    "nonKahler": "Parent+2childreninterrupted. Hashimoto–Sano2023 strictsimplyconnected nonKahler X(a),b2=a+3,e=−256a²+32a−224,a(X)=1. Specificsmoothingnonprojective notwholecomponent. ClaimednewholomorphicHRline12H_a allHRdegrees usingLee2024 ddbar/H3polarization andcomputedcubic/c2; no actualprojectivefamily. Parentwriting proof; no rootcheck/freeze. Readsavedfiles/statusfirst."
+  },
+  "worktreeInventory": "?? research/calabi-yau-threefold-deformation-finiteness-2/temp/\n?? research/calabi-yau-threefold-deformation-finiteness-2/work/ideal-kernel-horizontal-model.md\n?? research/calabi-yau-threefold-deformation-finiteness-2/work/quotient-center-cone.md\n?? research/calabi-yau-threefold-deformation-finiteness-2/work/quotient-center-prime.md\n?? research/calabi-yau-threefold-deformation-finiteness-2/work/quotient-fixed-center-positivity.md\n",
+  "administrativeNote": "Saved after Owner-requested pause; no research resumed and no late note reviewed or committed.",
+  "housekeeping": {
+    "timestampUtc": "2026-10-29T05:52:56.691879+00:00",
+    "authorization": "Owner requested cleanup or commit of assistant-owned dirty files after the goal was paused.",
+    "checkpointNotes": [
+      "work/ideal-kernel-horizontal-model.md",
+      "work/quotient-center-cone.md",
+      "work/quotient-center-prime.md",
+      "work/quotient-fixed-center-positivity.md"
+    ],
+    "noteStatus": "Saved as a quota-pause checkpoint. These notes are not integrated into completed research batch 34 and have not received lead mathematical review.",
+    "cachedFiles": [
+      {
+        "path": "finite-cover-mixed/cone-cohomology.pdf",
+        "bytes": 293211
+      },
+      {
+        "path": "finite-cover-mixed/cone-cohomology.txt",
+        "bytes": 82845
+      },
+      {
+        "path": "finite-cover-mixed/faenzi.pdf",
+        "bytes": 497776
+      },
+      {
+        "path": "finite-cover-mixed/faenzi.txt",
+        "bytes": 71808
+      },
+      {
+        "path": "finite-cover-mixed/twisted-one-forms.pdf",
+        "bytes": 220715
+      },
+      {
+        "path": "finite-cover-mixed/twisted-one-forms.txt",
+        "bytes": 51578
+      },
+      {
+        "path": "ideal-kernel-horizontal-model/perutz.pdf",
+        "bytes": 535731
+      },
+      {
+        "path": "ideal-kernel-horizontal-model/perutz.txt",
+        "bytes": 187500
+      },
+      {
+        "path": "nonnegative-cone/doan.pdf",
+        "bytes": 560466
+      },
+      {
+        "path": "nonnegative-cone/doan.txt",
+        "bytes": 116112
+      },
+      {
+        "path": "nonnegative-cone/hauser.pdf",
+        "bytes": 4496097
+      },
+      {
+        "path": "nonnegative-cone/hauser.txt",
+        "bytes": 147208
+      },
+      {
+        "path": "nonnegative-cone/pinkham.pdf",
+        "bytes": 7069045
+      },
+      {
+        "path": "nonnegative-cone/pinkham.txt",
+        "bytes": 234512
+      },
+      {
+        "path": "primitive-nonnegative/pinkham.pdf",
+        "bytes": 7069045
+      },
+      {
+        "path": "primitive-nonnegative/pinkham.txt",
+        "bytes": 234512
+      },
+      {
+        "path": "primitive-tonoli/__pycache__/negative_kernel.cpython-314.pyc",
+        "bytes": 13937
+      },
+      {
+        "path": "primitive-tonoli/beauville-decomposition.pdf",
+        "bytes": 304712
+      },
+      {
+        "path": "primitive-tonoli/beauville-page2.png",
+        "bytes": 117664
+      },
+      {
+        "path": "primitive-tonoli/bilinkage.pdf",
+        "bytes": 225929
+      },
+      {
+        "path": "primitive-tonoli/bilinkage.txt",
+        "bytes": 66069
+      },
+      {
+        "path": "primitive-tonoli/book-directory.html",
+        "bytes": 7378
+      },
+      {
+        "path": "primitive-tonoli/exact-minor-certificate.json",
+        "bytes": 60790
+      },
+      {
+        "path": "primitive-tonoli/finite-surface-group.pdf",
+        "bytes": 283677
+      },
+      {
+        "path": "primitive-tonoli/finite-surface-group.txt",
+        "bytes": 59108
+      },
+      {
+        "path": "primitive-tonoli/kapustka.pdf",
+        "bytes": 299229
+      },
+      {
+        "path": "primitive-tonoli/kapustka.txt",
+        "bytes": 82450
+      },
+      {
+        "path": "primitive-tonoli/minor_certificate.py",
+        "bytes": 6909
+      },
+      {
+        "path": "primitive-tonoli/negative-kernel-certificate.json",
+        "bytes": 35197
+      },
+      {
+        "path": "primitive-tonoli/negative_kernel.py",
+        "bytes": 8236
+      },
+      {
+        "path": "primitive-tonoli/projections.pdf",
+        "bytes": 301301
+      },
+      {
+        "path": "primitive-tonoli/projections.txt",
+        "bytes": 69218
+      },
+      {
+        "path": "primitive-tonoli/schreyer-tonoli-chapter.m2",
+        "bytes": 11113
+      },
+      {
+        "path": "primitive-tonoli/schreyer-tonoli-chapter.tex",
+        "bytes": 79931
+      },
+      {
+        "path": "primitive-tonoli/tonoli-announcement.pdf",
+        "bytes": 22803
+      },
+      {
+        "path": "primitive-tonoli/untwisted-kernel-certificate.json",
+        "bytes": 15449
+      },
+      {
+        "path": "primitive-tonoli/untwisted_kernel.py",
+        "bytes": 2970
+      },
+      {
+        "path": "primitive-tonoli/uzh.html",
+        "bytes": 25346
+      }
+    ],
+    "certificateCopies": "All three Python scripts and three JSON certificates in temp/primitive-tonoli are byte-identical to committed work/primitive-tonoli-certificate counterparts.",
+    "cacheDisposition": "Moved to system Trash at Owner request. Durable research artifacts and all six certified computation artifacts remain in work/."
+  }
+}
