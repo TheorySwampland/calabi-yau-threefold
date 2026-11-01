@@ -1,0 +1,17 @@
+# 输入
+
+| 输入 | 来源 | 权威性 |
+| --- | --- | --- |
+| [Physics Atlas #2](02-calabi-yau-threefold-hodge-bounds.md) | [theoretical-physics-research-atlas](https://github.com/yuriever/theoretical-physics-research-atlas/blob/56822bf8fe13e9d92d914d7c75507fa7cf489705/research/problems/02-calabi-yau-threefold-hodge-bounds.md)，提交 `56822bf` | 最高权威 |
+| [Numerical Semiampleness of Nef Adjoint Divisors](openai/numerical-semiampleness/main.tex)，2026-10-03 | [openai/math](https://github.com/openai/math/tree/1581d4cbdd69a0faf34b2089614fe2a814316a6a/preprints/Numerical-Semiampleness-of-Nef-Adjoint-Divisors-October-3-2026/build)，提交 `1581d4c` | 次级权威，可直接采用 |
+| [Log abundance in characteristic zero](openai/log-abundance/main.tex)，2026-09-24 | [openai/math](https://github.com/openai/math/tree/1581d4cbdd69a0faf34b2089614fe2a814316a6a/preprints/Log-abundance-in-characteristic-zero-September-24-2026/build)，提交 `1581d4c` | 次级权威，可直接采用 |
+| [Minimal models and Mori fibre spaces for generalized log canonical Q-pairs](openai/generalized-lc-minimal-models/main.tex)，2026-09-24 | [openai/math](https://github.com/openai/math/tree/1581d4cbdd69a0faf34b2089614fe2a814316a6a/preprints/Minimal-models-and-Mori-fibre-spaces-for-generalized-log-canonical-Q-pairs-September-24-2026/build)，提交 `1581d4c` | 次级权威，可直接采用 |
+| 本仓库前一单元的成果入口：[calabi-yau-threefold-hodge-bounds-2](../../calabi-yau-threefold-hodge-bounds-2/output/result.md) | 本仓库，提交 `535f63b` | 前序成果；直接作为出发点，不必花大量资源复核 |
+| research-cache 中接续前一单元的尝试的成果入口：[20261028-source-recovery-threshold](https://github.com/ACACIA0047/research-cache/blob/e2eebb6e4c082f76f1e357648eac7e90867335c5/problem/0002-calabi-yau-threefold-hodge-bound/attempt/20261028-source-recovery-threshold/output/result.md) | [ACACIA0047/research-cache](https://github.com/ACACIA0047/research-cache/tree/e2eebb6e4c082f76f1e357648eac7e90867335c5/problem/0002-calabi-yau-threefold-hodge-bound/attempt/20261028-source-recovery-threshold)，提交 `e2eebb6` | 前序成果；直接作为出发点，不必花大量资源复核 |
+
+* 三篇论文的结论在其原始假设、适用对象与量词下直接采用，不另设重证或独立审计任务；后两篇是第一篇直接引用的配套结果，按需读取。
+* 论文优先读 LaTeX 中的定理、适用条件和证明方法，引用时记录具体版本及所用结论。
+* research-cache 中的尝试接续前一单元；只引用其成果入口，其余材料按成果入口的链接需要时读取。research-cache 为私有仓库，本机副本为 `$HOME/Project/Research/research-cache/problem/0002-calabi-yau-threefold-hodge-bound/attempt/20261028-source-recovery-threshold/`，以提交 `e2eebb6` 为准。
+* 更早的输入见前一单元的 [input/README.md](../../calabi-yau-threefold-hodge-bounds-2/input/README.md)。
+* 前一单元与 research-cache 中的尝试的路线、待办与额外限制不构成本单元的要求。
+* 题面只把相对链接改为来源仓库同一提交的链接；论文源码原样复制，许可证见 [LICENSE](openai/LICENSE)。
