@@ -1,6 +1,6 @@
-# Global minimum and quadratic source recovery
+# Exact even conductor and the remaining global minimum
 
-Date: 2026-11-01. **The unrestricted uniform Hodge bound remains unresolved.** The second batch, continuing from `75ab14b`, bounds the quadratic generator count of the complete even section ring by the finite base length. In the specified arithmetic-genus-one witness sector, it identifies that count exactly and removes the full Artin excess at plane intersections. It also extends the extraction obstruction and gives a direct Hodge transition budget. The new deductions await separate mathematical review.
+Date: 2026-11-01. **The unrestricted uniform Hodge bound remains unresolved.** The third batch, continuing from `358bd80`, identifies the full even normalization quotient in the reduced genus-one witness sector and proves that its inverse conductor is exactly the reduced union of the actual witness curves. Independently, a whole-ideal formula excludes every pure-ideal subtraction at a normalized terminal adjoint-nef endpoint. The new deductions await separate mathematical review.
 
 ## Target and input
 
@@ -56,7 +56,16 @@ $$
 
 Every such extraction preserves both minimized quantities. All nef-big point extractions are excluded. The proof combines the exact blowup identities, nefness on the exceptional ruled surface, and nonuniruledness to exclude rational centres. These restrictions do not produce an extractable centre or a uniform bound for $\gamma$. Contracting existing canonical support also need not decrease the invariant. The full proof and the distinction from a normalization inside the $\beta$-minimizing set are in [adjoint-cube.md](../work/adjoint-cube.md).
 
-The second batch extends this obstruction to connected reduced nodal lci centres and to compatible split monomial thickenings with unequal transverse weights. For a nonnormal lci blowup, normalization changes the objective by the exact additional term $-\Delta_{\mathrm{cond}}\overline L^2$. This is a real conductor correction, but the split monomial calculation still leaves only null elliptic support at the normalized minimum. More general ideals with several Rees valuations, varying transverse structure, or non-nef intermediate transforms remain outside that exclusion. See [singular-center-extraction.md](../work/singular-center-extraction.md).
+The earlier [singular-centre calculation](../work/singular-center-extraction.md) retained an exact normalization-conductor correction. The third batch now treats every actual codimension-at-least-two ideal on a smooth model. If $N=\pi^*M-F$ is its integral nef-big transform, $R=K_W-\pi^*K_T$, and $Z=-\pi_*F^2$, then
+
+$$
+M^3-N^3=MZ+FN^2>0,
+\qquad
+J(W,N)-J(T,M)=-(K_T+2M)Z-\mathcal Q,
+\qquad\mathcal Q\ge0.
+$$
+
+The sign follows from the actual Rees-discrepancy bound $r_E\le2v_E(I)$, with the stronger curve-centred bound, and does not require nef intermediate transforms. Strictness follows from the equality case of Khovanskii–Teissier. Thus no nontrivial ideal subtraction is possible at cube one. The discrepancy argument extends through terminal index-one covers; after Fujita's polarization-preserving normalization with $K+2M$ nef, it excludes every nontrivial final-nef-big ideal subtraction at the global minimum. The earlier null elliptic possibilities are therefore numerical necessary conditions that cannot actually occur. A scoped projective flop repair also closes a one-curve zero-canonical-charge sector. See [compound-adjoint-operation.md](../work/compound-adjoint-operation.md).
 
 The global minimum condition cannot be replaced by the resulting local numerical properties. Inside every fixed strict CY birational class, a general net construction gives nef divisors with $M^3=1$, $h^0(M)=3$, one reduced base point, and $K_T+2M$ nef, while $K_TM^2$ and the adjoint volume are arbitrarily large. These are nonminimal candidates on models of a fixed source, not an unbounded-Hodge family. The construction also rules out a uniform birational multiple of the unmodified $M$ in that broader scope. Fujita's valid terminal adjoint-nef normalization and this obstruction are recorded in [small-degree-adjunction.md](../work/small-degree-adjunction.md).
 
@@ -113,6 +122,25 @@ with the missing classes identified by tangent first jets. The distinct degree-f
 The inherited degree-one witness theorem only gives arithmetic genus at most one. Rational witnesses remain outside this equality theorem; the general upper bound on the even generator count still applies.
 
 Resolving the base of $Q$ still gives a codimension-$\Delta$ subsystem of $|2H|$. It does not supply a new complete minimum selector or a smaller source volume. Also, $2H$ is not section-atomic, so the earlier generator theorem for a primitive minimum cannot be transferred to this even ring without a new argument.
+
+## The entire even normalization quotient is now explicit
+
+Write $\mathcal B=\bigoplus_{j\ge0}R_{2j}$, $S=\operatorname{Sym}R_2$, $C=\mathbf C[R_2]$, and $Q_{\mathrm{even}}=\mathcal B/C$. Throughout the retained finite-curvilinear scope, the projective support of $Q_{\mathrm{even}}$ has dimension at most one. Half-canonical generation puts the normalized first-image chart ring inside the quadratic-image chart ring; away from the finite small-contraction centres, the latter is a normal localization. Thus no divisorial normalization defect survives in the double image, without a Picard-rank or genus-one assumption.
+
+When the complete base is reduced and every marked point has the arithmetic-genus-one witness specified above, actual restriction gives distinct lines $\ell_p$ in the quadratic image. The complete even-ring quotient is
+
+$$
+\boxed{Q_{\mathrm{even}}\simeq
+\bigoplus_{p\in B_0}(S/I_{\ell_p})(-2).}
+$$
+
+This is an equality of the full graded module, including the affine vertex. It leaves no additional curve, point, thickness, or extension term. The proof uses the actual degree-five identity $R_5/(R_1R_4)=H^0(B_0,5H)$ to extend the tangent-generator relations to every quadratic coordinate. No Picard-rank assumption or additional volume-ratio inequality is needed. In particular, the third batch removes the preceding ratio assumptions from the exact even-generator count $g_{\mathrm{even}}=\Delta$; the first-image Artin-defect equality $\lambda=\Delta$ still retains its stated hypotheses.
+
+The target conductor is exactly the reduced union of the lines, and its full scheme inverse in the normal ample model is exactly the reduced union of the embedded witness curves. Their finite gluing-defect sheaves agree, including at intersections. If $H$ is ample and the earlier high-volume inequalities hold, every connected target conductor has arithmetic genus zero; its inverse is a corresponding minimally glued configuration of genus-one curves. The ample hypothesis is retained for this last fibre-cohomology step.
+
+The image ring has depth three and regularity four when $\Delta>0$. Its canonical module is the full even normalization; its unique deficiency module is the unshifted sum of the line rings. The exact algebra is in [even-normalization-geometry.md](../work/even-normalization-geometry.md), and the double-cover, inverse-conductor, and gluing proofs are in [even-conductor-line.md](../work/even-conductor-line.md).
+
+For rational witnesses, reduced-point jets allow only the normal types $\mathcal O(a)\oplus\mathcal O(-2-a)$ with $a=-1,0,1$. An isolated rational first-image fibre has zero Artin defect and complete quadratic conic restriction. A genuinely rational ample-model witness with rank-two quadratic restriction instead gives a nonnormal line and requires at least two even generators; consequently $\Delta=1$ excludes that ramified rational branch. These alternatives do not exclude the remaining conic branch. See [rational-witness-geometry.md](../work/rational-witness-geometry.md).
 
 ## Elliptic geometry controls formal thickness
 
@@ -171,8 +199,10 @@ Here $r_C$ and $q_N$ are the cyclic nodal rank and relation rank of the actual s
 
 No universally available path, endpoint bound, or circuit-excess bound has been produced. Smooth deformations of a Picard-one strict CY remain Picard one and supply no outgoing projective contraction. Integral local Hodge data and full local Torelli also admit arbitrary degree-three rank abstractly; geometric realization is not asserted. The exact chain hypotheses, proof, and endpoint obstruction are in [direct-hodge-reduction.md](../work/direct-hodge-reduction.md).
 
+The new [nodal-geometry theorem](../work/nodal-circuit-geometry.md) separates part of this route from the elliptic conductor: with the stated small ample contraction, cubic embedding, and actual odd-index lc residual, a smooth elliptic degree-one witness is disjoint from every nodal exceptional curve. Descended node functions force a normal root of multiplicity at least $(j+1)/2$, contradicting the odd-index lc bound. Remote circuits remain uncontrolled. The same note shows that changing projective rulings or making a sufficiently small deformation of one complete circuit target cannot shorten that circuit; a different global contraction or degeneration is required.
+
 ## Remaining general step
 
 No uniform bound for $\gamma$, actual source-volume recovery, or counterexample sequence has been obtained. The source-recovery results still retain the inherited finite-base and small-graph hypotheses; they do not cover every CY threefold without further reduction.
 
-The most concrete new global object is the complete even ring with at most $\Delta$ quadratic module generators. Its actual normalization defect and elliptic conductor geometry may connect the local recovery results to a source operation. The other general targets are an ideal transformation beyond the excluded extraction types, a global constraint on finite Ueda residues, and endpoint/circuit control for the direct Hodge budget. The [continuation record](../work/continuation.md) preserves the exact entry points and unresolved dependencies. The original research goal remains active.
+The most concrete new global object is the reduced conductor pinching, with its full graded normalization quotient and inverse curves known in the stated sector. A successful continuation must turn this geometry into a smaller complete source divisor or an absolute invariant bound. The canonical route now requires a change of divisor trace, rather than a more complicated pure-ideal subtraction. Rational or thick-base witnesses, actual finite Ueda residues, and remote circuit/endpoint control remain separate gaps. The [continuation record](../work/continuation.md) preserves the exact entry points and unresolved dependencies. The original research goal remains active.
