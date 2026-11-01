@@ -54,6 +54,22 @@
 | [affine bubble 的完整上同调](work/metric-bubble-cohomology.md) | 在已有秩一 semismall affine algebraization 后，Leray 与 Artin vanishing 给普通 \(k>3\) 和紧支撑 \(k<3\) 消失。HHM 的 \(L^2\) 结论另要求实际 smooth conical end；未用 GH rate 替代该条件。 |
 | [全类 collapse 与 selector](work/metric-class-collapse.md) | annular Bishop–Gromov 与双 tent Rayleigh 估计给精确 thick-point／scalar-eigenvalue 改写；Zhong–Yang 提供另一侧的特征值估计。没有用这个改写替代尚缺的统一几何存在定理。 |
 
+## 第四批归属
+
+| 记录 | 归属与新增内容 |
+| --- | --- |
+| [regular period 与独立 gap](work/metric-regular-period-gap.md) | 新采用 Sun–Wang–Zhang 的 local homology exponent、regular geodesic 与 small-loop decomposition，配合 Pan–Wei、Sormani–Wei 得 \(H_1(Z^{\rm reg},\mathbf R)=0\)。有界平行一形式的 primitive、capacity 去奇点及 Bochner／heat compactness 推出不依赖解析实现的 one-form gap。该普通 preprint 的未使用 Kummer remark 中存在错误，见下述来源边界。 |
+| [解析 regularity 与 potential](work/metric-analytic-regularity.md) | 继承 canonical volume form 与 coordinate Lipschitz；光滑解析 chart 上的 eigenvalue 界和 weak CMA regularity 排除额外 metric-singular point。双侧有界 local potential 经 Honda、normal PH extension 和 Richberg smoothing 给全局 Kähler。未证明一般奇点 potential 的存在。 |
+| [coherent cohomology 的实际传递](work/metric-analytic-cohomology.md) | 有限 Čech scalar data 全局截断后传至 approximant；\(\bar\partial^2=0\) 使 residual 只含一阶导数。新的 gap 与已证 Dirac 界给 bounded primitive，经 normal extension 分裂 cocycle，再由 analytic Serre duality 得 \(H^2(\mathcal O)=0\)。不假设奇异 smooth Dolbeault resolution 或 degeneration family。 |
+| [实际 product edge](work/metric-edge-product.md) | Product complex Laplacian 来源给足够的 Hilbert-complex 谱结构。统一 metric／weight comparison 用右逆与范数比较传递，而非比较变动 adjoint 的系数。横向能量和 Bergman peak 计算刻画一般扰动尚缺的范围。 |
+| [global period escape](work/metric-period-escape.md) | finite-étale cover 的 bounded-coordinate 论证、Deligne semisimplicity／fixed part 与 André monodromy normality 给两个全局排除。Khelifa 的 maximal-dimension bound 仅作为 equality-case 路线线索，不提供厚度。未把实际 collapse 连接到单一 bounded chart 或共同 parabolic flag。 |
+
+### 新 topology 输入的范围
+
+[Sun–Wang–Zhang, arXiv:2505.02630v1](https://arxiv.org/html/2505.02630v1) 是普通文献输入，不属于三个直接授权的稿件。本单元只使用 Theorem 1.1、Lemmas 2.5、3.6 的原量词，并没有独立重证它们。Remark 4.3、式 (4.11) 关于标准 Kummer quotient regular locus 的非零实 \(H^1\) 断言错误：自由 double cover 上 \(H^1\simeq\mathbf R^4\)，involution 为 \(-1\)，故 invariant part 为零。该错误已核对 PDF 与 HTML，并与所用三个陈述分开保留；不使用该 remark 或把 Corollary 1.5 的 positive Ricci 条件移用于 Ricci-flat。
+
+第四批 coherent 消失继承这一普通 topology 输入。第三批通过 actual Kähler realization 得 one-form gap 的原证明仍保持独立，当前没有以新来源替换或重写它。
+
 ## 普通文献
 
 * Engel–Filipazzi–Greer–Mauri–Svaldi，[arXiv:2507.00973v1](https://arxiv.org/html/2507.00973v1)，Corollaries 1.2、8.3：fibered CY 三维簇的有界性。
@@ -69,5 +85,11 @@
 * Cheeger–Naber 同上，§7.1 (7.7)–(7.8)：逆 Einstein regularity scale 的 \(q<4\) 可积性。Li–Yau，[On the parabolic kernel of the Schrödinger operator](https://doi.org/10.1007/BF02399203)，§3–5：所需 scalar heat／Sobolev 输入。Melrose，[The Atiyah–Patodi–Singer Index Theorem](https://webhomes.maths.ed.ac.uk/~v1ranick/papers/melrose.pdf)，Proposition 8.27：twisted Dirac identity；degree-one 与 scalar-section 的具体估计在新记录中推导。
 * Haslinger，[Complex analysis, the \(\bar\partial\)-Neumann problem, and Schrödinger operators](https://www.mat.univie.ac.at/~has/dbar/dbar1.pdf)，Propositions 4.7、4.12、Remark 4.13(c)；D'Angelo–Kohn，[Subelliptic Estimates and Finite Type](https://library.slmath.org/books/Book37/files/dangelo.pdf)，§3、§9：Neumann domain、density 和严格 pseudoconvex collar 的局部 \(1/2\)-subelliptic estimate。
 * Beilinson–Bernstein–Deligne，[Faisceaux pervers](https://publications.ias.edu/sites/default/files/Faisceaux%20pervers.pdf)，§4.1：affine vanishing；Hausel–Hunsicker–Mazzeo，[arXiv:math/0207169v2](https://arxiv.org/pdf/math/0207169v2)，Theorem 1A、§2.1：实际 scattering end 的 \(L^2\) cohomology 与 metric comparison。Hang–Wang，[A remark on Zhong–Yang's eigenvalue estimate](https://math.nyu.edu/~fengbo/eigenvalue1.pdf)用于 scalar eigenvalue 的下界侧。
+* Pan–Wei，[Semi-local simple connectedness of non-collapsing Ricci limit spaces, arXiv:1904.06877v2](https://arxiv.org/pdf/1904.06877v2)，Theorem A；Sun–Wang–Zhang，[On the local topology of non-collapsed Ricci bounded limit spaces, arXiv:2505.02630v1](https://arxiv.org/html/2505.02630v1)，2025-05-05，所用结论及具体未用错误见上节。采用 exponent 上界时取一个共同整倍数作 annihilator，不把任意上界数字直接当作群的 exponent。
+* Błocki，[On the regularity of the complex Monge–Ampère operator](https://gamma.im.uj.edu.pl/~blocki/publ/rc.pdf)，Proposition 1.1、Theorem 2.6：光滑坐标球中弱 determinant 与 Bedford–Taylor 的一致性及高 Sobolev regularity 下的光滑性；Gigli–Violo，[Monotonicity formulas for harmonic functions in RCD(0,N) spaces](https://link.springer.com/article/10.1007/s12220-022-01131-7)，Proposition 2.10：局部 Sobolev-to-Lipschitz。
+* Vâjâitu，[On embeddable 1-convex spaces](https://ir.library.osaka-u.ac.jp/repo/ouka/all/4263/1412ojm.pdf)，p. 289：normal space 上连续 PH 延拓；Smith，[Smoothing plurisubharmonic functions on complex spaces](https://doi.org/10.1007/BF01450730)，Theorem 3.1，及 Barlet，[How to use the cycle space in complex geometry](https://library.slmath.org/books/Book37/files/barlet.pdf)，§4：连续强 psh Kähler cocycle 的 smoothing。Guo–Song–Sturm，[arXiv:2609.28986v1](https://arxiv.org/html/2609.28986v1)，Definition 1.1、Theorem 1.1 预先假设 Kähler 空间和 bounded local potentials，不能反向供应本单元所缺数据。
+* Ruppenthal–Samuelsson Kalm–Wulcan，[Explicit Serre duality on complex spaces, arXiv:1401.8093v2](https://arxiv.org/pdf/1401.8093v2)，§1、§7：analytic Serre duality 与 Čech 公式的标准来源。有限 scalar transfer 及 bounded cocycle splitting 为本批新推导。
+* Chakrabarti，[arXiv:0911.3451v2](https://arxiv.org/pdf/0911.3451v2)，Theorem 1.1、§3；Chakrabarti–Shaw，[arXiv:0911.0103v2](https://arxiv.org/pdf/0911.0103v2)，Theorem 1.1 后的 weight 说明；Berger，[arXiv:1508.01749v1](https://arxiv.org/pdf/1508.01749v1)，Theorem 1.1：product Dolbeault complex 与谱分解，只用于实际同复结构的 product。
+* Deligne，[Théorie de Hodge II](https://www.numdam.org/item/PMIHES_1971__40__5_0.pdf)，(4.1.2)、(4.1.3.3)、(4.2.6)；André，[Mumford–Tate groups of mixed Hodge structures and the theorem of the fixed part](https://www.numdam.org/item/CM_1992__82_1_1_0.pdf)，§5：全局 geometric VHS 的 semisimplicity、fixed part 和 monodromy normality。Khelifa，[arXiv:2412.07053v1](https://arxiv.org/html/2412.07053v1)，Theorem 1.5(b)：满 symplectic CY datum 的 global period-image 维数上界，未作为 metric selector。
 
 每条新论证的适用范围、推导及其他直接来源放在对应记录中。本批不宣称普遍有界性、完整文献排除或实际无限紧致变形族。

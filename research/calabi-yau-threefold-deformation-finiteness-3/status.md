@@ -1,10 +1,10 @@
 # 研究状态
 
-更新：2026-11-01。恢复时完整重读 [ENTRY.md](ENTRY.md)，完成第三批七篇论证，得到任意 Picard 数的条件性整 nef-big 选择定理。
+更新：2026-11-01。恢复时完整重读 [ENTRY.md](ENTRY.md)，完成第四批五篇论证；任意 Picard 数的条件性整 nef-big 选择定理保留。
 
 ## 判定
 
-**未解决。** 尚未证明或否定题面的[精确光滑变形有限性命题](input/56-calabi-yau-threefold-deformation-finiteness.md)。当前最强结果是：单位体积 Ricci-flat 序列若直径有界，且一个紧 GH 极限具有实际 normal Kähler 解析实现，则原光滑三维簇上存在立方统一有界的 globally generated nef-big 线丛，**不再限制 Picard 数，也不需要更换双有理模型**。一般解析／Kähler 实现与跨变形类的统一直径选择仍未证明。新论证均尚待独立复核。
+**未解决。** 尚未证明或否定题面的[精确光滑变形有限性命题](input/56-calabi-yau-threefold-deformation-finiteness.md)。当前最强全局归结仍是：单位体积 Ricci-flat 序列若直径有界，且一个紧 GH 极限具有实际 normal Kähler 解析实现，则原光滑三维簇上有立方统一有界的 globally generated nef-big 线丛，适用于任意 Picard 数。本批去掉 one-form gap 的解析实现假设，并证明实际 normal complex 解析极限的 regular locus 与度量 regular locus 相同、\(H^1(\mathcal O)=H^2(\mathcal O)=0\)，这些都不需先假设 Kähler。一般解析／Kähler 实现与统一直径选择仍未证明。新论证均尚待独立复核。
 
 沿用前序的
 
@@ -14,12 +14,22 @@
 
 及其与目标有限性的桥梁，保留原证据状态。普遍 \(\eta\) 上界、秩一原始 ample 次数上界与实际无限紧致变形族均未得到。来源版本、继承范围与新推导的区分见 [source.md](source.md)。
 
+## 第四批结果
+
+| 论证 | 当前结果与用途 | 保留条件与来源边界 |
+| --- | --- | --- |
+| [regular 一周期与 gap](work/metric-regular-period-gap.md) | Sun–Wang–Zhang 的 local homology 与 small-loop decomposition 配合 Pan–Wei、Sormani–Wei，给紧极限 regular locus 的 \(H_1(-,\mathbf R)=0\)，从而给 \(\lambda_1^{(1)}\ge\lambda(D)>0\)，不再需要解析实现。 | 限于当前 Ricci-flat、非塌缩、\(b_1=0\) 部门。2025 普通 preprint 的所用定理按原范围采用；其一个未使用的 Kummer remark 错误已单独隔离，未据此扩大权威性。 |
+| [实际解析正则性与局部势](work/metric-analytic-regularity.md) | actual normal complex 解析实现下，度量与解析 regular locus 相同；光滑实际解析极限自动 Kähler。奇异点若有双侧有界局部 metric potential，则其自动 Lipschitz，PH overlap 自动相容，经 Richberg smoothing 得全局 Kähler。 | 不从有限正 current 质量推断局部 scalar potential；一般局部势的存在及其双侧界仍缺。 |
+| [不依赖 Kähler 的 coherent 消失](work/metric-analytic-cohomology.md) | 有限 Čech cocycle 通过全局截断 scalar data 传至 \(X_i\)，其 closedness error 在所有有限 \(L^p\) 中趋零；Dirac 修正给 bounded primitive，经 normal extension 分裂原 cocycle。故 \(H^1(Y,\mathcal O)=H^2(Y,\mathcal O)=0\)，且 \(\operatorname{Pic}(Y)\simeq H^2(Y,\mathbf Z)\)。 | 不需 Y 为 Kähler 或给定 degeneration family；依赖上行普通 topology 输入。整类可提升为 holomorphic line bundle，不等于存在正类。 |
+| [实际 edge product](work/metric-edge-product.md) | 实际 \(\Delta\times V_i\) 的 transverse surface gap 经 product Hilbert complex 给三维 full Neumann gap；同一复结构上的统一 metric／weight comparison 即可转移解算器，不需要导数界。另有横向 \(O(\varepsilon^2)\) 质量控制。 | 必须有实际 biholomorphic product 或另一横向能量机制。GH splitting 本身不提供这些数据，Bergman peak 排除不必要的全边界高阶控制捷径。 |
+| [全局 period escape](work/metric-period-escape.md) | 非 rigid、局部完备的 quasi-projective CY family 不能整个落在具有 finite-étale bounded cover 的单一 period chart；全局 virtually-unipotent monodromy 迫使常值。generic derived Mumford–Tate 为满 symplectic 时，单一 proper rational parabolic 也被排除。 | 未证明整个变形类的不可避免 metric collapse 会导致任何一种 containment；多 cusp、变化的 flag、较小 Mumford–Tate 群和 rigid 部门保留。 |
+
 ## 第三批结果
 
 | 论证 | 当前结果与用途 | 保留条件 |
 | --- | --- | --- |
 | [实际解析极限的 canonical 结构](work/metric-canonical-realization.md) | 平行体积形式的有限质量延拓给 canonical、\(K_Y\simeq\mathcal O_Y\)；基本群满射给 \(b_1(Y)=0\)。若实际实现为 Kähler，则 \(H^1(Y,\mathcal O)=H^2(Y,\mathcal O)=0\)，并自动射影；Kähler 解消的 irregularity 为零。 | 兼容 regular 复结构的实际 normal 解析实现仍是输入，Kähler 条件不由局部复坐标自动获得。 |
-| [形式修正](work/metric-form-correction.md) | 上述实现排除有界平行一形式，给本序列的 one-form gap。Dirac iteration 与 Cheeger–Naber regularity-scale 估计推出 \(\|\beta_i\|_\infty\to0\) 及 \(\|\theta_i-\alpha_i\|_{L^q}\to0\)，\(1<q<4\)。 | 不宣称一般六维 Ricci 极限的 Hodge–Betti 连续性或普遍 Riesz 界；本证明利用实际 Kähler 实现。 |
+| [形式修正](work/metric-form-correction.md) | Dirac iteration 与 Cheeger–Naber regularity-scale 估计给 \(\|\beta_i\|_\infty\to0\) 及 \(L^q\)-小 curvature correction，\(1<q<4\)。 | 原先通过实际 Kähler 实现取得 gap 的证明完整保留；第四批提供不依赖实现的另一输入。仍不声称普遍 Riesz 界。 |
 | [holomorphic section 与 nef 选择](work/metric-holomorphic-selector.md) | critical \(L^3\) 吸收、Nakano 不等式与大 regular core 正性给线丛值 \((0,1)\) gap；把射影坐标截面一致小量修正为无共同零点的 holomorphic 截面，直接在原 \(X_i\) 上得到 \(0<L_i^3\le C\)。 | 任意 Picard 数，原模型 nef gap 已在这组假设下闭合。常数可依赖一条子序列的单个极限；普遍实现和统一直径仍缺。 |
 | [harmonic map 传递](work/metric-harmonic-map-transfer.md) | harmonic chart lift、受控 partition 与 tubular projection 保持同一整同伦类，同时给 Hessian \(L^q\)、\(q<4\)，及 \(\alpha_i^{0,2}\to0\) 于 \(W^{1,p}\)、\(p<4\)。 | 独立的更强正则性结果；Dirac 主路线不需要对 type error 求导，也不把 harmonic lift 当作 holomorphic。 |
 | [局部 Neumann collar](work/metric-local-neumann.md) | 在实际光滑、严格 pseudoconvex conic collar 下，边界 subellipticity 与顶点无质量集中给完整 Neumann graph-domain 的统一 \(\bar\partial\) 解算器，并产生逼近锥函数的实际 holomorphic 函数。 | 光滑 link／受控 collar 是实质条件。一般 singular-link 锥不在此定理内；flat torus 去球例子说明仅 compact-test coercivity 不够。 |
@@ -39,7 +49,7 @@
 | 路线 | 当前最强结果 | 适用范围与缺口 |
 | --- | --- | --- |
 | [实际收缩](work/nef-rank-reduction.md) | 每个非 fibered 光滑成员经至多 \(\rho(X)-1\) 次实际收缩，得到 canonical Gorenstein、\(K\simeq\mathcal O\)、\(H^1=H^2=0\) 的目标，其每个非零有理 nef 类都是 ample。目标上任何 ample Cartier 除子 \(A\) 原值拉回：\(\eta(X)\le A^3\)。 | 目标无需 terminal 或 Q-factorial。若原 nef cone 有有理极端射线，则得到 fibration 或 Picard-one canonical 目标。尚未统一界定所选目标的整 ample 次数；高秩目标可能只有无理 nef 边界。 |
-| [射影度量极限](work/metric-projective-limit.md) | 秩一、单位 Kähler 体积且直径有界的 Ricci-flat 序列，若一个紧 GH 极限有连续映射到射影空间，在 regular 部分 holomorphic 且某点微分非零，则原始次数有界。实际 normal projective 解析实现自动满足这一条件，允许奇异曲线。 | 原定理保留；其 map-transfer lemma 是第二批 Kähler 扩展的输入。一般解析实现、每个变形类的统一直径选择及高 Picard 数仍未解决。 |
+| [射影度量极限](work/metric-projective-limit.md) | 秩一、单位 Kähler 体积且直径有界的 Ricci-flat 序列，若一个紧 GH 极限有连续映射到射影空间，在 regular 部分 holomorphic 且某点微分非零，则原始次数有界。实际 normal projective 解析实现自动满足这一条件，允许奇异曲线。 | 原定理保留；其 map-transfer lemma 支撑后续扩展。高 Picard 数已在第三批的实际 Kähler 实现假设下覆盖，一般实现和统一直径仍缺。 |
 | [primitive transition](work/primitive-transition-reduction.md) | 明确 Gross 全局归结中的 transported polarization 指标条件；构造任意 \(m\) 的局部 smoothing，其四维总空间 terminal Gorenstein、中心 canonical Gorenstein，而所给 Weil 除子的 Cartier 指标恰为 \(m\)。 | 证明仅靠这些局部奇点条件不能界定指标。例子为 affine，未实现任意 \(m\) 的紧 CY，也未否定固定 seed 优化后的指标界。有限过渡深度仍需有限分支。 |
 | [自由商提升](work/quotient-lift-obstruction.md) | 在继承群阶界和有限 \(H^3\) 作用后，用实际自由作用的 \(H^1_{\rm free}(G,\ker\rho_3)\) 表达剩余共轭问题；只需有限有理多面锥捕获自由有限群的不变 ample 类，就可推出有限实际共轭类。 | 允许 \(H^3\) 作用不忠实；抽象群 cocycle 不替代实际自由自同构。尚未对一般源建立所需几何捕获性质，也未生产普遍有界源。 |
 
@@ -61,12 +71,14 @@ L_i\text{ globally generated},\qquad
 
 这是一条已经完成内部选择步骤的条件性归结。没有证明每个序列自动满足实际解析／Kähler 实现，也没有证明每类可选择统一有界直径。small nef chamber、Picard 数、原始极化分母与只在另一双有理模型上得到 nef 类，已不再是这组度量假设之下的额外缺口。第二批的秩一 Čech 论证仍是独立的正整周期机制，不必为了本批新路线而重证。
 
+第四批进一步把实现问题分开：actual normal complex 解析实现一旦给定，其 canonical／coherent 性质与光滑点的 metric regularity 已受控。对真正解析奇点，双侧有界 local metric potential 是供应全局 Kähler 结构的一组充分条件，且无需另给全局 gluing。一般势的存在尚未证明；有限 current 质量、\(\operatorname{Pic}\simeq H^2\) 或 Moishezon 标签都不能替代它。新 one-form gap 只消除一周期障碍，不消除 Kähler 形式的二周期。
+
 ## 后续方向
 
-1. **一般实际 Kähler 实现。** 光滑 link 的 conic collar 已有局部解算器，但 singular-link 锥的奇异方向穿过每个外球面，不能使用已有完整 regular collar。继续寻找容许这些方向的边界 compactness、另一可控 pseudoconvex domain，或全局实现机制。实际 holomorphic 函数还需 separation、local properness 与全局 Kähler 势的相容性。
-2. **排除整个变形类的不可避免 collapse。** 现在只需每类某个代表的某个单位球足够 thick；已有 annular Bishop–Gromov 估计会把它转成直径界。不能把固定 quintic 类中的长颈退化当作这一存在性命题的反例，也不能从实 SYZ collapse 直接推出 holomorphic fibration。
+1. **一般实际解析实现与奇点势。** 光滑 link 的 conic collar 之外，实际 edge product 已有解算器；下一步是从几何产生该 product，或用横向 Gaffney／Sobolev 控制替代它。得到实际解析空间后，集中处理其奇点上的 metric potential 与双侧界；一周期消失不解决二周期，当前不把 isolated-point 的单侧结论推广到任意奇异集。
+2. **排除整个变形类的不可避免 collapse。** 每类某个代表的一个单位球足够 thick 即可给直径界。新的 period escape 可排除单一 bounded region 或全局共同 flag 的解释，但仍须建立 metric collapse 到这些结构的桥梁；多个 cusp 之间的逃逸及 rigid 类未被覆盖。固定 quintic 类的长颈退化不是最优代表存在性命题的反例。
 3. **保留全局代数生产。** actual canonical 目标的有界 Cartier 选择、固定 seed 指标与自由商实际作用仍是平行方向。统一指标、Picard 秩或有限过渡深度本身不等于体积界；仍不逐个 K3 拼接格式或旗族验证。
 
 ## 记录范围
 
-前两批提交为 `7b18134`、`bf30fb1`。第三批记录为本页、[来源记录](source.md)与七篇新论证；前两批论证保持原文。入口、输入、仓库 `AGENTS.md`、其他研究单元及 research-cache 均未修改。只对本批记录做文件与链接检查，没有追加独立数学审计。原研究目标继续推进。
+前三批提交为 `7b18134`、`bf30fb1`、`7965167`。第四批记录为本页、[来源记录](source.md)与五篇新论证；前三批论证保持原文。入口、输入、仓库 `AGENTS.md`、其他研究单元及 research-cache 均未修改。只对本批记录做文件与链接检查，没有追加独立数学审计；新来源中已发现的具体错误按受影响范围隔离。原研究目标继续推进。
