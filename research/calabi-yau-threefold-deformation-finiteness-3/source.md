@@ -81,6 +81,19 @@
 
 第五批继承第四批的实际解析正则性与 coherent 输入，并保留其普通 topology 来源边界。potential-removal note 在本单元保存；前一单元只作为旧 isolated-end 结果的只读来源。
 
+## 第六批归属
+
+| 记录 | 归属与新增内容 |
+| --- | --- |
+| [局部类与小解析模型](work/metric-small-model-descent.md) | Flenner 的 2-rational analytic class-group 定理供应实际实 Weil class；Fujino 的 analytic small Q-factorialization、big klt ample model 与实线性拉回关系供应同类的相对 projective curvature。新增的 subharmonic \(L^8\) 去奇点先控制 relative potential，再经 CLN、Chern–Lu 控制 projective map；actual completion 迫使例外纤维为一点。故实际 normal complex 实现自动 Kähler。完整生产链只用解析范畴；结论尚待独立复核。 |
+| [smooth-link 的 bounded-form exactness](work/metric-smooth-link-period.md) | Colding–Minicozzi 的 smooth-link tangent uniqueness 与 Einstein regularity 给全尺度光滑 annulus；Jiang–Li–Zhang heat bounds 供应单个实际 heat potential。cone harmonic classification、其 level flow 的 Jacobian 收缩与全局周期追踪为新推导。没有把 GH 接近当作已知拓扑标记。 |
+| [critical-fiber 的 horizontal solver](work/metric-critical-fiber-solver.md) | Demailly 的 complete auxiliary metric／incomplete measurement metric 定理与半正 generalized inverse estimate 为来源输入。\(K_D^{-1}\) 消除 Ricci 项，\(aTT^*\) 对 \(Tb\) 的逆曲率代价直接受 \(a^{-1}|b|^2\) 控制，为本批数据特定的估计。proper map 仍须实际给定。 |
+| [Li 模型的 full solver](work/metric-li-critical-solver.md) | Li 已发表 metric 的完整势与 correction bounds 给缩放域上的有界 oscillation；实际 pseudoconvex boundary 加 Bochner–Kodaira 产生 full graph-domain gap。显式有限二重投影与 fifth-batch 无乘积结果对照，保留模型范围。 |
+| [horizontal thin CY 子族](work/metric-thin-horizontal-vhs.md) | 采用有适当 level 的 lattice-polarized K3 moduli 及标准 Borcea–Voisin construction。Minkowski、短椭圆向量、整 transvection 与 \(q_*b^*\) 的精确范数因子 \(2\) 给整个实际子族一致 thin。没有完整变形类量词，也没有 metric diameter 推论。 |
+| [core 的 Chern cone obstruction](work/core-chern-cone.md) | 保留前序 rational Chern-null boundedness，不重新声称关闭该部门。RR 给 intrinsic invariant Chern functional；big-nef local rational polyhedrality 与归一化 cubic 比值给非零 functional 的 cone-cover 排除。Oguiso–Sakurai 的实际 Klein core 用 invariant theta descent 得显式 cube \(294\)。 |
+
+自动 Kähler 证明不使用第四批的 SWZ local topology 或 realization-free one-form gap。它可以直接接第三批独立的 actual Kähler realization、canonical/projective 与 section-lift 链；因此该条最强条件性有限性归结不因第四批新 topology 来源而增加依赖。一般实际解析实现和全类直径选择仍未证明。
+
 ## 普通文献
 
 * Engel–Filipazzi–Greer–Mauri–Svaldi，[arXiv:2507.00973v1](https://arxiv.org/html/2507.00973v1)，Corollaries 1.2、8.3：fibered CY 三维簇的有界性。
@@ -109,5 +122,13 @@
 * Ionel–Min-Oo，[Cohomogeneity one special Lagrangian 3-folds in the deformed and the resolved conifolds](https://math.mcmaster.ca/minoo/mypapers/IM2.pdf)，§3、(3.12)–(3.14)：resolved conifold Kähler form 的非零例外曲线周期。例子是实际 complete Ricci-flat metric，但 completion 与节点的拓扑不同，不满足当前解析实现假设。
 * Yang Li，[A new complete Calabi–Yau metric on C³](https://doi.org/10.1007/s00222-019-00861-w)，Invent. Math. 217 (2019), 1–34，Theorem 1.1、Lemmas 5.1、5.3–5.4、Proposition 5.6、Theorem 6.6、Proposition 6.8、Corollary 6.9；Székelyhidi，[arXiv:1906.11107v1](https://arxiv.org/pdf/1906.11107v1)，§4.2 Step 1：实际 complete model 的 cone comparison 与 regular-locus smooth convergence。临界点稳定性结论为本批推导。
 * Borel–Serre，[Corners and Arithmetic Groups](https://www.e-periodica.ch/cntmng?pid=com-001%3A1973%3A48%3A%3A32)，Comment. Math. Helv. 48 (1973), §§8–9：compact bordification 及 boundary-building homotopy。原文下载遇到验证限制；所用 boundary 连通性亦见 [Borel, Cohomology of arithmetic groups, p. 114](https://webhomes.maths.ed.ac.uk/~v1ranick/papers/wallhomgroup.pdf)，高秩基本群结论亦见 [Weinberger, Variations on a Theme of Borel](https://math.uchicago.edu/~shmuel/VTBdraft.pdf#page=48)。保留访问边界，不将 building 商误当作实际 boundary 商。
+
+* Flenner，[Divisorenklassengruppen quasihomogener Singularitäten](https://gdz.sub.uni-goettingen.de/download/pdf/PPN243919689_0328/LOG_0014.pdf#page=18)，J. Reine Angew. Math. 328 (1981), 128–160，§6 Satz 6.1、printed p. 144：所用定理针对 2-rational complex space，无 isolated／algebraic／quasihomogeneous 附加假设。Park–Popa，[Hodge symmetry and Lefschetz theorems for singular varieties](https://people.math.harvard.edu/~mpopa/papers/HL.pdf)，Proposition 12.1、Lemma 15.14 为 Chern 解释和解析 coherent 接口的补充来源。
+* Fujino，[Minimal model program for projective morphisms between complex analytic spaces, arXiv:2201.11315v1](https://arxiv.org/abs/2201.11315v1)，2022-01-27，Theorems 1.24、1.8(2)、Definitions 2.45–2.46、Lemmas 11.3、11.16：解析小 Q-factorialization 与 big klt ample model；使用基为小 Stein germ、compact set 为单点的原假设。该普通文献独立于三个直接授权稿件，不将其权威性提升到输入级。
+* Rubinstein，[Smooth and singular Kähler–Einstein metrics](https://www.math.umd.edu/~yanir/Rubinstein%2C%20Smooth%20and%20singular%20Kahler--Einstein%20metrics%202014.pdf)，Proposition 7.2、(7.7)：Chern–Lu；Demailly，[Complex analytic and differential geometry](https://www-fourier.ujf-grenoble.fr/~demailly/source_files/analgeom/agbook.pdf)，III.(3.3)、printed p. 146：CLN mixed mass。第六批以 \(L^8\) subharmonic removal 替代奇点处最大值或任意 bounded CMA smoothness 的假设。
+* Colding–Minicozzi，[arXiv:1206.4929v1](https://arxiv.org/pdf/1206.4929v1)，Theorem 0.3、Theorem 0.16 后讨论与 §1.2–1.4；Jiang–Li–Zhang，[arXiv:1407.5289v2](https://arxiv.org/pdf/1407.5289v2)，Theorem 1.1、Corollary 1.1：smooth tangent link 的唯一性、光滑 annulus 与 RCD heat bounds。第六批没有套用 singular-link 版本。
+* Demailly，[Complex analytic and differential geometry, 2012-06-21](https://www-fourier.univ-grenoble-alpes.fr/~demailly/manuscripts/agbook.pdf)，VIII Theorems 5.2、6.1、6.5 及 (6.8)：半正 curvature cost、辅助 complete Kähler metric 与 scalar \(K^{-1}\) 转换；必须检查数据在 curvature image 内，不能对 kernel 直接赋零逆值。
+* Alexeev–Engel，[arXiv:2505.22557v4](https://arxiv.org/html/2505.22557v4)，Theorem 4.7、Corollary 4.8、Lemma 4.16、Theorem 4.22；Rizov，[arXiv:math/0506120v2](https://arxiv.org/pdf/math/0506120v2)，Theorem 6.1.2、Lemma 6.1.3：所用 unimodular K3 lattice 的 chamber 与 finite-level algebraic family。Yoshikawa，[Astérisque 328 (2009), 355–389](https://www.numdam.org/item/AST_2009__328__355_0.pdf)，§3.1–3.3；Artebani–Boissière–Sarti，[§3、Theorem 3.1 后公式](https://sarti.pages.math.cnrs.fr/home/ABS_BV_mirrors_BHCR_arxiv.pdf)：BV resolution 及 Hodge number。此处构造一个方法反例，不进行格式逐项分类。
+* Oguiso–Sakurai，[arXiv:math/9909175v1](https://arxiv.org/pdf/math/9909175v1)，Theorems (3.3)–(3.4)、Lemmas (4.2)–(4.3)：实际 Chern-null contraction 与 Klein target；Prendergast-Smith，[arXiv:1008.4467v1](https://arxiv.org/pdf/1008.4467v1)，Theorem 3.1：big-nef local rational polyhedrality，应用在光滑源后限制到 target pullback subspace；Kumar，[Lemma 3.8](https://kumar.math.unc.edu/papers/kumar52.pdf)：invariant theta power 的 finite-quotient descent。
 
 每条新论证的适用范围、推导及其他直接来源放在对应记录中。本批不宣称普遍有界性、完整文献排除或实际无限紧致变形族。
