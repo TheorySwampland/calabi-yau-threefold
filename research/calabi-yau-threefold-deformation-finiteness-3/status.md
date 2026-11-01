@@ -1,12 +1,14 @@
 # 研究状态
 
-更新：2026-11-01。恢复时完整重读 [ENTRY.md](ENTRY.md)，完成第八批两篇论证；新增单个满秩 projective map 的任意秩选择条件。所有新推导尚待独立复核。
+更新：2026-11-01。恢复时完整重读 [ENTRY.md](ENTRY.md)，完成第九批七篇论证；新增 core 秩至多 18、秩一拓扑线丛选择及临界 projective energy 延拓。所有新推导尚待独立复核。
 
 ## 判定
 
 **未解决。** 尚未证明或否定题面的[精确光滑变形有限性命题](input/56-calabi-yau-threefold-deformation-finiteness.md)。当前最强全局归结是：单位体积 Ricci-flat 序列若直径有界，且一个紧 GH 极限具有实际 normal complex 解析实现，则该实现自动 Kähler、canonical 且射影，原光滑三维簇上有立方统一有界的 globally generated nef-big 线丛，适用于任意 Picard 数。第六批用解析小模型、relative potential 去奇点与 Chern–Lu 估计消除了此前剩余的有限局部二周期类。一般实际解析实现与全变形类的统一直径选择仍未证明。包括自动 Kähler 定理在内的新论证均尚待独立复核。
 
 第八批另给更弱的几何接口：只需一个连续的 \(F:Z\to\mathbf P^N\)，在 connected regular locus 上 holomorphic，且在某点 rank 为三，即可取得同一任意秩选择结论，不要求完整解析实现或 point separation。这条推广改用第四批依赖 SWZ 的 one-form gap，保留其普通来源边界；上段实际解析实现路线仍有不依赖该输入的独立证明。
+
+第九批又将该 map 的连续性前提替换为 regular locus 上的全局 meromorphic map 与强临界能量 \(\int|dG|^6<\infty\)。秩一时只需极限上一个无限阶拓扑线丛，连 holomorphicity 和 positivity 也可省去；这两条推广保留 SWZ gap 依赖。另有独立的全局代数进展：每个可达 canonical core 都满足 \(\rho\le18\)，不需 cone conjecture，但没有界定 ample Cartier 次数，也不界定原光滑模型的 Picard 数。
 
 沿用前序的
 
@@ -15,6 +17,18 @@
 \]
 
 及其与目标有限性的桥梁，保留原证据状态。普遍 \(\eta\) 上界、秩一原始 ample 次数上界与实际无限紧致变形族均未得到。来源版本、继承范围与新推导的区分见 [source.md](source.md)。
+
+## 第九批结果
+
+| 论证 | 当前结果与用途 | 保留条件与来源边界 |
+| --- | --- | --- |
+| [core 三次型算术与秩](work/core-cubic-rank.md) | Amp 是完整 cubic-positive component；Hodge index 给 Gårding hyperbolicity。正确实边界上的有理逼近迫使 \(\rho(Z)\le18\)；辅助 cubic 光滑时至多 9，Q-reducible 时至多 4，几何 norm case 至多 3。 | 不用 cone conjecture。限制的是可达 core，不是原 \(X\)；三次型系数、整体尺度和 ample degree 仍未界定。辅助 cubic 的 singular locus 与 \(Z\) 的奇点不同。 |
+| [拓扑线丛的秩一选择](work/metric-topological-line-selector.md) | 一个实际无限阶拓扑线丛已足以界定秩一原始次数。若 \(d_i\to\infty\)，则极限上的整个 topological line-bundle group 被一个共同整数 \(m\) 消灭；证明使用 Coulomb frame 与 uniformly Lipschitz Hopf lift。 | 不假设 holomorphicity、正曲率或解析实现。依赖 alternative one-form gap 和 Sormani–Wei finite-kernel theorem；仍未生产一般极限上的无限阶线丛，不混同任意 singular \(H^2\) 或 RCD harmonic class。 |
+| [meromorphic map 的临界能量](work/metric-meromorphic-energy.md) | 强 \(L^6\) projective gradient 经弱 harmonic equation、scalar resolvent 与 small-drift bootstrap 升至局部 \(L^{12}\)，继而连续、holomorphic 且 Lipschitz 延拓；满秩时进入任意秩 selector。 | \(L^p,p<6\) 乃至 weak \(L^6\) 不足，有显式 flat quotient 例子；有限 current mass、graph volume 或固定 pole order 也不替代临界界。全局 meromorphic data 与能量生产仍缺。 |
+| [实际 radial Poisson weight](work/metric-radial-poisson-weight.md) | GH-conical balls 上的实际 Poisson 解有常 trace、值与梯度界；CN Hessian \(L^q,q<4\) 与 regular-core convergence 给 \(L^3\)-小 Levi error，并有 \(\|E\|_3\le C\|E\|_2^{1/4}\)。 | 允许 singular link，无需 holomorphic map 或实际势。不给 pointwise Levi positivity、regular level 或 pseudoconvex boundary。 |
+| [局部 coercivity 与 supported correction](work/metric-radial-local-coercivity.md) | radial weight 给 degree-one/two compact-test coercivity、带可控 harmonic residual 的 mixed solution。对原紧 strict CY 中真正 compact-supported closed error，global scalar correction 具有正确缩放的局部 \(L^2\) 与 sup bound。 | joint graph-domain 与 Neumann domain 仍不能替换；一般坐标 cutoff 引入额外外侧误差。没有解决 Sun–Zhang Q5.1 或生产一般坐标。 |
+| [闭 edge 的四周期载体](work/metric-edge-four-cycle.md) | actual closed transverse bundle、nonzero horizontal boundary period 和 Lipschitz projection，经相对谱序列、MV 与 coarea 生产有界质量非零整四周期，故 \(d\le(2C)^3\)。允许 filling 的 \(H^2\ne0\)。 | actual bundle／投影生产仍缺。开 edge 的 cap 问题落在 \(H_3\)，bubble \(H_4=0\) 不消除；full-boundary PD 给一种可能的额外识别，但不提供 cap mass bound。 |
+| [四周期质量的几何边界](work/metric-four-cycle-obstruction.md) | 固定 \(\mathbf{CP}^3\) 上可有固定体积、有界直径而四维 stable systole 发散；twistor submersion 与 comass 直接证明。 | 这些度量局部塌缩，不满足统一 Ricci lower bound，更非 CY 反例。所查 width／filling 定理的维数、同调分支或 filling 假设也不能直接补齐当前载体。 |
 
 ## 第八批结果
 
@@ -95,6 +109,8 @@
 
 给定 numerical semiampleness 使“fibered”等价于存在非零有理 nef 零立方类，因此该部门可进入既有 fibered 有界性。Nikulin 修订版的 \(\rho>40\) 结论只给 small extremal ray 或**实** nef 零立方类，不能删除无理残余。即使所有 Picard 数都已界定，光滑秩一的 \(\eta=H^3\) 问题仍完整保留。
 
+第九批通过新的 cubic 算术把所有可达 core 的秩统一界为 18，而非把 Nikulin 的实边界当作有理边界。每个非 fibered 光滑成员仍经实际收缩到该有限秩范围；只要能在这些 core 上选出统一有界立方的 ample Cartier 类，就能原值拉回并用 \(\eta\) 桥梁。这个次数生产步骤仍未完成。
+
 ## 全局目标的条件性归结
 
 现在对**任意 Picard 数**，以下两项已经足够：每个精确变形类选择一个单位体积 Ricci-flat 代表，使其直径统一有界；这些代表的每个序列都有一条子序列，其紧 GH 极限具有与 regular 复结构兼容、拓扑相同的 compact normal complex 解析实现。第六批的[自动 Kähler 定理](work/metric-small-model-descent.md)供应旧 section-lift 证明所需的 Kähler 条件。
@@ -134,18 +150,22 @@ flowchart TD
 
 图中上路的 Kähler 选择证明独立于 SWZ；下路用更弱的几何条件交换该额外普通文献依赖。重启时先完整读取 ENTRY，再按所选路线读取对应主证明，避免重新投入已闭合的局部势、nefness 或分歧处理。
 
+第九批给下路两种替代输入。任意秩时，一个在 regular locus 上 generic rank 三的全局 meromorphic map，只要其 projective gradient 属于强 \(L^6\)，就自动延拓成图中的连续 map。秩一时，一个实际无限阶拓扑线丛更已足够；不需要从它生产 holomorphic map。后一条证明没有证明一般 RCD de Rham 与 topological cohomology 的比较，也没有证明所需线丛必然存在。
+
 ## 后续方向
 
-1. **全局满秩 map 或一般实际解析实现。** 一个全局 map 已足够，局部解析实现是更强的生产路线。smooth-link 部门已由 Zhang 接通；集中处理 singular-link，尤其 unique flat quotient edge 的实际邻域。当前 generic-edge 尝试只控制轴外 wedge，未生产跨轴 collar、持续的有限 cover 或 transverse holomorphic family。cofinal strictly pseudoconvex foliation 与保持 puncture 的 1-convex completion 是进一步明确的充分目标。Sun–Zhang 的 local Hörmander Question 5.1 仍未解决。
+1. **全局 map、临界能量或拓扑线丛的生产。** 任意秩目标可以降为 global meromorphic rank-three map 加强 \(L^6\) gradient；秩一可进一步降为一个无限阶拓扑线丛。不能从 regular Kähler form 直接断言这个拓扑类存在。局部实现路线继续集中 singular-link：radial Poisson weight 已实际生产，但 compact tests 之外的 operator domain、跨轴 collar、持续有限 cover 与 transverse holomorphic family 仍缺。actual closed-edge bundle/coarea 是另一条四周期路线，endpoint cap 与 projection coherence 保留。Sun–Zhang Q5.1 未解决。
 2. **排除整个变形类的不可避免 collapse。** 每类某个代表的一个单位球足够 thick 即可给直径界。thin-end 排除 monodromy-only 捷径，实际 thin CY 子族又排除仅靠 horizontality、geometric origin 或准射影基的推断。下一步须使用完整变形空间的自由度或另一种 metric 选择机制；rigid 类仍保留。不能把任何固定子族的退化当作全类最优代表不存在的证据。
-3. **保留全局代数生产。** 非零 Chern core 的 cone-cover 若成立即给 Picard-one reduction，但原始 ample 次数界仍完整保留。rigid Picard-one 部门同时缺少连续变分自由度与 canonical projective transition 入口；需要排除它或另给全局选择。actual canonical 目标的有界 Cartier 选择、固定 seed 指标与自由商实际作用仍为平行方向；仍不逐个 K3 拼接格式或旗族验证。
+3. **有限秩 core 上的全局代数生产。** \(\rho(Z)\le18\) 已有不依赖 cone conjecture 的推导，但原始 ample 次数界完整保留。非零 Chern core 的 cone-cover 若另成立仍可进一步降为 Picard one。rigid Picard-one 部门同时缺少连续变分自由度与 canonical projective transition 入口；需要排除它或另给全局选择。固定 seed 指标与自由商实际作用保持平行；仍不逐个 K3 拼接格式或旗族验证。
 
 ## 记录范围
 
-八批提交为 `7b18134`、`bf30fb1`、`7965167`、`1025a93`、`ede715d`、`7deece5`、`ac4b66d`、`3b93b1c`，均已同步。第八批记录为本页、[来源记录](source.md)与两篇新论证；前七批 work 论证保持原文及其当时的适用条件。仅对新记录做文件与链接检查，没有追加独立数学审计；新来源中已发现的具体错误按受影响范围隔离。
+前八批提交为 `7b18134`、`bf30fb1`、`7965167`、`1025a93`、`ede715d`、`7deece5`、`ac4b66d`、`3b93b1c`，均已同步；前次暂停交接为 `a328526`。第九批记录为本页、[来源记录](source.md)与七篇新论证，前八批 work 论证保持原文及其当时的适用条件。只对新记录做文件与链接检查，不追加独立数学审计；普通来源和已发现具体错误的边界继续保留。
 
-## 暂停交接
+## 前次暂停与恢复
 
-Owner 指定周额度降至约 1% 时收尾当前自然批次、暂停目标并检查子智能体。账户接口现报七日窗口已用 99%、剩余约 1%；第八批已完成，本次研究按该资源限制收尾，后续探索等待恢复指令。暂停前预检查中所有子智能体均为 completed，没有未收回的研究分支。
+Owner 曾指定周额度降至约 1% 时收尾当前自然批次、暂停目标并检查子智能体。前次暂停时账户接口报七日窗口已用 99%、剩余约 1%；第八批已完成，当时研究按该资源限制收尾。暂停后再次检查确认所有子智能体均为 completed，没有未收回的研究分支。
+
+Owner 随后已显式恢复 active goal。2026-11-01 22:55 UTC 恢复时完整重读 ENTRY，并确认本单元工作树干净；当前继续探索，不再沿用上次暂停状态。新一轮同时推进拓扑线丛传递、局部弱正性／紧支撑修正、受控四周期及 canonical core 的三次型算术。
 
 恢复时完整重读 ENTRY，并从本页的两条选择路线和后续方向继续。主命题仍未解决；主要未生产的对象是全类统一直径代表，以及一般极限的全局满秩 projective map 或实际解析实现。不要把 quota 暂停当作数学完成，也不要重复审计已保留的八批论证。其他研究单元的并行改动不属于本次提交。

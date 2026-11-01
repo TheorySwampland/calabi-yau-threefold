@@ -114,6 +114,20 @@
 
 没有把第八批的额外 SWZ 依赖追溯加入第六批自动 Kähler 定理或第三批 actual-Kähler selector。两条选择路线分开保留：较强几何前提有独立 gap 证明；较弱 full-rank map 前提使用较新的普通 topology 输入。
 
+## 第九批归属
+
+| 记录 | 归属与新增内容 |
+| --- | --- |
+| [core cubic rank](work/core-cubic-rank.md) | 继承 actual core 与 nef boundary cube-zero。完整 positivity component、Hodge normal form 的判别式论证给真正 Gårding hyperbolicity；Swarbrick Jones 的 weak approximation 在正确实边界 patch 上给 \(\rho\le18\)。Meyer、geometric factor rank 与 Browning–Heath-Brown localized count 给各细分约束。未把任意 rational cubic zero 视为 nef。 |
+| [topological line selector](work/metric-topological-line-selector.md) | Sormani–Wei Theorem 1.4 的 fixed-limit finite kernel 给统一 torsion exponent；继承 one-form gap、scalar Sobolev 与 Dirac estimate。Coulomb frame 的有界 connection 与 Hopf lift 的 GH 紧性为新机制，阻止一个实际 infinite-order line bundle 的 transfer 变成 torsion。没有假设 general singular-cohomology classification 或 positivity。 |
+| [critical meromorphic energy](work/metric-meromorphic-energy.md) | capacity-two cutoff 延拓 bounded Euclidean coordinates 及弱 extrinsic harmonic equation；Jiang–Li–Zhang scalar heat-gradient 与 fractional integration 给 resolvent 的 \(L^3\to L^6\)、\(L^4\to L^{12}\) gradient bound。新 small-drift bootstrap 在强临界 \(L^6\) 下获得连续／holomorphic extension；显式 weak-critical 例子标明边界。 |
+| [radial Poisson weight](work/metric-radial-poisson-weight.md) | Ambrosio–Honda 的实际 Poisson convergence 与 CN Theorem 7.20 给值、梯度和 Hessian \(q<4\) 界；regular-core exhaustion 与 interpolation 生产 critical \(L^3\) Levi error。没有 endpoint \(L^4\)、点态正性或边界几何断言。 |
+| [radial local coercivity](work/metric-radial-local-coercivity.md) | 继承 twisted Lichnerowicz／Nakano 输入；吸收 Levi error 得 compact-test gap。HB mixed equation 的 harmonic residual 与 single/joint graph-domain 区别显式保留；真正 supported closed data 通过 compact strict CY 的 scalar solution 得正确局部缩放，不用 one-form gap。 |
+| [edge four-cycle carrier](work/metric-edge-four-cycle.md) | 相对 Leray–Serre、extension by zero、MV、coarea 与 fixed-boundary isotopy 为新组合。它允许 base \(H^2\) 留在 filling，而以 actual transverse four-fiber 补回四周期。JN neck decomposition 不被提升为实际 bundle；cap \(H_3\) 与 full-boundary PD 关系明确区分。 |
+| [four-cycle obstruction](work/metric-four-cycle-obstruction.md) | 旧 stable systolic equality 保留归属；新的 CP3 connection metric 用固定 twistor bundle、体积归一化与 pullback comass 给四周期质量发散。该例无统一 Ricci lower bound，不能作为 CY 反例；各 width source 的适用范围在原记录中逐项说明。 |
+
+第九批的拓扑线丛与 meromorphic-energy 选择结论仍通过第四批普通 SWZ gap，继承其未使用错误 remark 的隔离说明。core-rank 论证、radial support correction 和几何四周期载体不增加这一依赖。所有新增推导按 ENTRY 保留待独立复核状态，没有另设复核任务。
+
 ## 普通文献
 
 * Engel–Filipazzi–Greer–Mauri–Svaldi，[arXiv:2507.00973v1](https://arxiv.org/html/2507.00973v1)，Corollaries 1.2、8.3：fibered CY 三维簇的有界性。
@@ -159,5 +173,12 @@
 * Hashizume–Hattori，[On boundedness and moduli spaces of K-stable Calabi–Yau fibrations over curves](https://msp.org/gt/2025/29-3/gt-v29-n3-p09-p.pdf)，Geom. Topol. 29 (2025), Proposition 4.4、Notation 4.3、Corollary 4.5：polarized Q-Gorenstein families 的 separatedness 与有限 polarized automorphism。Stacks Project，[§48.25](https://stacks.math.columbia.edu/tag/0C02)，Lemmas 48.25.3、48.25.8、48.25.10：Gorenstein fibers、relative dualizing 与 base change。
 
 * Andreotti–Siu 同上，Proposition 1.1 的 normal Remmert reduction 与 §3 completion：第八批额外明确要求 reduction 在整个既有 puncture 上为同构，不能收缩已有 compact curves。Ni–Tam，[Plurisubharmonic functions and the structure of complete Kähler manifolds with nonnegative curvature](https://www.emis.de/journals/NYJM/JDGonline/p/2003/64-3-3.pdf)，Theorem 3.1、Lemma 4.1：其 heat-flow psh preservation 使用 nonnegative holomorphic bisectional curvature，未移用于一般 Ricci-flat 度量。
+
+* Yuan–Zhang，[The arithmetic Hodge index theorem for adelic line bundles](https://web.math.princeton.edu/~shouwu/publications/hodge-index.pdf)，Theorem 5.20、printed p. 1169：用于 integral projective target 的几何 Hodge index。Swarbrick Jones，[Weak approximation for cubic hypersurfaces of large dimension](https://msp.org/ant/2013/7-6/ant-v7-n6-p03-s.pdf)，ANT 7 (2013), Theorem A、Lemmas 1–2：geometrically integral nonconical cubic 的 nineteen-variable 与 h-invariant 条件。
+* Browning–Heath-Brown，[Integral points on cubic hypersurfaces, arXiv:math/0611086v2](https://arxiv.org/pdf/math/0611086v2)，2007-06-19，Theorem 2、§2、§5：只取 smooth homogeneous cubic 的 localized real-density 推论，不冒称该推导证明所有地方的 weak approximation。Colliot-Thélène–Salberger，[Arithmetic on some singular cubic hypersurfaces](https://www.imo.universite-paris-saclay.fr/~jean-louis.colliot-thelene/CTSalberger.pdf)，PLMS 58 (1989), Propositions 1.2–1.3；Davenport，[Indefinite quadratic forms in many variables](https://doi.org/10.1112/S0025579300001741)，Mathematika 3 (1956), introduction：分别用于辅助 cubic 正规性和 Meyer 定理的精确陈述。
+* Sormani–Wei 同上，[Theorem 1.4](https://web.math.ucsb.edu/~wei/paper/Sormani-Wei2001.pdf#page=2)：非塌缩固定 GH limit 下，\(\pi_1(X_i)/F_i\) 固定且 \(|F_i|\) 统一有界；第九批只由此推导有限 abelianization 的 exponent，不假设 \(\pi_1(X_i)\) 有限。
+* Jiang–Li–Zhang 同上，Corollary 1.1、(1.2)：标量 heat-gradient kernel。Kairema，[arXiv:1202.6587v2](https://arxiv.org/pdf/1202.6587v2)，Theorem 3.7；Hajłasz–Koskela，[Sobolev met Poincaré](https://www.math.uchicago.edu/~shmuel/QuantCourse%20/Metric%20Space/hajlasz-koskela98sobolev%20met%20poincare.pdf)：fractional integration 与 metric Morrey 框架。第九批同时给出所需未加权 HLS 与 dyadic-average 推导，不需要一般 form Riesz estimate。
+* Ambrosio–Honda，[Local spectral convergence in RCD*(K,N) spaces, arXiv:1703.04939v1](https://arxiv.org/pdf/1703.04939v1)，Theorem 4.8、Lemma 2.12、Theorem 4.16：cone-pole Dirichlet Poisson convergence；Cheeger–Naber 同上，Theorem 7.20：允许 bounded-Laplacian Poisson 数据的 scalar Hessian \(L^q,q<4\) 估计。
+* Jiang–Naber，[arXiv:1605.05583v2](https://arxiv.org/pdf/1605.05583v2)，Theorem 1.15、Theorem 7.1：rectifiable codimension-four set 与 neck covering；这些结果本身不供应闭 edge bundle 或 endpoint capping。Armstrong，[The twistor discriminant locus of the Fermat cubic](https://nyjm.albany.edu/j/2015/21-22p.pdf)，§2：所用标准 CP3→HP1 twistor bundle。其他 width／filling 来源及不适用原因见 [四周期记录](work/metric-four-cycle-obstruction.md)。
 
 每条新论证的适用范围、推导及其他直接来源放在对应记录中。本批不宣称普遍有界性、完整文献排除或实际无限紧致变形族。
