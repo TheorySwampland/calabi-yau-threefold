@@ -1,6 +1,6 @@
-# Normalization, canonical repair, and a new CY trace
+# Movable CY quotient and a bounded curve obstruction
 
-Date: 2026-11-01. **The unrestricted uniform Hodge bound remains unresolved.** The seventh batch, continuing from `83cd588` after Owner's resumption, extends the integral nef repair to actual normal Du Val members without a cube loss. It computes the raw first normalization as an endomorphism ring with one quadratic colon test, and makes the remaining plane-conductor condition explicit. Actual endomorphism and Hilbert-family constructions retain their spectral and conductor costs. A polarized ambient involution, when actually supplied together with a nef character correction, gives a genuinely new smooth CY quotient and a Cartier trace of cube less than $V/2$. The involution, nefness, canonical-member, and endpoint gates are not universally proved. These are scoped advances, not a uniform Hodge bound. New deductions await separate mathematical review.
+Date: 2026-11-01. **The unrestricted uniform Hodge bound remains unresolved.** The eighth batch, continuing from `32a76b3`, removes initial nefness from the conditional CY quotient operation: an actual polarized ambient involution gives a nonzero semiample trace on a smooth CY flop model, with cube below $V/2$, or a genuine fibration. Independently, the actual second-subtraction system has a four-unit contact budget and total obstruction degree at most seven in its stated quadratic-image sector. A Hodge-index argument excludes every generically repeated negative curve and sharpens canonical control on rational walls. Return conductor is now an exact finite Artin length in the single-base-point sector. The ambient involution, remaining canonical-member residues, and a universal Hodge endpoint are still unproved. New deductions await separate mathematical review.
 
 ## Target and input
 
@@ -198,6 +198,8 @@ $$
 
 respectively. Neither admits a proper flat smoothing to a strict CY threefold. There is a different explicit flat root-collapse family with the original Hilbert polynomial and special algebra $A_p\ltimes(B/A_p)$, but its nonzero fibres remain the same polarized source. Every ambient sign-subgroup quotient also preserves the source function field. See [ambient-source-descent.md](../work/ambient-source-descent.md).
 
+The special root-collapse sign also cannot extend fibrewise through an integral polarized smoothing: its anti-invariant Hilbert polynomial has degree one, while a nontrivial involution on an integral threefold gives degree-three anti-invariant growth. The known family only extends that sign together with inversion of its base parameter. Thus it does not supply the ambient involution required below. See [root-collapse-equivariance.md](../work/root-collapse-equivariance.md).
+
 The ambient normal sign now has an exact geometric explanation: the twisted normal bundle is the ramification elementary modification of a globally generated sheaf. Its first nef boundary has nonnegative canonical degree on its entire null face, and its positive dual slopes cannot map to $T_X$. Adjoining redundant polynomial roots can make the determinant more negative while preserving $X$, $H$, and the actual primitive conductor count. Thus these particular contraction and foliation routes need information beyond the ambient sign. See [ambient-normal-geometry.md](../work/ambient-normal-geometry.md).
 
 ## The global elliptic Serre bundle
@@ -238,6 +240,14 @@ The new [global endomorphism calculation](../work/elliptic-endomorphism-algebra.
 
 A globally nilpotent lift with nonzero normal restriction would instead force an actual rigid effective divisor decomposition $H=2A+B$ with $AC=0$ and $BC=1$. Its component through $C$ is smooth along that curve and has elliptic self-intersection zero. This is impossible in the Picard-one minimum-selector sector. A pure quadratic normal term alone does not make its lift globally nilpotent. See [elliptic-nilpotent-eigenline.md](../work/elliptic-nilpotent-eigenline.md).
 
+The subsequent [surface-singularity calculation](../work/spectral-canonical-member.md) shows why spectral regularity does not finish the member problem: a generically nonnormal base curve can lie where the spectral cover is étale. A different actual atomicity argument does constrain integral lci multiple-base curves. If $U_2\subset H^0(HI_D^m)$, $r\ge8$, and $\rho_D$ is the actual restriction rank to $D$, then
+
+$$
+\frac{m(m+1)}6\left(3HD-(2m+1)(p_a(D)-1)\right)\ge\rho_D.
+$$
+
+In particular a double base requires $3HD-5p_a(D)+5\ge\rho_D$. This excludes a base-disjoint source curve mapping birationally to a smooth plane quartic or higher-degree smooth plane curve. Curves meeting the original base retain an extra degree term, and rational, elliptic, non-lci, and isolated-singularity cases remain.
+
 In the ample smooth genus-saturated scope, every contracted threshold-two obstruction has degree and contact one. Each selected elliptic component has at most two attachments in its normalized fibre, located by the determinant of its first normal evaluation. Certain elliptic attachments force equality of the two second-order subsystems and coincidence of their raw exceptional planes. Higher-degree obstructions belong to the extra normalization-curve sector over the raw plane. See [elliptic-plane-curve.md](../work/elliptic-plane-curve.md).
 
 In the more specific single-base-point sector, additional contracted fibres are actual rational degree-one curves transverse to $C$ at $p$; the presence of one forces $\epsilon(H;C)=1$. An actual quartic leading form with an ordinary triple point at the tangent of $C$ bounds the $(-1,-1)$ rational walls by three. Other rational normal types are not included in that count. A global lc cubic residual, or an actual Du Val second-subtraction member with no fixed prime, supplies a projective contraction and a relative anti-canonical program. Local inverse Francia flips retain an index-two correction; local lc calculations alone do not supply the global boundary. See [elliptic-wall-trace.md](../work/elliptic-wall-trace.md).
@@ -269,6 +279,23 @@ $$
 for one appropriately chosen actual $q\in N_2$. These equalities include the affine vertex and retain the full curvilinear base. The trace $N\operatorname{Hom}_{C_{\mathrm{raw}}}(N,C_{\mathrm{raw}})$ equals the normalization conductor outside the finite positive-fibre images. On that open set the normalization is also one actual blowup of the fractional half-canonical module.
 
 If $g$ is the number of quadratic module generators, the actual presentation gives conductor annihilators of degrees at most $g+2$. Their restrictions to an exceptional plane detect its positive-dimensional nonnormal locus through their common divisor, or through their all vanishing identically. In the retained reduced genus-one sector, the normalization algebra is generated over $\operatorname{Sym}R_1$ in degrees $0,2,3$. The common-divisor test is explicit, but no universal vanishing or bound independent of the source is proved. The finite modification retains the old pullback polarization. See [first-image-endomorphism.md](../work/first-image-endomorphism.md).
+
+The new [conductor-curve theorem](../work/first-image-conductor-curve.md) separates the geometry further. Generic whole-plane nonnormality is equivalent to zero quadratic point jets or a coincident actual plane image. Otherwise conductor curves consist of at most two ramification lines, intersections with other planes, and genuine extra source-curve branches. A reduced relation matrix has one binary cubic row and $g-2$ linear rows; its plane common divisor $f$ satisfies $\deg f\le g+1$ and $\deg f-\operatorname{mult}_qf\le g-2$. Nonlinear components therefore retain actual source curves rather than being unidentified normalization support.
+
+## The negative curve has an absolute contact budget
+
+In the split non-two-torsion, smooth genus-saturated sector, assume the actual quadratic-normal image has dimension at least two and exclude the specified order-four diagonal pencil. Two general members of $Q=\pi^*H-2E$ have complete-intersection cycle of $E$-degree four. Any fixed horizontal ruled section has $E$-degree zero. Hence
+
+$$
+\boxed{\sum_D a_Dm_D\le4,\qquad
+\sum_{QD'<0}HD\le7.}
+$$
+
+Here $a_D$ is the actual intersection multiplicity and $m_D$ the normalization contact with $C$; extra normalization-sheet curves are included. The order-four fixed vertical fibre keeps its explicit multiplicity correction and is not included in this degree bound.
+
+A repeated negative base curve would consume the whole four-unit contact budget and have degree and contact one. The [base-curve adjunction theorem](../work/elliptic-base-curve-adjunction.md) excludes it when $V>10$: blowing up the forced double rational curve produces an actual integral surface with an elliptic curve of square zero, orthogonal to a Cartier class of square $V-10>0$, contradicting Hodge index. The order-four case is handled separately by its moving crossing points. Thus no negative base curve is generically repeated in the stated two-dimensional quadratic-image sector.
+
+For contracted degree-one rational walls through $p$, the exact first-normal image has dimension $j_D-2$, and $j_D\ge3$. A nonsquare point quadratic forces normal type $(-1,-2)$ upstairs and makes a general member smooth along the whole wall. In the one-axis pencil, an ordinary wall has exact $j_D=3$ and only a Du Val point at the fixed crossing. The other normal types have explicit rank thresholds $4$ and $5$; lower-rank finite derivative residues and zero-contact base curves remain. These are new pieces of the actual canonical-member gate, not a universal member theorem.
 
 ## A Du Val surface supplies an integral nef repair
 
@@ -314,14 +341,24 @@ $$
 q^*A=\pi^*H-\sum_{\varepsilon_i=-1}E_i
 $$
 
-is the pullback of an actual Cartier divisor on $Y$. Assume this corrected trace is nef on the whole blowup. Then
+is the pullback of an actual Cartier divisor on $Y$. Its complete section space is $R_1^+$, of dimension at least two by the reduced base-point first jets. Remove the actual fixed divisor of $|A|$ to obtain a nonzero movable Cartier divisor $M$. That fixed divisor is supported only on negative-character branch divisors; on the source blowup its removal changes their weights from one to positive odd integers.
+
+The [movable quotient repair](../work/quotient-movable-repair.md) runs a terminating $M$-MMP. Movability excludes divisorial contractions, and Cartier flops in dimension three preserve smoothness. It therefore gives a smooth CY $Y^+$ with a nonzero semiample Cartier divisor $M^+$ satisfying
+
+$$
+\boxed{(M^+)^3=\operatorname{vol}(M)<V/2.}
+$$
+
+The strict inequality follows before the flop program by comparing the actual corrected trace with a small nef subtraction from the ample source polarization. It does not use the nonnef cube as volume. Zero cube gives a genuine CY fibration; positive cube gives a nef-big polarization. **Initial nefness and raw-image normality are no longer hypotheses of this field operation.** The actual polarized ambient involution remains required.
+
+For the unmodified trace when it is nef, the direct exact formula is still
 
 $$
 \boxed{A^3=\frac12\left[V-\sum_{\varepsilon_i=-1}
 \bigl(3HF_i-2g(F_i)+2\bigr)\right]<\frac V2.}
 $$
 
-The zero-cube branch gives a genuine CY fibration by the adopted numerical-semiampleness theorem. In the positive-cube branch, $A$ is nef-big. The elliptic witness becomes an actual $(-1,-1)$ rational null curve. A positive-character fixed component also supplies a projective crepant ruled-divisor contraction, with Cartier descent and the usual genus contribution to middle intersection cohomology.
+In that direct nef case, the elliptic witness becomes an actual $(-1,-1)$ rational null curve. A positive-character fixed component also supplies a projective crepant ruled-divisor contraction, with Cartier descent and the usual genus contribution to middle intersection cohomology. The [finite nefness criterion](../work/quotient-nef-criterion.md) proves that, under raw normality and smooth genus saturation, only invariant elliptic fibre components with negative section character can obstruct this unmodified trace. Every rational and exceptional-bundle test passes automatically; with one reduced base point the bad elliptic list is empty.
 
 The exact Hodge comparison is
 
@@ -330,7 +367,7 @@ s(X)=2s(Y)-2\rho^++2\rho^--k-3\sum_i g(F_i),
 \qquad s=h^{1,1}+h^{2,1}.
 $$
 
-Here $k$ counts fixed curves and $\rho^\pm$ are the two eigenspace dimensions in $H^2(X,\mathbf Q)$. In Picard rank one, $k\ge2$, $h^{1,1}(Y)=1+k\ge3$, and $s(X)\le2s(Y)-4$. Thus the zero-cube branch gives a uniform bound from the known fibred sector. The positive-cube branch does not give an absolute bound under arbitrarily many iterations, and Picard rank at least three does not itself prove a fibration. The ambient involution and global nef correction have not been constructed universally. See [primitive-trace-geometry.md](../work/primitive-trace-geometry.md).
+Here $k$ counts fixed curves and $\rho^\pm$ are the two eigenspace dimensions in $H^2(X,\mathbf Q)$. Flops preserve $s(Y)$, so $Y$ can be replaced by $Y^+$ in this formula. In Picard rank one, $k\ge2$, $h^{1,1}(Y^+)=1+k\ge3$, and $s(X)\le2s(Y^+)-4$. Thus the zero-cube branch gives a uniform bound from the known fibred sector. The positive-cube branch does not give an absolute bound under arbitrarily many iterations, and Picard rank at least three does not itself prove a fibration. The ambient involution has not been constructed universally. The direct quotient and Hodge formulas are in [primitive-trace-geometry.md](../work/primitive-trace-geometry.md).
 
 ## A connected elliptic centre has a neutral nef operation
 
@@ -362,6 +399,15 @@ SD=-1+B_{\mathrm{cond}}D_0.
 $$
 
 In Picard rank one, writing $S\equiv aH$ and $B_{\mathrm{cond}}=bD_0+B'$ forces $B'D_0=a+b+1\ge b+2$. A proper-family no-return condition removes this conductor correction and supplies an actual negative source prime. In the retained small-graph scope, such an integrated union smoothing also forces a divisorial raw nonnormal locus. Separate normal acyclicity does not control return members, and vanishing incidence does not prove that the fixed-source smoothing exists. See [elliptic-surface-recovery.md](../work/elliptic-surface-recovery.md).
+
+In the single-base-point sector, the [degree-two boundary theorem](../work/elliptic-return-conductor.md) now proves that only the original $C\cup D$ can contain the rational tail $D$, even allowing nonreduced boundary and embedded points. The remaining inverse image of $D$ is a finite return scheme, and
+
+$$
+SD=-1+\ell(Z_{\mathrm{ret}}),\qquad
+\ell(Z_{\mathrm{ret}})=a+1\quad\text{in Picard rank one}.
+$$
+
+At each return parameter its Artin algebra has at most two DVR invariant factors. Their exponents and the number of parameters remain unbounded by the current argument. Split non-two-torsion normal data also excludes doubled-$C$ boundary at every deformation order. These results remove returning whole copies of $D$, but do not eliminate the finite parameter-contact correction.
 
 ## Elliptic geometry controls formal thickness
 
@@ -426,4 +472,4 @@ The new [nodal-geometry theorem](../work/nodal-circuit-geometry.md) separates pa
 
 No uniform bound for $\gamma$, actual source-volume recovery, or counterexample sequence has been obtained. The source-recovery results still retain the inherited finite-base and small-graph hypotheses; they do not cover every CY threefold without further reduction.
 
-The Cartier-nef repair now requires only an actual normal Du Val member, and the raw normalization/conductor can be computed from the half-canonical module. The remaining plane condition is an actual common-divisor problem; the algebra does not yet force it to vanish. Spectral and Hilbert constructions have exact interpolation and conductor constraints, but have not supplied a universal canonical member or negative source prime. The symplectic quotient supplies a genuinely different CY field and corrected Cartier trace when its extension and nefness gates hold; those gates remain open in general. Unchanged trace recovery still restores $V$, and the direct Hodge route still lacks a universal bounded endpoint. The [continuation record](../work/continuation.md) preserves these dependencies. Owner has resumed exploration after the completed quota pause; the unrestricted proposition and goal remain active and unresolved.
+The second-threshold obstruction now has bounded total source degree in the stated quadratic-image sector, and repeated negative curves are excluded. Remaining finite derivative residues, extra normalization curves, and base curves disjoint from the selected centre still prevent a universal canonical-member theorem. Return conductor has an exact finite-length interpretation, but parameter multiplicities are uncontrolled. The actual polarized involution now suffices for a smaller semiample CY trace after fixed-part removal and smooth flops; its global existence remains unproved, and the root-collapse sign cannot supply it through an equivariant integral smoothing. Unchanged trace recovery still restores $V$, and the direct Hodge route still lacks a universal bounded endpoint. The [continuation record](../work/continuation.md) preserves these dependencies. The unrestricted proposition and resumed goal remain active and unresolved.

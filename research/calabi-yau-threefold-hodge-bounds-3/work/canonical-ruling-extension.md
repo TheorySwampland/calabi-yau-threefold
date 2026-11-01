@@ -91,4 +91,4 @@ $$
 
 with $T_0$ an $n$-torsion line bundle pulled back from $X$. Every pluricanonical section is a scalar multiple of the transported volume form's corresponding power. After canceling that power, its normalized root cover is just the torsion étale cover from $T_0$, as also follows from the purity argument.
 
-Thus neither the intrinsic Albanese ruling nor a root of the canonical-support section automatically supplies a new primitive ambient CY field. The ambient involution of the companion note is a different candidate and retains its own formal-extension, line-bundle-invariance, and global nefness gates.
+Thus neither the intrinsic Albanese ruling nor a root of the canonical-support section automatically supplies a new primitive ambient CY field. The ambient involution of the companion note is a different candidate and retains its formal-extension and line-bundle-invariance gates. Its former initial nefness gate is handled by the eighth-batch [movable quotient repair](quotient-movable-repair.md), once the actual involution exists.
