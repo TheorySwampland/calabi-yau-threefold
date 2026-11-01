@@ -1,6 +1,6 @@
-# Source construction from the exact conductor
+# Curve wall and integral adjoint repair
 
-Date: 2026-11-01. **The unrestricted uniform Hodge bound remains unresolved.** The fourth batch, continuing from `165f678`, places the unchanged source in an explicit smooth Fano cover under stated hypotheses, constructs complete conductor ideal systems, and gives a trace-division operation that decreases the adjoint objective in a supplied point presentation. A Serre-bundle argument also proves global rigidity, cohomology vanishing, and actual curve-blowup nefness in specified elliptic sectors. None yet gives a uniform source-volume or Hodge bound. The new deductions await separate mathematical review.
+Date: 2026-11-01. **The unrestricted uniform Hodge bound remains unresolved.** The fifth batch, continuing from `fcac848`, gives an actual integral nef repair when the second elliptic subtraction system contains a smooth surface: finitely many ordinary curve blowups produce an adjoint volume $V-3$ and canonical intersection four. It also locates the remaining curve walls, proves conditional wall counts, and identifies an actual deformation-incidence map. The ambient reflection route now has an exact Euler-characteristic obstruction to CY smoothing. The smooth-member gate and recovery of a complete divisor on a CY model remain open; none of these results is a uniform source-volume or Hodge bound. New deductions await separate mathematical review.
 
 ## Target and input
 
@@ -188,6 +188,18 @@ $$
 
 The full source ideal system $\mathcal I_D(2(\varepsilon+2)H)$ is globally generated and becomes a nef-big birational divisor on its principalization. Its section space is exactly the complete ideal system stated. Its volume retains a large multiple of $V$; even a lower-degree ideal transform on a non-CY blowup would still require recovery as a complete Cartier divisor in the CY flop class before invoking the source minimum. See [conductor-tree-operation.md](../work/conductor-tree-operation.md).
 
+The fifth batch determines the actual single-reflection union. A reflected copy meets $X$ in the scheme union $S_p\cup C_p$, with $S_p\in|4H|$ and intersection ideal $z_pI_{C_p}$. The two-copy union and its $S_2$-repair have Euler characteristics
+
+$$
+4-\frac{32V+c_2(X)H}{3}<0,
+\qquad
+-\frac{32V+c_2(X)H}{3}<0,
+$$
+
+respectively. Neither admits a proper flat smoothing to a strict CY threefold. There is a different explicit flat root-collapse family with the original Hilbert polynomial and special algebra $A_p\ltimes(B/A_p)$, but its nonzero fibres remain the same polarized source. Every ambient sign-subgroup quotient also preserves the source function field. See [ambient-source-descent.md](../work/ambient-source-descent.md).
+
+The ambient normal sign now has an exact geometric explanation: the twisted normal bundle is the ramification elementary modification of a globally generated sheaf. Its first nef boundary has nonnegative canonical degree on its entire null face, and its positive dual slopes cannot map to $T_X$. Adjoining redundant polynomial roots can make the determinant more negative while preserving $X$, $H$, and the actual primitive conductor count. Thus these particular contraction and foliation routes need information beyond the ambient sign. See [ambient-normal-geometry.md](../work/ambient-normal-geometry.md).
+
 ## The global elliptic Serre bundle
 
 A supplied smooth degree-one elliptic witness with the inherited acyclic normal bundle gives
@@ -206,6 +218,55 @@ The curve, its reduced base point, and the semiample nef-big polarization persis
 The companion [nefness criterion](../work/elliptic-serre-nef.md) reduces $\mathcal E(H)$-nefness to contact with the finitely many other curves in $\operatorname{Bs}|H I_C|$. It is equivalent to nefness of $\pi^*H-E_C$ on the curve blowup. When $H$ is ample, all marked witnesses are smooth, and the inherited high-volume inequalities hold, exact fibre genus forces minimal gluing and proves this nefness for every witness. The same conclusion holds for a smooth odd-index-lc witness even with singular other witnesses; a singular attachment could occur only for a doubled nontrivial two-torsion normal bundle.
 
 For $V>3$, the resulting nef-big transform has cube $V-3$ and gives $\gamma(X)\le2V-4$, but its adjoint is still $\pi^*H$ and has volume $V$. It is a neutral adjoint operation, not a smaller complete source divisor.
+
+## The second threshold is an actual plane-curve problem
+
+At the marked reduced point of a supplied smooth elliptic witness, its first curve neighborhood has three sections, and their first point jets are an isomorphism. Thus
+
+$$
+\boxed{H^0(X,HI_C^2)=H^0(X,H\mathfrak m_p^2),\qquad
+\dim H^0(X,HI_C^2)=r-3.}
+$$
+
+The subsystem is precisely the hyperplanes through the actual exceptional plane in the raw first image. Its positive-dimensional base is a finite set of curves. The second subtraction is nef exactly when $HD\ge2m_D$ for each other base curve, with $m_D$ its full contact with $C$ on the normalization. This keeps finite-normalization identifications with the plane in the test. See [elliptic-plane-projection.md](../work/elliptic-plane-projection.md) and [elliptic-second-threshold.md](../work/elliptic-second-threshold.md).
+
+The next normal lifting defect is exactly $H^1(X,\operatorname{Sym}^3\mathcal E(H))$. The third symmetric power is never ACM in all twists: its untwisted intermediate cohomology has dimension $h^0(C,\operatorname{Sym}^2N^*)\ge1$. Thus the previously proved ACM statement for $\mathcal E$ and its endomorphisms does not extend automatically to the needed next neighborhood.
+
+In the ample smooth genus-saturated scope, every contracted threshold-two obstruction has degree and contact one. Each selected elliptic component has at most two attachments in its normalized fibre, located by the determinant of its first normal evaluation. Certain elliptic attachments force equality of the two second-order subsystems and coincidence of their raw exceptional planes. Higher-degree obstructions belong to the extra normalization-curve sector over the raw plane. See [elliptic-plane-curve.md](../work/elliptic-plane-curve.md).
+
+In the more specific single-base-point sector, additional contracted fibres are actual rational degree-one curves transverse to $C$ at $p$; the presence of one forces $\epsilon(H;C)=1$. An actual quartic leading form with an ordinary triple point at the tangent of $C$ bounds the $(-1,-1)$ rational walls by three. Other rational normal types are not included in that count. A global lc cubic residual, or an actual Du Val second-subtraction member with no fixed prime, supplies a projective contraction and a relative anti-canonical program. Local inverse Francia flips retain an index-two correction; local lc calculations alone do not supply the global boundary. See [elliptic-wall-trace.md](../work/elliptic-wall-trace.md).
+
+## A smooth surface supplies an integral nef repair
+
+Write $W=\operatorname{Bl}_C X$, $M=\pi^*H-E$, and $Q=\pi^*H-2E$. Suppose $M$ is nef, $V=H^3>45$, and there is an **actual smooth integral** $S\in|Q|$. On $S$, adjunction gives
+
+$$
+K_S=M|_S\text{ nef-big},\qquad K_S^2=V-5,\qquad
+B=E|_S,\quad B^2=-1,\quad K_SB=3.
+$$
+
+A surface Hodge-index inequality forces every negative curve of $Q$ to be a canonical-null $(-2)$-curve with $BD=1$. Blowing it up in the threefold leaves the strict surface isomorphic to $S$ and replaces $B$ by $B+D$. This is an integral reflection preserving the displayed invariants. The finite negative definite curve lattice makes the process terminate, with no need to bound the number of steps.
+
+The resulting smooth projective model $T$ has an integral nef-big Cartier divisor $A$ satisfying
+
+$$
+\boxed{A^3=V-12,\qquad K_TA^2=4,\qquad
+K_T+A=g^*M,\qquad \operatorname{vol}(K_T+A)=V-3.}
+$$
+
+Its degree-one complete section space is the transported $H^0(X,HI_C^2)$, and $\gamma(X)\le2V-20$. This closes the global Cartier-nef repair in the stated smooth-member sector. See [elliptic-surface-reflection.md](../work/elliptic-surface-reflection.md).
+
+An actual **Du Val** member already forces at most two obstruction curves when $V>45$, disjoint on its crepant surface resolution. It does not by itself give the smooth threefold construction above with unchanged intersection numbers. Intersecting smooth elliptic witnesses actually rule out the Du Val-member hypothesis for $V>5$. The existence gate is therefore substantive. Neither repair recovers a complete divisor on a CY model, so the volume $V-3$ cannot yet be compared to the original CY source minimum.
+
+## A deformation removes a wall only when an actual map is nonzero
+
+For a transverse contact between the persistent elliptic witness and a degree-one $(-1,-1)$ rational wall, both curves have unique lifts under small smooth ambient deformation. Their incidence has an actual equation given by the determinant of the evaluation of the restricted Serre bundle. Its differential is
+
+$$
+\tau:H^1(X,T_X)\longrightarrow T_pX/(T_pC+T_pD).
+$$
+
+The target is one-dimensional. Nonzero $\tau$ proves generic separation; the equivalent cross-Ext Bockstein and Atiyah restriction map are explicit in [elliptic-wall-deformation.md](../work/elliptic-wall-deformation.md). No universal nonvanishing is proved, and rigid sources remain outside this deformation mechanism. Moving the intersection away from the marked base point is insufficient: the two curves must become disjoint to remove this wall.
 
 ## Elliptic geometry controls formal thickness
 
@@ -270,4 +331,4 @@ The new [nodal-geometry theorem](../work/nodal-circuit-geometry.md) separates pa
 
 No uniform bound for $\gamma$, actual source-volume recovery, or counterexample sequence has been obtained. The source-recovery results still retain the inherited finite-base and small-graph hypotheses; they do not cover every CY threefold without further reduction.
 
-The reduced conductor now supplies actual partial normalizations, a smooth Fano ambient, and complete ideal systems; the Serre bundle supplies global cohomology and nefness. Their remaining limitation is quantitative and geometric: the complete source polarization has not decreased. The trace-division theorem handles divisible point presentations but leaves primitive traces. Rational or thick-base witnesses, higher-neighborhood source recovery, and remote circuit/endpoint control remain separate gaps. The [continuation record](../work/continuation.md) preserves the exact entry points and unresolved dependencies. The original research goal remains active.
+The smooth-surface reflection theorem now produces a genuine smaller adjoint volume in its sector, with Cartier nefness proved by a terminating global construction. Its smooth-member gate and CY source recovery are the next missing steps. The more general plane-preimage sector still needs control of normalization curves, noncanonical members, and the actual positive-twist third-symmetric-power defect. The reflected-union route is excluded in its present form by Euler characteristic; ambient normal negativity alone does not supply an intrinsic descent. The trace-division theorem still leaves primitive traces, and the direct Hodge route still needs endpoint and circuit control. The [continuation record](../work/continuation.md) preserves these exact scopes. The original research goal remains active.
