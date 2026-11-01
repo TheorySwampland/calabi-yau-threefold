@@ -128,6 +128,13 @@
 
 第九批的拓扑线丛与 meromorphic-energy 选择结论仍通过第四批普通 SWZ gap，继承其未使用错误 remark 的隔离说明。core-rank 论证、radial support correction 和几何四周期载体不增加这一依赖。所有新增推导按 ENTRY 保留待独立复核状态，没有另设复核任务。
 
+## 第十批归属
+
+| 记录 | 归属与新增内容 |
+| --- | --- |
+| [norm symmetry 与 Chern functional](work/core-norm-chern.md) | Fujita 的 ample section bound 与旧 core RR 给数值高度界；finite arithmetic Chern orbit、任意 Cartier lattice 上的 congruence-unit action 及完整 rank-three norm 的零 functional 结论为新推导。Klein classification 与 \(294\) 的 theta descent 界继承旧记录。 |
+| [boundary projection carrier](work/metric-projection-four-cycle.md) | Poincaré–Lefschetz、coarea 和 Mayer–Vietoris 为标准工具；以全局 homology image 消失替代 filling 自身 cohomology 消失、prescribed-boundary relative smoothing，以及允许 critical fibers 的 cap 生产为新组合。Azagra 等的 scalar Lipschitz smoothing 作为补充来源；无需 uniform collar radius。 |
+
 ## 普通文献
 
 * Engel–Filipazzi–Greer–Mauri–Svaldi，[arXiv:2507.00973v1](https://arxiv.org/html/2507.00973v1)，Corollaries 1.2、8.3：fibered CY 三维簇的有界性。
@@ -180,5 +187,8 @@
 * Jiang–Li–Zhang 同上，Corollary 1.1、(1.2)：标量 heat-gradient kernel。Kairema，[arXiv:1202.6587v2](https://arxiv.org/pdf/1202.6587v2)，Theorem 3.7；Hajłasz–Koskela，[Sobolev met Poincaré](https://www.math.uchicago.edu/~shmuel/QuantCourse%20/Metric%20Space/hajlasz-koskela98sobolev%20met%20poincare.pdf)：fractional integration 与 metric Morrey 框架。第九批同时给出所需未加权 HLS 与 dyadic-average 推导，不需要一般 form Riesz estimate。
 * Ambrosio–Honda，[Local spectral convergence in RCD*(K,N) spaces, arXiv:1703.04939v1](https://arxiv.org/pdf/1703.04939v1)，Theorem 4.8、Lemma 2.12、Theorem 4.16：cone-pole Dirichlet Poisson convergence；Cheeger–Naber 同上，Theorem 7.20：允许 bounded-Laplacian Poisson 数据的 scalar Hessian \(L^q,q<4\) 估计。
 * Jiang–Naber，[arXiv:1605.05583v2](https://arxiv.org/pdf/1605.05583v2)，Theorem 1.15、Theorem 7.1：rectifiable codimension-four set 与 neck covering；这些结果本身不供应闭 edge bundle 或 endpoint capping。Armstrong，[The twistor discriminant locus of the Fermat cubic](https://nyjm.albany.edu/j/2015/21-22p.pdf)，§2：所用标准 CP3→HP1 twistor bundle。其他 width／filling 来源及不适用原因见 [四周期记录](work/metric-four-cycle-obstruction.md)。
+
+* Fujita，[On polarized varieties of small \(\Delta\)-genera](https://www.jstage.jst.go.jp/article/tmj1949/34/3/34_3_319/_pdf)，Tohoku Math. J. 34 (1982)，Definitions (1.1)、(1.4) 与 Corollary (2.12)：ample line bundle 的 \(h^0(A)\le A^3+3\)，不要求 very ample 或 globally generated。Dirichlet，[Zur Theorie der complexen Einheiten](https://www.e-rara.ch/download/pdf/5688075.pdf#page=5)，1846，Werke I，p. 642：cubic totally real unit rank；congruence-lattice 处理在新记录中给出。
+* Azagra–Ferrera–López-Mesas–Rangel，[Smooth approximation of Lipschitz functions on Riemannian manifolds](https://arxiv.org/pdf/math/0602051#page=2)，Theorem 1：scalar smoothing 的普通来源。第十批另给保留 prescribed boundary map、容许任意窄 collar 的向量值拼接与 target retraction 推导。
 
 每条新论证的适用范围、推导及其他直接来源放在对应记录中。本批不宣称普遍有界性、完整文献排除或实际无限紧致变形族。

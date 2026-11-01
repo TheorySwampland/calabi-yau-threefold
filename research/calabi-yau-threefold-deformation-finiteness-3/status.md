@@ -1,6 +1,6 @@
 # 研究状态
 
-更新：2026-11-01。恢复时完整重读 [ENTRY.md](ENTRY.md)，完成第九批七篇论证；新增 core 秩至多 18、秩一拓扑线丛选择及临界 projective energy 延拓。所有新推导尚待独立复核。
+更新：2026-11-01。恢复时完整重读 [ENTRY.md](ENTRY.md)，第十批新增 arithmetic Chern orbit 与 boundary-projection 四周期定理；前批 core 秩至多 18、拓扑线丛及临界 energy 选择继续保留。所有新推导尚待独立复核。
 
 ## 判定
 
@@ -17,6 +17,13 @@
 \]
 
 及其与目标有限性的桥梁，保留原证据状态。普遍 \(\eta\) 上界、秩一原始 ample 次数上界与实际无限紧致变形族均未得到。来源版本、继承范围与新推导的区分见 [source.md](source.md)。
+
+## 第十批结果
+
+| 论证 | 当前结果与用途 | 保留条件与来源边界 |
+| --- | --- | --- |
+| [数域 norm 与 Chern functional](work/core-norm-chern.md) | RR 与 Fujita section bound 给 \(0\le c_Z(A)\le10A^3+36\)；因此 \(c_Z\) 在全部 integral cubic／ample-cone symmetry group 下只有有限 orbit。完整 rank-three field norm 情形由 congruence units 和 trace pairing 迫使 \(c_Z=0\)，进入继承的 Klein core 与 \(\eta\le294\) 部门。 | 不要求数值对称来自几何自同构；binary norm restriction 不在结论内。一般 cubic cone-cover 和 Picard-one ample 次数界仍未证明。 |
+| [投影延拓与四周期](work/metric-projection-four-cycle.md) | 用 boundary projection 的 uniformly Lipschitz 延拓替代内部 ADE bundle 与 filling-cohomology 假设，允许 critical fibers。秩一 Poincaré–Lefschetz 消掉 filling 四周期的全局像；relative smoothing 与 coarea 生产有界 cap，MV 给非零整四周期及 \(d\le(2C)^3\)。 | 保留 fixed regular core、closed surface boundary bundles、nonzero boundary Kähler class。也可改用实际 smooth extension 的统一二次 Dirichlet energy；一般投影生产尚缺。 |
 
 ## 第九批结果
 
@@ -156,11 +163,11 @@ flowchart TD
 
 1. **全局 map、临界能量或拓扑线丛的生产。** 任意秩目标可以降为 global meromorphic rank-three map 加强 \(L^6\) gradient；秩一可进一步降为一个无限阶拓扑线丛。不能从 regular Kähler form 直接断言这个拓扑类存在。局部实现路线继续集中 singular-link：radial Poisson weight 已实际生产，但 compact tests 之外的 operator domain、跨轴 collar、持续有限 cover 与 transverse holomorphic family 仍缺。actual closed-edge bundle/coarea 是另一条四周期路线，endpoint cap 与 projection coherence 保留。Sun–Zhang Q5.1 未解决。
 2. **排除整个变形类的不可避免 collapse。** 每类某个代表的一个单位球足够 thick 即可给直径界。thin-end 排除 monodromy-only 捷径，实际 thin CY 子族又排除仅靠 horizontality、geometric origin 或准射影基的推断。下一步须使用完整变形空间的自由度或另一种 metric 选择机制；rigid 类仍保留。不能把任何固定子族的退化当作全类最优代表不存在的证据。
-3. **有限秩 core 上的全局代数生产。** \(\rho(Z)\le18\) 已有不依赖 cone conjecture 的推导，但原始 ample 次数界完整保留。非零 Chern core 的 cone-cover 若另成立仍可进一步降为 Picard one。rigid Picard-one 部门同时缺少连续变分自由度与 canonical projective transition 入口；需要排除它或另给全局选择。固定 seed 指标与自由商实际作用保持平行；仍不逐个 K3 拼接格式或旗族验证。
+3. **有限秩 core 上的全局代数生产。** \(\rho(Z)\le18\) 已有不依赖 cone conjecture 的推导，完整 rank-three norm 部门又由 arithmetic Chern orbit 进入已分类零 functional 情形，但原始 ample 次数界完整保留。非零 Chern core 的 cone-cover 可只要求数值 cubic／ample-cone 对称，不必来自几何自同构；其存在性仍缺。rigid Picard-one 部门同时缺少连续变分自由度与 canonical projective transition 入口；需要排除它或另给全局选择。固定 seed 指标与自由商实际作用保持平行；仍不逐个 K3 拼接格式或旗族验证。
 
 ## 记录范围
 
-前八批提交为 `7b18134`、`bf30fb1`、`7965167`、`1025a93`、`ede715d`、`7deece5`、`ac4b66d`、`3b93b1c`，均已同步；前次暂停交接为 `a328526`。第九批记录为本页、[来源记录](source.md)与七篇新论证，前八批 work 论证保持原文及其当时的适用条件。只对新记录做文件与链接检查，不追加独立数学审计；普通来源和已发现具体错误的边界继续保留。
+前八批提交为 `7b18134`、`bf30fb1`、`7965167`、`1025a93`、`ede715d`、`7deece5`、`ac4b66d`、`3b93b1c`，均已同步；前次暂停交接为 `a328526`。第九批七篇论证及来源、状态已提交并同步为 `3bd3cc5`。第十批记录为本页、[来源记录](source.md)及上述两篇新论证；既有 work 记录保持原文和适用条件。只对新记录做文件与链接检查，不追加独立数学审计；普通来源和已发现具体错误的边界继续保留。
 
 ## 前次暂停与恢复
 
@@ -169,3 +176,7 @@ Owner 曾指定周额度降至约 1% 时收尾当前自然批次、暂停目标�
 Owner 随后已显式恢复 active goal。2026-11-01 22:55 UTC 恢复时完整重读 ENTRY，并确认本单元工作树干净；当前继续探索，不再沿用上次暂停状态。新一轮同时推进拓扑线丛传递、局部弱正性／紧支撑修正、受控四周期及 canonical core 的三次型算术。
 
 恢复时完整重读 ENTRY，并从本页的两条选择路线和后续方向继续。主命题仍未解决；主要未生产的对象是全类统一直径代表，以及一般极限的全局满秩 projective map 或实际解析实现。不要把 quota 暂停当作数学完成，也不要重复审计已保留的八批论证。其他研究单元的并行改动不属于本次提交。
+
+## 当前推进
+
+当前 active goal 继续推进；上次额度暂停已经由 Owner 的恢复指令结束。第十批两篇论证已完成并整合。下一批集中于实际投影生产、singular-link 的局部修正或二周期比较，以及 hyperbolic cubic 的实分支算术。新路线不追加既有结果的独立复核；其他研究单元的并行改动保持原状。
