@@ -1,6 +1,6 @@
-# Curve wall and integral adjoint repair
+# Normal exceptional plane and the remaining source trace
 
-Date: 2026-11-01. **The unrestricted uniform Hodge bound remains unresolved.** The fifth batch, continuing from `fcac848`, gives an actual integral nef repair when the second elliptic subtraction system contains a smooth surface: finitely many ordinary curve blowups produce an adjoint volume $V-3$ and canonical intersection four. It also locates the remaining curve walls, proves conditional wall counts, and identifies an actual deformation-incidence map. The ambient reflection route now has an exact Euler-characteristic obstruction to CY smoothing. The smooth-member gate and recovery of a complete divisor on a CY model remain open; none of these results is a uniform source-volume or Hodge bound. New deductions await separate mathematical review.
+Date: 2026-11-01. **The unrestricted uniform Hodge bound remains unresolved.** The sixth batch, continuing from `bdfb79b`, proves the actual second curve threshold when the raw first image has no nonnormal curve on the selected exceptional plane. Normality near the whole plane also supplies a smooth member outside one stated order-four case. Actual multiplication confines the next neighborhood obstruction to three degrees. A connected-centre construction and the repaired adjoint pair now have exact global invariants, but ordinary CY recovery restores the original divisor trace and volume. A separate actual rational-surface sector admits a bounded crepant contraction program. These are scoped advances, not a uniform source-volume or Hodge bound. New deductions await separate mathematical review.
 
 ## Target and input
 
@@ -232,9 +232,26 @@ The subsystem is precisely the hyperplanes through the actual exceptional plane 
 
 The next normal lifting defect is exactly $H^1(X,\operatorname{Sym}^3\mathcal E(H))$. The third symmetric power is never ACM in all twists: its untwisted intermediate cohomology has dimension $h^0(C,\operatorname{Sym}^2N^*)\ge1$. Thus the previously proved ACM statement for $\mathcal E$ and its endomorphisms does not extend automatically to the needed next neighborhood.
 
+The sixth batch nevertheless proves complete third-neighborhood restriction in every degree $n\ge4$, using products of actual first-normal lifts. The remaining obstruction dimensions decrease under multiplication by the marked degree-one section. Their total graded dimension is at most nine, or twelve for the doubled two-torsion normal type. In the split normal sector with rank-two evaluated quadratic image, the entire obstruction is one chain $\mathbf C[\sigma]/(\sigma^\ell)$ with $1\le\ell\le3$. Actual global endomorphism commutators further restrict the longest three-torsion case to a pencil containing a pure quadratic generator. See [elliptic-positive-lifting.md](../work/elliptic-positive-lifting.md).
+
 In the ample smooth genus-saturated scope, every contracted threshold-two obstruction has degree and contact one. Each selected elliptic component has at most two attachments in its normalized fibre, located by the determinant of its first normal evaluation. Certain elliptic attachments force equality of the two second-order subsystems and coincidence of their raw exceptional planes. Higher-degree obstructions belong to the extra normalization-curve sector over the raw plane. See [elliptic-plane-curve.md](../work/elliptic-plane-curve.md).
 
 In the more specific single-base-point sector, additional contracted fibres are actual rational degree-one curves transverse to $C$ at $p$; the presence of one forces $\epsilon(H;C)=1$. An actual quartic leading form with an ordinary triple point at the tangent of $C$ bounds the $(-1,-1)$ rational walls by three. Other rational normal types are not included in that count. A global lc cubic residual, or an actual Du Val second-subtraction member with no fixed prime, supplies a projective contraction and a relative anti-canonical program. Local inverse Francia flips retain an index-two correction; local lc calculations alone do not supply the global boundary. See [elliptic-wall-trace.md](../work/elliptic-wall-trace.md).
+
+## A normal exceptional plane gives the second threshold
+
+The actual quadratic point jets supply a new geometric criterion. A common zero normal direction forces a whole nonnormal line in the raw exceptional plane: the raw map loses its transverse differential along that line, while the small normalized map is an isomorphism at a general point. In particular, every additional contracted fibre through $p$ forces the line joining its tangent direction to that of $C$ into the raw nonnormal locus.
+
+Let $Z_{\mathrm{nn}}$ be the raw nonnormal locus. If $\dim(Z_{\mathrm{nn}}\cap\Pi_p)\le0$, the evaluated quadratic image must have rank two; the doubled two-torsion and indecomposable normal types are excluded. In the retained ample smooth genus-saturated scope, those two independent coefficients exclude attachments to $C$ and every other contracted fibre on its actual plane. Extra normalization branches over isolated points are disjoint from $C$. Therefore
+
+$$
+\boxed{\dim(Z_{\mathrm{nn}}\cap\Pi_p)\le0
+\quad\Longrightarrow\quad\epsilon(H;C)\ge2.}
+$$
+
+This gives the actual nef divisor $Q=\pi^*H-2E$, with $Q^3=V-12$, $K_WQ^2=4$, and adjoint volume $V-3$ when $V>12$. No degree-one lifting vanishing is assumed. See [elliptic-ruled-quadric.md](../work/elliptic-ruled-quadric.md) and [elliptic-surface-existence.md](../work/elliptic-surface-existence.md).
+
+If the raw image is normal near the whole plane, a general member of $|Q|$ is also smooth and integral, except when the normal line has exact order four and the actual quadratic image is the diagonal pencil. The proof handles the actual base derivatives on the exceptional ruled surface and at every other original base point. The exception concerns smoothness only; the nef conclusion still holds. In particular the odd-three-torsion normal sector has no such exception. Positive-dimensional raw nonnormal loci, rather than an assumed genericity of members, now locate the remaining curve-wall problem in this scope.
 
 ## A smooth surface supplies an integral nef repair
 
@@ -258,6 +275,27 @@ Its degree-one complete section space is the transported $H^0(X,HI_C^2)$, and $\
 
 An actual **Du Val** member already forces at most two obstruction curves when $V>45$, disjoint on its crepant surface resolution. It does not by itself give the smooth threefold construction above with unchanged intersection numbers. Intersecting smooth elliptic witnesses actually rule out the Du Val-member hypothesis for $V>5$. The existence gate is therefore substantive. Neither repair recovers a complete divisor on a CY model, so the volume $V-3$ cannot yet be compared to the original CY source minimum.
 
+The new [low canonical charge calculation](../work/low-canonical-adjoint-descent.md) determines the whole canonical-support ring under $L=K_T+A$: it is unchanged through the rational reflections and is the complete ring of the original elliptic ruled surface. In positive degree $m$ it has exactly $m(m+1)$ sections and no higher cohomology. The actual source-adjoint deficit is
+
+$$
+h^0(X,mH)-h^0(T,K_T+mA)=2m^3-m^2.
+$$
+
+The semiample $K_T+2A$ contraction is crepant, descends the nef divisors as Cartier divisors, and retains at most five canonical-support primes. In the stated rational-exceptional scope its middle intersection cohomology is $H^3(X)\oplus H^1(C)(-1)$, independent of reflection count. See [repaired-adjoint-contraction.md](../work/repaired-adjoint-contraction.md).
+
+Pushing the unchanged divisor trace to any smooth CY flop model recovers the original complete ring $R(X,H)$ and volume $V$. An $A$-trivial crepant sequence also preserves $K_TA^2=4$ and cannot end with numerically trivial canonical class. Thus ordinary trace-preserving recovery is now explicitly excluded as the missing volume decrease: a genuinely different integral trace or another global comparison is necessary.
+
+## A connected elliptic centre has a neutral nef operation
+
+For an actual connected configuration of $m$ selected smooth elliptic witnesses in the stated minimal-gluing scope, the reduced centre is a nodal chain or a single ordinary triple-axis configuration. An explicit smooth principalization retains the complete ideal and has $K_T=E$. Its simultaneous first subtraction is genuinely nef and satisfies
+
+$$
+\boxed{M=P-E,\qquad M^3=V-m-2,\qquad K_TM^2=2,
+\qquad K_T+M=P.}
+$$
+
+Its adjoint volume is unchanged. Doubling the whole centre does not repair the single-curve obstruction: for $m\ge3$ a valence-two ruled exceptional prime is fixed, so there is no integral doubled member; for $m=2$, a Du Val doubled member requires $V\le8$. The construction retains the node/triple distinction and does not replace a connected centre by a union joined through omitted rational bridges. See [elliptic-connected-center.md](../work/elliptic-connected-center.md).
+
 ## A deformation removes a wall only when an actual map is nonzero
 
 For a transverse contact between the persistent elliptic witness and a degree-one $(-1,-1)$ rational wall, both curves have unique lifts under small smooth ambient deformation. Their incidence has an actual equation given by the determinant of the evaluation of the restricted Serre bundle. Its differential is
@@ -267,6 +305,8 @@ $$
 $$
 
 The target is one-dimensional. Nonzero $\tau$ proves generic separation; the equivalent cross-Ext Bockstein and Atiyah restriction map are explicit in [elliptic-wall-deformation.md](../work/elliptic-wall-deformation.md). No universal nonvanishing is proved, and rigid sources remain outside this deformation mechanism. Moving the intersection away from the marked base point is insufficient: the two curves must become disjoint to remove this wall.
+
+The dual incidence class is now specified by a unique global Ext residue lift and a meromorphic conormal Gysin pairing. A concrete all-order persistence mechanism is also proved: an actual smooth rational surface containing the elliptic curve as a nontrivial-normal anticanonical curve, with $K_S^2=0$, and containing the rational wall as a $(-1)$-curve. An effective-boundary MMP then flops at most nine individual curves and contracts the rational surface crepantly. Its source Hodge cost is exactly one, with the endpoint middle intersection Hodge number unchanged. This requires the actual surface; vanishing incidence has not been shown to produce it, and no smoothing of the endpoint is asserted. See [elliptic-incidence-class.md](../work/elliptic-incidence-class.md).
 
 ## Elliptic geometry controls formal thickness
 
@@ -331,4 +371,4 @@ The new [nodal-geometry theorem](../work/nodal-circuit-geometry.md) separates pa
 
 No uniform bound for $\gamma$, actual source-volume recovery, or counterexample sequence has been obtained. The source-recovery results still retain the inherited finite-base and small-graph hypotheses; they do not cover every CY threefold without further reduction.
 
-The smooth-surface reflection theorem now produces a genuine smaller adjoint volume in its sector, with Cartier nefness proved by a terminating global construction. Its smooth-member gate and CY source recovery are the next missing steps. The more general plane-preimage sector still needs control of normalization curves, noncanonical members, and the actual positive-twist third-symmetric-power defect. The reflected-union route is excluded in its present form by Euler characteristic; ambient normal negativity alone does not supply an intrinsic descent. The trace-division theorem still leaves primitive traces, and the direct Hodge route still needs endpoint and circuit control. The [continuation record](../work/continuation.md) preserves these exact scopes. The original research goal remains active.
+The second nef threshold and smooth-member gate are now proved in the stated normal-plane sector. The remaining plane problem lies in positive-dimensional raw nonnormal loci and their actual curve configurations. Higher positive lifting is settled, but the small residual degree window can survive. The new adjoint pairs have controlled canonical data; unchanged CY trace recovery nevertheless restores $V$, so a new trace or direct Hodge comparison is still required. Connected-centre doubling, reflected-union smoothing, and ambient normal negativity have explicit limitations. The actual rational-surface program supplies one bounded-cost endpoint, without a universal surface-existence or endpoint Hodge bound. The [continuation record](../work/continuation.md) preserves the remaining dependencies. The unrestricted proposition remains unresolved. Exploration is pausing after this batch at Owner's request, following a verified weekly-quota reading of 1% remaining.
