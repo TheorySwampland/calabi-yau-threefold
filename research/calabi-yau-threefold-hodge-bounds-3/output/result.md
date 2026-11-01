@@ -1,6 +1,6 @@
-# Exact even conductor and the remaining global minimum
+# Source construction from the exact conductor
 
-Date: 2026-11-01. **The unrestricted uniform Hodge bound remains unresolved.** The third batch, continuing from `358bd80`, identifies the full even normalization quotient in the reduced genus-one witness sector and proves that its inverse conductor is exactly the reduced union of the actual witness curves. Independently, a whole-ideal formula excludes every pure-ideal subtraction at a normalized terminal adjoint-nef endpoint. The new deductions await separate mathematical review.
+Date: 2026-11-01. **The unrestricted uniform Hodge bound remains unresolved.** The fourth batch, continuing from `165f678`, places the unchanged source in an explicit smooth Fano cover under stated hypotheses, constructs complete conductor ideal systems, and gives a trace-division operation that decreases the adjoint objective in a supplied point presentation. A Serre-bundle argument also proves global rigidity, cohomology vanishing, and actual curve-blowup nefness in specified elliptic sectors. None yet gives a uniform source-volume or Hodge bound. The new deductions await separate mathematical review.
 
 ## Target and input
 
@@ -68,6 +68,22 @@ $$
 The sign follows from the actual Rees-discrepancy bound $r_E\le2v_E(I)$, with the stronger curve-centred bound, and does not require nef intermediate transforms. Strictness follows from the equality case of Khovanskii–Teissier. Thus no nontrivial ideal subtraction is possible at cube one. The discrepancy argument extends through terminal index-one covers; after Fujita's polarization-preserving normalization with $K+2M$ nef, it excludes every nontrivial final-nef-big ideal subtraction at the global minimum. The earlier null elliptic possibilities are therefore numerical necessary conditions that cannot actually occur. A scoped projective flop repair also closes a one-curve zero-canonical-charge sector. See [compound-adjoint-operation.md](../work/compound-adjoint-operation.md).
 
 The global minimum condition cannot be replaced by the resulting local numerical properties. Inside every fixed strict CY birational class, a general net construction gives nef divisors with $M^3=1$, $h^0(M)=3$, one reduced base point, and $K_T+2M$ nef, while $K_TM^2$ and the adjoint volume are arbitrarily large. These are nonminimal candidates on models of a fixed source, not an unbounded-Hodge family. The construction also rules out a uniform birational multiple of the unmodified $M$ in that broader scope. Fujita's valid terminal adjoint-nef normalization and this obstruction are recorded in [small-degree-adjunction.md](../work/small-degree-adjunction.md).
+
+The new [Cartier trace operation](../work/adjoint-trace-operation.md) supplies an actual alternative. At the terminal $D=K+2M$ endpoint, each $D$-null $K$-negative extremal contraction is an ordinary weight-one point blowdown. After these, the remaining $D$-map is crepant and $M$ descends as a Cartier divisor $H$. The target satisfies $A=K_Z+2H$ and
+
+$$
+A^3-4\gamma=K_ZA(A+2H)\ge0.
+$$
+
+An integral half-root of the ample adjoint gives a CY target precisely when the canonical support vanishes. Surviving support instead makes the proposed replacement by $A/2$ increase the objective.
+
+In a supplied simultaneous disjoint weighted-point presentation, a divisible nef source trace $mA$ can be divided by $m\ge2$ while rounding down the exceptional weights in their Cartier lattice. This produces an integral nef-big divisor with strictly smaller $J$. For ordinary points,
+
+$$
+J_{\mathrm{new}}\le\frac{4m-3}{m^3}J_{\mathrm{old}}\le\frac58J_{\mathrm{old}}.
+$$
+
+Thus a minimizing presentation of this type has primitive source trace. The result does not bound that primitive degree or extend the rounding argument to arbitrary infinitely near configurations.
 
 ## Quadratic generation isolates the source defect
 
@@ -142,6 +158,55 @@ The image ring has depth three and regularity four when $\Delta>0$. Its canonica
 
 For rational witnesses, reduced-point jets allow only the normal types $\mathcal O(a)\oplus\mathcal O(-2-a)$ with $a=-1,0,1$. An isolated rational first-image fibre has zero Artin defect and complete quadratic conic restriction. A genuinely rational ample-model witness with rank-two quadratic restriction instead gives a nonnormal line and requires at least two even generators; consequently $\Delta=1$ excludes that ramified rational branch. These alternatives do not exclude the remaining conic branch. See [rational-witness-geometry.md](../work/rational-witness-geometry.md).
 
+## An actual smooth Fano ambient and complete conductor system
+
+The exact even quotient now gives actual simultaneous square relations for changed primitive generators:
+
+$$
+z_p^2=F_p\in C_4.
+$$
+
+Cross products involve only the unit and the two participating generators, so any selected subset gives a compatible finite birational partial normalization. The actual double-image ideal is generated in degrees at most four. Quartic representatives of the square relations can therefore be varied by its globally generated fourth twist while keeping the source fixed.
+
+If $H$ is ample and $n=h^0(2H)\ge8\Delta+12$, these choices place the unchanged smooth source inside a globally smooth connected finite flat cover
+
+$$
+Y\longrightarrow\mathbf P^{n-1},\qquad
+\deg(Y/\mathbf P^{n-1})=2^\Delta,
+\qquad K_Y=(2\Delta-n)L,\quad L|_X=2H.
+$$
+
+Thus $Y$ is Fano. The proof controls the embedding dimension of the nonnormal double image and chooses all branch gradients simultaneously. No disjointness, smoothness, or common trace-free lifting condition on the conductor curves is required. The condition $r-9\Delta\ge2$ already implies the displayed numerical room. The ambient sign group has an orbit of $2^\Delta$ distinct source copies, with trivial stabilizer; it supplies no source quotient. The complete source polarization still has volume $8V$. See [even-source-operation.md](../work/even-source-operation.md).
+
+There is also a complete ideal operation in the ample genus-zero-conductor scope. If the conductor has $k$ connected components and linear-normality deficit $\varepsilon$, then
+
+$$
+0\le\varepsilon\le k-1,\qquad
+\operatorname{reg}\mathcal I_Z\le\varepsilon+2,
+\qquad R_{2n}\twoheadrightarrow H^0(D,2nH)\quad(n\ge\varepsilon+1).
+$$
+
+The full source ideal system $\mathcal I_D(2(\varepsilon+2)H)$ is globally generated and becomes a nef-big birational divisor on its principalization. Its section space is exactly the complete ideal system stated. Its volume retains a large multiple of $V$; even a lower-degree ideal transform on a non-CY blowup would still require recovery as a complete Cartier divisor in the CY flop class before invoking the source minimum. See [conductor-tree-operation.md](../work/conductor-tree-operation.md).
+
+## The global elliptic Serre bundle
+
+A supplied smooth degree-one elliptic witness with the inherited acyclic normal bundle gives
+
+$$
+0\to\mathcal O_X\to\mathcal E\to I_C\to0,
+\qquad\det\mathcal E=\mathcal O_X,
+\qquad\operatorname{End}(\mathcal E)=\mathbf C[\epsilon]/(\epsilon^2),
+\qquad\operatorname{Ext}^{1,2}_X(\mathcal E,\mathcal E)=0.
+$$
+
+Both $\mathcal E$ and its endomorphism bundle have vanishing intermediate cohomology in every $H$-twist in the retained quadratic-jet scope. In particular, every positive-degree source system restricts completely to the first infinitesimal neighborhood $V(I_C^2)$. The bundle is slope-semistable but Gieseker unstable, so stable-bundle moduli cannot be substituted for these actual conclusions.
+
+The curve, its reduced base point, and the semiample nef-big polarization persist under small smooth deformations. This does not assert that the polarization remains a global minimum. See [elliptic-serre-operation.md](../work/elliptic-serre-operation.md).
+
+The companion [nefness criterion](../work/elliptic-serre-nef.md) reduces $\mathcal E(H)$-nefness to contact with the finitely many other curves in $\operatorname{Bs}|H I_C|$. It is equivalent to nefness of $\pi^*H-E_C$ on the curve blowup. When $H$ is ample, all marked witnesses are smooth, and the inherited high-volume inequalities hold, exact fibre genus forces minimal gluing and proves this nefness for every witness. The same conclusion holds for a smooth odd-index-lc witness even with singular other witnesses; a singular attachment could occur only for a doubled nontrivial two-torsion normal bundle.
+
+For $V>3$, the resulting nef-big transform has cube $V-3$ and gives $\gamma(X)\le2V-4$, but its adjoint is still $\pi^*H$ and has volume $V$. It is a neutral adjoint operation, not a smaller complete source divisor.
+
 ## Elliptic geometry controls formal thickness
 
 For a reduced local-complete-intersection fibre $F$ in a smooth graph, vanishing
@@ -205,4 +270,4 @@ The new [nodal-geometry theorem](../work/nodal-circuit-geometry.md) separates pa
 
 No uniform bound for $\gamma$, actual source-volume recovery, or counterexample sequence has been obtained. The source-recovery results still retain the inherited finite-base and small-graph hypotheses; they do not cover every CY threefold without further reduction.
 
-The most concrete new global object is the reduced conductor pinching, with its full graded normalization quotient and inverse curves known in the stated sector. A successful continuation must turn this geometry into a smaller complete source divisor or an absolute invariant bound. The canonical route now requires a change of divisor trace, rather than a more complicated pure-ideal subtraction. Rational or thick-base witnesses, actual finite Ueda residues, and remote circuit/endpoint control remain separate gaps. The [continuation record](../work/continuation.md) preserves the exact entry points and unresolved dependencies. The original research goal remains active.
+The reduced conductor now supplies actual partial normalizations, a smooth Fano ambient, and complete ideal systems; the Serre bundle supplies global cohomology and nefness. Their remaining limitation is quantitative and geometric: the complete source polarization has not decreased. The trace-division theorem handles divisible point presentations but leaves primitive traces. Rational or thick-base witnesses, higher-neighborhood source recovery, and remote circuit/endpoint control remain separate gaps. The [continuation record](../work/continuation.md) preserves the exact entry points and unresolved dependencies. The original research goal remains active.
