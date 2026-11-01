@@ -70,6 +70,17 @@
 
 第四批 coherent 消失继承这一普通 topology 输入。第三批通过 actual Kähler realization 得 one-form gap 的原证明仍保持独立，当前没有以新来源替换或重写它。
 
+## 第五批归属
+
+| 记录 | 归属与新增内容 |
+| --- | --- |
+| [metric potential 去奇点](work/metric-potential-removal.md) | normal psh extension、Skoda、canonical volume、Honda Poisson 解与 RCD test cutoff 为普通来源输入。正 harmonic remainder 的截断、Riesz measure 的 \(r^{5/2}\) 估计及二维支持消失为本批推导，给任意已存在单值势的 Lipschitz 正则性。未构造一般局部势。 |
+| [局部势与二周期](work/metric-local-potential-class.md) | Harvey–Polking 延拓在有限 quotient cover 上给正 closed current，再经普通局部 \(dd^c\)-lemma 与平均供应势。canonical 三维空间 quotient-in-codimension-two、CM punctured-neighborhood \(H^1(\mathcal O)=0\)、PH 精确序列及 quotient locus 的二次 restriction 共同给有限二周期归结。resolved conifold 的非零局部类保留实际 completion 恢复曲线的限制。 |
+| [edge lift 临界点](work/metric-edge-critical-lift.md) | Li 的 complete metric、distance comparison 与明确 GH comparison map 为已发表来源输入。代换 \(x=\sqrt R\,y\)、Cauchy estimate 与非退化临界点稳定性证明任何 axial lift 必有临界点；flat quotient cover 的一阶不变性进一步排除未标记的统一 product comparison。相对算子的 commutator 公式只是条件性替代。 |
+| [thin end 与 monodromy](work/metric-period-thin-part.md) | Borel–Serre bordification、Tits building 的 homotopy type 与有限体积为标准来源输入。任意 thick part 的紧性使深 boundary collar 一致 thin，而其 upstairs boundary 的连通／单连通给满基本群／基本群同构。未把连续图像视为实际 horizontal VHS。 |
+
+第五批继承第四批的实际解析正则性与 coherent 输入，并保留其普通 topology 来源边界。potential-removal note 在本单元保存；前一单元只作为旧 isolated-end 结果的只读来源。
+
 ## 普通文献
 
 * Engel–Filipazzi–Greer–Mauri–Svaldi，[arXiv:2507.00973v1](https://arxiv.org/html/2507.00973v1)，Corollaries 1.2、8.3：fibered CY 三维簇的有界性。
@@ -91,5 +102,12 @@
 * Ruppenthal–Samuelsson Kalm–Wulcan，[Explicit Serre duality on complex spaces, arXiv:1401.8093v2](https://arxiv.org/pdf/1401.8093v2)，§1、§7：analytic Serre duality 与 Čech 公式的标准来源。有限 scalar transfer 及 bounded cocycle splitting 为本批新推导。
 * Chakrabarti，[arXiv:0911.3451v2](https://arxiv.org/pdf/0911.3451v2)，Theorem 1.1、§3；Chakrabarti–Shaw，[arXiv:0911.0103v2](https://arxiv.org/pdf/0911.0103v2)，Theorem 1.1 后的 weight 说明；Berger，[arXiv:1508.01749v1](https://arxiv.org/pdf/1508.01749v1)，Theorem 1.1：product Dolbeault complex 与谱分解，只用于实际同复结构的 product。
 * Deligne，[Théorie de Hodge II](https://www.numdam.org/item/PMIHES_1971__40__5_0.pdf)，(4.1.2)、(4.1.3.3)、(4.2.6)；André，[Mumford–Tate groups of mixed Hodge structures and the theorem of the fixed part](https://www.numdam.org/item/CM_1992__82_1_1_0.pdf)，§5：全局 geometric VHS 的 semisimplicity、fixed part 和 monodromy normality。Khelifa，[arXiv:2412.07053v1](https://arxiv.org/html/2412.07053v1)，Theorem 1.5(b)：满 symplectic CY datum 的 global period-image 维数上界，未作为 metric selector。
+
+* Berman–Guenancia，[arXiv:1304.2087v2](https://arxiv.org/pdf/1304.2087v2)，§1、printed p. 9：normal space 的 psh extension；Demailly–Kollár，[Semi-continuity of complex singularity exponents and Kähler–Einstein metrics on Fano orbifolds](https://www.numdam.org/item/ASENS_2001_4_34_4_525_0.pdf)，Property 1.4(8)：局部指数可积性。两者只用于已经存在的势。
+* Björn，[Removable singularities for bounded p-harmonic and quasi(super)harmonic functions on metric spaces](https://www.acadsci.fi/mathematica/Vol31/bjorn.pdf)，Theorems 3.4、6.3；Peng–Zhang–Zhu，[arXiv:2212.09022v1](https://arxiv.org/pdf/2212.09022v1)，Definition 1.2、Theorem 1.3、Lemmas 2.2、2.5、3.4：capacity 去奇点、bounded-Laplacian cutoff、弱 Laplacian 相容性与 Weyl regularity。第五批不依赖 Green representation。
+* Dinh–Sibony，[Introduction to the theory of currents](https://people.math.harvard.edu/~demarco/Math274/DinhSibony_Introduction.pdf)，Theorem 6.4.4、printed p. 59：精确使用其所列 Harvey–Polking positive-current extension；原始出版记录为 [Harvey–Polking, CPAM 28 (1975), 701–727](https://doi.org/10.1002/cpa.3160280603)，原文 theorem pin 未取得。Graf–Kirschner 同上，Lemma 5.8：analytic klt 空间 quotient-in-codimension-two。
+* Ionel–Min-Oo，[Cohomogeneity one special Lagrangian 3-folds in the deformed and the resolved conifolds](https://math.mcmaster.ca/minoo/mypapers/IM2.pdf)，§3、(3.12)–(3.14)：resolved conifold Kähler form 的非零例外曲线周期。例子是实际 complete Ricci-flat metric，但 completion 与节点的拓扑不同，不满足当前解析实现假设。
+* Yang Li，[A new complete Calabi–Yau metric on C³](https://doi.org/10.1007/s00222-019-00861-w)，Invent. Math. 217 (2019), 1–34，Theorem 1.1、Lemmas 5.1、5.3–5.4、Proposition 5.6、Theorem 6.6、Proposition 6.8、Corollary 6.9；Székelyhidi，[arXiv:1906.11107v1](https://arxiv.org/pdf/1906.11107v1)，§4.2 Step 1：实际 complete model 的 cone comparison 与 regular-locus smooth convergence。临界点稳定性结论为本批推导。
+* Borel–Serre，[Corners and Arithmetic Groups](https://www.e-periodica.ch/cntmng?pid=com-001%3A1973%3A48%3A%3A32)，Comment. Math. Helv. 48 (1973), §§8–9：compact bordification 及 boundary-building homotopy。原文下载遇到验证限制；所用 boundary 连通性亦见 [Borel, Cohomology of arithmetic groups, p. 114](https://webhomes.maths.ed.ac.uk/~v1ranick/papers/wallhomgroup.pdf)，高秩基本群结论亦见 [Weinberger, Variations on a Theme of Borel](https://math.uchicago.edu/~shmuel/VTBdraft.pdf#page=48)。保留访问边界，不将 building 商误当作实际 boundary 商。
 
 每条新论证的适用范围、推导及其他直接来源放在对应记录中。本批不宣称普遍有界性、完整文献排除或实际无限紧致变形族。

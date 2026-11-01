@@ -1,10 +1,10 @@
 # 研究状态
 
-更新：2026-11-01。恢复时完整重读 [ENTRY.md](ENTRY.md)，完成第四批五篇论证；任意 Picard 数的条件性整 nef-big 选择定理保留。
+更新：2026-11-01。恢复时完整重读 [ENTRY.md](ENTRY.md)，完成第五批四篇论证；任意 Picard 数的条件性整 nef-big 选择定理保留。
 
 ## 判定
 
-**未解决。** 尚未证明或否定题面的[精确光滑变形有限性命题](input/56-calabi-yau-threefold-deformation-finiteness.md)。当前最强全局归结仍是：单位体积 Ricci-flat 序列若直径有界，且一个紧 GH 极限具有实际 normal Kähler 解析实现，则原光滑三维簇上有立方统一有界的 globally generated nef-big 线丛，适用于任意 Picard 数。本批去掉 one-form gap 的解析实现假设，并证明实际 normal complex 解析极限的 regular locus 与度量 regular locus 相同、\(H^1(\mathcal O)=H^2(\mathcal O)=0\)，这些都不需先假设 Kähler。一般解析／Kähler 实现与统一直径选择仍未证明。新论证均尚待独立复核。
+**未解决。** 尚未证明或否定题面的[精确光滑变形有限性命题](input/56-calabi-yau-threefold-deformation-finiteness.md)。当前最强全局归结仍是：单位体积 Ricci-flat 序列若直径有界，且一个紧 GH 极限具有实际 normal Kähler 解析实现，则原光滑三维簇上有立方统一有界的 globally generated nef-big 线丛，适用于任意 Picard 数。实际 normal complex 解析实现已自动有 canonical 结构、正确 regular locus 及 \(H^1(\mathcal O)=H^2(\mathcal O)=0\)。第五批进一步证明 quotient 点处的 metric potential 存在，且任意已存在的 single-valued potential 自动 Lipschitz；Kähler 问题遂归结为有限个非 quotient 点的局部二周期类消失。一般解析实现、这些二周期的消失与统一直径选择仍未证明。新论证均尚待独立复核。
 
 沿用前序的
 
@@ -13,6 +13,15 @@
 \]
 
 及其与目标有限性的桥梁，保留原证据状态。普遍 \(\eta\) 上界、秩一原始 ample 次数上界与实际无限紧致变形族均未得到。来源版本、继承范围与新推导的区分见 [source.md](source.md)。
+
+## 第五批结果
+
+| 论证 | 当前结果与用途 | 保留条件与来源边界 |
+| --- | --- | --- |
+| [metric potential 去奇点](work/metric-potential-removal.md) | canonical volume 与 Skoda 使任意 single-valued metric potential 属于所有有限 \(L^p\)；RCD cutoff 给其正 harmonic remainder 的奇异 Riesz measure 以 \(r^{5/2}\) 上界，排除二维奇异集上的质量，故势自动 Lipschitz。 | 不需另给增长或下界。仍须有实际 canonical 解析实现及一个定义在整个局部 regular part 上的单值势。 |
+| [局部势与二周期](work/metric-local-potential-class.md) | 有限 quotient cover 上的正 current 延拓供应单值势。canonical 三维空间除有限点外为 quotient；剩余各点的势存在性等价于普通局部二周期类 \([\omega_\infty]\) 消失。因此 quotient-only 实际解析实现自动 Kähler。 | 尚未从实际 metric completion 推出这些有限个类为零。resolved conifold 排除仅凭 semismallness、有限质量或 canonical volume 的推断。 |
+| [edge lift 的临界点](work/metric-edge-critical-lift.md) | Li 的实际 complete Ricci-flat \(\mathbf C^3\) 中，逼近 cone axis 的 holomorphic 函数必有缩入顶点的临界点；即使不指定 axial marking，也不存在穿过该区域的统一 metric-comparable product。 | 限制所提议的乘积生产步骤，不否定解析实现或紧 CY 有限性。相对解算器仍需 commutator 与 Bergman-field 控制，并须容许临界纤维。 |
+| [携带满 monodromy 的 thin end](work/metric-period-thin-part.md) | 对 \(g\ge2\)，symplectic arithmetic quotient 任意深的一个连通 thin collar 已携带满基本群；\(g\ge3\) 时包含映射给基本群同构。 | full monodromy 本身不能供应 period-thick point。例子只排除 topology／Margulis 捷径，没有构造实际 horizontal CY period map 或 metric selector 的反例。 |
 
 ## 第四批结果
 
@@ -71,14 +80,14 @@ L_i\text{ globally generated},\qquad
 
 这是一条已经完成内部选择步骤的条件性归结。没有证明每个序列自动满足实际解析／Kähler 实现，也没有证明每类可选择统一有界直径。small nef chamber、Picard 数、原始极化分母与只在另一双有理模型上得到 nef 类，已不再是这组度量假设之下的额外缺口。第二批的秩一 Čech 论证仍是独立的正整周期机制，不必为了本批新路线而重证。
 
-第四批进一步把实现问题分开：actual normal complex 解析实现一旦给定，其 canonical／coherent 性质与光滑点的 metric regularity 已受控。对真正解析奇点，双侧有界 local metric potential 是供应全局 Kähler 结构的一组充分条件，且无需另给全局 gluing。一般势的存在尚未证明；有限 current 质量、\(\operatorname{Pic}\simeq H^2\) 或 Moishezon 标签都不能替代它。新 one-form gap 只消除一周期障碍，不消除 Kähler 形式的二周期。
+第四、五批进一步把实现问题分开：actual normal complex 解析实现一旦给定，其 canonical／coherent 性质与光滑点的 metric regularity 已受控。quotient 点的局部 metric potential 已存在；任何单值 metric potential 自动 Lipschitz，且全局 PH gluing 自动相容。因此只须处理有限个非 quotient 点的局部二周期类。有限 current 质量、\(\operatorname{Pic}\simeq H^2\) 或 Moishezon 标签都不能替代这些类的消失。one-form gap 只消除一周期障碍，不消除 Kähler 形式的二周期。
 
 ## 后续方向
 
-1. **一般实际解析实现与奇点势。** 光滑 link 的 conic collar 之外，实际 edge product 已有解算器；下一步是从几何产生该 product，或用横向 Gaffney／Sobolev 控制替代它。得到实际解析空间后，集中处理其奇点上的 metric potential 与双侧界；一周期消失不解决二周期，当前不把 isolated-point 的单侧结论推广到任意奇异集。
-2. **排除整个变形类的不可避免 collapse。** 每类某个代表的一个单位球足够 thick 即可给直径界。新的 period escape 可排除单一 bounded region 或全局共同 flag 的解释，但仍须建立 metric collapse 到这些结构的桥梁；多个 cusp 之间的逃逸及 rigid 类未被覆盖。固定 quintic 类的长颈退化不是最优代表存在性命题的反例。
+1. **一般实际解析实现与有限二周期。** edge product 解算器保留其充分性，但 Li 例子要求一般生产机制容许临界纤维；直接局部 Neumann／横向能量控制仍值得探索。得到实际解析空间后，集中处理有限个非 quotient 点的二周期，尤其利用 completion 确实恢复解析点、而非正面积例外曲线这一条件。势的增长界已不再是独立障碍。
+2. **排除整个变形类的不可避免 collapse。** 每类某个代表的一个单位球足够 thick 即可给直径界。period escape 可排除单一 bounded region 或全局共同 flag，但 thin-end 结果说明满 monodromy 本身不供应共同 flag；下一步须真正使用 horizontal period geometry 或另一种 metric 选择机制。rigid 类仍未被覆盖。固定 quintic 类的长颈退化不是最优代表存在性命题的反例。
 3. **保留全局代数生产。** actual canonical 目标的有界 Cartier 选择、固定 seed 指标与自由商实际作用仍是平行方向。统一指标、Picard 秩或有限过渡深度本身不等于体积界；仍不逐个 K3 拼接格式或旗族验证。
 
 ## 记录范围
 
-前三批提交为 `7b18134`、`bf30fb1`、`7965167`。第四批记录为本页、[来源记录](source.md)与五篇新论证；前三批论证保持原文。入口、输入、仓库 `AGENTS.md`、其他研究单元及 research-cache 均未修改。只对本批记录做文件与链接检查，没有追加独立数学审计；新来源中已发现的具体错误按受影响范围隔离。原研究目标继续推进。
+前四批提交为 `7b18134`、`bf30fb1`、`7965167`、`1025a93`。第五批记录为本页、[来源记录](source.md)与四篇新论证；前四批论证保持原文。仅对新记录做文件与链接检查，没有追加独立数学审计；新来源中已发现的具体错误按受影响范围隔离。原研究目标继续推进。
