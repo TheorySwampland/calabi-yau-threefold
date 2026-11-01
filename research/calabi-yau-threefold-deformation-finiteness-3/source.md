@@ -105,6 +105,15 @@
 | [selector variation](work/metric-selector-variation.md) | Cheeger–Gromov F-structure 与 \(\chi\ne0\) 给 thick point，再与 Ricci volume comparison 得 fixed-volume curvature cost。Dai–Wang–Wei 的 Ricci-flat tangent 与 El Soufi–Ilias 的 eigenvalue variation 给 projected stress equation；旧 exact local Killing 与 diameter-normalized escape 保留原归属。 |
 | [rigid transition isolation](work/rigid-transition-isolation.md) | Hashizume–Hattori 的 polarized separatedness 是关键普通输入；rigidity 的 isotriviality、finite polarized automorphism cover 与 Gorenstein family base-change 接通其假设。Picard-one contraction obstruction 给双向 transition 隔离，不转为 rigid 类非存在性。 |
 
+## 第八批归属
+
+| 记录 | 归属与新增内容 |
+| --- | --- |
+| [full-rank map criterion](work/metric-full-rank-map.md) | 保留 map-transfer、Dirac correction 与 section-lift；用第四批依赖 SWZ 的 alternative one-form gap 替换 actual-realization gap。新接口检验是 rank-three locus 的补集零体积，足够选择任意大 positive core，无需 map 单射、完整解析结构或 ramification capacity-zero。这条推广保留该普通 topology 输入的明确 caveat。 |
+| [concave-end criterion](work/metric-concave-end-criterion.md) | Schur complement 与标量凸重参数把 tangential Levi positivity 提升为 strict psh；相容 normal 1-convex completion 经 Remmert reduction 与 bounded-function removal 给 one-point filling。AS 输入保持原范围；rank-two flat product 例子仅排除弱化，不是实际 one-point GH 反例。 |
+
+没有把第八批的额外 SWZ 依赖追溯加入第六批自动 Kähler 定理或第三批 actual-Kähler selector。两条选择路线分开保留：较强几何前提有独立 gap 证明；较弱 full-rank map 前提使用较新的普通 topology 输入。
+
 ## 普通文献
 
 * Engel–Filipazzi–Greer–Mauri–Svaldi，[arXiv:2507.00973v1](https://arxiv.org/html/2507.00973v1)，Corollaries 1.2、8.3：fibered CY 三维簇的有界性。
@@ -148,5 +157,7 @@
 * Tanaka，[A Differential Geometric Study on Strongly Pseudo-Convex Manifolds](https://repository.kulib.kyoto-u.ac.jp/server/api/core/bitstreams/1176f5ec-560f-499a-a260-819adc987afe/content)，1975，Theorems 6.3–6.5 与 §9；Meng–Yau，[Kohn–Rossi cohomology and complex Plateau problem](https://jag.math.tsinghua.edu.cn/Publications/PureMath/403.pdf)，PAMQ 18 (2022), Corollary 1.2；Xiaodong Wang，[arXiv:1408.2624v2](https://arxiv.org/pdf/1408.2624v2)，Theorem A、§3：正 Hermitian mean curvature 下 Kähler 填充的 harmonic extension 为 holomorphic，不需要 Ricci-flatness 或内部 cohomology 消失。
 * Cheeger–Gromov，[Collapsing Riemannian manifolds while keeping their curvature bounded II](https://www.ihes.fr/~gromov/wp-content/uploads/2018/08/369.pdf)，Theorem 0.1；[Part I, p. 310](https://www.ihes.fr/~gromov/wp-content/uploads/2018/08/347.pdf)：positive-rank F-structure 的 Euler 消失。Dai–Wang–Wei，[§3 Lemma 3.2](https://web.math.ucsb.edu/~wei/paper/dww.pdf)；El Soufi–Ilias，[arXiv:math/0701777v1](https://arxiv.org/pdf/math/0701777v1)，Theorem 2.1(iii)、Lemma 2.1：Ricci-flat 模空间 tangent 与多重特征值变分。
 * Hashizume–Hattori，[On boundedness and moduli spaces of K-stable Calabi–Yau fibrations over curves](https://msp.org/gt/2025/29-3/gt-v29-n3-p09-p.pdf)，Geom. Topol. 29 (2025), Proposition 4.4、Notation 4.3、Corollary 4.5：polarized Q-Gorenstein families 的 separatedness 与有限 polarized automorphism。Stacks Project，[§48.25](https://stacks.math.columbia.edu/tag/0C02)，Lemmas 48.25.3、48.25.8、48.25.10：Gorenstein fibers、relative dualizing 与 base change。
+
+* Andreotti–Siu 同上，Proposition 1.1 的 normal Remmert reduction 与 §3 completion：第八批额外明确要求 reduction 在整个既有 puncture 上为同构，不能收缩已有 compact curves。Ni–Tam，[Plurisubharmonic functions and the structure of complete Kähler manifolds with nonnegative curvature](https://www.emis.de/journals/NYJM/JDGonline/p/2003/64-3-3.pdf)，Theorem 3.1、Lemma 4.1：其 heat-flow psh preservation 使用 nonnegative holomorphic bisectional curvature，未移用于一般 Ricci-flat 度量。
 
 每条新论证的适用范围、推导及其他直接来源放在对应记录中。本批不宣称普遍有界性、完整文献排除或实际无限紧致变形族。

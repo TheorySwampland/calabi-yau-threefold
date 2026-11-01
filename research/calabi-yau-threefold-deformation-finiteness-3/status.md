@@ -1,10 +1,12 @@
 # 研究状态
 
-更新：2026-11-01。恢复时完整重读 [ENTRY.md](ENTRY.md)，完成第七批六篇论证；实际解析实现的自动 Kähler 性、smooth-link 部门与小曲率部门的全局选择结论均尚待独立复核。
+更新：2026-11-01。恢复时完整重读 [ENTRY.md](ENTRY.md)，完成第八批两篇论证；新增单个满秩 projective map 的任意秩选择条件。所有新推导尚待独立复核。
 
 ## 判定
 
 **未解决。** 尚未证明或否定题面的[精确光滑变形有限性命题](input/56-calabi-yau-threefold-deformation-finiteness.md)。当前最强全局归结是：单位体积 Ricci-flat 序列若直径有界，且一个紧 GH 极限具有实际 normal complex 解析实现，则该实现自动 Kähler、canonical 且射影，原光滑三维簇上有立方统一有界的 globally generated nef-big 线丛，适用于任意 Picard 数。第六批用解析小模型、relative potential 去奇点与 Chern–Lu 估计消除了此前剩余的有限局部二周期类。一般实际解析实现与全变形类的统一直径选择仍未证明。包括自动 Kähler 定理在内的新论证均尚待独立复核。
+
+第八批另给更弱的几何接口：只需一个连续的 \(F:Z\to\mathbf P^N\)，在 connected regular locus 上 holomorphic，且在某点 rank 为三，即可取得同一任意秩选择结论，不要求完整解析实现或 point separation。这条推广改用第四批依赖 SWZ 的 one-form gap，保留其普通来源边界；上段实际解析实现路线仍有不依赖该输入的独立证明。
 
 沿用前序的
 
@@ -13,6 +15,13 @@
 \]
 
 及其与目标有限性的桥梁，保留原证据状态。普遍 \(\eta\) 上界、秩一原始 ample 次数上界与实际无限紧致变形族均未得到。来源版本、继承范围与新推导的区分见 [source.md](source.md)。
+
+## 第八批结果
+
+| 论证 | 当前结果与用途 | 保留条件与来源边界 |
+| --- | --- | --- |
+| [单个满秩射影映射](work/metric-full-rank-map.md) | 一个全局连续、regular-holomorphic 且某点 rank 为三的 map 已供应 arbitrarily-large regular core 上的 positivity；既有 correction 与 section lift 给原模型 globally generated nef-big 线丛及有界立方。允许分歧与非单射。 | 依赖 SWZ 普通 topology 输入的 alternative one-form gap。rank 至多二或只有局部 map 不足；全局 map 与 classwise diameter 的生产仍未解决。 |
+| [更弱的解析填充目标](work/metric-concave-end-criterion.md) | proper cofinal radius 只需在 \(\ker\partial\rho\) 上 Levi-positive，标量凸重参数即补齐 strict psh。另有保持整个原 puncture 的 normal 1-convex completion criterion，可把例外集合留在新增 filling 内。 | 尚未从 singular-link GH 几何生产任一条件。rank-two semipositivity 本身不足；删去穿过 puncture 的奇异曲线也会破坏 properness。 |
 
 ## 第七批结果
 
@@ -106,12 +115,31 @@ L_i\text{ globally generated},\qquad
 
 第七批关闭了两组不需另给解析实现的部门：有界直径且所有极限奇点都有 smooth tangent link 的集合，以及有界直径且归一化 \(L^1\) 曲率足够小的集合。因此，一条假想有界直径的 \(\eta\)-无界序列，其每个 GH 极限都须有非平坦 regular metric，并至少有一个所有 tangent link 都奇异的点。即使该点的 flat quotient edge tangent 已唯一，一般实际邻域仍未生产。
 
+若采用第四批所记录的 ordinary topology 输入，可以进一步把上述解析实现条件替换为[单个全局满秩 projective map](work/metric-full-rank-map.md)的存在。非单射与 regular ramification 不增加障碍：critical set 只有零体积，故仍可选取有一致正性的任意大 regular core。这里不把该 critical set 当作 capacity-zero；capacity removal 仍只作用于 metric singular set。
+
+两条路线的依赖可按下图读取；“待生产”的节点仍是条件，并非已得结论。
+
+```mermaid
+flowchart TD
+    D[待生产：全类统一直径代表] --> B[非塌缩紧 GH 子序列]
+    B --> A[待生产：实际 normal 解析实现]
+    A --> K[自动 Kähler 与 projective]
+    K --> S[原模型有界 nef-big 选择]
+    B --> F[更弱替代：全局满秩 projective map]
+    F --> T[满秩 map 选择定理]
+    G[SWZ 输入依赖的 one-form gap] --> T
+    T --> S
+    S --> R[继承 eta 桥梁：有限变形类]
+```
+
+图中上路的 Kähler 选择证明独立于 SWZ；下路用更弱的几何条件交换该额外普通文献依赖。重启时先完整读取 ENTRY，再按所选路线读取对应主证明，避免重新投入已闭合的局部势、nefness 或分歧处理。
+
 ## 后续方向
 
-1. **一般实际解析实现。** smooth-link 部门已由 Zhang 的局部定理接通；集中处理 singular-link，尤其 unique flat quotient edge 附近的实际解析邻域。CR collar、Li 的 positive solver 与 horizontal-data solver 均支持容许临界纤维的路线；一般边界、proper holomorphic map 或替代局部估计仍未生产。Sun–Zhang 的 local Hörmander Question 5.1 仍未解决。
+1. **全局满秩 map 或一般实际解析实现。** 一个全局 map 已足够，局部解析实现是更强的生产路线。smooth-link 部门已由 Zhang 接通；集中处理 singular-link，尤其 unique flat quotient edge 的实际邻域。当前 generic-edge 尝试只控制轴外 wedge，未生产跨轴 collar、持续的有限 cover 或 transverse holomorphic family。cofinal strictly pseudoconvex foliation 与保持 puncture 的 1-convex completion 是进一步明确的充分目标。Sun–Zhang 的 local Hörmander Question 5.1 仍未解决。
 2. **排除整个变形类的不可避免 collapse。** 每类某个代表的一个单位球足够 thick 即可给直径界。thin-end 排除 monodromy-only 捷径，实际 thin CY 子族又排除仅靠 horizontality、geometric origin 或准射影基的推断。下一步须使用完整变形空间的自由度或另一种 metric 选择机制；rigid 类仍保留。不能把任何固定子族的退化当作全类最优代表不存在的证据。
 3. **保留全局代数生产。** 非零 Chern core 的 cone-cover 若成立即给 Picard-one reduction，但原始 ample 次数界仍完整保留。rigid Picard-one 部门同时缺少连续变分自由度与 canonical projective transition 入口；需要排除它或另给全局选择。actual canonical 目标的有界 Cartier 选择、固定 seed 指标与自由商实际作用仍为平行方向；仍不逐个 K3 拼接格式或旗族验证。
 
 ## 记录范围
 
-前六批提交为 `7b18134`、`bf30fb1`、`7965167`、`1025a93`、`ede715d`、`7deece5`。第七批记录为本页、[来源记录](source.md)与六篇新论证；前六批 work 论证保持原文及其当时的适用条件。仅对新记录做文件与链接检查，没有追加独立数学审计；新来源中已发现的具体错误按受影响范围隔离。Owner 已指定周额度降至约 1% 时收尾当时的自然批次、暂停目标并检查子智能体；当前继续研究并监测该阈值。
+前七批提交为 `7b18134`、`bf30fb1`、`7965167`、`1025a93`、`ede715d`、`7deece5`、`ac4b66d`。第八批记录为本页、[来源记录](source.md)与两篇新论证；前七批 work 论证保持原文及其当时的适用条件。仅对新记录做文件与链接检查，没有追加独立数学审计；新来源中已发现的具体错误按受影响范围隔离。Owner 已指定周额度降至约 1% 时收尾当时的自然批次、暂停目标并检查子智能体；当前继续研究并监测该阈值。
