@@ -1,6 +1,6 @@
 # 研究状态
 
-更新：2026-11-01。恢复时完整重读 [ENTRY.md](ENTRY.md)，完成第六批六篇论证；实际 normal 解析实现的 Kähler 条件已由新论证推出，尚待独立复核。
+更新：2026-11-01。恢复时完整重读 [ENTRY.md](ENTRY.md)，完成第七批六篇论证；实际解析实现的自动 Kähler 性、smooth-link 部门与小曲率部门的全局选择结论均尚待独立复核。
 
 ## 判定
 
@@ -13,6 +13,17 @@
 \]
 
 及其与目标有限性的桥梁，保留原证据状态。普遍 \(\eta\) 上界、秩一原始 ample 次数上界与实际无限紧致变形族均未得到。来源版本、继承范围与新推导的区分见 [source.md](source.md)。
+
+## 第七批结果
+
+| 论证 | 当前结果与用途 | 保留条件与来源边界 |
+| --- | --- | --- |
+| [smooth-link 的实际解析实现](work/metric-smooth-link-realization.md) | Zhang 已发表的无极化局部实现定理，配合 smooth-link annular regularity，给整个紧极限的实际 normal 解析结构；新 period／potential 机制与 selector 遂给任意 Picard 数的有界 \(\eta\)。另记一个独立的 Stein completion 机制。 | 局部实现归属 Zhang，不声称为新定理。要求极限的每个奇点有一个光滑 tangent link；由此推出奇点有限。无一般 singular-link 或直径选择结论。 |
+| [任意秩小曲率部门](work/metric-small-curvature-sector.md) | 对每个 \(D\)，存在 \(\varepsilon(D),V(D)>0\)，单位体积、直径至多 \(D\) 且 \(\int|\mathrm{Rm}|<\varepsilon(D)\) 即有 \(\eta\le V(D)\)。Jiang–Naber 还给 \(L^1\) 曲率在 regular core 上的连续性，故有界直径的 \(\eta\)-逃逸极限必有非平坦 regular metric。 | Chen–Donaldson 平坦 orbifold 输入与旧秩一能量 gap 归属前序。新结论允许商奇异曲线，不要求每个低能量成员平坦，也不声称任意秩正 \(L^2\) 能量 gap。 |
+| [edge tangent 唯一性](work/metric-edge-tangent-uniqueness.md) | holomorphic spectrum rigidity 将一个 edge cone 的 degree-one 函数传到所有 tangent；Ketterer rigidity 给 metric line，再由 Huang–Ozuch 的六维定理得唯一 flat quotient edge tangent。 | 无极化；只得 metric tangent 唯一性，未给 orbifold 邻域、轴坐标提升或解析实现。 |
+| [regular CR collar 的函数生产](work/metric-cr-collar-production.md) | 实际光滑 strictly pseudoconvex collar 与 \(H_b^{0,1}=0\) 允许 boundary CR correction；Wang 的 Kähler harmonic extension 将函数延至整个填充，允许内部例外曲线及无内部收敛控制。 | reference 为 canonical Stein 三维空间时可供应 boundary cohomology。一般边界／collar 的生产及内部 point separation 仍是条件。 |
+| [全类 collapse 的曲率与变分](work/metric-selector-variation.md) | \(\chi\ne0\)、\(\mathrm{Ric}\ge0\) 时，\(D\le C_6\mathrm{Vol}(M)(\sup|\sec|)^{5/2}\)。实际 Ricci-flat spectral maximizer 只满足有限维 projected stress balance；小特征值下绝对近驻点条件自动变弱。 | 不产生统一曲率代表或谱最大点；rigid Picard-one 的 unit-volume tangent 为零。finite-\(\pi_1\) 与 exact Killing 旧结论按原范围继承，不扩展到所有 strict quotient。 |
+| [rigid 类与 canonical transition](work/rigid-transition-isolation.md) | polarized separatedness 使 rigid smooth CY 的 projective canonical CY degeneration 在有限基变换后为常族；再加 \(\rho=1\)，排除 genuine projective canonical extremal transition 的任一端点。 | 不证明 \((h^{1,1},h^{2,1})=(1,0)\) 不存在，也不给次数或直径上界；非 normal／非 canonical 中心和不带相对 ample 延拓的替换不在定理内。 |
 
 ## 第六批结果
 
@@ -93,12 +104,14 @@ L_i\text{ globally generated},\qquad
 
 第四至六批使这条归结完整通过解析实现到 Kähler 的接口。新的小模型并不改变原极限：它用于检测一个假想非零局部类，而 projective map 的 Lipschitz 延拓与 actual completion 相矛盾，迫使该类消失。此证明不借用第四批 realization-free one-form gap；随后可以直接接第三批独立的 Kähler canonical／projective 及 section-lift 链，避免把主条件性结论依赖于 SWZ 的普通 topology 输入。光滑 link 的 flow 证明作为独立局部机制保留。
 
+第七批关闭了两组不需另给解析实现的部门：有界直径且所有极限奇点都有 smooth tangent link 的集合，以及有界直径且归一化 \(L^1\) 曲率足够小的集合。因此，一条假想有界直径的 \(\eta\)-无界序列，其每个 GH 极限都须有非平坦 regular metric，并至少有一个所有 tangent link 都奇异的点。即使该点的 flat quotient edge tangent 已唯一，一般实际邻域仍未生产。
+
 ## 后续方向
 
-1. **一般实际解析实现。** 自动 Kähler 性之后，不再追加局部势存在或增长假设。Li 的 positive solver 和 horizontal-data solver 支持容许临界纤维的路线；下一步仍是从一般 GH 几何生产实际 proper holomorphic map、可用势或不依赖这些数据的局部估计。Sun–Zhang 的 local Hörmander Question 5.1 仍未解决。
+1. **一般实际解析实现。** smooth-link 部门已由 Zhang 的局部定理接通；集中处理 singular-link，尤其 unique flat quotient edge 附近的实际解析邻域。CR collar、Li 的 positive solver 与 horizontal-data solver 均支持容许临界纤维的路线；一般边界、proper holomorphic map 或替代局部估计仍未生产。Sun–Zhang 的 local Hörmander Question 5.1 仍未解决。
 2. **排除整个变形类的不可避免 collapse。** 每类某个代表的一个单位球足够 thick 即可给直径界。thin-end 排除 monodromy-only 捷径，实际 thin CY 子族又排除仅靠 horizontality、geometric origin 或准射影基的推断。下一步须使用完整变形空间的自由度或另一种 metric 选择机制；rigid 类仍保留。不能把任何固定子族的退化当作全类最优代表不存在的证据。
-3. **保留全局代数生产。** 非零 Chern core 的 cone-cover 若成立即给 Picard-one reduction，但原始 ample 次数界仍完整保留。actual canonical 目标的有界 Cartier 选择、固定 seed 指标与自由商实际作用仍是平行方向；仍不逐个 K3 拼接格式或旗族验证。
+3. **保留全局代数生产。** 非零 Chern core 的 cone-cover 若成立即给 Picard-one reduction，但原始 ample 次数界仍完整保留。rigid Picard-one 部门同时缺少连续变分自由度与 canonical projective transition 入口；需要排除它或另给全局选择。actual canonical 目标的有界 Cartier 选择、固定 seed 指标与自由商实际作用仍为平行方向；仍不逐个 K3 拼接格式或旗族验证。
 
 ## 记录范围
 
-前五批提交为 `7b18134`、`bf30fb1`、`7965167`、`1025a93`、`ede715d`。第六批记录为本页、[来源记录](source.md)与六篇新论证；前五批 work 论证保持原文及其当时的适用条件。仅对新记录做文件与链接检查，没有追加独立数学审计；新来源中已发现的具体错误按受影响范围隔离。原研究目标继续推进。
+前六批提交为 `7b18134`、`bf30fb1`、`7965167`、`1025a93`、`ede715d`、`7deece5`。第七批记录为本页、[来源记录](source.md)与六篇新论证；前六批 work 论证保持原文及其当时的适用条件。仅对新记录做文件与链接检查，没有追加独立数学审计；新来源中已发现的具体错误按受影响范围隔离。Owner 已指定周额度降至约 1% 时收尾当时的自然批次、暂停目标并检查子智能体；当前继续研究并监测该阈值。
