@@ -25,7 +25,7 @@
 * [有限覆盖下降](../calabi-yau-threefold-deformation-finiteness-2/work/finite-cover-descent.md)与[实际作用传播](../calabi-yau-threefold-deformation-finiteness-2/work/quotient-irrational-action.md)已经提供有界源的群阶界与实际共轭传播。有限数值作用不能自动替代有限几何作用。
 * [度量选择](../calabi-yau-threefold-deformation-finiteness-2/work/metric-selector.md)给秩一归一化的四周期量化 \(\int_Z\omega^2\in d^{1/3}\mathbf Z\)，其中 \(d=H^3\)。[孤立端 exactness](../calabi-yau-threefold-deformation-finiteness-2/work/metric-isolated-end-exactness.md)的结果保留实际端 potential 与解析实现条件；一般曲线奇异集仍需新的周期提取机制。
 
-## 本批归属
+## 首批归属
 
 | 记录 | 归属与新增内容 |
 | --- | --- |
@@ -34,6 +34,14 @@
 | [商作用的提升障碍](work/quotient-lift-obstruction.md) | 在继承群阶界、周期作用与共轭传播后，用实际自由作用的 nonabelian cohomology 子集表达剩余提升问题；不把抽象群例子当作几何实现。 |
 | [射影度量极限与原始次数](work/metric-projective-limit.md) | capacity 与 harmonic regularity 使实际极限上的连续、正秩 holomorphic projective map 成为 Lipschitz；向光滑近似传递整二类，给秩一原始次数界。实际射影解析极限无需孤立奇异集；统一直径与一般解析实现仍未给出。 |
 
+## 第二批归属
+
+| 记录 | 归属与新增内容 |
+| --- | --- |
+| [Kähler 解析极限与整周期](work/metric-kahler-limit.md) | 保留首批 capacity、坐标 Lipschitz 和 map-transfer；有限 good cover、局部 Kähler 势与 pluriharmonic 精确序列为标准来源。实常数 cocycle 的有理修正、bounded connection transgression 及正整 mixed period 是本批推导。实际紧 Kähler 解析实现已足够，不再另需射影性。 |
+| [shrinking bubble 与 affine 收缩](work/metric-bubble-algebraization.md) | 在原四周期格上加入缩放因子 \(r_i^{-4}\)，不需 \(d_i\to\infty\) 即排除光滑完备 shrinking bubble 的紧复曲面；结合 Sun–Zhang 2026 普通文献定理，得到 semismall affine contraction。该文的局部 Hörmander Question 5.1 仍保留为缺口。 |
+| [高秩整类的 nef 障碍](work/metric-integral-nef-obstruction.md) | 有界整代表消灭小面积曲线；Kähler identity 给无谱隙的 \(L^2\) type correction 与 trace 保持。\(L^3\) 强化下使用 Demailly Morse inequality 得 bounded-volume big bundle；光滑无收缩 core 上 effective 自动 ample。\(L^3\) 强化和小面积负见证均为未证条件。 |
+
 ## 普通文献
 
 * Engel–Filipazzi–Greer–Mauri–Svaldi，[arXiv:2507.00973v1](https://arxiv.org/html/2507.00973v1)，Corollaries 1.2、8.3：fibered CY 三维簇的有界性。
@@ -41,5 +49,8 @@
 * Gross，[Primitive Calabi–Yau Threefolds](https://arxiv.org/abs/alg-geom/9512002)，§3：primitive deformation/degeneration 的全局方向及 transported polarization 的统一指标条件。精确范围与当前缺口见对应研究记录。
 * Cheeger–Naber，[Regularity of Einstein manifolds and the codimension 4 conjecture](https://annals.math.princeton.edu/wp-content/uploads/annals-v182-n3-p05-p.pdf)，Theorem 1.4；Honda，[arXiv:1410.3296v5](https://arxiv.org/pdf/1410.3296v5)，Corollary 1.3、式 (1.4)：分别用于非塌缩 Einstein 极限的奇异集余维与弱调和函数的局部梯度控制。
 * Tosatti，[Ricci-Flat Metrics on Calabi–Yau Manifolds](https://epubs.siam.org/doi/full/10.1137/25M1805515)，ICM 2026，§4.1–4.2：Theorem 4.1 固定复流形与上同调紧集；Theorem 4.5 处理固定流形上趋向 nef-big 类的序列。这些结论不供应跨所有变形类的统一直径或任意归一化极限的射影实现。
+* Graf–Kirschner，[Finite quotients of three-dimensional complex tori](https://www.numdam.org/item/10.5802/aif.3326.pdf)，§3.1：奇异 Kähler 空间的局部势、pluriharmonic 精确序列及 smooth partition；Giesecke，[Simpliziale Zerlegung abzählbarer analytischer Räume](https://link.springer.com/article/10.1007/BF01111199)，Math. Z. 83 (1964)，177–213：复解析空间 triangulability。后者采用标准定理及检得的出版记录，原文全文访问受限；不需要 Lipschitz triangulation。
+* Sun–Zhang，[On complete Ricci–flat Kähler manifolds, arXiv:2610.29891v1](https://arxiv.org/html/2610.29891v1)，2026-10-21，Theorem 1.1：Euclidean volume growth 下的 projective crepant affine algebraization；Theorems 2.4–2.5 与 Question 5.1 区分完备全局 weighted solvability 和尚未完成的局部接口。此为普通新文献，未提升为给定输入的特殊权威。
+* Demailly，[Analytic Methods in Algebraic Geometry](https://www-fourier.univ-grenoble-alpes.fr/~demailly/manuscripts/analmeth_book.pdf)，(4.5)–(4.6)、§8.A：Kähler identity 和 holomorphic Morse inequality。Cheeger–Naber 同上，Theorem 7.20 的 scalar Hessian \(q<4\) 范围只记录为后续接口，没有据此宣称 one-form 的 \(L^3\) 修正已成立。
 
 每条新论证的适用范围、推导及其他直接来源放在对应记录中。本批不宣称普遍有界性、完整文献排除或实际无限紧致变形族。
