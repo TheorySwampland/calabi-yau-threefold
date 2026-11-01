@@ -1,6 +1,6 @@
-# Canonical intersection and source defect
+# Global minimum and quadratic source recovery
 
-Date: 2026-11-01. **The unrestricted uniform Hodge bound remains unresolved.** This first batch gives an integer minimum controlling adjoint volume, a strong restriction on its smooth-centre extractions, and a quadratic presentation that isolates the remaining source-recovery defect. The new deductions await separate mathematical review.
+Date: 2026-11-01. **The unrestricted uniform Hodge bound remains unresolved.** The second batch, continuing from `75ab14b`, bounds the quadratic generator count of the complete even section ring by the finite base length. In the specified arithmetic-genus-one witness sector, it identifies that count exactly and removes the full Artin excess at plane intersections. It also extends the extraction obstruction and gives a direct Hodge transition budget. The new deductions await separate mathematical review.
 
 ## Target and input
 
@@ -56,6 +56,10 @@ $$
 
 Every such extraction preserves both minimized quantities. All nef-big point extractions are excluded. The proof combines the exact blowup identities, nefness on the exceptional ruled surface, and nonuniruledness to exclude rational centres. These restrictions do not produce an extractable centre or a uniform bound for $\gamma$. Contracting existing canonical support also need not decrease the invariant. The full proof and the distinction from a normalization inside the $\beta$-minimizing set are in [adjoint-cube.md](../work/adjoint-cube.md).
 
+The second batch extends this obstruction to connected reduced nodal lci centres and to compatible split monomial thickenings with unequal transverse weights. For a nonnormal lci blowup, normalization changes the objective by the exact additional term $-\Delta_{\mathrm{cond}}\overline L^2$. This is a real conductor correction, but the split monomial calculation still leaves only null elliptic support at the normalized minimum. More general ideals with several Rees valuations, varying transverse structure, or non-nef intermediate transforms remain outside that exclusion. See [singular-center-extraction.md](../work/singular-center-extraction.md).
+
+The global minimum condition cannot be replaced by the resulting local numerical properties. Inside every fixed strict CY birational class, a general net construction gives nef divisors with $M^3=1$, $h^0(M)=3$, one reduced base point, and $K_T+2M$ nef, while $K_TM^2$ and the adjoint volume are arbitrarily large. These are nonminimal candidates on models of a fixed source, not an unbounded-Hodge family. The construction also rules out a uniform birational multiple of the unmodified $M$ in that broader scope. Fujita's valid terminal adjoint-nef normalization and this obstruction are recorded in [small-degree-adjunction.md](../work/small-degree-adjunction.md).
+
 ## Quadratic generation isolates the source defect
 
 In the inherited actual minimum-selector, finite-curvilinear-base, small ordinary-graph branch, the half-canonical Cohen–Macaulay module $N$ is generated in degrees zero and two, for $r=h^0(X,H)\ge6$:
@@ -78,6 +82,38 @@ Here $\mathcal M$ is supported only where distinct actual exceptional planes mee
 
 A separate finite-projection argument controls plane intersections by $\lambda\le\Delta^5$, without a lower bound on the volume-to-base-length ratio. The inherited linear bounds remain stronger in their stated large-volume range and also allow thick curvilinear base. The structural isolation of $\mathcal M$ is the main new information in that range. The proof, exact comparison, and the obstruction from $H^1(Y,B)$ to inferring $\lambda=\Delta$ are in [source-recovery.md](../work/source-recovery.md).
 
+## The complete even ring has few quadratic generators
+
+The new [quadratic recovery theorem](../work/quadratic-recovery-geometry.md) works with the actual complete graph divisor $Q=2P-E$, where $P$ is the source pullback and $E$ is the ordinary exceptional divisor. Its entire base is a subscheme of $E$. Above an original curvilinear base point of length $k_p$, it is empty or one curvilinear section of length $\ell_p\le k_p$. Put $\ell_{\mathrm{vis}}=\sum_p\ell_p\le\Delta$.
+
+On the source this gives a specified extension $B'\supset B_0$ of length $\Delta+\ell_{\mathrm{vis}}$. Quadratic sections have restriction rank exactly $\Delta$ there, and actual cubic products repair the missing layer. More substantially, write $R_n=H^0(X,nH)$. In the inherited finite-curvilinear, free-double, birational-first-image scope,
+
+$$
+\boxed{\dim\operatorname{coker}\bigl(\operatorname{Sym}^2R_2\longrightarrow R_4\bigr)
+\le\ell_{\mathrm{vis}}\le\Delta.}
+$$
+
+The complete even ring $R^{(2)}=\bigoplus_{n\ge0}R_{2n}$ is generated as a module over $\operatorname{Sym}R_2$ by its unit and these degree-two generators. This is a statement about the complete source ring, rather than only the half-canonical module.
+
+If every original base point is reduced and has an integral arithmetic-genus-one degree-one witness $C$ with the marked point $p$ smooth and $H|_C=\mathcal O_C(p)$, its tangent direction is exactly the visible point in its exceptional plane. The witness may be singular elsewhere. Under the inherited inequalities $r-9\Delta\ge2$ and $d=V-\Delta>8\Delta$, the whole source defect now satisfies
+
+$$
+\boxed{\mathcal R\simeq\bigoplus_p\mathbf C_{z_p},\qquad
+\lambda=\Delta,\qquad\mathcal M=0.}
+$$
+
+Coincident images $z_p$ and arbitrary fibre attachments are allowed; no conormal or clean-fibre hypothesis is added. The same argument gives positive-twist vanishing on the normalized first image and independent quadratic normal jets at every base point. The complete even-ring formula becomes
+
+$$
+\boxed{\dim\operatorname{coker}\bigl(\operatorname{Sym}^2R_2\longrightarrow R_4\bigr)=\Delta,}
+$$
+
+with the missing classes identified by tangent first jets. The distinct degree-four multiplication of the half-canonical module into the canonical module has cokernel dimension $3\Delta$. These are different multiplication maps.
+
+The inherited degree-one witness theorem only gives arithmetic genus at most one. Rational witnesses remain outside this equality theorem; the general upper bound on the even generator count still applies.
+
+Resolving the base of $Q$ still gives a codimension-$\Delta$ subsystem of $|2H|$. It does not supply a new complete minimum selector or a smaller source volume. Also, $2H$ is not section-atomic, so the earlier generator theorem for a primitive minimum cannot be transferred to this even ring without a new argument.
+
 ## Elliptic geometry controls formal thickness
 
 For a reduced local-complete-intersection fibre $F$ in a smooth graph, vanishing
@@ -90,13 +126,13 @@ makes the full defect stalk a residue-field module of dimension $h^1(F,\mathcal 
 
 This gives defect length one for a supplied smooth elliptic degree-one witness through one reduced base point. It also applies to a nodal elliptic core with rational trees under explicit positive-conormal conditions, including some fibres meeting several exceptional planes.
 
-For a smooth elliptic witness with split normal bundle $P\oplus P^{-1}$, an actual lc residual boundary at an odd index $j>2$ forces $P$ to have odd torsion order $3\le n\le j$. When all base points are reduced and have the required smooth witnesses, exact symmetric-power counting improves the source-curve degree budget to
+For a smooth elliptic witness with split normal bundle $P\oplus P^{-1}$, an actual lc residual boundary at an odd index $j>2$ forces $P$ to have odd torsion order $3\le n\le j$. The second batch retains the next coefficient's evaluation defect, so the normal-invariant dimensions telescope. When all base points are reduced and have the required smooth witnesses, the resulting source-curve degree budget is
 
 $$
-\sum HC_i\le18\Delta\qquad\text{if }r/\Delta\ge48.
+\sum HC_i\le12\Delta\qquad\text{if }r/\Delta\ge32.
 $$
 
-This is a curve budget, not the volume of a movable source divisor. See [elliptic-torsion.md](../work/elliptic-torsion.md).
+This is a curve budget, not the volume of a movable source divisor. The exact telescoping inequality and mixed-base version are in [elliptic-first-integral.md](../work/elliptic-first-integral.md); the formal-thickness and torsion results are in [elliptic-torsion.md](../work/elliptic-torsion.md). The displayed numerical range also satisfies the preceding exact-defect theorem's inherited inequalities.
 
 In the same minimum-selector setting, finite normal holonomy of order $n$ together with infinite Ueda type produces a covering family of curves of $H$-degree $n$. The inherited covering inequality then gives
 
@@ -105,6 +141,8 @@ H^3\le27n^3.
 $$
 
 Consequently the cubic-lc three-torsion branch with $H^3\ge730$ must have finite Ueda type. Nonzero obstruction classes are compatible with the Calabi–Yau volume form; no bound on their first nonzero order is proved. See [elliptic-formal-neighborhood.md](../work/elliptic-formal-neighborhood.md).
+
+The new [actual point-jet calculation](../work/elliptic-obstruction-geometry.md) identifies the first quadratic Ueda class with an invariant fourth-order residue of each actual cubic section. Two independent cubic forms with vanishing residues kill that first class. A squarefree cubic leading form makes the residual pair lc near the witness regardless of that residue. Formal neighborhoods preserving both a squarefree cubic first integral and a volume form can have arbitrarily late finite Ueda obstruction; this is a formal diagnostic, with no claim of projective CY realization. A global multiplication constraint on the actual residues remains necessary.
 
 ## A spectral route produces a source prime
 
@@ -120,8 +158,21 @@ The negative prime enters the inherited contraction program with its endpoint an
 
 In the proportional remainder, the action on the cyclotomic complement is now proved finite. After a power, it is the identity. The natural orbit subtraction $A_n=(g^n)^*H+(g^{-n})^*H-2H$ then lies exactly in $W$, with $A_n^3=c_2(X)A_n=\chi(X,A_n)=0$. Thus a hidden polynomial term from a Jordan block cannot supply nonvanishing. A more general equality subtraction has a constant Euler value and still needs geometric positivity and higher-cohomology control. See [chern-null-orbit.md](../work/chern-null-orbit.md).
 
+## A direct Hodge budget avoids counting transition steps
+
+For an actual chain in the specified small-transition, smooth-del-Pezzo type-II, and smooth ruled genus-at-least-two type-III scopes, use $P(X)=h^{1,1}(X)+2h^{2,1}(X)$. The nonordinary small-contraction rank and the stated divisorial steps need no positive charge. If the endpoint has Hodge sum at most $B_0$, then
+
+$$
+\boxed{h^{1,1}(X)+h^{2,1}(X)
+\le2B_0-1+\sum_i(r_{C,i}-2q_{N,i})_+.}
+$$
+
+Here $r_C$ and $q_N$ are the cyclic nodal rank and relation rank of the actual small step. The signed formula can retain credits from other steps. Bounded fundamental circuit size gives a further bound without any dependence on chain length or polarization volume.
+
+No universally available path, endpoint bound, or circuit-excess bound has been produced. Smooth deformations of a Picard-one strict CY remain Picard one and supply no outgoing projective contraction. Integral local Hodge data and full local Torelli also admit arbitrary degree-three rank abstractly; geometric realization is not asserted. The exact chain hypotheses, proof, and endpoint obstruction are in [direct-hodge-reduction.md](../work/direct-hodge-reduction.md).
+
 ## Remaining general step
 
 No uniform bound for $\gamma$, actual source-volume recovery, or counterexample sequence has been obtained. The source-recovery results still retain the inherited finite-base and small-graph hypotheses; they do not cover every CY threefold without further reduction.
 
-The most useful next targets are a model operation that decreases the new canonical integer, the actual quadratic multiplication at plane intersections and thick base points, and the geometry of finite Ueda type in the high-volume elliptic branch. The [continuation record](../work/continuation.md) preserves the exact entry points and unresolved dependencies. The original research goal remains active.
+The most concrete new global object is the complete even ring with at most $\Delta$ quadratic module generators. Its actual normalization defect and elliptic conductor geometry may connect the local recovery results to a source operation. The other general targets are an ideal transformation beyond the excluded extraction types, a global constraint on finite Ueda residues, and endpoint/circuit control for the direct Hodge budget. The [continuation record](../work/continuation.md) preserves the exact entry points and unresolved dependencies. The original research goal remains active.
