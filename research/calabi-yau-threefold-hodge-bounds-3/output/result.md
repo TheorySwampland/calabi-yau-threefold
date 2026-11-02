@@ -1,6 +1,6 @@
-# Movable CY quotient and a bounded curve obstruction
+# Integral nef repair from an arbitrary normal member
 
-Date: 2026-11-01. **The unrestricted uniform Hodge bound remains unresolved.** The eighth batch, continuing from `32a76b3`, removes initial nefness from the conditional CY quotient operation: an actual polarized ambient involution gives a nonzero semiample trace on a smooth CY flop model, with cube below $V/2$, or a genuine fibration. Independently, the actual second-subtraction system has a four-unit contact budget and total obstruction degree at most seven in its stated quadratic-image sector. A Hodge-index argument excludes every generically repeated negative curve and sharpens canonical control on rational walls. Return conductor is now an exact finite Artin length in the single-base-point sector. The ambient involution, remaining canonical-member residues, and a universal Hodge endpoint are still unproved. New deductions await separate mathematical review.
+Date: 2026-11-01. **The unrestricted uniform Hodge bound remains unresolved.** The ninth batch, continuing from `65a0dc2`, removes the canonical-singularity hypothesis from the actual integral nef repair. Any integral normal second-subtraction member suffices: Yau's hypersurface-cycle inequality and the actual Cartier intersection budget force every repair curve to avoid all non-Du-Val points. The remaining member gate is generic normality. Extra normalization-sheet curves also acquire intrinsic genus and first-derivative bounds, while a Hilbert-polynomial obstruction excludes CY smoothing of the repaired integral image with its inherited polarization. The existence of a suitable member, a genuinely different CY source operation, and a universal Hodge endpoint remain unproved. New deductions await separate mathematical review.
 
 ## Target and input
 
@@ -295,29 +295,33 @@ Here $a_D$ is the actual intersection multiplicity and $m_D$ the normalization c
 
 A repeated negative base curve would consume the whole four-unit contact budget and have degree and contact one. The [base-curve adjunction theorem](../work/elliptic-base-curve-adjunction.md) excludes it when $V>10$: blowing up the forced double rational curve produces an actual integral surface with an elliptic curve of square zero, orthogonal to a Cartier class of square $V-10>0$, contradicting Hodge index. The order-four case is handled separately by its moving crossing points. Thus no negative base curve is generically repeated in the stated two-dimensional quadratic-image sector.
 
-For contracted degree-one rational walls through $p$, the exact first-normal image has dimension $j_D-2$, and $j_D\ge3$. A nonsquare point quadratic forces normal type $(-1,-2)$ upstairs and makes a general member smooth along the whole wall. In the one-axis pencil, an ordinary wall has exact $j_D=3$ and only a Du Val point at the fixed crossing. The other normal types have explicit rank thresholds $4$ and $5$; lower-rank finite derivative residues and zero-contact base curves remain. These are new pieces of the actual canonical-member gate, not a universal member theorem.
+For contracted degree-one rational walls through $p$, the exact first-normal image has dimension $j_D-2$, and $j_D\ge3$. A nonsquare point quadratic forces normal type $(-1,-2)$ upstairs and makes a general member smooth along the whole wall. In the one-axis pencil, an ordinary wall has exact $j_D=3$ and only a Du Val point at the fixed crossing. The other normal types have explicit rank thresholds $4$ and $5$; lower-rank finite derivative residues and zero-contact base curves remain. These refine the local member geometry. The ninth-batch repair below needs only global normality, so isolated noncanonical residues no longer impose a separate repair gate.
 
-## A Du Val surface supplies an integral nef repair
+The ninth-batch [extra-sheet calculation](../work/bounded-conductor-branch.md) uses atomicity on $D$ and $C\cup D$ to bound the normalization genus plus intrinsic singularity away from $C$ by three, or two for a nonlinear plane image. An actual weighted Wronskian in $H^0(X,6H)$ bounds the total first-derivative residue away from $C$ by $38$. This includes generic-rank-one derivative systems and does not bound higher formal width. For a smooth strict transform with two generic normal directions, at most two residue units remain. The sole double-residue case has $d=7$, contact four, and normal bundle $\mathcal O(-3)^{\oplus2}$ upstairs; an actual point-blowup/Hodge-index argument excludes its possible triple point when $V\ge16$, without requiring global normality.
 
-Write $W=\operatorname{Bl}_C X$, $M=\pi^*H-E$, and $Q=\pi^*H-2E$. Suppose $M$ is nef, $V=H^3>45$, and there is an **actual integral normal Du Val** $S\in|Q|$. On its fixed minimal resolution $\widetilde S$, adjunction gives
+## A normal surface supplies an integral nef repair
+
+Write $W=\operatorname{Bl}_C X$, $M=\pi^*H_X-E$, and $Q=\pi^*H_X-2E$. Suppose $M$ is nef, $V=H_X^3>45$, and there is an **actual integral normal** $S\in|Q|$. No canonical or log canonical singularity assumption is required. On the minimal resolution put
 
 $$
-K_{\widetilde S}=f^*(M|_S)\text{ nef-big},\qquad K_{\widetilde S}^2=V-5,\qquad
-B=f^*(E|_S),\quad B^2=-1,\quad K_{\widetilde S}B=3.
+H_S=f^*(M|_S),\qquad K_{\widetilde S}=H_S-Z_K,\qquad
+B=f^*(E|_S).
 $$
 
-A surface Hodge-index inequality makes the strict transform of every negative curve a canonical-null $(-2)$-curve. The fundamental-cycle multiplicity formula shows that its image on the Du Val surface is a smooth rational curve, even at the singular points. Blowing up that curve in the ambient threefold is crepant for the surface pair and keeps the strict surface Du Val. On the fixed minimal resolution, $B$ changes by the full effective integral ideal cycle $Z$, with $Z^2=-2$ and $BZ=1$. This is a root reflection. The finite negative definite lattice makes the process terminate, without a bound on the Du Val inventory or the number of steps.
+Here $Z_K$ is effective and integral, $H_S^2=V-5=s>40$, $B^2=-1$, and $H_SB=3$. Both Cartier pullbacks are orthogonal to every exceptional cycle. Hodge index and adjunction make the strict transform of a negative curve rational, with $(D^2,Z_KD)=(-2,0)$ or $(-1,1)$.
 
-The resulting smooth projective model $T$ has an integral nef-big Cartier divisor $A$ satisfying
+The second case cannot occur. For the fundamental cycle $Z_f$ of an encountered non-Du-Val point, set $d=-Z_f^2$. Yau's hypersurface theorem gives $Z_K\ge(d-2)Z_f$, forcing $DZ_f=1$ and $d\in\{2,3\}$. The projection of $B$ to the negative definite span of $D,Z_f$ then costs $d/(d-1)\ge3/2$, while its entire available negative norm is only $1+9/s<3/2$. Thus every actual negative curve avoids the non-Du-Val locus. The precise source and local calculation are in [canonical-cycle-curve.md](../work/canonical-cycle-curve.md).
+
+Every blowup is consequently a local Du Val operation. The centre is a smooth rational curve; its full ideal cycle on one fixed minimal resolution is effective, integral, has square $-2$, and gives the usual reflection of $B$. Noncanonical germs remain unchanged. A finite negative definite lattice makes the process terminate without a bound on the number of operations. The resulting smooth projective model $T$ carries an integral normal nef-big divisor $A$ satisfying
 
 $$
 \boxed{A^3=V-12,\qquad K_TA^2=4,\qquad
 K_T+A=g^*M,\qquad \operatorname{vol}(K_T+A)=V-3.}
 $$
 
-Its degree-one complete section space is the transported $H^0(X,HI_C^2)$, and $\gamma(X)\le2V-20$. The [Du Val repair](../work/elliptic-du-val-repair.md) extends the earlier [smooth-surface construction](../work/elliptic-surface-reflection.md) with exactly the same threefold invariants. It does not use an ambient point resolution.
+The complete degree-one section space and complete adjoint ring are preserved, and $\gamma(X)\le2V-20$. The [normal-member theorem](../work/elliptic-normal-surface-repair.md) supersedes the member restriction in the earlier [Du Val repair](../work/elliptic-du-val-repair.md). Arbitrary crepant extraction through noncanonical points would not justify it: a smooth-curve blowup through a surface point of multiplicity at least three has nonnormal strict transform, and even multiplicity-two examples can require new surface-resolution blowups. The actual intersection exclusion is what avoids those failures.
 
-At each stage there are at most two obstruction curves, disjoint on the minimal surface resolution; new negative curves can appear after a step, so that count is not a length bound. Intersecting smooth elliptic witnesses rule out the original Du Val-member hypothesis for $V>5$, so its existence remains substantive. The repair does not recover a complete divisor on a CY model, and the volume $V-3$ still cannot be compared to the original CY source minimum.
+An integral normal member still has to exist. Once it does, its isolated noncanonical singularities are no longer an additional gate. The repaired divisor remains on a non-CY blowup, so its smaller adjoint volume is not yet a smaller complete CY source polarization.
 
 There is also a sharper local boundary test. In the split non-two-torsion sector, an actual quadratic-normal image of dimension at least two gives a reduced simple-normal-crossing general restriction to the exceptional ruled surface, with at most two crossings. If the ambient member is normal nearby, those crossings give only Du Val $A_n$ points. This includes the order-four diagonal case at the canonical level and does not require rank-two point evaluation. Nonnormality near the ruled surface must then arrive along an ambient base curve through one of those crossings. See [elliptic-quadratic-boundary.md](../work/elliptic-quadratic-boundary.md).
 
@@ -330,6 +334,16 @@ $$
 The semiample $K_T+2A$ contraction is crepant, descends the nef divisors as Cartier divisors, and retains at most five canonical-support primes. In the stated rational-exceptional scope its middle intersection cohomology is $H^3(X)\oplus H^1(C)(-1)$, independent of reflection count. See [repaired-adjoint-contraction.md](../work/repaired-adjoint-contraction.md).
 
 Pushing the unchanged divisor trace to any smooth CY flop model recovers the original complete ring $R(X,H)$ and volume $V$. An $A$-trivial crepant sequence also preserves $K_TA^2=4$ and cannot end with numerically trivial canonical class. Thus ordinary trace-preserving recovery is now explicitly excluded as the missing volume decrease: a genuinely different integral trace or another global comparison is necessary.
+
+The ninth-batch [transition obstruction](../work/canonical-charge-transition.md) extends this limitation beyond ordinary birational recovery. For a reduced integral polarized central image $Z$, let $P$ be the actual pulled-back polarization on its resolution and $d\ge0$ the polarized degree of its normalization-defect surface cycle. Any smooth polarized general fibre $G$ satisfies
+
+$$
+K_GB_G^2=K_TP^2+2d.
+$$
+
+The positive canonical charges of $A$, $L$, and every nonzero nonnegative combination exclude a CY smoothing, without assuming a $\mathbf Q$-Gorenstein total family. A reducible cap can cancel the quadratic Hilbert coefficient, but the actual standard normal-cone cap restores the lost cube and the entire original Hilbert polynomial. Every smooth CY smoothing of that standard cap is a deformation of $X$, so its Hodge numbers are unchanged. Canonical ribbons and higher primitive curvilinear CY thickenings are also excluded as proposed connected-smoothing mechanisms. A different central geometry is still needed.
+
+The [local conductor calculation](../work/elliptic-conductor-repair.md) records what happens outside the actual normal-member budget: blowing up a line on a cubic simple-elliptic cone creates a reduced elliptic conductor double-covering $\mathbf P^1$, with four pinch points. One further curve blowup gives a smooth two-component integral boundary preserving the adjoint, with cube change $-4$ and canonical-charge change $+4$. This is a controlled local replacement, not a global nef-repair theorem, and the original cone wall is excluded by the actual intersection budget above.
 
 ## An ambient involution gives a different CY field
 
@@ -472,4 +486,4 @@ The new [nodal-geometry theorem](../work/nodal-circuit-geometry.md) separates pa
 
 No uniform bound for $\gamma$, actual source-volume recovery, or counterexample sequence has been obtained. The source-recovery results still retain the inherited finite-base and small-graph hypotheses; they do not cover every CY threefold without further reduction.
 
-The second-threshold obstruction now has bounded total source degree in the stated quadratic-image sector, and repeated negative curves are excluded. Remaining finite derivative residues, extra normalization curves, and base curves disjoint from the selected centre still prevent a universal canonical-member theorem. Return conductor has an exact finite-length interpretation, but parameter multiplicities are uncontrolled. The actual polarized involution now suffices for a smaller semiample CY trace after fixed-part removal and smooth flops; its global existence remains unproved, and the root-collapse sign cannot supply it through an equivariant integral smoothing. Unchanged trace recovery still restores $V$, and the direct Hodge route still lacks a universal bounded endpoint. The [continuation record](../work/continuation.md) preserves these dependencies. The unrestricted proposition and resumed goal remain active and unresolved.
+The second-threshold obstruction has bounded total source degree in the stated quadratic-image sector, and repeated negative curves are excluded. Any actual integral normal member now admits finite nef repair, even with arbitrary isolated noncanonical hypersurface points. Generic nonnormality along remaining base curves, especially those disjoint from the selected centre, is the unresolved member gate. Return conductor has an exact finite-length interpretation, but parameter multiplicities are uncontrolled. The actual polarized involution now suffices for a smaller semiample CY trace after fixed-part removal and smooth flops; its global existence remains unproved, and the root-collapse sign cannot supply it through an equivariant integral smoothing. Unchanged trace recovery still restores $V$, and the direct Hodge route still lacks a universal bounded endpoint. The [continuation record](../work/continuation.md) preserves these dependencies. The unrestricted proposition remains unresolved. Owner has requested continued work until the weekly quota reaches about 1%, followed by completion of the current natural batch, a goal pause, and a check that every subagent has stopped.
