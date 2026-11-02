@@ -135,6 +135,18 @@
 | [norm symmetry 与 Chern functional](work/core-norm-chern.md) | Fujita 的 ample section bound 与旧 core RR 给数值高度界；finite arithmetic Chern orbit、任意 Cartier lattice 上的 congruence-unit action 及完整 rank-three norm 的零 functional 结论为新推导。Klein classification 与 \(294\) 的 theta descent 界继承旧记录。 |
 | [boundary projection carrier](work/metric-projection-four-cycle.md) | Poincaré–Lefschetz、coarea 和 Mayer–Vietoris 为标准工具；以全局 homology image 消失替代 filling 自身 cohomology 消失、prescribed-boundary relative smoothing，以及允许 critical fibers 的 cap 生产为新组合。Azagra 等的 scalar Lipschitz smoothing 作为补充来源；无需 uniform collar radius。 |
 
+## 第十一批归属
+
+| 记录 | 归属与新增内容 |
+| --- | --- |
+| [core cubic refinement](work/core-cubic-refinement.md) | Bernert 的 \(h\ge14\) fixed-box count 是普通来源；从其证明取得 arbitrary fixed smooth real patch 的定位为本批推导。新的 \(h\le13\)、\(\rho\le16\) 不以 BBGW 的单纯存在性替代 real density。 |
+| [core cubic semistability](work/core-cubic-semistability.md) | Kempf 的 rational Hilbert–Mumford 与 Hasse–Minkowski 为输入；negative-weight dimension、fixed ternary fibration、有限坏素数及真实边界逼近组成新的 semistability 证明。 |
+| [projection production](work/metric-projection-production.md) | Tietze／Dugundji 与 target tubular retraction 给 ANR 机制；finite distance partition transfer、exact collar repair 与同伦相容性为新组合。Hatcher 的 \(K(G,1)\) 与 Hopf class 说明精确的拓扑边界。 |
+| [Čech class](work/metric-cech-class.md) | SWZ local degree-one 输入沿用原 caveat。弱形式 fine sheaf、unbounded scalar truncation 和 capacity Stokes 构成新桥梁。Valette 只用于具有指定 normal real-subanalytic metric model 的部门；Bruè–Deng–Semola 的 flow regularity 不供应所需 exponential moment。 |
+| [cutoff capacity](work/metric-cutoff-capacity.md)、[fixed-domain iteration](work/metric-fixed-domain-iteration.md) | cutoff capacity、weighted compact counterexample、projection spectrum 与 fixed-domain Hilbert-space iteration 均给出直接计算。compact-test estimate 与 supported scalar solver 保留旧归属；没有从 strong convergence 推出 uniform inverse bound。 |
+| [harmonic kernel jump](work/metric-harmonic-kernel-jump.md) | flat bundle family、Bessel harmonic function 与全部 flat harmonic modes 的 sharp buffer formula 为直接推导。Chiu 的 global subquadratic harmonic theorem 是独立普通输入，未推广为局部 GH extension theorem。 |
+| [rigid bubble period](work/metric-rigid-bubble-period.md) | 原 rank-two period lattice 的固定 covolume 保留前序归属；其对实际 shrinking bubble 的 intersection／phase 限制为新推导。HHM 的实际 scattering-end 前提不变。Friedman 关系与 Beauville contraction 仅说明 target smoothing 不等于原 source deformation。 |
+
 ## 普通文献
 
 * Engel–Filipazzi–Greer–Mauri–Svaldi，[arXiv:2507.00973v1](https://arxiv.org/html/2507.00973v1)，Corollaries 1.2、8.3：fibered CY 三维簇的有界性。
@@ -190,5 +202,12 @@
 
 * Fujita，[On polarized varieties of small \(\Delta\)-genera](https://www.jstage.jst.go.jp/article/tmj1949/34/3/34_3_319/_pdf)，Tohoku Math. J. 34 (1982)，Definitions (1.1)、(1.4) 与 Corollary (2.12)：ample line bundle 的 \(h^0(A)\le A^3+3\)，不要求 very ample 或 globally generated。Dirichlet，[Zur Theorie der complexen Einheiten](https://www.e-rara.ch/download/pdf/5688075.pdf#page=5)，1846，Werke I，p. 642：cubic totally real unit rank；congruence-lattice 处理在新记录中给出。
 * Azagra–Ferrera–López-Mesas–Rangel，[Smooth approximation of Lipschitz functions on Riemannian manifolds](https://arxiv.org/pdf/math/0602051#page=2)，Theorem 1：scalar smoothing 的普通来源。第十批另给保留 prescribed boundary map、容许任意窄 collar 的向量值拼接与 target retraction 推导。
+
+* Bernert，[Small solutions to homogeneous and inhomogeneous cubic equations, arXiv:2310.02039v1](https://arxiv.org/pdf/2310.02039v1)，2023-10-03，Theorem 1、§4 Lemma 4、§5.4、§7.3：固定 box 的 circle-method asymptotic；uniform coefficient-height center 不用于本次固定 cubic 的实 patch 定位。Papanikolopoulos–Siksek，[arXiv:1605.02787v1](https://arxiv.org/pdf/1605.02787v1)，§4、Lemma 7.1：oval 上的 rational point 不能只靠另一实分支的 chord operations 供应。
+* Kempf，[Instability in invariant theory](https://annals.math.princeton.edu/1978/108-2/p04)，Annals 108 (1978)，Corollary 4.3；[原证明转录](https://arxiv.org/pdf/1807.02890v1#page=9)，Theorem 7(c)：perfect field 上的 rational destabilizing one-parameter subgroup。Voight，[Quaternion Algebras](https://jvoight.github.io/quat-book.pdf)，Theorem 14.3.3：Hasse–Minkowski 的标准精确陈述；本批只要求 rational representation。
+* Dugundji，[An extension of Tietze's theorem](https://msp.org/pjm/1951/1-3/pjm-v1-n3-p04-s.pdf#page=6)，Theorem 4.1；Hatcher，[Algebraic Topology, Proposition 1B.9](https://pi.math.cornell.edu/~hatcher/AT/ATch1.pdf#page=70)、[Example 4.51](https://pi.math.cornell.edu/~hatcher/AT/ATch4.pdf#page=44)：分别用于邻域 retraction、aspherical target 的延拓分类与 Hopf obstruction。
+* Gogić–Timoney，[arXiv:1601.06848v2](https://arxiv.org/pdf/1601.06848v2#page=13)，Remark 5.10：compact Hausdorff 空间的 line bundles 与 Čech 二类。Valette，[L∞ cohomology is intersection cohomology](https://www.impan.pl/~gvalette/linfinity.pdf)，Theorem 1.2.2、Propositions 3.0.5、4.1.3、§4.2：所列 normal subanalytic metric model 的局部 bounded primitive，不对一般 GH limit 自动适用。Bruè–Deng–Semola，[Improved regularity estimates for Lagrangian flows on RCD(K,N) spaces](https://cvgmt.sns.it/media/doc/paper/5080/ImprovedRegularity_final.pdf#page=4)，Theorem 1.6、(1.10)–(1.11)：flow distortion 的指数形式，不是该指数的指数矩估计。
+* Chiu，[Subquadratic harmonic functions on Calabi–Yau manifolds with maximal volume growth](https://onlinelibrary.wiley.com/doi/full/10.1002/cpa.22182)，CPAM 77 (2024)，Theorem 1.2：complete Ricci-flat Kähler／Euclidean-growth 上的 global real subquadratic harmonic function 为 holomorphic real part。全局 extension 是本次正面应用的额外假设。
+* Rollenske–Thomas，[arXiv:0810.0141v3](https://arxiv.org/pdf/0810.0141v3#page=8)，§3 (3.2)、Theorems 1.2–1.3：nodal target 的 local-smoothing relation。Filippini–Garbagnati，[arXiv:1102.1854v2](https://arxiv.org/pdf/1102.1854v2#page=20)，Proposition 3.3、§5：rigid Beauville \((36,0)\) 经 27-node contraction 到 \((15,6)\) 的 smoothing；未当作 Picard-one 或 metric-bubble 实现。
 
 每条新论证的适用范围、推导及其他直接来源放在对应记录中。本批不宣称普遍有界性、完整文献排除或实际无限紧致变形族。

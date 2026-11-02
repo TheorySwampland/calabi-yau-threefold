@@ -1,6 +1,6 @@
 # 研究状态
 
-更新：2026-11-01。恢复时完整重读 [ENTRY.md](ENTRY.md)，第十批新增 arithmetic Chern orbit 与 boundary-projection 四周期定理；前批 core 秩至多 18、拓扑线丛及临界 energy 选择继续保留。所有新推导尚待独立复核。
+更新：2026-11-01。恢复时完整重读 [ENTRY.md](ENTRY.md)，第十一批把可达 core 的秩界降为 16，并证明其几何整 cubic 的 GIT semistability；新增 limit projection 生产、局部 \(L^2\) primitive 到拓扑线丛的桥梁及 rigid bubble period 限制。所有新推导尚待独立复核。
 
 ## 判定
 
@@ -8,7 +8,7 @@
 
 第八批另给更弱的几何接口：只需一个连续的 \(F:Z\to\mathbf P^N\)，在 connected regular locus 上 holomorphic，且在某点 rank 为三，即可取得同一任意秩选择结论，不要求完整解析实现或 point separation。这条推广改用第四批依赖 SWZ 的 one-form gap，保留其普通来源边界；上段实际解析实现路线仍有不依赖该输入的独立证明。
 
-第九批又将该 map 的连续性前提替换为 regular locus 上的全局 meromorphic map 与强临界能量 \(\int|dG|^6<\infty\)。秩一时只需极限上一个无限阶拓扑线丛，连 holomorphicity 和 positivity 也可省去；这两条推广保留 SWZ gap 依赖。另有独立的全局代数进展：每个可达 canonical core 都满足 \(\rho\le18\)，不需 cone conjecture，但没有界定 ample Cartier 次数，也不界定原光滑模型的 Picard 数。
+第九批又将该 map 的连续性前提替换为 regular locus 上的全局 meromorphic map 与强临界能量 \(\int|dG|^6<\infty\)。秩一时只需极限上一个无限阶拓扑线丛，连 holomorphicity 和 positivity 也可省去；第十一批证明局部 weak \(L^2\) primitives 已足够生产该线丛。这些推广保留 SWZ gap 依赖。独立的全局代数路线已把每个可达 canonical core 的秩界改进为 \(\rho\le16\)，并证明几何整 cubic 的 GIT semistability；不需 cone conjecture，但仍未界定 ample Cartier 次数或原光滑模型的 Picard 数。
 
 沿用前序的
 
@@ -17,6 +17,19 @@
 \]
 
 及其与目标有限性的桥梁，保留原证据状态。普遍 \(\eta\) 上界、秩一原始 ample 次数上界与实际无限紧致变形族均未得到。来源版本、继承范围与新推导的区分见 [source.md](source.md)。
+
+## 第十一批结果
+
+| 论证 | 当前结果与用途 | 保留条件与来源边界 |
+| --- | --- | --- |
+| [core cubic 秩界改进](work/core-cubic-refinement.md) | Bernert 的 fixed-box localized count 给 \(h_{\mathbf Q}(F)\le13\)，结合 \(h_{\mathbf Q}(F)\ge\rho-3\) 得可达 core 的 \(\rho\le16\)。另给 rational zero-space 维数至多三的直接 hyperbolic／Meyer 证明。 | 普通 preprint 输入；用其证明中的固定实 box 自由度，不冒称 full weak approximation。BBGW 十变量存在性未定位实际 nef 边界，不能据此声称 \(\rho\le9\)。 |
+| [core cubic 半稳定性](work/core-cubic-semistability.md) | rational Hilbert–Mumford 的假想失稳只可能留下三个负权变量；weight budget 迫使固定 definite ternary quadratic fibration。有限坏素数上的近似与 Hasse–Minkowski 给正确实边界上的有理点矛盾，故几何整 cubic 为 GIT-semistable。 | 证明独立于秩 16 改进；不把 semistability 直接当作 circle-method goodness 或次数界。 |
+| [从极限生产 projection](work/metric-projection-production.md) | 一个相容 continuous limit map，经有限距离分割与 fixed regular collar，供应 approximant 上 uniformly Lipschitz exact boundary extension。闭嵌入曲面自动有 neighborhood retraction，足够接近的边界 labels 保证相容。 | 只需单个极限的常数；内部可有 critical fibers。一般 regular boundary bundle、closed-surface stratum 和 nonzero boundary Kähler period 仍须生产。Hopf 例子说明不相容的 retraction 或 square-zero 二类不够。 |
+| [局部 primitive 与 Čech class](work/metric-cech-class.md) | local weak \(L^2\) primitives，更一般 \(4/3<p<4\)，经 fine weak-form sheaf 与 capacity Stokes 给非零 real Čech 二类，继而给实际无限阶拓扑线丛及秩一 degree bound。 | 不要求 local contractibility 或一般 RCD de Rham comparison。保留 SWZ degree-one 输入；actual radial homotopy 的弱 Cartan identity 与 exponential distortion moment 尚缺。normal real-subanalytic metric-model 部门由 Valette 供应 primitive。 |
+| [cutoff 的精确代价](work/metric-cutoff-capacity.md) | 任意真实 cutoff 都有正的 unweighted outer-error 下界；衰减权可消掉该误差，但固定紧流形上的重缩放例子迫使 global weighted inverse 退化。harmonic mode 的最优 same-ball closed-extension cost 精确为 \(\sqrt{n+p}\)。 | 只排除所测方法；严格内缩 buffer 可以压低高频代价，未反驳实际局部 solver。 |
+| [固定域修正迭代](work/metric-fixed-domain-iteration.md) | compact Dirichlet complex 给不损失域的强收敛 series，终点为 canonical Bergman correction；harmonic lift 的 \(\bar\partial\)-误差由 Bochner 升为 inner \(L^\infty\)-小。 | square-sum estimate 不给 small total correction；fixed-width Agmon 与 Hartogs 模型标明局限。uniform buffered spectral-tail estimate 尚缺。 |
+| [有 buffer 的 harmonic kernel jump](work/metric-harmonic-kernel-jump.md) | 实际 flat、\(K\)-trivial 三维 domain family 有 bounded harmonic functions 与任意强趋零的 \(\bar\partial\)-误差，但在固定 inner domain 上仍无法由 holomorphic functions 逼近。另得全部 flat harmonic modes 的 sharp buffered extension，及 Chiu global subquadratic extension 下的正面 lift criterion。 | 反例保留 macroscopic elliptic monodromy，非 GH-conical ball、非 strict compact CY 反例；local bounded-torsion 可以排除这个特定机制，但未解决一般 low-mode lifting。 |
+| [rigid shrinking bubble 的周期](work/metric-rigid-bubble-period.md) | \(b_3=2\) 的定体积 period identity 迫使 actual shrinking smooth bubble 的 compact middle intersection 为零，所有 volume periods 共一实直线。在单个固定 rigid complex class 中，\(\Omega_B\) 更为 exact。 | 不需直径或 Picard 数前提，但必须有实际 shrinking convergence。actual scattering-end 部门无 \(L^2\) harmonic middle form；A1 radical 与 Li 的非平坦 \(\mathbf C^3\) 仍可通过必要条件，未强迫 global deformation。 |
 
 ## 第十批结果
 
@@ -116,7 +129,7 @@
 
 给定 numerical semiampleness 使“fibered”等价于存在非零有理 nef 零立方类，因此该部门可进入既有 fibered 有界性。Nikulin 修订版的 \(\rho>40\) 结论只给 small extremal ray 或**实** nef 零立方类，不能删除无理残余。即使所有 Picard 数都已界定，光滑秩一的 \(\eta=H^3\) 问题仍完整保留。
 
-第九批通过新的 cubic 算术把所有可达 core 的秩统一界为 18，而非把 Nikulin 的实边界当作有理边界。每个非 fibered 光滑成员仍经实际收缩到该有限秩范围；只要能在这些 core 上选出统一有界立方的 ample Cartier 类，就能原值拉回并用 \(\eta\) 桥梁。这个次数生产步骤仍未完成。
+第九批通过新的 cubic 算术把所有可达 core 的秩统一界为 18，第十一批又改进为 16，并证明几何整 cubic 的 GIT semistability；这些结论没有把 Nikulin 的实边界当作有理边界。每个非 fibered 光滑成员仍经实际收缩到该有限秩范围；只要能在这些 core 上选出统一有界立方的 ample Cartier 类，就能原值拉回并用 \(\eta\) 桥梁。这个次数生产步骤仍未完成。
 
 ## 全局目标的条件性归结
 
@@ -159,15 +172,17 @@ flowchart TD
 
 第九批给下路两种替代输入。任意秩时，一个在 regular locus 上 generic rank 三的全局 meromorphic map，只要其 projective gradient 属于强 \(L^6\)，就自动延拓成图中的连续 map。秩一时，一个实际无限阶拓扑线丛更已足够；不需要从它生产 holomorphic map。后一条证明没有证明一般 RCD de Rham 与 topological cohomology 的比较，也没有证明所需线丛必然存在。
 
+第十一批把秩一分支进一步降为 local weak \(L^2\) primitives。其 sheaf 证明只比较为此构造的弱形式复形与 Čech 二类，没有建立任意 RCD 外微分复形的拓扑比较。另一条四周期分支则已经从 compatible continuous limit retraction 生产 interior quantitative projection；它目前等待的是奇异层的实际 boundary geometry，非内部 ADE bundle。
+
 ## 后续方向
 
-1. **全局 map、临界能量或拓扑线丛的生产。** 任意秩目标可以降为 global meromorphic rank-three map 加强 \(L^6\) gradient；秩一可进一步降为一个无限阶拓扑线丛。不能从 regular Kähler form 直接断言这个拓扑类存在。局部实现路线继续集中 singular-link：radial Poisson weight 已实际生产，但 compact tests 之外的 operator domain、跨轴 collar、持续有限 cover 与 transverse holomorphic family 仍缺。actual closed-edge bundle/coarea 是另一条四周期路线，endpoint cap 与 projection coherence 保留。Sun–Zhang Q5.1 未解决。
+1. **全局 map、临界能量或拓扑线丛的生产。** 任意秩目标可以降为 global meromorphic rank-three map 加强 \(L^6\) gradient；秩一已可进一步降为局部 weak \(L^2\) primitives。不能只凭 bounded parallel Kähler form 断言这些 primitive 存在。radial weak homotopy 可用指数畸变矩与弱 Cartan identity 作具体目标；现有有限 \(L^q\) Hessian 控制不直接供应它们。局部坐标路线则需 buffered low-mode lifting，flat monodromy 例子说明 harmonicity 与 buffer 本身不够。四周期路线可从相容 continuous limit retraction 生产投影，仍须构造 regular boundary bundle、处理 exceptional endpoints 并取得 nonzero boundary period。Sun–Zhang Q5.1 未解决。
 2. **排除整个变形类的不可避免 collapse。** 每类某个代表的一个单位球足够 thick 即可给直径界。thin-end 排除 monodromy-only 捷径，实际 thin CY 子族又排除仅靠 horizontality、geometric origin 或准射影基的推断。下一步须使用完整变形空间的自由度或另一种 metric 选择机制；rigid 类仍保留。不能把任何固定子族的退化当作全类最优代表不存在的证据。
-3. **有限秩 core 上的全局代数生产。** \(\rho(Z)\le18\) 已有不依赖 cone conjecture 的推导，完整 rank-three norm 部门又由 arithmetic Chern orbit 进入已分类零 functional 情形，但原始 ample 次数界完整保留。非零 Chern core 的 cone-cover 可只要求数值 cubic／ample-cone 对称，不必来自几何自同构；其存在性仍缺。rigid Picard-one 部门同时缺少连续变分自由度与 canonical projective transition 入口；需要排除它或另给全局选择。固定 seed 指标与自由商实际作用保持平行；仍不逐个 K3 拼接格式或旗族验证。
+3. **有限秩 core 上的全局代数生产。** \(\rho(Z)\le16\) 和几何整 cubic semistability 已有不依赖 cone conjecture 的推导，完整 rank-three norm 部门又由 arithmetic Chern orbit 进入已分类零 functional 情形，但原始 ample 次数界完整保留。可继续检验 semistability 与 localized counting 的具体接口，不能省略正确实分支。非零 Chern core 的 cone-cover 可只要求数值 cubic／ample-cone 对称，不必来自几何自同构；其存在性仍缺。rigid Picard-one 部门既无连续变分自由度，也无 canonical projective transition 入口；新的 bubble period 限制尚未排除剩余模型。固定 seed 指标与自由商实际作用保持平行；仍不逐个 K3 拼接格式或旗族验证。
 
 ## 记录范围
 
-前八批提交为 `7b18134`、`bf30fb1`、`7965167`、`1025a93`、`ede715d`、`7deece5`、`ac4b66d`、`3b93b1c`，均已同步；前次暂停交接为 `a328526`。第九批七篇论证及来源、状态已提交并同步为 `3bd3cc5`。第十批记录为本页、[来源记录](source.md)及上述两篇新论证；既有 work 记录保持原文和适用条件。只对新记录做文件与链接检查，不追加独立数学审计；普通来源和已发现具体错误的边界继续保留。
+前八批提交为 `7b18134`、`bf30fb1`、`7965167`、`1025a93`、`ede715d`、`7deece5`、`ac4b66d`、`3b93b1c`，均已同步；前次暂停交接为 `a328526`。第九批七篇论证及来源、状态为 `3bd3cc5`；第十批两篇为 `a51eb7b`，均已同步。第十一批为本页、[来源记录](source.md)及上述八篇新记录；既有 work 记录保持原文和适用条件。只对新记录做文件与链接检查，不追加独立数学审计；普通来源和已发现具体错误的边界继续保留。
 
 ## 前次暂停与恢复
 
@@ -179,4 +194,4 @@ Owner 随后已显式恢复 active goal。2026-11-01 22:55 UTC 恢复时完整�
 
 ## 当前推进
 
-当前 active goal 继续推进；上次额度暂停已经由 Owner 的恢复指令结束。第十批两篇论证已完成并整合。下一批集中于实际投影生产、singular-link 的局部修正或二周期比较，以及 hyperbolic cubic 的实分支算术。新路线不追加既有结果的独立复核；其他研究单元的并行改动保持原状。
+当前 active goal 继续推进；上次额度暂停已经由 Owner 的恢复指令结束。第十一批八篇记录均已完成并整合。下一步正在探索：由 Čech Kähler 实类作有限整类近似，能否制造 approximate polarization，并把 local-primitive criterion 从秩一升级到任意秩；关键待查的是 connection transfer、临界曲率误差、section regularity 与实际 cone peak 的生产。这里只记录研究方向，不把 rational approximation 当作 integral positivity 或 nefness。其他研究单元的并行改动保持原状。
