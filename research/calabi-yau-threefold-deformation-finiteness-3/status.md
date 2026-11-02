@@ -1,6 +1,6 @@
 # 研究状态
 
-更新：2026-11-01。恢复时完整重读 [ENTRY.md](ENTRY.md)，第十二批把 local \(L^2\) primitive 条件升级为任意 Picard 数的 \(\eta\) 选择：经 bounded transgression、approximate polarization 与 cone peak 完成。前批 core 秩至多 16 及 GIT semistability 继续保留。所有新推导尚待独立复核。
+更新：2026-11-01。完整重读 [ENTRY.md](ENTRY.md) 后继续第十三批：实际缩小邻域上的 critical \(L^4\) approximate primitive、明确的 heat spectral target、可达 core 的 \(\rho\le14\) 与 homogeneous-level 分类，以及一个 noncanonical quotient 的 ample selector。一般局部 primitive 与全类直径选择仍未完成；所有新推导尚待独立复核。
 
 ## 判定
 
@@ -10,7 +10,9 @@
 
 第八批另给更弱的几何接口：只需一个连续的 \(F:Z\to\mathbf P^N\)，在 connected regular locus 上 holomorphic，且在某点 rank 为三，即可取得同一任意秩选择结论，不要求完整解析实现或 point separation。这条推广改用第四批依赖 SWZ 的 one-form gap，保留其普通来源边界；上段实际解析实现路线仍有不依赖该输入的独立证明。
 
-第九批又将该 map 的连续性前提替换为 regular locus 上的全局 meromorphic map 与强临界能量 \(\int|dG|^6<\infty\)。秩一时仅一个无限阶拓扑线丛已足够；第十一批的 local-primitive sheaf 构造在第十二批进一步供应实际 approximate polarization，因而不再限于秩一。这些推广保留 SWZ gap 依赖。独立的全局代数路线已把每个可达 canonical core 的秩界改进为 \(\rho\le16\)，并证明几何整 cubic 的 GIT semistability；不需 cone conjecture，但仍未界定 ample Cartier 次数或原光滑模型的 Picard 数。
+第九批又将该 map 的连续性前提替换为 regular locus 上的全局 meromorphic map 与强临界能量 \(\int|dG|^6<\infty\)。秩一时仅一个无限阶拓扑线丛已足够；第十一批的 local-primitive sheaf 构造在第十二批进一步供应实际 approximate polarization，因而不再限于秩一。这些推广保留 SWZ gap 依赖。独立的全局代数路线现把每个可达 canonical core 的秩界改进为 \(\rho\le14\)，并有几何整 cubic 的 GIT semistability、秩至少九时的 Davenport goodness；不需 cone conjecture，但仍未普遍界定 ample Cartier 次数或原光滑模型的 Picard 数。
+
+第十三批另关闭两个结构部门：cubic-one ample level 在 connected numerical symmetry group 下 homogeneous（或 quotient 为 compact）的高秩 core 必进入已有 Klein 分类；有 faithful canonical character、quasi-étale、noncanonical Picard-one quotient 的光滑 strict CY 则有统一 ample volume selector。前者不要求数值对称来自几何自同构，后者不限制覆盖源的 Picard 数；这些结构的普遍存在性均未证明。
 
 沿用前序的
 
@@ -19,6 +21,20 @@
 \]
 
 及其与目标有限性的桥梁，保留原证据状态。普遍 \(\eta\) 上界、秩一原始 ample 次数上界与实际无限紧致变形族均未得到。来源版本、继承范围与新推导的区分见 [source.md](source.md)。
+
+## 第十三批结果
+
+| 论证 | 当前结果与用途 | 保留条件与来源边界 |
+| --- | --- | --- |
+| [null line 与 goodness](work/core-null-line.md)、[Gauss map](work/core-gauss-map.md) | rational binary section 与 Harari weak approximation 排除 \(\rho\ge9\) 的 rational null line，给 \(h\ge\rho-1\) 及 \(\rho\le14\)；完整 reduced tangent space 论证给 Davenport goodness。\(\rho\ge10\) 时，BBGW 存在性加 unirationality 与 biduality 给 Gauss birational、边界 generic full Hessian rank 和无有理点的 supporting dual patch。 | 正确实边界始终保留。尚未完成十变量定理的全部 localized counting 接口，不能声称 \(\rho\le9\)；仍无 universal degree。 |
+| [ordinary dual count](work/core-dual-count.md) | Pila 的 coefficient-uniform affine count 在 translated／congruence boxes 上替代 ordinary dual 的旧估计；追踪 divisor weights 后仍落在 BBGW Proposition 10.9 的同一十变量 envelope 内。 | 是保留其他 stratum／exponential-sum 前提的 conditional transfer。任意 rational restriction 的 singular-locus 界、exceptional contact fibers 和 binary pure-cube second moment 尚未处理。 |
+| [arithmetic compactness 与 homogeneous core](work/core-semisimple-chern.md) | 无 rational nef boundary 迫使 connected rational cubic stabilizer reductive 且 \(\mathbf Q\)-anisotropic，故 arithmetic quotient compact。结合有限 Chern orbit，homogeneous cubic-one level 的高秩 core 必 \(c_Z=0\)，从而为 Klein 且 \(\eta\le294\)。Borel density 另排除 simple Jordan determinant，含秩六、九部门。 | 不需 geometric Aut、rational polyhedral cone 或 rational Jordan coordinates。cone 本身 homogeneous 不等于 cubic-one level homogeneous；Picard-one ample degree 仍缺。 |
+| [实际 shrinking primitive](work/metric-shrinking-primitive.md) | 沿选定 tangent sequence，在实际极限邻域生产 \(\|A_j\|_\infty\le Cr_j\) 及 \(\|\nabla A_j-\omega/2\|_4=o(r_j^{3/2})\)，继而有 \(L^2\) defect \(o(r_j^3)\)。允许 singular link。 | 使用 exact cone 的 bounded covariant derivative、critical Cap4、regular-core transfer 与慢 diagonal。域随尺度缩小，未给一个固定邻域上的 exact primitive。 |
+| [heat homotopy](work/metric-heat-primitive.md)、[bolt residue](work/metric-radial-bolt-residue.md) | maximal de Rham Hilbert complex 给真正 weak heat identity。存在 \(L^2\) primitive 等价于该 datum 的 harmonic projection 为零且 \(\int\lambda^{-1}d\mu_e<\infty\)。EH×C 显式模型有 exact constant trace、所有有限 \(L^q\)-小残差和体积收缩，但 terminal two-form 不为零。 | scalar \(q>3\) Khasminskii gain 已有；de Rham-compatible two-form transport 仍含 full curvature operator。模型只反驳 fixed-neighborhood 捷径，极限 cone 自身 exact。 |
+| [edge period escape](work/metric-edge-period-escape.md)、[homologous vanishing curves](work/metric-homologous-vanishing-curve.md) | semismall algebraic bubble 的 \(H_c^2=0\) 只给 outward end transport；EH×C 的 end \(H_2\) 可消失进 singular axis 而不产生 \(H_4\)。实际 compact CY 中十六条 shrinking curves 可同属一个 primitive global class，且 \(b_2=2\)。 | 排除 local-cycle 独立消耗 global Betti rank 的计数；没有构造或排除一个真正 RF noncollapsed limit 内的无限周期累积。 |
+| [ALE period transport](work/metric-ale-period-transport.md) | actual holomorphic surface family 与 compact-cycle local system 给 constant real periods、holomorphic complex period one-forms；有限 ADE marking 和 bounded normalized periods 使 endpoint 只出现有限阶零点与有限种 power-law root scales。 | 实际 family、cycle transport、ALE normalization 与 weighted cycle-area 界是条件。已有 harmonic coordinates 的 \(W^{1,p},p<4\) 小误差不控制 codimension-four cycle trace。 |
+| [noncanonical quotient selector](work/quotient-noncanonical-selector.md) | faithful volume-form character 使 quasi-étale cover degree 等于 quotient canonical index；Jiang 的 bounded index／noncanonical bounded-modulo-flops 与 quotient \(\rho=1\) 给 bounded ample target，拉回得 \(L_X^3\le NV_0\)。有实际 Fermat quintic 例子。 | 限制在 quotient 的秩一；允许 \(\rho(X)>1\)。一般 quotient 生产、canonical quotient、非 faithful symplectic kernel 和 divisorial branch 均不在结论内。 |
+| [derived cover obstruction](work/derived-cover-obstruction.md) | Lesieutre 的无限 derived partners 已在一个 smooth blowup family 内；Fujino–Gongyo 还排除任意 proper generically finite klt Q-CY cover 对其作修补。实际 Pfaffian–Grassmannian 对显示 \(\eta\) 非 derived invariant。 | 不是一般 Fourier–Mukai finiteness 定理；不排除 rational maps，也未产生无限 strict CY deformation family。 |
 
 ## 第十二批结果
 
@@ -141,7 +157,7 @@
 
 给定 numerical semiampleness 使“fibered”等价于存在非零有理 nef 零立方类，因此该部门可进入既有 fibered 有界性。Nikulin 修订版的 \(\rho>40\) 结论只给 small extremal ray 或**实** nef 零立方类，不能删除无理残余。即使所有 Picard 数都已界定，光滑秩一的 \(\eta=H^3\) 问题仍完整保留。
 
-第九批通过新的 cubic 算术把所有可达 core 的秩统一界为 18，第十一批又改进为 16，并证明几何整 cubic 的 GIT semistability；这些结论没有把 Nikulin 的实边界当作有理边界。每个非 fibered 光滑成员仍经实际收缩到该有限秩范围；只要能在这些 core 上选出统一有界立方的 ample Cartier 类，就能原值拉回并用 \(\eta\) 桥梁。这个次数生产步骤仍未完成。
+第九批通过新的 cubic 算术把所有可达 core 的秩统一界为 18，第十一批改进为 16 并给 GIT semistability，第十三批再以 rational null-line 排除改进为 14。这些结论没有把 Nikulin 的实边界当作有理边界。每个非 fibered 光滑成员仍经实际收缩到该有限秩范围；只要能在这些 core 上选出统一有界立方的 ample Cartier 类，就能原值拉回并用 \(\eta\) 桥梁。homogeneous cubic-one level 部门现已归入 Klein；一般次数生产仍未完成。
 
 ## 全局目标的条件性归结
 
@@ -192,13 +208,13 @@ flowchart TD
 
 ## 后续方向
 
-1. **实际 local \(L^2\) primitive 的生产。** 第十二批已把这一条件接到任意秩 \(\eta\) 上界，不再需要先构造坐标或 initial projective map。不能只凭 bounded parallel Kähler form、tangent exactness 或 critical capacity 断言 primitive 存在。radial weak homotopy 可用指数畸变矩与弱 Cartan identity 作具体目标；现有有限 \(L^q\) Hessian 控制不直接供应它们。global meromorphic map 加强 \(L^6\) energy 仍是独立替代。exact cone 上的 supported harmonic-error extension 已证明，但 varying-domain low modes 仍须实现；flat monodromy 例子说明 harmonicity 与 buffer 本身不够。四周期路线仍须构造相容 regular boundary bundle、处理 endpoints 并取得 nonzero boundary period。Sun–Zhang Q5.1 未解决。
+1. **实际 local \(L^2\) primitive 的生产。** 第十二批已把这一条件接到任意秩 \(\eta\) 上界。第十三批已经生产 selected shrinking scales 上的 critical \(L^4\) approximate primitive，并以 maximal-complex heat 给真正 weak homotopy；现在该 heat 路线缺的是 harmonic projection 消失及有限 negative spectral moment。EH residue 表明 norm 小量、constant trace、volume contraction 和单次外运周期都不够。一个 actual ADE family 的 period equation 可排除相应累积，但 exact relative structure 与 cycle trace 尚未生产。global meromorphic map 加强 \(L^6\) energy、boundary-projection 四周期仍是替代；exact-cone solver 尚未实现到一般 varying domain。Sun–Zhang Q5.1 未解决。
 2. **排除整个变形类的不可避免 collapse。** 每类某个代表的一个单位球足够 thick 即可给直径界。thin-end 排除 monodromy-only 捷径，实际 thin CY 子族又排除仅靠 horizontality、geometric origin 或准射影基的推断。下一步须使用完整变形空间的自由度或另一种 metric 选择机制；rigid 类仍保留。不能把任何固定子族的退化当作全类最优代表不存在的证据。
-3. **有限秩 core 上的全局代数生产。** \(\rho(Z)\le16\) 和几何整 cubic semistability 已有不依赖 cone conjecture 的推导，完整 rank-three norm 部门又由 arithmetic Chern orbit 进入已分类零 functional 情形，但原始 ample 次数界完整保留。可继续检验 semistability 与 localized counting 的具体接口，不能省略正确实分支。非零 Chern core 的 cone-cover 可只要求数值 cubic／ample-cone 对称，不必来自几何自同构；其存在性仍缺。rigid Picard-one 部门既无连续变分自由度，也无 canonical projective transition 入口；新的 bubble period 限制尚未排除剩余模型。固定 seed 指标与自由商实际作用保持平行；仍不逐个 K3 拼接格式或旗族验证。
+3. **有限秩 core 上的全局代数生产。** \(\rho(Z)\le14\)、semistability、Davenport goodness 及高秩 Gauss nondefectivity 已有推导；ordinary dual count 已有 conditional replacement，下一算术接口是任意 rational restriction、exceptional contact fiber 和 binary pure-cube second moment 等完整前提，不能省略正确实分支。connected cubic symmetry 的 arithmetic quotient 已 compact；若其 cubic-one level quotient 也 compact，高秩部门即为 Klein，但一般 level 的覆盖仍缺。Picard-one 原始 degree 仍完整保留。rigid bubble 限制尚未排除所有剩余模型；noncanonical quotient selector 是另一已闭合结构部门，其普遍生产没有依据。固定 seed、自由商与 categorical realization 可保持平行，不进行逐个拼接格式或旗族验证。
 
 ## 记录范围
 
-前八批提交为 `7b18134`、`bf30fb1`、`7965167`、`1025a93`、`ede715d`、`7deece5`、`ac4b66d`、`3b93b1c`，均已同步；前次暂停交接为 `a328526`。第九批为 `3bd3cc5`，第十批为 `a51eb7b`，第十一批八篇为 `4d0dc18`，均已同步。第十二批为本页、[来源记录](source.md)及上述五篇新记录；既有 work 记录保持原文和适用条件。只对新记录做文件与链接检查，不追加独立数学审计；普通来源和已发现具体错误的边界继续保留。
+前八批提交为 `7b18134`、`bf30fb1`、`7965167`、`1025a93`、`ede715d`、`7deece5`、`ac4b66d`、`3b93b1c`，均已同步；前次暂停交接为 `a328526`。第九批为 `3bd3cc5`，第十批为 `a51eb7b`，第十一批为 `4d0dc18`，第十二批五篇为 `1649b66`，均已同步。第十三批为本页、[来源记录](source.md)及上述十二篇新记录；既有 work 记录保持原文和适用条件。只对新记录做文件与链接检查，不追加独立数学审计；普通来源和已发现具体错误的边界继续保留。
 
 ## 前次暂停与恢复
 
@@ -210,4 +226,4 @@ Owner 随后已显式恢复 active goal。2026-11-01 22:55 UTC 恢复时完整�
 
 ## 当前推进
 
-当前 active goal 继续推进；上次额度暂停已经由 Owner 的恢复指令结束。第十二批五篇记录均已完成并整合，local-primitive criterion 的任意秩升级不再是待办。下一轮应回到一般极限上实际 local primitive 的生产、全类 diameter selector，或有限秩 semistable core 的 ample-degree 机制；不重复审计已完成的 approximate-polarization／peak 接口。其他研究单元的并行改动保持原状。
+当前 active goal 继续推进；上次额度暂停已经由 Owner 的恢复指令结束。第十三批十二篇记录已完成并整合。supporting dual patch 上的 localized counting 已有一个新的 ordinary-count replacement，但其他明确前提仍缺，现有记录不声称 \(\rho\le9\)。一般 local primitive 的谱障碍／跨尺度周期、全类 diameter selector 和有限秩 core 的原始 ample degree 继续是目标；不重复审计已闭合的 approximate-polarization／peak 接口。其他研究单元的并行改动保持原状。
