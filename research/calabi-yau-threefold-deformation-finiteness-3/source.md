@@ -147,6 +147,16 @@
 | [harmonic kernel jump](work/metric-harmonic-kernel-jump.md) | flat bundle family、Bessel harmonic function 与全部 flat harmonic modes 的 sharp buffer formula 为直接推导。Chiu 的 global subquadratic harmonic theorem 是独立普通输入，未推广为局部 GH extension theorem。 |
 | [rigid bubble period](work/metric-rigid-bubble-period.md) | 原 rank-two period lattice 的固定 covolume 保留前序归属；其对实际 shrinking bubble 的 intersection／phase 限制为新推导。HHM 的实际 scattering-end 前提不变。Friedman 关系与 Beauville contraction 仅说明 target smoothing 不等于原 source deformation。 |
 
+## 第十二批归属
+
+| 记录 | 归属与新增内容 |
+| --- | --- |
+| [bounded transgression](work/metric-bounded-transgression.md) | Jiang–Naber 的 finite codimension-four Hausdorff measure 为普通输入；nested cutoff 的 critical Cap4 消失、带尾部截断的 refined-Kato Coulomb regularization 为新推导。原 one-form gap 只在后续统一定量界使用，保留 SWZ 来源边界。 |
+| [Čech polarization](work/metric-cech-polarization.md) | 旧 integral map transfer、Dirac type correction、scalar Poisson 与 CN Hessian 界作为输入；有限 Čech span、bounded transgression 的 global \(\partial\bar\partial\) 修正、harmonic real approximation 及可自由指定增长的 integral diagonal 为新组合。没有用普通 singular \(H^2\) 替换 Čech class。 |
+| [section gradient](work/metric-section-gradient.md) | 以 conjugate Dirac 作用于 \(\partial_Ls\)，把 bounded trace 和超临界 curvature \(L^p\) 变成 gradient bound；这是对 exactly polarized 情形的实际新估计，不直接套用 Donaldson–Sun 的旧 gradient proposition。 |
+| [approximate selector](work/metric-approximate-polarization-selector.md) | Donaldson–Sun 的 Gaussian cutoff／有限 holonomy power 框架保持归属；新的 full-annulus \(L^p\) gauge、local correction estimate、section-gradient centre transfer 以及 arithmetic common-power contradiction 完成此条件下的任意秩选择。所有 fixed-scale cone errors 保留为预先选定的小量。 |
+| [cone buffer extension](work/metric-cone-buffer-extension.md) | Sun–Zhang 的 weighted Bochner identity 与 Chiu 的 canonical harmonic/cutoff 域为输入；Reeb mode gap、支持在固定内球的径向公式、orthogonal mode summation 和 sharp constant 为直接推导。未把 exact-cone 解算器移用于任意 GH approximant。 |
+
 ## 普通文献
 
 * Engel–Filipazzi–Greer–Mauri–Svaldi，[arXiv:2507.00973v1](https://arxiv.org/html/2507.00973v1)，Corollaries 1.2、8.3：fibered CY 三维簇的有界性。
@@ -209,5 +219,10 @@
 * Gogić–Timoney，[arXiv:1601.06848v2](https://arxiv.org/pdf/1601.06848v2#page=13)，Remark 5.10：compact Hausdorff 空间的 line bundles 与 Čech 二类。Valette，[L∞ cohomology is intersection cohomology](https://www.impan.pl/~gvalette/linfinity.pdf)，Theorem 1.2.2、Propositions 3.0.5、4.1.3、§4.2：所列 normal subanalytic metric model 的局部 bounded primitive，不对一般 GH limit 自动适用。Bruè–Deng–Semola，[Improved regularity estimates for Lagrangian flows on RCD(K,N) spaces](https://cvgmt.sns.it/media/doc/paper/5080/ImprovedRegularity_final.pdf#page=4)，Theorem 1.6、(1.10)–(1.11)：flow distortion 的指数形式，不是该指数的指数矩估计。
 * Chiu，[Subquadratic harmonic functions on Calabi–Yau manifolds with maximal volume growth](https://onlinelibrary.wiley.com/doi/full/10.1002/cpa.22182)，CPAM 77 (2024)，Theorem 1.2：complete Ricci-flat Kähler／Euclidean-growth 上的 global real subquadratic harmonic function 为 holomorphic real part。全局 extension 是本次正面应用的额外假设。
 * Rollenske–Thomas，[arXiv:0810.0141v3](https://arxiv.org/pdf/0810.0141v3#page=8)，§3 (3.2)、Theorems 1.2–1.3：nodal target 的 local-smoothing relation。Filippini–Garbagnati，[arXiv:1102.1854v2](https://arxiv.org/pdf/1102.1854v2#page=20)，Proposition 3.3、§5：rigid Beauville \((36,0)\) 经 27-node contraction 到 \((15,6)\) 的 smoothing；未当作 Picard-one 或 metric-bubble 实现。
+
+* Jiang–Naber，[arXiv:1605.05583v2](https://arxiv.org/pdf/1605.05583v2#page=6)，2020-10-27，Theorem 1.15(2)、printed p. 6：本批明确使用 finite \(\mathcal H^2\) measure 供应 critical four-capacity，而非只使用 Hausdorff-dimension bound。其余 curvature／regularity-scale 范围不变。
+* Calderbank–Gauduchon–Herzlich，[Refined Kato inequalities and conformal weights in Riemannian geometry](https://people.bath.ac.uk/dmjc20/Papers/kato.pdf)：refined-Kato 的标准背景；本批的 tracefree-matrix 与 harmonic-spinor 因子直接推导。Honda，[Poisson equation on compact Ricci limit spaces and applications, arXiv:1410.3296v5](https://arxiv.org/pdf/1410.3296v5)，Theorem 1.1：bounded Poisson 数据的所需 Lipschitz 正则性。
+* Donaldson–Sun，[Gromov–Hausdorff limits of Kähler manifolds and algebraic geometry, arXiv:1206.2609v1](https://arxiv.org/pdf/1206.2609v1)，Propositions 2.1、2.3、3.5、Lemma 3.6、§§3.2.1–3.2.3：exactly polarized 的 gradient／Gaussian peak／finite-power 框架。本批另证 integrable-curvature perturbation 的 gradient 和全维 annulus gauge；没有对 \(L^p\) curvature 擅自作 link trace 或逐径向积分。
+* Chiu 同上，Lemma 2.3、Proposition 2.5：exact cone 上 canonical harmonic gradients 与 singular cutoff 的域控制。Sun–Zhang 同上，Lemma 2.1、(2.2)：Gaussian weighted Bochner identity；支持延拓的 \(q\in\{0\}\cup[1,\infty)\) mode gap 在新记录中推得。
 
 每条新论证的适用范围、推导及其他直接来源放在对应记录中。本批不宣称普遍有界性、完整文献排除或实际无限紧致变形族。
