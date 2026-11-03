@@ -2,6 +2,8 @@
 
 Date: 2026-11-01. Status: a new boundedness deduction from a published theorem and standard finite-quotient facts, awaiting independent review. Existence of the required quotient on an arbitrary strict CY threefold is not asserted.
 
+Update: [the bounded-target cover theorem](quasi-etale-bounded-target.md) removes the faithful-character and Galois assumptions for \(\eta\)-boundedness. The index-based proof below remains an independent argument for its stated ample-selector sector.
+
 ## Result
 
 Let \(\mathcal A\) consist of smooth connected projective strict Calabi–Yau threefolds \(X\) admitting a finite group \(G\subset\operatorname{Aut}(X)\) with the following properties:
@@ -119,6 +121,6 @@ Along the fixed curve, the two transverse tangent eigenvalues are \(\zeta,\zeta\
 
 ## Remaining boundary
 
-The argument does not supply such a group action on an arbitrary \(X\). A canonical quotient does not enter Jiang's noncanonical boundedness theorem. At higher quotient Picard rank, boundedness modulo flops leaves the original chamber issue. If the volume-form character is not faithful, (6) bounds only \(|G/\ker\chi|\); it does not bound the symplectic kernel or the full covering degree. A divisorial branch locus changes (3) into a log-pair formula and is outside the stated result.
+The argument does not supply such a group action on an arbitrary \(X\). A canonical quotient does not enter Jiang's noncanonical boundedness theorem. At higher quotient Picard rank, boundedness modulo flops leaves the original chamber issue. If the volume-form character is not faithful, (6) alone bounds only \(|G/\ker\chi|\); the new [bounded-target theorem](quasi-etale-bounded-target.md) instead bounds the full degree when \(\pi_1(X)\) is finite and treats the infinite-\(\pi_1\) sector by its retained classification. A divisorial branch locus changes (3) into a log-pair formula and is outside both stated results.
 
 The invariant-rank formulation can be useful: for a finite quotient, pullback identifies \(N^1(Y)_{\mathbf R}\) with \(N^1(X)_{\mathbf R}^G\). Thus \(\dim N^1(X)_{\mathbf R}^G=1\) is the appropriate geometric hypothesis, even when \(\rho(X)>1\). No universal quotient construction or unrestricted deformation-finiteness conclusion follows.
