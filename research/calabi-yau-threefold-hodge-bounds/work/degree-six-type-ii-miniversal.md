@@ -353,7 +353,7 @@ On each smooth irreducible component in (16), the smooth-fiber locus is the comp
 The certificate was generated with
 
 ```sh
-M2 --read-only-files --stop -q --silent --no-readline /Users/Reiko/Project/Research/calabi-yau-threefold/research/calabi-yau-threefold-hodge-bounds/work/degree-six-miniversal.m2 > /Users/Reiko/Project/Research/calabi-yau-threefold/research/calabi-yau-threefold-hodge-bounds/work/degree-six-miniversal-certificate.txt 2>&1
+M2 --read-only-files --stop -q --silent --no-readline /Users/Reiko/Project/Research/Topic/calabi-yau-threefold/research/calabi-yau-threefold-hodge-bounds/work/degree-six-miniversal.m2 > /Users/Reiko/Project/Research/Topic/calabi-yau-threefold/research/calabi-yau-threefold-hodge-bounds/work/degree-six-miniversal-certificate.txt 2>&1
 ```
 
 Every Macaulay2 run for this degree-six batch used both `-q` and `--read-only-files`. The script itself writes no file; the requested output and temporary construction files are inside this research unit. The final run completed all five full miniversal calculations and all five exceptional blowup chart checks, ending with `ALL FIVE MODEL AND BLOWUP CHART ASSERTIONS PASSED`. The full exact matrices, rather than a shortened terminal transcript or a numerical sample, are retained in the certificate.

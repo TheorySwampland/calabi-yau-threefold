@@ -236,7 +236,7 @@ gives \(b_3(F)=2\), proving (4). Conversely these local Betti numbers give (1) f
 The certificate can be regenerated with this command, whose only requested output is the adjacent file inside this research unit:
 
 ```sh
-M2 --read-only-files --stop -q --silent --no-readline /Users/Reiko/Project/Research/calabi-yau-threefold/research/calabi-yau-threefold-hodge-bounds/work/degree-seven-miniversal.m2 > /Users/Reiko/Project/Research/calabi-yau-threefold/research/calabi-yau-threefold-hodge-bounds/work/degree-seven-miniversal-certificate.txt 2>&1
+M2 --read-only-files --stop -q --silent --no-readline /Users/Reiko/Project/Research/Topic/calabi-yau-threefold/research/calabi-yau-threefold-hodge-bounds/work/degree-seven-miniversal.m2 > /Users/Reiko/Project/Research/Topic/calabi-yau-threefold/research/calabi-yau-threefold-hodge-bounds/work/degree-seven-miniversal-certificate.txt 2>&1
 ```
 
 An earlier package-version query, run from this research unit before the read-only flag was adopted, was
