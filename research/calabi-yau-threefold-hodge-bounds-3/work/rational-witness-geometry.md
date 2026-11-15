@@ -146,7 +146,7 @@ The converse needs care. Rank three of the complete quadratic restriction does *
 
 ## A genuinely rational ramified line costs two even generators
 
-Assume now that $\overline C\subset T$ itself is $\mathbf P^1$, so $h|_C$ is an isomorphism, and retain the inherited very ampleness of $3A$. This is the full ample-model statement recorded in the pinned [cubic normality result](https://github.com/ACACIA0047/research-cache/blob/e2eebb6e4c082f76f1e357648eac7e90867335c5/problem/0002-calabi-yau-threefold-hodge-bound/attempt/20261028-source-recovery-threshold/work/cubic-normality-symbolic-defects.md); it is not a very-ampleness assertion on the nef source when $h$ has nontrivial fibres.
+Assume now that $\overline C\subset T$ itself is $\mathbf P^1$, so $h|_C$ is an isomorphism, and retain the inherited very ampleness of $3A$. This is the full ample-model statement recorded in the pinned [cubic normality result](https://github.com/ACACIA0047/research-atlas-cache/blob/e2eebb6e4c082f76f1e357648eac7e90867335c5/problem/0002-calabi-yau-threefold-hodge-bound/attempt/20261028-source-recovery-threshold/work/cubic-normality-symbolic-defects.md); it is not a very-ampleness assertion on the nef source when $h$ has nontrivial fibres.
 
 **Proposition.** In this genuinely rational case,
 

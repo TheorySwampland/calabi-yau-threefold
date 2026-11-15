@@ -121,8 +121,8 @@ A second possible upgrade remains the whole point-object bound in the pinned sou
 
 The source-sector question can now be phrased without referring to any particular K3 gluing format or degeneration: prove that the bounded terminal models constructed above admit only a bounded collection of the actual smooth source completions, or prove a uniformly bounded nef-big selector on those completions. For rank one, either a new birational boundedness construction or a uniform movable-volume construction would already suffice. For higher rank, full semiampleness still leaves the small-modification choice unresolved.
 
-[source]: https://github.com/ACACIA0047/research-cache/blob/3849a09b2b61bb6bf30c028093dedc8b27f6e213/problem/0056-calabi-yau-threefold-deformation-finiteness/attempt/20261027-contraction-and-flop-inertia/tangent-source-birational.md
-[spectrum]: https://github.com/ACACIA0047/research-cache/blob/3849a09b2b61bb6bf30c028093dedc8b27f6e213/problem/0056-calabi-yau-threefold-deformation-finiteness/attempt/20261027-contraction-and-flop-inertia/deformation-nef-spectrum.md
+[source]: https://github.com/ACACIA0047/research-atlas-cache/blob/3849a09b2b61bb6bf30c028093dedc8b27f6e213/problem/0056-calabi-yau-threefold-deformation-finiteness/attempt/20261027-contraction-and-flop-inertia/tangent-source-birational.md
+[spectrum]: https://github.com/ACACIA0047/research-atlas-cache/blob/3849a09b2b61bb6bf30c028093dedc8b27f6e213/problem/0056-calabi-yau-threefold-deformation-finiteness/attempt/20261027-contraction-and-flop-inertia/deformation-nef-spectrum.md
 [siu]: https://people.math.harvard.edu/~siu/siu_reprints/siu_hanoi_talk2001.pdf
 [kawamata]: https://arxiv.org/pdf/0704.1013
 [efgms]: https://arxiv.org/html/2507.00973v1#S8

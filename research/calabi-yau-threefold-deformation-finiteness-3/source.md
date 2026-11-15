@@ -11,7 +11,7 @@
 | [Log abundance in characteristic zero](input/openai/log-abundance/sections/introduction.tex) | 2026-09-24，`1581d4c` | 在论文的普通有效边界假设下采用丰沛性；不把任意 nef 实类改写为有效边界。 |
 | [Minimal models and Mori fibre spaces for generalized log canonical Q-pairs](input/openai/generalized-lc-minimal-models/sections/01-introduction.tex) | 2026-09-24，`1581d4c` | 保留有理固定 b-data 与其存在性量词；不据此断言任意 MMP 终止、统一步数或统一 Cartier 指标。 |
 | [前一单元状态](../calabi-yau-threefold-deformation-finiteness-2/status.md) | `a874b1c` | 保留最小整 nef-big 体积 \(\eta\) 的变形不变性及其与目标有限性的桥梁、已经完成的条件部门和失败机制。启动时该单元工作树与此固定提交无差异。 |
-| [research-cache 接续尝试](https://github.com/ACACIA0047/research-cache/blob/e2eebb6e4c082f76f1e357648eac7e90867335c5/problem/0056-calabi-yau-threefold-deformation-finiteness/attempt/20261028-remarked-lc-threshold/ATTEMPT.md) | `e2eebb6` | 已有实际 lc member、有限正阈值 sector 与受控 re-marking 结果；一般固定 seed 的最优 Chern cost 和跨双有理类覆盖仍未界定。由本机只读副本读取该固定提交。 |
+| [research-atlas-cache 接续尝试](https://github.com/ACACIA0047/research-atlas-cache/blob/e2eebb6e4c082f76f1e357648eac7e90867335c5/problem/0056-calabi-yau-threefold-deformation-finiteness/attempt/20261028-remarked-lc-threshold/ATTEMPT.md) | `e2eebb6` | 已有实际 lc member、有限正阈值 sector 与受控 re-marking 结果；一般固定 seed 的最优 Chern cost 和跨双有理类覆盖仍未界定。由本机只读副本读取该固定提交。 |
 
 三篇给定论文按 [input/README.md](input/README.md) 的权限直接采用。其他论文属于普通文献输入，其结论保留原始假设，不自动获得给定论文的权威性。
 

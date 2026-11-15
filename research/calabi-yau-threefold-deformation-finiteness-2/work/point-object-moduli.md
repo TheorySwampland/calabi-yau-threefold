@@ -231,6 +231,6 @@ The obstruction is measurable in the fixed target polarization: unbounded diviso
 
 The companion [determinant-polarization note](point-determinant-polarization.md) supplies a different sufficient stability criterion, using a specified determinant class and its numerical central-charge functional. The theorem here does not require that stronger semistability input. Conversely, neither criterion has been shown automatic for the retained kernel sector, and neither supplies a kernel on an arbitrary CY3.
 
-[source]: https://github.com/ACACIA0047/research-cache/blob/3849a09b2b61bb6bf30c028093dedc8b27f6e213/problem/0056-calabi-yau-threefold-deformation-finiteness/attempt/20261027-contraction-and-flop-inertia/tangent-source-birational.md
+[source]: https://github.com/ACACIA0047/research-atlas-cache/blob/3849a09b2b61bb6bf30c028093dedc8b27f6e213/problem/0056-calabi-yau-threefold-deformation-finiteness/attempt/20261027-contraction-and-flop-inertia/tangent-source-birational.md
 [generator]: ../../calabi-yau-threefold-deformation-finiteness/work/general-relative-generator-finiteness.md
 [simpson]: https://www.numdam.org/item/PMIHES_1994__79__47_0.pdf

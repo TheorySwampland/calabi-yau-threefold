@@ -208,7 +208,7 @@ $$
 
 where $G=\operatorname{Bl}_pX$ is the ordinary graph and $C'$ is the strict transform. The numerical inequalities in (12) are exactly $r-9\Delta\ge2$ and $V-\Delta>8\Delta$ for $\Delta=1$.
 
-The pinned [whole-fibre theorem, Section 7](https://github.com/ACACIA0047/research-cache/blob/e2eebb6e4c082f76f1e357648eac7e90867335c5/problem/0002-calabi-yau-threefold-hodge-bound/attempt/20261028-source-recovery-threshold/work/half-canonical-first-image-module.md) gives the full positive cycle budget
+The pinned [whole-fibre theorem, Section 7](https://github.com/ACACIA0047/research-atlas-cache/blob/e2eebb6e4c082f76f1e357648eac7e90867335c5/problem/0002-calabi-yau-threefold-hodge-bound/attempt/20261028-source-recovery-threshold/work/half-canonical-first-image-module.md) gives the full positive cycle budget
 
 $$
 \sum_i m_i H D_i\le1

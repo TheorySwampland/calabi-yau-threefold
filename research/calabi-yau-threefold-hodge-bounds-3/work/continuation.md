@@ -142,11 +142,11 @@ The fifth batch left questions about existence or replacement of the smooth seco
 
 ## Governing scope
 
-Read [ENTRY.md](../ENTRY.md) in full on resumption, as it requires. Work inside this unit and temporary directories. The preceding unit and the pinned research-cache attempt are read-only inputs. Do not read `AGENTS2.md` or modify `AGENTS.md`.
+Read [ENTRY.md](../ENTRY.md) in full on resumption, as it requires. Work inside this unit and temporary directories. The preceding unit and the pinned research-atlas-cache attempt are read-only inputs. Do not read `AGENTS2.md` or modify `AGENTS.md`.
 
 The target is the unrestricted uniform sum bound for the specified strict projective CY threefold class. The supplied semiampleness and MMP papers are accepted in their original hypotheses and quantifiers. Historical research deductions retain their pending-review status; do not spend a new batch independently auditing them. New general deductions, rather than isolated examples, are the priority.
 
-The unit baseline was `a5a5acb`; its first five batches were committed and synchronized as `75ab14b`, `358bd80`, `165f678`, `fcac848`, and `bdfb79b`. The referenced prior result is at `535f63b`; the local research-cache checkout was verified at `e2eebb6e4c082f76f1e357648eac7e90867335c5`. The sixth batch pursued raw normality, positive lifting, connected centres, exact canonical charge, and the actual incidence class. Its proof notes retain the actual hypotheses and inherited provenance.
+The unit baseline was `a5a5acb`; its first five batches were committed and synchronized as `75ab14b`, `358bd80`, `165f678`, `fcac848`, and `bdfb79b`. The referenced prior result is at `535f63b`; the local research-atlas-cache checkout was verified at `e2eebb6e4c082f76f1e357648eac7e90867335c5`. The sixth batch pursued raw normality, positive lifting, connected centres, exact canonical charge, and the actual incidence class. Its proof notes retain the actual hypotheses and inherited provenance.
 
 ## Current theorem
 

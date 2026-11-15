@@ -315,7 +315,7 @@ give smooth curve fibers for \(h\ne0\) and a node for \(h=0\). At the source ori
 
 All common-point objects are already bounded by the all-genus shared-curve theorem. Together with the [full-support degree completion criterion](point-object-moduli.md), the present results therefore narrow the noncommon source obstruction. They do not yet prove boundedness of every actual source point object or solve the original finiteness problem.
 
-[source]: https://github.com/ACACIA0047/research-cache/blob/3849a09b2b61bb6bf30c028093dedc8b27f6e213/problem/0056-calabi-yau-threefold-deformation-finiteness/attempt/20261027-contraction-and-flop-inertia/tangent-source-birational.md
+[source]: https://github.com/ACACIA0047/research-atlas-cache/blob/3849a09b2b61bb6bf30c028093dedc8b27f6e213/problem/0056-calabi-yau-threefold-deformation-finiteness/attempt/20261027-contraction-and-flop-inertia/tangent-source-birational.md
 [chevalley]: https://stacks.math.columbia.edu/tag/054K
 [dimension]: https://stacks.math.columbia.edu/tag/0D4I
 [connected]: https://stacks.math.columbia.edu/tag/0BUI

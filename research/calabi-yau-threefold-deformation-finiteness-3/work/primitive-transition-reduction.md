@@ -4,7 +4,7 @@ Date: 2026-11-01. Status: a global reduction and a proved local limitation; the 
 
 ## Starting point
 
-The predecessor [status](../../calabi-yau-threefold-deformation-finiteness-2/status.md), pinned at `a874b1c`, leaves the uniform bound for \(\eta(X)=\min\{L^3:L\text{ integral nef and big}\}\) unresolved. The [cache attempt](https://github.com/ACACIA0047/research-cache/blob/e2eebb6e4c082f76f1e357648eac7e90867335c5/problem/0056-calabi-yau-threefold-deformation-finiteness/attempt/20261028-remarked-lc-threshold/ATTEMPT.md), pinned at `e2eebb6`, controls fixed-seed sectors with bounded optimized Chern cost, but supplies neither that bound for every seed nor bounded representatives across all birational classes. These are inherited starting points, not re-audited claims.
+The predecessor [status](../../calabi-yau-threefold-deformation-finiteness-2/status.md), pinned at `a874b1c`, leaves the uniform bound for \(\eta(X)=\min\{L^3:L\text{ integral nef and big}\}\) unresolved. The [cache attempt](https://github.com/ACACIA0047/research-atlas-cache/blob/e2eebb6e4c082f76f1e357648eac7e90867335c5/problem/0056-calabi-yau-threefold-deformation-finiteness/attempt/20261028-remarked-lc-threshold/ATTEMPT.md), pinned at `e2eebb6`, controls fixed-seed sectors with bounded optimized Chern cost, but supplies neither that bound for every seed nor bounded representatives across all birational classes. These are inherited starting points, not re-audited claims.
 
 ## Global reduction
 

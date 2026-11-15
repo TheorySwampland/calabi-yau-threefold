@@ -263,5 +263,5 @@ The determinant construction supplies an actual big movable line bundle, a unifo
 
 The heart inequalities explain why replacing the missing statement by “take a standard common heart” can hide the same geometric difficulty. No universal common-heart membership, full semistability for (13), or sign control in (15) is proved here. The argument also retains the actual-kernel and bounded-parameter hypotheses and supplies no kernel-existence theorem for arbitrary CY threefolds.
 
-[source]: https://github.com/ACACIA0047/research-cache/blob/3849a09b2b61bb6bf30c028093dedc8b27f6e213/problem/0056-calabi-yau-threefold-deformation-finiteness/attempt/20261027-contraction-and-flop-inertia/tangent-source-birational.md
+[source]: https://github.com/ACACIA0047/research-atlas-cache/blob/3849a09b2b61bb6bf30c028093dedc8b27f6e213/problem/0056-calabi-yau-threefold-deformation-finiteness/attempt/20261027-contraction-and-flop-inertia/tangent-source-birational.md
 [bm]: https://webhomes.maths.ed.ac.uk/~abayer/projectivity.pdf

@@ -12,7 +12,7 @@ $$
 f:X\longrightarrow Z,\qquad H=f^*A,
 $$
 
-be an actual projective small crepant contraction to a normal projective terminal Gorenstein threefold, with $A$ ample Cartier. Assume $3A$ is very ample. This assumption is available in the finite-base selector branch by the pinned [cubic normality theorem](https://github.com/ACACIA0047/research-cache/blob/e2eebb6e4c082f76f1e357648eac7e90867335c5/problem/0002-calabi-yau-threefold-hodge-bound/attempt/20261028-source-recovery-threshold/work/cubic-normality-symbolic-defects.md), §2. Its no-Francia predecessor and precise provenance are recorded there. No universal cubic-embedding assertion for arbitrary $A$ is made.
+be an actual projective small crepant contraction to a normal projective terminal Gorenstein threefold, with $A$ ample Cartier. Assume $3A$ is very ample. This assumption is available in the finite-base selector branch by the pinned [cubic normality theorem](https://github.com/ACACIA0047/research-atlas-cache/blob/e2eebb6e4c082f76f1e357648eac7e90867335c5/problem/0002-calabi-yau-threefold-hodge-bound/attempt/20261028-source-recovery-threshold/work/cubic-normality-symbolic-defects.md), §2. Its no-Francia predecessor and precise provenance are recorded there. No universal cubic-embedding assertion for arbitrary $A$ is made.
 
 Let $C\subset X$ be a supplied smooth elliptic witness with
 

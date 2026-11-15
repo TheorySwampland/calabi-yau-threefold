@@ -108,7 +108,7 @@ F^+(r_EH)=F(H),\qquad c^+(r_EH)=c(H).
 
 The original polynomial value \(F(r_EH)\) should not be substituted for the left side of (9). It is generally different, and \(r_EH\) need not be nef on the original generic model.
 
-The retained [deformation-spectrum theorem](https://github.com/ACACIA0047/research-cache/blob/3849a09b2b61bb6bf30c028093dedc8b27f6e213/problem/0056-calabi-yau-threefold-deformation-finiteness/attempt/20261027-contraction-and-flop-inertia/deformation-nef-spectrum.md), Theorem A, then gives equality of the minimum \(\eta\), including nongeneric members of these smooth families. This uses that retained research result at its recorded evidence status.
+The retained [deformation-spectrum theorem](https://github.com/ACACIA0047/research-atlas-cache/blob/3849a09b2b61bb6bf30c028093dedc8b27f6e213/problem/0056-calabi-yau-threefold-deformation-finiteness/attempt/20261027-contraction-and-flop-inertia/deformation-nef-spectrum.md), Theorem A, then gives equality of the minimum \(\eta\), including nongeneric members of these smooth families. This uses that retained research result at its recorded evidence status.
 
 Finite words of such geometrically realized elementary transformations have no cumulative loss in \(\eta\). If the initial central sources form a bounded collection, their resulting smooth deformation saturation remains bounded. This closes that actual family-generated sector; it does not assert that every small flop on every threefold has this ancestry.
 

@@ -171,7 +171,7 @@ E\cdot C=-2\quad(A_1),\qquad E\cdot C=-1\quad(A_2).
 \tag{13}
 \]
 
-The generic \(A_2\) possibility with an irreducible but locally reducible \(E\) is explicitly recorded in [Wilson's 1993 erratum, first page](https://gdz.sub.uni-goettingen.de/fulltext/PPN356556735_0114/00000237?_format=xml). The generic ruling degrees are also retained in the pinned [type-III conductor analysis, §The generic conic and the Stein base](https://github.com/ACACIA0047/research-cache/blob/3849a09b2b61bb6bf30c028093dedc8b27f6e213/problem/0056-calabi-yau-threefold-deformation-finiteness/attempt/20261027-contraction-and-flop-inertia/type-iii-conductor.md). The generic argument permits singularities elsewhere on the image curve and nonnormality of \(E\); it does not restore an unrestricted bound for \(c_2(X)E\).
+The generic \(A_2\) possibility with an irreducible but locally reducible \(E\) is explicitly recorded in [Wilson's 1993 erratum, first page](https://gdz.sub.uni-goettingen.de/fulltext/PPN356556735_0114/00000237?_format=xml). The generic ruling degrees are also retained in the pinned [type-III conductor analysis, §The generic conic and the Stein base](https://github.com/ACACIA0047/research-atlas-cache/blob/3849a09b2b61bb6bf30c028093dedc8b27f6e213/problem/0056-calabi-yau-threefold-deformation-finiteness/attempt/20261027-contraction-and-flop-inertia/type-iii-conductor.md). The generic argument permits singularities elsewhere on the image curve and nonnormality of \(E\); it does not restore an unrestricted bound for \(c_2(X)E\).
 
 Because \(C\) is an actual integral curve, its functional on the Cartier lattice is \(m\ell\) for an integer \(m\ge1\). Equation (13) gives \(m\delta\in\{1,2\}\), proving (12). No primitivity of the curve class is assumed.
 

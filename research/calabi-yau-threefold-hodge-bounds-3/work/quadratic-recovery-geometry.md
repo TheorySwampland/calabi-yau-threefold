@@ -255,7 +255,7 @@ $$
 \boxed{r-9\Delta\ge2,\qquad d>8\Delta.}
 $$
 
-These are exactly the hypotheses of Theorem 3.1 and Section 4 of `work/jet-nef-effective-stabilization.md`, linked by the [pinned source-recovery result](https://github.com/ACACIA0047/research-cache/blob/e2eebb6e4c082f76f1e357648eac7e90867335c5/problem/0002-calabi-yau-threefold-hodge-bound/attempt/20261028-source-recovery-threshold/output/result.md). In this scope the adopted statements are
+These are exactly the hypotheses of Theorem 3.1 and Section 4 of `work/jet-nef-effective-stabilization.md`, linked by the [pinned source-recovery result](https://github.com/ACACIA0047/research-atlas-cache/blob/e2eebb6e4c082f76f1e357648eac7e90867335c5/problem/0002-calabi-yau-threefold-hodge-bound/attempt/20261028-source-recovery-threshold/output/result.md). In this scope the adopted statements are
 
 $$
 h^1(Z_{\mathrm{res}},nM)\le\Delta\quad(n\ge1),\qquad
@@ -400,7 +400,7 @@ This is a statement about the complete source multiplication $R_2^2\to R_4$. It 
 
 ## Generation of the complete even source ring
 
-Retain the inherited basepoint-freeness of $2H$ in this branch, with its stated internal free-double dependency. This input is recorded in `work/finite-base-cubic-recovery.md`, Sections 1–2, linked by the [pinned source-recovery result](https://github.com/ACACIA0047/research-cache/blob/e2eebb6e4c082f76f1e357648eac7e90867335c5/problem/0002-calabi-yau-threefold-hodge-bound/attempt/20261028-source-recovery-threshold/output/result.md).
+Retain the inherited basepoint-freeness of $2H$ in this branch, with its stated internal free-double dependency. This input is recorded in `work/finite-base-cubic-recovery.md`, Sections 1–2, linked by the [pinned source-recovery result](https://github.com/ACACIA0047/research-atlas-cache/blob/e2eebb6e4c082f76f1e357648eac7e90867335c5/problem/0002-calabi-yau-threefold-hodge-bound/attempt/20261028-source-recovery-threshold/output/result.md).
 
 Let
 
