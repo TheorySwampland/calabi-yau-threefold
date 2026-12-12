@@ -1,0 +1,176 @@
+\section{Differentiation on the two factors}\label{prod}
+
+Keep the rational polarization of Lemma~\ref{selectorlemma} and the unperturbed coefficients $a,b$ and $t=1/4$ of Lemma~\ref{initial}.
+We use the diagonal system of OpenAI \cite{slc} in two steps.
+Differentiating tangentially to the diagonal controls the initial forms over prime surfaces.
+Differentiating independently on the factors then controls the base locus in every fibre of either projection.
+Both steps increase the two polarization coefficients by bounded amounts.
+
+\subsection{Simultaneous differentiation}
+
+At each point where the morphism of $|\ell L|$ is immersive, the global sections of $T_{X}(4\ell L)$ span the fibre.
+Indeed, choose sections $s_{0},s_{1},s_{2},s_{3}$ of $\ell L$ with $s_{0}$ nonvanishing there and the differentials of $f_{i}=s_{i}/s_{0}$ independent.
+The twisted two-forms $s_{0}^{4}\,df_{i}\wedge df_{j}$ are regular everywhere, and contraction with a volume form identifies vector fields with two-forms.
+For any line bundle $N$ the symbol sequence for differential operators of order at most one is
+\[
+ 0\longrightarrow\OO_{X}(4\ell L)\longrightarrow
+ \mathcal{D}^{1}(N,N)\otimes\OO_{X}(4\ell L)
+ \longrightarrow T_{X}(4\ell L)\longrightarrow 0 .
+\]
+Since $L$ is big and nef and $K_{X}\simeq\OO_{X}$, Kawamata--Viehweg vanishing gives $H^{1}(X,\OO_{X}(4\ell L))=0$.
+Thus every global symbol lifts to an operator from $N$ to $N(4\ell L)$, also when $N$ is the output bundle of a preceding step.
+The order-zero operators are multiplications by sections of $4\ell L$.
+
+\begin{lemma}\label{symbol}
+For a fixed rational $D>96\ell(a+b)$ the stable base locus on $P$ of
+\[
+ (a+D)h_{1}+(b+D)h_{2}-tE
+\]
+has no component dominating both copies of $X$ and contains no entire $E|_{S}$ for any prime surface $S\subset X$.
+\end{lemma}
+
+\begin{proof}
+By Lemma~\ref{initial}, some section in a divisible degree $m$ is nonzero at the generic point of $E$ after subtraction of $jE$, where $j=mt$.
+Its initial form along the diagonal is a nonzero section
+\[
+ u\in H^{0}\bigl(X,\Sym^{j}\Omega_{X}^{1}\otimes\OO_{X}(m(a+b)h)\bigr).
+\]
+Fix $S$ and let $k$ be the order of $u$ at its generic point.
+Dividing out $kS$ gives an inclusion $\OO_{X}(kS-m(a+b)h)\hookrightarrow\Sym^{j}\Omega_{X}^{1}$.
+The latter bundle is semistable of slope zero for $h$, since the Ricci-flat metric \cite{yau} induces a Hermitian--Einstein metric on each symmetric power.
+By \eqref{surface} we obtain
+\[
+ k h^{2}S\le m(a+b)h^{3},\qquad k\le 24m(a+b)/q .
+\]
+
+Choose $s_{0}$ as above at a general point of $S$ and a twisted symbol $s_{0}^{4}V$ with $V$ transverse to $S$ there.
+At each step lift this symbol separately on the current line bundles of the two factors, obtaining operators $Q_{1},Q_{2}$.
+Apply
+\[
+ Q_{1}\boxtimes s_{0}^{4}+s_{0}^{4}\boxtimes Q_{2},
+\]
+where $s_{0}^{4}$ acts by multiplication.
+In the frame given by $s_{0}^{4}$ on each side, the vector field is $(V(x_{1}),V(x_{2}))$.
+The normal component of the symbol along the diagonal vanishes on this chart, hence everywhere by regularity.
+The Leibniz rule then shows that the operator preserves every power of the diagonal ideal.
+On the degree-$j$ graded piece it differentiates scalar coefficients by $V$ and acts on the local frame by a regular matrix.
+For a local equation $z$ of $S$, a coefficient vector $z^{r}u_{0}$ of positive order $r$ thus becomes
+\[
+ z^{r-1}\bigl(rV(z)u_{0}+z u_{1}\bigr)
+\]
+with $u_{1}$ regular.
+Transversality and characteristic zero show that the order drops by exactly one.
+After $k$ steps the initial form is nonzero generically on $S$.
+
+On either factor the extra twist is $4k\ell L$.
+The difference
+\[
+ mD h-4k\ell L=(mD-4k\ell q)h+4k\ell(qh-L)
+\]
+is ample.
+Raise the section to a suitable power and multiply on each side by a section of the corresponding free multiple of the difference, nonvanishing generically on $S$.
+The resulting section on $P$ is nonzero at the generic point of $E|_{S}$.
+The operators and the degree may depend on $S$, while $D$ is fixed.
+Multiplying the original sections by free multiples of $D(h_{1}+h_{2})$ also preserves the first base locus condition.
+Finally one divisible degree realizes the enlarged stable base locus, by Noetherianity applied to the descending base loci along factorial multiples.
+\end{proof}
+
+\subsection{Independent differentiation}
+
+In a degree $m$ realizing this stable base locus take the span of all products of ten sections, keeping the denominator $m$.
+On the original product this gives
+\[
+ \mathcal{V}_{0}\subset H^{0}(X,ma_{1}h)\otimes H^{0}(X,ma_{2}h),
+ \qquad (a_{1},a_{2})=10(a+D,b+D).
+\]
+The order along the diagonal is $j=m\tau$ with $\tau=10t=5/2$.
+After subtracting $jE$ on $P$ the base locus is unchanged, since tenth powers are among these products.
+Taking further products and increasing $m$ proportionally preserves these conditions.
+
+Choose rational numbers $\kappa_{i}$ and define $s$ by
+\[
+ \frac{24a_{i}}{q}<\kappa_{i}<\frac{36a_{i}}{q},
+ \qquad \kappa_{1}+\kappa_{2}<\frac{1}{4},
+ \qquad 2+s=\tau-\kappa_{1}-\kappa_{2}.
+\]
+This is possible for large $q$, and $1/4<s<1/2$.
+Fix rational $a'_{i}>a_{i}+144\ell a_{i}$.
+The difference $(a'_{i}-a_{i})h-4\ell\kappa_{i}L$ is ample by the same nef comparison as above.
+Increase $m$ so that $k_{i}=m\kappa_{i}$ are integers and the $m$-th multiples of the differences are generated.
+In factor $i$ compose $k_{i}$ operators of order at most one, each adding $4\ell L$, and multiply by any section of the remaining difference in degree $m$.
+Let $\mathcal{P}_{i}$ be the span of these maps from $H^{0}(X,ma_{i}h)$ to $H^{0}(X,ma'_{i}h)$, and set
+\[
+ \mathcal{V}'=\operatorname{span}\{(P_{1}\otimes P_{2})v\mid
+ P_{i}\in\mathcal{P}_{i},\ v\in\mathcal{V}_{0}\}.
+\]
+We record three properties.
+
+\begin{enumerate}
+\item For every nonzero $v\in H^{0}(X,ma_{i}h)$, the system $\mathcal{P}_{i}v$ has no fixed prime divisor.
+Indeed the order $b_{S}$ of $v$ along any prime surface $S$ satisfies
+\[
+ b_{S}\le\frac{ma_{i}h^{3}}{h^{2}S}\le\frac{24ma_{i}}{q}<k_{i}.
+\]
+Use $b_{S}$ transverse derivatives and fill the remaining steps by multiplications nonvanishing generically on $S$.
+
+\item The order of $\mathcal{V}'$ along the diagonal is at least $m(2+s)$, since each derivative lowers order by at most one.
+Away from the diagonal all former points of generation are retained by multiplication.
+Suppose the morphism of $|\ell L|$ is immersive at $x$ and an initial form $u$ of degree $j$ is nonzero in the direction $[v]\in\PP(T_{x}X)$.
+In each factor choose the successive symbols to have value $v$ at $x$ in local frames, and the final multipliers to be nonzero at $x$.
+Write $z_{1},z_{2}$ for the same local coordinates on the two copies of $X$ and use $z_{1}-z_{2}$ as normal coordinates.
+Up to the nonzero factors from frames and multipliers, the new degree-$m(2+s)$ form evaluated at $v$ equals
+\[
+ (-1)^{k_{2}}\frac{j!}{(j-k_{1}-k_{2})!}\,u(v).
+\]
+Only terms with all $k_{1}+k_{2}$ derivatives acting normally on the initial polynomial contribute in this degree.
+Thus after subtraction of $m(2+s)E$ the system generates on the entire exceptional plane over a general $x$ and at the generic point of each $E|_{S}$, by Lemma~\ref{symbol}.
+Indeed the old base on $E$ has proper image in the diagonal by the first assertion of that lemma.
+In particular the generic diagonal order is exactly $m(2+s)$.
+
+\item Let $W_{1},W_{2}$ be the smallest subspaces with $\mathcal{V}_{0}\subseteq W_{1}\otimes W_{2}$.
+Each is the span of all contractions against linear forms on the opposite factor.
+The corresponding spaces for $\mathcal{V}'$ are
+\[
+ W'_{i}=\mathcal{P}_{i}W_{i}.
+\]
+The inclusion from left to right follows by contraction.
+For the reverse inclusion take all order-zero choices on the opposite factor with nonzero multipliers.
+This gives an injection, so any linear form on the source extends from the image to the whole target.
+In particular each $W'_{i}$ has no fixed prime divisor by the first property.
+\end{enumerate}
+
+\subsection{The residual base locus}
+
+Principalize the base ideals of $W'_{i}$ by projective birational morphisms $\rho_{i}\colon U_{i}\to X$ from smooth projective threefolds.
+Use blowups of smooth centres over the base loci so that the exceptional divisors have simple normal crossings \cite[Theorem~1.0.1]{wlod}.
+Write $R_{i}$ for the exceptional set, so $\dim\rho_{i}(R_{i})\le 1$.
+Put $h_{i}=\rho_{i}^{*}h$ and let $mB_{i}$ be the fixed divisor of the pulled-back system.
+It is effective and exceptional, and after dividing it out the sections generate $mM_{i}$, where
+\[
+ M_{i}=a'_{i}h_{i}-B_{i}.
+\]
+On $U=U_{1}\times U_{2}$ let $\mathcal{V}$ be the system of class $m(M_{1}+M_{2})$ obtained from $\mathcal{V}'$ by removing both fixed divisors, and let $\mathcal{Z}$ be its base scheme.
+Both modifications are isomorphisms at the generic point of every prime surface of $X$.
+Thus the order and generation statements on the diagonal from the second property still hold on the common isomorphism open.
+
+For \emph{every} $y'\in U_{2}$, including points on $R_{2}$, one has
+\begin{equation}\label{fibrebnd}
+ \dim\{x'\in U_{1}\setminus R_{1}\mid (x',y')\in \mathcal{Z}\}\le 1 .
+\end{equation}
+To prove this, first modify the second factor alone and fix a closed point $y'$.
+Division by the fixed section of $mB_{2}$ and evaluation at $y'$ give, in a local frame, a nonzero functional on $W'_{2}$ by generation of $mM_{2}$.
+For some $v\in\mathcal{V}_{0}$ and $P_{2}\in\mathcal{P}_{2}$ this functional applied to $(1\otimes P_{2})v$ gives a nonzero section of $ma_{1}h$.
+Otherwise it would annihilate all contractions spanning $\mathcal{P}_{2}W_{2}=W'_{2}$.
+All first operators remain available, so by the first property the base on the original first $X$ at $y'$ has dimension at most one.
+This base scheme on $X\times U_{2}$ is proper over $U_{2}$, so upper semicontinuity of fibre dimension extends the bound to every geometric fibre.
+Since the first modification is an isomorphism away from $R_{1}$, the stronger bound on the original factor implies \eqref{fibrebnd}.
+Both assertions hold with the factors interchanged.
+
+Consider a component of $\mathcal{Z}$ dominating the first $X$ and lying generically off the original diagonal.
+Its second image in $X$ is proper by the second property and Lemma~\ref{symbol}.
+Its second image in $U_{2}$ is therefore proper as well.
+The component is generically outside $R_{1}$ in the first factor, so \eqref{fibrebnd} forces its dimension to be three and its second image to be a surface $G\subset U_{2}$.
+More generally a component of dimension at least four generically outside $R_{1}$ would dominate $U_{2}$ by \eqref{fibrebnd}, hence be generically outside $R_{2}$ and dominate $U_{1}$ as well.
+This is impossible since the diagonal over the common isomorphism open has dimension three and no off-diagonal component dominates both sides.
+By symmetry every component of dimension at least four lies in $R_{1}\times R_{2}$, so is a product of two exceptional surfaces.
+In particular $\mathcal{V}$ has no fixed divisor.

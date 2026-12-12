@@ -1,0 +1,137 @@
+\section{Picard 数与 Hodge 数之和}\label{last}
+
+\begin{proof}[定理~\ref{main} 的证明（续）]
+回到第~\ref{selector} 节中满足 $\rho(X)\to\infty$ 的序列。
+此时 $q\to\infty$，故去掉有限项后便可应用引理~\ref{geom} 的构造。
+取 \eqref{shape} 中的类 $D,A_{i}$，并按第~\ref{estimate} 节归一化 $h$。
+空间 $U_{0}$ 的维数为 $r\ge\rho(X)-3$，因而可以假设 $r>0$。
+取 $U_{0}$ 的一组标准正交基 $e_{1},\ldots,e_{r}$，记
+\[
+ P_{ij}=f_{i}^{*}(h e_{j}),\qquad
+ \alpha_{ij}=\alpha_{i}(e_{j}),\qquad
+ B_{i}=\big(b_{i}(e_{j},e_{k})\big)_{j,k=1}^{r}.
+\]
+这里的提升和矩阵均相对于伸长前的 $A_{i}$ 定义。
+特别地，\eqref{lift} 给出 $cI\le B_{i}\le CI$，其中常数是绝对的。
+
+\paragraph{检验类。}
+对 $R\ge1$，令
+\begin{equation}\label{test}
+ \begin{aligned}
+ \omega_{R}&=D+RA_{1},\qquad \lambda=(1+R)^{-1},\\
+ v_{R}&=\frac{1}{r}\sum_{j=1}^{r}
+     \big(P_{1j}\alpha_{2j}-\lambda\alpha_{1j}P_{2j}\big)
+     \ \in H^{3,3}(Y,\R).
+ \end{aligned}
+\end{equation}
+因为 $A_{i}\alpha_{ij}=P_{ij}$ 且 $A_{i}P_{ij}=0$，所以 $((1+R)A_{1}+A_{2})v_{R}$ 中仅存的两个交叉项相消。
+在 $v_{R}^{2}$ 中，两个纯平方项由各因子上的次数而消失。
+交叉项给出
+\[
+ \int_{Y}v_{R}^{2}=-\frac{2\lambda}{r^{2}}\tr(B_{1}B_{2}),
+ \qquad
+ \left|\int_{Y}v_{R}^{2}\right|\le \frac{2C^{2}}{r}.
+\]
+此界只用算子范数的上界，无需两矩阵同时对角化。
+
+令 $\widetilde{\Delta}$ 为公共对角线在 $X_{1}\times X_{2}$ 中的闭包的解消。
+每个投影 $\widetilde{\Delta}\to X_{i}$ 都是双有理的。
+到 $X$ 的两个映射在其上相同。
+各 $P_{ij}$ 均来自 $X$，因而每个加项都可以推到承载其 $\alpha$ 类的因子。
+所以定义 $v_{R}$ 的类在 $\widetilde{\Delta}$ 上的积分为
+\begin{equation}\label{kappa}
+ \kappa_{R}=\frac{-\tr(B_{2})+\lambda\tr(B_{1})}{r}.
+\end{equation}
+取 $R_{0}\ge1$ 使 $C/(1+R_{0})\le c/2$。
+对所有 $R\ge R_{0}$ 均有 $\kappa_{R}\le-c_{0}$，其中 $c_{0}=c/2$，且 $|\kappa_{R}|\le 2C$。
+在 $\widetilde{\Delta}$ 上，$h^{3}$ 的拉回的积分为一。
+由于顶次上同调为一维，解消从 $F$ 到 $\widetilde{\Delta}$ 的映射后再推到 $Y$，即得
+\begin{equation}\label{diagonalclass}
+ Fv_{R}=\kappa_{R}Fh_{1}^{3},\qquad
+ h_{1}^{3}=\frac{A_{1}^{3}}{\int_{X_{1}}A_{1}^{3}} .
+\end{equation}
+
+\paragraph{两种衰减。}
+用 $(1+R)A_{1}$ 和 $A_{2}$ 应用引理~\ref{error}。
+公共核 $U_{0}$ 及其内积保持不变。
+第一侧的提升变为 $\lambda\alpha_{1}$。
+按两种因子顺序各用一次该引理，得到
+\begin{equation}\label{err}
+ \norm{Zv_{R}}_{\omega_{R}}\le C_{R}r^{-1/2}.
+\end{equation}
+对每个固定的 $R$，常数 $C_{R}$ 与 $X$ 无关。
+由 \eqref{shape} 和 \eqref{diagonalclass}，
+\[
+ \omega_{R}v_{R}=-t\kappa_{R}Fh_{1}^{3}-Zv_{R}.
+\]
+对第一项，以 $A_{1}$ 为基底上的形式，应用 OpenAI \cite[第 4 节]{slc} 的纤维估计 \eqref{plane}。
+它的体积有上界和正下界。
+第一坐标投影的一般纤维是 $X_{2}$ 在一点的吹起。
+其上有 $D_{x}=A_{2}-tF_{x}$，其中省略了拉回符号，故
+\[
+ F_{x}^{2}D_{x}=-t,\qquad F_{x}D_{x}^{2}=t^{2},\qquad
+ D_{x}^{3}\ge 2^{-3}\int_{X_{2}}A_{2}^{3}\ge c'.
+\]
+下界来自 \eqref{shape} 中的形式比较。
+特别地，$\norm{Fh_{1}^{3}}_{\omega_{R}}\le CR^{-3/2}$，且 $C$ 与 $R$ 无关。
+再由中间次数的估计 \eqref{middlelin} 得
+\begin{equation}\label{lastnorm}
+ \norm{v_{R}}_{\omega_{R}}\le CR^{-3/2}+C_{R}r^{-1/2}.
+\end{equation}
+
+\paragraph{固定的交数。}
+此处所需的消项为
+\begin{equation}\label{cancel}
+ \int_{Y} A_{1}v_{R}D^{2}=0 .
+\end{equation}
+事实上，$A_{1}v_{R}=-\lambda\sum_{j}P_{1j}P_{2j}/r$。
+在 $g_{*}D^{2}-(A_{1}+A_{2})^{2}$ 中只可能出现四维中心。
+由引理~\ref{geom}，每个这样的中心都是两个例外曲面的积。
+相应曲面在 $X$ 中的像至多一维，故每个 $P_{ij}$ 在该曲面上的限制为零。
+对 $(A_{1}+A_{2})^{2}$ 一项，只需用各因子上的次数及 $A_{i}P_{ij}=0$。
+这就证明了 \eqref{cancel}，尽管 $A_{1}v_{R}$ 本身未必为零。
+
+将 $\omega_{R}v_{R}$ 与 $D^{2}$ 相交。
+纤维上的计算给出 $\int_{Y} Fh_{1}^{3}D^{2}=t^{2}$。
+对固定的 $R$，与 $\omega_{R}$ 的逐点比较和体积上界给出 $\norm{D^{2}}_{\omega_{R}}\le C_{R}$。
+因此 \eqref{err} 和 \eqref{cancel} 给出
+\[
+ \left|\int_{Y}v_{R}D^{3}+t^{3}\kappa_{R}\right|\le C_{R}r^{-1/2}.
+\]
+在每个模型上，类
+\[
+ z=D^{3}-\frac{\int_{Y} A_{1}^{3} D^{3}}{\int_{Y} A_{1}^{3} A_{2}^{3}}A_{2}^{3}
+\]
+均与 $R$ 无关。
+有 $A_{1}^{3}z=0$ 且 $\int_{Y}v_{R}A_{2}^{3}=0$。
+分母是两个因子体积之积。
+分子及 $D^{3},A_{2}^{3}$ 的 $\omega_{1}$ 范数由逐点比较和 $R=1$ 时的体积上界控制。
+故 $\norm{z}_{\omega_{1}}\le C$。
+拉回到 $Y$ 上的形式 $A_{1}$ 的逐点秩至多为三。
+由引理~\ref{stretch}、\eqref{lastnorm} 和杯积的 Cauchy--Schwarz 不等式，对所有 $R\ge R_{0}$ 有
+\begin{equation}\label{close}
+ \begin{aligned}
+ 4^{-3}c_{0}
+ &\le C_{R}r^{-1/2}+\left|\int_{Y}v_{R}z\right|\\
+ &\le C_{R}r^{-1/2}
+    +\big(CR^{-3/2}+C_{R}r^{-1/2}\big)R^{65/44}.
+ \end{aligned}
+\end{equation}
+这里 $t$ 可以随模型而变，但总有 $t\ge1/4$。
+由于 $65/44-3/2=-1/44$，先固定一个足够大的 $R\ge R_{0}$，使 $CR^{-1/44}<4^{-3}c_{0}/2$。
+保持这个 $R$ 不变，当 $r\to\infty$ 时，右端其余各项均趋于零。
+这与 \eqref{close} 矛盾，故 $\rho(X)$ 有绝对上界 $B_{2}$。
+再由引理~\ref{bthree} 和 \eqref{betti}，可取
+\[
+ B=\left\lceil B_{2}+\frac{B_{3}-2}{2}\right\rceil .
+\]
+\end{proof}
+
+\paragraph{范围与来源。}
+结论限于 Hodge 数值数据。
+论证没有给出具体最优常数，也没有对拓扑型或变形型作分类。
+证明采用了 OpenAI \cite{upi} 的无穷小邻域计数思想，并将其 Hodge 范数与对角线论证 \cite{slc} 专门化。
+本研究前期已发展了最小体积方法、消失阶传递、素除子限制、多点估计和非常一般变形的论证。
+本文过渡到 Picard 数所依靠的是关联簇估计、两个因子的分别改造和最终模型上的混合估计。
+这一步所特有的各段证明均已在上文给出。
+全文作为候选证明供审阅，不作优先权或形式化验证的声明。

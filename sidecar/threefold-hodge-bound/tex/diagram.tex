@@ -1,0 +1,13 @@
+\usepackage{tikz-cd}
+\newcommand{\modelSquare}{%
+  \begin{tikzcd}[ampersand replacement=\&,column sep=3.7em,row sep=2.1em]
+   Y \arrow[r,"g"] \arrow[d,"p"'] \& X_{1}\times X_{2} \arrow[d,"f_{1}\times f_{2}"]\\
+   P \arrow[r,"\pi"'] \& X^{2}
+  \end{tikzcd}}
+\newcommand{\fibreComparison}{%
+  \begin{tikzcd}[ampersand replacement=\&,column sep=4em,row sep=2.6em]
+   T'_{\bar{\eta}} \arrow[d,"\psi_{\bar{\eta}}"'] \arrow[dr] \&
+   R \arrow[l,"a"'] \arrow[d,"c" description] \arrow[r,"b"] \&
+   \widehat{X}_{2} \arrow[dl,"\widehat{r}_{2}" description] \arrow[d,"\widehat{\phi}_{2}"]\\
+   V_{\bar{\eta}} \& \widehat{U}_{2} \& \widehat{V}_{2}
+  \end{tikzcd}}

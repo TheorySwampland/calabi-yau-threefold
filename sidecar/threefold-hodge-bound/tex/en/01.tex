@@ -1,0 +1,105 @@
+\section{The uniform bound}\label{intro}
+
+The question is whether the Hodge diamonds of projective Calabi--Yau threefolds range over a finite set.
+We work over $\C$ and write $h^{p,q}(X)=\dim_{\C}H^{q}(X,\Omega_{X}^{p})$.
+Throughout, a Calabi--Yau threefold is a smooth connected projective threefold $X$ satisfying
+\begin{equation}\label{class}
+ K_{X}\simeq\OO_{X},\qquad H^{1}(X,\OO_{X})=H^{2}(X,\OO_{X})=0 .
+\end{equation}
+These hypotheses allow a nontrivial fundamental group.
+The statement we address is Problem 2 of the Theoretical Physics Research Atlas \cite{atlas}.
+
+\begin{theorem}[Proposed uniform bound]\label{main}
+There exists an integer $B\ge 0$ such that every $X$ in \eqref{class} satisfies
+\[
+ h^{1,1}(X)+h^{2,1}(X)\le B .
+\]
+\end{theorem}
+
+No polarization, degree bound or fibration is part of the data.
+Only the two entries displayed in the theorem are undetermined by \eqref{class}, Hodge symmetry and Serre duality.
+In fact
+\begin{equation}\label{betti}
+ h^{1,1}(X)=\rho(X)=b_{2}(X),\qquad b_{3}(X)=2+2h^{2,1}(X).
+\end{equation}
+Indeed $H^{2}(X,\C)$ has pure type $(1,1)$, so the Lefschetz theorem on $(1,1)$-classes identifies the Picard number with $b_{2}$.
+Connectedness and triviality of $K_{X}$ give $h^{3,0}(X)=1$.
+We will bound the two Betti numbers separately.
+
+\subsection{Reduction and comparison}
+
+A fibration is a surjective morphism with connected fibres onto a normal projective curve or surface.
+We call $X$ \emph{nonfibred} if no smooth projective model obtained from $X$ by a sequence of flops admits a fibration.
+The empty sequence is allowed.
+In the complementary case Engel, Filipazzi, Greer, Mauri and Svaldi \cite[Definition~2.1 (CY), Corollaries~1.2 and~8.3]{ef} give boundedness of the fibred models.
+Their condition on differential forms follows from \eqref{class} by Hodge symmetry and is preserved on smooth birational models.
+The canonical form remains nowhere zero under a flop, which is an isomorphism in codimension one.
+
+For clarity, boundedness here means occurrence among the fibres of a projective family over a base of finite type.
+Stratify the base into finitely many locally closed subsets over which the family is flat, and take the open locus of smooth fibres on each stratum.
+This is open by properness and the fibrewise criterion for smoothness.
+Smooth proper base change bounds the Betti numbers there, since the strata have only finitely many connected components.
+Batyrev's birational invariance theorem \cite{bat} carries these bounds back to $X$.
+This reduction will be used both on the original variety and, separately, on a deformation.
+
+Two distinctions are important in the remaining case.
+Xu \cite[Theorem~1.3]{xu} gives an absolute Picard bound for nonfibred threefolds with finitely many \emph{marked} nef chambers.
+The markings identify divisor spaces by strict transform, so even isomorphic models can give different chambers.
+We impose no finiteness condition on the chambers.
+For a very ample polarization of degree $d$, Kanazawa \cite[Theorem~5.10]{kan} bounds $h^{1,1}-h^{2,1}$ in terms of $d$.
+The degree is still a parameter, and a difference can stay small even if both summands grow.
+Filipazzi and F.~Xu \cite[\S 1.1.1, Theorem~1.2]{fx} obtain an integrality result for the Hodge bundle of certain fibrations without assuming a bound on the middle Betti number of the threefold fibre.
+
+\subsection{Why the two ranks require different arguments}
+
+Let $T(X)$ be the smallest rational Hodge substructure of $H^{3}(X,\Q)$ whose complexification contains the volume form.
+Every morphism from a smooth projective variety to $X$ with image of dimension less than three kills $T(X)$ under pullback, since its kernel is a rational Hodge substructure containing the volume form.
+This observation lies at the heart of OpenAI's diagonal estimate \cite[Lemmas~3.1, 3.2 and~4.1]{slc}.
+On a very general fibre of the full deformation the volume form generates the whole rational Hodge structure.
+Thus local positivity on that deformation can be converted into a middle Betti bound.
+
+Section~\ref{pos} supplies the local input.
+Two estimates on a single family of curves give
+\[
+ \epsilon(H;x)\ \ge\ \tfrac{1}{6}(H^{3})^{1/3}
+\]
+for every big and nef Cartier divisor $H$ on a nonfibred $X$ at a very general point $x$.
+One estimate adapts the infinitesimal neighbourhood count in OpenAI \cite[\S 6.4, (6.14)]{upi}.
+Section~\ref{middle} gives the smooth threefold specialization of the diagonal argument, including the metric estimate and the comparison of ample models.
+We do not use the general rank theorem \cite[Theorem~5.1]{slc}.
+Its hypothesis on resolutions of lower-dimensional rational images is separate from our condition on flop models.
+
+For $H^{2}$ the restriction to a surface may be nonzero.
+The same exceptional terms that disappear in the middle-degree argument must now be estimated.
+In Sections~\ref{selector}--\ref{multi} a movable linear system of minimum volume controls even rigid prime surfaces and allows differentiation in the two factors of $X\times X$.
+An incidence calculation bounds the order at residual base points on either geometric generic projection fibre.
+Section~\ref{models} uses this bound in an adjoint construction that leaves only the diagonal exceptional divisor dominant over either factor.
+It is essential to have this property on the final model.
+
+Sections~\ref{mixed} and~\ref{estimate} bound the remaining terms together.
+Grouping them by their surface images converts a sum over exceptional primes into an orthogonal projection estimate on the image of a space of dimension $r\ge\rho(X)-3$.
+After division by $r$ the error is $O_{R}(r^{-1/2})$ at each fixed stretching parameter $R$.
+The diagonal term has a nonzero intersection bounded away from zero, while its norm decays fast enough in $R$ to give a contradiction in Section~\ref{last}.
+This Picard argument uses the initial linear system and the norm estimates from Section~\ref{middle}, independently of the bound for $b_{3}$.
+
+\paragraph{Convention.}
+We omit pullback symbols when the map is specified by the factors.
+Products in top degree denote integrals whenever a number is required.
+We use rational linear equivalence for comparisons of rational divisors and compatible representatives for fixed parts.
+A sufficiently divisible degree may depend on the individual model.
+The stable base locus of a rational divisor is the intersection of the base loci of all its positive integral multiples that are Cartier.
+A very general point avoids a countable union of proper closed subsets.
+The positive constants $c,C$ may change at successive occurrences and are absolute unless additional dependence is indicated.
+
+For a nef class $H$ and a smooth point $x$, write
+\[
+ \epsilon(H;x)=\inf_{C\ni x}\frac{H\cdot C}{\operatorname{mult}_{x}C},
+\]
+where $C$ ranges over integral curves.
+Equivalently, on the blowup of $x$ it is the largest real $t$ such that $\pi^{*}H-tE_{x}$ is nef.
+For several distinct points we use the same threshold with the sum of their exceptional divisors.
+
+For a prime divisor $J$ on a smooth model $\mu\colon W\to X$ over a smooth $X$, our log discrepancy is $A_{X}(J)=1+\ord_{J}(K_{W}-\mu^{*}K_{X})$.
+For an ideal $I$ with exponent $u>0$, the Kawamata log terminal (klt) condition near $x$ is $u\ord_{J}(I)<A_{X}(J)$ for every such $J$ whose centre contains $x$.
+The supremum of allowed exponents is $\lct_{x}(I)$.
+For a boundary we subtract its order from the log discrepancy in the same way.

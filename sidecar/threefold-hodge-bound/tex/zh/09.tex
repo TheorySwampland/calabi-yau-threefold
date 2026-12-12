@@ -1,0 +1,264 @@
+\section{像为真子集时的贡献}\label{estimate}
+
+在第~\ref{middle}~节所用的 OpenAI 对角线论证 \cite{slc} 中，若从光滑射影簇到 $X$ 的映射的像为真子集，则 $T(X)$ 中的类经该映射拉回后为零。
+除子类在曲面上的限制却可能非零。
+下面估计它们沿 \eqref{shape} 中 $Z$ 的总贡献。
+截面的构造已经完成，现将 $h$ 缩放至 $h^{3}=1$，仍记 $h_{i}=f_{i}^{*}h$。
+具体地，若原来的类是 $a h$，其中 $a\in[1,2^{1/3}]$，则 $A_{i},D,t,Z$ 均保持不变，推前系数现为 $d_{i}=a(4a'_{i}+24)$。
+各比较常数只相差有界倍数。
+特别地，由 \eqref{surface} 得
+\[
+ |Shu|\le C(Sh^{2})\norm{u},\qquad
+ \norm{u}^{2}=-hu^{2}\qquad (h^{2}u=0)
+\]
+对原来的 $X$ 上每个素曲面 $S$ 都成立。
+
+沿用引理~\ref{geom}~的几何构造，令 $A=A_{1}+A_{2}$。
+允许分别缩放 $A_{i}$，只需满足
+\begin{gather*}
+ \omega=A-tF-Z,\qquad \omega\ge\delta A,\qquad A_{i}\ge\delta h_{i},\\
+ f_{i*}A_{i}=d_{i}h,\qquad c\le d_{i}\le C,\qquad c\le t\le C .
+\end{gather*}
+这里 $\omega$ 和 $A_{i}$ 在各自的空间上是 Kähler 类，形式之间的不等式对同时选取的一组光滑代表成立，其中 $\delta>0$。
+本节各常数可依赖于这些界以及素曲面估计中的常数。
+特别地，$t$ 可随模型而变。
+将 $A_{1}$ 乘以 $1+R$，同时把 $\omega$ 换成 $\omega+RA_{1}$ 后，估计仍适用，此时允许常数依赖于固定的 $R\ge 1$。
+
+\subsection{原始类的提升}
+
+取公共核
+\[
+ U_{0}=\{u\in H^{1,1}(X,\R)\mid h^{2}u=0,\quad
+                 A_{i}^{2}f_{i}^{*}u=0\quad (i=1,2)\}.
+\]
+其维数 $r\ge\rho(X)-3$，内积取为 $\langle u,v\rangle=-huv$。
+对 $u\in U_{0}$，用通常的硬 Lefschetz 定理定义 $\alpha_{i}(u)\in H^{1,1}(X_{i},\R)$，使得
+\[
+ A_{i}\alpha_{i}(u)=f_{i}^{*}(hu).
+\]
+$f_{i}^{*}u$ 和 $\alpha_{i}(u)$ 都是关于 $A_{i}$ 的原始类。
+前者由公共核条件得到，后者由 $A_{i}^{2}\alpha_{i}(u)=d_{i}h^{2}u=0$ 得到。
+我们将证明
+\begin{equation}\label{lift}
+ b_{i}(u,v)=-\int_{X_{i}} A_{i}\alpha_{i}(u)\alpha_{i}(v),\qquad
+ c'\norm{u}^{2}\le b_{i}(u,u)\le C'\norm{u}^{2}.
+\end{equation}
+事实上，令 $Q(v,w)=\int_{X_{i}}A_{i}vw$，$Q_{0}(v,w)=\int_{X_{i}}h_{i}vw$。
+取 $A_{i}$ 为参考向量，令 $v=f_{i}^{*}u$，由原始性及投影公式得
+\[
+ |v|_{Q,A_{i}}^{2}=d_{i}\norm{u}^{2},\qquad
+ |\alpha_{i}(u)|_{Q,A_{i}}^{2}=b_{i}(u,u).
+\]
+对 $Q(\alpha_{i}(u),w)=Q_{0}(v,w)$ 应用三维情形的 \eqref{comp}，再用 $Q$ 的对偶性即得上界。
+取 $w=v$，由 $Q_{0}(v,v)=-\norm{u}^{2}$ 即得下界。
+将 $A_{i}$ 乘以一个正数，$U_{0}$ 不变，而 $\alpha_{i}$ 除以该数。
+
+\begin{lemma}\label{error}
+对 $U_{0}$ 的任一标准正交基 $e_{1},\ldots,e_{r}$，有
+\[
+ \norm{Z\sum_{k=1}^{r}\alpha_{1}(e_{k})\,f_{2}^{*}(he_{k})}_{\omega}
+ \le C\sqrt{r}.
+\]
+交换两个因子后同一估计仍然成立。
+常数与例外素除子的数目及其相交重数无关。
+\end{lemma}
+
+\begin{proof}
+取 $H=h_{2}$，令 $L$ 为第~\ref{mixed}~节的配对。
+由混合交数不等式及 $A_{i}h_{i}^{2}=d_{i}$ 得 $\delta^{3}\le A_{i}^{3}\le d_{i}^{3}$。
+由于 $A-\omega$ 有效，且 $A,\omega$ 均为 nef 类，有
+\[
+ \int_{Y}\omega^{6}\le \int_{Y}A^{6}=20A_{1}^{3}A_{2}^{3},\qquad
+ \int_{Y}A^{4}H^{2}=4d_{2}A_{1}^{3},\qquad
+ \int_{Y}A^{3}H^{3}=A_{1}^{3}.
+\]
+这里右端的 $A_{i}^{3}$ 表示在 $X_{i}$ 上的积分。
+结合 $\omega\ge\delta A$ 及 $H\le\delta^{-2}\omega$，便得到引理~\ref{nef}~要求的全部度量界和体积界。
+
+\paragraph{按第二投影的像分组}
+写 $Z=\sum_{j}z_{j}E_{j}$，将 $F$ 以外的所有 $g$-例外素除子都列入，包括 $z_{j}=0$ 的项。
+若某个 $E_{j}$ 在第二份原簇上的像为素曲面 $S\subset X$，令
+\[
+ \beta_{S}=\sum_{k=1}^{r}\frac{She_{k}}{Sh^{2}}e_{k},\qquad
+ \widehat{\beta}_{S}=\alpha_{1}(\beta_{S}).
+\]
+在 $U_{0}$ 上有 $\langle\beta_{S},u\rangle=Shu/(Sh^{2})$，故素曲面估计给出与 $r$ 无关的界 $\norm{\beta_{S}}\le C$。
+对像为 $S$ 的各个 $E_{j}$，记 $\widehat{\beta}_{j}=\widehat{\beta}_{S}$。
+若该像维数较低，取 $\widehat{\beta}_{j}=0$。
+于是
+\[
+ B=\sum_{j}z_{j}E_{j}\widehat{\beta}_{j},\qquad
+ BH^{2}=Z\sum_{k=1}^{r}\alpha_{1}(e_{k})\,f_{2}^{*}(he_{k}).
+\]
+事实上，在 $S$ 的解消上，$he_{k}$ 和 $h^{2}$ 的限制都是顶次类，故其比等于积分之比。
+解消从 $E_{j}$ 到这个曲面解消的诱导有理映射，再将等式推回 $Y$ 即可。
+若像的维数较低，两个类的限制均为零。
+下文在交集各分量的解消上也使用同一投影公式。
+
+两个 $g$-例外除子的乘积经 $g$ 推前后支撑在四维中心上。
+这也包括自交，因为 $E_{j}^{2}$ 可由 $E_{j}$ 上 $c_{1}(\OO_{E_{j}}(E_{j}))$ 的推前表示。
+由引理~\ref{geom}，每个这样的中心都是两个例外曲面的积，在第二份 $X$ 上的像至多一维。
+故该推前与 $H^{2}$ 的乘积为零。
+又因除子的推前 $g_{*}E_{j}=0$，展开 $\omega=A-tF-Z$ 得到
+\begin{equation}\label{pull}
+ \int B^{2}H^{2}=0,\qquad \ell_{B}(g^{*}v)=0
+ \quad (v\in H^{1,1}(X_{1}\times X_{2},\R)).
+\end{equation}
+
+置 $F_{0}=p^{*}E$。
+若两个素除子在第二份 $X$ 上的像为不同的曲面，则其交集的像至多一维，故 $H^{2}E_{i}E_{j}=0$。
+还有 $H^{2}E_{j}F_{0}\widehat{\beta}_{j}=H^{2}E_{j}F\widehat{\beta}_{j}=0$。
+事实上，在原对角线上方的每个分量上，两个到 $X$ 的映射相同。
+若第二投影的像为曲面 $S$，由于 $f_{1}$ 在其泛点处为同构，第一投影在 $X_{1}$ 上的像就是 $S$ 的严格变换。
+此时 $H^{2}\widehat{\beta}_{j}$ 来自一个曲面，因次数而为零。
+若 $E_{j}$ 包含在 $F_{0}$ 中，则在乘以 $F_{0}$ 之前先对 $E_{j}$ 本身应用这一论证。
+由此得到
+\begin{equation}\label{cross}
+ \ell_{B}(F_{0})=0,\qquad
+ BE_{j}H^{2}=E_{j}\widehat{\beta}_{j}H^{2}(A-\omega).
+\end{equation}
+第二个等式中，$Z$ 的所有非零贡献都用同一个 $\widehat{\beta}_{j}$，而 $tF$ 的贡献为零。
+这个等式保留了全部重数，包括自交中的重数。
+
+\paragraph{对角线例外除子的全变换}
+$F_{0}$ 的每个分量都是 $g$-例外除子。
+事实上，在公共同构开集上方，$(f_{1}\times f_{2})^{-1}(\Delta)$ 的维数为三。
+在一条曲线的泛点上方，每个因子的纤维至多一维，在一个闭点上方则至多二维。
+因此整个逆像的维数至多为四，可以写成 $F_{0}=F+\sum_{j}m_{j}E_{j}$。
+
+在 $P$ 上置 $A^{\flat}=d_{1}h_{1}+d_{2}h_{2}$ 和 $A_{0}=A^{\flat}-tE$。
+则 $p_{*}\omega=A_{0}$。
+事实上，$A_{i}-d_{i}h_{i}$ 可由实系数 $f_{i}$-例外除子代表，其支撑在相应的 $X$ 上的像余维至少为二。
+它的拉回不可能映满 $E$，因为 $E$ 支配每一份 $X$。
+又只有 $F$ 这个 $g$-例外素除子映满 $E$，其余的都被 $p$ 收缩。
+故 $A_{0}$ 伪有效，$p^{*}A_{0}=A^{\flat}-tF_{0}$ 也伪有效，从而
+\[
+ 0\le L(F_{0},\omega)\le \frac{L(A^{\flat},\omega)}{t}\le C .
+\]
+这里与 nef 类的乘积 $\omega^{3}H^{2}$ 作配对，并使用了 $A^{\flat}\le C\omega$。
+写成 $\omega=p^{*}A_{0}-N_{0}$，其中 $N_{0}$ 是 $P$ 上方的例外除子。
+交叉项推前后为零，故
+\begin{equation}\label{fsquare}
+ L(F_{0},F_{0})=\int_{P}E^{2}H^{2}A_{0}^{2}
+                  +\int_{P}E^{2}H^{2}\,p_{*}(N_{0}^{2}).
+\end{equation}
+第一项积分等于 $-2t(d_{1}+d_{2})$。
+事实上，$E$ 是对角线的法丛 $T_{X}$ 对应的射影丛，且 $\OO_{E}(E)=\OO_{E}(-1)$。
+故 $E^{2},E^{3},E^{4}$ 推前到 $X^{2}$ 后依次为零、对角线和零，最后一项用了 $c_{1}(T_{X})=0$。
+
+第二项积分为零。
+闭链 $p_{*}(N_{0}^{2})$ 支撑在 $p$-例外素除子的四维中心上。
+没有这样的中心包含在 $E$ 中。
+事实上，引理~\ref{geom}~的构造在对角线泛点上方就是普通吹起，因而 $p$ 在那里是同构。
+若 $E$ 内的四维中心在对角线上的像为真子集，则它必为某个素曲面 $S$ 上的整个 $E|_{S}$，这也已由该引理排除。
+
+在 $E$ 之外，这样的中心在 $X^{2}$ 上的像为四维。
+它不可能来自 $g$-例外素除子，因为每个四维 $g$-中心都是两个例外曲面的积，在 $X^{2}$ 上的像至多二维。
+因此相应的素除子映到 $X_{1}\times X_{2}$ 上一个被 $f_{1}\times f_{2}$ 收缩的除子。
+这种除子必为一个因子上的例外曲面与另一个完整因子的积。
+其四维像为某条曲线 $C$ 所给出的 $C\times X$ 或 $X\times C$。
+该像在 $P$ 上的严格变换与 $E$ 的交集在第二份 $X$ 上投到 $C$ 内，故交集与 $H^{2}$ 的乘积为零。
+这就证明了上述消失，并且得到
+\begin{equation}\label{fbound}
+ |F_{0}|_{L}\le C .
+\end{equation}
+
+\paragraph{分离拉回类}
+引入配对
+\[
+ M(u,v)=\int uv\,\omega AH^{2},\qquad
+ N(u,v)=\int uv\,A^{2}H^{2}.
+\]
+由 \eqref{twoforms}，两者关于 $|\cdot|_{L}$ 都有界。
+若两个变量都是从 $X_{1}\times X_{2}$ 拉回的类，则用 \eqref{pull} 中的推前可知 $L,M,N$ 三个配对相同。
+对任一这样的拉回类 $v$ 和任意 $g$-例外素除子 $G,G'$，有
+\begin{equation}\label{exceptionalpair}
+ M(v,G)=N(v,G)=N(G,G')=0 .
+\end{equation}
+其中第一个配对为零是因为 $g_{*}(G\omega)$ 支撑在与 $H^{2}$ 乘积为零的四维中心上。
+
+令 $W$ 为各 $E_{j}$ 张成的空间。
+每个类 $u\in H^{1,1}(Y,\R)$ 都可写成
+\[
+ u=u_{1}+u_{2}+dF+w,\qquad
+ u_{i}\in H^{1,1}(X_{i},\R),\quad w\in W .
+\]
+事实上，由 \eqref{class}、$H^{j}(\OO)$ 的双有理不变性及 Künneth 公式，得 $H^{2}(Y,\OO_{Y})=0$ 和 $H^{1}(X_{i},\R)=0$。
+因此由 Lefschetz 的 $(1,1)$ 类定理，二次上同调类均为代数类，且乘积的二次上同调没有混合项。
+将除子经 $g$ 推前再减去其拉回，即得上述分解。
+
+由于 $h^{3}=1$，乘以 $H^{3}$ 后的积分可在第二投影的一般纤维上计算。
+由引理~\ref{geom}，该纤维是 $X_{1}$ 在对角线对应点处的吹起。
+所有 $E_{j}$ 都与它不交，$\omega$ 的限制为 $A_{1}-tF_{x}$，且例外平面满足 $F_{x}^{3}=1$。
+同时含有 $F_{x}$ 和正次数拉回类的顶次交数为零。
+因此
+\begin{equation}\label{generalpair}
+ M(H,u)=A_{1}^{2}u_{1},\qquad
+ L(H,u)=A_{1}^{2}u_{1}+t^{2}d .
+\end{equation}
+由形式的比较与体积界得 $|H|_{L}+|A_{1}|_{L}\le C$。
+将 \eqref{generalpair} 中的两式相减，并使用 $t$ 的正下界，即得
+\[
+ |d|+|A_{1}^{2}u_{1}|\le C|u|_{L}.
+\]
+令 $s=A_{1}^{2}u_{1}/A_{1}^{3}$，$v_{1}=u_{1}-sA_{1}$。
+因 $A_{1}^{3}\ge\delta^{3}$，有 $|u-sA_{1}|_{L}\le C|u|_{L}$。
+由双次数得 $N(u_{2},u_{2})=0$，由原始性得 $N(v_{1},u_{2})=(A_{1}^{2}v_{1})(h_{2}^{2}u_{2})=0$。
+故由 \eqref{exceptionalpair} 得
+\begin{align*}
+ -N(v_{1},v_{1})&=-2d_{2}(A_{1}v_{1}^{2})\\
+ &=-N(u-sA_{1},u-sA_{1})\le C|u|_{L}^{2}.
+\end{align*}
+两个变量都是拉回类时，$L$ 与 $N$ 相同，故 $L(A,v_{1})=0$，且存在 $c'>0$ 使 $L(A,A)=4d_{2}A_{1}^{3}\ge c'$。
+由于 $L(A,\omega)$ 有界而 $L(\omega,\omega)$ 有正下界，\eqref{refvector} 给出
+\[
+ |v_{1}|_{L}^{2}\le C|v_{1}|_{L,A}^{2}=-C N(v_{1},v_{1}),
+ \qquad |u_{1}|_{L}\le C|u|_{L}.
+\]
+
+从 $u$ 中减去 $u_{1}+dF_{0}$。
+由 \eqref{fbound}，余下的类 $u_{2}+w_{0}$ 的半范数至多为 $C|u|_{L}$，其中 $w_{0}=w-d\sum_{j}m_{j}E_{j}\in W$。
+由 \eqref{pull} 和 \eqref{cross}，这一步不改变 $\ell_{B}$ 的值。
+类 $H^{2}u_{2}$ 来自 $X_{2}$ 的顶次上同调，而每个 $E_{j}$ 在 $X_{2}$ 上的像都是真子集。
+因此 $L(u_{2},W)=0$ 且 $L(u_{2},u_{2})=0$。
+于是
+\begin{equation}\label{remainder}
+ \ell_{B}(u)=\ell_{B}(w_{0}),\qquad
+ -L(w_{0},w_{0})=-L(u_{2}+w_{0},u_{2}+w_{0})\le C|u|_{L}^{2}.
+\end{equation}
+
+\paragraph{对曲面像求和}
+配对 $J=-L$ 在 $W+\alpha_{1}(U_{0})$ 上半正定。
+事实上，$L(H,H)=0$、$L(H,\omega)>0$，且由 \eqref{generalpair}，这个子空间与 $H$ 正交。
+将 $L$ 的根空间模去后，所得 Lorentz 型配对在非零各向同性向量的正交补上半负定。
+
+将 $W+\alpha_{1}(U_{0})$ 模去 $J$ 限制于其上的根空间，得到一个内积空间。
+按第二投影在 $X$ 上的像将 $w_{0}$ 的各项分组，记曲面 $S$ 对应的组内之和为 $w_{S}$。
+若像的维数至多为一，$H^{2}$ 在相应素除子上的限制为零，故它与所有向量的配对均为零，且 $\ell_{B}$ 在其上为零。
+对每个曲面 $S$，令 $W_{S}$ 为相应一组素除子张成的空间在商空间中的像，$\Pi_{S}$ 为到 $W_{S}$ 的正交投影。
+不同曲面上方的素除子的交集与 $H^{2}$ 相乘为零，故各 $W_{S}$ 两两正交。
+特别地，$\sum_{S}\norm{w_{S}}_{J}^{2}=-L(w_{0},w_{0})$。
+
+将 \eqref{cross} 中的第二个等式乘以 $\omega$ 后积分，再用 \eqref{exceptionalpair}，得
+\begin{align*}
+ \ell_{B}(w_{0})
+ &=\sum_{S}(M-L)(\widehat{\beta}_{S},w_{S})\\
+ &=\sum_{S}J(\Pi_{S}\alpha_{1}(\beta_{S}),w_{S}).
+\end{align*}
+对 $v\in U_{0}$，由 $L$ 与 $N$ 在拉回类上的相等性及 \eqref{lift} 得
+\[
+ \norm{\alpha_{1}(v)}_{J}^{2}
+ =-N(\alpha_{1}(v),\alpha_{1}(v))
+ =2d_{2}b_{1}(v,v)\le C\norm{v}^{2}.
+\]
+先对每个 $\beta_{S}$ 的系数应用 Cauchy--Schwarz 不等式，再对每个 $\alpha_{1}(e_{k})$ 的各个投影应用 Bessel 不等式，得到
+\begin{align*}
+ \sum_{S}\norm{\Pi_{S}\alpha_{1}(\beta_{S})}_{J}^{2}
+ &\le\sum_{S}\norm{\beta_{S}}^{2}
+                  \sum_{k=1}^{r}\norm{\Pi_{S}\alpha_{1}(e_{k})}_{J}^{2}\\
+ &\le C\sum_{k=1}^{r}\norm{\alpha_{1}(e_{k})}_{J}^{2}\le C'r .
+\end{align*}
+再次应用 Cauchy--Schwarz 不等式并结合 \eqref{remainder}，即得 $|\ell_{B}(u)|\le C\sqrt{r}\,|u|_{L}$。
+结合 \eqref{pull}，可取 $K=C\sqrt{r}$ 应用引理~\ref{nef}，从而得到 $BH^{2}$ 的所需估计。
+交换两个因子即可证明另一个估计。
+\end{proof}

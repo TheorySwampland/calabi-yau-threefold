@@ -1,0 +1,176 @@
+\section{Two estimates on a covering curve}\label{pos}
+
+Assume that $X$ is nonfibred. We call a linear system movable if it has no fixed prime divisor.
+We first show that if an integral divisor $M$ has $|M|$ movable and of positive dimension, then $M$ becomes big and nef on a smooth projective flop model.
+
+Choose an effective representative of $M$ and a rational $\eta>0$ small enough that $(X,\eta M)$ is klt.
+Run the threefold minimal model program for this pair.
+Curves in a negative extremal ray have negative $M$-degree and hence lie in every member of $|M|$.
+This excludes a contraction of fibre type, since its contracted curves cover the variety, and a divisorial contraction, since they would cover a fixed prime.
+A small step preserves all spaces of sections under strict transform, since the conditions on poles are unchanged in codimension one.
+The volume form still has divisor zero on the contraction target and on the next model.
+Thus the steps are $M$-flops. They preserve smoothness and terminate by \cite[Theorems 2.4 and 3.5]{flops}.
+These observations apply inductively because the strict transform remains movable.
+
+On the final smooth projective model the transform $M'$ is nef and the transformed pair is klt.
+Threefold log abundance \cite[Theorem 1.1]{abundance} makes $M'$ semiample since the canonical class is trivial.
+The image of a sufficiently divisible multiple has positive dimension because the original system does.
+After Stein factorization the nonfibred hypothesis forces this dimension to be three.
+In particular $\vol(M)=(M')^{3}$ is a positive integer.
+
+Let $M$ range over all integral divisors whose complete systems are movable and of positive dimension.
+A very ample divisor supplies an example, so the following minimum exists and is invariant under smooth projective flops.
+\begin{equation*}
+ d=\min_{M}\vol(M)^{1/3}\ge 1.
+\end{equation*}
+For any big and nef Cartier divisor $H$ put $q_{H}=(H^{3})^{1/3}$ and $h=H/q_{H}$.
+At a very general point $x$ set
+\begin{equation*}
+ \gamma=\sup_{k\ge 1,\ 0\ne s\in H^{0}(X,kH)}\frac{\ord_{x}(s)}{kq_{H}}.
+\end{equation*}
+For every pair of positive integers $(k,a)$ the map evaluating sections modulo $\m_{x}^{a}$ has generic rank at such a point. Thus $\gamma$ is independent of this choice of $x$.
+It is finite by intersecting each divisor of a section with a general complete intersection curve of fixed multidegree through $x$, chosen to meet that divisor properly.
+Also $\gamma\ge 1$. For fixed $0<b<1$ put $u=\lceil bkq_{H}\rceil$. For large $k$ the space of jets modulo $\m_{x}^{u}$ has dimension $\binom{u+2}{3}$, smaller than $h^{0}(X,kH)=k^{3}q_{H}^{3}/6+o(k^{3})$.
+
+\begin{lemma}\label{two}
+Consider an irreducible algebraic family of integral curves with dominant evaluation on $X$. Write the $h$-degree of its general member as $e$. Then
+\begin{equation*}
+ \gamma\le 2e+d^{-1},\qquad 3e\gamma^{2}\ge 1.
+\end{equation*}
+In particular, at a very general point $x$ the Seshadri constant satisfies $\epsilon(H;x)\ge q_{H}/6$.
+\end{lemma}
+
+\begin{proof}
+\emph{Moving surfaces.}
+Every prime surface $S$ moving in a positive-dimensional family of distinct prime surfaces satisfies $h^{2}S\ge d$.
+Indeed, $\Pic^{0}(X)=0$ makes the members of a connected such family linearly equivalent. Two distinct primes then give a movable system.
+On a common resolution let $P$ be the pullback of $h$ and $Q$ the pullback of the nef transform of $S$.
+The projection formula and the Khovanskii--Teissier inequality give
+\begin{equation*}
+ h^{2}S=P^{2}Q\ge (P^{3})^{2/3}(Q^{3})^{1/3}=\vol(S)^{1/3}\ge d.
+\end{equation*}
+Stratify the loci of integral subschemes in the Hilbert schemes into countably many irreducible locally closed families.
+Discard the closures of the images of the non-dominant evaluations. Every prime surface through a remaining point $x$ then satisfies this bound.
+For $0\ne s\in H^{0}(X,kH)$ the closed set
+\begin{equation}\label{order}
+ Z(s)=\{z\in X\mid \ord_{z}(s)>kq_{H}/d\}
+\end{equation}
+contains no surface through $x$. Indeed, if the generic order along a surface is $a_{S}$, its contribution to $h^{2}\operatorname{div}(s)=kq_{H}$ is $a_{S}h^{2}S$ and all terms are nonnegative.
+
+\emph{The incidence variety.}
+Fix the given covering family. On a flat open pass to its reduced Hilbert image, shrinking to a locally closed irreducible variety of dimension $m$ parametrizing distinct curves.
+Close the incidence in the product of the projective parameter closure with $X$.
+Over the generic point of $X$ its fibre is projective of dimension $m-2$ and the boundary has smaller dimension.
+Cut by $m-2$ general hyperplanes in a projective embedding of the parameter space. The generic fibre becomes finite and nonempty and misses the boundary.
+Retain a surface of parameters whose incidence dominates $X$.
+Normalize the incidence and shrink the base to obtain
+\begin{equation*}
+ X\xleftarrow{p}Y\xrightarrow{f}T.
+\end{equation*}
+Here $T$ is a smooth surface, $p$ is dominant and generically finite, and $f$ is smooth and proper with integral fibres $F_{t}$.
+The maps $F_{t}\to C_{t}=p(F_{t})$ are normalizations. Indeed in characteristic zero normalization of the generic curve gives the normalization on the geometric generic fibre as well, and this description spreads out over an open set.
+The étale locus of $p$ has dense open image under $f$. Shrinking $T$ to this image makes $p$ étale at the generic point of every remaining fibre.
+
+\emph{Propagation along two curves.}
+Suppose $s$ vanishes at a point of $C_{t}$ to order at least $a$. At every preimage $z\in F_{t}$, in a local frame we have $p^{*}s\in\m_{Y,z}^{a}$ by the map on local rings.
+Write $b$ for the generic order of $p^{*}s$ along $F_{t}$. The first nonzero normal coefficient is a section of
+\begin{equation*}
+ \left.(p^{*}kH)\right|_{F_{t}}\otimes\Sym^{b}(T_{t}^{*}T).
+\end{equation*}
+Indeed, the conormal bundle is trivial with fibre $T_{t}^{*}T$, and each lower coefficient vanishes identically because it vanishes generically in a locally free sheaf.
+In local coordinates adapted to the fibre, a term of normal degree $b$ has coefficient of order at least $a-b$ at the chosen preimage.
+A nonzero component of the initial coefficient has degree $kq_{H}e$, so $b\ge a-kq_{H}e$.
+Since $p$ is étale at the generic point of the fibre and the order loci are closed,
+\begin{equation*}
+ \ord_{w}(s)\ge a-kq_{H}e\qquad(w\in C_{t}).
+\end{equation*}
+The starting point can in particular be a singular point of the image curve.
+
+Suppose $\gamma>2e+d^{-1}$. Fix integers $k,a$ with $a>kq_{H}(2e+d^{-1})$ for which the jet map modulo $\m_{x}^{a}$ has nonzero kernel at generic rank.
+Choose a very general point of $Y$ with images $t$ and $x$. In particular $x$ meets the surface and jet conditions above.
+At this $x$ fix a nonzero section $s$ in the kernel.
+First apply the estimate along $C_{t}$. Then at each point of $C_{t}$ apply it again along every $C_{t'}$ through that point.
+For every $t'\in T$ satisfying this incidence condition, the whole curve $C_{t'}$ lies in the same $Z(s)$.
+
+Let $B\subset T$ be the closure in $T$ of an irreducible positive-dimensional constructible family of such parameters.
+Then $Y_{B}=f^{-1}(B)$ is irreducible, since its projection to $B$ is open with integral fibres.
+Openness also makes the inverse image of the constructible family dense in $Y_{B}$.
+Consequently $\overline{p(Y_{B})}\subset Z(s)$, and this closure has dimension at least two because the curves are distinct.
+It cannot contain $C_{t}$. A surface containing $C_{t}$ would violate \eqref{order} at $x$, and a three-dimensional image closure would force $s=0$.
+We use this observation twice.
+
+\begin{enumerate}
+\item Let $N$ be the closed locus where $p$ is not quasi-finite.
+If $z\in F_{t}\cap N$, a positive-dimensional irreducible component of $p^{-1}(p(z))$ through $z$ has positive-dimensional image under $f$, since $p$ is finite on each fibre of $f$.
+This image is constructible, its closure $B$ contains $t$, and the corresponding curves all pass through $p(z)$. Hence $p(Y_{B})$ contains $C_{t}$, a contradiction.
+By properness of $f$, the set $f(N)$ is closed. Thus the entire fibre avoids $N$ for all parameters in a dense open set.
+
+\item If $p$ has generic degree greater than one, then over a dense open set of $X$ it is finite étale of that degree.
+A general point of $C_{t}$ lies in this open set and has just one preimage on $F_{t}$.
+Hence some irreducible component of
+\begin{equation*}
+ \{(z,z')\in F_{t}\times Y\mid p(z)=p(z'),\ f(z')\ne t\}
+\end{equation*}
+has dense image in $C_{t}$ under $(z,z')\mapsto p(z)$.
+Its constructible image under $(z,z')\mapsto f(z')$ has positive dimension, as any two distinct integral curves meet in only finitely many points.
+Taking the closure of that image as $B$, we find that $\overline{p(Y_{B})}$ contains $C_{t}$, again a contradiction.
+\end{enumerate}
+
+Thus $p$ is birational. By Zariski's main theorem its quasi-finite open set embeds as an open subset of the normal variety $X$.
+The induced rational map $X\dashrightarrow\overline{T}$ to a projective compactification is regular along the whole of a general $C_{t}$ and constant there.
+Pull back a very ample system on $\overline{T}$ over the domain of definition and take closures.
+The complement of the domain has codimension at least two, so this gives a positive-dimensional movable system whose divisor has degree zero on a general $C_{t}$.
+Its divisor is big by the opening argument. Kodaira's lemma gives positive degree on a general covering curve, a contradiction. This proves the first inequality.
+
+\emph{Counting sections on a thickening.}
+For the second inequality we adapt the fibre count of OpenAI \cite[\S 6.4, (6.14)]{upi} directly to the incidence of the same covering family.
+Let $uF_{t}$ denote the thickening in $Y$ defined by $I_{F_{t}}^{u}$.
+The conormal layers are trivial of ranks $1,\ldots,u$, and a line bundle of nonnegative degree on a smooth integral curve has at most its degree plus one independent sections. Thus
+\begin{equation*}
+ h^{0}(uF_{t},p^{*}kH)\le \binom{u+1}{2}(kq_{H}e+1).
+\end{equation*}
+Fix $b>\gamma$ and for each $k$ take $u=\lceil bkq_{H}\rceil$. Choose $t$ such that $C_{t}$ meets the open set of generic jet rank for $(k,u)$.
+This is possible by dominance of $p$, and $t$ can depend on $k$.
+Pullback followed by restriction to $uF_{t}$ is injective on $H^{0}(X,kH)$.
+Otherwise a nonzero section in the kernel would vanish everywhere on $C_{t}$ to order at least $u$ by generic étaleness and closedness.
+This contradicts $u/(kq_{H})>\gamma$ on the chosen open set.
+Comparing the coefficients of $k^{3}$ gives $3b^{2}e\ge 1$. Letting $b$ decrease to $\gamma$ proves the second inequality.
+
+If $e\le 1/6$, the two inequalities and $d\ge 1$ would give $1\le 3e(2e+1)^{2}\le 8/9$.
+Degrees are constant in the flat Hilbert families used above. Hence outside a single countable union of proper closed subsets the curve and surface bounds hold simultaneously.
+Together with $h^{3}=1$ they give
+\begin{equation*}
+ H^{i}W\ge (i q_{H}/6)^{i}\qquad (i=\dim W,\ 1\le i\le 3)
+\end{equation*}
+for every integral subvariety $W$ meeting the complement. Ein--Küchle--Lazarsfeld \cite[Theorem 3.1]{ekl} applied to the nef line bundle $H$ with parameter $q_{H}/6$ gives the assertion.
+\end{proof}
+
+\begin{lemma}\label{chern}
+For every big and nef Cartier divisor $L$ on a nonfibred threefold, with $V=L^{3}$, one has the uniform estimate
+\begin{equation*}
+ 0\le c_{2}(X)L=O(V^{3/4})\qquad(V\to\infty).
+\end{equation*}
+\end{lemma}
+
+\begin{proof}
+The lower bound follows from \cite[Proposition 6.9]{gk} on the smooth $X$ by approximating $L$ by ample rational classes.
+For the upper bound suppose $V$ is large enough that $N=\lfloor V^{1/4}\rfloor\ge 216$. Write $q=V^{1/3}$.
+Let $\pi$ be the blowup of $N$ very general points and $E$ the sum of the exceptional divisors.
+By Küchle's multipoint estimate \cite[Theorem 1.1]{ku}, the Seshadri constant at these points is at least
+\begin{equation*}
+ \min\left\{\epsilon(L;x),\frac{q}{2},t\right\},
+ \qquad t=\frac{q(N-1)^{2/3}}{N},
+\end{equation*}
+where $x$ is very general. Since $t\le qN^{-1/3}\le q/6$, Lemma~\ref{two} gives nefness of $P=\pi^{*}L-tE$.
+Set $m=\lfloor V/(Nt^{2})\rfloor+1$. Then
+\begin{equation*}
+ P^{2}(\pi^{*}L-mE)=V-Nmt^{2}<0.
+\end{equation*}
+A nef square is nonnegative on effective divisors. Thus no nonzero section of $L$ vanishes to order at least $m$ at all these points.
+Riemann--Roch, Kawamata--Viehweg vanishing and injectivity of jet evaluation give
+\begin{equation*}
+ \frac{V}{6}+\frac{c_{2}(X)L}{12}=h^{0}(X,L)\le N\binom{m+2}{3}.
+\end{equation*}
+For $w=(V/N)^{1/3}$ we have $m\le w(1-1/N)^{-4/3}+1$ and $w\asymp N\asymp V^{1/4}$.
+It follows that $N(m+2)^{3}\le V(1+O(V^{-1/4}))$ with an absolute constant. Subtracting $V/6$ proves the estimate.
+\end{proof}

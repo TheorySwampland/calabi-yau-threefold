@@ -1,0 +1,131 @@
+\section{A polarization controlling every prime surface}\label{selector}
+
+Suppose there is a sequence with Picard numbers $\rho\to\infty$. By the fibration case we may assume the threefolds are nonfibred.
+Choose on each threefold a divisor attaining the minimum in Section~\ref{pos} and pass by flops to its smooth projective nef model. Continue to write $X$ for this model and $L$ for the chosen divisor on it.
+Set
+\begin{equation*}
+ V=L^{3}=d^{3},\qquad q=V^{1/3},\qquad c_{2}L=c_{2}(X)L.
+\end{equation*}
+For each fixed upper bound on $V$, Birkar's boundedness theorem \cite[Corollary 1.6]{bir} applies with zero boundary and big and nef integral divisor $L$.
+This bounds the second Betti number of the smooth members, whereas flops preserve that number. Thus $q\to\infty$.
+
+\begin{lemma}\label{selectorlemma}
+For sufficiently large $q$ there is a rational ample class $h$ such that $1\le h^{3}\le 2$, $qh-L$ is nef, and at a very general point $x$ one has $\epsilon(h;x)\ge 1/6$.
+For $\ell=16$ the system $|\ell L|$ is base point free and its morphism is immersive at the generic point of every prime surface.
+For every prime surface $S$ and every real divisor class $u$ with $h^{2}u=0$,
+\begin{equation}\label{surface}
+ h^{2}S\ge q/12,\qquad
+ |huS|^{2}\le 265(-hu^{2})(h^{2}S)^{2}.
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+\emph{Restriction of a system of minimum volume.}
+For every nonzero effective integral divisor $E$ we claim that
+\begin{equation}\label{atomic}
+ h^{0}(X,L-E)\le 1.
+\end{equation}
+Otherwise $|L-E|$ has a moving part $M$ with a positive-dimensional movable system.
+On a common resolution let $P,Q$ be the pullbacks of $L$ and of the nef transform of $M$ under flops, respectively.
+Pushing $Q$ down to $X$ recovers $M$ because the models agree in codimension one. By nefness, the mixed intersection inequality and minimality,
+\begin{equation*}
+ V\ge L^{2}M=P^{2}Q\ge (P^{3})^{2/3}(Q^{3})^{1/3}\ge V.
+\end{equation*}
+Equality for the big and nef classes $P,Q$ implies proportionality by \cite[Theorem D]{bfj}. Their cubes agree, so $P\equiv Q$.
+We may resolve the rational map from $X$ by successive blowups of smooth centres.
+At each step the space of numerical divisor classes splits into pullbacks and exceptional classes, so pushing down gives $L\equiv M$.
+This contradicts the fact that $L-M$ is linearly equivalent to a nonzero effective divisor, even if $L^{2}E=0$.
+
+Write $r_{L}=h^{0}(X,L)=(2V+c_{2}L)/12$ by Riemann--Roch and vanishing.
+For every prime surface $S$, including a rigid one, \eqref{atomic} with $E=S$ gives restriction rank at least $r_{L}-1$.
+If $L^{2}S>0$, pull $L|_{S}$ back to a smooth projective resolution of $S$. The resulting divisor $N$ is big and nef with $N^{2}=L^{2}S$ and $h^{0}(N)\ge r_{L}-1$.
+
+We recall why $h^{0}(N)\le N^{2}+2$. We may assume $h^{0}(N)\ge 2$.
+Resolve $|N|$ and write $P'$ for its free part, keeping the notation $N$ for the pullback. Then $h^{0}(P')=h^{0}(N)$ and $N^{2}\ge NP'\ge (P')^{2}$.
+For a surface image the degree bound for a nondegenerate surface gives $(P')^{2}\ge h^{0}(P')-2$.
+For a curve image, Stein factorization writes $P'$ as the pullback of a line bundle of degree $a$ on a smooth curve.
+A general connected fibre $G$ has $G^{2}=0$, so the Hodge index theorem and integrality give $NG\ge 1$. Thus $NP'=aNG\ge a\ge h^{0}(P')-1$.
+In either case, as $c_{2}L\ge 0$, we obtain
+\begin{equation*}
+ L^{2}S\ge r_{L}-3\ge V/12\qquad(V\ge 36,\ L^{2}S>0).
+\end{equation*}
+
+\emph{The contraction and a fixed multiple.}
+Let $f\colon X\to T$ be the contraction defined by the section ring of $L$.
+Since $L$ is big and semiample, $f$ is birational with normal projective target and connected fibres, and some multiple of $L$ is pulled back from an ample line bundle on $T$.
+The morphism $f$ is an isomorphism over the generic point of every prime divisor on $T$, so the volume form of $X$ has divisor zero on $T$.
+Thus $K_{T}$ is Cartier and $f$ is crepant. The discrepancies on any higher resolution are those over the smooth $X$, with coefficient zero for divisors already on $X$. Hence $T$ has canonical singularities.
+
+In fact $L$ itself descends to $T$ as an ample Cartier divisor $A_{T}$.
+Liu's theorem \cite[Theorem 1.2]{liu} applies to the smooth $X$ with trivial canonical bundle, $H^{1}(X,\OO_{X})=0$ and big and nef $L$. It gives global generation of both $4L$ and $5L$.
+Since $L$ has degree zero on contracted curves, both morphisms are constant on every connected fibre of $f$. By properness and $f_{*}\OO_{X}=\OO_{T}$ they both factor through $T$.
+Taking the difference of the descended divisors gives $L\sim f^{*}A_{T}$. Pullback on line bundles is injective by the projection formula, so a multiple of $A_{T}$ is ample.
+
+Put $B=4A_{T}$. This ample line bundle is globally generated since all sections of $4L$ descend.
+The system $|B|$ defines a finite map $\varphi$ to projective space. The sheaf $\varphi_{*}\OO_{T}(4B)$ is $0$-regular.
+Indeed $K_{T}\sim 0$ and $T$ is klt, so for $1\le i\le 3$ Kawamata--Viehweg vanishing gives $H^{i}(T,(4-i)B)=0$.
+Write $R_{k}=H^{0}(T,kB)$. For $k\ge 4$ Castelnuovo--Mumford regularity gives $R_{k+1}=R_{1}R_{k}$.
+For $n\ge 1$, grouping the factors in fours gives $R_{4n}=R_{4}^{n}$.
+Since $T$ is recovered from the ample bundle $4B$ as the $\Proj$ of its section ring, generation of this ring in degree one makes $4B=16A_{T}$ very ample.
+
+\emph{Exclusion of exceptional surfaces.}
+Assume $V\ge 36$, so $r_{L}\ge 6$. If $f$ maps $S$ to a point, the restriction of sections has rank at most one, contrary to \eqref{atomic}.
+Suppose $f(S)$ is a curve $C$. All sections of $L$ descend from $T$, so their restriction factors through sections of $A_{T}$ on $C$.
+Passing to the normalization of $C$ gives $r_{L}-1\le A_{T}C+1$, independently of whether $S\to C$ has connected general fibre.
+The curve $C$ lies in the singular locus of $T$, since an exceptional divisor over a smooth generic point would have positive discrepancy.
+
+We recall the transverse calculation of K.~Xu \cite[Lemma 2.1]{xu}. For each curve component of the singular locus of $T$, denoted by $C_{\lambda}$, let $G_{\lambda}\subset\mathrm{SL}_{2}(\C)$ be the local group of a general transverse Du Val singularity and $n_{\lambda}$ the number of exceptional curves in its minimal resolution.
+The comparison with the orbifold second Chern class is
+\begin{equation*}
+ c_{2}L=\widehat{c}_{2}(T)A_{T}
+ +\sum_{\lambda}\bigl(n_{\lambda}+1-|G_{\lambda}|^{-1}\bigr)A_{T}C_{\lambda}.
+\end{equation*}
+Indeed, for sufficiently divisible $m$ a general surface $D\in |mA_{T}|$ avoids the point centres and the finite set where the transverse type changes. It meets each $C_{\lambda}$ transversely in $mA_{T}C_{\lambda}$ general points.
+Its pullback $D'$ is smooth by Bertini and gives a crepant resolution by adjunction, hence the minimal resolution over these points.
+Ordinary and orbifold adjunction followed by Gauss--Bonnet give the Euler numbers
+\begin{equation*}
+ e(D')=m c_{2}L+m^{3}V,\qquad
+ e_{\mathrm{orb}}(D)=m\widehat{c}_{2}(T)A_{T}+m^{3}V.
+\end{equation*}
+Over each transverse point the weight $|G_{\lambda}|^{-1}$ is replaced by the Euler number $n_{\lambda}+1$ of a tree of rational curves. Subtracting and dividing by $m$ gives the formula.
+As $T$ is projective and klt with $K_{T}\sim 0$, we have $\widehat{c}_{2}(T)A_{T}\ge 0$ by \cite[Proposition 6.9]{gk}.
+Every coefficient in the sum is at least $3/2$, so the term for $C$ gives
+\begin{equation*}
+ c_{2}L\ge \tfrac{3}{2}(r_{L}-2),\qquad 7c_{2}L\ge 2V-24.
+\end{equation*}
+This contradicts Lemma~\ref{chern} for all sufficiently large $V$.
+Thus $f$ is small or an isomorphism. The bound $L^{2}S\ge V/12$ holds for every prime surface. Since $16A_{T}$ is very ample, $|16L|$ is immersive at the generic point of each such surface.
+
+\emph{Adjunction and perturbation.}
+Fix any prime surface $S$. A general member of $|16L|$ is smooth and meets $S$ in an integral curve $\Gamma$.
+Indeed, a general hyperplane in the embedding by $16A_{T}$ misses the finite image of the small exceptional locus and cuts an irreducible, generically reduced curve on $f(S)$ by Bertini.
+The intersection upstairs is Cartier on the smooth member, hence Cohen--Macaulay, so generic reducedness suffices even for nonnormal $S$.
+Curve adjunction gives
+\begin{equation*}
+ -2\le 2p_{a}(\Gamma)-2=16LS^{2}+16^{2}L^{2}S,
+ \qquad -LS^{2}\le 17L^{2}S.
+\end{equation*}
+Fix a very ample divisor on $X$, denoted by $J$. The same argument gives $-JS^{2}\le 3J^{2}S$.
+
+For this particular $X,L,J$ there exists a finite constant $K$ such that $J^{2}S\le K L^{2}S$ for all prime surfaces simultaneously.
+Since $L$ is big, choose an integer $b>0$ depending on $X,L,J$ and an effective divisor $G\sim bL-J$.
+If $S$ is not a component of $G$, the cycle $GS$ is effective, whence
+\begin{equation*}
+ b^{2}L^{2}S-J^{2}S=(bL+J)GS\ge 0.
+\end{equation*}
+For the finitely many exceptions we have $L^{2}S>0$, so we can enlarge $K$ from $b^{2}$ to include these as well.
+
+Choose rational $r_{0},\delta$ with $1/q<r_{0}<11/(10q)$ and $\delta>0$ sufficiently small that $\delta K\le 1/q$ and $h=r_{0}L+\delta J$ satisfies $1\le h^{3}\le 2$.
+Then $h$ is ample and $qh-L$ is nef. At a very general point $x$, Lemma~\ref{two} therefore gives $\epsilon(h;x)\ge 1/6$.
+For every prime surface the preceding bounds yield
+\begin{equation*}
+ h^{2}S\ge \frac{L^{2}S}{q^{2}}\ge \frac{q}{12},\qquad
+ -hS^{2}\le 22\frac{L^{2}S}{q}\le 264(h^{2}S)^{2}.
+\end{equation*}
+Finally apply Cauchy--Schwarz for the negative of the Hodge index pairing on primitive classes to $u$ and $S-(h^{2}S/h^{3})h$. We obtain
+\begin{equation*}
+ |huS|^{2}\le (-hu^{2})\left(\frac{(h^{2}S)^{2}}{h^{3}}-hS^{2}\right)
+ \le 265(-hu^{2})(h^{2}S)^{2},
+\end{equation*}
+which proves \eqref{surface}.
+\end{proof}

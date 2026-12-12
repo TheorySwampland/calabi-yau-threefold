@@ -1,0 +1,174 @@
+\section{Multiplicity on a geometric generic fibre}\label{multi}
+
+\begin{lemma}\label{multlemma}
+Let $W$ be an irreducible component of $\mathcal{Z}$ dominating the first copy of $X$ with proper image in the second copy of $X$.
+Let $k$ be the order of the base ideal of $\mathcal{V}$ at the generic point of $W$, and put $\sigma=k/m$.
+For the second image $G\subset U_{2}$ one has
+\[
+ \sigma\le
+ \begin{cases}
+ Cq^{-1/3} & \text{if $G$ is nonexceptional},\\
+ Cq^{-1/6} & \text{if $G$ is exceptional}.
+ \end{cases}
+\]
+The bounds also hold with the factors interchanged.
+On either geometric generic projection fibre, blow up the diagonal point and subtract $m(2+s)$ times the exceptional plane.
+For large $q$ the residual base ideal with exponent $1/m$ is klt.
+\end{lemma}
+
+\begin{proof}
+By Section~\ref{prod}, $W$ has dimension three, is generically finite over the first factor and maps onto the surface $G$.
+Write $\eta=1/6$, so that $\epsilon(h;x)\ge\eta$ at a very general point of $X$.
+
+We use a local intersection bound twice.
+Suppose an irreducible component of the intersection of $a$ divisors has codimension $a$.
+At its generic point the local ring $R$ of the smooth ambient variety is regular of dimension $a$.
+The local equations generate a parameter ideal $J$, and the intersection coefficient is $\operatorname{length}(R/J)$ since they form a regular sequence.
+If $J\subseteq\m^{k}$ for the maximal ideal $\m$, then for each $n\ge 1$
+\[
+ \binom{n+a-1}{a}\operatorname{length}(R/J)
+ \ge \operatorname{length}(R/J^{n})
+ \ge \operatorname{length}(R/\m^{kn})=\binom{kn+a-1}{a}.
+\]
+Indeed $J^{i}/J^{i+1}$ is generated over $R/J$ by the degree-$i$ monomials in the $a$ generators, and the last equality uses regularity.
+Comparing leading terms gives $\operatorname{length}(R/J)\ge k^{a}$.
+
+\paragraph{Nonexceptional image.}
+Work on $X^{2}$, denoting the original pullbacks again by $h_{1},h_{2}$.
+Both modifications are isomorphisms at the generic point of $W$, so its image $\overline{W}$ is a base component of $\mathcal{V}'$ of the same generic order.
+There is no fixed prime divisor.
+Indeed a divisor dominating both factors is excluded by the off-diagonal base condition.
+Any other fixed prime divisor would be the product of one copy of $X$ with a prime surface on the other, and contraction would make this surface a fixed prime of the corresponding $W'_{i}$.
+
+Cut by two general members of $\mathcal{V}'$.
+Discard the components of the resulting four-cycle contained in the base, then intersect the remaining cycle properly with a third general member.
+None of the discarded components contains $\overline{W}$, since $\overline{W}$ is itself a base component.
+Thus the three cuts are proper at its generic point, with intersection coefficient at least $k^{3}$.
+The omitted contributions to the degree are nonnegative by nefness, so
+\[
+ k^{3}h_{1}h_{2}^{2}\overline{W}
+ \le m^{3}h_{1}h_{2}^{2}(a'_{1}h_{1}+a'_{2}h_{2})^{3}
+ =3m^{3}(a'_{1})^{2}a'_{2}(h^{3})^{2}.
+\]
+
+Put $S=\rho_{2}(G)$ and let $d$ be the $h_{1}$-degree of the general fibre of $\overline{W}\to S$.
+Over a dense open of $S$ the fibres have constant degree by generic flatness.
+Above this open choose a point of $\overline{W}$ where the projection to $S$ is smooth and the first coordinate $x$ is very general, using dominance of $\overline{W}$ over the first $X$.
+The fibre has a curve component through that point, identified with a curve through $x$ in the first $X$.
+Its $h$-degree is at least $\eta$, so $d\ge\eta$.
+The projection formula and \eqref{surface} give
+\[
+ h_{1}h_{2}^{2}\overline{W}=d\,h^{2}S\ge \eta q/12 .
+\]
+This proves the first bound.
+
+\paragraph{Curves on an exceptional image.}
+Suppose now that $G$ is exceptional.
+The choice of principalization makes $G$ a smooth projective surface.
+Let $M=M_{2}|_{G}$, a nef class, and let $\lambda$ be the coefficient of $G$ in $B_{2}$.
+There is a covering family of integral curves $F$ on $G$ such that for a general member
+\begin{equation}\label{creation}
+ MF\le\lambda,\qquad \lambda M^{2}\le C .
+\end{equation}
+Consider the blowup at which $G$ first appears.
+Take lines in a general projective-space fibre of the new exceptional divisor.
+At every stage remove all fixed divisors and divide the resulting moving class by $m$.
+At this blowup the new moving class is the pullback of the preceding one minus $d_{0}$ times the new exceptional divisor, where $md_{0}$ is the generic order of the remaining base ideal along the centre.
+The new exceptional divisor has degree $-1$ on a line, so the moving class has degree $d_{0}$.
+Earlier fixed divisors contribute effectively by pullback, hence $d_{0}\le\lambda$.
+The strict transforms of the lines sweep out a dense subset of $G$.
+After shrinking the irreducible parameter space so that the family is flat, they have constant numerical class.
+At each later nontrivial blowup a general such curve is not contained in the centre, so the further subtraction of an effective exceptional divisor can only decrease its degree.
+This proves the first inequality.
+For the second use
+\[
+ \lambda M^{2}\le B_{2}M_{2}^{2}
+ \le a'_{2}h_{2}M_{2}^{2}\le (a'_{2})^{3}h^{3}.
+\]
+In the last step replace each nef factor $M_{2}$ in turn by $a'_{2}h_{2}$, with effective difference $B_{2}$.
+
+\paragraph{A nef class from the incidence.}
+Let $W'\subset X\times G$ be the image of $W$ under $\rho_{1}\times\operatorname{id}_{G}$.
+A smooth projective resolution of $W'$ has maps $\nu$ to $X$ and $p$ to $G$, respectively generically finite and of generic relative dimension one.
+The numerical divisor class $B=p_{*}(\nu^{*}h^{2})$ on $G$ is nef, since for any integral curve $C_{0}\subset G$ the pullback $p^{*}C_{0}$ is effective and
+\[
+ BC_{0}=h^{2}\nu_{*}(p^{*}C_{0})\ge 0 .
+\]
+For a general $F$ in the family of \eqref{creation} we claim
+\begin{equation}\label{incidence}
+ B^{2}\ge\eta^{4},\qquad BF\ge q/12 .
+\end{equation}
+
+Choose a dense open of $X$ over which $\nu$ is finite étale.
+Over this open take a point $w$ such that $p$ is smooth at $w$ and $x=\nu(w)$ satisfies $\epsilon(h;x)\ge\eta$.
+Set $y=p(w)$.
+For every integral curve $C_{0}$ through $y$ the surface cycle $T=\nu_{*}(p^{*}C_{0})$ satisfies
+\[
+ \operatorname{mult}_{x}T
+ \ge \operatorname{mult}_{w}(p^{*}C_{0})
+ =\operatorname{mult}_{y}C_{0}.
+\]
+Indeed, analytically near $x$ the finite étale map is a disjoint union of isomorphisms, so the local pushforward sums the contributions of all sheets.
+The equality follows from smoothness of $p$ at $w$.
+On the blowup $\pi$ of $X$ at $x$ the class $\pi^{*}h-\eta E_{x}$ is nef.
+Its square has nonnegative intersection with the strict transform of $T$, whose intersection with $E_{x}^{2}$ is $-\operatorname{mult}_{x}T$.
+Thus
+\[
+ BC_{0}=h^{2}T\ge\eta^{2}\operatorname{mult}_{x}T
+ \ge\eta^{2}\operatorname{mult}_{y}C_{0}.
+\]
+It follows that the pullback of $B$ to the blowup of $G$ at $y$ minus $\eta^{2}$ times the exceptional curve is nef.
+Its square gives $B^{2}\ge\eta^{4}$.
+For the other estimate the open where $p$ is smooth and $\nu$ is étale has image containing a dense open of $G$.
+A general moving $F$ meets this image, so $\nu_{*}(p^{*}F)$ contains at least one prime surface.
+Now apply \eqref{surface}.
+
+\paragraph{Two cuts on the incidence.}
+On $X\times G$ use the system obtained by modifying the second factor alone, removing $mB_{2}$ and then restricting.
+It has class $m(a'_{1}h_{1}+M)$ and no fixed divisor, since its base over every point of $G$ has dimension at most one by the proof of \eqref{fibrebnd}.
+At the generic point of $W'$ its order is at least $k$.
+Indeed the first modification is an isomorphism there, and restriction from $X\times U_{2}$ sends the $k$-th power of the local maximal ideal into the $k$-th power of the maximal ideal on $X\times G$.
+Thus $W'$ has codimension two in this fivefold and occurs with coefficient at least $k^{2}$ in the intersection of two general members.
+
+Intersect with $h_{1}^{2}$ and push to $G$.
+By the projection formula $h_{1}^{2}[W']$ pushes forward to $B$, while in $h_{1}^{2}(a'_{1}h_{1}+M)^{2}$ only the cross term contributes.
+Dividing by $m^{2}$ gives
+\begin{equation}\label{incidenceorder}
+ \sigma^{2}B\preceq 2a'_{1}h^{3}M ,
+\end{equation}
+where the difference is pseudoeffective.
+Indeed one can cut the residual effective cycle by two general members of a free multiple of $h_{1}$ before pushing forward to $G$.
+The numerical class of a general moving $F$ is nef on the surface $G$, since it can be represented by a curve distinct from any given curve.
+Intersect \eqref{incidenceorder} with $F$, and then with the sum of its two nef sides to compare their squares.
+Equations \eqref{creation} and \eqref{incidence} yield
+\[
+ q\sigma^{2}\le C\lambda,\qquad
+ \eta^{4}\sigma^{4}\le C M^{2},\qquad \lambda M^{2}\le C .
+\]
+Multiplication gives $q\sigma^{6}\le C$.
+This applies also when $G$ arises after several blowups above a curve or a point.
+
+\paragraph{The geometric generic fibre.}
+Over the generic point of the first factor the base away from the diagonal point is finite, by the dimension statement in Section~\ref{prod}.
+At each remaining point the local ring on the generic fibre is the local ring at the generic point of the corresponding $W$, by localization.
+Its residue field is finite separable over $\C(X)$.
+After passing to an algebraic closure and localizing at any point above it, the local map is faithfully flat and the maximal ideal extends to the maximal ideal, since the residue field extension splits.
+Hence the order remains $k$.
+By Section~\ref{prod}, blowing up the diagonal point and subtracting the prescribed order leaves no base point on the exceptional plane.
+
+For large $q$ the residual ideal $I$ therefore has order less than $m$ at each base point $z$.
+On a smooth variety one has
+\[
+ \lct_{z}(I)\ge\frac{1}{\ord_{z}(I)}>\frac{1}{m} .
+\]
+The first inequality follows by restriction to a general smooth curve through $z$ \cite[Property~1.18]{mustata}.
+The inequality applies over any algebraically closed field of characteristic zero, for instance by descending the local data and a log resolution to a finitely generated field and embedding it in $\C$.
+This proves the klt assertion for either projection.
+
+Finiteness of the residual base and the klt assertion also hold over a general closed point.
+Over the common isomorphism open, blow up the diagonal section of the projection and subtract its prescribed exceptional multiplicity.
+The resulting family is smooth and projective over the open.
+The residual base is finite over a smaller open by properness and the generic dimension bound.
+The locus where the order on the fibre is at least $m$ is closed, since there all relative jets of order $m-1$ of the residual sections vanish.
+Its image and that of the residual base on the exceptional divisor are closed and miss the generic point.
+\end{proof}

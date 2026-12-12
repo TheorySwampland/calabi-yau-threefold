@@ -1,0 +1,282 @@
+\section{Adjunction on the product and on its factors}\label{models}
+
+The diagonal construction of OpenAI \cite{slc}, used in Lemma~\ref{initial}, excludes residual base components dominating both factors.
+To exclude components dominating even one factor, we compare an ample model of the product with an ample model of each factor on the corresponding geometric generic fibre.
+We keep the notation of Sections~\ref{prod} and~\ref{multi} and take $q$ sufficiently large.
+
+\begin{lemma}\label{geom}
+There are smooth projective threefolds $X_{i}$, a smooth projective sixfold $Y$ and projective birational morphisms $f_{i}\colon X_{i}\to X$, $g$ and $p$ making the following square commute.
+\[
+ \modelSquare
+\]
+Write $h_{i}=f_{i}^{*}h$, and let $F$ be the strict transform of $E$ on $Y$.
+On $X_{i}$ and $Y$ respectively there are ample rational classes $A_{i}$ and $D$ such that
+\begin{equation}\label{shape}
+ \begin{aligned}
+ A_{i}&\ge h_{i}, & f_{i*}A_{i}&=d_{i}h,\\
+ D&=g^{*}(A_{1}+A_{2})-tF-Z, &
+ D&\ge \tfrac{1}{2}g^{*}(A_{1}+A_{2}).
+ \end{aligned}
+\end{equation}
+Here $1\le d_{i}\le C$, $1/4\le t\le1$, and $Z\ge0$ is supported on primes distinct from $F$ and exceptional for $g$.
+The inequalities hold pointwise for suitable smooth representatives.
+The exceptional divisors satisfy the following conditions.
+\begin{enumerate}
+\item Apart from $F$, every $g$-exceptional prime has proper image in each original factor.
+\item Every four-dimensional centre of a $g$-exceptional prime on $X_{1}\times X_{2}$ is a product of two surfaces exceptional for the respective $f_{i}$.
+\item For any prime surface $S\subset X$, no $p$-exceptional prime has centre $E|_{S}$.
+\end{enumerate}
+Over a general first coordinate, $g$ is the blowup of $X_{2}$ at the diagonal point, and likewise with the factors interchanged.
+\end{lemma}
+
+\begin{proof}
+We give the fibre arguments over the first coordinate. The same construction will work over the second.
+
+\paragraph{The factor model.}
+On $U_{i}$ use the effective canonical divisor of the pulled-back volume form and set
+\[
+ L_{i}=K_{U_{i}}+M_{i}+10h_{i}.
+\]
+Here and below we use the same notation for pullbacks to higher models.
+By Bertini, a general member of a sufficiently divisible free multiple of $M_{i}+10h_{i}$, divided by that multiple, gives a klt boundary.
+The adjoint is big since $h_{i}$ is big, $M_{i}$ is semiample and $K_{U_{i}}$ is effective.
+By \cite[Theorem~1.2(2)--(3), Lemma~3.6.5(4), Definition~3.6.6]{bchm} it has a birational ample model $V_{i}$.
+Take a smooth common resolution $r_{i}\colon X_{i}\to U_{i}$, $\phi_{i}\colon X_{i}\to V_{i}$ by blowing up smooth centres on the source so that the exceptional divisor of $f_{i}=\rho_{i}r_{i}$ has simple normal crossings.
+Each $f_{i}$ is an isomorphism away from a closed subset of $X$ of dimension at most one.
+With compatible rational divisor representatives we have
+\begin{equation}\label{factor}
+ r_{i}^{*}L_{i}=P_{i}^{+}+G_{i},\qquad
+ P_{i}^{+}=\phi_{i}^{*}P_{i},\qquad
+ 0\le G_{i}\le r_{i}^{*}K_{U_{i}},
+\end{equation}
+where $P_{i}$ is ample and rational and $G_{i}$ is $\phi_{i}$-exceptional.
+
+We justify the upper bound and record a fact used throughout the proof.
+For a proper birational morphism $a$ of normal varieties and an effective integral $a$-exceptional divisor $H$ we have $a_{*}\OO(H)=\OO$, since the allowed poles map into codimension at least two.
+Thus for sufficiently divisible $k$, global generation of $kP_{i}$ implies that $kG_{i}$ is the entire fixed part of $|kr_{i}^{*}L_{i}|$.
+This complete system contains $kr_{i}^{*}K_{U_{i}}$ plus a free system, giving the bound in \eqref{factor}.
+In particular $G_{i}$ is also $f_{i}$-exceptional and $f_{i*}P_{i}^{+}=(a'_{i}+10)h$.
+
+Take a very general point $x\in X$ in the common isomorphism open of the models.
+By \eqref{factor}, $P_{i}^{+}-10h_{i}$ is a sum of a semiample class and an effective divisor missing $x$.
+For any integral curve on $V_{i}$ through $x$, its strict transform on $X_{i}$ maps birationally to its image on $X$, preserving the multiplicity at $x$.
+It follows that $\epsilon(P_{i};x)\ge10\epsilon(h;x)>10/7>s$.
+Use hats for the blowups at $x$, $\pi$ for their projections and $E_{x}$ for their exceptional divisors.
+Then $\widehat{P}_{i}=\pi^{*}P_{i}-sE_{x}$ is ample and
+\[
+ \widehat{r}_{i}^{*}(\pi^{*}L_{i}-sE_{x})
+ =\widehat{\phi}_{i}^{*}\widehat{P}_{i}+\widehat{G}_{i},
+ \qquad \widehat{G}_{i}=\pi^{*}G_{i}.
+\]
+Since $G_{i}$ misses $x$, $\widehat{G}_{i}$ is still exceptional over $\widehat{V}_{i}$.
+The same section algebra argument identifies $\widehat{V}_{i}$ as the ample model of $\pi^{*}L_{i}-sE_{x}$.
+This also holds at the geometric generic point.
+Indeed, blow up the graph of the varying point over the common isomorphism open and apply openness of fibrewise ampleness after clearing denominators for this fixed $s$.
+
+\paragraph{The boundary on the product.}
+Set $U=U_{1}\times U_{2}$.
+Take a projective log resolution $p_{0}\colon W\to U$ of the base ideal of $\mathcal{V}$ and the pullback of the original diagonal ideal.
+The induced map $W\to P$ pulls $E$ back to a divisor $F_{0}$ on $W$.
+This total transform is $p_{0}$-exceptional.
+Indeed the inverse image of the diagonal in $U$ has dimension three over the common isomorphism open.
+The rest lies in the product of the two inverse images of the omitted set, each of dimension at most two.
+
+After fixing the resolution, take on $U$ a boundary $\Gamma$ consisting of a general member of $\mathcal{V}$ divided by $m$, plus a general member of a high free multiple of $10(h_{1}+h_{2})$ divided by that multiple.
+We may assume $m>1$ by taking products of sections, replacing the base ideal by the corresponding power and multiplying the degree by the same integer.
+Thus $K_{U}+\Gamma\sim_{\Q}L_{1}+L_{2}$.
+Using compatible canonical divisors, define $B$ by
+\[
+ K_{W}+B=p_{0}^{*}(K_{U}+\Gamma)-sF_{0}.
+\]
+
+Let $\bar{\eta}$ be the geometric generic point of the first $X$.
+On this fibre we suppress extension of scalars to $\overline{\C(X)}$ and identify $U_{\bar{\eta}}$ with $U_{2}$.
+The diagonal point $x$ lies in the common isomorphism open.
+The morphism $W_{\bar{\eta}}\to U_{2}$ factors through $\widehat{U}_{2}$, and $F_{0}|_{W_{\bar{\eta}}}$ is the total pullback of $E_{x}$.
+By Section~\ref{prod}, the diagonal order of a general member of $\mathcal{V}$ is exactly $m(2+s)$, and the extra free summand of $\Gamma$ misses $x$.
+The discrepancy of the point blowup is two, so for $\Gamma_{\bar{\eta}}$ and its strict transform $\widehat{\Gamma}$ we have
+\[
+ K_{\widehat{U}_{2}}+\widehat{\Gamma}
+ =\pi^{*}(K_{U_{2}}+\Gamma_{\bar{\eta}})-sE_{x}.
+\]
+Consequently $B_{\bar{\eta}}$ is the log pullback of this boundary, with coefficient zero on the strict transform of $E_{x}$.
+
+The pair $(\widehat{U}_{2},\widehat{\Gamma})$ is klt.
+Indeed, after subtracting the prescribed exceptional power the system is free along $E_{x}$, and Lemma~\ref{multlemma} gives the klt inequality for its residual ideal with exponent $1/m$ at every other base point.
+The resolution restricts to a log resolution on the geometric generic fibre by generic smoothness applied to the strata.
+For the residual ideal $I$ and any prime $J$ in the fixed or exceptional support on $W_{\bar{\eta}}$, the coefficient of the log pullback is
+\[
+ 1-A_{\widehat{U}_{2}}(J)+\frac{\ord_{J}(I)}{m}<1,
+\]
+where $A_{\widehat{U}_{2}}(J)$ is the log discrepancy.
+By Bertini, general members of the free parts have simple normal crossings with the existing support and enter with coefficients less than one.
+We impose the Bertini conditions on $W$ and on both geometric generic fibres simultaneously.
+This is possible with complex coefficients since the complex points of the parameter spaces remain Zariski dense after extension of scalars.
+
+As in Lemma~\ref{initial}, raise negative coefficients of $B$ to zero and lower coefficients at least one to rational numbers in $(0,1)$.
+The resulting boundary $B'$ is klt and satisfies
+\begin{equation}\label{productadj}
+ K_{W}+B'=p_{0}^{*}(K_{U}+\Gamma)-sF_{0}+G-N,\qquad G,N\ge0.
+\end{equation}
+Only $p_{0}$-exceptional divisors can have negative coefficient in $B$, so $G$ is $p_{0}$-exceptional.
+Since the strict transform of $E_{x}$ has coefficient zero in $B_{\bar{\eta}}$, the divisor $G_{\bar{\eta}}$ is also exceptional over $\widehat{U}_{2}$.
+A prime dominating either coordinate restricts to a divisor with unchanged coefficients on the corresponding geometric generic fibre, by separability and compatibility of relative canonical divisors with generic restriction.
+Hence every component of $N$ has proper image in both copies of $X$.
+The adjoint in \eqref{productadj} is big since $K_{W}$ is effective and the general free summand representing the pullback of $10(h_{1}+h_{2})$ is big and unaffected by the coefficient changes.
+
+\paragraph{The projection from the ample model.}
+Apply \cite[Theorem~1.2 and \S 3.6]{bchm} again to obtain the ample model $V$ with ample adjoint $P_{V}$ and a smooth common resolution $\lambda\colon T'\to W$, $\psi\colon T'\to V$ such that
+\[
+ \lambda^{*}(K_{W}+B')=\psi^{*}P_{V}+G_{V},\qquad G_{V}\ge0,
+\]
+with $G_{V}$ exceptional for $\psi$.
+The pair on $V$ with the pushed-forward boundary is klt, since the effective difference $G_{V}$ can only increase log discrepancies on this and higher resolutions.
+Thus every fibre of $\psi$ is rationally chain connected by \cite[Corollary~1.6]{hm}.
+
+We explain why the rational projection $V\dashrightarrow X$ to the first factor gives a projective morphism over a dense open of $X$.
+As in Lemma~\ref{initial}, a very general $x\in X$ lies on no rational curve.
+Every $\psi$-fibre whose image in $X$ contains $x$ therefore maps entirely to $x$.
+Since $T'$ surjects onto the graph closure $\Lambda\subset V\times X$, each fibre of $\Lambda\to V$ meeting $V\times\{x\}$ consists of one point.
+This proper birational projection is finite near those fibres and hence an isomorphism there by normality.
+Remove from $X$ the closed image of the non-isomorphism locus in $\Lambda$, obtaining $X^{\circ}$.
+Then $\Lambda|_{X^{\circ}}$ identifies with an open $V^{\circ}\subset V$ projective over $X^{\circ}$, and $T'|_{X^{\circ}}=\psi^{-1}(V^{\circ})$.
+
+The geometric generic fibre $V_{\bar{\eta}}$ is normal by localization and separability. Its integrality follows because the function field of the generic fibre is the regular extension of the first $\C(X)$ given by $\C(X^{2})$.
+The birational morphisms restrict to birational morphisms there.
+Every exceptional centre dominating the base retains codimension at least two by the dimension formula, so $(G_{V})_{\bar{\eta}}$ is exceptional over $V_{\bar{\eta}}$.
+
+\paragraph{Transfer of sections.}
+Take $k$ sufficiently divisible throughout, for both projections at once.
+Pull a section of $kP_{V}$ back to $T'$, add $kG_{V}$ to its zero divisor and descend to $W$.
+Adding $kN$ gives a section of
+\[
+ kp_{0}^{*}(K_{U}+\Gamma)-ksF_{0}+kG.
+\]
+Push down to $U$, using normality to remove the allowed poles along $kG$.
+The strict diagonal exceptional divisor occurs in $F_{0}$ with coefficient one and is absent from $G$ and $N$.
+Thus the resulting section of $k(L_{1}+L_{2})$ has order at least $ks$ along the generic diagonal.
+Here we fix the line bundle isomorphism given by $K_{U}+\Gamma\sim_{\Q}L_{1}+L_{2}$.
+Pull to $X_{1}\times X_{2}$ and divide out $k(G_{1}+G_{2})$.
+This division holds for the complete exterior product by \eqref{factor} and the tensor product formula for sections, hence for the subsystem.
+The two fixed divisors miss the generic diagonal.
+Denote the transferred system by $\mathcal{V}^{+}\subset |k(P_{1}^{+}+P_{2}^{+})|$.
+
+We claim that over $\bar{\eta}$, on the blowup $\widehat{X}_{2}$, the system $\mathcal{V}^{+}$ generates everywhere after subtraction of $ksE_{x}$.
+Take a smooth common resolution $R$ of $T'_{\bar{\eta}}$ and $\widehat{X}_{2}$ over $\widehat{U}_{2}$.
+The left diagonal arrow below is induced by $W_{\bar{\eta}}\to\widehat{U}_{2}$.
+\[
+ \fibreComparison
+\]
+Write $d=\psi_{\bar{\eta}}a$ and $e=\widehat{\phi}_{2}b$, so $c=\widehat{r}_{2}b$.
+Set $H_{V}=a^{*}(G_{V})_{\bar{\eta}}$, $H_{G}=(\lambda_{\bar{\eta}}a)^{*}G_{\bar{\eta}}$ and $D'_{2}=\pi^{*}L_{2}-sE_{x}$.
+Trivialize the constant line bundles from the first factor.
+Since $N_{\bar{\eta}}=0$, equations \eqref{productadj} and \eqref{factor} give three presentations of the pulled-back adjoint on $R$,
+\[
+ d^{*}(P_{V}|_{V_{\bar{\eta}}})+H_{V}
+ \sim_{\Q}c^{*}D'_{2}+H_{G}
+ \sim_{\Q}e^{*}\widehat{P}_{2}+b^{*}\widehat{G}_{2}+H_{G}.
+\]
+
+Choose $k$ so that $kP_{V}$ and $k\widehat{P}_{2}$ are generated.
+In degree $k$ the first presentation has fixed part $kH_{V}$ because $H_{V}$ is $d$-exceptional.
+In the middle presentation first push by $c$ to remove $kH_{G}$, which is effective and $c$-exceptional.
+On $\widehat{U}_{2}$ this leaves the complete system $|kD'_{2}|$.
+On $\widehat{X}_{2}$ its pullback has fixed part $k\widehat{G}_{2}$ and free part pulled back from $|k\widehat{P}_{2}|$, by the point blowup calculation.
+Pulling back further by $b$ gives the fixed part in the last presentation after restoring $kH_{G}$.
+Normality gives the complete systems at each step, so uniqueness of the fixed divisor gives
+\begin{equation}\label{fixedtransfer}
+ kH_{V}=kH_{G}+kb^{*}\widehat{G}_{2}.
+\end{equation}
+Taking $\Proj$ of the corresponding section algebras in divisible degrees identifies $V_{\bar{\eta}}$ with $\widehat{V}_{2}$ as polarized varieties.
+
+This comparison used the complete linear systems on $R$.
+To treat the subsystem, let $Q$ be the zero divisor of a nonzero global section restricted to $V_{\bar{\eta}}$ and $Q^{+}$ that of the transferred section on $\widehat{X}_{2}$ after subtraction of $ksE_{x}$.
+The same line bundle isomorphisms used in the transfer identify the two pulled-back sections after restoring the fixed parts.
+Their zero divisors on $R$ therefore satisfy
+\[
+ d^{*}Q+kH_{V}=b^{*}Q^{+}+kH_{G}+kb^{*}\widehat{G}_{2},
+\]
+since the first fixed divisor and $N$ vanish on this fibre.
+Thus $d^{*}Q=b^{*}Q^{+}$ by \eqref{fixedtransfer}.
+The restrictions of global sections of $kP_{V}$ generate at every point of $V_{\bar{\eta}}$.
+Surjectivity of $b$ proves the claim without needing surjectivity of the restriction map on sections.
+Interchanging the factors proves the same claim over the other geometric generic point.
+
+\paragraph{The span of the two systems.}
+On $X_{1}\times X_{2}$ put $L_{0}=M_{1}+M_{2}+P_{1}^{+}+P_{2}^{+}$.
+Choose the common degree $k$ sufficiently divisible that
+\[
+ n=\frac{ks}{m(2+s)}\in\Z_{>0},\qquad
+ k-nm=\frac{2k}{2+s}>0
+\]
+and all the auxiliary systems below are free.
+In $|kL_{0}|$ take the linear span of the following subsystems.
+\begin{enumerate}
+\item Multiply $\mathcal{V}^{+}$ by the free system $|k(M_{1}+M_{2})|$.
+\item From $\mathcal{V}$ take products of $n$ members and multiply by the free systems $|(k-nm)(M_{1}+M_{2})|$ and $|k(P_{1}^{+}+P_{2}^{+})|$.
+\end{enumerate}
+The first subsystem has order at least $ks$ along the generic diagonal, and the second has order exactly $nm(2+s)=ks$.
+After removing this common order the base locus of the span is the intersection of the residual base loci.
+The first subsystem generates on both geometric generic fibres after the point blowup and subtraction.
+For each prime surface $S\subset X$, both factors are unchanged over its generic point.
+By Section~\ref{prod} the second subsystem therefore has a section nonvanishing at the generic point of $E|_{S}$ after subtraction.
+
+\paragraph{Principalization and the centres.}
+First principalize the pullback of the original diagonal ideal on $X_{1}\times X_{2}$, obtaining $Y_{0}\to X_{1}\times X_{2}$ and a morphism $Y_{0}\to P$.
+Use the resolution of marked ideals with mark one and the ordered simple normal crossings boundary of the factor modifications \cite[Definition~2.1.3, Proposition~3.0.8]{wlod}.
+The smooth centres lie in the support of the successive controlled transforms, so nothing changes off the inverse image of the diagonal.
+Where both factors are isomorphic to $X$ near the diagonal, this procedure gives just the ordinary diagonal blowup.
+Indeed, by étale functoriality one can check this for a coordinate subspace with empty boundary.
+Translations along that subspace force the first nonempty centre to be the whole subspace, and after blowing it up the controlled transform is the unit ideal.
+
+Let $F_{*}$ be the strict transform of $E$ on $Y_{0}$.
+Subtract only $ksF_{*}$ from the pulled-back system, then principalize the residual base ideal with the existing boundary to obtain $Y$.
+The generic order justifies division by this Cartier factor.
+We require no divisibility by the full diagonal ideal to that power over the locus where the factors have changed.
+The second principalization leaves the complement of the residual base locus unchanged.
+The resulting morphisms $g$ and $p$ have the following properties.
+
+On the geometric generic fibre of either projection, $Y_{0}$ restricts to the point blowup of the opposite modified factor, and the first subsystem leaves no residual base there.
+By properness, the image of the residual base locus misses a dense open in each coordinate.
+This proves the description of the general fibres and excludes any $g$-exceptional prime other than $F$ dominating either original factor.
+Over the generic point of $E|_{S}$ the second subsystem generates after subtraction, so $p$ is an isomorphism there.
+
+Consider a four-dimensional centre on $X_{1}\times X_{2}$ whose generic point lies off the inverse image of the diagonal.
+Both projections have dimension at most two, so the centre is the product of two surfaces.
+It lies in the base of the second subsystem.
+If the first surface mapped onto a surface in $X$, fixing a general point of the second surface and mapping to $U_{1}\times U_{2}$ would give a surface of base points generically outside the first exceptional set.
+This contradicts \eqref{fibrebnd}, which holds even if the fixed point maps into the second exceptional set.
+The same argument applies on the other side.
+
+Over the diagonal, take the open where both factor morphisms are isomorphisms.
+Its inverse image on the product has dimension three, and its complement in the diagonal has dimension at most one.
+Over the generic point of any curve each $f_{i}$ has fibre dimension at most one, since its inverse image of the curve has dimension at most two.
+A four-dimensional centre here must therefore lie over a single point and be a product of two surface components of the respective fibres.
+
+The span has no fixed prime on $X_{1}\times X_{2}$, since its base away from the diagonal projects to proper subsets on both sides and the inverse image of the diagonal has dimension at most four.
+Dividing the moving part on $Y$ by $k$ now gives a semiample class
+\[
+ M_{0}=g^{*}L_{0}-sF-Z_{0},
+\]
+where $Z_{0}$ is effective, $g$-exceptional and has no component $F$.
+In particular $Z_{0}$ includes the extra terms in the pullback of $sF_{*}$ from $Y_{0}$.
+
+\paragraph{An ample representative.}
+Since $f_{i}$ and $g$ are composites of blowups, there are effective exceptional divisors $T_{i}$ and $T_{0}$ whose negatives are relatively ample for the respective morphisms.
+At each step one can add a sufficiently small positive multiple of the new exceptional divisor to the pullback of the preceding one.
+Choose small positive rational $\varepsilon_{i}$ so that $J_{i}=h_{i}-\varepsilon_{i}T_{i}$ is ample.
+Then choose a positive rational $u$ so small that $J_{0}=g^{*}(J_{1}+J_{2})-uT_{0}$ is ample and $t=s+u\ord_{F}(T_{0})\le1$.
+Set
+\begin{align*}
+ A_{i}&=2(M_{i}+P_{i}^{+}+J_{i}+h_{i}),\\
+ D&=M_{0}+g^{*}(L_{0}+2h_{1}+2h_{2}+J_{1}+J_{2})+J_{0}.
+\end{align*}
+Expanding gives \eqref{shape} with $Z=Z_{0}+u(T_{0}-\ord_{F}(T_{0})F)\ge0$ and $1/4\le t\le1$.
+In fact
+\[
+ D-\tfrac{1}{2}g^{*}(A_{1}+A_{2})=M_{0}+g^{*}(h_{1}+h_{2})+J_{0}.
+\]
+Use smooth semipositive representatives for the semiample terms and positive representatives for the ample terms, with the same choices on both sides.
+This gives the asserted form inequalities.
+Finally $d_{i}=2(a'_{i}+(a'_{i}+10)+1+1)=4a'_{i}+24$, independently of the resolutions and the auxiliary degrees.
+\end{proof}

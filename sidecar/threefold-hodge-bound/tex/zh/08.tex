@@ -1,0 +1,191 @@
+\section{nef 极限处的范数估计}\label{mixed}
+
+即使除子上的指标配对发生退化，我们仍需控制一个杯积的范数。
+本节和下一节所用的类均为指定 Hodge 型的实上同调类。
+Hodge 范数沿用第~\ref{middle}~节的约定。
+
+先确定符号。
+在紧连通的 $n$ 维 Kähler 流形上，固定 $1\le p\le n/2$，设 $T$ 是 $n-2p$ 个 Kähler 类的乘积，$J$ 是另一个 Kähler 类。
+由混合硬 Lefschetz 定理与混合 Lefschetz 分解 \cite[定理~B、C]{dn}，配对 $\int uvT$ 在 $H^{p,p}$ 上非退化，且分解
+\[
+ H^{p,p}=\ker(TJ\smile\cdot)\oplus JH^{p-1,p-1}
+\]
+是正交的。
+因此配对限制到两个直和项上都非退化。
+让所有 Kähler 类连续变形到同一个类。
+原始子空间连续变化且维数不变，故限制配对的符号差不变。
+由通常的 Hodge--Riemann 双线性关系 \cite[第~6~章]{voisin}，原始类上的配对在 $p=1$ 时负定，在 $p=2$ 时正定，与 \cite[式~(2.2) 及定理~2.2]{li} 一致。
+特别地，$p=1$ 时的指标配对恰有一个正方向。
+对 nef 因子，将其写成 Kähler 类的极限。
+极限配对至多有一个正方向，故只要存在自交为正的向量，模去根空间后就恰有一个正方向。
+
+设 $Y$ 为光滑连通的射影六维簇，$\omega$ 为 Kähler 形式，$H$ 为光滑闭半正 $(1,1)$ 形式，逐点满足 $0\le H\le C\omega$。
+假设
+\[
+ \int_{Y}\omega^{6}\le C,\qquad
+ \int_{Y}\omega^{4}H^{2}\ge c,\qquad
+ \int_{Y}\omega^{3}H^{3}\ge c>0 .
+\]
+在 $H^{1,1}(Y,\R)$ 上定义
+\[
+ L(u,v)=\int_{Y}uv\,\omega^{2}H^{2},\qquad
+ |u|_{L}^{2}=2\frac{L(u,\omega)^{2}}{L(\omega,\omega)}-L(u,u).
+\]
+这里的 $L$ 表示配对，与第~\ref{selector}~节的极化无关。
+上式给出的 $|u|_{L}$ 是半范数，其核为 $\ker L$。
+
+\begin{lemma}\label{nef}
+对 $B\in H^{2,2}(Y,\R)$，令 $\ell_{B}(u)=\int_{Y}Bu\,\omega H^{2}$。
+设存在 $K\ge 0$，使得对所有 $u\in H^{1,1}(Y,\R)$ 都有
+\[
+ \left|\int_{Y}B^{2}H^{2}\right|\le K^{2},\qquad
+ |\ell_{B}(u)|\le K|u|_{L}.
+\]
+则 $\norm{BH^{2}}_{\omega}\le C'K$，其中 $C'$ 只依赖于 $c,C$。
+\end{lemma}
+
+\subsection{指标配对的比较}
+
+对任一这样的指标配对 $T$ 和自交为正的向量 $a$，用 $|u|_{T,a}$ 表示以 $a$ 为参考向量的同类半范数。
+当 $a=\omega$ 时省略该下标。
+在模去 $\ker T$ 所得的商空间上，将 $T$ 在 $a^{\perp}$ 上的符号反转就得到这个范数对应的内积。
+因此 $T$ 给出商空间到其对偶空间的等距同构。
+特别地，$|T(u,v)|\le |u|_{T,a}|v|_{T,a}$。
+对另一个自交为正的向量 $b$，令 $\gamma=T(a,b)/\sqrt{T(a,a)T(b,b)}$。
+将 $|b|_{T,a}^{2}=(2\gamma^{2}-1)T(b,b)$ 代入此不等式，得到
+\begin{equation}\label{refvector}
+ |u|_{T,b}^{2}\le (4\gamma^{2}-1)|u|_{T,a}^{2}.
+\end{equation}
+
+令 $P'$ 为三个 nef 类的乘积，置 $L_{0}(u,v)=\int P'\omega uv$，并假设 $L_{0}(\omega,\omega)>0$。
+若在 nef 序下 $0\le J\le C\omega$，即 $J$ 和 $C\omega-J$ 均为 nef 类，则
+\begin{equation}\label{comp}
+ \left|\int P'Juv\right|\le C_{1}|u|_{L_{0}}|v|_{L_{0}}.
+\end{equation}
+事实上，令 $L_{J}(u,v)=\int P'Juv$，以 $\omega$ 为参考向量的指标不等式给出
+\[
+ L_{J}(u,u)\le \frac{L_{0}(J,u)^{2}}{L_{0}(J,\omega)}
+ \le 2\frac{L_{0}(J,\omega)}{L_{0}(\omega,\omega)}|u|_{L_{0}}^{2}
+ \le 2C|u|_{L_{0}}^{2}.
+\]
+中间的不等式用到了 $L_{0}(J,J)\ge 0$ 和上述关于 $L_{0}$ 的对偶性。
+若第一个分母为零，则给 $J$ 加上 $\omega$ 的一个小正倍数，再取极限。
+对 $C\omega-J$ 也应用此上界，即得 $L_{J}(u,u)$ 的下界。
+由极化和缩放得到 \eqref{comp}。
+在三维情形下取 $P'=1$，同一证明仍然成立。
+
+若 $\omega\le J\le C\omega$，则半范数 $|\cdot|_{L_{0}}$ 和 $|\cdot|_{L_{J}}$ 一致等价。
+一个方向由 \eqref{comp} 及 $L_{J}(\omega,\omega)\ge L_{0}(\omega,\omega)$ 得到。
+反向则交换 $\omega$ 和 $J$，再对两个配对都应用 \eqref{refvector}。
+事实上，取 $a=\omega$、$b=J$ 时，nef 序下的比较给出 $\gamma\le C$。
+特别地，若在 nef 序下 $0\le A\le C\omega$，则
+\begin{equation}\label{twoforms}
+ \left|\int A^{2}H^{2}uv\right|+
+ \left|\int A\omega H^{2}uv\right|\le C_{2}|u|_{L}|v|_{L}.
+\end{equation}
+取 $J=A$，分别对 $P'=\omega H^{2}$ 和 $P'=(\omega+A)H^{2}$ 应用 \eqref{comp}。
+由刚证明的比较，两个参考半范数一致等价。
+两积分相减即得 $A^{2}$ 项的界。
+
+\subsection{单调性与根空间}
+
+\begin{proof}[引理~\ref{nef}~的证明]
+对 $0<\varepsilon\le 1$，置
+\[
+ H_{\varepsilon}=H+\varepsilon\omega,\qquad
+ L_{\varepsilon}(u,v)=\int uv\,\omega^{2}H_{\varepsilon}^{2}.
+\]
+给定 $G\in H^{2,2}(Y,\R)$，混合硬 Lefschetz 定理给出唯一的 $u_{\varepsilon}\in H^{1,1}(Y,\R)$ 使得
+\[
+ G_{\varepsilon}=G+\omega u_{\varepsilon},\qquad
+ G_{\varepsilon}\omega H_{\varepsilon}^{2}=0.
+\]
+当 $\varepsilon>0$ 时，$L_{\varepsilon}$ 可逆，故解光滑地依赖于 $\varepsilon$。
+令 $Q_{\varepsilon}(G)=\int G_{\varepsilon}^{2}H_{\varepsilon}^{2}$，则
+\[
+ Q_{\varepsilon}(G)\ge 0,\qquad
+ \frac{d}{d\varepsilon}Q_{\varepsilon}(G)
+ =2\int G_{\varepsilon}^{2}\omega H_{\varepsilon}\ge 0.
+\]
+由原始性，含 $du_{\varepsilon}/d\varepsilon$ 的项为零。
+两个不等式都用了原始 $(2,2)$ 类上配对的正定性。
+第一个取 $(T,J)=(H_{\varepsilon}^{2},\omega)$，第二个取 $(T,J)=(\omega H_{\varepsilon},H_{\varepsilon})$。
+两次的原始性条件都是 $G_{\varepsilon}TJ=0$。
+
+设 $\norm{G}_{\omega}=1$。
+由于 $\omega\le H_{1}\le (C+1)\omega$，连续两次应用上面的比较可知，$|\cdot|_{L_{1}}$ 与 $\int uv\,\omega^{4}$ 对应的范数一致等价。
+由 Lefschetz 分解，后一个范数与通常的 Hodge 范数等价，等价常数只依赖于维数。
+在等式
+\[
+ L_{1}(u_{1},v)=-\int Gv\,\omega H_{1}^{2}
+\]
+中，取调和代表，利用逐点比较和 Cauchy--Schwarz 不等式可知右端的对偶范数有界。
+由 $L_{1}$ 的对偶性，$\norm{u_{1}}_{\omega}$ 有界，再作同样的逐点估计即得 $Q_{1}(G)\le C_{3}$。
+单调性给出 $0\le Q_{\varepsilon}(G)\le C_{3}$。
+又有
+\begin{align*}
+ L_{\varepsilon}(u_{\varepsilon},u_{\varepsilon})
+   &=\int G^{2}H_{\varepsilon}^{2}-Q_{\varepsilon}(G),\\
+ L_{\varepsilon}(u_{\varepsilon},\omega)
+   &=-\int G\omega^{2}H_{\varepsilon}^{2}.
+\end{align*}
+由 $H_{\varepsilon}\le (C+1)\omega$ 及 $\int\omega^{6}\le C$，两个右端都有界。
+结合 $L_{\varepsilon}(\omega,\omega)\ge c$ 得到 $|u_{\varepsilon}|_{L_{\varepsilon}}\le C_{4}$。
+
+下面固定 $Y,H,\omega,B$，证明 $\ell_{B,\varepsilon}(u)=\int Bu\,\omega H_{\varepsilon}^{2}$ 关于 $|\cdot|_{L_{\varepsilon}}$ 的对偶范数收敛到 $\ell_{B}$ 在模去 $\ker L$ 所得商空间上的对偶范数。
+写成
+\begin{align*}
+ L_{\varepsilon}&=L+\varepsilon L'+\varepsilon^{2}L'',\\
+ L'(u,v)&=2\int uv\,\omega^{3}H,\qquad
+ L''(u,v)=\int uv\,\omega^{4}.
+\end{align*}
+令 $K_{1}=\ker L$。
+若 $u\in K_{1}$，则 $L'(u,H)=2L(u,\omega)=0$，而 $L'(H,H)\ge 2c$。
+对配对 $L'$ 而言，$H$ 的正交补模去 $\ker L'$ 后负定。
+因此 $L'|_{K_{1}}$ 半负定，且其根空间 $K_{2}$ 包含于 $\ker L'$。
+若 $u\in K_{2}$，则由对偶性有 $\omega^{3}Hu=0$，又有 $\int\omega^{2}(Hu)^{2}=L(u,u)=0$。
+对原始类 $Hu$ 应用通常的 Hodge--Riemann 双线性关系即得 $Hu=0$。
+故 $K_{2}$ 关于 $L''$ 与 $H$ 正交。
+由于 $L''$ 非退化且 $L''(H,H)\ge c$，它在 $K_{2}$ 上的限制负定。
+
+取分解 $H^{1,1}(Y,\R)=V_{0}\oplus V_{1}\oplus K_{2}$，使 $\omega\in V_{0}$ 且 $K_{1}=V_{1}\oplus K_{2}$。
+在固定的一组基中，将第二组基向量乘以 $\varepsilon^{-1/2}$，第三组乘以 $\varepsilon^{-1}$。
+在这样选取的基下，配对矩阵与余向量的极限为
+\[
+ L_{\varepsilon}\longrightarrow
+ \begin{pmatrix}
+ L|_{V_{0}}&0&0\\
+ 0&L'|_{V_{1}}&0\\
+ 0&0&L''|_{K_{2}}
+ \end{pmatrix},
+ \qquad
+ \ell_{B,\varepsilon}\longrightarrow(\ell_{B}|_{V_{0}},0,0).
+\]
+事实上，$L$ 与 $K_{1}$ 的配对为零，$L'$ 与 $K_{2}$ 的配对为零。
+由假设，$\ell_{B}$ 在 $K_{1}$ 上为零。
+又因 $K_{2}$ 上有 $Hu=0$，缩放前 $\ell_{B,\varepsilon}|_{K_{2}}=O(\varepsilon^{2})$。
+极限的三个对角块都非退化，参考向量仍在第一块内。
+因此定义这些范数的内积矩阵有正定极限，其逆矩阵也收敛。
+这就证明了每个固定模型上的对偶范数收敛，无需一致的收敛速度。
+
+同样将 $B$ 调整为原始类 $B_{\varepsilon}=B+\omega v_{\varepsilon}$。
+由 $L_{\varepsilon}(v_{\varepsilon},\cdot)=-\ell_{B,\varepsilon}$，刚才考虑的对偶范数等于 $|v_{\varepsilon}|_{L_{\varepsilon}}$，其极限至多为 $K$。
+于是
+\[
+ \limsup_{\varepsilon\downarrow 0}Q_{\varepsilon}(B)
+ =\limsup_{\varepsilon\downarrow 0}
+ \left(\int B^{2}H_{\varepsilon}^{2}-L_{\varepsilon}(v_{\varepsilon},v_{\varepsilon})\right)
+ \le 2K^{2}.
+\]
+利用原始性并在混合原始子空间上应用 Cauchy--Schwarz 不等式，得到
+\begin{align*}
+ \left|\int BG H_{\varepsilon}^{2}\right|
+ &=\left|\int B_{\varepsilon}G_{\varepsilon}H_{\varepsilon}^{2}
+          -\ell_{B,\varepsilon}(u_{\varepsilon})\right|\\
+ &\le\sqrt{Q_{\varepsilon}(B)Q_{\varepsilon}(G)}
+       +|\ell_{B,\varepsilon}(u_{\varepsilon})|.
+\end{align*}
+取极限即得对每个单位向量 $G$ 都有 $|\int BGH^{2}|\le C'K$。
+Hodge 星算子给出 $(4,4)$ 型与 $(2,2)$ 型单位球面间的等距同构，故得所需的界。
+此界不依赖于配对退化时最小非零特征值的绝对值。
+\end{proof}

@@ -1,0 +1,262 @@
+\section{The contribution over proper images}\label{estimate}
+
+In the diagonal argument of OpenAI \cite{slc} used in Section~\ref{middle}, a class from $T(X)$ pulls back to zero along any map from a smooth projective variety with proper image in $X$.
+Divisor classes may survive on surfaces.
+We now estimate their total contribution along $Z$ in \eqref{shape}.
+The construction of sections is complete, so we rescale $h$ to have $h^{3}=1$ and write $h_{i}=f_{i}^{*}h$.
+More precisely, if the former class was $a h$ with $a\in[1,2^{1/3}]$, then $A_{i},D,t,Z$ stay unchanged and the pushforward coefficients are now $d_{i}=a(4a'_{i}+24)$.
+All comparison constants change by bounded factors.
+In particular, by \eqref{surface},
+\[
+ |Shu|\le C(Sh^{2})\norm{u},\qquad
+ \norm{u}^{2}=-hu^{2}\qquad (h^{2}u=0)
+\]
+for every prime surface $S$ in the original $X$.
+
+We use the geometry of Lemma~\ref{geom} with $A=A_{1}+A_{2}$ and allow the $A_{i}$ to be rescaled independently, provided that
+\begin{gather*}
+ \omega=A-tF-Z,\qquad \omega\ge\delta A,\qquad A_{i}\ge\delta h_{i},\\
+ f_{i*}A_{i}=d_{i}h,\qquad c\le d_{i}\le C,\qquad c\le t\le C .
+\end{gather*}
+Here $\omega$ and the $A_{i}$ are Kähler on their respective spaces and the inequalities of forms hold for simultaneous smooth representatives, with $\delta>0$.
+The constants in this section may depend on these bounds and the constant in the surface estimate.
+In particular, $t$ may vary with the model.
+When $A_{1}$ is multiplied by $1+R$ and $\omega$ is replaced by $\omega+RA_{1}$, the estimates apply with constants allowed to depend on fixed $R\ge 1$.
+
+\subsection{Primitive lifts}
+
+Use the common kernel
+\[
+ U_{0}=\{u\in H^{1,1}(X,\R)\mid h^{2}u=0,\quad
+                 A_{i}^{2}f_{i}^{*}u=0\quad (i=1,2)\}.
+\]
+It has dimension $r\ge\rho(X)-3$ and inner product $\langle u,v\rangle=-huv$.
+For $u\in U_{0}$ define $\alpha_{i}(u)\in H^{1,1}(X_{i},\R)$ by ordinary hard Lefschetz,
+\[
+ A_{i}\alpha_{i}(u)=f_{i}^{*}(hu).
+\]
+Both $f_{i}^{*}u$ and $\alpha_{i}(u)$ are $A_{i}$-primitive, the former by the common kernel condition and the latter since $A_{i}^{2}\alpha_{i}(u)=d_{i}h^{2}u=0$.
+We claim
+\begin{equation}\label{lift}
+ b_{i}(u,v)=-\int_{X_{i}} A_{i}\alpha_{i}(u)\alpha_{i}(v),\qquad
+ c'\norm{u}^{2}\le b_{i}(u,u)\le C'\norm{u}^{2}.
+\end{equation}
+Indeed, let $Q(v,w)=\int_{X_{i}}A_{i}vw$ and $Q_{0}(v,w)=\int_{X_{i}}h_{i}vw$.
+With reference vector $A_{i}$ and $v=f_{i}^{*}u$, primitivity and the projection formula give
+\[
+ |v|_{Q,A_{i}}^{2}=d_{i}\norm{u}^{2},\qquad
+ |\alpha_{i}(u)|_{Q,A_{i}}^{2}=b_{i}(u,u).
+\]
+Apply \eqref{comp} in dimension three to $Q(\alpha_{i}(u),w)=Q_{0}(v,w)$ and use duality for $Q$ to obtain the upper bound.
+Testing on $w=v$ gives the lower bound since $Q_{0}(v,v)=-\norm{u}^{2}$.
+Rescaling $A_{i}$ by a positive scalar leaves $U_{0}$ unchanged and divides $\alpha_{i}$ by that scalar.
+
+\begin{lemma}\label{error}
+For an orthonormal basis $e_{1},\ldots,e_{r}$ of $U_{0}$,
+\[
+ \norm{Z\sum_{k=1}^{r}\alpha_{1}(e_{k})\,f_{2}^{*}(he_{k})}_{\omega}
+ \le C\sqrt{r}.
+\]
+The same estimate holds with the two factors interchanged.
+The constant is independent of the number of exceptional primes and their intersection multiplicities.
+\end{lemma}
+
+\begin{proof}
+Take $H=h_{2}$ and let $L$ be the pairing of Section~\ref{mixed}.
+The mixed intersection inequalities and $A_{i}h_{i}^{2}=d_{i}$ give $\delta^{3}\le A_{i}^{3}\le d_{i}^{3}$.
+As $A-\omega$ is effective and $A,\omega$ are nef, we have
+\[
+ \int_{Y}\omega^{6}\le \int_{Y}A^{6}=20A_{1}^{3}A_{2}^{3},\qquad
+ \int_{Y}A^{4}H^{2}=4d_{2}A_{1}^{3},\qquad
+ \int_{Y}A^{3}H^{3}=A_{1}^{3}.
+\]
+Here the powers $A_{i}^{3}$ on the right denote integrals on $X_{i}$.
+Together with $\omega\ge\delta A$ and $H\le\delta^{-2}\omega$, these give all the metric and volume bounds in Lemma~\ref{nef}.
+
+\paragraph{Grouping by the second image.}
+Write $Z=\sum_{j}z_{j}E_{j}$, including all $g$-exceptional primes other than $F$, even when $z_{j}=0$.
+For a prime surface $S\subset X$ occurring as the second image of some $E_{j}$, let
+\[
+ \beta_{S}=\sum_{k=1}^{r}\frac{She_{k}}{Sh^{2}}e_{k},\qquad
+ \widehat{\beta}_{S}=\alpha_{1}(\beta_{S}).
+\]
+Since $\langle\beta_{S},u\rangle=Shu/(Sh^{2})$ on $U_{0}$, the surface estimate gives $\norm{\beta_{S}}\le C$ independently of $r$.
+Write $\widehat{\beta}_{j}=\widehat{\beta}_{S}$ for primes $E_{j}$ with second image $S$ and $\widehat{\beta}_{j}=0$ for smaller images.
+Then
+\[
+ B=\sum_{j}z_{j}E_{j}\widehat{\beta}_{j},\qquad
+ BH^{2}=Z\sum_{k=1}^{r}\alpha_{1}(e_{k})\,f_{2}^{*}(he_{k}).
+\]
+Indeed, on a resolution of $S$, the restrictions of $he_{k}$ and $h^{2}$ are in top degree, so their ratio is the ratio of their integrals.
+Resolve the induced rational map from $E_{j}$ to this resolution and push the equality back to $Y$.
+For a smaller image both classes restrict to zero.
+We use the same projection formula on resolutions of intersection components below.
+
+A product of two $g$-exceptional divisors pushes forward under $g$ to a cycle supported on four-dimensional centres.
+This includes self-intersections, since $E_{j}^{2}$ is represented by the pushforward of $c_{1}(\OO_{E_{j}}(E_{j}))$ on $E_{j}$.
+By Lemma~\ref{geom}, each such centre is a product of exceptional surfaces and its image in the second copy of $X$ has dimension at most one.
+Thus $H^{2}$ kills the pushforward.
+Since $g_{*}E_{j}=0$ as a divisor, expansion of $\omega=A-tF-Z$ also gives
+\begin{equation}\label{pull}
+ \int B^{2}H^{2}=0,\qquad \ell_{B}(g^{*}v)=0
+ \quad (v\in H^{1,1}(X_{1}\times X_{2},\R)).
+\end{equation}
+
+Set $F_{0}=p^{*}E$.
+Primes with distinct surface images in the second copy of $X$ intersect over sets of dimension at most one, so $H^{2}E_{i}E_{j}=0$ for such pairs.
+Also $H^{2}E_{j}F_{0}\widehat{\beta}_{j}=H^{2}E_{j}F\widehat{\beta}_{j}=0$.
+To see this, on any component over the original diagonal the two maps to $X$ agree.
+If the second image is a surface $S$, the first image in $X_{1}$ is the strict transform of $S$, since $f_{1}$ is an isomorphism at its generic point.
+There $H^{2}\widehat{\beta}_{j}$ factors through a surface and vanishes by degree.
+If $E_{j}$ is contained in $F_{0}$, apply this argument on $E_{j}$ itself before multiplying by $F_{0}$.
+It follows that
+\begin{equation}\label{cross}
+ \ell_{B}(F_{0})=0,\qquad
+ BE_{j}H^{2}=E_{j}\widehat{\beta}_{j}H^{2}(A-\omega).
+\end{equation}
+Indeed, in the second identity all surviving terms from $Z$ use the same $\widehat{\beta}_{j}$, and the term from $tF$ vanishes.
+The identity retains all multiplicities, including those in self-intersections.
+
+\paragraph{The total transform of the diagonal exceptional divisor.}
+Every component of $F_{0}$ is $g$-exceptional.
+Indeed, $(f_{1}\times f_{2})^{-1}(\Delta)$ has dimension three over the common isomorphism locus.
+Over the generic point of a curve each factor fibre has dimension at most one, and over a point each has dimension at most two.
+Thus the whole inverse image has dimension at most four and we may write $F_{0}=F+\sum_{j}m_{j}E_{j}$.
+
+On $P$ put $A^{\flat}=d_{1}h_{1}+d_{2}h_{2}$ and $A_{0}=A^{\flat}-tE$.
+Then $p_{*}\omega=A_{0}$.
+Indeed $A_{i}-d_{i}h_{i}$ is represented by an $f_{i}$-exceptional divisor with real coefficients, supported over a subset of codimension at least two in the corresponding $X$.
+Its pullback cannot map onto $E$, since $E$ dominates each copy of $X$.
+Also $F$ is the only $g$-exceptional prime mapping onto $E$, and the others are contracted by $p$.
+Thus $A_{0}$ is pseudoeffective, as is $p^{*}A_{0}=A^{\flat}-tF_{0}$, giving
+\[
+ 0\le L(F_{0},\omega)\le \frac{L(A^{\flat},\omega)}{t}\le C .
+\]
+Here we paired with the nef product $\omega^{3}H^{2}$ and used $A^{\flat}\le C\omega$.
+Write $\omega=p^{*}A_{0}-N_{0}$ with $N_{0}$ exceptional over $P$.
+The mixed term vanishes by pushforward, so
+\begin{equation}\label{fsquare}
+ L(F_{0},F_{0})=\int_{P}E^{2}H^{2}A_{0}^{2}
+                  +\int_{P}E^{2}H^{2}\,p_{*}(N_{0}^{2}).
+\end{equation}
+The first integral equals $-2t(d_{1}+d_{2})$.
+Indeed, $E$ is the projective bundle of the normal bundle $T_{X}$ of the diagonal and $\OO_{E}(E)=\OO_{E}(-1)$.
+Thus the pushforwards of $E^{2},E^{3},E^{4}$ to $X^{2}$ are respectively zero, the diagonal and zero, the last by $c_{1}(T_{X})=0$.
+
+The second integral vanishes.
+The cycle $p_{*}(N_{0}^{2})$ is supported on four-dimensional centres of $p$-exceptional primes.
+None lies in $E$.
+Indeed the construction in Lemma~\ref{geom} is the ordinary blowup over the generic diagonal point, so $p$ is an isomorphism there.
+A four-dimensional centre in $E$ with proper image on the diagonal would be the whole $E|_{S}$ for a prime surface $S$, excluded by that lemma.
+
+Away from $E$, such a centre has four-dimensional image in $X^{2}$.
+It cannot come from a $g$-exceptional prime, since every four-dimensional $g$-centre is a product of exceptional surfaces and has image of dimension at most two in $X^{2}$.
+The corresponding prime therefore maps to a divisor on $X_{1}\times X_{2}$ contracted by $f_{1}\times f_{2}$.
+Such a divisor is the product of an exceptional surface in one factor and the entire other factor.
+Its four-dimensional image is $C\times X$ or $X\times C$ for a curve $C$.
+The strict transform of this image in $P$ meets $E$ only over $C$ in the second copy of $X$, so $H^{2}$ kills that intersection.
+This proves the vanishing and gives
+\begin{equation}\label{fbound}
+ |F_{0}|_{L}\le C .
+\end{equation}
+
+\paragraph{Separating the pullbacks.}
+Introduce
+\[
+ M(u,v)=\int uv\,\omega AH^{2},\qquad
+ N(u,v)=\int uv\,A^{2}H^{2}.
+\]
+Both are bounded for $|\cdot|_{L}$ by \eqref{twoforms}.
+On pairs of pullbacks from $X_{1}\times X_{2}$ the three pairings $L,M,N$ coincide by the pushforward used in \eqref{pull}.
+For any such pullback $v$ and any $g$-exceptional primes $G,G'$ we have
+\begin{equation}\label{exceptionalpair}
+ M(v,G)=N(v,G)=N(G,G')=0 .
+\end{equation}
+In particular, for the first equality $g_{*}(G\omega)$ is supported on four-dimensional centres killed by $H^{2}$.
+
+Let $W$ be the span of the $E_{j}$.
+Every class $u\in H^{1,1}(Y,\R)$ can be written as
+\[
+ u=u_{1}+u_{2}+dF+w,\qquad
+ u_{i}\in H^{1,1}(X_{i},\R),\quad w\in W .
+\]
+Indeed \eqref{class}, birational invariance of $H^{j}(\OO)$ and Künneth give $H^{2}(Y,\OO_{Y})=0$ and $H^{1}(X_{i},\R)=0$.
+Thus the degree-two classes are algebraic by the Lefschetz theorem on $(1,1)$-classes and the product has no mixed term in degree two.
+Push a divisor down by $g$ and subtract the pullback to obtain the decomposition.
+
+As $h^{3}=1$, multiplying by $H^{3}$ computes integrals on a general fibre over the second coordinate.
+By Lemma~\ref{geom} this fibre is the blowup of $X_{1}$ at the diagonal point.
+All $E_{j}$ miss it, $\omega$ restricts to $A_{1}-tF_{x}$, and the exceptional plane satisfies $F_{x}^{3}=1$.
+Mixed top intersections of $F_{x}$ with positive-degree pullbacks vanish.
+Thus
+\begin{equation}\label{generalpair}
+ M(H,u)=A_{1}^{2}u_{1},\qquad
+ L(H,u)=A_{1}^{2}u_{1}+t^{2}d .
+\end{equation}
+The form comparisons and volume bound give $|H|_{L}+|A_{1}|_{L}\le C$.
+Taking the difference in \eqref{generalpair} and using the lower bound for $t$ yields
+\[
+ |d|+|A_{1}^{2}u_{1}|\le C|u|_{L}.
+\]
+Set $s=A_{1}^{2}u_{1}/A_{1}^{3}$ and $v_{1}=u_{1}-sA_{1}$.
+Since $A_{1}^{3}\ge\delta^{3}$, we get $|u-sA_{1}|_{L}\le C|u|_{L}$.
+By bidegree $N(u_{2},u_{2})=0$ and $N(v_{1},u_{2})=(A_{1}^{2}v_{1})(h_{2}^{2}u_{2})=0$ by primitivity.
+Hence \eqref{exceptionalpair} gives
+\begin{align*}
+ -N(v_{1},v_{1})&=-2d_{2}(A_{1}v_{1}^{2})\\
+ &=-N(u-sA_{1},u-sA_{1})\le C|u|_{L}^{2}.
+\end{align*}
+On pullbacks $L$ agrees with $N$, so $L(A,v_{1})=0$ and $L(A,A)=4d_{2}A_{1}^{3}\ge c'$ for some $c'>0$.
+Since $L(A,\omega)$ is bounded and $L(\omega,\omega)$ is bounded below, \eqref{refvector} gives
+\[
+ |v_{1}|_{L}^{2}\le C|v_{1}|_{L,A}^{2}=-C N(v_{1},v_{1}),
+ \qquad |u_{1}|_{L}\le C|u|_{L}.
+\]
+
+Subtract $u_{1}+dF_{0}$ from $u$.
+By \eqref{fbound} this leaves a class $u_{2}+w_{0}$ of seminorm at most $C|u|_{L}$, with $w_{0}=w-d\sum_{j}m_{j}E_{j}\in W$.
+By \eqref{pull} and \eqref{cross} the subtraction preserves $\ell_{B}$.
+The class $H^{2}u_{2}$ comes from top degree on $X_{2}$, whereas the image of every $E_{j}$ in $X_{2}$ is proper.
+Thus $L(u_{2},W)=0$ and $L(u_{2},u_{2})=0$.
+We obtain
+\begin{equation}\label{remainder}
+ \ell_{B}(u)=\ell_{B}(w_{0}),\qquad
+ -L(w_{0},w_{0})=-L(u_{2}+w_{0},u_{2}+w_{0})\le C|u|_{L}^{2}.
+\end{equation}
+
+\paragraph{Summing over surface images.}
+The form $J=-L$ is positive semidefinite on $W+\alpha_{1}(U_{0})$.
+Indeed $L(H,H)=0$, $L(H,\omega)>0$, and by \eqref{generalpair} this subspace is orthogonal to $H$.
+In the Lorentzian quotient of $L$, the orthogonal complement of a nonzero isotropic vector is negative semidefinite.
+
+Pass to the inner product space obtained from $W+\alpha_{1}(U_{0})$ by quotienting by the radical of the restriction of $J$.
+Group the terms of $w_{0}$ by second image in $X$, writing $w_{S}$ for the sum in the group over $S$.
+Primes with image of dimension at most one pair to zero and are killed by $\ell_{B}$, since $H^{2}$ restricts to zero there.
+For each surface $S$ let $W_{S}$ be the image in the quotient of the span of its group and $\Pi_{S}$ the orthogonal projection onto $W_{S}$.
+The $W_{S}$ are mutually orthogonal because $H^{2}$ kills intersections over distinct surfaces.
+In particular $\sum_{S}\norm{w_{S}}_{J}^{2}=-L(w_{0},w_{0})$.
+
+Multiply the second identity in \eqref{cross} by $\omega$, integrate and use \eqref{exceptionalpair} to obtain
+\begin{align*}
+ \ell_{B}(w_{0})
+ &=\sum_{S}(M-L)(\widehat{\beta}_{S},w_{S})\\
+ &=\sum_{S}J(\Pi_{S}\alpha_{1}(\beta_{S}),w_{S}).
+\end{align*}
+For $v\in U_{0}$, the equality of $L$ and $N$ on pullbacks and \eqref{lift} give
+\[
+ \norm{\alpha_{1}(v)}_{J}^{2}
+ =-N(\alpha_{1}(v),\alpha_{1}(v))
+ =2d_{2}b_{1}(v,v)\le C\norm{v}^{2}.
+\]
+Apply Cauchy--Schwarz to the coefficients of each $\beta_{S}$, then Bessel's inequality to the projections of each $\alpha_{1}(e_{k})$.
+This gives
+\begin{align*}
+ \sum_{S}\norm{\Pi_{S}\alpha_{1}(\beta_{S})}_{J}^{2}
+ &\le\sum_{S}\norm{\beta_{S}}^{2}
+                  \sum_{k=1}^{r}\norm{\Pi_{S}\alpha_{1}(e_{k})}_{J}^{2}\\
+ &\le C\sum_{k=1}^{r}\norm{\alpha_{1}(e_{k})}_{J}^{2}\le C'r .
+\end{align*}
+Another application of Cauchy--Schwarz and \eqref{remainder} now yield $|\ell_{B}(u)|\le C\sqrt{r}\,|u|_{L}$.
+Together with \eqref{pull}, this verifies Lemma~\ref{nef} with $K=C\sqrt{r}$ and proves the asserted estimate for $BH^{2}$.
+Interchanging the factors proves the other estimate.
+\end{proof}

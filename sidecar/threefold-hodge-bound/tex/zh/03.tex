@@ -1,0 +1,416 @@
+\section{对角线与中间 Betti 数}\label{middle}
+
+本节给出 OpenAI 对角线估计 \cite[引理~3.1、3.2 和~4.1]{slc} 在光滑三维情形的证明。
+充沛模型的比较、度量伸长估计以及在对角线上使用体积形式的方法均归功于 OpenAI。
+下文逐一证明这些估计，以便在处理除子类时再次使用关于基点集和度量的结论。
+推导无须使用对低维有理像另有假设的一般秩定理 \cite[定理~5.1]{slc}。
+
+暂设 $X$ 为光滑连通复射影三维簇，$K_{X}\simeq\OO_{X}$，且充沛有理除子 $h$ 满足
+\[
+  1\le l=\int_{X}h^{3}\le 2,\qquad
+  \epsilon(h;x)>1/7\quad\text{在非常一般点 }x\in X\text{ 处成立。}
+\]
+也用 $h$ 表示其 Kähler 代表，用 $h_{1},h_{2}$ 表示从 $X^{2}$ 两个因子拉回的类或形式。
+记 $\pi\colon P=\Bl_{\Delta}(X^{2})\to X^{2}$ 为沿对角线的吹起，$E$ 为例外除子。
+
+\subsection{吹起上的基点集}
+
+\begin{lemma}\label{initial}
+令 $a=30000$，$b=1000$，$t=1/4$，$A=a h_{1}+b h_{2}$。
+$A-tE$ 的稳定基点集没有同时支配 $X^{2}$ 两个因子的不可约分量。
+对 $a,b,t$ 作任意充分小的有理扰动，结论仍成立。
+\end{lemma}
+
+\begin{proof}
+令 $\tau=2+t$，$L_{0}=90$。
+这里增加的二来自 $X^{2}$ 上的体积形式所确定的典范除子 $K_{P}=2E$。
+对三个参数只需正性和以下严格不等式
+\[
+  b/7>L_{0},\qquad
+  \tau(1+b/a)<\min\left\{b,\frac{3}{1+3/L_{0}}\right\}.
+\]
+在给定参数下，第二个不等式即 $93/40<90/31$。
+
+对充分可除的 $m$，考虑两个空间
+\begin{align*}
+  Q_{m}&=H^{0}(X^{2},mA),\\
+  V_{m}&=H^{0}(P,m(A-\tau E))
+        =H^{0}(X^{2},\OO_{X^{2}}(mA)\otimes\mathcal{I}_{\Delta}^{m\tau})\subset Q_{m}.
+\end{align*}
+先估计对角线所施加的条件数。
+我们断言
+\begin{equation}\label{cost}
+  \limsup_{m\to\infty}36m^{-6}\dim(Q_{m}/V_{m})
+  \le l(a+b)^{3}\tau^{3}.
+\end{equation}
+按 $\mathcal{I}_{\Delta}$ 的幂滤过可知，$\dim(Q_{m}/V_{m})$ 至多为下列丛在 $X$ 上的截面数对 $0\le j<m\tau$ 之和
+\[
+  \mathcal{E}_{j}\otimes\OO_{X}(m(a+b)h),\qquad
+  \mathcal{E}_{j}=\Sym^{j}\Omega_{X}^{1},\qquad
+  r_{j}=\operatorname{rk}(\mathcal{E}_{j})=\binom{j+2}{2}.
+\]
+这里 $\Omega_{X}^{1}$ 是对角线的余法丛。
+关键在于除以 $r_{j}$ 后的误差要对 $j$ 一致。
+
+由 \cite{yau}，$h$ 中的 Ricci 平坦度量在 $\Omega_{X}^{1}$ 上诱导斜率为零的 Hermitian--Einstein 度量，故该丛斜率半稳定。
+固定非常充沛倍数 $H=d_{0}h$，取 $|d_{1}H|$ 和 $|d_{2}H|$ 的一般成员依次截出光滑完全交旗标 $X\supset S\supset C_{0}$。
+由 Mehta--Ramanathan 限制定理 \cite{mr}，可以固定这两个次数使 $\Omega_{X}^{1}|_{C_{0}}$ 半稳定且次数为零。
+由 Narasimhan--Seshadri 定理 \cite{ns}，其 Jordan--Hölder 滤过的稳定商丛均为酉平坦丛。
+每个对称幂的诱导滤过也有酉平坦的分次商，故所有 $\mathcal{E}_{j}|_{C_{0}}$ 均半稳定且次数为零。
+
+对旗标中的 $Z$，记 $b_{Z,j}(k)=h^{0}(Z,\mathcal{E}_{j}(kH)|_{Z})$。
+在 $C_{0}$ 上，负扭曲没有非零截面。当 $k\ge0$ 时，减去 $k(H\cdot C_{0})+1$ 个点可得
+\[
+  b_{C_{0},j}(k)\le r_{j}\bigl(k(H\cdot C_{0})+1\bigr).
+\]
+若旗标的下一项 $Z'$ 在 $Z$ 上由 $eH$ 截出，限制正合列给出 $b_{Z,j}(k)\le b_{Z,j}(k-e)+b_{Z',j}(k)$。
+固定 $j$ 后，由充沛性知当 $k\ll0$ 时左端为零，故负扭曲的消失沿旗标逐层向上传递。
+当 $k$ 非负时，将 $Z'$ 上的界按 $k,k-e,\ldots$ 求和，直至下一项为负。
+在维数 $i=\dim Z$ 这一步，求和使首项系数除以 $e i$，同时 $H^{i-1}\cdot Z'=e(H^{i}\cdot Z)$。
+因此取 $k=m(a+b)/d_{0}$ 即有
+\[
+  b_{X,j}(k)\le r_{j}\left(\frac{l(a+b)^{3}m^{3}}{6}+O(m^{2}+1)\right).
+\]
+隐常数可依赖于固定的极化簇和旗标，对 $j$ 一致。
+由 $\sum_{0\le j<m\tau}r_{j}=\binom{m\tau+2}{3}$ 即得 \eqref{cost}。
+又因 $36m^{-6}\dim Q_{m}\to l^{2}a^{3}b^{3}$，由 $\tau(1+b/a)<b$ 和 $l\ge1$ 知 $A-\tau E$ 为大除子。
+
+记 $\mathfrak{b}_{m}$ 为把 $V_{m}$ 看作 $X^{2}$ 上的子系时的基理想，其中计入了沿对角线指定的消失阶。
+我们断言，对所有充分大且充分可除的 $m$，中心同时支配两个因子的每个除子赋值 $\nu$ 均满足
+\[
+  \nu(\mathfrak{b}_{m})<m A_{X^{2}}(\nu),
+\]
+其中 $A_{X^{2}}(\nu)$ 为对数差异。
+在点 $x$ 处吹起，其中 $\epsilon(h;x)>1/7$。此时 $bh$ 的拉回减去例外除子的 $L_{0}$ 倍仍充沛。
+在该吹起上应用 Serre 消失定理，得到 $mbh$ 的截面模 $\m_{x}^{L_{0}m}$ 的取值映射为满射。
+对每个这样的 $m$，满射性在第二因子的一个非空开集上成立。
+
+假设所断言的不等式不成立。
+取呈现 $\nu$ 的对数解消，限制到第一投影在 $K=\overline{\C(X)}$ 上的几何泛纤维。
+该除子支配底空间，由泛光滑性和相对典范除子的限制，所得各分量对基理想的赋值和对数差异均保持不变。
+由对第二因子的支配性，可选一个分量，使其中心遇到上述 jet 生成开集。
+在交集中的闭点 $y$ 处，限制所得的理想 $I$ 满足 $\lct_{y}(I)\le1/m$。
+令 $J=I+\m_{y}^{L_{0}m}$，由理想和的不等式 \cite[引理~2.18]{sum} 及余长度下界 \cite[定理~1.1]{length} 得
+\[
+  \lct_{y}(J)\le\frac{1+3/L_{0}}{m},\qquad
+  s=\ell(\OO_{y}/J)\ge\frac{m^{3}}{6}\left(\frac{3}{1+3/L_{0}}\right)^{3}.
+\]
+
+作局部平凡化后，$H^{0}(X,mbh)$ 的一组复基的像在 $K$ 上张成 $\OO_{y}/J$。
+从中选出给出一组基的 $s$ 个像，将对应的截面分别与 $H^{0}(X,mah)$ 一组复基中的每个元素相乘。
+若这些乘积的某个复线性组合属于 $V_{m}$，则其模 $J$ 的像为零。
+由 $K$ 上的线性无关性，每个来自第一因子的系数都在泛点消失，因而恒为零。
+所以
+\[
+  36m^{-6}\dim(Q_{m}/V_{m})
+  \ge 36m^{-6}s\,h^{0}(X,mah)
+  \ge la^{3}\left(\frac{3}{1+3/L_{0}}\right)^{3}+o(1).
+\]
+由第二个严格不等式，当 $m$ 充分大时该下界严格超过 \eqref{cost} 的上界，且所需的次数下限与 $\nu$ 无关。
+
+下面借助伴随除子把消失阶从 $\tau$ 降到 $t$。
+固定满足上述条件的 $m>1$，并使 $|m(A-\tau E)|$ 给出一般有限映射。
+先对 $P$ 上的基理想和 $E$ 作共同对数解消 $p\colon W\to P$，再取一般的 $\Theta\in\frac{1}{m}|m(A-\tau E)|$。
+在共同函数域中选取相容的除子代表，记
+\[
+  K_{W}+\Theta_{W}=p^{*}D_{P},\qquad
+  D_{P}=K_{P}+\Theta=\pi^{*}(\pi_{*}\Theta)-tE
+  \sim_{\Q}A-tE.
+\]
+由截面的包含关系可知 $\pi^{*}(\pi_{*}\Theta)=\Theta+\tau E$，因为 $V_{m}\subset Q_{m}$ 恢复了指定的消失阶，即使固定部分含有 $E$ 也是如此。
+对有限多个固定素除子和例外素除子，包括 $E$ 的严格变换，由一般性有 $\nu(\pi_{*}\Theta)=\nu(\mathfrak{b}_{m})/m$。
+于是其中每个同时支配两个因子的素除子在 $\Theta_{W}$ 中的系数为
+\[
+  1-A_{X^{2}}(\nu)+\frac{\nu(\mathfrak{b}_{m})}{m}-t\,\nu(E)<1.
+\]
+由 Bertini 定理，自由部分在除以 $m$ 前约化，并与固定部分及例外除子的支集构成简单正规交叉除子。
+
+将负系数改为零，将至少为一的系数改为小于一的正有理数。
+这样得到 klt 对 $(W,B)$，且
+\begin{equation}\label{trunc}
+  L_{W}=K_{W}+B=p^{*}D_{P}+G-N,\qquad G,N\ge0.
+\end{equation}
+因 $\Theta$ 有效，$G$ 是 $p$ 例外除子，而 $N$ 的每个分量至少在一个因子上有真闭像。
+除子 $K_{W}$ 有效，且 $B$ 含有自由部分的 $1/m$ 倍，后者为大除子。
+由充沛模型定理 \cite[定理~1.2(2)、引理~3.6.5(4) 及定义~3.6.6]{bchm}，存在射影 klt 对 $(V,B_{V})$ 及光滑共同解消 $W\xleftarrow{r}S\xrightarrow{q}V$，使 $D_{V}=K_{V}+B_{V}$ 充沛且
+\[
+  r^{*}L_{W}=q^{*}D_{V}+G_{V},\qquad G_{V}\ge0,\qquad q_{*}G_{V}=0.
+\]
+事实上，差项 $G_{V}$ 有效，且拉回到任意更高解消仍有效，故 $V$ 上的差异不小于 $W$ 上的相应差异。
+
+后文还要对单个投影使用局部比较，故在此详述。
+假设 $A-tE$ 的稳定基点集有一个分量同时支配两个因子，取其非常一般点，记该点的像为 $z\in X^{2}$。
+于是 $z$ 避开 $\pi p(\Supp{N})$，且其两个坐标都不在任何有理曲线上。
+这是因为非零顶形式排除了由有理曲线族覆盖 $X$ 的可能，而参数化有理曲线的空间只有可数多个不可约分量。
+由 \cite[推论~1.6]{hm}，$q$ 的每条纤维均有理链连通。
+与 $(\pi p r)^{-1}(z)$ 相遇的有理链在两个因子上的像都是点，故与该集合相遇的每条 $q$ 纤维都包含在其中。
+
+令 $\Gamma\subset V\times X^{2}$ 为 $(q,\pi p r)$ 的像，即 $V\dashrightarrow X^{2}$ 的图的闭包。
+$\Gamma\to V$ 中与 $V\times\{z\}$ 相遇的每条纤维都是单点。
+由真性，该投影在每条这样的纤维附近有限，再由 $V$ 的正规性知它在该处为同构。
+从 $X^{2}$ 中去掉 $\Gamma$ 中非同构处的像以及 $\Supp{N}$ 的像。
+在所得的开集 $U\ni z$ 上，图与一个开集 $V^{\circ}\subset V$ 同构，且后者在 $U$ 上射影。此时有
+\[
+  S_{U}=(\pi p r)^{-1}(U)=q^{-1}(V^{\circ}),\qquad
+  (p r)^{*}D_{P}+r^{*}G=q^{*}D_{V}+G_{V}\quad\text{于 }S_{U}\text{ 上。}
+\]
+
+这两个伴随除子在 $U$ 上均相对充沛，因为 $D_{P}$ 的相对类为 $-tE$，而 $D_{V}$ 充沛。
+两边添加的有效除子分别在 $\pi^{-1}(U)$ 和 $V^{\circ}$ 上例外。
+对到正规簇的真双有理态射 $f$ 及有效整例外除子 $J$，由余维一处的正则性可得 $f_{*}\OO(J)=\OO$。
+因此取共同的充分可除倍数后，两个相对截面代数在 $U$ 上作为有理函数分次代数的子代数相等。
+取相对 $\Proj$ 即可将 $\pi^{-1}(U)$ 与 $V^{\circ}$ 等同，且该等同与从 $S_{U}$ 出发的态射相容。
+将除子等式推到这个共同模型上得 $D_{P}=D_{V}$，再拉回即得 $G_{V}=r^{*}G$ 在 $S_{U}$ 上成立。
+
+在整体上，对充分可除的 $k$ 有
+\[
+  H^{0}(V,kD_{V})\simeq H^{0}(W,kL_{W})
+  \hookrightarrow H^{0}(W,k(L_{W}+N))
+  \simeq H^{0}(P,kD_{P}).
+\]
+第一个映射加上 $kG_{V}$ 后从 $S$ 降到 $W$，中间的包含映射加上 $kN$，最后的映射由 \eqref{trunc} 推前去掉 $kG$。
+在 $U$ 上，例外因子抵消，$N$ 的支集也不出现，故转移后的截面在上述局部等同下与原截面一致。
+当 $k$ 充分大且充分可除时，$kD_{V}$ 由整体截面生成，这与在 $z$ 上方选取的基点矛盾。
+\end{proof}
+
+\subsection{Kähler 度量的伸长}
+
+给定 Kähler 形式 $\omega$，上同调类的 Hodge 范数 $\norm{\cdot}_{\omega}$ 是其所有闭代表的 $L^{2}$ 范数的最小值，由调和代表达到。
+在复维数 $n$ 下，取体积形式 $\mathrm{d}V_{\omega}=\omega^{n}/n!$。
+由 Lefschetz 分解与 Hodge 星算子公式，此范数仅依赖于 Kähler 类 \cite[第~6~章]{voisin}。
+
+\begin{lemma}[{OpenAI \cite[引理~3.2]{slc}}]\label{stretch}
+设 $D$ 是紧复六维流形上的 Kähler 形式，$H$ 是逐点秩至多为三的光滑闭半正 $(1,1)$ 形式。
+若 $z\in H^{3,3}$ 在上同调中满足 $H^{3}z=0$，则对 $R\ge1$ 有
+\[
+  \norm{z}_{D+RH}\le R^{(3-1/22)/2}\norm{z}_{D+H}.
+\]
+\end{lemma}
+
+\begin{proof}
+固定 $R$，置 $\omega=D+RH$，令 $g$ 表示相对于 $\omega$ 的 $z$ 的调和代表。
+在 $\omega$ 的酉余标架中将 $Q=RH$ 对角化，记其特征值为 $0\le b_{i}\le1$。
+记 $\sigma=\sum_{i}b_{i}$，$b_{I}=\sum_{i\in I}b_{i}$。
+对 $\log R$ 作无穷小变化时，体积元的对数导数为 $\sigma$，每个协变指标对相应分量模方的对数导数贡献 $-b_{i}$。
+因此保持 $g$ 不变时，其 $L^{2}$ 范数平方的导数是 $3|g|^{2}-e$ 的积分，其中
+\[
+  e=\sum_{|I|=|J|=3}(3-\sigma+b_{I}+b_{J})|g_{I\overline{J}}|^{2}.
+\]
+若秩小于三，则 $e\ge |g|^{2}$。
+若秩为三，记 $K$ 为零特征值的指标集，$a=g_{K\overline{K}}$，$p$ 为三个正特征值的乘积。
+除 $a$ 对应的项外，每一项在导数中都从 $\sigma$ 减去了至少一个正特征值，余量至多为二。
+于是
+\[
+  e\ge (3-\sigma)|a|^{2}+|g|^{2}-|a|^{2},\qquad
+  0\le 1-p\le 3-\sigma .
+\]
+
+考虑顶次形式 $U=\omega^{3}\wedge g/6$ 与 $V=Q^{3}\wedge g/6$。
+在标准正交外幂基下，$U$ 的系数由 $\binom{6}{3}=20$ 个对角分量各乘一个模为一的因子后相加而成。
+秩为三时，$V$ 仅保留 $a$ 对应的项，乘以 $p$ 而保持相位不变。
+由 Cauchy--Schwarz 不等式、$(1-p)^{2}\le3-\sigma$ 和 $1-p^{2}\le2(3-\sigma)$，得
+\[
+  |U-V|^{2}\le20e,\qquad |V|^{2}\ge |g|^{2}-2e .
+\]
+在较低秩下 $V=0$，这两个不等式仍成立。
+与 $\omega$ 作外积的算子和 Laplace 算子交换，故 $U$ 调和。
+由假设 $H^{3}z=0$ 知 $V$ 正合。
+由二者的 $L^{2}$ 正交性得
+\[
+  20\int e\,\mathrm{d}V_{\omega}
+  \ge \norm{U-V}_{L^{2}(\omega)}^{2}
+  \ge \norm{V}_{L^{2}(\omega)}^{2}
+  \ge \norm{z}_{\omega}^{2}-2\int e\,\mathrm{d}V_{\omega}.
+\]
+
+令 $u=\log R$，比较相近的度量可知最小范数平方 $f(u)=\norm{z}_{D+\exp(u)H}^{2}$ 局部 Lipschitz 连续。
+在可微点处，固定该点的极小代表所得的导数给出 $f$ 的导数上界。
+由上述积分估计有 $f'(u)\le(3-1/22)f(u)$ 几乎处处成立。
+从 $0$ 积分至 $\log R$ 后开平方即得结论。
+\end{proof}
+
+下面将 \cite[引理~4.1]{slc} 证明中的纤维估计写成两处应用都适用的形式。
+
+\begin{lemma}\label{fibreplane}
+设 $f\colon Y\to B$ 是从光滑射影六维簇到光滑射影三维簇的满态射，且一般纤维连通。
+设 $D$ 和 $H$ 分别是 $Y$ 和 $B$ 上的 Kähler 形式，仍用 $H$ 表示其拉回。
+设除子 $F$ 限制在一般纤维 $Y_{x}$ 上得到平面 $F_{x}\simeq\PP^{2}$，其法丛为 $\OO_{\PP^{2}}(-1)$。
+记 $D_{x}=D|_{Y_{x}}$，并设对固定的 $c,C>0$ 有
+\[
+  \int_{B}H^{3}\le C,\qquad
+  \int_{Y_{x}}D_{x}^{3}\ge c,\qquad
+  [D_{x}|_{F_{x}}]=t\,c_{1}(\OO_{\PP^{2}}(1)),\quad 0<t\le C.
+\]
+则存在常数 $C'$ 仅依赖于 $c,C$，使得
+\begin{equation}\label{plane}
+  \norm{F H^{3}}_{D+RH}\le C'R^{-3/2}\qquad(R\ge1).
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+在光滑的一般纤维上，将 $F_{x}$ 分解为原始部分与 $(F_{x}D_{x}^{2}/D_{x}^{3})D_{x}$ 之和。
+由 $F_{x}^{2}D_{x}=-t$ 和 $F_{x}D_{x}^{2}=t^{2}$，按 Hodge 星算子公式有
+\[
+  \norm{F_{x}}_{D_{x}}^{2}
+  =-F_{x}^{2}D_{x}+\frac{3(F_{x}D_{x}^{2})^{2}}{2D_{x}^{3}}
+  =t+\frac{3t^{4}}{2D_{x}^{3}}\le C'.
+\]
+令 $\omega=D+RH$，将 $F H^{3}$ 与 $\omega$ 调和的 $(2,2)$ 形式 $g$ 配对。
+在 $Y_{x}$ 上，与 $F_{x}$ 配对所得的绝对值至多为 $C'\norm{g|_{Y_{x}}}_{L^{2}(D_{x})}$，因为调和投影不增大范数。
+取 $F$ 的光滑代表沿纤维积分，再在 $B$ 上应用 Cauchy--Schwarz 不等式。
+限制到垂直切空间不增大逐点范数，且 $\omega|_{Y_{x}}=D_{x}$，由半正性又有 $H^{3}\wedge\omega^{3}\le R^{-3}\omega^{6}$。
+从而
+\[
+  \left|\int_{Y}F H^{3}g\right|^{2}
+  \le C'\int_{B}\norm{g|_{Y_{x}}}_{L^{2}(D_{x})}^{2}\,H^{3}(x)
+  \le C'R^{-3}\norm{g}_{L^{2}(\omega)}^{2}.
+\]
+所排除的纤维及其参数分别落在真代数子集中，不影响积分。
+由 Hodge 星算子对偶性即得 \eqref{plane}。
+\end{proof}
+
+另记下任意紧 Kähler 六维流形上的中间次数不等式，以备后用。
+对 $v\in H^{3,3}$ 有
+\begin{equation}\label{middlelin}
+  \norm{v}_{\omega}
+  \le \left|\int v\overline{v}\right|^{1/2}+\norm{\omega v}_{\omega}.
+\end{equation}
+事实上，写成 $v=v_{0}+v_{1}$，其中 $v_{0}$ 为原始部分，$v_{1}$ 为其余 Lefschetz 分量之和。
+在形如 $\omega^{j}\eta_{j}$ 的分量上，若 $\eta_{j}$ 为次数 $6-2j$ 的原始类，则乘以 $\omega$ 使范数平方变为原来的 $j(j+1)$ 倍。
+这可由对 $\omega^{j+1}\eta_{j}$ 施加 Lefschetz 算子的伴随算子得到。
+由正交性得 $2\norm{v_{1}}_{\omega}^{2}\le\norm{\omega v}_{\omega}^{2}$。
+这两部分对交配对也正交，且 $\norm{v_{0}}_{\omega}^{2}=-\int v_{0}\overline{v_{0}}$。
+又因 $\left|\int v_{1}\overline{v_{1}}\right|\le\norm{v_{1}}_{\omega}^{2}$，故 $v$ 的范数平方至多为 $\left|\int v\overline{v}\right|+2\norm{v_{1}}_{\omega}^{2}$，这就证明了 \eqref{middlelin}。
+
+\subsection{体积形式生成的 Hodge 结构}
+
+记 $T(X)$ 为 $H^{3}(X,\Q)$ 中复化后包含 $H^{3,0}(X)$ 的最小有理 Hodge 子结构。
+取交即知其存在。
+与有理除子作杯积会消去 $T(X)$，沿从光滑射影簇出发且像的维数小于三的态射拉回也有同样的性质。
+事实上，这两个核都是有理 Hodge 子结构，其中杯积的目标取相应的 Tate 扭曲。
+由双次数和微分的秩分别可知这两个核均包含体积形式 \cite[引理~3.1]{slc}。
+
+\begin{lemma}[{OpenAI \cite[引理~4.1]{slc} 的光滑三维情形}]\label{smoothrank}
+在本节开头对 $X,h$ 的假设下，$r=\dim_{\Q}T(X)$ 有绝对上界。
+\end{lemma}
+
+\begin{proof}
+先构造 Kähler 度量，使一般对角点上方的例外平面在构造过程中保持不变。
+在 $P$ 上取充沛有理除子 $J=m'(h_{1}+h_{2})-\lambda E$，其中 $\lambda>0$。
+由引理~\ref{initial}，对充分小的有理数 $\varepsilon>0$，$A-tE-\varepsilon J$ 的稳定基点集没有同时支配两个因子的分量。
+依次取阶乘倍数，由 Noether 性可知某个充分可除倍数的基点集就是此稳定基点集。
+以 $E$ 为正规交叉边界，经一列光滑中心吹起 $w\colon Y\to P$ 将其基理想主化，并在基点集之外保持同构 \cite[命题~3.0.8]{wlod}。
+写成 $w^{*}(A-tE-\varepsilon J)=M+G_{0}$，其中 $M$ 半丰沛，$G_{0}$ 有效。
+对各次吹起的例外除子依次赋予适当权重，可取例外除子 $T\ge0$ 使 $-T$ 相对充沛。
+对充分小的有理数 $u>0$，除子 $\varepsilon w^{*}J-uT$ 充沛。
+令 $F$ 为 $E$ 的严格变换。
+令
+\begin{align*}
+  D&=M+\varepsilon w^{*}J-uT+h_{1}+h_{2}\\
+   &=(a+1)h_{1}+(b+1)h_{2}-tF-Z,\\
+  Z&=t(w^{*}E-F)+G_{0}+uT\ge0.
+\end{align*}
+$Z$ 的每个分量均光滑，且至少不支配一个因子。
+因差为充沛类，可取 Kähler 代表使 $D\ge h_{1}+h_{2}$ 逐点成立。
+由体积的单调性得
+\[
+  \int_{Y}D^{6}\le 20(a+1)^{3}(b+1)^{3}l^{2}\le C .
+\]
+
+对一般的 $x\in X$，$(x,x)$ 在 $P$ 中的整个原像均避开基点集。
+这是因为基点集的每个分量在两个 $X$ 中至少有一个真闭像。
+第一坐标上的纤维 $Y_{x}$ 光滑且双有理于第二个 $X$，而 $w$ 在例外平面 $F_{x}$ 附近为同构，纤维的其他位置仍可有别的双有理修改。
+特别地，$F_{x}$ 在 $Y_{x}$ 中的法丛是 $\OO_{\PP^{2}}(-1)$，$D_{x}|_{F_{x}}$ 代表超平面类的 $t$ 倍，与 $h_{2}$ 比较又得 $D_{x}^{3}\ge l$。
+因此 \eqref{plane} 适用于 $\omega_{R}=D+Rh_{1}$。
+
+因 $h T(X)=0$，原始极化限制到 $T(X)$ 上。
+在 $T(X)_{\C}$ 中取一组关于 Hodge 度量标准正交的基 $\alpha_{j}$，使每个基向量都有确定的 Hodge 型。
+存在模为一的常数 $c_{j}$ 使 $\int_{X}\alpha_{i}\overline{\alpha_{j}}=c_{j}\delta_{ij}$。
+置 $\beta_{j}=\overline{\alpha_{j}}/c_{j}$，即得 $T(X)_{\C}$ 中关于交配对的对偶基。
+将下列类从 $X^{2}$ 拉回到 $Y$
+\[
+  v=\frac{l}{r}\sum_{j=1}^{r}\alpha_{j}\otimes\beta_{j}\in H^{3,3}(X^{2}).
+\]
+$\beta_{i}$ 与 $\overline{\beta_{j}}$ 的配对为 $\overline{c_{j}}\delta_{ij}$。
+交换来自两个因子的三次类产生符号 $(-1)^{3\cdot3}$，故
+\[
+  \int_{Y}v\overline{v}=-\frac{l^{2}}{r},\qquad h_{1}v=h_{2}v=0 .
+\]
+该类限制到对角线后的积分为 $l$，故限制类为 $h^{3}$，再拉回就得到 $h_{1}^{3}|_{F}$，即它在 $F$ 上的限制。
+在 $Z$ 的每个分量上，由 $T(X)$ 的定义性质，每个求和项都至少有一个因子限制为零。
+由投影公式及 $\int_{F_{x}}D_{x}^{2}=t^{2}$ 得
+\[
+  \omega_{R}v=Dv=-tFh_{1}^{3},\qquad
+  \int_{Y}vD^{3}=-t\int_{Y}Fh_{1}^{3}D^{2}=-t^{3}l .
+\]
+结合 \eqref{plane} 与 \eqref{middlelin} 得
+\[
+  \norm{v}_{\omega_{R}}\le C\bigl(r^{-1/2}+R^{-3/2}\bigr).
+\]
+
+为利用上述固定交数，取
+\[
+  z=D^{3}-\frac{\int_{Y}h_{1}^{3}D^{3}}{l^{2}}\,h_{2}^{3}.
+\]
+因 $\int_{Y}h_{1}^{3}h_{2}^{3}=l^{2}$，有 $h_{1}^{3}z=0$，且 $\int_{Y}vz=-t^{3}l$。
+$h_{2}^{3}$ 的系数绝对值至多为 $\int_{Y}D^{6}$。
+由 $h_{i}\le D\le\omega_{1}\le2D$ 可控制所示代表的逐点范数与 $\omega_{1}$ 的体积，故 $\norm{z}_{\omega_{1}}\le C$。
+因 $h_{1}$ 的秩至多为三，由引理~\ref{stretch} 与杯积的 Cauchy--Schwarz 不等式得
+\[
+  t^{3}\le t^{3}l\le \norm{v}_{\omega_{R}}\norm{z}_{\omega_{R}}
+  \le C\bigl(r^{-1/2}+R^{-3/2}\bigr)R^{65/44}.
+\]
+固定充分大的 $R$，使 $CR^{-1/44}\le t^{3}/2$。
+余项便给出 $r$ 的绝对上界。
+\end{proof}
+
+\subsection{过渡到非常一般变形}
+
+\begin{lemma}\label{bthree}
+存在绝对常数 $B_{3}\in\Z$，使得 \eqref{class} 中的每个三维簇都满足
+\[
+  b_{3}(X)\le B_{3},\qquad h^{2,1}(X)\le (B_{3}-2)/2 .
+\]
+\end{lemma}
+
+\begin{proof}
+由 Bogomolov--Tian--Todorov 定理 \cite{tian}，可在小球 $B$ 上取 $X=X_{0}$ 的完备局部变形 $f\colon\mathcal{X}\to B$。
+缩小底空间后，由上半连续性，\eqref{class} 的两项消失保持成立。
+由微分局部平凡性，总空间的整系数上同调与 $X$ 的整系数上同调可通过限制等同。
+因 $B$ 是 Stein 空间且 $R^{2}f_{*}\OO_{\mathcal{X}}=0$，由 Leray 谱序列得 $H^{2}(\mathcal{X},\OO_{\mathcal{X}})=0$。
+由指数正合列可将 $X$ 的极化延拓为 $\mathcal{X}$ 上的线丛，其中 $H^{1}(X,\OO_{X})=0$ 保证了限制到 $X$ 的线丛由其第一 Chern 类确定。
+它在邻近纤维上仍充沛。
+由连通性、$\chi(\OO)$ 的恒定性及 Serre 对偶性，对 $s\in B$ 有 $h^{3,0}(X_{s})=1$。
+由基变换，体积形式可延拓为相对顶形式，再由真性可缩小底空间以避开其零点集的像。
+因此这些纤维都满足 \eqref{class}。
+
+在 $B$ 上为 $H^{3}$ 选取平坦标记。
+给定真有理子空间 $W\subset H^{3}(X,\Q)$，由周期线的全纯性，满足 $H^{3,0}(X_{s})\subset W_{\C}$ 的点构成解析子集。
+若此子集为整个 $B$，则局部生成元 $\Omega$ 在 $0$ 处的 Gauss--Manin 导数也都属于 $W_{\C}$。
+模掉直线 $F^{3}$ 后，这些导数给出复合映射
+\[
+  T_{0}B\xrightarrow{\mathrm{KS}}H^{1}(X,T_{X})
+  \xrightarrow{\ \lrcorner\,\Omega_{0}\ } H^{1}(X,\Omega_{X}^{2})
+  =H^{2,1}(X)=F^{2}/F^{3},
+\]
+这是无穷小周期映射的公式 \cite[第~10~章]{voisin}。
+Kuranishi 变形的 Kodaira--Spencer 映射为同构，与体积形式作缩并也给出向量丛同构。
+因此 $F^{2}\subset W_{\C}$，再由有理性得 $\overline{F^{2}}\subset W_{\C}$，这与 $F^{2}\oplus\overline{F^{2}}=H^{3}(X,\C)$ 矛盾。
+在刚性情形，体积形式所在的直线及其共轭已经张成 $H^{3}(X,\C)$。
+这样的 $W$ 只有可数多个，故由 Baire 定理可取纤维 $X'$ 使 $T(X')=H^{3}(X',\Q)$。
+
+现在对 $X'$ 本身按有无纤维化分情形讨论。
+若某个光滑射影 flop 模型有纤维化，由 Hodge 对称性与全纯微分形式的双有理不变性，该模型满足 \cite[定义~2.1 (CY)]{ef} 的消失条件。
+由 \cite[推论~8.3]{ef}，这些模型有界，故经分层后应用光滑真基变换定理可得 Betti 数有界。
+由 Batyrev 定理 \cite{bat}，这一界也适用于 $X'$。
+否则，在 $X'$ 上取充沛 Cartier 除子 $H$ 及正有理数 $\lambda$，使 $1\le(\lambda H)^{3}\le2$。
+由引理~\ref{two}，在非常一般点处有
+\[
+  \epsilon(\lambda H;x)\ge\lambda(H^{3})^{1/3}/6\ge1/6>1/7.
+\]
+在此情形下，引理~\ref{smoothrank} 给出 $b_{3}(X')=\dim_{\Q}T(X')$ 的上界。
+在两种情形下，由微分局部平凡性均有 $b_{3}(X)=b_{3}(X')$，而 $b_{3}(X)=2+2h^{2,1}(X)$。
+\end{proof}
+
+除子类在 $Z$ 的分量上的限制可以非零。
+这使上述证明无法直接用于 Picard 数，也解释了下文为何要分别修改两个因子。

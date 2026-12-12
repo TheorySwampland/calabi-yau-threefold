@@ -1,0 +1,416 @@
+\section{The diagonal and the middle Betti number}\label{middle}
+
+We give the smooth threefold argument for the diagonal estimate of OpenAI \cite[Lemmas~3.1, 3.2 and~4.1]{slc}.
+The comparison of ample models, the estimate for a stretched metric and the use of the volume form on the diagonal are all due to OpenAI.
+We prove the estimates here so that the base locus and the metric bounds can also be used for divisor classes.
+The general rank theorem \cite[Theorem~5.1]{slc}, with its hypothesis on lower-dimensional rational images, is not needed.
+
+For now let $X$ be a smooth connected projective complex threefold with $K_{X}\simeq\OO_{X}$, and let $h$ be an ample rational divisor satisfying
+\[
+  1\le l=\int_{X}h^{3}\le 2,\qquad
+  \epsilon(h;x)>1/7\quad\text{for very general }x\in X.
+\]
+We use $h$ also for a Kähler representative and $h_{1},h_{2}$ for its pullbacks from the two factors of $X^{2}$.
+Let $\pi\colon P=\Bl_{\Delta}(X^{2})\to X^{2}$ be the blowup of the diagonal, with exceptional divisor $E$.
+
+\subsection{The base locus on the blowup}
+
+\begin{lemma}\label{initial}
+Put $a=30000$, $b=1000$, $t=1/4$ and $A=a h_{1}+b h_{2}$.
+No irreducible component of the stable base locus of $A-tE$ dominates both factors of $X^{2}$.
+The same conclusion holds for all sufficiently small rational perturbations of $a,b,t$.
+\end{lemma}
+
+\begin{proof}
+Set $\tau=2+t$ and $L_{0}=90$.
+The volume form on $X^{2}$ gives $K_{P}=2E$, accounting for the shift by two.
+We use only positivity of the three parameters and the strict inequalities
+\[
+  b/7>L_{0},\qquad
+  \tau(1+b/a)<\min\left\{b,\frac{3}{1+3/L_{0}}\right\}.
+\]
+For the given parameters the second comparison reads $93/40<90/31$.
+
+For divisible $m$ consider the two spaces
+\begin{align*}
+  Q_{m}&=H^{0}(X^{2},mA),\\
+  V_{m}&=H^{0}(P,m(A-\tau E))
+        =H^{0}(X^{2},\OO_{X^{2}}(mA)\otimes\mathcal{I}_{\Delta}^{m\tau})\subset Q_{m}.
+\end{align*}
+We first estimate how many conditions the diagonal imposes.
+We claim that
+\begin{equation}\label{cost}
+  \limsup_{m\to\infty}36m^{-6}\dim(Q_{m}/V_{m})
+  \le l(a+b)^{3}\tau^{3}.
+\end{equation}
+Filtering by powers of $\mathcal{I}_{\Delta}$ bounds $\dim(Q_{m}/V_{m})$ by the sum of the section counts on $X$ of the following bundles as $0\le j<m\tau$
+\[
+  \mathcal{E}_{j}\otimes\OO_{X}(m(a+b)h),\qquad
+  \mathcal{E}_{j}=\Sym^{j}\Omega_{X}^{1},\qquad
+  r_{j}=\operatorname{rk}(\mathcal{E}_{j})=\binom{j+2}{2}.
+\]
+Here $\Omega_{X}^{1}$ is the conormal bundle of the diagonal.
+After division by $r_{j}$ we need an error bound uniform in $j$.
+
+A Ricci-flat metric in $h$ \cite{yau} induces a Hermitian--Einstein metric of slope zero on $\Omega_{X}^{1}$, so this bundle is slope semistable.
+Fix a very ample multiple $H=d_{0}h$ and use general members of $|d_{1}H|$ and $|d_{2}H|$ to cut out a smooth complete intersection flag $X\supset S\supset C_{0}$.
+By Mehta--Ramanathan \cite{mr} we can fix the degrees so that $\Omega_{X}^{1}|_{C_{0}}$ is semistable of degree zero.
+Its stable Jordan--Hölder factors are unitary flat by Narasimhan--Seshadri \cite{ns}.
+The induced filtration on each symmetric power has unitary flat graded pieces, so every $\mathcal{E}_{j}|_{C_{0}}$ is semistable of degree zero.
+
+For each flag member $Z$ write $b_{Z,j}(k)=h^{0}(Z,\mathcal{E}_{j}(kH)|_{Z})$.
+On $C_{0}$ negative twists have no sections, and for $k\ge0$ subtracting $k(H\cdot C_{0})+1$ points gives
+\[
+  b_{C_{0},j}(k)\le r_{j}\bigl(k(H\cdot C_{0})+1\bigr).
+\]
+If the next member $Z'$ is cut on $Z$ by $eH$, restriction gives $b_{Z,j}(k)\le b_{Z,j}(k-e)+b_{Z',j}(k)$.
+For fixed $j$ the left side vanishes for $k\ll0$ by ampleness, so negative-twist vanishing propagates up the flag.
+For nonnegative $k$ we sum the bound on $Z'$ at $k,k-e,\ldots$ down to zero.
+At dimension $i=\dim Z$ this divides the leading coefficient by $e i$, while $H^{i-1}\cdot Z'=e(H^{i}\cdot Z)$.
+Thus for $k=m(a+b)/d_{0}$ we obtain
+\[
+  b_{X,j}(k)\le r_{j}\left(\frac{l(a+b)^{3}m^{3}}{6}+O(m^{2}+1)\right).
+\]
+The implied constant depends on the fixed polarized variety and flag, uniformly in $j$.
+Now $\sum_{0\le j<m\tau}r_{j}=\binom{m\tau+2}{3}$ proves \eqref{cost}.
+Since $36m^{-6}\dim Q_{m}\to l^{2}a^{3}b^{3}$, the inequality $\tau(1+b/a)<b$ and $l\ge1$ show that $A-\tau E$ is big.
+
+Let $\mathfrak{b}_{m}$ be the base ideal of $V_{m}$ as a subsystem on $X^{2}$, including its prescribed diagonal vanishing.
+We claim that for all large divisible $m$, every divisorial valuation $\nu$ whose centre dominates both factors satisfies
+\[
+  \nu(\mathfrak{b}_{m})<m A_{X^{2}}(\nu),
+\]
+where $A_{X^{2}}(\nu)$ is the log discrepancy.
+Blow up a point $x$ with $\epsilon(h;x)>1/7$. The pullback of $bh$ minus $L_{0}$ times the exceptional divisor is ample.
+Serre vanishing on this blowup gives surjectivity of evaluation for $mbh$ modulo $\m_{x}^{L_{0}m}$.
+For each such $m$ this holds on a nonempty open subset of the second factor.
+
+Suppose the claimed inequality fails.
+Restrict a log resolution carrying $\nu$ to the geometric generic fibre of the first projection, over $K=\overline{\C(X)}$.
+The divisor is horizontal, and generic smoothness and restriction of relative canonical divisors preserve its order on the ideal and its log discrepancy on each resulting component.
+Dominance over the second factor lets us choose a component whose centre meets the open of jet generation.
+At a closed point $y$ of this intersection the restricted ideal $I$ satisfies $\lct_{y}(I)\le1/m$.
+For $J=I+\m_{y}^{L_{0}m}$ the inequality for sums of ideals \cite[Lemma~2.18]{sum} and the colength bound \cite[Theorem~1.1]{length} imply
+\[
+  \lct_{y}(J)\le\frac{1+3/L_{0}}{m},\qquad
+  s=\ell(\OO_{y}/J)\ge\frac{m^{3}}{6}\left(\frac{3}{1+3/L_{0}}\right)^{3}.
+\]
+
+After local trivialization, the images of a complex basis of $H^{0}(X,mbh)$ span the $K$-vector space $\OO_{y}/J$.
+Select $s$ of them giving a basis and multiply the corresponding sections by all elements of a complex basis of $H^{0}(X,mah)$.
+A complex linear combination of these products lying in $V_{m}$ reduces to zero modulo $J$.
+Independence over $K$ makes each first-factor coefficient vanish at the generic point, hence identically.
+Consequently
+\[
+  36m^{-6}\dim(Q_{m}/V_{m})
+  \ge 36m^{-6}s\,h^{0}(X,mah)
+  \ge la^{3}\left(\frac{3}{1+3/L_{0}}\right)^{3}+o(1).
+\]
+This exceeds the bound in \eqref{cost} for large $m$, independently of $\nu$, by the second strict comparison.
+
+We pass from the vanishing order $\tau$ to $t$ by adjunction.
+Fix such an $m>1$ for which $|m(A-\tau E)|$ gives a generically finite map.
+First resolve the base ideal on $P$ together with $E$ by a log resolution $p\colon W\to P$, then take a general $\Theta\in\frac{1}{m}|m(A-\tau E)|$.
+Use compatible divisors in the common function field, and write
+\[
+  K_{W}+\Theta_{W}=p^{*}D_{P},\qquad
+  D_{P}=K_{P}+\Theta=\pi^{*}(\pi_{*}\Theta)-tE
+  \sim_{\Q}A-tE.
+\]
+Indeed $\pi^{*}(\pi_{*}\Theta)=\Theta+\tau E$ by the inclusion $V_{m}\subset Q_{m}$, even when $E$ occurs in the fixed part.
+For the finitely many fixed and exceptional primes, including the transform of $E$, generality gives $\nu(\pi_{*}\Theta)=\nu(\mathfrak{b}_{m})/m$.
+Thus for each of these primes dominating both factors, its coefficient in $\Theta_{W}$ is
+\[
+  1-A_{X^{2}}(\nu)+\frac{\nu(\mathfrak{b}_{m})}{m}-t\,\nu(E)<1.
+\]
+By Bertini the free part is reduced before division by $m$ and meets the fixed and exceptional support with simple normal crossings.
+
+Replace negative coefficients by zero and coefficients at least one by positive rational numbers less than one.
+This gives a klt pair $(W,B)$ with
+\begin{equation}\label{trunc}
+  L_{W}=K_{W}+B=p^{*}D_{P}+G-N,\qquad G,N\ge0.
+\end{equation}
+Since $\Theta$ is effective, $G$ is $p$-exceptional, and each component of $N$ has proper image in at least one factor.
+The divisor $K_{W}$ is effective and $B$ contains $1/m$ times the free part, which is big.
+By the ample model theorem \cite[Theorem~1.2(2), Lemma~3.6.5(4) and Definition~3.6.6]{bchm} we obtain a projective klt pair $(V,B_{V})$ and a smooth common resolution $W\xleftarrow{r}S\xrightarrow{q}V$ such that $D_{V}=K_{V}+B_{V}$ is ample and
+\[
+  r^{*}L_{W}=q^{*}D_{V}+G_{V},\qquad G_{V}\ge0,\qquad q_{*}G_{V}=0.
+\]
+Since $G_{V}$ is effective and remains so on every higher resolution, the discrepancies on $V$ are at least those on $W$.
+
+We give the local comparison explicitly since we will also use it for a single projection.
+Suppose a component of the stable base locus of $A-tE$ dominates both factors and take a very general point of it, with image $z\in X^{2}$.
+Then $z$ avoids $\pi p(\Supp{N})$ and neither coordinate lies on a rational curve.
+Indeed the nonzero top form precludes uniruledness of $X$, and the schemes parametrizing rational curves have only countably many irreducible components.
+Every fibre of $q$ is rationally chain connected by \cite[Corollary~1.6]{hm}.
+A chain meeting $(\pi p r)^{-1}(z)$ has constant image in each factor, so any $q$-fibre meeting this set lies in it.
+
+Let $\Gamma\subset V\times X^{2}$ be the image of $(q,\pi p r)$, the closed graph of $V\dashrightarrow X^{2}$.
+Every fibre of $\Gamma\to V$ meeting $V\times\{z\}$ is a singleton.
+Properness makes the projection finite near each such fibre, hence an isomorphism there by normality of $V$.
+Remove from $X^{2}$ the image of the non-isomorphism locus in $\Gamma$ and the image of $\Supp{N}$.
+Over the resulting open $U\ni z$ the graph identifies with an open $V^{\circ}\subset V$, projective over $U$, and we have
+\[
+  S_{U}=(\pi p r)^{-1}(U)=q^{-1}(V^{\circ}),\qquad
+  (p r)^{*}D_{P}+r^{*}G=q^{*}D_{V}+G_{V}\quad\text{on }S_{U}.
+\]
+
+The two adjoints are relatively ample over $U$, since $D_{P}$ has relative class $-tE$ and $D_{V}$ is ample.
+The added effective divisors are exceptional over $\pi^{-1}(U)$ and $V^{\circ}$ respectively.
+For a proper birational morphism $f$ to a normal variety and an effective integral exceptional divisor $J$, one has $f_{*}\OO(J)=\OO$ by regularity in codimension one.
+Thus for a common divisible multiple the two relative section algebras on $U$ coincide inside the graded algebra of rational functions.
+Relative $\Proj$ identifies $\pi^{-1}(U)$ with $V^{\circ}$ compatibly with the maps from $S_{U}$.
+Pushing the divisor equality to this common model gives $D_{P}=D_{V}$ there, and pulling back again gives $G_{V}=r^{*}G$ on $S_{U}$.
+
+Globally, for divisible $k$, we have
+\[
+  H^{0}(V,kD_{V})\simeq H^{0}(W,kL_{W})
+  \hookrightarrow H^{0}(W,k(L_{W}+N))
+  \simeq H^{0}(P,kD_{P}).
+\]
+The first map adds $kG_{V}$ on $S$ and descends to $W$, the inclusion adds $kN$, and the last map removes $kG$ by pushforward in \eqref{trunc}.
+Over $U$ the exceptional factors cancel and $N$ is absent, so the transferred sections agree with the original ones under the local identification.
+For large divisible $k$ the divisor $kD_{V}$ is globally generated, contradicting the chosen base point above $z$.
+\end{proof}
+
+\subsection{Stretching a Kähler metric}
+
+For a Kähler form $\omega$ the Hodge norm $\norm{\cdot}_{\omega}$ of a class is the least $L^{2}$ norm of its closed representatives, attained by its harmonic representative.
+In complex dimension $n$ we use the volume form $\mathrm{d}V_{\omega}=\omega^{n}/n!$.
+The Lefschetz decomposition and the Hodge star formula show that the norm depends only on the Kähler class \cite[Chapter~6]{voisin}.
+
+\begin{lemma}[{OpenAI \cite[Lemma~3.2]{slc}}]\label{stretch}
+Let $D$ be a Kähler form on a compact complex sixfold and $H$ a smooth closed semipositive $(1,1)$-form of pointwise rank at most three.
+If $z\in H^{3,3}$ satisfies $H^{3}z=0$ in cohomology, then for $R\ge1$
+\[
+  \norm{z}_{D+RH}\le R^{(3-1/22)/2}\norm{z}_{D+H}.
+\]
+\end{lemma}
+
+\begin{proof}
+Fix $R$, put $\omega=D+RH$, and let $g$ be the $\omega$-harmonic representative of $z$.
+In an $\omega$-unitary coframe diagonalize $Q=RH$ and denote its eigenvalues by $0\le b_{i}\le1$.
+Write $\sigma=\sum_{i}b_{i}$ and $b_{I}=\sum_{i\in I}b_{i}$.
+Under an infinitesimal increase in $\log R$, the volume contributes $\sigma$ to the logarithmic derivative, and each covariant index contributes $-b_{i}$ to that of the squared norm.
+With $g$ held fixed, the derivative of its squared $L^{2}$ norm is therefore the integral of $3|g|^{2}-e$, where
+\[
+  e=\sum_{|I|=|J|=3}(3-\sigma+b_{I}+b_{J})|g_{I\overline{J}}|^{2}.
+\]
+If the rank is below three, $e\ge |g|^{2}$.
+In rank three let $K$ be the set of zero eigenvalue indices, $a=g_{K\overline{K}}$ and $p$ the product of the three positive eigenvalues.
+Every term other than the one for $a$ subtracts at least one positive eigenvalue from $\sigma$ in the derivative, leaving at most two.
+Hence
+\[
+  e\ge (3-\sigma)|a|^{2}+|g|^{2}-|a|^{2},\qquad
+  0\le 1-p\le 3-\sigma .
+\]
+
+Form the top-degree forms $U=\omega^{3}\wedge g/6$ and $V=Q^{3}\wedge g/6$.
+In an orthonormal exterior basis the coefficient of $U$ is a sum of $\binom{6}{3}=20$ diagonal entries with unit phases.
+In rank three $V$ retains only the term for $a$, multiplied by $p$ with its phase unchanged.
+Cauchy--Schwarz, $(1-p)^{2}\le3-\sigma$ and $1-p^{2}\le2(3-\sigma)$ give
+\[
+  |U-V|^{2}\le20e,\qquad |V|^{2}\ge |g|^{2}-2e .
+\]
+They also hold in smaller rank since then $V=0$.
+Multiplication by $\omega$ commutes with the Laplacian, so $U$ is harmonic.
+The hypothesis $H^{3}z=0$ makes $V$ exact.
+Their $L^{2}$ orthogonality gives
+\[
+  20\int e\,\mathrm{d}V_{\omega}
+  \ge \norm{U-V}_{L^{2}(\omega)}^{2}
+  \ge \norm{V}_{L^{2}(\omega)}^{2}
+  \ge \norm{z}_{\omega}^{2}-2\int e\,\mathrm{d}V_{\omega}.
+\]
+
+As a function of $u=\log R$, the minimum squared norm $f(u)=\norm{z}_{D+\exp(u)H}^{2}$ is locally Lipschitz by comparison of nearby metrics.
+At a point of differentiability the derivative of $f$ is bounded above by that for the fixed minimizer at that point.
+The integral estimate gives $f'(u)\le(3-1/22)f(u)$ almost everywhere.
+Integration from $0$ to $\log R$ and taking square roots prove the lemma.
+\end{proof}
+
+We isolate the fibre estimate from the proof of \cite[Lemma~4.1]{slc} in the form used for both applications.
+
+\begin{lemma}\label{fibreplane}
+Let $f\colon Y\to B$ be a surjective morphism from a smooth projective sixfold to a smooth projective threefold, with connected general fibre.
+Let $D$ and $H$ be Kähler forms on $Y$ and $B$ respectively, and use $H$ also for its pullback.
+Suppose that a divisor $F$ restricts on a general fibre $Y_{x}$ to a plane $F_{x}\simeq\PP^{2}$ with normal bundle $\OO_{\PP^{2}}(-1)$.
+Write $D_{x}=D|_{Y_{x}}$ and suppose for fixed $c,C>0$ that
+\[
+  \int_{B}H^{3}\le C,\qquad
+  \int_{Y_{x}}D_{x}^{3}\ge c,\qquad
+  [D_{x}|_{F_{x}}]=t\,c_{1}(\OO_{\PP^{2}}(1)),\quad 0<t\le C.
+\]
+Then for a constant $C'$ depending only on $c,C$,
+\begin{equation}\label{plane}
+  \norm{F H^{3}}_{D+RH}\le C'R^{-3/2}\qquad(R\ge1).
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+On a smooth general fibre split $F_{x}$ into its primitive part and $(F_{x}D_{x}^{2}/D_{x}^{3})D_{x}$.
+As $F_{x}^{2}D_{x}=-t$ and $F_{x}D_{x}^{2}=t^{2}$, the Hodge star formula gives
+\[
+  \norm{F_{x}}_{D_{x}}^{2}
+  =-F_{x}^{2}D_{x}+\frac{3(F_{x}D_{x}^{2})^{2}}{2D_{x}^{3}}
+  =t+\frac{3t^{4}}{2D_{x}^{3}}\le C'.
+\]
+Put $\omega=D+RH$ and pair $F H^{3}$ with an $\omega$-harmonic $(2,2)$-form $g$.
+On $Y_{x}$ the pairing with $F_{x}$ is bounded by $C'\norm{g|_{Y_{x}}}_{L^{2}(D_{x})}$ since harmonic projection decreases the norm.
+Use a smooth representative of $F$ to integrate along the fibres and apply Cauchy--Schwarz on $B$.
+Restriction to vertical tangent spaces decreases pointwise norms, $\omega|_{Y_{x}}=D_{x}$, and $H^{3}\wedge\omega^{3}\le R^{-3}\omega^{6}$ by semipositivity.
+It follows that
+\[
+  \left|\int_{Y}F H^{3}g\right|^{2}
+  \le C'\int_{B}\norm{g|_{Y_{x}}}_{L^{2}(D_{x})}^{2}\,H^{3}(x)
+  \le C'R^{-3}\norm{g}_{L^{2}(\omega)}^{2}.
+\]
+The excluded fibres and their parameters are contained in proper algebraic subsets and do not affect the integrals.
+Hodge star duality gives \eqref{plane}.
+\end{proof}
+
+For later use we also record the middle-degree inequality on any compact Kähler sixfold.
+For $v\in H^{3,3}$ one has
+\begin{equation}\label{middlelin}
+  \norm{v}_{\omega}
+  \le \left|\int v\overline{v}\right|^{1/2}+\norm{\omega v}_{\omega}.
+\end{equation}
+Indeed write $v=v_{0}+v_{1}$ with $v_{0}$ primitive and $v_{1}$ the sum of the other Lefschetz components.
+On a summand $\omega^{j}\eta_{j}$ with $\eta_{j}$ primitive of degree $6-2j$, multiplication by $\omega$ multiplies the squared norm by $j(j+1)$.
+This follows by applying the adjoint Lefschetz operator to $\omega^{j+1}\eta_{j}$.
+Orthogonality gives $2\norm{v_{1}}_{\omega}^{2}\le\norm{\omega v}_{\omega}^{2}$.
+The two parts are also orthogonal for the intersection pairing, and $\norm{v_{0}}_{\omega}^{2}=-\int v_{0}\overline{v_{0}}$.
+Since $\left|\int v_{1}\overline{v_{1}}\right|\le\norm{v_{1}}_{\omega}^{2}$, the squared norm of $v$ is at most $\left|\int v\overline{v}\right|+2\norm{v_{1}}_{\omega}^{2}$, proving \eqref{middlelin}.
+
+\subsection{The Hodge structure generated by the volume form}
+
+Let $T(X)$ be the smallest rational Hodge substructure of $H^{3}(X,\Q)$ whose complexification contains $H^{3,0}(X)$.
+It exists by intersection.
+Cup product with a rational divisor kills $T(X)$, as does pullback along a morphism from a smooth projective variety with image of dimension less than three.
+Indeed both kernels are rational Hodge substructures, using a Tate twist for cup product.
+They contain the volume form by bidegree and by the rank of the differential, respectively \cite[Lemma~3.1]{slc}.
+
+\begin{lemma}[{OpenAI \cite[Lemma~4.1]{slc}, smooth threefold case}]\label{smoothrank}
+Under the assumptions on $X,h$ at the start of this section, $r=\dim_{\Q}T(X)$ is absolutely bounded.
+\end{lemma}
+
+\begin{proof}
+We construct a Kähler metric that leaves the exceptional plane over a general diagonal point unchanged.
+On $P$ choose an ample rational divisor $J=m'(h_{1}+h_{2})-\lambda E$ with $\lambda>0$.
+By Lemma~\ref{initial}, for small rational $\varepsilon>0$ no component of the stable base locus of $A-tE-\varepsilon J$ dominates both factors.
+A divisible multiple realizes this base locus by Noetherianity, taking successive factorial multiples.
+With $E$ as normal crossings boundary, principalize the base ideal by a sequence of blowups along smooth centres $w\colon Y\to P$, preserving the complement of the base locus \cite[Proposition~3.0.8]{wlod}.
+Write $w^{*}(A-tE-\varepsilon J)=M+G_{0}$ with $M$ semiample and $G_{0}$ effective.
+Choose $T\ge0$ exceptional with $-T$ relatively ample, which is possible by successively weighting the exceptional divisors of the blowups.
+For small rational $u>0$ the divisor $\varepsilon w^{*}J-uT$ is ample.
+Let $F$ be the strict transform of $E$.
+Set
+\begin{align*}
+  D&=M+\varepsilon w^{*}J-uT+h_{1}+h_{2}\\
+   &=(a+1)h_{1}+(b+1)h_{2}-tF-Z,\\
+  Z&=t(w^{*}E-F)+G_{0}+uT\ge0.
+\end{align*}
+All components of $Z$ are smooth and each fails to dominate at least one factor.
+We may choose a Kähler representative $D\ge h_{1}+h_{2}$ pointwise, since the difference is ample.
+Monotonicity of volume gives
+\[
+  \int_{Y}D^{6}\le 20(a+1)^{3}(b+1)^{3}l^{2}\le C .
+\]
+
+For general $x\in X$ the entire inverse image of $(x,x)$ in $P$ misses the base locus.
+Indeed each component of the locus has proper image in one of the two copies of $X$.
+The fibre $Y_{x}$ over the first coordinate is smooth and birational to the second $X$, and $w$ is an isomorphism near the exceptional plane $F_{x}$, allowing other modifications elsewhere on the fibre.
+In particular $F_{x}$ has normal bundle in $Y_{x}$ given by $\OO_{\PP^{2}}(-1)$, and the class of $D_{x}|_{F_{x}}$ is $t$ times the hyperplane class. Comparison with $h_{2}$ gives $D_{x}^{3}\ge l$.
+Thus \eqref{plane} applies to $\omega_{R}=D+Rh_{1}$.
+
+Since $h T(X)=0$, the primitive polarization restricts to $T(X)$.
+In $T(X)_{\C}$ choose an orthonormal basis $\alpha_{j}$ for the Hodge metric consisting of classes of pure Hodge type.
+There are constants $c_{j}$ of modulus one with $\int_{X}\alpha_{i}\overline{\alpha_{j}}=c_{j}\delta_{ij}$.
+Put $\beta_{j}=\overline{\alpha_{j}}/c_{j}$, so this is the intersection-dual basis in $T(X)_{\C}$.
+Pull the following class back from $X^{2}$ to $Y$
+\[
+  v=\frac{l}{r}\sum_{j=1}^{r}\alpha_{j}\otimes\beta_{j}\in H^{3,3}(X^{2}).
+\]
+The pairing of $\beta_{i}$ with $\overline{\beta_{j}}$ is $\overline{c_{j}}\delta_{ij}$.
+Moving the second-factor class past the first-factor class contributes $(-1)^{3\cdot3}$, hence
+\[
+  \int_{Y}v\overline{v}=-\frac{l^{2}}{r},\qquad h_{1}v=h_{2}v=0 .
+\]
+Its restriction to the diagonal integrates to $l$, so it equals $h^{3}$ there and pulls back to $h_{1}^{3}|_{F}$ on $F$.
+On each component of $Z$ one factor of every summand restricts to zero by the defining property of $T(X)$.
+The projection formula and $\int_{F_{x}}D_{x}^{2}=t^{2}$ now give
+\[
+  \omega_{R}v=Dv=-tFh_{1}^{3},\qquad
+  \int_{Y}vD^{3}=-t\int_{Y}Fh_{1}^{3}D^{2}=-t^{3}l .
+\]
+Combining \eqref{plane} and \eqref{middlelin} yields
+\[
+  \norm{v}_{\omega_{R}}\le C\bigl(r^{-1/2}+R^{-3/2}\bigr).
+\]
+
+To exploit the fixed intersection, take
+\[
+  z=D^{3}-\frac{\int_{Y}h_{1}^{3}D^{3}}{l^{2}}\,h_{2}^{3}.
+\]
+Since $\int_{Y}h_{1}^{3}h_{2}^{3}=l^{2}$, we have $h_{1}^{3}z=0$, and $\int_{Y}vz=-t^{3}l$.
+The coefficient of $h_{2}^{3}$ is bounded by $\int_{Y}D^{6}$ in absolute value.
+The inequalities $h_{i}\le D\le\omega_{1}\le2D$ bound the pointwise norm of the displayed representative and the volume of $\omega_{1}$, so $\norm{z}_{\omega_{1}}\le C$.
+Since $h_{1}$ has rank at most three, Lemma~\ref{stretch} and Cauchy--Schwarz for the cup product give
+\[
+  t^{3}\le t^{3}l\le \norm{v}_{\omega_{R}}\norm{z}_{\omega_{R}}
+  \le C\bigl(r^{-1/2}+R^{-3/2}\bigr)R^{65/44}.
+\]
+Fix $R$ large enough that $CR^{-1/44}\le t^{3}/2$.
+The remaining term bounds $r$ by an absolute constant.
+\end{proof}
+
+\subsection{Passage to a very general deformation}
+
+\begin{lemma}\label{bthree}
+There is an absolute integer $B_{3}\in\Z$ such that every threefold in \eqref{class} satisfies
+\[
+  b_{3}(X)\le B_{3},\qquad h^{2,1}(X)\le (B_{3}-2)/2 .
+\]
+\end{lemma}
+
+\begin{proof}
+The Bogomolov--Tian--Todorov theorem \cite{tian} lets us take a small ball $B$ as the base of the full local deformation of $X=X_{0}$, denoted by $f\colon\mathcal{X}\to B$.
+After shrinking, the two vanishings in \eqref{class} persist by semicontinuity.
+Differentiable local triviality identifies the integral cohomology of the total space with that of $X$.
+Since $B$ is Stein and $R^{2}f_{*}\OO_{\mathcal{X}}=0$, Leray gives $H^{2}(\mathcal{X},\OO_{\mathcal{X}})=0$.
+The exponential sequence thus extends a polarization of $X$ to a line bundle on $\mathcal{X}$, since $H^{1}(X,\OO_{X})=0$ makes its restriction to $X$ determined by its first Chern class.
+It remains ample on nearby fibres.
+By connectedness, constancy of $\chi(\OO)$ and Serre duality, for $s\in B$ we have $h^{3,0}(X_{s})=1$.
+By base change a volume form extends to a relative top form, and properness lets us shrink away the image of its zero set.
+All these fibres therefore satisfy \eqref{class}.
+
+Over $B$ choose a flat marking of $H^{3}$.
+For a proper rational subspace $W\subset H^{3}(X,\Q)$ the locus where $H^{3,0}(X_{s})\subset W_{\C}$ is analytic, by holomorphicity of the period line.
+If this were all of $B$, the Gauss--Manin derivatives of a local generator $\Omega$ at $0$ would also lie in $W_{\C}$.
+Modulo the line $F^{3}$, these derivatives give the composite
+\[
+  T_{0}B\xrightarrow{\mathrm{KS}}H^{1}(X,T_{X})
+  \xrightarrow{\ \lrcorner\,\Omega_{0}\ } H^{1}(X,\Omega_{X}^{2})
+  =H^{2,1}(X)=F^{2}/F^{3},
+\]
+by the infinitesimal period map formula \cite[Chapter~10]{voisin}.
+The Kodaira--Spencer map of the Kuranishi family is an isomorphism, and contraction with the volume form is an isomorphism of bundles.
+It follows that $F^{2}\subset W_{\C}$, and rationality gives $\overline{F^{2}}\subset W_{\C}$, contradicting $F^{2}\oplus\overline{F^{2}}=H^{3}(X,\C)$.
+In the rigid case the volume line and its conjugate already span $H^{3}(X,\C)$.
+There are only countably many $W$, so Baire's theorem gives a fibre $X'$ for which $T(X')=H^{3}(X',\Q)$.
+
+We now apply the fibration dichotomy to $X'$ itself.
+If a smooth projective flop model admits a fibration, Hodge symmetry and birational invariance of holomorphic forms give the vanishings of \cite[Definition~2.1 (CY)]{ef} on that model.
+These models are bounded by \cite[Corollary~8.3]{ef}, hence have bounded Betti numbers by smooth proper base change after stratification.
+Batyrev's theorem \cite{bat} transfers the bound to $X'$.
+Otherwise on $X'$ choose an ample Cartier divisor $H$ and a positive rational number $\lambda$ with $1\le(\lambda H)^{3}\le2$.
+At a very general point Lemma~\ref{two} gives
+\[
+  \epsilon(\lambda H;x)\ge\lambda(H^{3})^{1/3}/6\ge1/6>1/7.
+\]
+Lemma~\ref{smoothrank} bounds $b_{3}(X')=\dim_{\Q}T(X')$ in this case.
+In both cases $b_{3}(X)=b_{3}(X')$ by differentiable local triviality, and $b_{3}(X)=2+2h^{2,1}(X)$.
+\end{proof}
+
+Divisor classes can have nonzero restrictions to the components of $Z$.
+This is the obstruction to repeating the proof for the Picard number and motivates the separate modifications of the two factors below.

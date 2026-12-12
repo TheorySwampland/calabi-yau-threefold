@@ -1,0 +1,190 @@
+\section{A norm estimate at a nef limit}\label{mixed}
+
+We need to control a cup product even when the index pairing on divisors degenerates.
+All classes in this and the next section are real of the indicated Hodge types.
+We use the Hodge norm of Section~\ref{middle}.
+
+We first fix the signs.
+On a compact connected Kähler $n$-fold, fix $1\le p\le n/2$ and let $T$ be a product of $n-2p$ Kähler classes and let $J$ be another Kähler class.
+By mixed hard Lefschetz and the mixed Lefschetz decomposition \cite[Theorems~B and~C]{dn}, the pairing $\int uvT$ is nondegenerate on $H^{p,p}$ and the decomposition
+\[
+ H^{p,p}=\ker(TJ\smile\cdot)\oplus JH^{p-1,p-1}
+\]
+is orthogonal.
+Both restrictions are therefore nondegenerate.
+Deform all the Kähler classes to a common one.
+The primitive subspaces vary continuously with constant dimension, so their signatures are constant.
+By the ordinary Hodge--Riemann relations \cite[Chapter~6]{voisin}, the pairing on primitive classes is negative definite for $p=1$ and positive definite for $p=2$, in agreement with \cite[(2.2) and Theorem~2.2]{li}.
+In particular the index pairing for $p=1$ has exactly one positive direction.
+For nef factors we take limits of Kähler classes.
+The limiting pairing has at most one positive direction, hence exactly one on the quotient by its radical whenever some vector has positive square.
+
+Let $Y$ be a smooth connected projective sixfold, $\omega$ a Kähler form and $H$ a smooth closed semipositive $(1,1)$-form with $0\le H\le C\omega$ pointwise.
+Suppose
+\[
+ \int_{Y}\omega^{6}\le C,\qquad
+ \int_{Y}\omega^{4}H^{2}\ge c,\qquad
+ \int_{Y}\omega^{3}H^{3}\ge c>0 .
+\]
+On $H^{1,1}(Y,\R)$ put
+\[
+ L(u,v)=\int_{Y}uv\,\omega^{2}H^{2},\qquad
+ |u|_{L}^{2}=2\frac{L(u,\omega)^{2}}{L(\omega,\omega)}-L(u,u).
+\]
+Here $L$ denotes a pairing, independently of the polarization in Section~\ref{selector}.
+The expression $|u|_{L}$ is a seminorm with kernel $\ker L$.
+
+\begin{lemma}\label{nef}
+For $B\in H^{2,2}(Y,\R)$ set $\ell_{B}(u)=\int_{Y}Bu\,\omega H^{2}$.
+Suppose that for some $K\ge 0$ and all $u\in H^{1,1}(Y,\R)$,
+\[
+ \left|\int_{Y}B^{2}H^{2}\right|\le K^{2},\qquad
+ |\ell_{B}(u)|\le K|u|_{L}.
+\]
+Then $\norm{BH^{2}}_{\omega}\le C'K$, where $C'$ depends only on $c,C$.
+\end{lemma}
+
+\subsection{Comparison of index pairings}
+
+For any such index pairing $T$ and any vector $a$ of positive square we use $|u|_{T,a}$ for the same seminorm with reference vector $a$.
+We suppress the reference subscript when $a=\omega$.
+On the quotient by $\ker T$, reversing the sign of $T$ on $a^{\perp}$ gives the inner product for this norm.
+Thus $T$ identifies the quotient isometrically with its dual.
+In particular $|T(u,v)|\le |u|_{T,a}|v|_{T,a}$.
+For another vector $b$ of positive square set $\gamma=T(a,b)/\sqrt{T(a,a)T(b,b)}$.
+Using $|b|_{T,a}^{2}=(2\gamma^{2}-1)T(b,b)$ in this inequality gives
+\begin{equation}\label{refvector}
+ |u|_{T,b}^{2}\le (4\gamma^{2}-1)|u|_{T,a}^{2}.
+\end{equation}
+
+Let $P'$ be a product of three nef classes and set $L_{0}(u,v)=\int P'\omega uv$, with $L_{0}(\omega,\omega)>0$.
+If $0\le J\le C\omega$ in the nef order, meaning that both $J$ and $C\omega-J$ are nef, then
+\begin{equation}\label{comp}
+ \left|\int P'Juv\right|\le C_{1}|u|_{L_{0}}|v|_{L_{0}}.
+\end{equation}
+Indeed, for $L_{J}(u,v)=\int P'Juv$ the index inequality with reference vector $\omega$ gives
+\[
+ L_{J}(u,u)\le \frac{L_{0}(J,u)^{2}}{L_{0}(J,\omega)}
+ \le 2\frac{L_{0}(J,\omega)}{L_{0}(\omega,\omega)}|u|_{L_{0}}^{2}
+ \le 2C|u|_{L_{0}}^{2}.
+\]
+The middle inequality uses $L_{0}(J,J)\ge 0$ and the preceding duality for $L_{0}$.
+If the first denominator vanishes, add a small positive multiple of $\omega$ to $J$ and pass to the limit.
+Applying the upper bound also to $C\omega-J$ gives a lower bound for $L_{J}(u,u)$.
+Polarization and rescaling give \eqref{comp}.
+The same proof applies in dimension three with $P'=1$.
+
+For $\omega\le J\le C\omega$ the seminorms $|\cdot|_{L_{0}}$ and $|\cdot|_{L_{J}}$ are uniformly equivalent.
+One direction follows from \eqref{comp} and $L_{J}(\omega,\omega)\ge L_{0}(\omega,\omega)$.
+For the converse interchange $\omega$ and $J$ and use \eqref{refvector} for both pairings.
+Indeed the nef comparisons give $\gamma\le C$ for $a=\omega$, $b=J$.
+In particular, for $0\le A\le C\omega$ in the nef order,
+\begin{equation}\label{twoforms}
+ \left|\int A^{2}H^{2}uv\right|+
+ \left|\int A\omega H^{2}uv\right|\le C_{2}|u|_{L}|v|_{L}.
+\end{equation}
+Apply \eqref{comp} with $J=A$ and successively $P'=\omega H^{2}$ and $P'=(\omega+A)H^{2}$.
+The two reference seminorms are equivalent by the comparison just proved.
+Subtract the two integrals to obtain the bound for the $A^{2}$ term.
+
+\subsection{Monotonicity and the radical}
+
+\begin{proof}[Proof of Lemma~\ref{nef}]
+For $0<\varepsilon\le 1$ put
+\[
+ H_{\varepsilon}=H+\varepsilon\omega,\qquad
+ L_{\varepsilon}(u,v)=\int uv\,\omega^{2}H_{\varepsilon}^{2}.
+\]
+Given $G\in H^{2,2}(Y,\R)$, mixed hard Lefschetz gives a unique $u_{\varepsilon}\in H^{1,1}(Y,\R)$ such that
+\[
+ G_{\varepsilon}=G+\omega u_{\varepsilon},\qquad
+ G_{\varepsilon}\omega H_{\varepsilon}^{2}=0.
+\]
+For $\varepsilon>0$ the pairing $L_{\varepsilon}$ is invertible, so the solution depends smoothly on $\varepsilon$.
+For $Q_{\varepsilon}(G)=\int G_{\varepsilon}^{2}H_{\varepsilon}^{2}$ we have
+\[
+ Q_{\varepsilon}(G)\ge 0,\qquad
+ \frac{d}{d\varepsilon}Q_{\varepsilon}(G)
+ =2\int G_{\varepsilon}^{2}\omega H_{\varepsilon}\ge 0.
+\]
+The term containing $du_{\varepsilon}/d\varepsilon$ vanishes by primitivity.
+Both inequalities use the positive sign on primitive $(2,2)$-classes.
+For the first take $(T,J)=(H_{\varepsilon}^{2},\omega)$ and for the second take $(T,J)=(\omega H_{\varepsilon},H_{\varepsilon})$.
+In each case the primitive condition is $G_{\varepsilon}TJ=0$.
+
+Assume $\norm{G}_{\omega}=1$.
+Since $\omega\le H_{1}\le (C+1)\omega$, two applications of the preceding comparison show that $|\cdot|_{L_{1}}$ is uniformly equivalent to the norm for $\int uv\,\omega^{4}$.
+By the Lefschetz decomposition, the latter is equivalent to the ordinary Hodge norm with constants depending only on dimension.
+In
+\[
+ L_{1}(u_{1},v)=-\int Gv\,\omega H_{1}^{2}
+\]
+the right side has bounded dual norm by pointwise comparison and Cauchy--Schwarz on harmonic representatives.
+Thus $\norm{u_{1}}_{\omega}$ is bounded by duality for $L_{1}$, and the same pointwise estimate gives $Q_{1}(G)\le C_{3}$.
+By monotonicity $0\le Q_{\varepsilon}(G)\le C_{3}$.
+Now
+\begin{align*}
+ L_{\varepsilon}(u_{\varepsilon},u_{\varepsilon})
+   &=\int G^{2}H_{\varepsilon}^{2}-Q_{\varepsilon}(G),\\
+ L_{\varepsilon}(u_{\varepsilon},\omega)
+   &=-\int G\omega^{2}H_{\varepsilon}^{2}.
+\end{align*}
+Both right sides are bounded since $H_{\varepsilon}\le (C+1)\omega$ and $\int\omega^{6}\le C$.
+As $L_{\varepsilon}(\omega,\omega)\ge c$, it follows that $|u_{\varepsilon}|_{L_{\varepsilon}}\le C_{4}$.
+
+We next fix $Y,H,\omega,B$ and show that the dual norm of $\ell_{B,\varepsilon}(u)=\int Bu\,\omega H_{\varepsilon}^{2}$ for $|\cdot|_{L_{\varepsilon}}$ converges to the dual norm of $\ell_{B}$ on the quotient by $\ker L$.
+Write
+\begin{align*}
+ L_{\varepsilon}&=L+\varepsilon L'+\varepsilon^{2}L'',\\
+ L'(u,v)&=2\int uv\,\omega^{3}H,\qquad
+ L''(u,v)=\int uv\,\omega^{4}.
+\end{align*}
+Let $K_{1}=\ker L$.
+For $u\in K_{1}$ we have $L'(u,H)=2L(u,\omega)=0$, whereas $L'(H,H)\ge 2c$.
+The orthogonal complement of $H$ for $L'$ is negative definite modulo $\ker L'$.
+Thus $L'|_{K_{1}}$ is negative semidefinite and its radical $K_{2}$ lies in $\ker L'$.
+For $u\in K_{2}$, duality gives $\omega^{3}Hu=0$, and $\int\omega^{2}(Hu)^{2}=L(u,u)=0$.
+The ordinary Hodge--Riemann relations for the primitive class $Hu$ give $Hu=0$.
+Hence $K_{2}$ is orthogonal to $H$ for $L''$.
+Since $L''$ is nondegenerate and $L''(H,H)\ge c$, its restriction to $K_{2}$ is negative definite.
+
+Choose a decomposition $H^{1,1}(Y,\R)=V_{0}\oplus V_{1}\oplus K_{2}$ with $\omega\in V_{0}$ and $K_{1}=V_{1}\oplus K_{2}$.
+In a fixed basis multiply the second block by $\varepsilon^{-1/2}$ and the third by $\varepsilon^{-1}$.
+In these bases the matrices and covectors have limits
+\[
+ L_{\varepsilon}\longrightarrow
+ \begin{pmatrix}
+ L|_{V_{0}}&0&0\\
+ 0&L'|_{V_{1}}&0\\
+ 0&0&L''|_{K_{2}}
+ \end{pmatrix},
+ \qquad
+ \ell_{B,\varepsilon}\longrightarrow(\ell_{B}|_{V_{0}},0,0).
+\]
+Indeed $L$ vanishes against $K_{1}$ and $L'$ against $K_{2}$.
+The hypothesis on $\ell_{B}$ makes it vanish on $K_{1}$, and $Hu=0$ on $K_{2}$ gives $\ell_{B,\varepsilon}|_{K_{2}}=O(\varepsilon^{2})$ before scaling.
+All three limiting blocks are nondegenerate, and the reference vector stays in the first.
+The inner products defining the norms thus have a positive definite limit, so their inverses converge.
+This proves the dual norm convergence for each fixed model.
+No uniform rate is required.
+
+Let $B_{\varepsilon}=B+\omega v_{\varepsilon}$ be the analogous primitive adjustment of $B$.
+Since $L_{\varepsilon}(v_{\varepsilon},\cdot)=-\ell_{B,\varepsilon}$, the dual norm just considered equals $|v_{\varepsilon}|_{L_{\varepsilon}}$ and has limit at most $K$.
+Consequently
+\[
+ \limsup_{\varepsilon\downarrow 0}Q_{\varepsilon}(B)
+ =\limsup_{\varepsilon\downarrow 0}
+ \left(\int B^{2}H_{\varepsilon}^{2}-L_{\varepsilon}(v_{\varepsilon},v_{\varepsilon})\right)
+ \le 2K^{2}.
+\]
+By primitivity and Cauchy--Schwarz on the mixed primitive subspace,
+\begin{align*}
+ \left|\int BG H_{\varepsilon}^{2}\right|
+ &=\left|\int B_{\varepsilon}G_{\varepsilon}H_{\varepsilon}^{2}
+          -\ell_{B,\varepsilon}(u_{\varepsilon})\right|\\
+ &\le\sqrt{Q_{\varepsilon}(B)Q_{\varepsilon}(G)}
+       +|\ell_{B,\varepsilon}(u_{\varepsilon})|.
+\end{align*}
+Passing to the limit gives $|\int BGH^{2}|\le C'K$ for every unit $G$.
+Hodge star identifies the unit spheres in types $(4,4)$ and $(2,2)$ isometrically, proving the desired bound independently of the smallest absolute value of a nonzero eigenvalue of the degenerating pairing.
+\end{proof}
