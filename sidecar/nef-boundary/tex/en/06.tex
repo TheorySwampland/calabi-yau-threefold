@@ -1,0 +1,130 @@
+\section{Slope and the second Chern class}\label{surface}
+
+Retain $h,s,C,V,W$ from Section~\ref{jet}.
+For a vector bundle on a smooth projective curve, $\mu_{\max}$ denotes the largest slope of a nonzero subbundle, with slope equal to degree divided by rank.
+Write $\cc(T_{Z})$ for the second rational Chern class of the reflexive tangent sheaf, paired with Cartier classes as in \cite[Theorem~3.13]{gkpt}.
+On a smooth variety it gives $c_{2}(Z)$.
+
+\begin{theorem}[Orbifold Chern estimate]\label{chern}
+If $Z$ and $h$ satisfy the hypotheses of Section~\ref{jet} and
+\begin{equation}\label{threshold}
+ h^{2}P>648 C h^{3}\qquad
+\text{for every prime Weil divisor }P\subset Z,
+\end{equation}
+then
+\begin{equation}\label{c2bound}
+ \cc(T_{Z})h\le 24C^{2}h^{3}.
+\end{equation}
+If $Z$ is smooth and $\dim W\le1$, one has $c_{2}(Z)A\le24C^{2}h^{2}A$ for every nef class $A$.
+\end{theorem}
+
+By Lemma~\ref{cost}, \eqref{threshold} implies $\dim W\le1$.
+The next calculation explains why an order measured in five variables can detect a curve with large tangent slope.
+
+\subsection{The curve calculation}
+
+Let $f:B\to U$ be a nonconstant map from a smooth projective curve, let $T=f^{*}T_{U}$ and let $e=\deg f^{*}h$.
+Suppose $\lambda=\mu_{\max}(T)>2Ce$.
+Write $F\subset T$ for the first Harder--Narasimhan term. It is semistable of slope $\lambda$.
+Because $\rk T=3$ and $\deg T=0$, $\mu_{\max}(T^{\vee})\le2\lambda$.
+On the projective bundle of lines in $F$ let $p_{F}$ be the projection to $B$ and $g$ the map to $Y$.
+
+We claim that for $0\le j<b$,
+\begin{equation}\label{symbolvanishing}
+ H^{0}\bigl(\PP(F),g^{*}(\Sym^{j}\Omega^{1}_{Y}\otimes\LL)\bigr)=0.
+\end{equation}
+Filter $\Omega^{1}_{Y}$ by the relative cotangent sequence.
+There is a subbundle inclusion $\Omega^{1}_{Y/U}\hookrightarrow\OO_{Y}(-1)\otimes p^{*}\Omega^{1}_{U}$ by the Euler sequence.
+Thus the term with $k$ relative factors in the symmetric power, after twisting and pulling back, embeds into
+\begin{equation*}
+ \OO_{\PP(F)}(m-k)\otimes
+ p_{F}^{*}\bigl((T^{\vee})^{\otimes j}\otimes f^{*}\OO_{U}(mC'h)\bigr),
+ \qquad 0\le k\le j .
+\end{equation*}
+The first factor pushes forward to $\Sym^{m-k}F^{\vee}$.
+Tensor products of semistable bundles on a smooth complex projective curve are semistable \cite{rraman}. Symmetric powers are direct summands in characteristic zero. Applying this to the slope filtration also bounds the maximal slope of a tensor product by the sum of the maximal slopes.
+Hence the pushforward has maximal slope at most
+\begin{equation}\label{slope}
+ -(m-k)\lambda+2j\lambda+mC'e
+ \le(-m+3j)\lambda+mCe<0,
+\end{equation}
+since $b=m/6$. This proves \eqref{symbolvanishing}.
+Induction on the principal parts sequences with symbols $\Sym^{j}\Omega^{1}_{Y}\otimes\LL$ gives $H^{0}(\PP(F),g^{*}J^{b-1}_{Y}\LL)=0$.
+Thus every member of $V$ has zero absolute jet through order $b-1$ on $g(\PP(F))$.
+In particular
+\begin{equation}\label{curvecriterion}
+ f(B)\not\subset W\quad\Longrightarrow\quad \mu_{\max}(f^{*}T_{U})\le2C\deg f^{*}h .
+\end{equation}
+No immersion assumption on $f$ is used. The argument applies directly to maps of arbitrary degree onto their image.
+
+\subsection{The smooth case}
+
+Suppose $Z$ is smooth and $\dim W\le1$. For any ample integral class take a smooth surface $S$ in a sufficiently high multiple, general so it contains no curve of $W$.
+On $\PP_{\mathrm{lines}}(T_{Z}|_{S})$ the class $\zeta+2Cp^{*}h$ is nef.
+It is positive on vertical curves. The normalization of any other curve gives a nonconstant map $f$ to $S$, and the tautological line inside $f^{*}T_{Z}$ has degree at most $2C\deg f^{*}h$ by \eqref{curvecriterion}.
+
+With the lines convention, the projective bundle formula gives $p_{*}\zeta^{2}=1$, $p_{*}\zeta^{3}=0$, and $p_{*}\zeta^{4}=-c_{2}(T_{Z}|_{S})$.
+The nonnegative fourth power therefore gives
+\begin{equation}\label{fourth}
+ 0\le \int_{\PP(T_{Z}|_{S})}(\zeta+2Cp^{*}h)^{4}
+ =24C^{2}h^{2}S-c_{2}(Z)S.
+\end{equation}
+Divide by the multiple and pass to the closure of the ample cone. This proves the smooth assertions of Theorem~\ref{chern}.
+
+\begin{proof}[Proof of Theorem~\ref{smooth}]
+Suppose $X$ itself is an endpoint of rank greater than one.
+If $c=0$, Oguiso--Sakurai \cite[Theorems~(3.3) and~(0.1)]{os} give a type A threefold with rational simplicial nef cone, contrary to \eqref{stop}.
+Otherwise apply Lemmas~\ref{approx}, \ref{monotone} and~\ref{adjacent} with the identity morphism, using just one end.
+On the resulting subsequence put $h=D_{i}$ and $s=\delta t_{i}^{1/3}/2$.
+Then $C=O(t_{i}^{-1/3})$ and
+\begin{equation}\label{pass}
+ 648C D_{i}^{3}=O(t_{i}^{2/3}),\qquad \ell(D_{i})\gtrsim t_{i}.
+\end{equation}
+Thus \eqref{threshold} holds eventually, and \eqref{fourth} gives $c(D_{i})\le24C^{2}D_{i}^{3}=O(t_{i}^{1/3})$, contradicting $c(D_{i})\asymp t_{i}$.
+\end{proof}
+
+\subsection{Absolute jets on quotient charts}
+
+\begin{proof}[Proof of Theorem~\ref{chern} for singular $Z$]
+It remains to justify the curve calculation over points of the singular locus.
+We give the construction because replacing the three-dimensional tangent bundle by the tangent bundle of a surface, or taking ordinary pullback of a reflexive sheaf along an arbitrary curve, would change the argument.
+
+By \cite[Lemma~3.19 and \S 3.10]{gkpt} we may remove a finite subset of $Z$ and use a quasi-étale $\Q$-variety atlas on the remainder.
+Its covering charts are smooth threefolds, étale over the regular locus, with étale transitions on normalized overlaps. The bundle associated with $T_{Z}$ is the tangent bundle of the chart, since these agree off codimension two and are reflexive.
+The volume form trivializes its determinant.
+Members of $V$, viewed as twisted symmetric cotangent tensors on $U$, extend to the charts by the same codimension-two argument. The extensions agree on overlaps by density.
+
+For a large divisible $k$ take a general $S\in|kh|$.
+The system is very ample and all its members are connected by $H^{1}(Z,-kh)=0$, which follows from duality and vanishing.
+We may avoid the excluded points and ensure that $S$ contains no curve of $W$ or $Z_{\mathrm{sing}}$.
+By \cite[Proposition~3.11, Theorem~3.13, \S\S 3.4, 3.10]{gkpt}, $S$ is normal, the threefold atlas restricts to a surface atlas, and the restriction of the tangent sheaf is reflexive with the compatible chart bundles.
+A finite global cover $\gamma:\widehat{S}\to S$ for this restricted atlas has normal projective source, and the induced bundle $E$ on it satisfies
+\begin{equation}\label{cover}
+ \rk E=3,\qquad \det E\simeq\OO_{\widehat{S}},\qquad
+ \int_{\widehat{S}}c_{2}(E)=(\deg\gamma)\cc(T_{Z})S.
+\end{equation}
+One may take a component of the restricted global cover as in the proof of that proposition. In particular the cover need not be étale.
+
+On the projectivized tangent bundle of each smooth threefold chart form the absolute principal parts sequences for the line bundle in \eqref{system}. Restrict them to the inverse image of the surface chart, then pull back along the local maps from the global cover.
+This gives on $\PP_{\mathrm{lines}}(E)$ a filtered vector bundle and distinguished sections, namely the pulled-back ambient jets. Here are the details of compatibility.
+
+Away from the inverse image of the finite set $S\cap Z_{\mathrm{sing}}$, all identifications come from pullback of the same sequences on $Y$, by compatibility of principal parts with étale maps.
+The projective bundle over the normal surface is normal. The omitted set in it has codimension two.
+Morphisms between the chart bundles there and their inverses extend uniquely across this set, since their Hom sheaves are locally free. Their compositions and the cocycle identities agree by density.
+This also glues the filtration, the Euler inclusion, the symbol maps and the jets of the sections.
+Exactness on each patch persists because the sequences on the original chart are locally split as vector bundle sequences.
+No identification of ambient jets with intrinsic jets of the possibly ramified cover is made.
+
+Write $p_{E}:\PP(E)\to\widehat{S}$ for the projection. For any nonconstant map $f:B\to\widehat{S}$ from a smooth projective curve, repeat \eqref{symbolvanishing}--\eqref{slope} with $T=f^{*}E$ and $e=\deg f^{*}\gamma^{*}h$.
+Indeed the ambient cotangent factors are now $T^{\vee}$ and the relative Euler inclusion is unchanged after pullback.
+If $\mu_{\max}(T)>2Ce$, all the pulled-back absolute jets vanish on the projective bundle of the maximal slope subbundle.
+Since $\gamma$ is finite and $S$ has no curve in the singular locus, the general image point is regular. There the jets are the original ambient jets. This would put the image curve inside $W\cap S$, contrary to the choice of $S$.
+
+The same tautological line test now shows that $\zeta+2Cp_{E}^{*}\gamma^{*}h$ is nef, with $\zeta=c_{1}(\OO_{\PP(E)}(1))$.
+Compute its fourth power as in \eqref{fourth}, directly on the normal base or by pulling back to a resolution.
+Using \eqref{cover} we obtain
+\begin{equation*}
+ 0\le(\deg\gamma)\bigl(24C^{2}h^{2}S-\cc(T_{Z})S\bigr).
+\end{equation*}
+Divide by $k\deg\gamma$ to conclude.
+\end{proof}

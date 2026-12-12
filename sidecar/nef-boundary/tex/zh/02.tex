@@ -1,0 +1,140 @@
+\section{逼近边界的整类}\label{slice}
+
+固定可达目标 $\pi:X\to Z$。在 $X$ 上计算时，将 $Z$ 上的 Cartier 类与其拉回等同。
+对 $Z$ 上的 Weil 素除子 $P$，以 $P_{X}$ 记其严格变换。若 $D,D'$ 为 Cartier 类，投影公式给出 $DD'P=DD'P_{X}$。这里无须拉回非 Cartier 的 $P$。
+对充沛整类 $D$，记
+\begin{equation}\label{degree}
+ F(D)=D^{3},\qquad \ell(D)=\min_{P}D^{2}P .
+\end{equation}
+最小值中的次数均为正整数。记号 $\lesssim,\gtrsim,\asymp$ 允许相差正常数倍。常数与变动的素除子和序列下标无关，可以依赖目标和所选切片。绝对常数另行指明。
+
+\begin{lemma}[截面数与嵌入]\label{rr}
+对任一可达目标 $Z$ 上的充沛整类 $D$，有
+\begin{equation}\label{linear}
+ 1\le\ell(D)\le F(D),\qquad
+ h^{0}(Z,D)=\frac{F(D)}{6}+\frac{c(D)}{12},\qquad
+ 0\le c(D)\le10F(D)+36\le46F(D).
+\end{equation}
+存在绝对整数 $m_{0}\ge 1$ 使 $m_{0}D$ 很充沛。
+\end{lemma}
+
+\begin{proof}
+由 Yau 定理与 Hermitian--Einstein 丛的多稳定性 \cite{yau,lubke}，$T_{X}$ 和 $\Omega^{1}_{X}$ 对每个充沛极化都斜率半稳定。
+Bogomolov--Gieseker 不等式和连续性给出对 nef 类 $H$ 有 $c_{2}(X)H\ge 0$。
+由于 $\pi_{*}\OO_{X}=\OO_{Z}$ 且 $\pi^{*}D$ 大而 nef，在 $X$ 上应用 Kawamata--Viehweg 消没 \cite[定理~1.2]{kv} 及 Riemann--Roch 公式得到 \eqref{linear} 的等式。
+右侧为正，取 $Z$ 上的有效成员即得 $\ell(D)\le D^{3}$。
+
+为得上界，消解 $|D|$，记全拉回为 $L$，自由部分为 $M$。当像的维数为 $r>0$ 时，
+\begin{equation*}
+ D^{3}=L^{3}\ge L^{3-r}M^{r}\ge\deg(\operatorname{im}|D|)\ge h^{0}(Z,D)-r .
+\end{equation*}
+第一个不等式由逐一替换 nef 因子和 $L-M\ge0$ 得到。
+一般纤维有分支与映到 $Z$ 的同构开集相交，故其最高次 $L$ 次数至少为一。最后一个不等式是非退化射影簇的次数下界。
+像为点时结论显然。于是 $h^{0}(Z,D)\le D^{3}+3$，得到 \eqref{linear}。
+
+在 Fujino \cite[定理~1.1]{fu} 中取零边界及 $a=1$。由 $Z$ 为 klt 且 $K_{Z}\sim0$，有绝对倍数 $M_{0}=m_{1}D$ 无基点。
+由充沛性，其态射 $f:Z\to\PP^{N}$ 有限。
+层 $(f_{*}\OO_{Z})(4)$ 是 $0$-正则的，因为当 $1\le j\le3$ 时由消没得 $H^{j}(Z,(4-j)M_{0})=0$，更高次由维数消失。
+由 Castelnuovo--Mumford 正则性 \cite[第 1.8 节]{laz}，该层整体生成。
+在坐标开集上，四次单项式的比值给出底坐标，全部截面除以所选坐标的四次幂后给出有限代数的模生成元，因而也给出代数生成元。
+故 $|4M_{0}|$ 给出闭嵌入。取 $m_{0}=4m_{1}$ 即可。
+\end{proof}
+
+\subsection{边界两侧的消没}
+
+现在设 $Z$ 满足 \eqref{stop}。则
+\begin{equation}\label{null}
+ F(B)=0\quad (B\in\partial\Nef(Z)).
+\end{equation}
+事实上，在拉回下有 $\Nef(Z)=\Nef(X)\cap N^{1}(Z)_{\R}$，可在曲线的严格变换或其上方的多截面上检验。
+若边界上有大类，则其拉回落在 $X$ 上局部有理多面性的适用区域 \cite[定理~3.1]{ps}。
+与拉回的有理子空间相交保留局部有理多面性，相对边界附近就有非零有理点。nef 类若立方为正则为大类，故得 \eqref{null}。
+这还说明每个非零有效 $\Q$-Cartier 除子都充沛。从充沛类出发加上该除子的正倍数始终在大锥内，无法穿过 nef 边界。除以倍数再取极限，应用 \eqref{stop} 即可。
+
+\begin{lemma}[限制与上同调降阶]\label{restrict}
+设 $w:W\to Z$ 为射影双有理态射，$W$ 为光滑三维簇。
+设 $B$ 在 $Z$ 上 nef，对每条整曲线为正，且对充沛类 $A$ 有 $B^{2}A>0$。
+则 $w^{*}B$ 在光滑很充沛曲面 $T\subset W$ 上的限制大而 nef。在拉回方向稍作变动保持这一性质。
+再加一个固定的相对 $w$ 为 nef 的除子的充分小非负倍数，结论仍成立。
+
+在任意光滑射影三维簇 $W$ 上，若 $T$ 是光滑 nef 曲面，整除子 $L$ 的限制 $L|_{T}$ 大而 nef，则
+\begin{equation}\label{descent}
+ h^{1}(W,-L)\le h^{1}(W,-L-jT)\qquad(j\ge0).
+\end{equation}
+特别地，若 $T$ 充沛，则 $H^{1}(W,-L)=0$。
+\end{lemma}
+
+\begin{proof}
+对小的 $\eta>0$，$T-\eta w^{*}A$ 充沛，故 $(w^{*}B)^{2}T>0$。
+由 Kodaira 引理，将 $w^{*}B|_{T}$ 在数值上写成充沛实除子与有效实除子之和。
+固定有效部分，将变动吸收到充沛部分，只需检查有效部分的有限条分支。
+每条原来的零曲线都被 $w$ 收缩，故拉回方向的变动次数为零，相对 nef 项的贡献非负。原为正的各项保持正值。
+
+在 $T$ 上，利用对偶和 Kawamata--Viehweg 消没得到 $H^{1}(T,(-L-jT)|_{T})=0$。
+限制列在 \eqref{descent} 的一次上同调上给出从第 $j+1$ 层到第 $j$ 层的满射。若 $T$ 充沛，再用对偶和 Serre 消没即可。
+\end{proof}
+
+\begin{lemma}[双侧逼近]\label{approx}
+假定 \eqref{stop}、$\rho(Z)>1$ 且 $c\ne0$。
+取线性无关的 $A,J\in\Lambda_{Z}$，使 $A$ 充沛。对平面内 nef 扇形的任一端，必要时将 $J$ 换号，使边界类写成 $B=J+\alpha A$。
+则 $B^{2}A>0$、$c(B)>0$，且对每条整曲线 $\gamma\subset Z$ 有 $B\gamma>0$。
+数 $\alpha$ 在 $\Q$ 上的次数为二或三，并且是坏逼近数。具体地，存在 $\kappa>0$ 使
+\begin{equation}\label{gap}
+ |\alpha-a/q|\ge\kappa q^{-2}\qquad (a\in\Z,\ q\in\Z_{>0}).
+\end{equation}
+存在充沛类 $D_{i}\in\Lambda_{Z}$ 与常数 $R>1$，使得
+\begin{equation}\label{approximants}
+ \begin{gathered}
+ D_{i}=t_{i}B+s_{i}A,\qquad
+ t_{i}\longrightarrow\infty,\qquad 1<t_{i+1}/t_{i}\le R,\qquad s_{i}\asymp t_{i}^{-1},\\
+ D_{i}^{3}\asymp c(D_{i})\asymp t_{i}.
+ \end{gathered}
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+平面中的锥不含直线，且 $A$ 为内点。由 \eqref{stop}，两端均无理，由 \eqref{null}，两端都是二元三次式的根。
+若无理根为重根，另一个共轭根也为重根，总次数将超过三。于是向内方向导数 $3B^{2}A$ 为正。
+由引理~\ref{rr} 的证明，有理泛函 $c$ 在 nef 锥上非负，又不恒为零，故在 $A$ 处为正。
+由无理性得 $c(B)>0$。对 $\gamma$ 给出的整泛函作同样论证，得 $B\gamma>0$。
+
+令 $D=qJ+aA$，取 $a/q$ 靠近 $\alpha$。在内侧有 $a/q>\alpha$ 且 $c(D)\le46F(D)$。
+在外侧，因 $B^{2}D<0$，拉回没有截面。固定很充沛的 $T$，即使在这一侧，引理~\ref{restrict} 与对偶也给出 $H^{2}(X,D)=0$。
+故 $\chi(X,D)\le0$，即 $c(D)\le-2F(D)$。
+两侧均有 $c(D)\gtrsim q$，从而 $|F(J+(a/q)A)|\gtrsim q^{-2}$。在根附近用导数有界性即得 \eqref{gap}，再减小常数即可覆盖其余部分。
+
+依次取从上方逼近的连分数收敛分数 $a_{i}/t_{i}$，略去开头有限项。
+相邻收敛分数的分母若为 $q,q'$，则前者误差小于 $1/(qq')$，故 \eqref{gap} 控制 $q'/q$。
+收敛分数交替位于两侧，同侧的相邻分母比也有界。
+令 $s_{i}=a_{i}-t_{i}\alpha$，$D_{i}=t_{i}J+a_{i}A$。
+此时 $s_{i}\asymp t_{i}^{-1}$，由 $F(D_{i})$ 的首项 $3t_{i}^{2}s_{i}B^{2}A$ 得 \eqref{approximants}。即使端点为三次无理数，这里的部分商有界性也是从几何推出的。
+\end{proof}
+
+\subsection{所有除子均为有理 Cartier 时的简证}
+
+\begin{lemma}[单调性]\label{monotone}
+在引理~\ref{approx} 的假设下，$F/c$ 在充沛锥内沿 nef 方向不减。若 $Z$ 还是 $\Q$-factorial 的，\eqref{approximants} 中的每条序列均满足
+\begin{equation}\label{weilgoal}
+ \ell(D_{i})\gtrsim t_{i}.
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+对充沛类 $H$ 及非零 nef 类 $E$，令 $\tau$ 为使 $H-\tau E$ 为 nef 的最大数。由于起点在锥内且锥不含直线，该数正且有限。由 \eqref{null}，
+\begin{equation*}
+ F(H)=\int_{0}^{\tau}3(H-uE)^{2}E\,du\le3\tau H^{2}E,\qquad c(H)\ge\tau c(E).
+\end{equation*}
+第一个估计用了被积函数的单调性，这来自 $(H-uE)E^{2}\ge0$。两式合起来说明 $\log(F/c)$ 沿 $E$ 的方向导数非负。
+若 $E$ 是充沛整类且 $F(H)\le Kc(H)$，则
+\begin{equation*}
+ \frac{\tau^{2}}{46}\le\frac{F(\tau E)}{c(\tau E)}
+ \le\frac{F(H)}{c(H)}\le K,\qquad
+ H^{2}E\ge\frac{F(H)}{3\sqrt{46K}} .
+\end{equation*}
+
+由 \eqref{class} 和指数列，$\Pic(X)$ 有限生成。逐个素除子取严格变换可见推前满射到 $\Cl(Z)$，故 $\Cl(Z)/\Pic(Z)$ 有限生成，并且在 $\Q$-factorial 情形是挠群。
+因而存在固定整数 $I>0$ 使每个 $IP$ 都是 Cartier 除子。由 \eqref{null} 后的观察，它还充沛。
+在上界中取 $E=IP$ 和 $H=D_{i}$，用 \eqref{approximants} 固定 $K$，即得 \eqref{weilgoal}。
+\end{proof}
+
+对一般可达终点，\eqref{weilgoal} 的证明见第~\ref{zero}、\ref{cubic} 节。先说明这一估计的用法。这样安排也使定理~\ref{smooth} 的证明可以独立于非 Cartier 除子的论证来读。

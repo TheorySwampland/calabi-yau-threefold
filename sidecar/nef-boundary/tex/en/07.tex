@@ -1,0 +1,131 @@
+\section{A prime Weil divisor of mixed degree zero}\label{zero}
+
+We now address \eqref{weilgoal} for targets that need not be $\Q$-factorial.
+The first issue is whether a prime surface can have zero mixed degree at an irrational end.
+
+\begin{theorem}[Descent of a prime divisor]\label{descendprime}
+Let $\pi:X\to Z$ be reachable. Let $B$ be a nef real class on $Z$ with
+\begin{equation}\label{strict}
+ B^{3}=0,\qquad B^{2}A>0,\qquad B\gamma>0
+\quad\text{for every integral curve }\gamma\subset Z ,
+\end{equation}
+for some ample $A$. If a prime Weil divisor $P$ satisfies $B^{2}P=0$, then $P$ is $\Q$-Cartier.
+\end{theorem}
+
+\subsection{Adjunction without normality}
+
+On $N^{1}(X)_{\R}$ consider the symmetric form $\beta(L,M)=BLM$.
+By the Hodge index theorem and ample approximation it has at most one positive direction.
+We have $\beta(B,B)=0$ and $B$ lies outside the radical since $\beta(B,A)>0$.
+Hence the restriction to $B^{\perp_{\beta}}$ is negative semidefinite. In particular $BP_{X}^{2}\le0$.
+
+\begin{lemma}\label{adjunction}
+Under the hypotheses of Theorem~\ref{descendprime}, there is a real number $\lambda$ such that
+\begin{equation}\label{mixedzero}
+ BP_{X}^{2}=0,\qquad BP_{X}L=\lambda B^{2}L\quad(L\in N^{1}(X)_{\R}).
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+Normalize $P_{X}$ by $\nu:N\to P_{X}$, resolve by $\mu:S\to N$, and set $g:S\to Z$, $D=g^{*}B$.
+The surface $P_{X}$ is an integral Cartier divisor on the smooth $X$, so is Gorenstein and has $\omega_{P_{X}}\simeq\OO_{P_{X}}(P_{X})$.
+For the finite normalization, duality gives
+\begin{equation*}
+ \nu_{*}\omega_{N}
+ \simeq\mathcal{H}om_{P_{X}}(\nu_{*}\OO_{N},\omega_{P_{X}})
+ \simeq\mathfrak{c}\otimes\omega_{P_{X}} .
+\end{equation*}
+Here $\mathfrak{c}$ is the conductor. Indeed homomorphisms to $\OO_{P_{X}}$ are multiplications in the common function field carrying the normalization into the original ring.
+The conductor on $N$ cuts out an effective divisor $\Delta$ in codimension one. Hence $K_{N}+\Delta\sim\nu^{*}K_{P_{X}}$.
+Work over the smooth codimension-one locus and close on $S$ to obtain
+\begin{equation*}
+ K_{S}\sim(\nu\mu)^{*}K_{P_{X}}-\widetilde{\Delta}+G,\qquad
+ K_{S}D=BP_{X}^{2}-D\widetilde{\Delta}\le BP_{X}^{2}.
+\end{equation*}
+The divisor $G$ is $\mu$-exceptional and has zero $D$-degree. This avoids pulling back $K_{N}$ and $\Delta$ separately.
+
+We prove $K_{S}D\ge0$.
+Contract successively the smooth rational $(-1)$-curves contracted by $g$. At each step $g$ factors through the new smooth surface, as the image graph is finite birational over it.
+The class $D$ is pulled back from the new surface and $K_{S}D$ is unchanged. The process ends since the Picard number drops.
+Keep the notation for the final surface.
+Every curve $R$ contracted by $g$ has $R^{2}<0$ by orthogonality to $g^{*}A$, whose square is positive.
+If $K_{S}R<0$, adjunction and $p_{a}(R)\ge0$ force $K_{S}R=R^{2}=-1$ and $p_{a}(R)=0$. This contradicts the construction.
+
+Were $K_{S}D<0$, we would have $(K_{S}+\eta J)D<0$ for $J$ ample integral and $\eta>0$ small.
+As a curve class $D$ is in the closed effective cone by nefness and ample approximation.
+The surface cone theorem \cite[Theorem~3.2]{surf} decomposes it into a class nonnegative against $K_{S}+\eta J$ and a nonnegative combination of finitely many $K_{S}$-negative extremal curves. Some coefficient is positive.
+Since $D^{2}=B^{2}P=0$ and $D$ is nef, every such curve with positive coefficient is orthogonal to $D$. By \eqref{strict} it is contracted by $g$, a contradiction.
+We obtain $0\le K_{S}D\le BP_{X}^{2}\le0$.
+In the negative semidefinite restriction of $\beta$, equality makes $P_{X}$ orthogonal to all of $B^{\perp_{\beta}}$. This proves \eqref{mixedzero}.
+\end{proof}
+
+\subsection{Removing the curve centres}
+
+We record how to read degrees on the fibres over a curve centre $\Gamma$.
+If $E$ is an exceptional prime mapping onto $\Gamma$, every numerical class $L$ on $X$ satisfies
+\begin{equation}\label{fibredegree}
+ BLE=(B\Gamma)\deg\bigl(L|_{E_{\eta_{\Gamma}}}\bigr).
+\end{equation}
+This is the projection formula. The geometric generic fibre of the integral $E$ is reduced in characteristic zero, its components are conjugate, and their degrees agree.
+Consequently $BLE=0$ forces degree zero on each such component by \eqref{strict}.
+The same holds on all fibres over a dense open subset of $\Gamma$. To see this, split the geometric components over a finite extension of the function field, spread out their closures and use generic flatness and openness of geometric integrality.
+One can take a common open for a lattice basis of $N^{1}(X)$, hence for arbitrary real combinations.
+Every fibre curve over a general point of a curve centre arises this way, since a dominating family of these curves sweeps out an exceptional surface. Only finitely many centres or components of the exceptional locus are involved.
+
+Apply this to $L=P_{X}$. Since $B^{2}E=0$, \eqref{mixedzero} gives $BP_{X}E=0$.
+Removing finitely many points from $Z$ we therefore obtain an open set $Z^{0}$ on which $P_{X}$ is numerically trivial over the base.
+By the relative base point free theorem \cite[Chapter~3]{km} a multiple is relatively generated. Indeed $P_{X}$ is relatively nef there, $K_{X}\sim0$ and relative bigness is automatic for a birational map.
+The associated morphism is constant on each fibre by numerical triviality and connectedness. Its image is finite birational over the normal $Z^{0}$, hence a copy of $Z^{0}$.
+The generated multiple descends. Pushing the equality of line bundles down as a linear equivalence and cancelling the same principal divisor gives on this open set
+\begin{equation}\label{offpoints}
+ P|_{Z^{0}}\in\operatorname{Div}_{\mathrm{Cart}}(Z^{0})_{\Q},\qquad
+ P_{X}|_{\pi^{-1}(Z^{0})}=\pi^{*}(P|_{Z^{0}}).
+\end{equation}
+
+\subsection{Opposite small models}
+
+\begin{proof}[Completion of the proof of Theorem~\ref{descendprime}]
+Choose small projective birational morphisms $f_{\pm}:Y_{\pm}\to Z$ so that the strict transforms $P_{\pm}$ of $\pm P$, respectively, are relatively ample and $\Q$-Cartier.
+We recall the construction from the proof of \cite[Proposition~2.14]{bdff} and \cite{bchm}.
+Take a small $\Q$-factorialization of the klt target.
+For either sign add a sufficiently positive Cartier divisor from the base to the transform, so that it is $\Q$-linearly equivalent to an effective divisor. This follows by twisting its nonzero direct image, using a Cartier multiple.
+Take a sufficiently small positive rational coefficient to keep the pair klt.
+The canonical class is relatively trivial by smallness. The adjoint is relatively big, so its relative ample model exists and gives the indicated sign of the transform as a relatively ample class.
+The model is small over $Z$ because the passage to a log minimal model and to the ample model extracts no divisors, and no divisor of the initial model is exceptional over $Z$.
+Since $P$ is $\Q$-Cartier over $Z^{0}$, relative ampleness and smallness force both models to be isomorphisms there.
+
+Let $w:W\to Z$ be a common smooth projective resolution dominating $X,Y_{+},Y_{-}$.
+Pull $P_{\pm}$ back to $U_{\pm}$ on $W$. By \eqref{offpoints} the differences from the pullbacks of $\pm P_{X}$ are supported over finitely many points.
+A factor from the base has zero intersection with cycles supported there. Thus \eqref{mixedzero} and the hypothesis give
+\begin{equation*}
+ B^{2}U_{\pm}=BU_{\pm}^{2}=0.
+\end{equation*}
+
+We show that $U_{\pm}^{3}\le0$. Otherwise for a choice $U$ of positive cube, we would have $(B+tU)^{3}=t^{3}U^{3}>0$ for $t>0$.
+Take a fixed smooth very ample surface $T$ on $W$.
+As $U$ is $w$-nef, Lemma~\ref{restrict} applies for small rational $t>0$.
+Subtract a sufficiently small positive multiple of $A$, keeping positive cube and making the pairing with $B^{2}$ strictly negative. Perturb the base class to a nearby rational one, leaving $tU$ unchanged.
+We obtain a rational divisor $J$ on $W$ with
+\begin{equation*}
+ J^{3}>0,\qquad B^{2}J<0,\qquad
+J|_{T}\ \text{big and nef}.
+\end{equation*}
+For large divisible $m$, \eqref{descent} gives $H^{1}(W,-mJ)=0$, hence $H^{2}(W,K_{W}+mJ)=0$.
+Riemann--Roch gives $\chi(W,K_{W}+mJ)=m^{3}J^{3}/6+O(m^{2})>0$, forcing a section.
+But $B^{2}(K_{W}+mJ)<0$ for large $m$. This is impossible for an effective divisor since $B$ is nef.
+In particular $P_{+}^{3}+P_{-}^{3}\le0$. No assumption on the canonical bundle of the common resolution was used.
+
+Form the normalization $G$ of the main component of $Y_{+}\times_{Z}Y_{-}$, and denote the two pullbacks of $P_{+},P_{-}$ there by $U,V$.
+The divisor $M=U+V$ is relatively ample over $Z$ by the exterior tensor product and finiteness of normalization.
+Its pushforward is zero. By the negativity lemma \cite[Lemma~3.39]{km}, $M\le0$.
+If $G\to Z$ is not an isomorphism, $M\ne0$ by relative ampleness and normality of $Z$.
+
+Each prime component $E$ of $-M$ lies over a point of $Z\setminus Z^{0}$.
+On the small threefold models the fibres have dimension at most one, so $U^{2}E=V^{2}E=0$ by projection.
+Therefore $2UVE=M^{2}E>0$ by relative ampleness. But then
+\begin{equation}\label{oppositesign}
+ P_{+}^{3}+P_{-}^{3}=M(U^{2}-UV+V^{2})=-MUV>0,
+\end{equation}
+contradicting the nonpositive cubes.
+Hence $G\to Z$ and both small models are isomorphisms. The divisors $P_{\pm}$ are rationally Cartier there, proving the theorem.
+\end{proof}

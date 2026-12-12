@@ -1,0 +1,126 @@
+\section{A two-point determinant and a ternary resultant}\label{jet}
+
+In this section $Z$ is a normal projective threefold with canonical singularities and $K_{Z}\sim0$ Cartier. Put $U=Z_{\mathrm{reg}}$ and use the convention
+\begin{equation*}
+ p:Y=\PP_{\mathrm{lines}}(T_{U})\longrightarrow U,\qquad
+ \OO_{Y}(-1)\subset p^{*}T_{U},\qquad \zeta=c_{1}(\OO_{Y}(1)).
+\end{equation*}
+Let $h$ now denote an ample rational divisor on $Z$. Suppose $\eps(h;x)>s>0$ at a single $x\in U$. Write $C=8/s$.
+The idea of imposing high vanishing on the diagonal comes from \cite[\S 4, (4.2)]{diag}.
+We construct the required symmetric differentials directly and use no assertion about Hodge structures or ample models from that work.
+
+\begin{lemma}[Leading term]\label{det}
+There exist an integer $m>0$ divisible by six and a rational $0<C'<C$ with $mC'h$ Cartier such that a finite-dimensional system
+\begin{equation}\label{system}
+ V\subset H^{0}(Y,\LL),\qquad
+ \LL=\OO_{Y}(m)\otimes p^{*}\OO_{U}(mC'h)
+\end{equation}
+has no base point on the whole fibre over every point of a dense open set of $U$.
+\end{lemma}
+
+\begin{proof}
+Choose a sufficiently large and divisible integer $a$ such that $L=ah$ is Cartier, and set $q=\lfloor as/2\rfloor$.
+Then $2q+4<a\eps(h;x)$.
+On the blowup $\sigma$ at $x$ with exceptional divisor $E$, $\sigma^{*}L-(2q+4)E$ is ample, by the threshold description and ampleness for small positive coefficients.
+The blowup is klt with canonical divisor linearly equivalent to $2E$. Kawamata--Viehweg vanishing for $\sigma^{*}L-(2q+2)E$ gives surjectivity onto jets of order $2q+1$ at $x$, using $\sigma_{*}\OO(-(2q+2)E)=\m_{x}^{2q+2}$ and the low-degree Leray sequence.
+
+Let $J^{q}_{U}L$ be the principal parts bundle of order $q$ on the smooth locus. Put
+\begin{equation}\label{detorders}
+ N=\binom{q+3}{3},\qquad
+ M=\sum_{k=0}^{q}(k+1)(q-k+1)^{2}
+ =\frac{(q+1)(q+2)^{2}(q+3)}{12}=\frac{N(q+2)}{2}.
+\end{equation}
+The bundle has rank $N$ and determinant $L^{\otimes N}$ by its symbol filtration and a trivialization of $K_{U}$.
+For any $2N$ sections of $L$, take the determinant of their evaluations on the two $q$-jet spaces at a pair of points.
+This defines a section of $L^{\otimes N}\boxtimes L^{\otimes N}$ on $U\times U$.
+
+Fix the first point and a nonzero direction, and choose local coordinates taking the direction to the first coordinate vector. In these coordinates displace the second point by $ze_{1}$.
+Trivialize $L$ and use partial derivatives for rows of the evaluation matrix.
+For a transverse multi-index $\beta$ in the two remaining variables with $|\beta|=k$, there are $r=q-k+1$ rows at each point with longitudinal orders $0,\ldots,r-1$.
+Taylor expand the second group at the first point.
+In the exterior product, every nonzero term uses $r$ distinct new longitudinal orders, all at least $r$. The minimum possible power of $z$ in this block is
+\begin{equation*}
+ \sum_{j=r}^{2r-1}j-\sum_{j=0}^{r-1}j=r^{2}.
+\end{equation*}
+At equality the coefficient is the wedge of rows of orders $0$ through $2r-1$, times a nonzero scalar.
+To see nonvanishing, test this scalar on univariate polynomials of degree less than $2r$.
+Evaluation of the first $r$ derivatives, starting with order zero, at $0$ and $z\ne0$ is invertible by divisibility. Scaling gives exactly the power $z^{r^{2}}$.
+
+There are $k+1$ transverse indices of order $k$.
+Summation gives $M$. Since the computation works at every point in every direction, the determinant belongs to $\mathcal{I}_{\Delta}^{M}$ times its line bundle, where $\Delta$ is the diagonal.
+Indeed each lower homogeneous Taylor polynomial in the normal displacement vanishes on every vector.
+The rows in the leading wedge are distinct, of total order at most $k+2r-1\le2q+1$.
+At the chosen $x$, jet surjectivity makes this wedge nonzero for a suitable choice of sections for each direction.
+
+Modulo $\mathcal{I}_{\Delta}^{M+1}$ we obtain sections of $\Sym^{M}\Omega^{1}_{U}\otimes L^{\otimes 2N}$.
+They have no common zero on $p^{-1}(x)$. The same holds over a dense open by properness of $p$.
+Take the span of their sixth powers and set
+\begin{equation*}
+ m=6M,\qquad C'=\frac{2Na}{M}=\frac{4a}{q+2}<\frac{8}{s}.
+\end{equation*}
+This gives \eqref{system}. Generation of the entire vector space of polynomials on a fibre is unnecessary.
+\end{proof}
+
+\subsection{Total order on the projective bundle}
+
+Set $b=m/6$. Define $W\subset Z$ as the closure in $Z$ of the image under $p$ of the common zero scheme of the $(b-1)$-jets of all members of $V$.
+The order here is the total order on the smooth fivefold $Y$, including directions along the base. As $p$ is proper and Lemma~\ref{det} supplies a base point free fibre, $W$ is a proper closed subset.
+We first bound its divisorial part. The reason for using total order will be visible on a transverse curve.
+
+\begin{lemma}[Local resultant]\label{localres}
+Let $G_{1},G_{2},G_{3}$ be ternary forms of the same degree $m$ over $R=\C[[z]]$, without a common projective zero on the geometric generic fibre.
+In affine coordinates $u,v$ at a point of the special fibre assume the dehomogenizations lie in $(z,u,v)^{b}$, where $1\le b\le m$. Then
+\begin{equation}\label{resultorder}
+ \ord_{z}\Res(G_{1},G_{2},G_{3})\ge b^{3}.
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+First add to each form an independent general form of degree $m$ over $\C$ vanishing to order at least $b$ at the specified point.
+These perturbations preserve total order. Their linear system is base point free away from that point.
+On the special plane, imposing simultaneous vanishing elsewhere costs three independent conditions over a two-dimensional parameter of points, so a general triple has no other common zero.
+The first two forms have finite intersection by the same incidence count with two conditions. The nonzero coefficient of some power of $z$ in the original resultant stays nonzero on a dense open in the perturbation space.
+Each coefficient of $z^{j}$ for $j<b^{3}$ is polynomial in the perturbation parameters. If it vanishes for general perturbations it vanishes at zero. This reduces to the isolated case even when the original special forms had a common curve.
+
+Choose a line at infinity missing the intersection of the first two special forms.
+Their intersection in $\PP^{2}_{R}$ is then affine, proper and quasi-finite over $R$, hence finite.
+It is a complete intersection, with $z$ a nonzerodivisor since the special intersection is finite. Thus its algebra is finite free of rank $m^{2}$ by Bézout.
+The determinant of multiplication by the third dehomogenized form on this algebra is the resultant up to a unit.
+Indeed, for a reduced intersection of $m^{2}$ points both expressions in the third form are products of the evaluation forms, up to scale, by the multidegree of the resultant \cite[Chapter~3]{resultant}.
+For the $m$-th power of the line at infinity the determinant is one and the resultant is a unit. This fixes the scale, and the identity extends on the universal open set of pairs with no intersection at infinity by density and local freeness.
+
+The valuation of the determinant equals the length of its cokernel over the discrete valuation ring.
+All the length is at the specified point. In $S=\C[[z,u,v]]$ the three forms generate a parameter ideal $I\subset\m^{b}$, where $\m=(z,u,v)$.
+Since a system of parameters in this regular local ring is a regular sequence, the associated graded ring for $I$ is polynomial in three generators over $S/I$. It follows that
+\begin{equation*}
+ \binom{j+2}{3}\len(S/I)=\len(S/I^{j})
+ \ge\len(S/\m^{bj})=\binom{bj+2}{3}.
+\end{equation*}
+Comparing leading terms gives $\len(S/I)\ge b^{3}$, as desired.
+\end{proof}
+
+\begin{lemma}[Divisorial part of the high-order locus]\label{cost}
+For the distinct prime divisors $P$ in $W$,
+\begin{equation}\label{rescost}
+ \sum_{P\subset W} h^{2}P\ \le\ 648 C h^{3}.
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+Choose three general members of $V$. On a fixed good fibre their common zero set is empty by dimension, so their fibrewise resultant is nonzero.
+The resultant has degree $m^{2}$ in each set of coefficients and changes by the determinant character of weight $m^{3}$ in the three variables.
+The latter follows from relative invariance and evaluation on scalar matrices.
+Volume frames on $U$ eliminate this character. By \eqref{system} and normality the resultant extends to
+\begin{equation*}
+ 0\ne\mathcal{R}\in H^{0}(Z,\OO_{Z}(3m^{3}C'h)).
+\end{equation*}
+At a general point of each $P\subset W$ take a smooth transverse curve avoiding the other components of the zero divisor there.
+Above that point some direction is a common zero of order at least $b$ on $Y$.
+Restricting to the plane bundle over the curve preserves the lower bound on total order.
+Lemma~\ref{localres} gives $\ord_{P}\mathcal{R}\ge b^{3}$. Thus
+\begin{equation*}
+ b^{3}\sum_{P\subset W} h^{2}P\le h^{2}\operatorname{div}(\mathcal{R})
+ =3m^{3}C'h^{3}.
+\end{equation*}
+As $m=6b$ and $C'<C$, this proves \eqref{rescost}.
+\end{proof}

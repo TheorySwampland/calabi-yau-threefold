@@ -1,0 +1,180 @@
+\section{沿收缩拉回的属界}\label{genus}
+
+设 $\pi:X\to Z$ 给出可达目标，$D$ 是 $Z$ 上的充沛 Cartier 除子。记
+\begin{equation}\label{gdata}
+ H=\pi^{*}D,\quad d=H^{3},\quad \ell=\ell(D),\quad
+ h=3m_{0},\quad K_{*}=2\sqrt{h+1},
+\end{equation}
+其中 $m_{0}$ 取自引理~\ref{rr}。本节不要求终点条件。
+
+\begin{theorem}[光滑来源上的小次数]\label{curve}
+设 $C\subset X$ 是纯一维闭子概形，各分支都与 $\pi$ 的同构开集相交，且 $q=H[C]\le\ell$。则
+\begin{equation}\label{genusbound}
+ p_{a}(C)-1=-\chi(\OO_{C})\le K_{*}\frac{q^{3/2}}{\sqrt{\ell}} .
+\end{equation}
+\end{theorem}
+
+这里取目标上的最小值。一旦存在被收缩的除子，来源上所有素除子的最小次数就是零。
+证明先在例外除子之外找到极点，再逐次提高它的阶，直至超过次数上界。
+整个比较只计算与 $H^{2}$ 的交数，所以即使例外极点的阶很高也不影响估计。
+
+\subsection{微分算子与约化}
+
+使用 $m_{0}D$ 给出的嵌入。整体生成的 $\Omega^{2}_{\PP^{N}}(3)$ 的截面拉回后，在同构开集上生成 $\Omega^{2}_{X}(hH)\simeq T_{X}(hH)$。
+最后一个同构用到固定的体积形式。对 $X$ 上任一线丛 $G$ 有符号列
+\begin{equation}\label{symbol}
+ 0\longrightarrow\OO_{X}(hH)\longrightarrow
+ \operatorname{Diff}^{1}(G,G(hH))\longrightarrow T_{X}(hH)\longrightarrow0 .
+\end{equation}
+在局部标架中，一阶算子由导子与乘法算子相加而成，故该列在任意特征均正合。
+由 $H^{1}(X,hH)=0$，每个整体符号均可提升。特别地，对给定的非例外素除子，可以选取在其一般点横截的符号。
+
+可设 $q>0$，在定理假设下只要 $C$ 非空就自动成立。令 $x=q/\ell$，取
+\begin{equation}\label{theta}
+ \theta=\sqrt{x/(h+1)},\qquad t>2\sqrt{h+1}\sqrt{x}=2(h+1)\theta .
+\end{equation}
+在 $X$ 上固定充沛整类 $P_{0}$。取 $A=H+\epsilon P_{0}$ 计算斜率，其中有理数 $\epsilon>0$ 将在引理~\ref{pole} 中只用特征零的数值来选定。
+对这一固定选择作以下约化，在讨论斜率半稳定性时先清去分母。
+
+将态射、子概形、线丛、体积形式、嵌入及生成截面展布到 $\Z$ 上有限型的整底概形上。
+缩小底后，取特征 $p$ 趋于无穷的几何闭纤维，沿用原来的记号。下面说明这一步所需的一致性。
+
+\begin{enumerate}
+\item 保持 $X$ 的光滑性、$Z$ 的几何正规性以及某开集上方的同构，目标中该开集的余集余维至少为二。
+借助平坦性与 Cohen--Macaulay 条件的开性，保持 $C$ 的纯性、循环次数及欧拉数。由真性与半连续性，$C$ 与来源中相应余集的交维数至多为零。
+开集上的生成性和 $H^{1}(X,hH)=0$ 也保持，故即使线丛随 $p$ 变动，\eqref{symbol} 仍可使用。
+
+\item 在目标的固定射影嵌入中，须排除次数为 $1,\ldots,m_{0}^{2}\ell-1$ 中任一值的所有有效曲面循环。
+相应的相对 Chow 空间为真且几何泛纤维为空，故可从底去掉它们的像。事实上，若在泛点域的代数闭包上有这种循环，扩域到 $\C$ 后也会有。
+因此新纤维 $X$ 上每个非例外素除子 $P$ 都满足 $H^{2}P\ge\ell$，而例外素除子的次数为零。
+
+\item 在原模型上，由有理奇点性有 $R\pi_{*}\OO_{X}=\OO_{Z}$。将此等式展布，使两空间在参数底上平坦后，向纤维的导出基变换保持这个等式。
+也可以在目标的仿射开集上，用来源的有限仿射覆盖作 Čech 计算，各项在参数底上平坦。由凝聚性，缩底后与结构层的比较是拟同构，张量后仍是拟同构。
+再在 $Z$ 上用相对 Serre 消没，缩底后对一致充分大的 $j$ 有 $H^{1}(X,jH)=0$。由 $X$ 上的对偶，
+\begin{equation}\label{lift}
+ H^{2}(X,-jH)=0\qquad(j\gg0).
+\end{equation}
+
+\item 对固定的充沛极化，由开性，余切丛仍然斜率半稳定且斜率为零。
+当 $p\ge3$ 时，Langer 的推论~6.3 与定理~3.2 \cite{lan,add} 对这里每个斜率半稳定的无挠层给出通常的判别式不等式。
+这是因为余切丛最大斜率为零，故半稳定蕴含强半稳定。按补遗可以将代数闭基域扩张成不可数域。所有选择均针对固定的复几何数据，无须对不同的三维簇使用同一约化素数。
+\end{enumerate}
+
+\subsection{极点受控的表示}
+
+在几何纤维上记绝对 Frobenius 为 $F_{p}$，令 $\mathcal{J}=\mathcal{I}_{C}^{[p]}$ 为局部由 $\mathcal{I}_{C}$ 中元素的 $p$ 次幂生成的理想，并置 $U=X\setminus C$。定义
+\begin{equation}\label{steps}
+ n=\lfloor p\theta\rfloor,\quad k_{j}=\lfloor pt\rfloor-hj,\quad
+ G_{j}=\OO_{X}(-k_{j}H)\qquad (0\le j\le n).
+\end{equation}
+因为 $G_{j}$ 在光滑三维簇上局部自由，且 $C$ 的余维为二，低于二次的局部上同调层均消失。
+故 $H^{2}_{C}(X,G_{j})=H^{0}(X,\HH^{2}_{C}(G_{j}))$。以 $\operatorname{loc}$ 表示从 $H^{1}(U,G_{j})$ 到该群的连接映射。
+
+\begin{lemma}[极点估计]\label{pole}
+对充分大的 $p$ 及 \eqref{steps} 中所有的 $j$，设 $u\in H^{1}(U,G_{j})$ 满足局部截面意义下的 $\mathcal{J}\operatorname{loc}(u)=0$。
+则在 $U$ 的某个仿射覆盖上有一组有理截面，其差表示 $u$。各开集上极点均由 $X$ 上同一个有效除子 $E$ 控制，且
+\begin{equation}\label{polebound}
+ H^{2}E<p\ell\theta .
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+该类给出 $\OO_{U}$ 被 $G_{j}|_{U}$ 扩张的正合列。沿开浸入推前。
+中间项延拓成光滑 $X$ 上秩二自反凝聚层 $\VV$。事实上可先取一个凝聚延拓再取双对偶，在余维二处这就恢复了开浸入的推前。于是有
+\begin{equation}\label{extension}
+ 0\longrightarrow G_{j}\longrightarrow\VV\longrightarrow
+ \mathcal{I}_{Y}\longrightarrow0,\qquad
+ \mathcal{J}\subseteq\mathcal{I}_{Y}\subseteq\OO_{X}.
+\end{equation}
+像理想是从 $\OO_{X}$ 到 $\HH^{2}_{C}(G_{j})$ 的局部连接映射的核，该映射把 $1$ 送到 $\operatorname{loc}(u)$。这给出第一个包含关系。
+因此 $c_{1}(\VV)=-k_{j}H$，且在余维二循环的意义下有 $c_{2}(\VV)=[Y]_{1}\le p^{2}[C]$。
+事实上 Frobenius 在 $X$ 上平坦。每条分支泛点的局部环是二维正则局部环。将有限长模按剩余域过滤，再对两个参数取幂，可见长度乘以 $p^{2}$。
+
+记 $a=k_{j}/p$。当 $p$ 充分大时，$a\ge t-h\theta-1/p$，从而 $a>(h+2)\theta$ 且余量固定。
+由 $\ell\le d$ 和 $x=(h+1)\theta^{2}$，有
+\begin{equation}\label{margin}
+ a>3\theta,\qquad
+ \ell\theta\bigl(a-(\ell/d)\theta\bigr)>q,\qquad
+ da^{2}/4>q.
+\end{equation}
+最后一式由对 $w$ 取 $aw-w^{2}/d$ 的最大值得到。
+在 $A=H$ 时，方程 $aw-w^{2}/d=q$ 的小根严格小于 $\ell\theta<da/2$。
+所有 $a$ 均位于上述严格不等式成立的固定紧区间内。
+因而可以一次选定 $\epsilon$，使 $A=H+\epsilon P_{0}$ 满足
+\begin{align}
+ a^{2}AH^{2}/4 &> A[C],\notag\\
+ aA^{2}H/2-\sqrt{A^{3}\bigl(a^{2}AH^{2}/4-A[C]\bigr)}
+ &<\ell\theta .\label{root}
+\end{align}
+当 $\epsilon=0$ 时，第二式左侧恰为上述小根。
+
+第一个不等式给出 $(4c_{2}(\VV)-c_{1}(\VV)^{2})A<0$，因而 $\VV$ 对斜率 $A^{2}c_{1}/\rk$ 不稳定。
+饱和的秩一失稳子层到 $\mathcal{I}_{Y}$ 的映射非零，因为 $G_{j}$ 的斜率低于 $\VV$。
+该子层是秩一自反层，故为线丛。到 $\OO_{X}$ 的映射将其识别为某个 $\OO_{X}(-E)$，其中 $E\ge0$。
+$\VV$ 模去该线丛的商层为秩一无挠层。它是其双对偶与余维至少为二的理想的张量积，故第二陈类有有效循环代表。依次计算斜率和第二陈类，得到
+\begin{equation*}
+ A^{2}E<k_{j}A^{2}H/2,\qquad
+ A(E-k_{j}H/2)^{2}\ge k_{j}^{2}AH^{2}/4-p^{2}A[C].
+\end{equation*}
+对型 $A(-)(-)$ 中的 $E-k_{j}H/2$ 应用 Hodge 指标不等式。它与 $A$ 的配对为负，故开方时取下式中的符号。
+\begin{equation*}
+ H^{2}E\le A^{2}E\le p\left(\frac{aA^{2}H}{2}-
+ \sqrt{A^{3}\bigl(a^{2}AH^{2}/4-A[C]\bigr)}\right)<p\ell\theta .
+\end{equation*}
+第一个不等式用到 $A-H$ 为 nef，最后一个来自 \eqref{root}。
+将提升的线丛局部生成元除以它在 $\OO_{X}$ 中的像，得到有理分裂。减去 $U$ 上的局部正则分裂，所得 $G_{j}$ 的有理截面的极点至多为 $E$，其差按 Čech 符号约定表示该扩张。
+\end{proof}
+
+\subsection{提高非例外极点的阶}
+
+\begin{lemma}\label{vanishpole}
+若 $u_{0}\in H^{1}(U,G_{0})$ 满足 $\mathcal{J}\operatorname{loc}(u_{0})=0$，则 $\operatorname{loc}(u_{0})$ 在 $C$ 每条分支的泛点都为零。
+\end{lemma}
+
+\begin{proof}
+反设局部类在这样一个泛点非零。引理~\ref{pole} 的表示必沿某个非例外素除子 $P$ 有实际极点。
+否则由正规性，在同构开集内各片上的有理截面均正则，该处的上闭链就是上边界。同构开集包含所考察的泛点，这与连接映射的函子性矛盾。
+由于各片上截面之差正则，在 $P$ 处的正极点阶 $r$ 与片的选取无关。由 \eqref{polebound} 及 $H^{2}P\ge\ell$ 有 $r<p\theta$。
+
+选择在 $P$ 处横截的符号，对 $0\le j<n$ 用 \eqref{symbol} 将其提升为算子 $\partial_{j}:G_{j}\to G_{j+1}$。
+它作为加法群层的态射作用在上同调上，并与连接映射相容。它在局部与每个 $p$ 次幂的乘法交换，因此 $u_{j+1}=\partial_{j}u_{j}$ 继续满足湮灭条件。
+该算子至多将已有极点的阶提高一，不产生新极点。
+在 $P$ 处，只要正阶小于 $p$，就恰好提高一。事实上，若 $z$ 为参数且 $v$ 为单位，则在局部标架下 $vz^{-r}$ 的导数首项为 $-rv\,\partial_{\mathrm{sym}}(z)z^{-r-1}$。
+
+每一步都重新取引理~\ref{pole} 给出的表示，记控制除子为 $E_{j}$。下面核对更换表示不会消掉极点。
+在共同仿射加细上，对旧表示求导所得的上闭链与下一步新表示的上闭链相差一个正则上边界。
+用相应的正则上链调节后，两组亚纯截面相差一个单独的 $G_{j+1}$ 有理截面。
+因为原有的每个正阶至多加倍，该有理截面的极点除子由 $2E_{j}+E_{j+1}$ 控制。没有余维一点被删去，所以这个界在 $X$ 上成立。然而
+\begin{equation}\label{comparison}
+ H^{2}(2E_{j}+E_{j+1})<3p\ell\theta<k_{j+1}d
+\end{equation}
+由 \eqref{margin} 得到第二个不等式。满足这一极点界的非零截面将给出 $H^{2}$ 次数为负的有效除子。
+因此两者之差为零，即使新的上同调类恰好消失也一样。
+由于 $2\theta\le1$，直至 $r+n$ 的所有阶都小于 $p$。最后一次表示在 $P$ 处的阶将达到 $r+n>p\theta$，与 \eqref{polebound} 矛盾。
+\end{proof}
+
+\begin{proof}[定理~\ref{curve} 的证明]
+子概形 $C$ 纯一维，因而是 Cohen--Macaulay 的。由局部对偶及 Frobenius 平坦性，
+\begin{equation}\label{dual}
+ \mathcal{E}xt^{2}_{X}(\OO_{X}/\mathcal{J},G_{0})
+ \simeq F_{p}^{*}\omega_{C}\otimes G_{0}.
+\end{equation}
+这里将 $\omega_{C}$ 看作 $X$ 上的层。局部自由解消的拉回与取对偶相容，且 $K_{X}$ 平凡。
+左侧是 Cohen--Macaulay 的 Frobenius 原像的对偶化模经 $G_{0}$ 扭转所得，因而是纯层。
+它等于 $\HH^{2}_{C}(G_{0})$ 中被 $\mathcal{J}$ 湮灭的子层。对取支撑截面的复形施行导出以 $\OO_{X}/\mathcal{J}$ 为源的层 Hom，利用低次局部上同调层消失即可见此点。
+由 \eqref{lift} 及支撑正合列，它的所有整体截面均可由 $H^{1}(U,G_{0})$ 提升。引理~\ref{vanishpole} 和纯性迫使这些截面消失。
+
+对支撑维数为一的层，$\ch_{2}$ 是它的一维循环，由 $c_{1}(X)=0$ 和 Riemann--Roch 公式，$\int_{X}\ch_{3}$ 等于欧拉数。
+对 $\omega_{C}$，泛点处的对偶给出循环 $[C]$，且 $\chi(\omega_{C})=-\chi(\OO_{C})$。
+Frobenius 将余维 $i$ 的陈特征乘以 $p^{i}$。由截面消失和支撑维数得
+\begin{equation*}
+ 0\ge\chi(F_{p}^{*}\omega_{C}\otimes G_{0})
+ =-p^{3}\chi(\OO_{C})-p^{2}\lfloor pt\rfloor q .
+\end{equation*}
+除以 $p^{3}$，先令 $p$ 趋于无穷，再将 $t$ 降至 \eqref{theta} 的阈值，即得 \eqref{genusbound}。证明无须整个 $H^{1}(U,G_{0})$ 消失。
+\end{proof}
+
+\begin{remark}
+\cite[定理~1.4]{zl} 和 \cite[定理~1.3]{dgrs} 等 Castelnuovo 型界研究特定射影条件下的大次数。
+下面使用 \eqref{genusbound} 的范围是 $q^{3}<\ell/K_{*}^{2}$，允许两条相交曲线的并，且 $H$ 可以收缩除子。
+\end{remark}

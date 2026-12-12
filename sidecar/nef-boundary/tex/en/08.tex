@@ -1,0 +1,211 @@
+\section{A lower bound for every prime surface}\label{cubic}
+
+Return to the hypotheses and notation of Lemma~\ref{approx}. Fix one end, writing $B=J+\alpha A$ after the sign choice made there.
+
+\begin{lemma}[Degrees along a slice]\label{allweil}
+For every prime Weil divisor $P$ on $Z$, uniformly in $P$,
+\begin{equation}\label{weilsharp}
+ (A^{2}P)(B^{2}P)\gtrsim1,\qquad ABP\gtrsim A^{2}P.
+\end{equation}
+Consequently $\ell(D_{i})\gtrsim t_{i}$ at this end, without any assumption of $\Q$-factoriality.
+\end{lemma}
+
+\subsection{The field norm and its limitation}
+
+Put $m=A^{2}P\in\Z_{>0}$ and $z=B^{2}P$. By Theorem~\ref{descendprime}, if $z=0$ then $P$ is $\Q$-Cartier.
+The observation after \eqref{null} would make it ample, impossible since $B^{2}A>0$. Thus $z>0$.
+Take a fixed general smooth surface $S\in|k\pi^{*}A|$ for $k$ large. Such a surface is smooth by Bertini and connected by vanishing and duality.
+The class $B|_{S}$ is big and nef since $B^{2}A>0$. Its zero curves are contracted by $\pi$.
+By the Kodaira decomposition argument of Lemma~\ref{restrict}, $(B-\eta A)|_{S}$ is nef for some fixed $\eta>0$.
+Intersect with $P_{X}|_{S}$, which is effective if $P_{X}\ne S$, and nef if $P_{X}=S$. We obtain
+\begin{equation}\label{linearprime}
+ ABP\ge\eta m,\qquad
+ D_{i}^{2}P=t_{i}^{2}z+2t_{i}s_{i}ABP+s_{i}^{2}m
+ \gtrsim t_{i}^{2}z+m .
+\end{equation}
+
+The integers $AJP,J^{2}P$ have absolute value $O(m)$.
+Indeed $J$ is a difference of two nef classes, each bounded above by a fixed multiple of $A$ in nef order. Intersecting two nef classes against $P$ preserves such inequalities.
+Thus $z=J^{2}P+2\alpha AJP+\alpha^{2}m$ has algebraic conjugates of size $O(m)$.
+A fixed positive integer clears the denominators to give an algebraic integer. The nonzero norm yields
+\begin{equation}\label{normfield}
+ z\gtrsim m^{1-[\Q(\alpha):\Q]} .
+\end{equation}
+In degree two this proves \eqref{weilsharp}.
+In degree three it only gives $z\gtrsim m^{-2}$ and hence $D_{i}^{2}P\gtrsim t_{i}^{2/3}$, which has the same exponent as the resultant bound in \eqref{pass}.
+We next recover the missing factor of $m$. For the rest of the proof assume $[\Q(\alpha):\Q]=3$.
+
+\subsection{The radical of the mixed form}
+
+On the whole space $N^{1}(X)_{\R}$ let $\beta(L,M)=BLM$ and $K=\ker\beta$.
+The plane spanned by $B,A$ has determinant $-(B^{2}A)^{2}<0$ for this form.
+Choose a complement $V_{-}$ to $K$ in the orthogonal complement of the plane. The form is negative definite on $V_{-}$.
+Fix Euclidean norms. Write each class uniquely as
+\begin{equation}\label{decompose}
+ D=\tau B+aA+u+v,\qquad u\in K,\quad v\in V_{-}.
+\end{equation}
+
+\begin{lemma}[Bounded cohomology error]\label{error}
+Fix $M>1$. For sufficiently small $\delta>0$ and integral $D$ in \eqref{decompose} with
+\begin{equation*}
+ \tau\longrightarrow+\infty,\qquad |a|\le1,\qquad
+ \norm{u}\le M,\qquad\norm{v}\le\delta,
+\end{equation*}
+one has $h^{2}(X,D)=O_{M}(1)$. The upper threshold for $\delta$ can be chosen independently of $M$.
+\end{lemma}
+
+\begin{proof}
+Choose the surface $S$ used in \eqref{linearprime} general enough that its contracted curves are fibre components over general points of curve centres as in \eqref{fibredegree}.
+This is possible by avoiding the finitely many excluded points downstairs and meeting each curve centre properly in the good open.
+For each exceptional prime $E$ over such a centre, $BuE=0$, so $u$ has degree zero on each of these curves.
+There are finitely many of them on $S$. Take $\delta$ small so that $v$ has degree of absolute value less than one on each.
+Since $D$ is integral and the first two summands in \eqref{decompose} are pullbacks, $D$ has degree zero on them.
+The normalized class $D/\tau$ tends to $B$.
+On $S$ the Kodaira decomposition argument therefore gives $D|_{S}$ big and nef for large $\tau$.
+
+The surface $S$ is nef, so \eqref{descent} bounds $h^{2}(X,D)=h^{1}(X,-D)$ by $h^{1}(X,-D-jS)$ for every $j\ge0$. We cannot simply use ampleness of $S$.
+The plane $\langle B,A\rangle=\langle J,A\rangle$ is rational.
+Modulo the two line bundles pulled back from $A,J$, the possible line bundles in the indicated tube occupy only finitely many cosets.
+Indeed subtracting integral multiples of the two basis vectors leaves a bounded set in the real space, and the kernel of $\Pic(X)\to\Lambda_{X}$ is finite by \eqref{class} and the Néron--Severi theorem.
+Thus $\OO_{X}(-D)=L\otimes\pi^{*}L_{Z}$ with $L$ in a finite list depending on $M$.
+
+Set $N_{j}=L_{Z}(-jkA)$ and $\mathcal{F}=\pi_{*}L$, a torsion-free sheaf.
+Leray and the projection formula bound the last cohomology dimension by
+\begin{equation*}
+ h^{1}(Z,\mathcal{F}\otimes N_{j})+
+ h^{0}(Z,R^{1}\pi_{*}L\otimes N_{j}).
+\end{equation*}
+For fixed $D$ and $j\gg0$ the second term is at most the length of the maximal zero-dimensional subsheaf of $R^{1}\pi_{*}L$. Indeed a coherent sheaf without zero-dimensional associated points has no sections after a sufficiently negative ample twist. One may see this by multiplying up to a fixed twist by arbitrarily many powers of a general hyperplane acting injectively. The resulting subspaces of the fixed section space stabilize, and their intersection is zero by Krull intersection along that hyperplane, which meets the support of every nonzero section since that support has positive dimension.
+
+For the first term embed $\mathcal{F}$ into its reflexive hull $\mathcal{F}^{**}$. The contribution of the quotient is bounded in exactly the same way.
+On the Gorenstein threefold $Z$, local duality and depth at least $\min(2,\dim\OO_{Z,z})$ give $\mathcal{E}xt^{i}(\mathcal{F}^{**},\omega_{Z})=0$ for $i\ge2$.
+Serre duality, the local-to-global Ext sequence and positive Serre vanishing now give $H^{1}(Z,\mathcal{F}^{**}\otimes N_{j})=0$ for $j\gg0$.
+The twisting threshold may depend on $D$. The two lengths depend only on $L$, proving the bound.
+\end{proof}
+
+\begin{lemma}[Vanishing on the radical]\label{radical}
+Every $u\in K$ satisfies $A^{2}u=0$.
+\end{lemma}
+
+\begin{proof}
+Assume the contrary and write $k_{0}=\dim K\ge1$.
+First fix a small $\delta>0$, then choose $M$ large, and finally let $T$ tend to infinity. All requirements on the smallness of $\delta$ below are independent of $M$.
+In the coordinates of \eqref{decompose} consider the symmetric convex body
+\begin{equation}\label{box}
+ |\tau|\le T,\qquad |a|\le\delta/T,\qquad
+ \norm{u}\le M,\qquad \norm{v}\le\delta .
+\end{equation}
+It contains at least $c_{\delta}M^{k_{0}}$ points of $\Lambda_{X}$ for some $c_{\delta}>0$ independent of $T,M$.
+Indeed integrate the number of lattice points in a translate of the half-sized body over a fundamental domain.
+Some translate has at least its volume divided by the lattice covolume. Subtract one of its points from all of them.
+
+Only $O(M^{k_{0}-1})$ of these points have $B^{2}D=0$.
+For such a point, the relation $J^{2}D+2\alpha AJD+\alpha^{2}A^{2}D=0$ forces each integer coefficient to vanish since $\alpha$ has degree three.
+Now $B^{2}D=BAD=0$ gives $a=\tau=0$. Also $A^{2}u=-A^{2}v=O(\delta)$.
+By assumption the restriction of $A^{2}$ to $K$ is nonzero, so only $k_{0}-1$ directions have unbounded extent of order $M$.
+Disjoint balls of a fixed small radius about the lattice points fit in a fixed-radius enlargement of this box, proving the count uniformly in $T$.
+
+Choose $M$ so large that there is always a point with $B^{2}D\ne0$ and change its sign so that $\tau\ge0$.
+Along $T\to\infty$ these choices have $\tau\to\infty$. Otherwise a bounded subsequence would have only finitely many possible nonzero values of $a$, contrary to \eqref{box}.
+Expanding the cubic using the orthogonal decomposition gives
+\begin{align*}
+ D^{3}&=3\tau^{2}a B^{2}A+3\tau(a^{2}BA^{2}+Bv^{2})+(aA+u+v)^{3},\\
+ |D^{3}|&\le C_{1}\delta\tau+O_{M}(1).
+\end{align*}
+Here and below $C_{j}$ are independent of $M,\delta$ for $0<\delta\le1$.
+Riemann--Roch on $X$ and Lemma~\ref{error} yield
+\begin{equation}\label{many}
+ h^{0}(X,D)\ge\chi(X,D)-h^{2}(X,D)
+ \ge\bigl(c(B)/12-C_{2}\delta\bigr)\tau-O_{M}(1).
+\end{equation}
+In the linear term one uses $c_{2}(X)D=\tau c(B)+O_{M}(1)$ on the full space.
+
+To bound the same dimension from above, set $N=\tau B+(\delta/\tau)A$, a big nef real class.
+Direct expansion, using $B^{2}u=B^{2}v=BAu=BAv=0$ and $|a|\le\delta/T$, gives
+\begin{equation*}
+ N^{3}\asymp\delta\tau,\qquad N^{2}D\le C_{3}\delta\tau+O_{M}(\delta).
+\end{equation*}
+For $\delta$ small and $\tau$ large the linear system has positive-dimensional image by \eqref{many}. On a resolution of the system denote its free moving part by $R$, with pullbacks implicit.
+Then $N^{2}R\le N^{2}D$. By the Khovanskii--Teissier inequalities \cite[\S 1.6]{laz},
+\begin{equation}\label{uppermixed}
+ N^{2}R\le C_{4}\delta\tau,\qquad
+ NR^{2}\le\frac{(N^{2}R)^{2}}{N^{3}}\le C_{5}\delta\tau,\qquad
+ R^{3}\le\frac{(N^{2}R)^{3}}{(N^{3})^{2}}\le C_{6}\delta\tau .
+\end{equation}
+
+Let $r$ and $e$ be the dimension and degree of the image, so $e\ge h^{0}(X,D)-r$.
+A general fibre has a component meeting the isomorphism open of the resolution over $Z$. Intersect with $r$ general hyperplanes on the image to apply the following estimates to each of $e$ fibres.
+\begin{enumerate}
+\item If $r=3$, then $e\le R^{3}\le C_{6}\delta\tau$.
+\item For $r=2$ the chosen component maps to a curve $\gamma$ on $Z$.
+By \eqref{gap}, $B\gamma=J\gamma+\alpha A\gamma\gtrsim1/(A\gamma)$ since $A\gamma$ is a positive integer.
+Thus $N\gamma\gtrsim\tau/(A\gamma)+(\delta/\tau)A\gamma\gtrsim\sqrt{\delta}$, and $NR^{2}$ gives $e\le C_{7}\sqrt{\delta}\,\tau$.
+\item For $r=1$ the component maps to a prime $P$ on $Z$. By \eqref{linearprime} and the weaker cubic estimate \eqref{normfield},
+\begin{equation*}
+ N^{2}P\gtrsim \tau^{2}/m^{2}+\delta m\gtrsim\delta^{2/3}\tau^{2/3}.
+\end{equation*}
+Thus $N^{2}R$ gives $e\le C_{8}\delta^{1/3}\tau^{1/3}$.
+\end{enumerate}
+Choose $\delta$ at the start so that $C_{2}\delta+\max(C_{6}\delta,C_{7}\sqrt{\delta})<c(B)/12$.
+With $M$ then fixed, all three cases contradict \eqref{many} for large $\tau$. This proves the lemma.
+\end{proof}
+
+\subsection{Returning to the integral lattice}
+
+\begin{proof}[Completion of the proof of Lemma~\ref{allweil}]
+Suppose a sequence of primes satisfies $mz\to0$. By \eqref{normfield}, $m\to\infty$.
+By the bounded ratios in \eqref{approximants} we can choose, for each prime, $t_{i}\asymp\sqrt{m/z}$.
+As $ABP=O(m)$, the expansion in \eqref{linearprime} now gives $D_{i}^{2}P=O(m)$.
+
+Let $k=m_{0}$ from Lemma~\ref{rr} and take general $S_{i}\in|k\pi^{*}D_{i}|$.
+The intersection $S_{i}\cap P_{X}$ is an integral curve.
+In fact $P_{X}\to P$ is birational and its positive-dimensional fibres lie over finitely many points. A general very ample section of $P$ is integral by Bertini and avoids those points.
+Its pullback has no extra component and is generically reduced, as the general section meets the isomorphism locus.
+It is a pure complete intersection on the smooth threefold, hence reduced throughout.
+Adjunction and nonnegative arithmetic genus imply
+\begin{equation*}
+ kD_{i}P_{X}^{2}+k^{2}D_{i}^{2}P\ge-2 .
+\end{equation*}
+The Hodge index inequality for the pullback of $A$ by ample approximation gives $AP_{X}^{2}\le m^{2}/A^{3}$. Hence
+\begin{equation}\label{normalbound}
+ BP_{X}^{2}\ge -C\left(\frac{m}{t_{i}}+\frac{m^{2}}{t_{i}^{2}}\right)
+ \ge -C'\bigl(\sqrt{mz}+mz\bigr)=-o(1).
+\end{equation}
+
+Decompose $P_{X}$ by \eqref{decompose}. The pairings with $B^{2}$ and $BA$ give
+\begin{equation*}
+ a=\frac{z}{B^{2}A},\qquad
+ \tau=\frac{ABP-aBA^{2}}{B^{2}A}=O(m).
+\end{equation*}
+From \eqref{normalbound},
+\begin{equation*}
+ 0\le -Bv^{2}\le 2\tau a B^{2}A+a^{2}BA^{2}+o(1)=o(1).
+\end{equation*}
+Therefore $v=o(1)$ by negative definiteness. For any class $U$ put
+\begin{equation*}
+ w_{U}=(A^{2}U,AJU,J^{2}U)\in\R^{3}.
+\end{equation*}
+Lemma~\ref{radical} and $BAu=B^{2}u=0$ imply $w_{u}=0$.
+Thus
+\begin{equation}\label{lattice}
+ w_{P_{X}}=\tau w_{B}+a w_{A}+o(1),\qquad
+ \langle w_{B},w_{A}\rangle=\langle w_{J},w_{A}\rangle .
+\end{equation}
+
+This is a fixed rational plane.
+To see independence, if the determinant in the first two coordinates vanished, $Y=J-(A^{2}J/A^{3})A$ would satisfy $A^{2}Y=AY^{2}=0$.
+Then $F(Y+tA)=F(Y)+t^{3}F(A)$ would have just one distinct real root, whereas the two ends of the sector give two distinct roots after setting the coefficient of $J$ to one.
+Evaluate an integral normal equation of the plane on $w_{P_{X}}$. By \eqref{lattice} the result is an integer tending to zero. Thus eventually
+\begin{equation*}
+ w_{P_{X}}=xw_{A}+yw_{J},\qquad |x|+|y|=O(m),
+ \qquad x,y\in d_{0}^{-1}\Z ,
+\end{equation*}
+where $d_{0}$ is the absolute value of the fixed nonzero determinant. The size estimate follows from the coordinate bounds preceding \eqref{normfield}.
+Applying the functional corresponding to $B^{2}$ and using $B^{3}=0$ gives
+\begin{equation*}
+ z=B^{2}(xA+yJ)=(B^{2}A)(x-\alpha y)\gtrsim m^{-1}.
+\end{equation*}
+For $y\ne0$ this is \eqref{gap} after clearing $d_{0}$, and for $y=0$ it follows from $z>0$ and the fixed denominator.
+This contradicts $mz\to0$ and proves \eqref{weilsharp}.
+In either field degree, \eqref{linearprime} now gives $D_{i}^{2}P\gtrsim t_{i}^{2}/m+m\gtrsim t_{i}$. Taking the minimum proves the lemma.
+\end{proof}

@@ -1,0 +1,99 @@
+\section{A boundary class on the given model}\label{intro}
+
+An ample integral divisor supplies a projective embedding after taking a high multiple.
+Moving its class to the boundary of the nef cone is one way to look for a morphism that lowers the dimension or the Picard number.
+There is an arithmetic difficulty even before the question of semiampleness arises.
+For example, the two edges of the cone $x\ge\sqrt{2}|y|$ in $\R^{2}$ contain no nonzero rational vector.
+We ask whether that can happen for the entire nef cone of a Calabi--Yau threefold.
+
+Work over $\C$. Write $\mathcal{X}$ for the class of smooth connected projective threefolds $X$ such that
+\begin{equation}\label{class}
+ K_{X}\simeq\OO_{X},\qquad H^{1}(X,\OO_{X})=H^{2}(X,\OO_{X})=0.
+\end{equation}
+The fundamental group is unrestricted.
+For a normal projective variety $Z$, let $\Lambda_{Z}$ be the image of its Cartier divisors modulo numerical equivalence.
+Set $N^{1}(Z)_{k}=\Lambda_{Z}\otimes_{\Z}k$ for $k=\Q,\R$, and $\rho(Z)=\rk\Lambda_{Z}$.
+Boundaries are relative to the full real Cartier space.
+
+\begin{theorem}[Smooth boundary]\label{smooth}
+If $X\in\mathcal{X}$ and $\rho(X)>1$, then
+\begin{equation*}
+ \bigl(\partial\Nef(X)\cap N^{1}(X)_{\Q}\bigr)\setminus\{0\}\ne\varnothing.
+\end{equation*}
+\end{theorem}
+
+In particular one can take a nef nonample line bundle of nonzero numerical class on $X$ itself.
+The class need not be specified in advance. We make no assertion that it spans an extremal ray, that it has cube zero, or that all boundary rays are rational.
+
+\begin{definition}[Reachable endpoint]\label{endpoint}
+A target $Z$ is reachable from $X\in\mathcal{X}$ if it is a normal projective Gorenstein threefold with canonical singularities and $K_{Z}\sim 0$, equipped with a birational morphism $\pi:X\to Z$ that is crepant, meaning $K_{X}=\pi^{*}K_{Z}$ for compatible canonical divisors.
+We include the identity of $X$.
+Call $Z$ an \emph{endpoint} if
+\begin{equation}\label{stop}
+ \Nef(Z)\cap N^{1}(Z)_{\Q}\ \subseteq\ \Amp(Z)\cup\{0\},
+\end{equation}
+where $\Nef(Z)$ is the closed nef cone and $\Amp(Z)$ its interior.
+This is a condition on Cartier classes. We allow $Z$ to fail to be $\Q$-factorial.
+\end{definition}
+
+\begin{theorem}[Reachable endpoint]\label{main}
+For a reachable endpoint $\pi:X\to Z$, exactly one of the following holds.
+\begin{enumerate}
+\item $\rho(Z)=1$.
+\item The morphism is isomorphic to the unique crepant resolution $X_{7}\to Z_{7}$ of the Klein quotient in \cite[Theorem~(3.4)]{os}. Then $\rho(Z_{7})=3$ and $\rho(X_{7})=24$.
+\end{enumerate}
+In particular, the functional
+\begin{equation}\label{functional}
+ c(D)=c_{2}(X)\cdot\pi^{*}D,\qquad D\in N^{1}(Z)_{\R},
+\end{equation}
+can be nonzero only in the first case. Both alternatives occur.
+\end{theorem}
+
+An endpoint need not have terminal singularities.
+Reachability requires a morphism from the specified smooth threefold. A crepant correspondence after changing the source by flops does not meet this requirement.
+A smooth quintic in $\PP^{4}$ gives the first alternative by the Lefschetz hyperplane theorem.
+Section~\ref{quotient} verifies \eqref{stop} for the second alternative directly.
+
+\subsection{Relation to earlier results}
+
+In the range $\rho(X)>13$, Heath-Brown and Wilson \cite[Theorem and Remark~(2)]{hbw} give a stronger conclusion on the smooth model, a birational morphism lowering the Picard number. Pulling back an ample divisor already gives a big rational nef boundary class there.
+Nikulin and Shokurov \cite[Theorem~0.1]{nik} study a different alternative for $\rho(X)>40$, a small extremal ray or a real nef class of cube zero. Rationality of that real class is not part of their assertion.
+At rank two, Lazić and Peternell \cite[Proposition~3.3 and Theorem~1.4]{lp} give a finite numerical automorphism group in odd dimension and the cone conjecture when the birational automorphism group is infinite. In that case the closure of the effective nef cone is a finite union of rational polyhedral cones, giving rational edges.
+In the finite birational group case their weak fundamental domain need not be rational polyhedral by definition. Theorem~\ref{smooth} requires no group hypothesis, and at rank two asks for only one rational edge.
+
+Several results on rational curves start with a boundary divisor.
+Diverio and Ferretti \cite[Theorem~1.2]{df} and Liu and Svaldi \cite[Theorem~1.5]{ls} study rational curves assuming a nontrivial nef nonample divisor, with further conditions on topology in their respective settings.
+For instance, in the simply connected case of \cite{ls}, Theorem~\ref{smooth} supplies the divisor in that theorem whenever $\rho(X)>1$.
+With $c_{3}(X)\ne 0$ or $b_{2}(X)\notin\{2,3,4\}$ their theorem then gives a rational curve.
+Here $b_{2}(X)=\rho(X)$ by \eqref{class} and the Lefschetz theorem on $(1,1)$-classes.
+This application retains simple connectedness. A free quotient of an abelian variety contains no rational curve.
+
+Xu \cite[Proposition~C.2]{xu} gives a contraction to Cartier rank $18$ starting in rank at least $19$ in the absence of a genus-one fibration.
+His Theorem~1.3 concerns the Picard number under a finiteness hypothesis on marked flop chambers when no smooth projective flop model is fibred.
+Theorem~\ref{main} concerns the last possible target under \eqref{stop}, with no hypothesis on chamber counts.
+The case $c=0$ comes from the classification of Oguiso and Sakurai \cite{os}. The main step here is to exclude $c\ne 0$ in higher rank.
+
+A separate manuscript on Hodge numbers \cite{companion} studies the same smooth class.
+We use neither its proposed uniform bound nor its local positivity theorem, which assumes absence of fibrations on all smooth projective flop models.
+Both papers draw on the diagonal idea in OpenAI \cite[\S 4]{diag}. Here the leading term of an explicit determinant is used to bound a Chern number on a surface.
+There is no Hodge-number bound among our claims.
+
+\subsection{How the two ends of a slice enter}
+
+Assume \eqref{stop}, $\rho(Z)>1$ and $c\ne 0$. Cut the nef cone by a rational plane through an ample integral class $A$.
+At either boundary ray $B$ we construct ample Cartier classes $D_{i}=t_{i}B+O(t_{i}^{-1})$ with $t_{i}\to\infty$. The estimates needed on a subsequence are
+\begin{equation}\label{plan}
+ D_{i}^{3}\asymp c(D_{i})\asymp t_{i},\qquad
+ \min_{P}D_{i}^{2}P\gtrsim t_{i},\qquad
+ \eps(D_{i};x)\gtrsim t_{i}^{1/3}.
+\end{equation}
+The minimum is over prime Weil divisors on $Z$, and $x$ is very general.
+Section~\ref{slice} gives the first comparison and the second in the $\Q$-factorial case.
+Sections~\ref{zero} and~\ref{cubic} supply the second in general.
+The genus bound of Section~\ref{genus} applied to two consecutive polarizations gives the last estimate in Section~\ref{positive}.
+
+Sections~\ref{jet} and~\ref{surface} turn \eqref{plan} into the upper bound $\cc(T_{Z})D_{i}\le C t_{i}^{1/3}$.
+In the smooth identity case this already contradicts the first comparison.
+In general the orbifold class $\cc(T_{Z})$ can differ from $c$.
+Using both rays forces $\cc(T_{Z})A=0$, so that the uniformisation theorem of Lu and Taji applies.
+The finite group action is analysed in Section~\ref{quotient}. Only the application to deformation finiteness in Section~\ref{reduction} invokes a numerical semiampleness hypothesis.

@@ -1,0 +1,119 @@
+\section{斜率与第二陈类}\label{surface}
+
+沿用第~\ref{jet} 节的 $h,s,C,V,W$。
+对光滑射影曲线上的向量丛，记非零子丛的最大斜率为 $\mu_{\max}$，斜率等于次数除以秩。
+记自反切层的第二有理陈类为 $\cc(T_{Z})$，按 \cite[定理~3.13]{gkpt} 与 Cartier 类配对。在光滑簇上它等于 $c_{2}(Z)$。
+
+\begin{theorem}[轨形陈类估计]\label{chern}
+设 $Z$ 和 $h$ 满足第~\ref{jet} 节的假设，且
+\begin{equation}\label{threshold}
+ h^{2}P>648 C h^{3}\qquad
+\text{对每个 Weil 素除子 }P\subset Z,
+\end{equation}
+则
+\begin{equation}\label{c2bound}
+ \cc(T_{Z})h\le 24C^{2}h^{3}.
+\end{equation}
+当 $Z$ 光滑且 $\dim W\le1$ 时，对任意 nef 类 $A$ 均有 $c_{2}(Z)A\le24C^{2}h^{2}A$。
+\end{theorem}
+
+由引理~\ref{cost}，\eqref{threshold} 蕴含 $\dim W\le1$。下面的计算解释了为何用五个变量度量的消失阶能检测切丛斜率过大的曲线。
+
+\subsection{曲线上的计算}
+
+设 $f:B\to U$ 是从光滑射影曲线出发的非常值映射，取 $T=f^{*}T_{U}$ 及 $e=\deg f^{*}h$。
+假设 $\lambda=\mu_{\max}(T)>2Ce$。记 Harder--Narasimhan 过滤首项为 $F\subset T$，它是斜率为 $\lambda$ 的半稳定丛。
+因 $\rk T=3$ 且 $\deg T=0$，有 $\mu_{\max}(T^{\vee})\le2\lambda$。
+在 $F$ 的直线射影丛上，以 $p_{F}$ 表示到 $B$ 的投影，以 $g$ 表示到 $Y$ 的映射。
+
+断言对 $0\le j<b$ 有
+\begin{equation}\label{symbolvanishing}
+ H^{0}\bigl(\PP(F),g^{*}(\Sym^{j}\Omega^{1}_{Y}\otimes\LL)\bigr)=0.
+\end{equation}
+以相对余切列过滤 $\Omega^{1}_{Y}$。Euler 列给出子丛嵌入 $\Omega^{1}_{Y/U}\hookrightarrow\OO_{Y}(-1)\otimes p^{*}\Omega^{1}_{U}$。
+因而对称幂中有 $k$ 个相对因子的分次项扭转并拉回后，嵌入
+\begin{equation*}
+ \OO_{\PP(F)}(m-k)\otimes
+ p_{F}^{*}\bigl((T^{\vee})^{\otimes j}\otimes f^{*}\OO_{U}(mC'h)\bigr),
+ \qquad 0\le k\le j .
+\end{equation*}
+第一因子推前为 $\Sym^{m-k}F^{\vee}$。
+在光滑复射影曲线上半稳定丛的张量积仍半稳定 \cite{rraman}，而对称幂在特征零为直和项。
+将此结论用于斜率过滤，还可知张量积的最大斜率至多为各因子最大斜率之和。故上述丛的推前的最大斜率至多为
+\begin{equation}\label{slope}
+ -(m-k)\lambda+2j\lambda+mC'e
+ \le(-m+3j)\lambda+mCe<0,
+\end{equation}
+因为 $b=m/6$，最后一式严格为负。这就证明了 \eqref{symbolvanishing}。
+对以 $\Sym^{j}\Omega^{1}_{Y}\otimes\LL$ 为符号层的主部列归纳，得到 $H^{0}(\PP(F),g^{*}J^{b-1}_{Y}\LL)=0$。
+所以 $V$ 的每个成员在 $g(\PP(F))$ 上直至 $b-1$ 阶的绝对喷射均为零。特别地，
+\begin{equation}\label{curvecriterion}
+ f(B)\not\subset W\quad\Longrightarrow\quad \mu_{\max}(f^{*}T_{U})\le2C\deg f^{*}h .
+\end{equation}
+这里无须假定 $f$ 为浸入。即使到像的映射次数任意，这一论证也直接适用。
+
+\subsection{光滑情形}
+
+设 $Z$ 光滑且 $\dim W\le1$。任取充沛整类，在其充分高次倍数中取一般光滑曲面 $S$，使之不包含 $W$ 中的任何曲线。
+在 $\PP_{\mathrm{lines}}(T_{Z}|_{S})$ 上，类 $\zeta+2Cp^{*}h$ 为 nef。它在垂直曲线上为正。其余曲线的正规化向 $S$ 给出非常值映射 $f$。
+由 \eqref{curvecriterion}，$f^{*}T_{Z}$ 中的重言线子丛次数至多为 $2C\deg f^{*}h$。
+
+按直线约定，射影丛公式给出 $p_{*}\zeta^{2}=1$、$p_{*}\zeta^{3}=0$ 及 $p_{*}\zeta^{4}=-c_{2}(T_{Z}|_{S})$。
+因而由四次方非负得到
+\begin{equation}\label{fourth}
+ 0\le \int_{\PP(T_{Z}|_{S})}(\zeta+2Cp^{*}h)^{4}
+ =24C^{2}h^{2}S-c_{2}(Z)S.
+\end{equation}
+除以所取倍数，再取充沛锥的闭包，即得定理~\ref{chern} 的光滑情形。
+
+\begin{proof}[定理~\ref{smooth} 的证明]
+反设 $X$ 本身是秩大于一的终点。
+若 $c=0$，由 Oguiso--Sakurai \cite[定理~(3.3) 和~(0.1)]{os} 得到 nef 锥为有理单纯锥的 A 型三维簇，与 \eqref{stop} 矛盾。
+否则对恒等态射应用引理~\ref{approx}、\ref{monotone} 和~\ref{adjacent}，只用其中一端。
+在所得子列上取 $h=D_{i}$ 和 $s=\delta t_{i}^{1/3}/2$。则 $C=O(t_{i}^{-1/3})$，且
+\begin{equation}\label{pass}
+ 648C D_{i}^{3}=O(t_{i}^{2/3}),\qquad \ell(D_{i})\gtrsim t_{i}.
+\end{equation}
+因此 \eqref{threshold} 最终成立。由 \eqref{fourth} 有 $c(D_{i})\le24C^{2}D_{i}^{3}=O(t_{i}^{1/3})$，与 $c(D_{i})\asymp t_{i}$ 矛盾。
+\end{proof}
+
+\subsection{商图上的绝对喷射}
+
+\begin{proof}[定理~\ref{chern} 在奇异 $Z$ 上的证明]
+尚需处理经过奇异集的曲线。若把三维切丛换成曲面的切丛，或沿任意曲线对自反层取普通拉回，上述推导就失去了依据。下面给出具体构造。
+
+根据 \cite[引理~3.19 和第 3.10 节]{gkpt}，从 $Z$ 删去有限点后可以取准 étale 的 $\Q$-簇图册。
+各覆盖图是光滑三维簇，在正则部分上方为 étale，正规化交叠上的过渡态射为 étale。与 $T_{Z}$ 相应的丛就是图的切丛，因为两者在余维二的集合外相同，且都是自反层。
+体积形式给出行列式的平凡化。将 $V$ 的成员看作 $U$ 上扭转的对称余切张量，利用同样的余维二延拓即可将它们延拓到各图。由稠密性，各延拓在交叠上一致。
+
+对充分大且充分可除的 $k$ 取一般 $S\in|kh|$。
+此系很充沛，且由对偶及消没得 $H^{1}(Z,-kh)=0$，所以每个成员都连通。
+可以避开删去的点，并使 $S$ 不包含 $W$ 或 $Z_{\mathrm{sing}}$ 中的任何曲线。
+由 \cite[命题~3.11，定理~3.13，第 3.4、3.10 节]{gkpt}，$S$ 正规，三维图册限制为曲面图册，切层的限制为自反层且相应图上的丛与限制相容。
+对限制图册取有限整体覆盖 $\gamma:\widehat{S}\to S$，其来源为正规射影曲面，其上诱导的丛 $E$ 满足
+\begin{equation}\label{cover}
+ \rk E=3,\qquad \det E\simeq\OO_{\widehat{S}},\qquad
+ \int_{\widehat{S}}c_{2}(E)=(\deg\gamma)\cc(T_{Z})S.
+\end{equation}
+如该命题的证明所述，可以取整体覆盖限制后的一个分支。此覆盖允许分歧。
+
+在每个光滑三维图的切丛射影丛上，对 \eqref{system} 中的线丛取绝对主部列。先限制到曲面图的逆像，再沿整体覆盖到图的局部映射拉回。
+这样在 $\PP_{\mathrm{lines}}(E)$ 上得到带过滤的向量丛和指定的截面，即拉回的环境喷射。下面核对相容性。
+
+在有限集 $S\cap Z_{\mathrm{sing}}$ 的逆像之外，由主部与 étale 映射的相容性，各个同构均来自对 $Y$ 上同一组列的拉回。
+正规曲面上的射影丛正规，其中删去的集合余维为二。各图上的丛之间的同构及其逆都唯一延拓，因为相应的 Hom 层局部自由。复合关系及上闭链条件由稠密性保持。
+过滤、Euler 嵌入、符号映射及截面的喷射也随之粘合。由于原图中的向量丛列局部可裂，各片上拉回后仍正合。
+全程保留环境喷射，无须将它等同于可能有分歧的覆盖自身的内蕴喷射。
+
+记投影为 $p_{E}:\PP(E)\to\widehat{S}$。对从光滑射影曲线出发的任何非常值映射 $f:B\to\widehat{S}$，取 $T=f^{*}E$ 和 $e=\deg f^{*}\gamma^{*}h$，重复 \eqref{symbolvanishing}--\eqref{slope}。
+此时环境余切因子正是 $T^{\vee}$，相对 Euler 嵌入拉回后仍成立。
+若 $\mu_{\max}(T)>2Ce$，拉回的绝对喷射就全在最大斜率子丛的射影丛上消失。
+因 $\gamma$ 有限且 $S$ 不包含奇异集中的曲线，一般像点为正则点。该处的喷射就是原环境喷射，故像曲线会落在 $W\cap S$ 中，与 $S$ 的选取矛盾。
+
+同样用重言线子丛检验可知 $\zeta+2Cp_{E}^{*}\gamma^{*}h$ 为 nef，其中 $\zeta=c_{1}(\OO_{\PP(E)}(1))$。
+按 \eqref{fourth} 计算其四次方，可直接在正规底上计算，也可拉回到解消。利用 \eqref{cover} 得
+\begin{equation*}
+ 0\le(\deg\gamma)\bigl(24C^{2}h^{2}S-\cc(T_{Z})S\bigr).
+\end{equation*}
+除以 $k\deg\gamma$ 即得结论。
+\end{proof}

@@ -1,0 +1,6 @@
+/.local/
+/tex/.aux/
+/tex/*.synctex.gz
+/tex/*.xdv
+/output/review/
+/output/review.zip

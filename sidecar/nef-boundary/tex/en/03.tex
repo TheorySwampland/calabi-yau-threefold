@@ -1,0 +1,197 @@
+\section{A genus bound after pullback}\label{genus}
+
+Let $\pi:X\to Z$ be reachable, $D$ an ample Cartier divisor on $Z$, and put
+\begin{equation}\label{gdata}
+ H=\pi^{*}D,\quad d=H^{3},\quad \ell=\ell(D),\quad
+ h=3m_{0},\quad K_{*}=2\sqrt{h+1},
+\end{equation}
+with $m_{0}$ from Lemma~\ref{rr}. No endpoint condition is imposed in this section.
+
+\begin{theorem}[Small degrees on the smooth source]\label{curve}
+Let $C\subset X$ be a pure one-dimensional closed subscheme. Suppose each component meets the isomorphism locus of $\pi$ and $q=H[C]\le\ell$. Then
+\begin{equation}\label{genusbound}
+ p_{a}(C)-1=-\chi(\OO_{C})\le K_{*}\frac{q^{3/2}}{\sqrt{\ell}} .
+\end{equation}
+\end{theorem}
+
+The bound uses the minimum downstairs. If a divisor is contracted, the corresponding minimum over all prime divisors upstairs is zero.
+We find a pole away from the exceptional divisors and raise its order until it violates a degree bound.
+We measure degrees against $H^{2}$, so even poles of arbitrarily high order on exceptional divisors do not affect the estimate.
+
+\subsection{Operators and reduction}
+
+In the embedding by $m_{0}D$, sections of the globally generated $\Omega^{2}_{\PP^{N}}(3)$ pull back to generate $\Omega^{2}_{X}(hH)\simeq T_{X}(hH)$ on the isomorphism locus.
+The last identification uses a fixed volume form.
+For any line bundle $G$ on $X$ the symbol sequence is
+\begin{equation}\label{symbol}
+ 0\longrightarrow\OO_{X}(hH)\longrightarrow
+ \operatorname{Diff}^{1}(G,G(hH))\longrightarrow T_{X}(hH)\longrightarrow0 .
+\end{equation}
+In local frames a first order operator is a derivation plus a multiplication operator. This proves exactness in any characteristic.
+As $H^{1}(X,hH)=0$, every global symbol lifts. In particular at a prescribed nonexceptional prime we can choose a generically transverse symbol.
+
+We may assume $q>0$, as is automatic for nonempty $C$ under the hypotheses.
+Write $x=q/\ell$ and choose
+\begin{equation}\label{theta}
+ \theta=\sqrt{x/(h+1)},\qquad t>2\sqrt{h+1}\sqrt{x}=2(h+1)\theta .
+\end{equation}
+Fix an ample integral $P_{0}$ on $X$. We use slopes for $A=H+\epsilon P_{0}$, where the rational number $\epsilon>0$ will be chosen in Lemma~\ref{pole} using only the numerical data in characteristic zero.
+The following reduction is made for that fixed choice, clearing denominators for slope semistability.
+
+Spread the morphism, the subscheme, the line bundles, the volume form, the embedding and the generating sections over an integral base of finite type over $\Z$.
+After shrinking, use geometric closed fibres in unbounded characteristics $p$ and keep the notation.
+We explain the uniform assertions required in this passage.
+
+\begin{enumerate}
+\item We retain smoothness of $X$, geometric normality of $Z$, and an isomorphism above an open set whose complement downstairs has codimension at least two.
+Flatness and the open Cohen--Macaulay condition preserve purity of $C$, its cycle degree and Euler characteristic. The intersection of $C$ with the complement upstairs has dimension at most zero, by properness and semicontinuity.
+Generation on the open set and $H^{1}(X,hH)=0$ persist. Hence \eqref{symbol} works even for line bundles that vary with $p$.
+
+\item In the fixed embedding of the target we must exclude all effective surface cycles of the finitely many degrees $1,\ldots,m_{0}^{2}\ell-1$.
+The corresponding relative Chow spaces are proper and have empty geometric generic fibre, so their images can be removed from the base.
+Indeed a cycle over the algebraic closure of the generic field would give a cycle after extension to $\C$.
+Thus $H^{2}P\ge\ell$ at every nonexceptional prime $P$ on the new $X$. Exceptional primes have degree zero.
+
+\item On the original model $R\pi_{*}\OO_{X}=\OO_{Z}$ by rational singularities. This identity spreads out. After generic flatness for the two spaces over the base, derived base change to its fibres preserves it.
+Equivalently, on affine opens downstairs compute with a finite affine Čech cover upstairs, whose terms are flat over the parameter base. The comparison with the structure sheaf is a quasi-isomorphism after shrinking by coherence, and remains so after tensoring.
+Relative Serre vanishing on $Z$ then gives $H^{1}(X,jH)=0$ for all sufficiently large $j$, uniformly after shrinking. Duality on $X$ gives
+\begin{equation}\label{lift}
+ H^{2}(X,-jH)=0\qquad(j\gg0).
+\end{equation}
+
+\item The cotangent bundle remains slope semistable of slope zero by openness for the fixed ample polarization.
+For $p\ge3$, Langer's Corollary~6.3 and Theorem~3.2 \cite{lan,add} give the ordinary discriminant inequality for every torsion-free slope semistable sheaf here.
+Indeed the maximal cotangent slope is zero, so semistability implies strong semistability. One can extend the algebraically closed ground field to an uncountable one as in the addendum. These choices are for the fixed complex data. No common reduction prime for different threefolds is required.
+\end{enumerate}
+
+\subsection{A representation with controlled poles}
+
+On a geometric fibre let $F_{p}$ be the absolute Frobenius. Write $\mathcal{J}=\mathcal{I}_{C}^{[p]}$ for the ideal locally generated by $p$-th powers of elements of $\mathcal{I}_{C}$, and put $U=X\setminus C$. Define
+\begin{equation}\label{steps}
+ n=\lfloor p\theta\rfloor,\quad k_{j}=\lfloor pt\rfloor-hj,\quad
+ G_{j}=\OO_{X}(-k_{j}H)\qquad (0\le j\le n).
+\end{equation}
+Since $G_{j}$ is locally free on a smooth threefold and $C$ has codimension two, local cohomology sheaves below degree two vanish.
+Thus $H^{2}_{C}(X,G_{j})=H^{0}(X,\HH^{2}_{C}(G_{j}))$.
+Write $\operatorname{loc}$ for the connecting map to this group from $H^{1}(U,G_{j})$.
+
+\begin{lemma}[Pole estimate]\label{pole}
+For all sufficiently large $p$ and all $j$ in \eqref{steps}, let $u\in H^{1}(U,G_{j})$ satisfy $\mathcal{J}\operatorname{loc}(u)=0$ in local cohomology.
+There are rational sections on an affine cover of $U$ whose differences represent $u$, with poles bounded on all patches by one effective divisor $E$ on $X$ satisfying
+\begin{equation}\label{polebound}
+ H^{2}E<p\ell\theta .
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+The class gives an extension of $\OO_{U}$ by $G_{j}|_{U}$. Push it forward by the open immersion.
+Its middle term extends reflexively to a coherent rank-two sheaf $\VV$ on the smooth $X$.
+Indeed one can take the double dual of a coherent extension, which recovers the pushforward across codimension two.
+We obtain
+\begin{equation}\label{extension}
+ 0\longrightarrow G_{j}\longrightarrow\VV\longrightarrow
+ \mathcal{I}_{Y}\longrightarrow0,\qquad
+ \mathcal{J}\subseteq\mathcal{I}_{Y}\subseteq\OO_{X}.
+\end{equation}
+The image ideal is the kernel of the local boundary map from $\OO_{X}$ to $\HH^{2}_{C}(G_{j})$, sending $1$ to $\operatorname{loc}(u)$.
+This gives the first inclusion.
+Consequently $c_{1}(\VV)=-k_{j}H$ and $c_{2}(\VV)=[Y]_{1}\le p^{2}[C]$ as cycles in codimension two.
+Indeed Frobenius is flat on $X$. At each component generic point the local ring is regular of dimension two, so the length of a finite length module is multiplied by $p^{2}$, as seen by filtering with residue fields and taking powers of the two parameters.
+
+Write $a=k_{j}/p$. For large $p$, $a\ge t-h\theta-1/p$ and hence $a>(h+2)\theta$ with a fixed margin.
+As $\ell\le d$ and $x=(h+1)\theta^{2}$, we have
+\begin{equation}\label{margin}
+ a>3\theta,\qquad
+ \ell\theta\bigl(a-(\ell/d)\theta\bigr)>q,\qquad
+ da^{2}/4>q.
+\end{equation}
+The last bound follows by maximizing $aw-w^{2}/d$ over $w$.
+At $A=H$ the smaller root of $aw-w^{2}/d=q$ is strictly smaller than $\ell\theta<da/2$.
+All the $a$ lie in a fixed compact interval of strict inequalities.
+We can therefore fix $\epsilon$ once and for all so that $A=H+\epsilon P_{0}$ satisfies
+\begin{align}
+ a^{2}AH^{2}/4 &> A[C],\notag\\
+ aA^{2}H/2-\sqrt{A^{3}\bigl(a^{2}AH^{2}/4-A[C]\bigr)}
+ &<\ell\theta .\label{root}
+\end{align}
+At $\epsilon=0$ the left side of the second inequality is precisely that smaller root.
+
+The first inequality gives $(4c_{2}(\VV)-c_{1}(\VV)^{2})A<0$.
+Hence $\VV$ is unstable for the slope $A^{2}c_{1}/\rk$.
+The saturated destabilizing line maps nontrivially to $\mathcal{I}_{Y}$ since $G_{j}$ has smaller slope than $\VV$.
+It is a line bundle, being reflexive of rank one, and the map to $\OO_{X}$ identifies it with $\OO_{X}(-E)$ for some $E\ge0$.
+The quotient of $\VV$ by this line is torsion-free of rank one. It is the tensor product of its double dual with an ideal of codimension at least two, so its second Chern class is represented by an effective cycle. Computing the slope and then the second Chern class gives
+\begin{equation*}
+ A^{2}E<k_{j}A^{2}H/2,\qquad
+ A(E-k_{j}H/2)^{2}\ge k_{j}^{2}AH^{2}/4-p^{2}A[C].
+\end{equation*}
+Apply the Hodge index inequality to $E-k_{j}H/2$ for the form $A(-)(-)$.
+The negative pairing with $A$ fixes the sign of the square root and gives
+\begin{equation*}
+ H^{2}E\le A^{2}E\le p\left(\frac{aA^{2}H}{2}-
+ \sqrt{A^{3}\bigl(a^{2}AH^{2}/4-A[C]\bigr)}\right)<p\ell\theta .
+\end{equation*}
+The first inequality uses that $A-H$ is nef. The last is \eqref{root}.
+Divide the lifted line by its image in $\OO_{X}$ to obtain a rational splitting. Subtract local regular splittings over $U$. The resulting sections of $G_{j}$ have at most the poles of $E$, and their differences represent the extension, with the choice of sign fixed by the Čech convention.
+\end{proof}
+
+\subsection{Raising a nonexceptional pole}
+
+\begin{lemma}\label{vanishpole}
+If $u_{0}\in H^{1}(U,G_{0})$ satisfies $\mathcal{J}\operatorname{loc}(u_{0})=0$, then $\operatorname{loc}(u_{0})$ vanishes at every component generic point of $C$.
+\end{lemma}
+
+\begin{proof}
+Suppose the local class survives at one such generic point.
+A representation from Lemma~\ref{pole} must have an actual pole along a nonexceptional prime $P$.
+Otherwise on the isomorphism locus its rational sections would be regular on their patches by normality, so the cocycle there would be a coboundary.
+This locus contains the generic point in question, a contradiction by functoriality of the boundary map.
+Because differences are regular, the positive pole order $r$ at $P$ is independent of the patch there. We have $r<p\theta$ by \eqref{polebound} and $H^{2}P\ge\ell$.
+
+Choose a symbol transverse at $P$, and for $0\le j<n$ lift it by \eqref{symbol} to an operator $\partial_{j}:G_{j}\to G_{j+1}$.
+As a morphism of sheaves of additive groups it acts on cohomology and commutes with the connecting maps.
+Locally it commutes with multiplication by each $p$-th power. Hence $u_{j+1}=\partial_{j}u_{j}$ continues to satisfy the annihilator condition.
+The operator raises the order of each existing pole by at most one and creates no other poles.
+At $P$ the increase is exactly one for positive orders less than $p$. For a parameter $z$ and a unit $v$, the leading term of the derivative of $vz^{-r}$ is $-rv\,\partial_{\mathrm{sym}}(z)z^{-r-1}$ in local frames.
+
+At each stage choose a fresh representation from Lemma~\ref{pole}, with divisor $E_{j}$. We check that this cannot remove the pole.
+On a common affine refinement, the differentiated representation and the fresh one at the next stage give cocycles differing by a regular coboundary.
+After adjusting by this regular cochain, the two sets of meromorphic sections differ by a single rational section of $G_{j+1}$.
+Its pole divisor is bounded by $2E_{j}+E_{j+1}$, since each prior positive order can at most double.
+This bound holds on $X$ since no codimension-one point was removed. But
+\begin{equation}\label{comparison}
+ H^{2}(2E_{j}+E_{j+1})<3p\ell\theta<k_{j+1}d
+\end{equation}
+by \eqref{margin}. A nonzero section with that bound would give an effective divisor of negative $H^{2}$-degree.
+The difference is therefore zero, even if the new cohomology class happens to vanish.
+As $2\theta\le1$, all orders up to $r+n$ are less than $p$.
+The final representation would have order $r+n>p\theta$ at $P$, contrary to \eqref{polebound}.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{curve}]
+The subscheme $C$ is Cohen--Macaulay since it is pure of dimension one.
+By local duality and flat Frobenius,
+\begin{equation}\label{dual}
+ \mathcal{E}xt^{2}_{X}(\OO_{X}/\mathcal{J},G_{0})
+ \simeq F_{p}^{*}\omega_{C}\otimes G_{0}.
+\end{equation}
+Here $\omega_{C}$ is viewed as a sheaf on $X$. Pullback of a locally free resolution commutes with dualising it, and $K_{X}$ is trivial.
+The left side is the dualizing module of the Cohen--Macaulay Frobenius inverse image, twisted by $G_{0}$, and is pure.
+It is the subsheaf annihilated by $\mathcal{J}$ in $\HH^{2}_{C}(G_{0})$. This follows by applying derived sheaf Hom from $\OO_{X}/\mathcal{J}$ to the complex of sections with support, since the local cohomology sheaves in lower degrees vanish.
+By \eqref{lift} and the support exact sequence, all its global sections lift from $H^{1}(U,G_{0})$. Lemma~\ref{vanishpole} and purity force these sections to vanish.
+
+For a sheaf supported in dimension one, $\ch_{2}$ is its one-cycle and $\int_{X}\ch_{3}$ its Euler characteristic, by Riemann--Roch with $c_{1}(X)=0$.
+For $\omega_{C}$ the cycle is $[C]$ by duality at the generic points and $\chi(\omega_{C})=-\chi(\OO_{C})$.
+Frobenius scales the codimension $i$ character by $p^{i}$. Thus the vanishing of sections and the support dimension give
+\begin{equation*}
+ 0\ge\chi(F_{p}^{*}\omega_{C}\otimes G_{0})
+ =-p^{3}\chi(\OO_{C})-p^{2}\lfloor pt\rfloor q .
+\end{equation*}
+Divide by $p^{3}$, let $p$ tend to infinity and then decrease $t$ to the threshold in \eqref{theta}. This gives \eqref{genusbound}.
+The proof uses no vanishing of the entire group $H^{1}(U,G_{0})$.
+\end{proof}
+
+\begin{remark}
+Bounds of Castelnuovo type such as \cite[Theorem~1.4]{zl} and \cite[Theorem~1.3]{dgrs} address large degrees under specific projective hypotheses.
+In \eqref{genusbound} the useful range will be $q^{3}<\ell/K_{*}^{2}$, with two intersecting curves allowed, and $H$ may contract a divisor.
+\end{remark}

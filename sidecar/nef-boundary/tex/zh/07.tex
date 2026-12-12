@@ -1,0 +1,121 @@
+\section{混合次数为零的 Weil 素除子}\label{zero}
+
+现在讨论目标未必为 $\Q$-factorial 时的 \eqref{weilgoal}。首要问题是一个素曲面在无理端点处的混合次数能否为零。
+
+\begin{theorem}[素除子的下降]\label{descendprime}
+设 $\pi:X\to Z$ 给出可达目标，$B$ 是 $Z$ 上的 nef 实类，满足
+\begin{equation}\label{strict}
+ B^{3}=0,\qquad B^{2}A>0,\qquad B\gamma>0
+\quad\text{对每条整曲线 }\gamma\subset Z ,
+\end{equation}
+其中 $A$ 是某个充沛类。若 Weil 素除子 $P$ 满足 $B^{2}P=0$，则 $P$ 为 $\Q$-Cartier。
+\end{theorem}
+
+\subsection{不假定正规性的伴随}
+
+在 $N^{1}(X)_{\R}$ 上考虑对称型 $\beta(L,M)=BLM$。
+由 Hodge 指标定理及充沛逼近，正指数至多为一。有 $\beta(B,B)=0$，且 $B$ 因 $\beta(B,A)>0$ 不在根空间中。
+因而型在 $B^{\perp_{\beta}}$ 上负半定。特别地，$BP_{X}^{2}\le0$。
+
+\begin{lemma}\label{adjunction}
+在定理~\ref{descendprime} 的假设下，存在实数 $\lambda$ 使得
+\begin{equation}\label{mixedzero}
+ BP_{X}^{2}=0,\qquad BP_{X}L=\lambda B^{2}L\quad(L\in N^{1}(X)_{\R}).
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+取 $P_{X}$ 的正规化 $\nu:N\to P_{X}$ 及解消 $\mu:S\to N$，记复合为 $g:S\to Z$，令 $D=g^{*}B$。
+曲面 $P_{X}$ 是光滑 $X$ 上的整 Cartier 除子，故为 Gorenstein 且 $\omega_{P_{X}}\simeq\OO_{P_{X}}(P_{X})$。
+对有限正规化应用对偶得
+\begin{equation*}
+ \nu_{*}\omega_{N}
+ \simeq\mathcal{H}om_{P_{X}}(\nu_{*}\OO_{N},\omega_{P_{X}})
+ \simeq\mathfrak{c}\otimes\omega_{P_{X}} .
+\end{equation*}
+这里 $\mathfrak{c}$ 是导子。事实上，到 $\OO_{P_{X}}$ 的同态由共同函数域中的乘法给出，要求该乘法将整闭包送回原环。
+导子在 $N$ 上的余维一部分给出有效除子 $\Delta$。故 $K_{N}+\Delta\sim\nu^{*}K_{P_{X}}$。
+先在包含所有余维一点的光滑开集上计算，再在 $S$ 上取闭包，得到
+\begin{equation*}
+ K_{S}\sim(\nu\mu)^{*}K_{P_{X}}-\widetilde{\Delta}+G,\qquad
+ K_{S}D=BP_{X}^{2}-D\widetilde{\Delta}\le BP_{X}^{2}.
+\end{equation*}
+除子 $G$ 为 $\mu$-例外，故其 $D$ 次数为零。这样避开了分别拉回 $K_{N}$ 和 $\Delta$ 的问题。
+
+下面证明 $K_{S}D\ge0$。依次收缩被 $g$ 收缩的光滑有理 $(-1)$ 曲线。
+每一步中 $g$ 都通过新的光滑曲面分解，因为像图到新曲面的投影是有限双有理态射。
+类 $D$ 从新曲面拉回，$K_{S}D$ 保持不变。由于 Picard 数下降，过程终止。对最后的曲面沿用原记号。
+每条被 $g$ 收缩的曲线 $R$ 都正交于平方为正的 $g^{*}A$，由指标定理有 $R^{2}<0$。
+若 $K_{S}R<0$，则伴随公式和 $p_{a}(R)\ge0$ 迫使 $K_{S}R=R^{2}=-1$ 且 $p_{a}(R)=0$，与构造矛盾。
+
+若 $K_{S}D<0$，则对充沛整类 $J$ 和小的 $\eta>0$ 有 $(K_{S}+\eta J)D<0$。
+由 nef 性及充沛逼近，将 $D$ 视为曲线类时，它属于闭有效锥。
+曲面锥定理 \cite[定理~3.2]{surf} 将其分解为一个与 $K_{S}+\eta J$ 配对非负的类及有限条 $K_{S}$ 负极端曲线的非负组合，且至少一个系数为正。
+由于 $D^{2}=B^{2}P=0$ 且 $D$ 为 nef，每条系数为正的曲线都与 $D$ 正交。由 \eqref{strict}，它被 $g$ 收缩，矛盾。
+因而 $0\le K_{S}D\le BP_{X}^{2}\le0$。在 $\beta$ 的负半定限制中，等号使 $P_{X}$ 与整个 $B^{\perp_{\beta}}$ 正交。即得 \eqref{mixedzero}。
+\end{proof}
+
+\subsection{处理曲线中心}
+
+先说明如何计算曲线中心 $\Gamma$ 上方的纤维次数。若例外素除子 $E$ 映满 $\Gamma$，则对 $X$ 上任一数值类 $L$ 有
+\begin{equation}\label{fibredegree}
+ BLE=(B\Gamma)\deg\bigl(L|_{E_{\eta_{\Gamma}}}\bigr).
+\end{equation}
+这是投影公式。整簇 $E$ 的几何泛纤维在特征零约化，各分支共轭，次数相同。因而由 \eqref{strict}，$BLE=0$ 迫使每个这样的分支上次数为零。
+对 $\Gamma$ 的某个稠密开集上方的所有纤维也成立。为此，先经函数域的有限扩张分开几何分支，将各分支取闭包并用泛平坦性和几何整性的开性。
+可对 $N^{1}(X)$ 的一组格基取共同开集，故对任意实线性组合也成立。
+曲线中心一般点上方的每条纤维曲线都这样出现，因为支配该中心的纤维曲线族扫出例外曲面。所涉及的例外集分支及其中心只有有限多个。
+
+对 $L=P_{X}$ 应用以上论证。由 $B^{2}E=0$ 和 \eqref{mixedzero} 得 $BP_{X}E=0$。
+因而从 $Z$ 去掉有限个点，就得到开集 $Z^{0}$，在其上方 $P_{X}$ 相对数值平凡。
+由相对无基点定理 \cite[第 3 章]{km}，某个倍数相对生成。事实上，在这里 $P_{X}$ 相对 nef，$K_{X}\sim0$，而相对大性对双有理映射自动成立。
+由数值平凡性与连通性，所得态射在每条纤维上为常值。它的像到正规簇 $Z^{0}$ 有限双有理，因而同构于 $Z^{0}$。
+于是该倍数下降。把线丛等式写成线性等价后推前，再消去同一个主除子，在这个开集上得到
+\begin{equation}\label{offpoints}
+ P|_{Z^{0}}\in\operatorname{Div}_{\mathrm{Cart}}(Z^{0})_{\Q},\qquad
+ P_{X}|_{\pi^{-1}(Z^{0})}=\pi^{*}(P|_{Z^{0}}).
+\end{equation}
+
+\subsection{两个相反符号的小模型}
+
+\begin{proof}[定理~\ref{descendprime} 证明的完成]
+取小射影双有理态射 $f_{\pm}:Y_{\pm}\to Z$，使 $\pm P$ 各自的严格变换 $P_{\pm}$ 相对充沛且为 $\Q$-Cartier。
+这里回顾 \cite[命题~2.14]{bdff} 的证明和 \cite{bchm} 给出的构造。
+对 klt 目标先取小的 $\Q$-因子化。对任一符号，给严格变换加上来自底的充分正的 Cartier 除子，使之 $\Q$-线性等价于有效除子。可取 Cartier 倍数后扭转其非零直像来实现。
+取充分小的正有理系数使所得对保持 klt。由小性，典范类相对平凡。
+伴随除子相对大，故其相对充沛模型存在，并使所选符号的严格变换相对充沛。
+所得模型在 $Z$ 上为小态射，因为取对数极小模型和充沛模型都不抽取除子，起初的模型也没有在 $Z$ 上例外的除子。
+由于 $P$ 在 $Z^{0}$ 上为 $\Q$-Cartier，相对充沛性与小性迫使两个模型在那里都是同构。
+
+取同时支配 $X,Y_{+},Y_{-}$ 的共同光滑射影解消 $w:W\to Z$。
+将 $P_{\pm}$ 拉回为 $W$ 上的 $U_{\pm}$。由 \eqref{offpoints}，它们与 $\pm P_{X}$ 的拉回之差只支撑在有限点的逆像上。
+与支撑在那里的循环相交时，来自底的因子贡献为零。因此由 \eqref{mixedzero} 和假设得
+\begin{equation*}
+ B^{2}U_{\pm}=BU_{\pm}^{2}=0.
+\end{equation*}
+
+下证 $U_{\pm}^{3}\le0$。反之，对立方为正的 $U$，当 $t>0$ 时有 $(B+tU)^{3}=t^{3}U^{3}>0$。
+在 $W$ 上固定光滑很充沛曲面 $T$。因 $U$ 相对 $w$ 为 nef，对充分小的有理数 $t>0$ 可用引理~\ref{restrict}。
+减去充分小的 $A$ 的正倍数，使立方保持为正且与 $B^{2}$ 的配对严格为负。保持 $tU$ 不动，将来自底的类扰动为附近的有理类。
+这样得到 $W$ 上的有理除子 $J$，满足
+\begin{equation*}
+ J^{3}>0,\qquad B^{2}J<0,\qquad
+J|_{T}\ \text{大而 nef}.
+\end{equation*}
+对充分大且可除的 $m$，\eqref{descent} 给出 $H^{1}(W,-mJ)=0$，从而 $H^{2}(W,K_{W}+mJ)=0$。
+由 Riemann--Roch 公式，$\chi(W,K_{W}+mJ)=m^{3}J^{3}/6+O(m^{2})>0$，必有截面。
+然而对充分大的 $m$ 有 $B^{2}(K_{W}+mJ)<0$，因 $B$ 为 nef，这对有效除子不可能。
+特别地，$P_{+}^{3}+P_{-}^{3}\le0$。这里没有对共同解消的典范丛作假设。
+
+令 $G$ 为 $Y_{+}\times_{Z}Y_{-}$ 主分支的正规化，记 $P_{+},P_{-}$ 在其上的拉回分别为 $U,V$。
+由外张量积及正规化的有限性，除子 $M=U+V$ 在 $Z$ 上相对充沛。它的推前为零。由负性引理 \cite[引理~3.39]{km}，$M\le0$。
+若 $G\to Z$ 不是同构，则由相对充沛性和 $Z$ 的正规性有 $M\ne0$。
+
+$-M$ 的每个素分支 $E$ 都映到 $Z\setminus Z^{0}$ 中的一点。
+两个小模型均为三维，纤维维数至多为一，故由投影公式有 $U^{2}E=V^{2}E=0$。
+因而由相对充沛性得 $2UVE=M^{2}E>0$。这就导致
+\begin{equation}\label{oppositesign}
+ P_{+}^{3}+P_{-}^{3}=M(U^{2}-UV+V^{2})=-MUV>0,
+\end{equation}
+这与两个立方均非正矛盾。故 $G\to Z$ 以及两个小模型都是同构。在其上 $P_{\pm}$ 均为有理 Cartier 除子，定理得证。
+\end{proof}

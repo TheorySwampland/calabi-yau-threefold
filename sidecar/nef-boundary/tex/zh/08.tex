@@ -1,0 +1,198 @@
+\section{所有素曲面的次数下界}\label{cubic}
+
+回到引理~\ref{approx} 的假设和记号。固定一端，按该引理选定符号后写作 $B=J+\alpha A$。
+
+\begin{lemma}[切片上的次数]\label{allweil}
+对 $Z$ 上的每个 Weil 素除子 $P$，有下列关于 $P$ 一致的估计。
+\begin{equation}\label{weilsharp}
+ (A^{2}P)(B^{2}P)\gtrsim1,\qquad ABP\gtrsim A^{2}P.
+\end{equation}
+因此在这一端有 $\ell(D_{i})\gtrsim t_{i}$，无须假设 $\Q$-factorial 性。
+\end{lemma}
+
+\subsection{域范数及其局限}
+
+令 $m=A^{2}P\in\Z_{>0}$ 及 $z=B^{2}P$。由定理~\ref{descendprime}，若 $z=0$ 则 $P$ 为 $\Q$-Cartier。
+由 \eqref{null} 后的观察它将充沛，这与 $B^{2}A>0$ 矛盾。故 $z>0$。
+当 $k$ 充分大时，固定一般光滑曲面 $S\in|k\pi^{*}A|$。光滑性由 Bertini 定理得到，连通性来自消没和对偶。
+因 $B^{2}A>0$，类 $B|_{S}$ 大而 nef。其零曲线均被 $\pi$ 收缩。
+用引理~\ref{restrict} 中的 Kodaira 分解论证，存在固定的 $\eta>0$ 使 $(B-\eta A)|_{S}$ 为 nef。
+将其与 $P_{X}|_{S}$ 相交。若 $P_{X}\ne S$，后者有效，若 $P_{X}=S$，后者为 nef。由此得到
+\begin{equation}\label{linearprime}
+ ABP\ge\eta m,\qquad
+ D_{i}^{2}P=t_{i}^{2}z+2t_{i}s_{i}ABP+s_{i}^{2}m
+ \gtrsim t_{i}^{2}z+m .
+\end{equation}
+
+整数 $AJP,J^{2}P$ 的绝对值为 $O(m)$。这是因为 $J$ 可写成两个 nef 类之差，且两者在 nef 序下都不超过 $A$ 的固定倍数。在 $P$ 上对两个 nef 类取交保留这样的不等式。
+故 $z=J^{2}P+2\alpha AJP+\alpha^{2}m$ 的代数共轭值的大小均为 $O(m)$。乘以固定正整数即可清分母成为代数整数。由非零范数得
+\begin{equation}\label{normfield}
+ z\gtrsim m^{1-[\Q(\alpha):\Q]} .
+\end{equation}
+在二次情形这已证明 \eqref{weilsharp}。
+在三次情形，只得到 $z\gtrsim m^{-2}$，从而 $D_{i}^{2}P\gtrsim t_{i}^{2/3}$，与 \eqref{pass} 中需要超过的量同阶。
+下面补出缺少的因子 $m$。在其余证明中假设 $[\Q(\alpha):\Q]=3$。
+
+\subsection{混合交型的根空间}
+
+在整个空间 $N^{1}(X)_{\R}$ 上令 $\beta(L,M)=BLM$，$K=\ker\beta$。
+由 $B,A$ 张成的平面上，这个型的行列式为 $-(B^{2}A)^{2}<0$。
+在平面的正交补中取 $K$ 的补空间 $V_{-}$，该型在 $V_{-}$ 上负定。固定欧氏范数，每个类唯一写成
+\begin{equation}\label{decompose}
+ D=\tau B+aA+u+v,\qquad u\in K,\quad v\in V_{-}.
+\end{equation}
+
+\begin{lemma}[有界的上同调误差]\label{error}
+固定 $M>1$。取充分小的 $\delta>0$。若 \eqref{decompose} 中的整类 $D$ 满足
+\begin{equation*}
+ \tau\longrightarrow+\infty,\qquad |a|\le1,\qquad
+ \norm{u}\le M,\qquad\norm{v}\le\delta,
+\end{equation*}
+则 $h^{2}(X,D)=O_{M}(1)$。对 $\delta$ 的上限可独立于 $M$ 选取。
+\end{lemma}
+
+\begin{proof}
+将 \eqref{linearprime} 中的曲面 $S$ 取得足够一般，使其上被收缩的曲线均为 \eqref{fibredegree} 中曲线中心一般点上方的纤维分支。只要在底上避开被排除的有限点，并在各中心的好开集内与之正常相交即可。
+对支配这种中心的每个例外素除子 $E$，有 $BuE=0$，故 $u$ 在每条这样的曲线上次数为零。在 $S$ 上它们只有有限条。
+取 $\delta$ 足够小，使 $v$ 在每条上的次数绝对值小于一。
+因 $D$ 为整类且 \eqref{decompose} 的前两项都是拉回，$D$ 在这些曲线上次数为零。
+归一化类 $D/\tau$ 趋于 $B$，故在 $S$ 上用 Kodaira 分解论证，对大的 $\tau$ 有 $D|_{S}$ 大而 nef。
+
+曲面 $S$ 为 nef，故由 \eqref{descent}，对每个 $j\ge0$，$h^{2}(X,D)=h^{1}(X,-D)$ 不超过 $h^{1}(X,-D-jS)$。这里不能直接使用 $S$ 的充沛性。
+平面 $\langle B,A\rangle=\langle J,A\rangle$ 有理。模去从 $A,J$ 拉回的两个线丛，上述范围内的线丛只占有限个陪集。
+事实上，减去两个基向量的整数倍后剩下的部分在实空间中有界。又由 \eqref{class} 和 Néron--Severi 定理，$\Pic(X)\to\Lambda_{X}$ 的核有限。
+因而可写 $\OO_{X}(-D)=L\otimes\pi^{*}L_{Z}$，其中 $L$ 属于依赖 $M$ 的固定有限集合。
+
+令 $N_{j}=L_{Z}(-jkA)$，$\mathcal{F}=\pi_{*}L$，后者为无挠层。由 Leray 和投影公式，最后一个上同调的维数至多为
+\begin{equation*}
+ h^{1}(Z,\mathcal{F}\otimes N_{j})+
+ h^{0}(Z,R^{1}\pi_{*}L\otimes N_{j}).
+\end{equation*}
+固定 $D$ 后取 $j\gg0$，第二项至多是 $R^{1}\pi_{*}L$ 的最大零维子层的长度。事实上，没有零维伴随点的凝聚层在充分负的充沛扭转后没有截面。
+可选一个作用单射的一般超平面，用它的任意高次幂乘到固定扭转上，所得截面子空间在固定的有限维空间中最终稳定。由超平面上的 Krull 交定理，交集的截面在其附近为零，而非零截面的支撑必为正维，必与该超平面相交，故交集为零。
+
+对第一项，将 $\mathcal{F}$ 嵌入其自反包 $\mathcal{F}^{**}$，商层的贡献由完全相同的办法控制。
+在 Gorenstein 三维簇 $Z$ 上，由局部对偶和深度至少为 $\min(2,\dim\OO_{Z,z})$，对 $i\ge2$ 有 $\mathcal{E}xt^{i}(\mathcal{F}^{**},\omega_{Z})=0$。
+现在用 Serre 对偶、局部到整体的 Ext 谱序列和正扭转的 Serre 消没，对 $j\gg0$ 得 $H^{1}(Z,\mathcal{F}^{**}\otimes N_{j})=0$。
+扭转的阈值可以依赖 $D$，两个长度却只依赖 $L$，从而得到所需的界。
+\end{proof}
+
+\begin{lemma}[根空间在切片上的交数]\label{radical}
+每个 $u\in K$ 都满足 $A^{2}u=0$。
+\end{lemma}
+
+\begin{proof}
+反设不然，令 $k_{0}=\dim K\ge1$。先固定小的 $\delta>0$，再取大的 $M$，最后令 $T$ 趋于无穷。以下对 $\delta$ 的小量要求均与 $M$ 无关。
+在 \eqref{decompose} 的坐标中考虑对称凸体
+\begin{equation}\label{box}
+ |\tau|\le T,\qquad |a|\le\delta/T,\qquad
+ \norm{u}\le M,\qquad \norm{v}\le\delta .
+\end{equation}
+其中至少有 $c_{\delta}M^{k_{0}}$ 个 $\Lambda_{X}$ 格点，这里 $c_{\delta}>0$ 与 $T,M$ 无关。
+事实上，将缩小一半的凸体平移，在基本域上对格点个数积分。某个平移中的点数至少为缩小后体积除以格的余体积。用其中格点分别减去其中同一个格点即可。
+
+其中满足 $B^{2}D=0$ 的点只有 $O(M^{k_{0}-1})$ 个。
+对这样的点，因 $\alpha$ 为三次无理数，关系 $J^{2}D+2\alpha AJD+\alpha^{2}A^{2}D=0$ 迫使每个整数系数均为零。
+于是由 $B^{2}D=BAD=0$ 得 $a=\tau=0$，且 $A^{2}u=-A^{2}v=O(\delta)$。
+按反设，$A^{2}$ 在 $K$ 上的限制非零，故只有 $k_{0}-1$ 个方向的尺度可随 $M$ 增长。
+以这些格点为中心取固定小半径的不交球，它们都放得进将此盒向外扩大固定距离所得的集合。这就给出对 $T$ 一致的计数。
+
+取充分大的 $M$，使每次总能选出一个 $B^{2}D\ne0$ 的格点，必要时换号使 $\tau\ge0$。
+当 $T\to\infty$ 时，所选各点必满足 $\tau\to\infty$。否则有界子列中 $a$ 只能取有限个非零值，与 \eqref{box} 矛盾。
+利用正交分解展开三次式，得到
+\begin{align*}
+ D^{3}&=3\tau^{2}a B^{2}A+3\tau(a^{2}BA^{2}+Bv^{2})+(aA+u+v)^{3},\\
+ |D^{3}|&\le C_{1}\delta\tau+O_{M}(1).
+\end{align*}
+本证明中的 $C_{j}$ 对 $0<\delta\le1$ 均与 $M,\delta$ 无关。
+在 $X$ 上用 Riemann--Roch 公式及引理~\ref{error} 得
+\begin{equation}\label{many}
+ h^{0}(X,D)\ge\chi(X,D)-h^{2}(X,D)
+ \ge\bigl(c(B)/12-C_{2}\delta\bigr)\tau-O_{M}(1).
+\end{equation}
+这里线性项用到整个空间上的 $c_{2}(X)D=\tau c(B)+O_{M}(1)$。
+
+为从上方估计同一维数，令 $N=\tau B+(\delta/\tau)A$，这是大而 nef 的实类。
+利用 $B^{2}u=B^{2}v=BAu=BAv=0$ 和 $|a|\le\delta/T$ 直接展开，得到
+\begin{equation*}
+ N^{3}\asymp\delta\tau,\qquad N^{2}D\le C_{3}\delta\tau+O_{M}(\delta).
+\end{equation*}
+当 $\delta$ 足够小且 $\tau$ 足够大时，由 \eqref{many}，该线性系的像维数为正。
+在消解上以 $R$ 表示其自由移动部分，省略拉回符号。则 $N^{2}R\le N^{2}D$。由 Khovanskii--Teissier 不等式 \cite[第 1.6 节]{laz}，
+\begin{equation}\label{uppermixed}
+ N^{2}R\le C_{4}\delta\tau,\qquad
+ NR^{2}\le\frac{(N^{2}R)^{2}}{N^{3}}\le C_{5}\delta\tau,\qquad
+ R^{3}\le\frac{(N^{2}R)^{3}}{(N^{3})^{2}}\le C_{6}\delta\tau .
+\end{equation}
+
+记像的维数和次数为 $r$ 与 $e$，则 $e\ge h^{0}(X,D)-r$。
+一般纤维有分支与消解到 $Z$ 的同构开集相交。在像上截取 $r$ 个一般超平面，即可对所得 $e$ 条纤维逐一使用如下估计。
+\begin{enumerate}
+\item 若 $r=3$，则 $e\le R^{3}\le C_{6}\delta\tau$。
+\item 若 $r=2$，所选分支映至 $Z$ 上的曲线 $\gamma$。
+由 \eqref{gap}，因 $A\gamma$ 为正整数，$B\gamma=J\gamma+\alpha A\gamma\gtrsim1/(A\gamma)$。
+故 $N\gamma\gtrsim\tau/(A\gamma)+(\delta/\tau)A\gamma\gtrsim\sqrt{\delta}$，由 $NR^{2}$ 得 $e\le C_{7}\sqrt{\delta}\,\tau$。
+\item 若 $r=1$，该分支映至 $Z$ 上的素除子 $P$。由 \eqref{linearprime} 和三次情形较弱的估计 \eqref{normfield}，
+\begin{equation*}
+ N^{2}P\gtrsim \tau^{2}/m^{2}+\delta m\gtrsim\delta^{2/3}\tau^{2/3}.
+\end{equation*}
+由 $N^{2}R$ 得 $e\le C_{8}\delta^{1/3}\tau^{1/3}$。
+\end{enumerate}
+在开始时选取 $\delta$ 使 $C_{2}\delta+\max(C_{6}\delta,C_{7}\sqrt{\delta})<c(B)/12$。
+随后固定 $M$，当 $\tau$ 充分大时三种情形都与 \eqref{many} 矛盾。引理得证。
+\end{proof}
+
+\subsection{回到整格}
+
+\begin{proof}[引理~\ref{allweil} 证明的完成]
+反设存在一列素除子使 $mz\to0$。由 \eqref{normfield}，$m\to\infty$。
+由 \eqref{approximants} 的相邻比值有界性，能为每个素除子选取 $t_{i}\asymp\sqrt{m/z}$。
+由于 $ABP=O(m)$，由 \eqref{linearprime} 的展开得 $D_{i}^{2}P=O(m)$。
+
+取引理~\ref{rr} 的 $k=m_{0}$ 以及一般成员 $S_{i}\in|k\pi^{*}D_{i}|$。交 $S_{i}\cap P_{X}$ 是整曲线。
+事实上，$P_{X}\to P$ 双有理，正维纤维只位于有限个点的上方。由 Bertini 定理，$P$ 的一般很充沛截面为整且避开这些点。
+其拉回没有额外分支，又因一般截面遇到同构开集而泛约化。
+它在光滑三维簇中是纯维完全交，故处处约化。由伴随及算术属非负，
+\begin{equation*}
+ kD_{i}P_{X}^{2}+k^{2}D_{i}^{2}P\ge-2 .
+\end{equation*}
+对 $A$ 的拉回用充沛逼近和 Hodge 指标不等式得 $AP_{X}^{2}\le m^{2}/A^{3}$。从而
+\begin{equation}\label{normalbound}
+ BP_{X}^{2}\ge -C\left(\frac{m}{t_{i}}+\frac{m^{2}}{t_{i}^{2}}\right)
+ \ge -C'\bigl(\sqrt{mz}+mz\bigr)=-o(1).
+\end{equation}
+
+按 \eqref{decompose} 分解 $P_{X}$。分别与 $B^{2}$ 和 $BA$ 配对得
+\begin{equation*}
+ a=\frac{z}{B^{2}A},\qquad
+ \tau=\frac{ABP-aBA^{2}}{B^{2}A}=O(m).
+\end{equation*}
+由 \eqref{normalbound}，
+\begin{equation*}
+ 0\le -Bv^{2}\le 2\tau a B^{2}A+a^{2}BA^{2}+o(1)=o(1).
+\end{equation*}
+由负定性可知 $v=o(1)$。对任一类 $U$ 记
+\begin{equation*}
+ w_{U}=(A^{2}U,AJU,J^{2}U)\in\R^{3}.
+\end{equation*}
+由引理~\ref{radical} 和 $BAu=B^{2}u=0$ 得 $w_{u}=0$。故
+\begin{equation}\label{lattice}
+ w_{P_{X}}=\tau w_{B}+a w_{A}+o(1),\qquad
+ \langle w_{B},w_{A}\rangle=\langle w_{J},w_{A}\rangle .
+\end{equation}
+
+这是一个固定的有理平面。为见线性无关性，若前两坐标的行列式为零，则 $Y=J-(A^{2}J/A^{3})A$ 满足 $A^{2}Y=AY^{2}=0$。
+此时 $F(Y+tA)=F(Y)+t^{3}F(A)$ 只有一个不同的实根，而将 $J$ 的系数归一为一后，扇形两端给出两个不同的根。
+将 $w_{P_{X}}$ 代入平面的一条整系数法方程。由 \eqref{lattice}，结果为一个趋于零的整数。因此最终有
+\begin{equation*}
+ w_{P_{X}}=xw_{A}+yw_{J},\qquad |x|+|y|=O(m),
+ \qquad x,y\in d_{0}^{-1}\Z ,
+\end{equation*}
+其中 $d_{0}$ 是固定非零行列式的绝对值。大小估计来自 \eqref{normfield} 之前的坐标界。
+施加与 $B^{2}$ 相应的泛函，利用 $B^{3}=0$ 得
+\begin{equation*}
+ z=B^{2}(xA+yJ)=(B^{2}A)(x-\alpha y)\gtrsim m^{-1}.
+\end{equation*}
+当 $y\ne0$ 时，这是用 $d_{0}$ 清分母后的 \eqref{gap}。当 $y=0$ 时，只需用 $z>0$ 和固定分母。
+这与 $mz\to0$ 矛盾，证得 \eqref{weilsharp}。无论域次数为二还是三，\eqref{linearprime} 现在都给出 $D_{i}^{2}P\gtrsim t_{i}^{2}/m+m\gtrsim t_{i}$。取最小值即得引理。
+\end{proof}

@@ -1,0 +1,85 @@
+\section{给定模型上的边界类}\label{intro}
+
+充沛整除子的充分高次倍数给出射影嵌入。若想寻找降低维数或 Picard 数的态射，一种办法是将除子类移到 nef 锥的边界。
+在讨论半丰沛性之前，先有一个算术困难。例如，$\R^{2}$ 中的锥 $x\ge\sqrt{2}|y|$ 的两条边都不含非零有理向量。
+对 Calabi--Yau 三维簇的整个 nef 锥，这种现象能否发生？
+
+在 $\C$ 上工作。记 $\mathcal{X}$ 为满足下列条件的光滑连通射影三维簇 $X$ 所组成的类。
+\begin{equation}\label{class}
+ K_{X}\simeq\OO_{X},\qquad H^{1}(X,\OO_{X})=H^{2}(X,\OO_{X})=0.
+\end{equation}
+不对基本群加限制。对正规射影簇 $Z$，记 $\Lambda_{Z}$ 为 Cartier 除子模数值等价所得的格。
+令 $N^{1}(Z)_{k}=\Lambda_{Z}\otimes_{\Z}k$，其中 $k=\Q,\R$，并记 $\rho(Z)=\rk\Lambda_{Z}$。边界均在整个实 Cartier 空间中取。
+
+\begin{theorem}[光滑情形的边界]\label{smooth}
+若 $X\in\mathcal{X}$ 且 $\rho(X)>1$，则
+\begin{equation*}
+ \bigl(\partial\Nef(X)\cap N^{1}(X)_{\Q}\bigr)\setminus\{0\}\ne\varnothing.
+\end{equation*}
+\end{theorem}
+
+特别地，在 $X$ 本身就能取到数值非零、nef 而非充沛的线丛。无须预先指定这个类。
+定理没有断言所得类生成极射线或立方为零，也没有断言每条边界射线都有理。
+
+\begin{definition}[可达终点]\label{endpoint}
+设 $X\in\mathcal{X}$。若 $Z$ 为具有典范奇点的正规射影 Gorenstein 三维簇，$K_{Z}\sim 0$，且给定保典双有理态射 $\pi:X\to Z$，则称 $Z$ 从 $X$ \emph{可达}。
+保典（crepant）指对相容选取的典范除子有 $K_{X}=\pi^{*}K_{Z}$。允许取恒等态射。
+若再满足
+\begin{equation}\label{stop}
+ \Nef(Z)\cap N^{1}(Z)_{\Q}\ \subseteq\ \Amp(Z)\cup\{0\},
+\end{equation}
+则称为\emph{终点}。其中 $\Nef(Z)$ 为闭的 nef 锥，$\Amp(Z)$ 为其内部。这个条件只涉及 Cartier 数值类，允许 $Z$ 不是 $\Q$-factorial。
+\end{definition}
+
+\begin{theorem}[可达终点]\label{main}
+对任意可达终点 $\pi:X\to Z$，恰有以下一种情形发生。
+\begin{enumerate}
+\item $\rho(Z)=1$。
+\item 所给态射同构于 \cite[定理~(3.4)]{os} 中 Klein 商的唯一保典解消 $X_{7}\to Z_{7}$。此时 $\rho(Z_{7})=3$ 且 $\rho(X_{7})=24$。
+\end{enumerate}
+特别地，若泛函
+\begin{equation}\label{functional}
+ c(D)=c_{2}(X)\cdot\pi^{*}D,\qquad D\in N^{1}(Z)_{\R},
+\end{equation}
+不恒为零，则只能是第一种情形。两种情形都有实例。
+\end{theorem}
+
+终点允许有非终端的典范奇点。可达性要求态射从指定的光滑三维簇出发。将来源作 flop 后得到的保典对应不足以满足这个条件。
+由 Lefschetz 超平面定理，$\PP^{4}$ 中的光滑五次超曲面给出第一种实例。第~\ref{quotient} 节将直接验证第二种实例满足 \eqref{stop}。
+
+\subsection{与已有工作的关系}
+
+当 $\rho(X)>13$ 时，Heath-Brown 和 Wilson \cite[定理与注~(2)]{hbw} 在光滑模型上给出更强的结论，即存在降低 Picard 数的双有理态射。拉回充沛除子已能得到一个大且有理的 nef 边界类。
+Nikulin 和 Shokurov \cite[定理~0.1]{nik} 研究的是 $\rho(X)>40$ 时的另一种二择一结论，即存在小极射线或立方为零的实 nef 类。后一种情形未断言该类有理。
+在秩二时，Lazić 和 Peternell \cite[命题~3.3 与定理~1.4]{lp} 给出奇维时数值自同构群的有限性，并在双有理自同构群无限时证明锥猜想。此时有效 nef 锥的闭包是有限个有理多面锥的并，故边界射线有理。
+当双有理自同构群有限时，该文的弱基本域在定义上无需是有理多面锥。定理~\ref{smooth} 没有群论假设，在秩二时只要求一条有理边界射线。
+
+已有一些关于有理曲线的结果从边界除子出发。Diverio 和 Ferretti \cite[定理~1.2]{df}、Liu 和 Svaldi \cite[定理~1.5]{ls} 在已有非平凡 nef 非充沛除子的前提下，分别结合拓扑条件研究有理曲线。
+例如在 \cite{ls} 的单连通情形，只要 $\rho(X)>1$，定理~\ref{smooth} 就提供了该文所需的除子。
+若再有 $c_{3}(X)\ne 0$ 或 $b_{2}(X)\notin\{2,3,4\}$，由该文的定理即得有理曲线。
+这里 $b_{2}(X)=\rho(X)$ 来自 \eqref{class} 和 Lefschetz 的 $(1,1)$ 类定理。这一应用保留单连通假设。阿贝尔簇的自由商上没有有理曲线。
+
+Xu \cite[命题~C.2]{xu} 从秩至少 $19$ 且没有亏格一纤维化的三维簇出发，给出到 Cartier 秩 $18$ 的收缩。
+该文定理~1.3 在所有光滑射影 flop 模型都无纤维化且带标记的室只有有限多个时控制 Picard 数。
+定理~\ref{main} 研究满足 \eqref{stop} 的最后一个目标，不假设室数有限。
+$c=0$ 的情形来自 Oguiso 和 Sakurai 的分类 \cite{os}。本文的主要一步是排除高秩下的 $c\ne 0$。
+
+另一篇研究 Hodge 数的稿件 \cite{companion} 也考虑同一光滑类。
+本文不使用其中提出的统一界，也不使用其中以所有光滑射影 flop 模型均无纤维化为前提的局部正性定理。
+两文均受 OpenAI \cite[第 4 节]{diag} 的对角线思想启发。这里用显式行列式的首项控制曲面上的陈数。本文不主张 Hodge 数上界。
+
+\subsection{为何要使用切片的两端}
+
+假设 \eqref{stop}、$\rho(Z)>1$ 且 $c\ne 0$。用一个通过充沛整类 $A$ 的有理平面截 nef 锥。
+对每条边界射线的代表 $B$，构造充沛 Cartier 类 $D_{i}=t_{i}B+O(t_{i}^{-1})$，其中 $t_{i}\to\infty$。在子列上需要如下估计。
+\begin{equation}\label{plan}
+ D_{i}^{3}\asymp c(D_{i})\asymp t_{i},\qquad
+ \min_{P}D_{i}^{2}P\gtrsim t_{i},\qquad
+ \eps(D_{i};x)\gtrsim t_{i}^{1/3}.
+\end{equation}
+最小值遍取 $Z$ 上的 Weil 素除子，$x$ 为很一般点。第~\ref{slice} 节给出第一项比较，并在 $\Q$-factorial 情形证明第二项。
+第~\ref{zero}、\ref{cubic} 节处理一般情形的第二项。将第~\ref{genus} 节的属界用于相邻两个极化，便在第~\ref{positive} 节得到最后一项。
+
+第~\ref{jet}、\ref{surface} 节把 \eqref{plan} 转化为上界 $\cc(T_{Z})D_{i}\le C t_{i}^{1/3}$。
+在光滑恒等态射的情形，这已经与第一项比较矛盾。一般而言，轨形陈类 $\cc(T_{Z})$ 可以与 $c$ 不同。
+合用两端得到 $\cc(T_{Z})A=0$，从而可以应用 Lu 和 Taji 的均匀化定理。第~\ref{quotient} 节分析有限群作用。只有第~\ref{reduction} 节关于变形有限性的应用调用数值半丰沛性假设。

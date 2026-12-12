@@ -1,0 +1,108 @@
+\section{Uniformisation and the Klein quotient}\label{quotient}
+
+\subsection{Using both ends}
+
+Suppose $\pi:X\to Z$ is a reachable endpoint with $\rho(Z)>1$ and $c\ne0$.
+Take the plane of Lemma~\ref{approx} and denote its two nef ends by $B_{1},B_{2}$.
+At each end separately, Lemmas~\ref{allweil} and~\ref{adjacent} give \eqref{plan} along an infinite subsequence.
+As in \eqref{pass}, use $h=D_{i}$ and $s=\delta t_{i}^{1/3}/2$ in Theorem~\ref{chern}. Since $\cc(T_{Z})$ is linear, we obtain for each end $B$,
+\begin{equation*}
+ \cc(T_{Z})D_{i}\le C_{1}t_{i}^{1/3},\qquad
+ \cc(T_{Z})B=\lim_{i\to\infty}t_{i}^{-1}\cc(T_{Z})D_{i}\le0 .
+\end{equation*}
+The ample class $A$ is a positive linear combination of $B_{1},B_{2}$. Thus $\cc(T_{Z})A\le0$.
+
+For the reverse inequality, $T_{Z}$ is slope semistable with respect to $A$.
+Indeed, given a saturated subsheaf, transfer its generic subspace to $T_{X}$ over the common function field and take its saturation there.
+Its first Chern number against $(\pi^{*}A)^{2}$ equals the original one against $A^{2}$. The determinants agree on the isomorphism locus and exceptional divisors contribute zero by projection.
+The lifted slope is nonpositive by semistability for ample polarizations on $X$ and passage to the nef limit $\pi^{*}A$.
+Both tangent sheaves have trivial determinant, proving the assertion.
+
+Apply the rational Bogomolov--Gieseker inequality \cite[\S 2.B.4, (2.3.2)]{lt} with polarization $(A,A)$.
+The normalization is given by restriction to a general high-degree surface and division by the covering degree as in \eqref{cover}.
+Hence
+\begin{equation}\label{orbzero}
+ \cc(T_{Z})A=0 .
+\end{equation}
+By Lu--Taji \cite[Theorem~1.2]{lt}, the normal projective klt threefold $Z$ with $K_{Z}\equiv0$ and \eqref{orbzero} is $T/G$, for an abelian threefold $T$ and a finite group $G$ acting freely in codimension one.
+Their theorem requires vanishing against one ample class in dimension three.
+At this stage the quotient could still have singular curves. Thus \eqref{orbzero} cannot yet be substituted into \eqref{functional}.
+
+\subsection{Fixed curves of affine automorphisms}
+
+\begin{lemma}\label{noaxis}
+Let $Z=T/G$ be such a quotient. If $\rho(Z)>1$ and \eqref{stop} holds, the action is free outside a finite set.
+\end{lemma}
+
+\begin{proof}
+Write each $g\in G$ as a translation composed with a group automorphism $r(g)$.
+There is no nonzero proper abelian subvariety $T_{0}\subset T$ invariant under $r(G)$.
+Otherwise pull back an ample line bundle from $T/T_{0}$ to a line bundle $L$ and take $\bigotimes_{g\in G}g^{*}L$, using the full affine automorphisms.
+The product has a natural linearization by permutation. It is nef and numerically nonzero, and has degree zero on curves in $T_{0}$ because their images lie in translates of $T_{0}$.
+Its $|G|$-th power descends by the finite quotient criterion \cite[Lemma~3.8]{kumar}, since all stabilizers act trivially on its fibres.
+In this finite case one can see descent on an affine inverse image by prescribing compatible nonzero values on one orbit and averaging a lifting section. This gives an invariant frame over a neighbourhood of the orbit. Invariant transition functions descend.
+Nefness and ampleness are detected by finite surjective pullback. We have contradicted \eqref{stop}.
+
+Suppose a nonidentity $g$ has a one-dimensional fixed component. Its fixed set is a translate of $\ker(1-r(g))$. The chosen component is a translate of the identity component $E_{0}=\ker(1-r(g))^{0}$, an elliptic curve.
+The images of $E_{0}$ under the linear parts generate $T$ by the preceding paragraph.
+Successively choose a member outside the sum already obtained. Each step raises the dimension by one, so addition gives an isogeny $E_{0}^{3}\to T$.
+
+The field $K=\End^{0}(E_{0})$ is $\Q$ or imaginary quadratic. Superscript zero on a Hom group denotes tensoring with $\Q$.
+The $K[G]$-module $V=\Hom^{0}(E_{0},T)\simeq K^{3}$ is irreducible.
+Indeed a nonzero invariant subspace of dimension $d<3$ would give an invariant abelian subvariety of dimension $d$ by summing the images of a basis after clearing denominators. Its dimension follows from the rank of the corresponding matrix over $K$ under the isogeny.
+
+By Schur's lemma $\mathcal{D}=\End_{K[G]}(V)$ is a division algebra. Since $V$ is a left vector space over it, $\dim_{K}\mathcal{D}$ divides three.
+If the dimension is three, any nonscalar element generates a field of degree dividing three and greater than one. Hence $\mathcal{D}$ is itself a cubic field extension of $K$.
+Each $r(g)$ then acts linearly on a one-dimensional $\mathcal{D}$-space. The inclusion of $E_{0}$ gives a nonzero fixed vector, so the chosen $r(g)$ is the identity on $V$ and thus on $T$.
+A translation with a fixed point is the identity, a contradiction.
+
+If $\mathcal{D}=K$, use a polarization invariant under the linear parts.
+The Rosati correspondence \cite[Proposition~14.2]{av} identifies $\NS(T)_{\Q}$ with the symmetric part of $\End^{0}(T)=\End_{K}(V)$, equivariantly for conjugation by the linear parts. Translations act trivially on numerical classes.
+The invariant part is therefore the symmetric part of $\mathcal{D}$. A positive involution on $\Q$ is the identity and on an imaginary quadratic field it is complex conjugation. Thus the dimension over $\Q$ is one.
+Finite pullback embeds $N^{1}(Z)_{\Q}$ into this invariant space, a contradiction.
+No one-dimensional fixed component occurs and freeness in codimension one excludes fixed divisors. This proves the lemma.
+\end{proof}
+
+\begin{proof}[Exclusion of the case $c\ne0$ in Theorem~\ref{main} when $\rho(Z)>1$]
+By Lemma~\ref{noaxis} the quotient map is étale over the complement of finitely many points, and that open set is smooth.
+Over the smooth locus $\pi$ is an isomorphism. Indeed its Jacobian has no divisorial zeros by crepancy, hence no zeros there. A proper étale birational map is an isomorphism.
+A general surface in a sufficiently high multiple of $A$ avoids the excluded points.
+On it, the tangent bundle of the ambient smooth locus becomes trivial under the finite étale cover from $T$. Its second Chern number is therefore zero by projection, and equals the corresponding multiple of $c(A)$.
+Thus $c(A)=0$. A linear functional nonnegative on a cone and zero at an interior point vanishes identically, by perturbing the point in either direction.
+This contradicts $c\ne0$.
+\end{proof}
+
+\subsection{The zero functional and the exceptional morphism}
+
+\begin{proof}[Completion of the proof of Theorem~\ref{main}]
+It remains to take $\rho(Z)>1$ and $c=0$. For an ample integral $A$ the line bundle $\pi^{*}A$ is semiample with $c_{2}(X)\pi^{*}A=0$.
+Thus $\pi$ is a birational $c_{2}$-contraction in the sense of Oguiso--Sakurai. Their hypotheses allow \eqref{class} without simple connectedness.
+If it is an isomorphism, \cite[Theorems~(3.3) and~(0.1)]{os} contradicts \eqref{stop} as in the smooth proof.
+For a nonisomorphism, \cite[Theorem~(3.4)]{os} lists four possible targets, denoted here by $Z_{7},Z_{3},Z_{3,1},Z_{3,2}$, of respective ranks $3,9,3,1$.
+
+The scalar cubic quotient $Z_{3}$ of the cube of the elliptic curve of period $\zeta_{3}$ projects to the quotient of any factor by the scalar action, giving a nonzero rational nef boundary.
+The nef cone of $Z_{3,1}$ is rational simplicial by \cite[Lemma~(4.3)]{os}. The last target has rank one.
+This leaves the Klein quotient $Z_{7}$ and its unique crepant resolution, with the ranks in Theorem~\ref{main}.
+The correction of the type K group list in \cite[\S 3.1]{hk} concerns \cite[Lemma~(2.29)]{os}. We use the type A statement and the birational list above.
+\end{proof}
+
+To verify that the exception really satisfies \eqref{stop}, take the Klein quartic $C$ with the indicated order-seven action, and write $A_{7}$ for its Jacobian.
+\begin{align*}
+ C&=\{x_{0}x_{1}^{3}+x_{1}x_{2}^{3}+x_{2}x_{0}^{3}=0\}\subset\PP^{2},\\
+ [x_{0}:x_{1}:x_{2}]&\longmapsto
+ [\zeta_{7}x_{0}:\zeta_{7}^{2}x_{1}:\zeta_{7}^{4}x_{2}],\qquad
+ A_{7}=J(C),\qquad Z_{7}=A_{7}/\langle g_{7}\rangle .
+\end{align*}
+Here $\zeta_{n}$ denotes a primitive $n$-th root of unity and $g_{7}$ is the induced automorphism. The action is nontrivial on $H_{1}(A_{7},\Q)$, for instance by the canonical plane embedding of the quartic and the identification of its differentials with those of its Jacobian.
+The characteristic polynomial must contain the seventh cyclotomic polynomial. Its degree already equals six, so the representation is rationally irreducible.
+A nonzero nef nonample integral class on $Z_{7}$ would pull back to such a class on $A_{7}$. Its invariant real $(1,1)$-form is semipositive by approximation with ample classes and translation averaging. It is nonzero and degenerate, since a positive form would give ampleness.
+Its radical in the real first homology is therefore a proper nonzero subspace invariant under $g_{7}$. The alternating form on the lattice is integral, so this subspace is rational, contradicting irreducibility.
+This proves the assertion without numerical semiampleness. Compare \cite[Lemma~(4.2)]{os}.
+
+There is also a convenient explicit degree. Translate the theta divisor from $\Pic^{2}(C)$ to $A_{7}$ by subtracting $2p$ for $p=[1:0:0]$.
+The divisor is invariant because $p$ is fixed. Its line bundle $L$ has the natural linearization, and $L^{\otimes7}$ descends to an ample line bundle $D_{7}$ on the quotient by the same stabilizer criterion as before.
+Since $L$ is a principal polarization, $L^{3}=3!$. The quotient map has degree seven, whence
+\begin{equation}\label{kleindegree}
+ D_{7}^{3}=\frac{7^{3}\cdot 3!}{7}=294.
+\end{equation}
+Only existence of a fixed degree will be used. No minimality is claimed.
