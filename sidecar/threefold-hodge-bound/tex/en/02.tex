@@ -4,10 +4,10 @@ Assume that $X$ is nonfibred. We call a linear system movable if it has no fixed
 We first show that if an integral divisor $M$ has $|M|$ movable and of positive dimension, then $M$ becomes big and nef on a smooth projective flop model.
 
 Choose an effective representative of $M$ and a rational $\eta>0$ small enough that $(X,\eta M)$ is klt.
-Run the threefold minimal model program for this pair.
+If $M$ is not nef, the cone and contraction theorems for this pair \cite[Chapter~3]{km} give a negative extremal contraction.
 Curves in a negative extremal ray have negative $M$-degree and hence lie in every member of $|M|$.
 This excludes a contraction of fibre type, since its contracted curves cover the variety, and a divisorial contraction, since they would cover a fixed prime.
-A small step preserves all spaces of sections under strict transform, since the conditions on poles are unchanged in codimension one.
+The remaining contraction is small. Its flip for the pair preserves all spaces of sections under strict transform, since the conditions on poles are unchanged in codimension one.
 The volume form still has divisor zero on the contraction target and on the next model.
 Thus the steps are $M$-flops. They preserve smoothness and terminate by \cite[Theorems 2.4 and 3.5]{flops}.
 These observations apply inductively because the strict transform remains movable.
@@ -167,7 +167,7 @@ Set $m=\lfloor V/(Nt^{2})\rfloor+1$. Then
  P^{2}(\pi^{*}L-mE)=V-Nmt^{2}<0.
 \end{equation*}
 A nef square is nonnegative on effective divisors. Thus no nonzero section of $L$ vanishes to order at least $m$ at all these points.
-Riemann--Roch, Kawamata--Viehweg vanishing and injectivity of jet evaluation give
+Riemann--Roch, Kawamata--Viehweg vanishing \cite[Theorem~1.2]{kv} and injectivity of jet evaluation give
 \begin{equation*}
  \frac{V}{6}+\frac{c_{2}(X)L}{12}=h^{0}(X,L)\le N\binom{m+2}{3}.
 \end{equation*}

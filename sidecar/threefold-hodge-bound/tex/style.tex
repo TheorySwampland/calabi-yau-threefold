@@ -46,6 +46,8 @@
 \fi
 \IfFileExists{yurie-thm.sty}{\usepackage{yurie-thm}}{%
   \usepackage{amsthm}
+  \newtheoremstyle{paperclaim}{\parskip}{\parskip}{\itshape}{}{\bfseries}{.}{ }{}
+  \theoremstyle{paperclaim}
   \newtheorem{definition}{Definition}[section]
   \newtheorem{lemma}[definition]{Lemma}
   \newtheorem{theorem}[definition]{Theorem}

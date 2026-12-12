@@ -5,6 +5,7 @@ from argparse import ArgumentParser
 from collections import Counter
 from hashlib import sha256
 from pathlib import Path
+from zipfile import ZipFile, ZipInfo
 import os
 import re
 import shutil
@@ -26,6 +27,11 @@ INLINE = re.compile(r"\$([^$]+)\$")
 SPACE = re.compile(r"\s+")
 PRIVATE = re.compile(r"(?:file:/{2}|mailto:|/(?:Users|home|private|Volumes)/[^/\s]+/|"
                      r"[A-Za-z]:\\(?:Users|Documents)\\|[\w.+-]+@[\w.-]+\.\w+)", re.I)
+REPOSITORY = re.compile(r"https?://github\.com/([^\s)}]+)", re.I)
+PUBLIC_SOURCE = re.compile(
+    r"(?:openai/math|anthropics/formal-math|google-deepmind/formal-papers)/"
+    r"(?:tree|blob)/[0-9a-f]{40}/.+"
+)
 WARNING = re.compile(
     r"Warning:|Overfull \\[hv]box|Underfull \\[hv]box|Missing character|"
     r"Undefined control sequence|^! |multiply defined|undefined (?:citations|references)|"
@@ -44,6 +50,12 @@ def read(path):
 
 def digest(path):
     return sha256(path.read_bytes()).hexdigest()
+
+
+def check_links(text, name):
+    # Limit repository citations to the versioned public sources of this edition.
+    for target in REPOSITORY.findall(text):
+        require(PUBLIC_SOURCE.fullmatch(target), f"Inspect repository reference in {name}")
 
 
 def manifest():
@@ -69,7 +81,9 @@ def manifest():
     require(read(PDF / "SHA256SUMS").splitlines() == sums, "PDF checksums differ")
     for name in accepted:
         if name.endswith((".md", ".tex")):
-            require(not PRIVATE.search(read(ROOT / name)), f"Check personal or local data in {name}")
+            content = read(ROOT / name)
+            require(not PRIVATE.search(content), f"Check personal or local data in {name}")
+            check_links(content, name)
         if name.endswith(".md"):
             for link in re.findall(r"\]\(([^)]+)\)", read(ROOT / name)):
                 if link.startswith(("https://", "#")):
@@ -105,7 +119,7 @@ def parallel():
         "reference": r"\\(?:eq)?ref\{([^}]+)\}",
         "citation": r"\\cite(?:\[[^]]*\])?\{([^}]+)\}",
         "structure": r"\\(begin|end)\{([^}]+)\}",
-        "link": r"\\source(Atlas|Diagonal|Iitaka|Paper)(?:\{([\w\-./]+)\})?",
+        "link": r"\\source(Diagonal|Iitaka|Paper)(?:\{([\w\-./]+)\})?",
     }
     for chapter in CHAPTERS:
         texts = [read(TEX / lang / f"{chapter}.tex") for lang in ("en", "zh")]
@@ -184,12 +198,21 @@ def check_pdf(folder):
         links = poppler("pdfinfo", "-url", str(file))
         require(not PRIVATE.search(info + text + links), f"Inspect local or personal data in {job}")
         require("??" not in text and "\ufffd" not in text, f"Unresolved text in {job}")
-        for word in ("OpenAI", "候选证明" if job.endswith("zh") else "Proposed proof"):
+        check_links(links, job)
+        for word in ("OpenAI", "a722fedb", "候选证明" if job.endswith("zh") else "Proposed proof"):
             require(word in text, f"Missing status or attribution in {job}")
         urls = {line.split()[-1] for line in links.splitlines()[1:] if line.strip()}
         require(urls and all(url.startswith("https://") for url in urls), f"Inspect links in {job}")
         kind = job.split("-")[0]
         require(urls == paired.setdefault(kind, urls), f"Different reference links in {job}")
+        if kind == "paper":
+            title = "参考文献" if job.endswith("zh") else "References"
+            pages = poppler("pdftotext", "-layout", str(file), "-")
+            require(title in pages, f"Missing bibliography in {job}")
+            refs = pages.rsplit(title, 1)[-1]
+            numbers = [int(n) for n in re.findall(r"^\s*\[(\d+)\]", refs, re.M)]
+            count = len(re.findall(r"\\bibitem\{", read(TEX / "reference.tex")))
+            require(numbers == list(range(1, count + 1)), f"Check printed references in {job}")
         fonts = poppler("pdffonts", str(file)).splitlines()[2:]
         require(fonts and all(row.split()[-5:-3] == ["yes"] * 2 for row in fonts),
                 f"Check embedded font subsets in {job}")
@@ -222,6 +245,8 @@ def main():
     parser.add_argument("--build", action="store_true", help="inspect new logs, numbering and PDFs in tex/.aux")
     parser.add_argument("--export", type=Path, metavar="DIRECTORY",
                         help="copy the listed files into a new directory after validation")
+    parser.add_argument("--archive", type=Path, metavar="ZIP",
+                        help="create a new anonymous ZIP with fixed file metadata")
     args = parser.parse_args()
     entries = manifest()
     labels, keys = parallel()
@@ -230,17 +255,27 @@ def main():
     if args.build:
         check_build(labels, keys)
         check_pdf(AUX)
+    names = sorted([*entries, "MANIFEST.sha256"])
     if args.export:
         dest = args.export.resolve()
         require(not args.export.is_symlink(), "Choose a new ordinary directory")
         dest.mkdir(parents=True, exist_ok=False)
-        for name in [*entries, "MANIFEST.sha256"]:
+        for name in names:
             target = dest / name
             target.parent.mkdir(parents=True, exist_ok=True)
             shutil.copyfile(ROOT / name, target)
             if name == "build.sh":
                 target.chmod(0o755)
-        print(f"Copied {len(entries)+1} files into a new review directory")
+        print(f"Copied {len(names)} files into a new review directory")
+    if args.archive:
+        # Fixed headers and uncompressed entries keep timestamps, IDs and host paths out.
+        with ZipFile(args.archive, "x") as archive:
+            for name in names:
+                info = ZipInfo("threefold-hodge-bound/" + name, (2026, 12, 12, 0, 0, 0))
+                info.create_system = 3
+                info.external_attr = (0o100755 if name == "build.sh" else 0o100644) << 16
+                archive.writestr(info, (ROOT / name).read_bytes())
+        print(f"Archived {len(names)} files, SHA-256 {digest(args.archive)}")
 
 
 if __name__ == "__main__":

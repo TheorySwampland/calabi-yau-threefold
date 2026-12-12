@@ -2,11 +2,11 @@
 
 Checked on 12 December 2026 UTC. The comparisons below concern stated hypotheses, conclusions and the parts of the proofs used in the paper. They do not certify all of the cited works. No public proof or counterexample with the exact unrestricted quantifiers was identified in this search. This is a report of the search, with no priority claim.
 
-核对日期为 2026 年 12 月 12 日（UTC）。核查对象包括公开题面及其修订、实际 PDF 或 TeX 中的定理、相关研究和公开形式化目录。检索可能漏掉不同命名、未公开或尚未收录的工作。结论的证据层次见[证明对照](MAP.md)。
+核对日期为 2026 年 12 月 12 日（UTC）。核查对象包括题面及其修订、实际 PDF 或 TeX 中的定理、相关研究和公开形式化目录。检索可能漏掉不同命名、未公开或尚未收录的工作。结论的证据层次见[证明对照](MAP.md)。
 
 ## Problem · 原题
 
-The [official problem at revision `a722fedb`](https://github.com/chimingchang/theoretical-physics-research-atlas/blob/a722fedb9ed234a86b93970e30ffcc32a6a0c9f5/research/problems/02-calabi-yau-threefold-hodge-bounds.md) has Git blob `4ad6a0e36817a171b6de7be5309ebd0bae21e175`. The [last change to that entry](https://github.com/chimingchang/theoretical-physics-research-atlas/commit/2488fbb697a7dd542e85dccd35baa1ad87614cc2) was dated 8 October 2026. The default branch, the fixed copy and the earlier inputs agree on the proposition. No subsequent erratum changing the proposition was located in the file history, the Atlas review material or the issue search.
+The *Theoretical Physics Research Atlas*, Problem 2, *Uniform boundedness of Hodge numbers for projective CY₃s*, was consulted at revision `a722fedb9ed234a86b93970e30ffcc32a6a0c9f5`. The entry has Git blob `4ad6a0e36817a171b6de7be5309ebd0bae21e175`. The last change to that entry, `2488fbb697a7dd542e85dccd35baa1ad87614cc2`, was dated 8 October 2026. The source repository is private. The full proposition is stated in §1 and can be read independently. The fixed copy and earlier inputs agree on the proposition. No subsequent erratum changing the proposition was located in the file history, the Atlas review material or the issue search.
 
 原题要求一个与三维簇无关的非负整数，既不要求有效性也不要求最优值。存在某个辅助极化、另取光滑射影 flop 模型和通过变形选取非常一般纤维都是证明中的选择。它们没有加入全称量词的前提。题面文件的 SHA-256 为 `b1ef0bd514ec116105ebda608345585e0b39d527adaebc2c0936b08883b39207`。
 
@@ -21,7 +21,7 @@ The [official problem at revision `a722fedb`](https://github.com/chimingchang/th
 | [G. Mboya, 2608.21934v1](https://arxiv.org/abs/2608.21934v1) and [S.-J. Lee, 2611.37923v1](https://arxiv.org/abs/2611.37923v1) | The former treats quartic K3 fibrations in scrolls. The latter reviews explicit bounds for sectors associated with elliptic compactifications. 两者都有额外几何结构，不能把其中的分类或场数上界当成原题的常数。 |
 | [T. W. Grimm, hep-th/0507153v3](https://arxiv.org/pdf/hep-th/0507153v3), §2.1, (2.5)–(2.7) | Geometric interpretation of the Kähler and complex structure parameters. 重要性说明区分实维数和复维数，没有断言稳定化后仍有同样多的无质量场。 |
 
-The [bibliography](tex/reference.tex) gives the exact editions used in the proof. For threefold log abundance it includes [Matsuki's correction](https://arxiv.org/abs/math/0302360v1). The numerical comparison for minimum volume uses the equality case in [Boucksom–Favre–Jonsson, Theorem D](https://arxiv.org/pdf/math/0608260v2). For bounded cubes one uses [Birkar, Corollary 1.6](https://arxiv.org/pdf/2006.11238v2) with zero boundary and an integral big and nef divisor. [Liu, Theorem 1.2](https://arxiv.org/pdf/1809.00481v1) gives generation in degrees four and five. The orbifold Chern inequality is [Graf–Kirschner, Proposition 6.9](https://www.numdam.org/item/10.5802/aif.3326.pdf#page=26).
+The [bibliography](tex/reference.tex) lists the sources used in the proof. For Kawamata–Viehweg vanishing the applicable statement is [Fujino, Theorem 1.2](https://www.math.kyoto-u.ac.jp/~fujino/memo-on-kv2.pdf), version 0.03 of 3 May 2026. On a projective klt threefold with trivial canonical divisor it applies to the big and nef Cartier divisors in §§2, 4 and 5. For threefold log abundance the bibliography includes [Matsuki's correction](https://arxiv.org/abs/math/0302360v1). The numerical comparison for minimum volume uses the equality case in [Boucksom–Favre–Jonsson, Theorem D](https://arxiv.org/pdf/math/0608260v2). For bounded cubes one uses [Birkar, Corollary 1.6](https://arxiv.org/pdf/2006.11238v2) with zero boundary and an integral big and nef divisor. [Liu, Theorem 1.2](https://arxiv.org/pdf/1809.00481v1) gives generation in degrees four and five. The orbifold Chern inequality is [Graf–Kirschner, Proposition 6.9](https://www.numdam.org/item/10.5802/aif.3326.pdf#page=26).
 
 技术性引文的两个细节值得说明。第 7 节的标记理想主化用 [Włodarczyk 的定义 2.1.3 与命题 3.0.8](https://arxiv.org/pdf/math/0401401v1)，须保留已生成开集。第 8 节用 [Dinh–Nguyên 的定理 B、C](https://arxiv.org/pdf/math/0501449v2) 得到混合硬 Lefschetz 同构和正交直和，再变形到普通 Kähler 情形确定符号。实原始 $(1,1)$ 上原交数为负，$(2,2)$ 上为正，与 [Li 式 (2.2)、定理 2.2](https://arxiv.org/pdf/1501.07654v1#page=4) 一致。这一写法无须依赖不同文本中对符号因子的排印约定。
 
@@ -56,4 +56,5 @@ The following SHA-256 digests identify the actual PDF files consulted, and the J
 | 2611.30618v1 | `6f1a6eed4929be5fc8c6ba6ab61aa673b7b9474d637b39061f71d32ef7a201d8` |
 | 2609.17513v3 | `6c3985aa6ca7a1b841c9976d2b9e540c655b4afad657bfc822ccb7cf298fd3ab` |
 | 2607.27048v1 | `53f9ca5775d6428da56c6c461013eab539e07b04f90437d6201ddd930c2efc15` |
+| Fujino, version 0.03 | `900325db1b2ac237388ba4136c7e482922334bf0edc84ed506a2326b0a50e952` |
 | DeepMind catalogue | `9f8288bb507473d32736367b105bdf1bc7916148b3a0947ced42a9aaeee74cec` |

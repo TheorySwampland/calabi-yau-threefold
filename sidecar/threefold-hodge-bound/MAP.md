@@ -1,6 +1,6 @@
 # Proof and evidence · 证明与证据对照
 
-**Status.** Theorem 1.1 is a proposed answer to [Problem 2](https://github.com/chimingchang/theoretical-physics-research-atlas/blob/a722fedb9ed234a86b93970e30ffcc32a6a0c9f5/research/problems/02-calabi-yau-threefold-hodge-bounds.md). The papers contain the arguments for all steps specific to the proposal. Standard results and the cited external theorems are used with their stated hypotheses. No human referee report or formal proof is claimed. The same numbers denote the same statements and equations in both languages.
+**Status.** Theorem 1.1 is a proposed answer to Problem 2 of the *Theoretical Physics Research Atlas* (revision `a722fedb`). The papers contain the arguments for all steps specific to the proposal. Standard results and the cited external theorems are used with their stated hypotheses. No human referee report or formal proof is claimed. The same numbers denote the same statements and equations in both languages.
 
 **状态。** 定理 1.1 是覆盖原题全部量词的候选证明。下表区分引用的结论、本文给出的推导和文稿核对。外部定理按所列范围使用，未逐篇重证。分段审读、双语一致和 TeX 编译都不能替代数学验证。
 
@@ -32,6 +32,7 @@ The comparison statement named `uniform_hodge_bound` uses a single natural numbe
 | Evidence · 证据 | Scope · 范围 |
 | --- | --- |
 | Statement review · 题意审阅 | A drafted comparison target, with reviews of its interpretation. 只有题面及解释的审阅记录。 |
+| Existing compilation · 既有编译产物 | Build files for `Definition` and `Challenge` were observed. No fresh build or provenance check of those binaries was made. 已见的是定义和含占位证明的题面编译产物，不能据此确认解答。 |
 | Lean proof · 形式化证明 | No formalization of this candidate is supplied. No compiled solution is claimed for the theorem or for any of the intermediate lemmas. 本文未提供或声称任何已编译的解答。 |
 | Comparator acceptance · 解答验收 | No accepted proof for this proposal. 本题没有这项证明的 Comparator 验收记录。 |
-| Typesetting and consistency · 排版与一致性 | [The local checks](check.py) concern file integrity, parallel expressions, cross-references and PDF properties. 排版检查与数学正确性相互独立。
+| Typesetting and consistency · 排版与一致性 | [The local checks](check.py) concern file integrity, parallel expressions, cross-references and PDF properties. 排版检查与数学正确性相互独立。 |
