@@ -4,13 +4,8 @@ set -eu
 cd "$(dirname "$0")"
 export SOURCE_DATE_EPOCH=1797033600 FORCE_SOURCE_DATE=1 TZ=UTC
 typeset_document() {
-    if [ -n "$TEX_LOCK" ]; then
-        /usr/bin/lockf -k "$TEX_LOCK" /usr/bin/nice -n 12 latexmk "$@"
-    else
-        latexmk "$@"
-    fi
+    latexmk "$@"
 }
-TEX_LOCK=${TEX_LOCK-}
 engine=-xelatex
 if [ "${1-}" = --magic ]; then
     engine=

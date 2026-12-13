@@ -35,7 +35,7 @@ uv run --no-project python -B check.py
 uv run --no-project python -B check.py --pdf --build
 ```
 
-Python 3.10 or later with only the standard library suffices. Where `uv` is unavailable, replace `uv run --no-project python -B` by `python3 -B`. The two flags for PDF and build inspection require Poppler's `pdfinfo`, `pdftotext` and `pdffonts`. To build just one entry use `./build.sh paper-en` or another stem from the table. On an installation where `latexmk` reads the engine directive, `./build.sh --magic` uses that configuration. For a shared macOS TeX queue set `TEX_LOCK` to its lock file before invoking the script. The script locks one document at a time.
+Python 3.10 or later with only the standard library suffices. Where `uv` is unavailable, replace `uv run --no-project python -B` by `python3 -B`. The two flags for PDF and build inspection require Poppler's `pdfinfo`, `pdftotext` and `pdffonts`. To build just one entry use `./build.sh paper-en` or another stem from the table. On an installation where `latexmk` reads the engine directive, `./build.sh --magic` uses that configuration. The script locks one document at a time.
 
 [文件清单](MANIFEST.sha256)固定交付内容，[PDF 校验值](output/pdf/SHA256SUMS)指向本次交付的字节。不同字体、引擎、驱动或定理环境可能影响字节和页码。检查程序按顺序比对陈列式的数学内容，按段比较行内公式及出现次数，并核对标签、引文、双语编号和中文正文用字的提取顺序。它不判定证明是否成立。
 

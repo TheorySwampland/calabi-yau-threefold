@@ -39,7 +39,7 @@ uv run --no-project python -B check.py --pdf
 uv run --no-project python -B check.py --build
 ```
 
-Python 3.10 or newer with its standard library is sufficient. Without `uv`, substitute `python3 -B` for `uv run --no-project python -B`. PDF checks need Poppler’s `pdfinfo`, `pdffonts`, `pdftotext` and `pdfdetach`. If `latexmk` is locally configured to honour the engine directive, `./build.sh --magic` uses that setting. For a shared macOS installation, set `TEX_LOCK` to the lock file before running the script. It takes one lock per document.
+Python 3.10 or newer with its standard library is sufficient. Without `uv`, substitute `python3 -B` for `uv run --no-project python -B`. PDF checks need Poppler’s `pdfinfo`, `pdffonts`, `pdftotext` and `pdfdetach`. If `latexmk` is locally configured to honour the engine directive, `./build.sh --magic` uses that setting. It takes one lock per document.
 
 [清单](MANIFEST.sha256)固定本版全部匿名文件，[四份 PDF 的摘要](output/pdf/SHA256SUMS)固定本次交付字节。字体、引擎、定理样式和驱动版本可改变页码与字节。检查程序核对源文件、成对公式、引文定位、编号、日志、字体、中文文本顺序、元数据和链接。它不能判定数学证明是否成立。
 

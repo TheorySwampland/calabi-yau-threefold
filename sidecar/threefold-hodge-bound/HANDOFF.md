@@ -30,12 +30,12 @@
 
 [匿名 ZIP](output/review.zip) 与[独立目录](output/review/README.md)为本机生成的同一份审阅包，不重复纳入版本库。ZIP 解包后从包内重新打包，字节一致。包内没有本文件，完整依赖仅为清单所列文件、清单及复现说明所列的通用软件。
 
-* 清单 SHA-256 为 `03de81b24b16e927d9adc9ade41815546914b43dea1c8e6228bcde821994ad31`。
+* 清单 SHA-256 为 `03de81b24b16e927d9adc9ade41815546914b43dea1c8e6228bcde821994ad31`，属交付时的已提交树；此后撤销全机锁只更新了清单中 `build.sh` 与 `README.md` 两行。
 * ZIP SHA-256 为 `6356285fce658977ceaf2c819bc33e464df39db912b1b6493cde8b6cd2ec7c31`。
 
 ## 恢复
 
-在本目录执行。检查原件只需第一条。重新排版时，脚本按单份文件取得共享锁，外部不要再套锁。第三条核对新编译产物。末条导出新目录和 ZIP，两份目标均需尚未存在。在新检出的工作树上，可将两处 `.work/review-next` 替换为 `output/review` 以恢复上述本机入口。
+在本目录执行。检查原件只需第一条。第三条核对新编译产物。末条导出新目录和 ZIP，两份目标均需尚未存在。在新检出的工作树上，可将两处 `.work/review-next` 替换为 `output/review` 以恢复上述本机入口。
 
 ```sh
 uv run --no-project python -B check.py --pdf

@@ -39,7 +39,7 @@
 本机按 `latexmk` 引擎指令和定理宏包生成，复编逐字节一致。另一份从匿名目录在空白用户配置和个人 TeX 树下用显式 XeLaTeX 及 `amsthm` 备用定义编译。四份页数、编号和 `pdftotext -raw` 全文均与交付版相同。跨排版环境没有要求 PDF 二进制相同。
 
 * [匿名目录](output/review/README.md) 和 [ZIP](output/review.zip) 均为本机生成，未重复跟踪。压缩包内容为 `nef-boundary/` 下 46 个文件，含清单本身。只需导出包内的材料即可独立阅读和复编。
-* 清单 SHA-256 为 `c466713a7f838dcd7ef981e2ebdbd9c3269b827ecc4104cf92e405087843ce8b`。ZIP SHA-256 为 `e42907ffd3d5ba371bd6bde0603b56cc77629b57f5e3e15ed65d8e9b35fa72db`。从上述已提交树重新导出的 ZIP 逐字节一致。
+* 清单 SHA-256 为 `c466713a7f838dcd7ef981e2ebdbd9c3269b827ecc4104cf92e405087843ce8b`，属交付时的已提交树；此后撤销全机锁只更新了清单中 `build.sh` 与 `README.md` 两行。ZIP SHA-256 为 `e42907ffd3d5ba371bd6bde0603b56cc77629b57f5e3e15ed65d8e9b35fa72db`。从上述已提交树重新导出的 ZIP 逐字节一致。
 * 从本目录执行下列命令。第二条由脚本内部逐份加锁、降优先级，不再外套锁。末条只在两个目标均不存在时使用。已有审阅包可改成新的目标路径。
 
 ```sh
