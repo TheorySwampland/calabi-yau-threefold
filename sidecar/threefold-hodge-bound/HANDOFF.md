@@ -39,7 +39,7 @@
 
 ```sh
 uv run --no-project python -B check.py --pdf
-TEX_LOCK="$(cd ../../../.. && pwd)/research-task/.state/lock/tex.lock" ./build.sh --magic
+./build.sh --magic
 uv run --no-project python -B check.py --build
 uv run --no-project python -B check.py --export .work/review-next --archive .work/review-next.zip
 ```
