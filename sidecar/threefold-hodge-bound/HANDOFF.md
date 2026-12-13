@@ -7,7 +7,7 @@
 * [控制面](../../../../research-task/problem/cy3-2/status.toml) 以研究任务仓 `04c8d54a0360cb69a1a367f75580c1c4d5343076` 为记录锚点，仍是 `Partial`。旧单元 [第三单元结果](../../research/calabi-yau-threefold-hodge-bounds-3/output/result.md) 的数学版本为 `c99777d0022a745a1a16983f1bd947eb0161e86a`。辅助三次自交数上界不能单独控制伴随体积。
 * 原题以 Theoretical Physics Research Atlas 第 2 题（`a722fedb9ed234a86b93970e30ffcc32a6a0c9f5`）为准。将第三单元与比较仓题面各四处固定提交链接还原后，均与本地缓存及原始题面逐字节一致。指纹见 [PRIOR.md](PRIOR.md)。
 * 本稿直接改编[连续稿](../../../../research-atlas-cache/problem/0002-calabi-yau-threefold-hodge-bound/attempt/20261211-atlas-2-intrinsic-bound/manuscript.tex)。数学稿提交 `9ebdbad14b8e879e62d1b4db288e988107536f52`，交接提交 `eae0e8c1a95882c4f2c750605f83f510dbf9ccbe`。后者更新[入口](../../../../research-atlas-cache/problem/0002-calabi-yau-threefold-hodge-bound/attempt/20261211-atlas-2-intrinsic-bound/ATTEMPT.md)、[分篇记录](../../../../research-atlas-cache/problem/0002-calabi-yau-threefold-hodge-bound/attempt/20261211-atlas-2-intrinsic-bound/proof.md)和[复核边界](../../../../research-atlas-cache/problem/0002-calabi-yau-threefold-hodge-bound/attempt/20261211-atlas-2-intrinsic-bound/review.md)，未改连续稿 TeX 或 PDF。已核对这两份底本的 SHA-256 分别为 `04a38c9a679003b587a29c6da0927a50d9204d8f954c04afbafee8a2b3be2b1b`、`76eb56317f8b9b095f06e063bc1ba521393434a80019785859b1520a8dd58b48`。
-* [中间 Betti 数审读](../../../../research-discussion/zoo/lean/review/cy3-update.md) 涉及 `7d8bfa2`、`3e021b2`。[伴随模型审读](../../../../research-discussion/zoo/lean/review/cy3-adjoint.md) 与[混合估计审读](../../../../research-discussion/zoo/lean/review/cy3-mixed.md) 主要涉及 `747a82d`，另核 `a85b82d` 的相应变化。它们未覆盖 `475f611` 后的简化全链。三份记录的实际指纹与交接稿 [review.md](../../../../research-atlas-cache/problem/0002-calabi-yau-threefold-hodge-bound/attempt/20261211-atlas-2-intrinsic-bound/review.md) 相符。
+* [中间 Betti 数审读](../../../../research-task/task/research-swarm/lean/review/cy3-update.md) 涉及 `7d8bfa2`、`3e021b2`。[伴随模型审读](../../../../research-task/task/research-swarm/lean/review/cy3-adjoint.md) 与[混合估计审读](../../../../research-task/task/research-swarm/lean/review/cy3-mixed.md) 主要涉及 `747a82d`，另核 `a85b82d` 的相应变化。它们未覆盖 `475f611` 后的简化全链。三份记录的实际指纹与交接稿 [review.md](../../../../research-atlas-cache/problem/0002-calabi-yau-threefold-hodge-bound/attempt/20261211-atlas-2-intrinsic-bound/review.md) 相符。
 * 先前[条件中间界](../../research/calabi-yau-threefold-hodge-bounds-2/work/conditional-top-form-hodge-bound.md) 见 `535f63be490220aa2c32d32dcb444323f30d7892`。两步传递的[早期证明](../../research/calabi-yau-threefold-hodge-bounds/work/minimum-volume-birationality.md) 见 `acdabbb5f118301cc21d6c2f175e611083be700d`。本文不调用 OpenAI 的一般秩定理或数值半丰沛性，也不把早期应用写成新成果。归属与许可见 [NOTICE.md](NOTICE.md)。
 
 ## 复核结论
@@ -39,7 +39,7 @@
 
 ```sh
 uv run --no-project python -B check.py --pdf
-TEX_LOCK="$(cd ../../../.. && pwd)/research-discussion/zoo/resource/tex.lock" ./build.sh --magic
+TEX_LOCK="$(cd ../../../.. && pwd)/research-task/.state/lock/tex.lock" ./build.sh --magic
 uv run --no-project python -B check.py --build
 uv run --no-project python -B check.py --export .work/review-next --archive .work/review-next.zip
 ```

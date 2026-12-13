@@ -15,7 +15,7 @@
 * [本仓旧单元](../../research/calabi-yau-threefold-deformation-finiteness-3/ENTRY.md) 以 `82c442eae87668790e0afd82f610fde7358cef9d` 为准。[实际态射与次数传递](../../research/calabi-yau-threefold-deformation-finiteness-3/work/nef-rank-reduction.md) 第 32–93 行及[零泛函与 Klein 选择](../../research/calabi-yau-threefold-deformation-finiteness-3/work/core-chern-cone.md) 第 107–165 行与本稿起笔时一致。未采用中断交接中的开放推断或奇异曲线中心上的通用负界。
 * [本轮入口](../../../../research-atlas-cache/problem/0056-calabi-yau-threefold-deformation-finiteness/attempt/20261211-primitive-degree-and-model/ATTEMPT.md) 在写作期间持续更新。小面积曲线版 `8c1a2d6c453776af667f69d466e39d7e8b1b23a9`，结式及光滑版 `bff3bb550eb24c29697d3d07c6b6d27aa0bf674b`，奇异终点版 `55f340054981499e2584c55a2303f0c2125a4c40`。本文采用 `b270ee21a87015c479442bebaa26d07cde64843c` 修订后的终点证明，包括对全部仿射群元求积、不动集与其单位连通分支的区别、非负泛函在内点消失后的结论。
 * 后续已查至 `8fe6a515dc27f0e18763e5f5e56db1abefb3a9ac`。新增了秩一 Weil 极化、ADE、曲线与铅笔、多点喷射和极限、覆盖及 flop 链等推导。与 `b270ee21` 相比，下表所用证明文件均未改动。后续结果没有被当作已确证输入，也不从有效或很充沛推出统一度数。
-* [交付复核](../../../../research-discussion/zoo/lean/review/cy3-56.md) 读取时 SHA-256 为 `6dcc0232894b300b4ce3b3e970725eba4ba9961188cf6214dfe16f7e4ef0d635`。这是以三次原稿及第 2 题候选为对象的纸面复核，未认证外部半丰沛性证明。
+* [交付复核](../../../../research-task/task/research-swarm/lean/review/cy3-56.md) 读取时 SHA-256 为 `6dcc0232894b300b4ce3b3e970725eba4ba9961188cf6214dfe16f7e4ef0d635`。这是以三次原稿及第 2 题候选为对象的纸面复核，未认证外部半丰沛性证明。
 * [正式陈述](../../../../research-atlas-comparator/lean/ResearchAtlas/Atlas0056CalabiYauThreefoldDeformationFiniteness/Challenge.lean)、[定义](../../../../research-atlas-comparator/lean/ResearchAtlas/Atlas0056CalabiYauThreefoldDeformationFiniteness/Definition.lean)、[状态](../../../../research-atlas-comparator/problem/0056-calabi-yau-threefold-deformation-finiteness/status.toml) 和[复核](../../../../research-atlas-comparator/problem/0056-calabi-yau-threefold-deformation-finiteness/review.toml) 查至 `6075d18f74b1de0a0e95d4037415c7732f467233`，所涉路径末次提交 `734bec80a6549cd948819f07436cf4fadd117616`。两个 pass 都是陈述复核。第 56 题证明体为 `sorry`。本稿的几何定理没有已编译或验收证明记录。
 
 ## 数学底稿映射
@@ -44,7 +44,7 @@
 
 ```sh
 uv run --no-project python -B check.py --pdf
-TEX_LOCK="$(cd ../../../.. && pwd)/research-discussion/zoo/resource/tex.lock" ./build.sh --magic
+TEX_LOCK="$(cd ../../../.. && pwd)/research-task/.state/lock/tex.lock" ./build.sh --magic
 uv run --no-project python -B check.py --build
 uv run --no-project python -B check.py --export output/review --archive output/review.zip
 ```
