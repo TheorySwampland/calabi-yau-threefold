@@ -117,7 +117,7 @@ Every companion on every global equation is still allowed in this factorization.
 
 ## Completed compression and unresolved constant
 
-The companion [global image draft](flag-coupled-union-double-locus-image37.md) proves that the actual endpoint syzygies force \(P_\phi(w)\) to be constant. Its complete nineteen-target calculation therefore reduces (9) to
+The companion [global image draft](flag-coupled-union-double-locus-image37-draft.md) proves that the actual endpoint syzygies force \(P_\phi(w)\) to be constant. Its complete nineteen-target calculation therefore reduces (9) to
 
 \[
 \operatorname{im}\subseteq k\cdot(B^2,B^2).
