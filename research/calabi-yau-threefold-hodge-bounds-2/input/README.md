@@ -2,7 +2,7 @@
 
 | 输入 | 来源 | 权威性 |
 | --- | --- | --- |
-| [Physics Atlas #2](02-calabi-yau-threefold-hodge-bounds.md) | [theoretical-physics--problem-atlas--chimingchang](https://github.com/ACACIA0047/theoretical-physics--problem-atlas--chimingchang/blob/56822bf8fe13e9d92d914d7c75507fa7cf489705/research/problems/02-calabi-yau-threefold-hodge-bounds.md)，提交 `56822bf` | 最高权威 |
+| [Physics Atlas #2](02-calabi-yau-threefold-hodge-bounds.md) | [theoretical-physics--problem-atlas--chimingchang](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/56822bf8fe13e9d92d914d7c75507fa7cf489705/research/problems/02-calabi-yau-threefold-hodge-bounds.md)，提交 `56822bf` | 最高权威 |
 | [Numerical Semiampleness of Nef Adjoint Divisors](openai/numerical-semiampleness/main.tex)，2026-10-03 | [openai/math](https://github.com/openai/math/tree/1581d4cbdd69a0faf34b2089614fe2a814316a6a/preprints/Numerical-Semiampleness-of-Nef-Adjoint-Divisors-October-3-2026/build)，提交 `1581d4c` | 次级权威，可直接采用 |
 | [Log abundance in characteristic zero](openai/log-abundance/main.tex)，2026-09-24 | [openai/math](https://github.com/openai/math/tree/1581d4cbdd69a0faf34b2089614fe2a814316a6a/preprints/Log-abundance-in-characteristic-zero-September-24-2026/build)，提交 `1581d4c` | 次级权威，可直接采用 |
 | [Minimal models and Mori fibre spaces for generalized log canonical Q-pairs](openai/generalized-lc-minimal-models/main.tex)，2026-09-24 | [openai/math](https://github.com/openai/math/tree/1581d4cbdd69a0faf34b2089614fe2a814316a6a/preprints/Minimal-models-and-Mori-fibre-spaces-for-generalized-log-canonical-Q-pairs-September-24-2026/build)，提交 `1581d4c` | 次级权威，可直接采用 |
