@@ -105,7 +105,7 @@ K_{\overline S}+B_{\rm cond}=\nu^*(S|_S),
 \tag{6}
 $$
 
-where the conductor divisor is effective and Cartier near $D_0$. This is the same finite-duality conductor formula used in [singular-center-extraction.md](singular-center-extraction.md#A-normalization-conductor-correction); only its restriction to the smooth neighborhood of $D_0$ is needed here. Adjunction on that rational curve gives $K_{\overline S}D_0=-1$. Therefore
+where the conductor divisor is effective and Cartier near $D_0$. This is the same finite-duality conductor formula used in [singular-center-extraction.md](singular-center-extraction.md#singular-curve-extraction-and-the-conductor-correction); only its restriction to the smooth neighborhood of $D_0$ is needed here. Adjunction on that rational curve gives $K_{\overline S}D_0=-1$. Therefore
 
 $$
 \boxed{SD=-1+B_{\rm cond}D_0.}

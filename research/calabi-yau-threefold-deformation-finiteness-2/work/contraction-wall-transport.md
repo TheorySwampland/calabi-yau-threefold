@@ -203,7 +203,7 @@ This is a source selector. It requires neither a bound on the target's polarizat
 
 **Proof.** For a primitive type-III contraction, (15) bounds \(\eta\) using only its cubic type. No restriction on its other nef boundary is imposed.
 
-For type II, the retained [point-wall calculation](contraction-divisorial-lattice.md#type-ii-contraction) identifies the supporting line with \(\operatorname{rad}B_E\), where \(B_E\) has rank one and \(E^3\ne0\). A fixed binary cubic has at most two such exceptional directions, hence finitely many supporting lines and primitive positive supporting cubes. These give a uniform \(\eta\) bound as well.
+For type II, the retained [point-wall calculation](contraction-divisorial-lattice.md#type-ii-identity) identifies the supporting line with \(\operatorname{rad}B_E\), where \(B_E\) has rank one and \(E^3\ne0\). A fixed binary cubic has at most two such exceptional directions, hence finitely many supporting lines and primitive positive supporting cubes. These give a uniform \(\eta\) bound as well.
 
 Any nontrivial birational contraction from a rank-two source to a projective threefold has relative Picard number one, so the divisorial alternatives just considered exhaust the statement. A finite union of the bounds gives a uniform integral nef-big cube. The retained bounded-volume theorem and finite smooth stratification give the conclusion. \(\square\)
 

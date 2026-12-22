@@ -209,7 +209,7 @@ If one line bundle has no section, the other accepted branch gives \(d\le104-8g\
 
 ## An actual regeneration
 
-The accepted [Grassmannian example](rank-six-quadric-vertex-persistence.md#calabi-yau-example) illustrates the construction on a smooth Calabi–Yau threefold, rather than only on a local presentation. Let \(T\) have dimension five and take
+The accepted [Grassmannian example](rank-six-quadric-vertex-persistence.md#calabiyau-example) illustrates the construction on a smooth Calabi–Yau threefold, rather than only on a local presentation. Let \(T\) have dimension five and take
 
 \[
 X=\operatorname{Gr}(2,T)\cap H_0\cap Q_1\cap Q_2\subset\mathbb P^8,

@@ -65,7 +65,7 @@ Equivalently, properness identifies compactly supported cohomology upstairs with
 
 No decomposition into simple perverse sheaves, integral intersection form, or identification of a fiber with a resolution of a cone is required. The proposition is stated over a field; it makes no assertion that possible integral torsion vanishes.
 
-**Corollary 2.** Every smooth complete noncompact shrinking bubble in the setting of [metric-bubble-algebraization.md](metric-bubble-algebraization.md#setting) satisfies (1).
+**Corollary 2.** Every smooth complete noncompact shrinking bubble in the setting of [metric-bubble-algebraization.md](metric-bubble-algebraization.md) satisfies (1).
 
 The proof of the preceding note first obtains the proper crepant morphism from Sun–Zhang and excludes two-dimensional compact fibers using the rank-one four-period lattice. Proposition 1 then applies. This corollary does not add an assumption that the primitive degrees diverge.
 
