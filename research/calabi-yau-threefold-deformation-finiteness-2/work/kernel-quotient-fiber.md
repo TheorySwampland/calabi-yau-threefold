@@ -178,7 +178,7 @@ One must not treat the whole dimension-jumping subscheme fiber at a common point
 
 No bounded selector on every CY3, universal actual-kernel existence, or general deformation-finiteness theorem is obtained.
 
-[source]: https://github.com/ACACIA0047/research-atlas-cache/blob/3849a09b2b61bb6bf30c028093dedc8b27f6e213/problem/0056-calabi-yau-threefold-deformation-finiteness/attempt/20261027-contraction-and-flop-inertia/tangent-source-birational.md
+[source]: https://github.com/TheorySwampland/research-atlas-cache/blob/3849a09b2b61bb6bf30c028093dedc8b27f6e213/problem/0056-calabi-yau-threefold-deformation-finiteness/attempt/20261027-contraction-and-flop-inertia/tangent-source-birational.md
 [nodes]: https://stacks.math.columbia.edu/tag/0C58
 [campana]: https://epiga.episciences.org/16922/pdf
 [bce]: https://arxiv.org/pdf/math/0106147

@@ -8,9 +8,9 @@ Further progress: [primitive birationality and divisible surface dual span](prim
 
 ## Input and scope
 
-The authoritative convention in [input/README.md](../input/README.md) permits direct use of *Numerical Semiampleness of Nef Adjoint Divisors*, 2026-10-03, at source commit `1581d4cbdd69a0faf34b2089614fe2a814316a6a`. Its main theorem and Calabi–Yau corollary are in [the introduction](../input/openai/numerical-semiampleness/sections/introduction.tex), with LaTeX labels `thm:main` and `cor:cy`. Every nef rational Cartier divisor on a projective klt pair with numerically trivial log canonical class has a semiample numerical representative.
+The authoritative convention in [input/README.md](../input/README.md) permits direct use of *Numerical Semiampleness of Nef Adjoint Divisors*, 2026-10-03, at source commit `1581d4cbdd69a0faf34b2089614fe2a814316a6a`. Its main theorem and Calabi–Yau corollary are in [the introduction](../input/openai/numerical-semiampleness/README.md), with LaTeX labels `thm:main` and `cor:cy`. Every nef rational Cartier divisor on a projective klt pair with numerically trivial log canonical class has a semiample numerical representative.
 
-The deduction below uses the accepted moving-multiplicity and high-multiplicity-component lemmas, labels `j:moving-kernel` and `j:base-component`, in [the jet-tool section](../input/openai/numerical-semiampleness/sections/jet-tools.tex). These are stated there with references to Lemmas 7.2 and 7.3 of the accepted companion log-abundance paper. Their hypotheses and conclusions are applied as supplied; this note does not audit their proofs.
+The deduction below uses the accepted moving-multiplicity and high-multiplicity-component lemmas, labels `j:moving-kernel` and `j:base-component`, in [the jet-tool section](../input/openai/numerical-semiampleness/README.md). These are stated there with references to Lemmas 7.2 and 7.3 of the accepted companion log-abundance paper. Their hypotheses and conclusions are applied as supplied; this note does not audit their proofs.
 
 Let $X$ be a smooth projective threefold satisfying the original strict Calabi–Yau hypotheses, with $\rho(X)=1$. Choose an ample line bundle $L$ whose numerical class generates the free numerical divisor lattice, and put
 
@@ -303,7 +303,7 @@ imply
 
 Its effective-birationality input is [Birkar–Zhang, *Effectivity of Iitaka fibrations and pluricanonical systems of polarized pairs*, Theorem 1.3, published page 285](https://numdam.org/item/10.1007/s10240-016-0080-x.pdf#page=3). The birational multiple depends on dimension, the boundary coefficient set, and the Cartier index of the nef summand. In (8) the last index is one. This gives a uniformly bounded multiple of a chosen adjoint; its volume is not bounded by that theorem.
 
-The normalization in the accepted [geometry section](../input/openai/numerical-semiampleness/sections/geometry.tex), labels `eq:scaling` and `j:volume-window`, is
+The normalization in the accepted [geometry section](../input/openai/numerical-semiampleness/README.md), labels `eq:scaling` and `j:volume-window`, is
 
 \[
  P_t=r(t)(L+tA),\qquad r(t)\longrightarrow\infty,

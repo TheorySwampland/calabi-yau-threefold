@@ -168,7 +168,7 @@ An infinite actual subgroup cannot fix a big class on a strict Calabi–Yau sour
 
 The nef-square curve class \(D^2\) has zero degree against ample \(H\), so it vanishes numerically. Since \(\gamma D=1\), the class \(D\) is nonzero and has numerical dimension one, proving (4).
 
-Apply [the accepted numerical-semiampleness paper, October 3, 2026, Corollary 1.2](../input/openai/numerical-semiampleness/sections/introduction.tex) to the rational nef divisor on \((Y,0)\). A semiample numerical representative defines a curve fibration. For any finite free subgroup of \(\Gamma\), a norm of an integral representative of a multiple of \(D\) descends with its actual linearization; its quotient class is nef and has numerical dimension one. The same accepted theorem applies on that original quotient. Since the Chern degree is positive in (3), the general smooth fiber is K3, rather than abelian. No flop is used in this conclusion.
+Apply [the accepted numerical-semiampleness paper, October 3, 2026, Corollary 1.2](../input/openai/numerical-semiampleness/README.md) to the rational nef divisor on \((Y,0)\). A semiample numerical representative defines a curve fibration. For any finite free subgroup of \(\Gamma\), a norm of an integral representative of a multiple of \(D\) descends with its actual linearization; its quotient class is nef and has numerical dimension one. The same accepted theorem applies on that original quotient. Since the Chern degree is positive in (3), the general smooth fiber is K3, rather than abelian. No flop is used in this conclusion.
 
 ## Nonnormal adjunction and its precise role
 

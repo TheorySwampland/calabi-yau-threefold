@@ -225,7 +225,7 @@ Applying (16) to a minimizer of \(\vartheta\), and (17) to a minimizer of \(\eta
 
 Consequently uniform bounds on \(\vartheta\) and on \(\eta\) are equivalent, with no Picard-number or fibration hypothesis.
 
-The pinned research input [*Deformation invariance of the nef-big numerical spectrum*, Theorem A, commit `3849a09`](https://github.com/ACACIA0047/research-atlas-cache/blob/3849a09b2b61bb6bf30c028093dedc8b27f6e213/problem/0056-calabi-yau-threefold-deformation-finiteness/attempt/20261027-contraction-and-flop-inertia/deformation-nef-spectrum.md) preserves all pairs \((d,c)\) under the exact smooth deformation relation. Retaining that result at its stated evidence status, \(\vartheta\) is also deformation invariant. Its Theorem B then gives, for any collection \(\mathcal A\) in the problem's class,
+The pinned research input [*Deformation invariance of the nef-big numerical spectrum*, Theorem A, commit `3849a09`](https://github.com/TheorySwampland/research-atlas-cache/blob/3849a09b2b61bb6bf30c028093dedc8b27f6e213/problem/0056-calabi-yau-threefold-deformation-finiteness/attempt/20261027-contraction-and-flop-inertia/deformation-nef-spectrum.md) preserves all pairs \((d,c)\) under the exact smooth deformation relation. Retaining that result at its stated evidence status, \(\vartheta\) is also deformation invariant. Its Theorem B then gives, for any collection \(\mathcal A\) in the problem's class,
 
 \[
 \boxed{

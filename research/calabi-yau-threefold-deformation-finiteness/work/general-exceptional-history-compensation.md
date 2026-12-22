@@ -270,7 +270,7 @@ P_r=L_r-aE_r\in N^1(X_r)_{\mathbb Q}.
 \tag{23}
 \]
 
-Apply Corollary 1.2 of the accepted October 3, 2026 [numerical-semiampleness input](../input/openai/numerical-semiampleness/sections/introduction.tex), with boundary zero on \(X_r\). It supplies a numerically equivalent semiample rational divisor. Consequently \(P_r\) has the fiber description (17), and (18) contradicts \(P_rE_r^2>0\). This proves the budget and hence (2) for rational \(L\).
+Apply Corollary 1.2 of the accepted October 3, 2026 [numerical-semiampleness input](../input/openai/numerical-semiampleness/README.md), with boundary zero on \(X_r\). It supplies a numerically equivalent semiample rational divisor. Consequently \(P_r\) has the fiber description (17), and (18) contradicts \(P_rE_r^2>0\). This proves the budget and hence (2) for rational \(L\).
 
 This use of the accepted input has the same hypotheses as the existing [rational nef reduction](general-semiample-reduction.md#numerical-equivalence-and-torsion). No rationality of the fixed coefficient was assumed: it was forced precisely in the only case where a new semiample representative was needed. If the cubic in (21) vanishes identically, (22) already gives \(P_rE_r^2=0\), so there is no exceptional case hidden by the repeated-root argument.
 

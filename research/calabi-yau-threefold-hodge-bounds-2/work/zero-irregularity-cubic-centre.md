@@ -245,7 +245,7 @@ $$
 \tag{15}
 $$
 
-This is the projective globalization step. It does not require a projective simultaneous flop of the original curves. The supplied inputs are the 2026-09-24 [ordinary minimal-model corollary](../input/openai/generalized-lc-minimal-models/sections/01-introduction.tex) and [log abundance theorem](../input/openai/log-abundance/sections/introduction.tex), at source commit 1581d4cbdd69a0faf34b2089614fe2a814316a6a. The general invariant-ring criterion is also recorded in [nonklt-field-change.md](nonklt-field-change.md) and [nonklt-adjoint-contraction.md](nonklt-adjoint-contraction.md).
+This is the projective globalization step. It does not require a projective simultaneous flop of the original curves. The supplied inputs are the 2026-09-24 [ordinary minimal-model corollary](../input/openai/generalized-lc-minimal-models/README.md) and [log abundance theorem](../input/openai/log-abundance/README.md), at source commit 1581d4cbdd69a0faf34b2089614fe2a814316a6a. The general invariant-ring criterion is also recorded in [nonklt-field-change.md](nonklt-field-change.md) and [nonklt-adjoint-contraction.md](nonklt-adjoint-contraction.md).
 
 ## Uniform boundedness on the projective target
 

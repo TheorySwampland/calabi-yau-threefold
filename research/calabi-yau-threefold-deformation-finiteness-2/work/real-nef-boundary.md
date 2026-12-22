@@ -28,9 +28,9 @@ An explicit strict projective CY threefold below has an irrational numerical-dim
 
 ## Input used
 
-The supplied [Numerical Semiampleness of Nef Adjoint Divisors](../input/openai/numerical-semiampleness/sections/introduction.tex), version 2026-10-03, commit \(1581d4c\), Theorem `thm:main` and Corollary `cor:cy`, supplies numerical semiampleness for rational nef classes. Its rationality hypothesis is retained.
+The supplied [Numerical Semiampleness of Nef Adjoint Divisors](../input/openai/numerical-semiampleness/README.md), version 2026-10-03, commit \(1581d4c\), Theorem `thm:main` and Corollary `cor:cy`, supplies numerical semiampleness for rational nef classes. Its rationality hypothesis is retained.
 
-The supplied [generalized minimal-model paper](../input/openai/generalized-lc-minimal-models/sections/01-introduction.tex), version 2026-09-24 at the same commit, Theorem `thm:main`, keeps a fixed rational nef b-divisor. Its introduction explicitly gives existence of a terminating choice and does not assert termination of every program. The proof below does not require a new application of that termination result.
+The supplied [generalized minimal-model paper](../input/openai/generalized-lc-minimal-models/README.md), version 2026-09-24 at the same commit, Theorem `thm:main`, keeps a fixed rational nef b-divisor. Its introduction explicitly gives existence of a terminating choice and does not assert termination of every program. The proof below does not require a new application of that termination result.
 
 The additional polytope input is [Han–Liu, *On Numerical Nonvanishing for Generalized Log Canonical Pairs*, Documenta Mathematica 25 (2020), Proposition 2.6, printed p. 102](https://ems.press/content/serial-article-files/26518). A nef generalized lc adjoint whose nef b-part is a finite positive combination of nef Cartier b-divisors decomposes as a finite positive convex combination of nef rational generalized lc adjoints on the same variety. This includes real boundary coefficients and does not require their uniform denominators. The same decomposition is used explicitly in the proof of [Lazić–Tsakanikas, Proposition 2.12](https://link.springer.com/article/10.1007/s00029-022-00798-8).
 

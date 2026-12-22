@@ -165,7 +165,7 @@ $$
 
 The divisor $A$ is nonzero numerically, since $\widehat H(\pi^*H)^2=V>0$.
 
-If $A^3=0$, the supplied [CY numerical-semiampleness theorem](../input/openai/numerical-semiampleness/sections/introduction.tex) makes $A$ numerically semiample. Since $H^1(Y,\mathcal O_Y)=0$, a numerically trivial line-bundle difference is torsion, so a positive multiple of $A$ is actually semiample. It defines a genuine fibration of the smooth CY threefold $Y$ to a positive-dimensional base of smaller dimension. This enters the accepted bounded fibre sector.
+If $A^3=0$, the supplied [CY numerical-semiampleness theorem](../input/openai/numerical-semiampleness/README.md) makes $A$ numerically semiample. Since $H^1(Y,\mathcal O_Y)=0$, a numerically trivial line-bundle difference is torsion, so a positive multiple of $A$ is actually semiample. It defines a genuine fibration of the smooth CY threefold $Y$ to a positive-dimensional base of smaller dimension. This enters the accepted bounded fibre sector.
 
 If $A^3>0$, the construction supplies a new integral nef-big CY polarization with the strict volume reduction (8). No claim is made that $A$ is itself a primitive or globally minimizing polarization.
 

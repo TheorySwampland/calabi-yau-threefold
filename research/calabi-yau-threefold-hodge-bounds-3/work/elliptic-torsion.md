@@ -4,13 +4,13 @@ Date: 2026-11-01. New deductions in the inherited minimum-selector framework; se
 
 ## Inherited setup
 
-Use the strict smooth projective Calabi–Yau threefold $X$ and actual integral nef-big minimum selector $H$ from the pinned [source-recovery result](https://github.com/ACACIA0047/research-atlas-cache/blob/e2eebb6e4c082f76f1e357648eac7e90867335c5/problem/0002-calabi-yau-threefold-hodge-bound/attempt/20261028-source-recovery-threshold/output/result.md). Write
+Use the strict smooth projective Calabi–Yau threefold $X$ and actual integral nef-big minimum selector $H$ from the pinned [source-recovery result](https://github.com/TheorySwampland/research-atlas-cache/blob/e2eebb6e4c082f76f1e357648eac7e90867335c5/problem/0002-calabi-yau-threefold-hodge-bound/attempt/20261028-source-recovery-threshold/output/result.md). Write
 
 $$
 V=H^3,\qquad r=h^0(X,H),\qquad I=\mathfrak b_{|H|},\qquad \Delta=\ell(V(I)),\qquad W_j=H^0(X,H I^{j+1}).
 $$
 
-The finite curvilinear base, section atomicity, small ordinary graph $b:G\to Y$, and the degree-one smooth elliptic witness are retained only in their stated scopes. The [elliptic witness note](https://github.com/ACACIA0047/research-atlas-cache/blob/e2eebb6e4c082f76f1e357648eac7e90867335c5/problem/0002-calabi-yau-threefold-hodge-bound/attempt/20261028-source-recovery-threshold/work/elliptic-witness-jet-budget.md) gives the following inputs at a reduced base point $p$, for $r\ge10$ and a supplied smooth elliptic curve $C$ with $HC=1$:
+The finite curvilinear base, section atomicity, small ordinary graph $b:G\to Y$, and the degree-one smooth elliptic witness are retained only in their stated scopes. The [elliptic witness note](https://github.com/TheorySwampland/research-atlas-cache/blob/e2eebb6e4c082f76f1e357648eac7e90867335c5/problem/0002-calabi-yau-threefold-hodge-bound/attempt/20261028-source-recovery-threshold/work/elliptic-witness-jet-budget.md) gives the following inputs at a reduced base point $p$, for $r\ge10$ and a supplied smooth elliptic curve $C$ with $HC=1$:
 
 $$
 H|_C=\mathcal O_C(p),\qquad N=N_{C/X}\text{ semistable of degree zero},\qquad \det N=\mathcal O_C,\qquad H^0(C,N)=0.

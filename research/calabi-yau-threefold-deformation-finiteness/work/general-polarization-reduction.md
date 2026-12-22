@@ -204,7 +204,7 @@ The forward implication chooses one map for each of finitely many models. The re
 
 ## Global obstruction
 
-The accepted [numerical-semiampleness theorem and Calabi–Yau corollary, October 3, 2026](../input/openai/numerical-semiampleness/sections/introduction.tex), convert nef rational classes into semiample numerical representatives under their hypotheses. They do not select a big movable integral class of bounded volume, bound its Chern height, or bound the doubled cohomology of a transported polarization. Consequently the new input does not by itself establish (8) or (10).
+The accepted [numerical-semiampleness theorem and Calabi–Yau corollary, October 3, 2026](../input/openai/numerical-semiampleness/README.md), convert nef rational classes into semiample numerical representatives under their hypotheses. They do not select a big movable integral class of bounded volume, bound its Chern height, or bound the doubled cohomology of a transported polarization. Consequently the new input does not by itself establish (8) or (10).
 
 In Picard rank one, every big movable integral class is ample. There are no nontrivial directed flops, \(S=G=0\), and \(h^1(2D)=0\) automatically. Thus all the birational correction bounds can hold trivially while the smallest integral ample cube remains the original unresolved quantity. This isolates two logically separate global tasks:
 

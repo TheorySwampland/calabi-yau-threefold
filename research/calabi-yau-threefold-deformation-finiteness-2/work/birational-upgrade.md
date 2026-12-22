@@ -56,7 +56,7 @@ All this geometric generic-fiber data descend to a finite extension of \(\mathbf
 
 The complement in the original base is again closed of smaller dimension. Repeat there. A finite number of iterations yields a finite-type projective family of terminal \(K\)-trivial models birational to every original source. This uses only a minimal model over the geometric generic point of each stratum and the finite data needed to spread it. It does not infer that a prescribed MMP commutes with arbitrary specialization.
 
-The two accepted inputs used here are [*Minimal models and Mori fibre spaces for generalized log canonical Q-pairs*, Theorem 1.1 and its ordinary-pair corollary](../input/openai/generalized-lc-minimal-models/sections/01-introduction.tex), and [*Log abundance in characteristic zero*, Theorem 1.1](../input/openai/log-abundance/sections/introduction.tex), both at input commit `1581d4c`, dated 2026-09-24. Their applicability over arbitrary algebraically closed characteristic-zero fields is relevant to the geometric generic fiber.
+The two accepted inputs used here are [*Minimal models and Mori fibre spaces for generalized log canonical Q-pairs*, Theorem 1.1 and its ordinary-pair corollary](../input/openai/generalized-lc-minimal-models/README.md), and [*Log abundance in characteristic zero*, Theorem 1.1](../input/openai/log-abundance/README.md), both at input commit `1581d4c`, dated 2026-09-24. Their applicability over arbitrary algebraically closed characteristic-zero fields is relevant to the geometric generic fiber.
 
 ## Passage to codimension one and the section ring
 
@@ -121,8 +121,8 @@ A second possible upgrade remains the whole point-object bound in the pinned sou
 
 The source-sector question can now be phrased without referring to any particular K3 gluing format or degeneration: prove that the bounded terminal models constructed above admit only a bounded collection of the actual smooth source completions, or prove a uniformly bounded nef-big selector on those completions. For rank one, either a new birational boundedness construction or a uniform movable-volume construction would already suffice. For higher rank, full semiampleness still leaves the small-modification choice unresolved.
 
-[source]: https://github.com/ACACIA0047/research-atlas-cache/blob/3849a09b2b61bb6bf30c028093dedc8b27f6e213/problem/0056-calabi-yau-threefold-deformation-finiteness/attempt/20261027-contraction-and-flop-inertia/tangent-source-birational.md
-[spectrum]: https://github.com/ACACIA0047/research-atlas-cache/blob/3849a09b2b61bb6bf30c028093dedc8b27f6e213/problem/0056-calabi-yau-threefold-deformation-finiteness/attempt/20261027-contraction-and-flop-inertia/deformation-nef-spectrum.md
+[source]: https://github.com/TheorySwampland/research-atlas-cache/blob/3849a09b2b61bb6bf30c028093dedc8b27f6e213/problem/0056-calabi-yau-threefold-deformation-finiteness/attempt/20261027-contraction-and-flop-inertia/tangent-source-birational.md
+[spectrum]: https://github.com/TheorySwampland/research-atlas-cache/blob/3849a09b2b61bb6bf30c028093dedc8b27f6e213/problem/0056-calabi-yau-threefold-deformation-finiteness/attempt/20261027-contraction-and-flop-inertia/deformation-nef-spectrum.md
 [siu]: https://people.math.harvard.edu/~siu/siu_reprints/siu_hanoi_talk2001.pdf
 [kawamata]: https://arxiv.org/pdf/0704.1013
 [efgms]: https://arxiv.org/html/2507.00973v1#S8

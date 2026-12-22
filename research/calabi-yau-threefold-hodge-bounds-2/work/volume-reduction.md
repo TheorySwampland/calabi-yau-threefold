@@ -41,7 +41,7 @@ The third condition is a condition on all sheets of the finite normalization, in
 
 ## Input
 
-The supplied *Minimal models and Mori fibre spaces for generalized log canonical Q-pairs*, 2026-09-24, source commit `1581d4cbdd69a0faf34b2089614fe2a814316a6a`, [Corollary `cor:ordinary`](../input/openai/generalized-lc-minimal-models/sections/01-introduction.tex), supplies a minimal model extracting no divisors, with improving discrepancies, for an ordinary projective lc rational pair with pseudoeffective adjoint. The same version of *Log abundance in characteristic zero*, [Theorem `thm:main`](../input/openai/log-abundance/sections/introduction.tex), supplies semiampleness on that minimal model. These results are used directly in their stated scope.
+The supplied *Minimal models and Mori fibre spaces for generalized log canonical Q-pairs*, 2026-09-24, source commit `1581d4cbdd69a0faf34b2089614fe2a814316a6a`, [Corollary `cor:ordinary`](../input/openai/generalized-lc-minimal-models/README.md), supplies a minimal model extracting no divisors, with improving discrepancies, for an ordinary projective lc rational pair with pseudoeffective adjoint. The same version of *Log abundance in characteristic zero*, [Theorem `thm:main`](../input/openai/log-abundance/README.md), supplies semiampleness on that minimal model. These results are used directly in their stated scope.
 
 For target boundedness, [Chen–Di Cerbo–Han–Jiang–Svaldi, arXiv:1804.09127v2, Theorem 1.6 and Corollary 5.2](https://arxiv.org/pdf/1804.09127) give boundedness modulo flops for rationally connected threefold log Calabi–Yau pairs with fixed positive lower discrepancy and coefficient bounds, and for rationally connected klt Calabi–Yau threefolds of bounded global index, respectively.
 

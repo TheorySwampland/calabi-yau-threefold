@@ -188,7 +188,7 @@ $$
 
 Taking Proj proves (5).
 
-In the general-type case $\Delta$ is big by the existing branch identity $\kappa(X,\Delta)=\kappa(L)$. For a small positive rational $\epsilon$, the pair $(X,\epsilon\Delta)$ is klt. The supplied ordinary MMP and abundance theorems therefore construct the same ample model by a nonextracting projective adjoint program starting from $X$. These are the 2026-09-24 inputs at commit 1581d4c, [ordinary MMP Corollary cor:ordinary](../input/openai/generalized-lc-minimal-models/sections/01-introduction.tex) and [log abundance Theorem thm:main](../input/openai/log-abundance/sections/introduction.tex), applied directly to the effective rational boundary $\epsilon\Delta$.
+In the general-type case $\Delta$ is big by the existing branch identity $\kappa(X,\Delta)=\kappa(L)$. For a small positive rational $\epsilon$, the pair $(X,\epsilon\Delta)$ is klt. The supplied ordinary MMP and abundance theorems therefore construct the same ample model by a nonextracting projective adjoint program starting from $X$. These are the 2026-09-24 inputs at commit 1581d4c, [ordinary MMP Corollary cor:ordinary](../input/openai/generalized-lc-minimal-models/README.md) and [log abundance Theorem thm:main](../input/openai/log-abundance/README.md), applied directly to the effective rational boundary $\epsilon\Delta$.
 
 Consequently the endpoint need not be accessed by a projective version of the specific analytic flop. The intrinsic branch ring on the original projective source produces it.
 

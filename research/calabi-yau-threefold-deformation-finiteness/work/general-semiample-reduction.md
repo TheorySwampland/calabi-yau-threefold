@@ -19,7 +19,7 @@ The new step is a finite descent for rational classes on the **non-big boundary*
 
 ## Numerical equivalence and torsion
 
-Apply [OpenAI, Numerical Semiampleness of Nef Adjoint Divisors, Theorem 1.1 and Corollary 1.2](../input/openai/numerical-semiampleness/sections/introduction.tex), dated October 3, 2026 and accepted at the version specified in [input/README.md](../input/README.md), with \(B=0\) and nef summand \(M=D\). Smoothness gives klt singularities, and \(K_X\sim0\) gives the required pseudoeffectivity. We obtain a semiample rational Cartier divisor \(L\equiv D\).
+Apply [OpenAI, Numerical Semiampleness of Nef Adjoint Divisors, Theorem 1.1 and Corollary 1.2](../input/openai/numerical-semiampleness/README.md), dated October 3, 2026 and accepted at the version specified in [input/README.md](../input/README.md), with \(B=0\) and nef summand \(M=D\). Smoothness gives klt singularities, and \(K_X\sim0\) gives the required pseudoeffectivity. We obtain a semiample rational Cartier divisor \(L\equiv D\).
 
 The exponential sequence and the two cohomology vanishings identify
 

@@ -134,7 +134,7 @@ Conversely, every $r$-exceptional prime has image of dimension at most one in $Y
 
 ## Pluricanonical pullback and branch containment
 
-Choose a smooth projective resolution $\widetilde T\to T$ which is an isomorphism over $T_{\mathrm{sm}}$. Nonuniruledness makes $K_{\widetilde T}$ pseudoeffective by [Boucksom–Demailly–Păun–Peternell, Corollary 0.3](https://arxiv.org/pdf/math/0405285#page=2). Apply the accepted September 24 [minimal-model theorem, Theorem 1.1 and its ordinary-pair corollary](../input/openai/generalized-lc-minimal-models/sections/01-introduction.tex), followed by [log abundance, Theorem 1.1](../input/openai/log-abundance/sections/introduction.tex), to the smooth projective pair $(\widetilde T,0)$. These inputs give a good minimal model and hence nonvanishing of a pluricanonical section. Thus, for some $m>0$,
+Choose a smooth projective resolution $\widetilde T\to T$ which is an isomorphism over $T_{\mathrm{sm}}$. Nonuniruledness makes $K_{\widetilde T}$ pseudoeffective by [Boucksom–Demailly–Păun–Peternell, Corollary 0.3](https://arxiv.org/pdf/math/0405285#page=2). Apply the accepted September 24 [minimal-model theorem, Theorem 1.1 and its ordinary-pair corollary](../input/openai/generalized-lc-minimal-models/README.md), followed by [log abundance, Theorem 1.1](../input/openai/log-abundance/README.md), to the smooth projective pair $(\widetilde T,0)$. These inputs give a good minimal model and hence nonvanishing of a pluricanonical section. Thus, for some $m>0$,
 
 $$
 \eta\in H^0(\widetilde T,mK_{\widetilde T}).

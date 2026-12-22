@@ -18,9 +18,9 @@ The source is *Numerical Semiampleness of Nef Adjoint Divisors*, 2026-10-03, sup
 
 The relevant locations are:
 
-* [The bounded-degree lemma](../input/openai/numerical-semiampleness/sections/jet-tools.tex), label `lemma:bounded-curves`.
-* [The geometric construction](../input/openai/numerical-semiampleness/sections/geometry.tex), labels `eq:scaling`, `j:volume-window`, `j:bundle-volumes`, and `prop:large-seshadri`.
-* [The finite-data comparison](../input/openai/numerical-semiampleness/sections/frobenius.tex), labels `thm:finite-data`, `fr:intersection-bounds`, and `fr:application`.
+* [The bounded-degree lemma](../input/openai/numerical-semiampleness/README.md), label `lemma:bounded-curves`.
+* [The geometric construction](../input/openai/numerical-semiampleness/README.md), labels `eq:scaling`, `j:volume-window`, `j:bundle-volumes`, and `prop:large-seshadri`.
+* [The finite-data comparison](../input/openai/numerical-semiampleness/README.md), labels `thm:finite-data`, `fr:intersection-bounds`, and `fr:application`.
 
 The original argument assumes a nef integral Cartier divisor \(L\) of full nef dimension with \(L^n=0\). It sets
 

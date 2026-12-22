@@ -117,7 +117,7 @@ K_T=0\text{ is Cartier},\qquad T\text{ is canonical},
 \tag{10}
 $$
 
-The supplied inputs are *Minimal models and Mori fibre spaces for generalized log canonical Q-pairs*, 2026-09-24, [Corollary cor:ordinary](../input/openai/generalized-lc-minimal-models/sections/01-introduction.tex), and *Log abundance in characteristic zero*, the same date, [Theorem thm:main](../input/openai/log-abundance/sections/introduction.tex), both at source commit 1581d4cbdd69a0faf34b2089614fe2a814316a6a. They are applied directly to their ordinary effective-boundary scope.
+The supplied inputs are *Minimal models and Mori fibre spaces for generalized log canonical Q-pairs*, 2026-09-24, [Corollary cor:ordinary](../input/openai/generalized-lc-minimal-models/README.md), and *Log abundance in characteristic zero*, the same date, [Theorem thm:main](../input/openai/log-abundance/README.md), both at source commit 1581d4cbdd69a0faf34b2089614fe2a814316a6a. They are applied directly to their ordinary effective-boundary scope.
 
 The canonical hypothesis on (2) is used in identifying the smooth canonical ring with the ring on $Z$. Merely observing that $L$ has a canonical model would not justify (8)–(9).
 

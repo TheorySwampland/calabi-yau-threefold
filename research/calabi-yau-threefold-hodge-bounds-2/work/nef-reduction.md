@@ -30,7 +30,7 @@ The same $B_0$ can be used for all these alternatives. It is the maximum of the 
 
 ## Actual semiampleness
 
-The supplied [Numerical Semiampleness of Nef Adjoint Divisors](../input/openai/numerical-semiampleness/sections/introduction.tex), version 2026-10-03 at `openai/math` commit `1581d4c`, Theorem `thm:main` and Corollary `cor:cy`, applies to $(X,0)$. Every nef $\mathbb Q$-Cartier divisor $D$ therefore has a semiample $\mathbb Q$-Cartier numerical representative $L$.
+The supplied [Numerical Semiampleness of Nef Adjoint Divisors](../input/openai/numerical-semiampleness/README.md), version 2026-10-03 at `openai/math` commit `1581d4c`, Theorem `thm:main` and Corollary `cor:cy`, applies to $(X,0)$. Every nef $\mathbb Q$-Cartier divisor $D$ therefore has a semiample $\mathbb Q$-Cartier numerical representative $L$.
 
 On this particular class of varieties, $D$ itself is semiample. Indeed, $H^1(\mathcal O_X)=0$ gives $\operatorname{Pic}^0(X)=0$, and the numerically trivial subgroup of $\operatorname{Pic}(X)$ is then finite. After clearing the denominators of $D-L$, a further positive multiple is linearly trivial. A sufficiently divisible multiple of $D$ is consequently linearly equivalent to a generated multiple of $L$.
 
@@ -47,7 +47,7 @@ $$
 \qquad a_j>0,\quad\sum_j a_j=1,
 $$
 
-where every $\Delta_j$ is an effective rational klt boundary and $K_X+\Delta_j$ is nef. Since $K_X\sim0$, the $\Delta_j$ are nef. The precise rational decomposition is recalled in the supplied [log-abundance proof](../input/openai/log-abundance/sections/induction.tex), proof of Proposition `prop:inductive-reduction`, citing Birkar, Remark 3.1 and Proposition 3.2(3). The equivalent threefold cone statement is [Kawamata, Proposition 2.4](https://arxiv.org/pdf/alg-geom/9701006).
+where every $\Delta_j$ is an effective rational klt boundary and $K_X+\Delta_j$ is nef. Since $K_X\sim0$, the $\Delta_j$ are nef. The precise rational decomposition is recalled in the supplied [log-abundance proof](../input/openai/log-abundance/README.md), proof of Proposition `prop:inductive-reduction`, citing Birkar, Remark 3.1 and Proposition 3.2(3). The equivalent threefold cone statement is [Kawamata, Proposition 2.4](https://arxiv.org/pdf/alg-geom/9701006).
 
 If $\alpha\ne0$, at least one $\Delta_j$ is numerically nonzero. If $\alpha^3=0$, all terms in the cubic expansion are nonnegative, since they are mixed intersections of nef classes. In particular,
 

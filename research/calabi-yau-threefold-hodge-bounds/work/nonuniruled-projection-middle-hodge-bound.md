@@ -69,7 +69,7 @@ This argument does not require injectivity of the graph pullback. The resolution
 
 ## The canonical index divides the map degree
 
-Let $Z\to T$ be a smooth projective resolution. Nonuniruledness gives pseudoeffectivity of $K_Z$ by [Boucksom–Demailly–Păun–Peternell, Corollary 0.3](https://arxiv.org/pdf/math/0405285#page=2). Apply the accepted September 24 [minimal-model theorem, Theorem 1.1 and its ordinary-pair corollary](../input/openai/generalized-lc-minimal-models/sections/01-introduction.tex), followed by [log abundance, Theorem 1.1](../input/openai/log-abundance/sections/introduction.tex). Their hypotheses hold for the smooth projective pair $(Z,0)$. We obtain a minimal model $Z_0$ with canonical singularities and semiample $K_{Z_0}$.
+Let $Z\to T$ be a smooth projective resolution. Nonuniruledness gives pseudoeffectivity of $K_Z$ by [Boucksom–Demailly–Păun–Peternell, Corollary 0.3](https://arxiv.org/pdf/math/0405285#page=2). Apply the accepted September 24 [minimal-model theorem, Theorem 1.1 and its ordinary-pair corollary](../input/openai/generalized-lc-minimal-models/README.md), followed by [log abundance, Theorem 1.1](../input/openai/log-abundance/README.md). Their hypotheses hold for the smooth projective pair $(Z,0)$. We obtain a minimal model $Z_0$ with canonical singularities and semiample $K_{Z_0}$.
 
 Resolving $X\dashrightarrow Z$ gives pullback injections of pluricanonical sections
 

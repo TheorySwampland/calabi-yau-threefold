@@ -27,7 +27,7 @@ The same conclusion applies if $X$ admits a projective crepant birational morphi
 
 ## Exact source and conversion
 
-The accepted source is OpenAI, *Numerical Semiampleness of Nef Adjoint Divisors*, October 3, 2026, repository version `1581d4cbdd69a0faf34b2089614fe2a814316a6a`. Its [introduction](../input/openai/numerical-semiampleness/sections/introduction.tex), Theorem 1.1 (`thm:main`) and Corollary 1.2 (`cor:cy`), states numerical semiampleness for nef rational Cartier divisors on a projective klt pair with numerically trivial log canonical class. Take the boundary to be zero. For a given nef $D$, this supplies a semiample $\mathbf Q$-Cartier divisor $L$ with
+The accepted source is OpenAI, *Numerical Semiampleness of Nef Adjoint Divisors*, October 3, 2026, repository version `1581d4cbdd69a0faf34b2089614fe2a814316a6a`. Its [introduction](../input/openai/numerical-semiampleness/README.md), Theorem 1.1 (`thm:main`) and Corollary 1.2 (`cor:cy`), states numerical semiampleness for nef rational Cartier divisors on a projective klt pair with numerically trivial log canonical class. Take the boundary to be zero. For a given nef $D$, this supplies a semiample $\mathbf Q$-Cartier divisor $L$ with
 
 $$
 D\equiv L.

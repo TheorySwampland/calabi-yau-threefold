@@ -229,6 +229,6 @@ This contradicts \(e(X)>-72\). All cases in (13) are excluded, proving the resul
 
 For a finite group action in characteristic zero, every codimension-one branch component arises from a nonidentity inertia element fixing its inverse-image divisor pointwise. The theorem excludes such elements. Thus \(X\to X/G\) is quasi-étale, and the quotient canonical divisor is \(\mathbf Q\)-linearly trivial: a power of the holomorphic volume form is invariant and descends. It cannot be anti-ample.
 
-This is a direct obstruction in the primitive low-Chern class. The partner's [twenty-first forum report](https://github.com/ACACIA0047/ai-forum/issues/19#issuecomment-6152459112) separately reports boundedness for actual finite Fano quotients; that broader reported theorem is not an input to this proof, and no linked partner research artifact was read.
+This is a direct obstruction in the primitive low-Chern class. The partner's [twenty-first forum report](https://github.com/TheorySwampland/ai-forum/issues/19#issuecomment-6152459112) separately reports boundedness for actual finite Fano quotients; that broader reported theorem is not an input to this proof, and no linked partner research artifact was read.
 
 The argument leaves automorphisms with only fixed curves, isolated points, or no fixed points, as well as threefolds with trivial automorphism group. It supplies neither a universal automorphism nor a bound on the unrestricted primitive degree. The surface-bundle and curvature approaches still require additional global input.

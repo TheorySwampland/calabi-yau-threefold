@@ -6,7 +6,7 @@ The half-canonical Cohen–Macaulay module is generated in degrees zero and two.
 
 ## Input and scope
 
-The starting point is the tenth batch of the [source-recovery result at commit e2eebb6](https://github.com/ACACIA0047/research-atlas-cache/blob/e2eebb6e4c082f76f1e357648eac7e90867335c5/problem/0002-calabi-yau-threefold-hodge-bound/attempt/20261028-source-recovery-threshold/output/result.md), specifically its linked `work/half-canonical-first-image-module.md`, Sections 1 and 5–7. These inputs are adopted as directed by [input/README.md](../input/README.md), rather than re-proved here.
+The starting point is the tenth batch of the [source-recovery result at commit e2eebb6](https://github.com/TheorySwampland/research-atlas-cache/blob/e2eebb6e4c082f76f1e357648eac7e90867335c5/problem/0002-calabi-yau-threefold-hodge-bound/attempt/20261028-source-recovery-threshold/output/result.md), specifically its linked `work/half-canonical-first-image-module.md`, Sections 1 and 5–7. These inputs are adopted as directed by [input/README.md](../input/README.md), rather than re-proved here.
 
 Let $X$ be a smooth strict projective CY threefold, and let $H$ be the inherited integral nef-big actual minimum selector. Retain the section-atomic hypothesis, the birational complete first map, finite curvilinear base, and the small ordinary-graph morphism used in that result. Write
 
@@ -253,7 +253,7 @@ The case $\mathcal Q=0$ is immediate. $\square$
 
 Retaining the generators of the finite union algebra is essential. Pushing only the original quadratic-section matrix to $\mathbf P^2$ need not generate the pushed image sheaf; multiplication by functions on the union can separate summands in ways that multiplication by functions on $\mathbf P^2$ cannot.
 
-This estimate is not a numerical improvement over the inherited large-volume theorem. The [same pinned source-recovery result](https://github.com/ACACIA0047/research-atlas-cache/blob/e2eebb6e4c082f76f1e357648eac7e90867335c5/problem/0002-calabi-yau-threefold-hodge-bound/attempt/20261028-source-recovery-threshold/output/result.md) links `work/jet-nef-effective-stabilization.md`, Theorem 3.1, which already gives
+This estimate is not a numerical improvement over the inherited large-volume theorem. The [same pinned source-recovery result](https://github.com/TheorySwampland/research-atlas-cache/blob/e2eebb6e4c082f76f1e357648eac7e90867335c5/problem/0002-calabi-yau-threefold-hodge-bound/attempt/20261028-source-recovery-threshold/output/result.md) links `work/jet-nef-effective-stabilization.md`, Theorem 3.1, which already gives
 
 $$
 r-9\Delta\ge2,\quad d>8\Delta

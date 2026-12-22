@@ -168,7 +168,7 @@ Pushing forward by $h$ gives an effective rational divisor rational-linearly equ
 
 ## A finite canonical program after nonvanishing
 
-Choose $D_{\mathrm{eff}}\ge0$ with $D_{\mathrm{eff}}\sim_{\mathbf Q}D$. For sufficiently small positive rational $\epsilon$, the ordinary pair $(Y,\epsilon D_{\mathrm{eff}})$ is klt. Its adjoint is pseudoeffective. The accepted [ordinary-pair minimal-model input](../input/openai/generalized-lc-minimal-models/sections/01-introduction.tex), Corollary `cor:ordinary`, now applies to an actual effective boundary. Use its terminating choice of the threefold program in the usual $\mathbf Q$-factorial category.
+Choose $D_{\mathrm{eff}}\ge0$ with $D_{\mathrm{eff}}\sim_{\mathbf Q}D$. For sufficiently small positive rational $\epsilon$, the ordinary pair $(Y,\epsilon D_{\mathrm{eff}})$ is klt. Its adjoint is pseudoeffective. The accepted [ordinary-pair minimal-model input](../input/openai/generalized-lc-minimal-models/README.md), Corollary `cor:ordinary`, now applies to an actual effective boundary. Use its terminating choice of the threefold program in the usual $\mathbf Q$-factorial category.
 
 Every step is numerically $D$-negative. Its underlying $K$-trivial transformation is a crepant divisorial contraction or a canonical flop, and the source-lifting input supplies smooth projective crepant sources as before. The final rational divisor $D_N$ is nef. The accepted numerical-semiampleness input, together with $H^1(\mathcal O_{Y_N})=0$ inherited from its smooth crepant source, makes it semiample.
 

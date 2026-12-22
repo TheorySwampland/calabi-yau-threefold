@@ -4,7 +4,7 @@ Date: 2026-11-01. Status: a global reduction and a proved local limitation; the 
 
 ## Starting point
 
-The predecessor [status](../../calabi-yau-threefold-deformation-finiteness-2/status.md), pinned at `a874b1c`, leaves the uniform bound for \(\eta(X)=\min\{L^3:L\text{ integral nef and big}\}\) unresolved. The [cache attempt](https://github.com/ACACIA0047/research-atlas-cache/blob/e2eebb6e4c082f76f1e357648eac7e90867335c5/problem/0056-calabi-yau-threefold-deformation-finiteness/attempt/20261028-remarked-lc-threshold/ATTEMPT.md), pinned at `e2eebb6`, controls fixed-seed sectors with bounded optimized Chern cost, but supplies neither that bound for every seed nor bounded representatives across all birational classes. These are inherited starting points, not re-audited claims.
+The predecessor [status](../../calabi-yau-threefold-deformation-finiteness-2/status.md), pinned at `a874b1c`, leaves the uniform bound for \(\eta(X)=\min\{L^3:L\text{ integral nef and big}\}\) unresolved. The [cache attempt](https://github.com/TheorySwampland/research-atlas-cache/blob/e2eebb6e4c082f76f1e357648eac7e90867335c5/problem/0056-calabi-yau-threefold-deformation-finiteness/attempt/20261028-remarked-lc-threshold/ATTEMPT.md), pinned at `e2eebb6`, controls fixed-seed sectors with bounded optimized Chern cost, but supplies neither that bound for every seed nor bounded representatives across all birational classes. These are inherited starting points, not re-audited claims.
 
 ## Global reduction
 
@@ -12,7 +12,7 @@ Gross calls a smooth CY threefold *primitive* if no birational contraction has a
 
 For a fixed smooth seed and transported ample class \(H\), condition (3.5) asks for one \(r\) such that every allowed \(\mathbf Q\)-Cartier relatively ample extension has \(rH\) Cartier. Gross uses this to place the resulting models in a fixed Hilbert scheme; arbitrary degenerations first undergo base change and birational modification. The missing index bound is distinguished from existence of those modifications. See the same source, pp. 24–25.
 
-The accepted [generalized minimal-model theorem](../input/openai/generalized-lc-minimal-models/sections/01-introduction.tex), version `1581d4c`, Theorem `thm:main` and Corollary `cor:ordinary`, provides birational endpoints with the stated discrepancy inequalities. Its statement supplies no common Cartier multiple for arbitrary transported divisors across a collection of degenerations. The local construction below shows that such a multiple cannot follow just from dimension, terminal Gorenstein total space, and canonical Gorenstein central fibre.
+The accepted [generalized minimal-model theorem](../input/openai/generalized-lc-minimal-models/README.md), version `1581d4c`, Theorem `thm:main` and Corollary `cor:ordinary`, provides birational endpoints with the stated discrepancy inequalities. Its statement supplies no common Cartier multiple for arbitrary transported divisors across a collection of degenerations. The local construction below shows that such a multiple cannot follow just from dimension, terminal Gorenstein total space, and canonical Gorenstein central fibre.
 
 The global questions therefore separate into bounded primitive representatives, control of their degeneration data, and control of smooth models over the resulting singular representatives. Neither the reduction nor a transition identifies its two smooth endpoints under the problem's deformation relation.
 

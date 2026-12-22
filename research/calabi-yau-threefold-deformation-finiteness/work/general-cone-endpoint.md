@@ -13,7 +13,7 @@ These statements leave both the uniform bound across distinct birational classes
 
 ## Source and convention
 
-The numerical semiampleness theorem is used at the accepted local version of 2026-10-03, commit `1581d4c`, [Theorem 1.1 and its Calabi–Yau corollary](../input/openai/numerical-semiampleness/sections/introduction.tex). For the present class, numerical equivalence of rational divisors implies rational linear equivalence: the kernel of numerical equivalence in the Picard group is torsion because \(\operatorname{Pic}^0(X)=0\). Thus every nef rational divisor is semiample. This uses no uniform bound on the torsion exponent or on the multiple defining a morphism.
+The numerical semiampleness theorem is used at the accepted local version of 2026-10-03, commit `1581d4c`, [Theorem 1.1 and its Calabi–Yau corollary](../input/openai/numerical-semiampleness/README.md). For the present class, numerical equivalence of rational divisors implies rational linear equivalence: the kernel of numerical equivalence in the Picard group is torsion because \(\operatorname{Pic}^0(X)=0\). Thus every nef rational divisor is semiample. This uses no uniform bound on the torsion exponent or on the multiple defining a morphism.
 
 The cone input is [Kawamata, *On the cone of divisors of Calabi–Yau fiber spaces*, arXiv:alg-geom/9701006v1](https://arxiv.org/html/alg-geom/9701006), Theorems 1.9, 2.3 and 2.6. These give local rational polyhedrality on the big locus, a nef endpoint for effective movable divisors, and local finiteness of marked nef chambers on the big locus, respectively. Their absolute case applies with base a point.
 

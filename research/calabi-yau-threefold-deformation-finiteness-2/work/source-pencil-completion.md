@@ -231,5 +231,5 @@ for smooth \(S\). A negative fixed-part self-intersection can therefore absorb E
 
 The surviving actual obstruction is now constrained: its extension cohomology is one- or two-dimensional; the two-dimensional case supplies a rational fixed source component in the reducible boundary; and a smooth free pencil has the bounded intrinsic data (Q5)–(Q6). A completion theorem still needs control of the embedding of these surfaces in the original bounded parameter family, or a uniform change of parameter model that controls the entire point family simultaneously.
 
-[source]: https://github.com/ACACIA0047/research-atlas-cache/blob/3849a09b2b61bb6bf30c028093dedc8b27f6e213/problem/0056-calabi-yau-threefold-deformation-finiteness/attempt/20261027-contraction-and-flop-inertia/tangent-source-birational.md
+[source]: https://github.com/TheorySwampland/research-atlas-cache/blob/3849a09b2b61bb6bf30c028093dedc8b27f6e213/problem/0056-calabi-yau-threefold-deformation-finiteness/attempt/20261027-contraction-and-flop-inertia/tangent-source-birational.md
 [my]: https://arxiv.org/pdf/2012.14096

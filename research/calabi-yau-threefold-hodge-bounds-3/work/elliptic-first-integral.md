@@ -4,7 +4,7 @@ Date: 2026-11-01. This second-batch deduction sharpens the actual high-jet dimen
 
 ## Actual setup
 
-Retain the strict smooth projective CY source, actual nef-big minimum selector $H$, finite complete base ideal $I$, and section atomicity from the [pinned elliptic-witness result](https://github.com/ACACIA0047/research-atlas-cache/blob/e2eebb6e4c082f76f1e357648eac7e90867335c5/problem/0002-calabi-yau-threefold-hodge-bound/attempt/20261028-source-recovery-threshold/work/elliptic-witness-jet-budget.md). Write
+Retain the strict smooth projective CY source, actual nef-big minimum selector $H$, finite complete base ideal $I$, and section atomicity from the [pinned elliptic-witness result](https://github.com/TheorySwampland/research-atlas-cache/blob/e2eebb6e4c082f76f1e357648eac7e90867335c5/problem/0002-calabi-yau-threefold-hodge-bound/attempt/20261028-source-recovery-threshold/work/elliptic-witness-jet-budget.md). Write
 
 $$
 V=H^3,\qquad r=h^0(X,H),\qquad
@@ -142,7 +142,7 @@ $$
 j\ge2\sqrt{R/2}-4\ge\sqrt{R/2}.
 $$
 
-The [pinned source-curve theorem, equation (1.10)](https://github.com/ACACIA0047/research-atlas-cache/blob/e2eebb6e4c082f76f1e357648eac7e90867335c5/problem/0002-calabi-yau-threefold-hodge-bound/attempt/20261028-source-recovery-threshold/work/high-jet-source-curves.md), together with $r\ge V/6$, now gives
+The [pinned source-curve theorem, equation (1.10)](https://github.com/TheorySwampland/research-atlas-cache/blob/e2eebb6e4c082f76f1e357648eac7e90867335c5/problem/0002-calabi-yau-threefold-hodge-bound/attempt/20261028-source-recovery-threshold/work/high-jet-source-curves.md), together with $r\ge V/6$, now gives
 
 $$
 \boxed{\sum_{C_i\subset\operatorname{Supp}C_j}HC_i

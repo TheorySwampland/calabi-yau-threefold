@@ -76,7 +76,7 @@ Fourier–Mukai equivalence preserves Hochschild homology as a graded vector spa
 
 ## Pinned geometric input
 
-At commit `8fd695b`, [*A common point forces a birational contraction*](https://github.com/ACACIA0047/calabi-yau-threefold/blob/8fd695b4692cba500887221f9a827c61d0c0cb93/research/calabi-yau-threefold-deformation-finiteness/work/general-curve-kernel-common-point.md), its main theorem and corollary, proves under exactly the geometric hypotheses above that
+At commit `8fd695b`, [*A common point forces a birational contraction*](https://github.com/TheorySwampland/calabi-yau-threefold/blob/8fd695b4692cba500887221f9a827c61d0c0cb93/research/calabi-yau-threefold-deformation-finiteness/work/general-curve-kernel-common-point.md), its main theorem and corollary, proves under exactly the geometric hypotheses above that
 
 \[
 L=s_{x_0}^*\omega_f
@@ -271,7 +271,7 @@ This does not exclude curves defined by nonsplit vector bundles or other non-com
 
 ## What remains eligible
 
-For the Picard-one source, an actual nodal curve-ideal equivalence would have to use the no-common-point branch. The pinned [incidence theorem](https://github.com/ACACIA0047/calabi-yau-threefold/blob/8fd695b4692cba500887221f9a827c61d0c0cb93/research/calabi-yau-threefold-deformation-finiteness/work/general-singular-curve-kernel-orthogonality.md) then makes general members disjoint and constructs their incidence divisor from the Hodge determinant. It does not bound that divisor's cube or manufacture the original curve family. These are retained conclusions, not a new bounded parameter theorem.
+For the Picard-one source, an actual nodal curve-ideal equivalence would have to use the no-common-point branch. The pinned [incidence theorem](https://github.com/TheorySwampland/calabi-yau-threefold/blob/8fd695b4692cba500887221f9a827c61d0c0cb93/research/calabi-yau-threefold-deformation-finiteness/work/general-singular-curve-kernel-orthogonality.md) then makes general members disjoint and constructs their incidence divisor from the Hodge determinant. It does not bound that divisor's cube or manufacture the original curve family. These are retained conclusions, not a new bounded parameter theorem.
 
 There is actual geometry in the broader curve-ideal category. [Borisov–Căldăraru, arXiv:math/0608404v3](https://arxiv.org/html/math/0608404v3), Introduction, §4 and §6, construct an ideal-curve equivalence between the Picard-one Pfaffian and Grassmannian Calabi–Yau threefolds. Their §4 explicitly allows fibers that are not reduced or irreducible; the theorem proves flat one-dimensional fibers and equivalence, not the everywhere-reduced-nodal hypothesis used in (1). This example prevents interpreting the obstructions above as a prohibition on all curve-ideal kernels, while supplying no universal nodal production theorem for an arbitrary \(X\).
 

@@ -245,4 +245,4 @@ The common-point obstruction is separate. The simultaneous-polarization requirem
 
 The complementary pencil mechanism has additional extension-space restrictions in [source-pencil-completion.md](source-pencil-completion.md). Neither note proves that every actual component has a two-dimensional tangent image, or supplies a uniform ample degree in the remaining pencil case.
 
-[source]: https://github.com/ACACIA0047/research-atlas-cache/blob/3849a09b2b61bb6bf30c028093dedc8b27f6e213/problem/0056-calabi-yau-threefold-deformation-finiteness/attempt/20261027-contraction-and-flop-inertia/tangent-source-birational.md
+[source]: https://github.com/TheorySwampland/research-atlas-cache/blob/3849a09b2b61bb6bf30c028093dedc8b27f6e213/problem/0056-calabi-yau-threefold-deformation-finiteness/attempt/20261027-contraction-and-flop-inertia/tangent-source-birational.md

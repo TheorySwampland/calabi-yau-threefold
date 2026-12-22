@@ -17,7 +17,7 @@ V\le27e^3
 \tag{1}
 $$
 
-whenever an algebraic family of integral curves covers $X$ and its general member has $H$-degree $e$. This is [the previous minimum-selector theorem, equation (2)](../../calabi-yau-threefold-hodge-bounds/work/minimum-volume-birationality.md), also recorded in the [pinned cache assumption audit, section 3](https://github.com/ACACIA0047/research-atlas-cache/blob/e2eebb6e4c082f76f1e357648eac7e90867335c5/problem/0002-calabi-yau-threefold-hodge-bound/attempt/20261028-source-recovery-threshold/work/assumption-audit.md). It is an inherited research result, not asserted here for an arbitrary polarization.
+whenever an algebraic family of integral curves covers $X$ and its general member has $H$-degree $e$. This is [the previous minimum-selector theorem, equation (2)](../../calabi-yau-threefold-hodge-bounds/work/minimum-volume-birationality.md), also recorded in the [pinned cache assumption audit, section 3](https://github.com/TheorySwampland/research-atlas-cache/blob/e2eebb6e4c082f76f1e357648eac7e90867335c5/problem/0002-calabi-yau-threefold-hodge-bound/attempt/20261028-source-recovery-threshold/work/assumption-audit.md). It is an inherited research result, not asserted here for an arbitrary polarization.
 
 Let $C\subset X$ be a supplied smooth elliptic degree-one witness through a reduced point $p$ of the finite complete base of $|H|$, with $r\ge10$ and the inherited section atomicity. Thus
 
@@ -27,7 +27,7 @@ N:=N_{C/X}\simeq P\oplus P^{-1},
 \tag{2}
 $$
 
-where $P$ has exact finite order $n\ge3$. These hypotheses include smoothness and the actual normal splitting; degree-one witness existence alone supplies neither. The [pinned elliptic-witness note](https://github.com/ACACIA0047/research-atlas-cache/blob/e2eebb6e4c082f76f1e357648eac7e90867335c5/problem/0002-calabi-yau-threefold-hodge-bound/attempt/20261028-source-recovery-threshold/work/elliptic-witness-jet-budget.md), Proposition 2.1 and section 5, supplies the reduced-point first-jet statement and the three-torsion conclusion when an actual cubic residual boundary is lc.
+where $P$ has exact finite order $n\ge3$. These hypotheses include smoothness and the actual normal splitting; degree-one witness existence alone supplies neither. The [pinned elliptic-witness note](https://github.com/TheorySwampland/research-atlas-cache/blob/e2eebb6e4c082f76f1e357648eac7e90867335c5/problem/0002-calabi-yau-threefold-hodge-bound/attempt/20261028-source-recovery-threshold/work/elliptic-witness-jet-budget.md), Proposition 2.1 and section 5, supplies the reduced-point first-jet statement and the three-torsion conclusion when an actual cubic residual boundary is lc.
 
 ## An actual member smooth along the witness
 

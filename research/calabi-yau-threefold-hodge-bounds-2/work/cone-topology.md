@@ -136,7 +136,7 @@ Thus the node-span problem is the obstruction to a bound using only endpoint Hod
 
 ## Rational nef class and the remaining cone gap
 
-The supplied numerical semiampleness theorem, [Corollary `cor:cy`, version 2026-10-03 at commit `1581d4c`](../input/openai/numerical-semiampleness/sections/introduction.tex), makes every rational nef divisor numerically semiample. On the strict smooth class, $H^1(X,\mathcal O_X)=0$ implies that numerically trivial line bundles are torsion; clearing denominators upgrades this to actual semiampleness.
+The supplied numerical semiampleness theorem, [Corollary `cor:cy`, version 2026-10-03 at commit `1581d4c`](../input/openai/numerical-semiampleness/README.md), makes every rational nef divisor numerically semiample. On the strict smooth class, $H^1(X,\mathcal O_X)=0$ implies that numerically trivial line bundles are torsion; clearing denominators upgrades this to actual semiampleness.
 
 A numerically nontrivial rational nef divisor $D$ with $D^3=0$ therefore defines a fibration to a base of dimension one or two. Such a threefold lies in the bounded class of [Engel–Filipazzi–Greer–Mauri–Svaldi, Corollaries 1.2 and 8.3](https://arxiv.org/html/2507.00973v1). This supplies a bounded endpoint when such a class can be reached.
 

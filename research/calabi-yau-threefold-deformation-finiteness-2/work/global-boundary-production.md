@@ -145,7 +145,7 @@ Replacing the fiber by a birational model preserves its general type, so the pre
 
 ## Supplied theorem interface
 
-The supplied [generalized minimal-model theorem](../input/openai/generalized-lc-minimal-models/sections/01-introduction.tex), `thm:main`, fixes the nef b-divisor and requires effective rational boundary. On the smooth pencil blowup, \(K_W=E\ge0\); adding effective boundary and an absolute nef divisor keeps the adjoint pseudoeffective. The existence theorem therefore enters its minimal-model alternative, not a Mori-fiber-space alternative. The zero-boundary program can recover the original Calabi–Yau birational class; it does not retain the pencil as a Calabi–Yau fibration.
+The supplied [generalized minimal-model theorem](../input/openai/generalized-lc-minimal-models/README.md), `thm:main`, fixes the nef b-divisor and requires effective rational boundary. On the smooth pencil blowup, \(K_W=E\ge0\); adding effective boundary and an absolute nef divisor keeps the adjoint pseudoeffective. The existence theorem therefore enters its minimal-model alternative, not a Mori-fiber-space alternative. The zero-boundary program can recover the original Calabi–Yau birational class; it does not retain the pencil as a Calabi–Yau fibration.
 
 The supplied abundance and numerical-semiampleness theorems can then act on appropriate nef adjoints. They do not change the positive Kodaira dimension of the already constructed pencil fibers. The corollary shows that choosing a different birational generalized presentation cannot repair this interface in Picard number one.
 

@@ -32,7 +32,7 @@ was already obtained in [chern-null-paired-elimination.md](chern-null-paired-eli
 
 ## Accepted input
 
-The secondary-authority paper [Numerical Semiampleness of Nef Adjoint Divisors, introduction, Theorem 1.1 and Corollary 1.2](../input/openai/numerical-semiampleness/sections/introduction.tex) is the 2026-10-03 version at commit `1581d4cbdd69a0faf34b2089614fe2a814316a6a`, as fixed in [input/README.md](../input/README.md). It states that on a projective klt $\mathbf Q$-pair $(Y,B)$ with $K_Y+B\equiv0$, every nef $\mathbf Q$-Cartier divisor is numerically equivalent to a semiample $\mathbf Q$-Cartier divisor on $Y$ itself.
+The secondary-authority paper [Numerical Semiampleness of Nef Adjoint Divisors, introduction, Theorem 1.1 and Corollary 1.2](../input/openai/numerical-semiampleness/README.md) is the 2026-10-03 version at commit `1581d4cbdd69a0faf34b2089614fe2a814316a6a`, as fixed in [input/README.md](../input/README.md). It states that on a projective klt $\mathbf Q$-pair $(Y,B)$ with $K_Y+B\equiv0$, every nef $\mathbf Q$-Cartier divisor is numerically equivalent to a semiample $\mathbf Q$-Cartier divisor on $Y$ itself.
 
 Applied to $(X,0)$, it gives the exact implication
 

@@ -259,7 +259,7 @@ $$
 
 A smooth resolution $U$ of $T$ is still source saturated, so $\kappa(U,E_U)=\kappa_{\rm exc}(X/K)=3$. Its completed adjoint is big, and (3) shows that the minimum in (23) is positive. The same common-resolution argument, using equality of section rings over either prepared target, proves that the stabilized ring is intrinsic, up to the natural common Veronese convention. This is stronger than merely attaining a volume minimum.
 
-Apply the supplied *Minimal models and Mori fibre spaces for generalized log canonical Q-pairs*, 2026-09-24, source commit `1581d4c`, [Corollary `cor:ordinary`](../input/openai/generalized-lc-minimal-models/sections/01-introduction.tex), to the effective rational klt pair $(T,B_T)$. Apply the supplied *Log abundance in characteristic zero*, same date and source commit, [Theorem `thm:main`](../input/openai/log-abundance/sections/introduction.tex), to its nef endpoint. The big adjoint then has a log canonical model, the Proj of the intrinsic ring. These supplied results are used directly in their stated scope.
+Apply the supplied *Minimal models and Mori fibre spaces for generalized log canonical Q-pairs*, 2026-09-24, source commit `1581d4c`, [Corollary `cor:ordinary`](../input/openai/generalized-lc-minimal-models/README.md), to the effective rational klt pair $(T,B_T)$. Apply the supplied *Log abundance in characteristic zero*, same date and source commit, [Theorem `thm:main`](../input/openai/log-abundance/README.md), to its nef endpoint. The big adjoint then has a log canonical model, the Proj of the intrinsic ring. These supplied results are used directly in their stated scope.
 
 ## A low-degree consequence
 

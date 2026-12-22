@@ -80,7 +80,7 @@ $$
 K_X+\epsilon\Delta=\epsilon\Delta,
 $$
 
-which is big. Apply the supplied *Minimal models and Mori fibre spaces for generalized log canonical Q-pairs*, 2026-09-24, [Corollary `cor:ordinary`](../input/openai/generalized-lc-minimal-models/sections/01-introduction.tex), and *Log abundance in characteristic zero*, the same date, [Theorem `thm:main`](../input/openai/log-abundance/sections/introduction.tex), both at source commit `1581d4cbdd69a0faf34b2089614fe2a814316a6a`. Their ordinary effective-boundary hypotheses hold for $(X,\epsilon\Delta)$.
+which is big. Apply the supplied *Minimal models and Mori fibre spaces for generalized log canonical Q-pairs*, 2026-09-24, [Corollary `cor:ordinary`](../input/openai/generalized-lc-minimal-models/README.md), and *Log abundance in characteristic zero*, the same date, [Theorem `thm:main`](../input/openai/log-abundance/README.md), both at source commit `1581d4cbdd69a0faf34b2089614fe2a814316a6a`. Their ordinary effective-boundary hypotheses hold for $(X,\epsilon\Delta)$.
 
 They produce a nonextracting good minimal model followed by the birational semiample contraction of its big adjoint. This proves finite generation of the branch section ring and constructs (4). Rescaling $\epsilon$ changes only the Veronese convention, so $T$ is the branch ample model. A sufficiently divisible Veronese is generated in degree one, giving $N$ as above.
 

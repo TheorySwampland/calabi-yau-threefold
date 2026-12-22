@@ -50,7 +50,7 @@ R_5/(R_1R_4)\xrightarrow{\sim}H^0(B_0,5H).
 }
 $$
 
-These are restriction and multiplication identities, not merely equal dimensions. They are recorded in `work/finite-base-cubic-recovery.md`, Sections 1–3, linked by the [pinned source-recovery result at e2eebb6](https://github.com/ACACIA0047/research-atlas-cache/blob/e2eebb6e4c082f76f1e357648eac7e90867335c5/problem/0002-calabi-yau-threefold-hodge-bound/attempt/20261028-source-recovery-threshold/output/result.md).
+These are restriction and multiplication identities, not merely equal dimensions. They are recorded in `work/finite-base-cubic-recovery.md`, Sections 1–3, linked by the [pinned source-recovery result at e2eebb6](https://github.com/TheorySwampland/research-atlas-cache/blob/e2eebb6e4c082f76f1e357648eac7e90867335c5/problem/0002-calabi-yau-threefold-hodge-bound/attempt/20261028-source-recovery-threshold/output/result.md).
 
 ## The double image has no divisorial normalization defect
 

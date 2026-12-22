@@ -74,7 +74,7 @@ K_W+tB=tM+(1-2t)K_W.
 \tag{4}
 $$
 
-Over $Y$, this is a negative multiple of $K_W$. The [adopted log minimal-model theorem](../input/openai/generalized-lc-minimal-models/sections/01-introduction.tex) applies to this actual effective klt boundary in its relative form. The resulting steps are $M$-neutral. The fixed Cartier divisor $A$ pulls back on every model, so integrality of $M$ is preserved. $\square$
+Over $Y$, this is a negative multiple of $K_W$. The [adopted log minimal-model theorem](../input/openai/generalized-lc-minimal-models/README.md) applies to this actual effective klt boundary in its relative form. The resulting steps are $M$-neutral. The fixed Cartier divisor $A$ pulls back on every model, so integrality of $M$ is preserved. $\square$
 
 In the retained section-atomic scope, with $r=h^0(H)\ge8$, the initial map $g$ is small. To see this, the degree-zero semistable normal bundle gives
 

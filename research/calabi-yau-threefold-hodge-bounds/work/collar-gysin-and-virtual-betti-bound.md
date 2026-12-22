@@ -127,7 +127,7 @@ with connected fibers. If \(c_2(X)[\beta]=0\), the general fiber is an abelian s
 D\not\equiv0,\qquad D\text{ is nef},\qquad \nu(D)=1.
 \]
 
-Apply the accepted [*Numerical Semiampleness of Nef Adjoint Divisors*, Corollary 1.2](../input/openai/numerical-semiampleness/sections/introduction.tex), the October 3, 2026 source at commit `1581d4cbdd69a0faf34b2089614fe2a814316a6a`. Its exact hypotheses hold for the projective klt pair \((X,0)\), with \(K_X\equiv0\), and the nef rational Cartier divisor \(D\). It provides a semiample rational divisor numerically equivalent to \(D\). Its morphism has image dimension \(\nu(D)=1\). Stein factorization gives a connected-fiber morphism to a smooth projective curve \(C\). The injection \(H^1(C,\mathcal O_C)\hookrightarrow H^1(X,\mathcal O_X)=0\) makes \(C\simeq\mathbb P^1\), proving the asserted fibration.
+Apply the accepted [*Numerical Semiampleness of Nef Adjoint Divisors*, Corollary 1.2](../input/openai/numerical-semiampleness/README.md), the October 3, 2026 source at commit `1581d4cbdd69a0faf34b2089614fe2a814316a6a`. Its exact hypotheses hold for the projective klt pair \((X,0)\), with \(K_X\equiv0\), and the nef rational Cartier divisor \(D\). It provides a semiample rational divisor numerically equivalent to \(D\). Its morphism has image dimension \(\nu(D)=1\). Stein factorization gives a connected-fiber morphism to a smooth projective curve \(C\). The injection \(H^1(C,\mathcal O_C)\hookrightarrow H^1(X,\mathcal O_X)=0\) makes \(C\simeq\mathbb P^1\), proving the asserted fibration.
 
 For a general smooth fiber \(S\), the normal bundle is trivial, and adjunction gives \(K_S\simeq\mathcal O_S\). Its numerical divisor class is a positive multiple of \(D\). The tangent exact sequence on \(S\) gives
 

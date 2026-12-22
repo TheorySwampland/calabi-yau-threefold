@@ -247,7 +247,7 @@ There is a quadratic source section nonzero at $p$ by the inherited restriction 
 
 **Arithmetic-genus-one extension.** The proposition and every subsequent all-smooth reduced-base conclusion in this note remain valid if each witness is merely an integral projective curve of arithmetic genus one, smooth at its marked base point, with $H|_C=\mathcal O_C(p)$. Indeed $h^0(\mathcal O_C(p))=1$: if a second section existed, it would not vanish at $p$, and together with the canonical section would define a finite degree-one map $C\to\mathbf P^1$, forcing $C\simeq\mathbf P^1$. Riemann–Roch gives $h^0(\mathcal O_C(2p))\ge2$, while the evaluation sequence at $p$ bounds it by $h^0(\mathcal O_C(p))+1=2$. Thus the same two-dimensional degree-two system, tangent point, and simple ramification at the smooth marked point are available. No smooth normal bundle or formal-neighborhood hypothesis is used in the later algebraic argument. Rational degree-one witnesses are not covered by this extension.
 
-The supplied witness-existence result does not force arithmetic genus one. The pinned [minimum-selector base-line criterion, Result (6) and its nonbase-curve proof](https://github.com/ACACIA0047/calabi-yau-threefold/blob/535f63be490220aa2c32d32dcb444323f30d7892/research/calabi-yau-threefold-hodge-bounds/work/minimum-selector-base-line-criterion.md) gives $p\in C_{\mathrm{sm}}$, $H|_C=\mathcal O_C(p)$, and only $p_a(C)\le1$. The cache's `elliptic-witness-jet-budget.md`, Section 1, equation (1.3), retains exactly that scope. Thus the additional hypothesis here excludes the surviving rational-witness alternative; it does not follow from degree one alone.
+The supplied witness-existence result does not force arithmetic genus one. The pinned [minimum-selector base-line criterion, Result (6) and its nonbase-curve proof](https://github.com/TheorySwampland/calabi-yau-threefold/blob/535f63be490220aa2c32d32dcb444323f30d7892/research/calabi-yau-threefold-hodge-bounds/work/minimum-selector-base-line-criterion.md) gives $p\in C_{\mathrm{sm}}$, $H|_C=\mathcal O_C(p)$, and only $p_a(C)\le1$. The cache's `elliptic-witness-jet-budget.md`, Section 1, equation (1.3), retains exactly that scope. Thus the additional hypothesis here excludes the surviving rational-witness alternative; it does not follow from degree one alone.
 
 Now suppose **every** original base point is reduced and has such a smooth elliptic degree-one witness, or the stated arithmetic-genus-one replacement. Retain the actual inequalities
 
@@ -255,7 +255,7 @@ $$
 \boxed{r-9\Delta\ge2,\qquad d>8\Delta.}
 $$
 
-These are exactly the hypotheses of Theorem 3.1 and Section 4 of `work/jet-nef-effective-stabilization.md`, linked by the [pinned source-recovery result](https://github.com/ACACIA0047/research-atlas-cache/blob/e2eebb6e4c082f76f1e357648eac7e90867335c5/problem/0002-calabi-yau-threefold-hodge-bound/attempt/20261028-source-recovery-threshold/output/result.md). In this scope the adopted statements are
+These are exactly the hypotheses of Theorem 3.1 and Section 4 of `work/jet-nef-effective-stabilization.md`, linked by the [pinned source-recovery result](https://github.com/TheorySwampland/research-atlas-cache/blob/e2eebb6e4c082f76f1e357648eac7e90867335c5/problem/0002-calabi-yau-threefold-hodge-bound/attempt/20261028-source-recovery-threshold/output/result.md). In this scope the adopted statements are
 
 $$
 h^1(Z_{\mathrm{res}},nM)\le\Delta\quad(n\ge1),\qquad
@@ -400,7 +400,7 @@ This is a statement about the complete source multiplication $R_2^2\to R_4$. It 
 
 ## Generation of the complete even source ring
 
-Retain the inherited basepoint-freeness of $2H$ in this branch, with its stated internal free-double dependency. This input is recorded in `work/finite-base-cubic-recovery.md`, Sections 1–2, linked by the [pinned source-recovery result](https://github.com/ACACIA0047/research-atlas-cache/blob/e2eebb6e4c082f76f1e357648eac7e90867335c5/problem/0002-calabi-yau-threefold-hodge-bound/attempt/20261028-source-recovery-threshold/output/result.md).
+Retain the inherited basepoint-freeness of $2H$ in this branch, with its stated internal free-double dependency. This input is recorded in `work/finite-base-cubic-recovery.md`, Sections 1–2, linked by the [pinned source-recovery result](https://github.com/TheorySwampland/research-atlas-cache/blob/e2eebb6e4c082f76f1e357648eac7e90867335c5/problem/0002-calabi-yau-threefold-hodge-bound/attempt/20261028-source-recovery-threshold/output/result.md).
 
 Let
 

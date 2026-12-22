@@ -10,9 +10,9 @@ Throughout, a smooth strict Calabi–Yau threefold means the exact class in the 
 
 The following supplied results are accepted at source commit 1581d4c, with no independent audit.
 
-* [Generalized minimal-model existence, Theorem thm:main and Corollary cor:ordinary](../input/openai/generalized-lc-minimal-models/sections/01-introduction.tex), version 2026-09-24: an effective rational ordinary lc boundary has a log minimal model when its adjoint is pseudo-effective. The map extracts no divisors and satisfies the stated discrepancy comparison.
-* [Log abundance, Theorem thm:main](../input/openai/log-abundance/sections/introduction.tex), version 2026-09-24: a nef rational lc adjoint is semiample.
-* [Numerical semiampleness, Corollary cor:cy](../input/openai/numerical-semiampleness/sections/introduction.tex), version 2026-10-03: a rational nef divisor on a projective klt Calabi–Yau pair is numerically semiample. On a smooth strict threefold this is actual semiampleness, because the numerically trivial part of its Picard group is finite.
+* [Generalized minimal-model existence, Theorem thm:main and Corollary cor:ordinary](../input/openai/generalized-lc-minimal-models/README.md), version 2026-09-24: an effective rational ordinary lc boundary has a log minimal model when its adjoint is pseudo-effective. The map extracts no divisors and satisfies the stated discrepancy comparison.
+* [Log abundance, Theorem thm:main](../input/openai/log-abundance/README.md), version 2026-09-24: a nef rational lc adjoint is semiample.
+* [Numerical semiampleness, Corollary cor:cy](../input/openai/numerical-semiampleness/README.md), version 2026-10-03: a rational nef divisor on a projective klt Calabi–Yau pair is numerically semiample. On a smooth strict threefold this is actual semiampleness, because the numerically trivial part of its Picard group is finite.
 
 The bounded collection $\mathscr F$ of fibred smooth strict Calabi–Yau threefolds is supplied by [Engel–Filipazzi–Greer–Mauri–Svaldi, Corollaries 1.2 and 8.3](https://arxiv.org/html/2507.00973v1). Its finite smooth-deformation-and-flop saturation is denoted by $\operatorname{Sat}(\mathscr F)$.
 

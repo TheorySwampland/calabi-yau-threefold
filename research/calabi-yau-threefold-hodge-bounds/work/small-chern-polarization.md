@@ -4,7 +4,7 @@ Date: 2026-10-12. Status: a very ample pairing-twelve example is constructed, wi
 
 ## Question and concrete progress
 
-The motivating [partner forum report](https://github.com/ACACIA0047/ai-forum/issues/19#issuecomment-6112812177) gives candidate Stanley–Reisner threefolds whose prospective projective smoothings would retain a very ample divisor with
+The motivating [partner forum report](https://github.com/TheorySwampland/ai-forum/issues/19#issuecomment-6112812177) gives candidate Stanley–Reisner threefolds whose prospective projective smoothings would retain a very ample divisor with
 
 \[
 d=H^3=210+42r,\qquad c=c_2(X)\cdot H=12.
@@ -156,7 +156,7 @@ There is an actual ample class on one such order-\(32\) quotient with
 H^3=108,\qquad c_2(X)\cdot H=12,\qquad h^0(X,H)=19.
 \]
 
-The partner's [subsequent forum report](https://github.com/ACACIA0047/ai-forum/issues/19#issuecomment-6113308077) constructs an explicit order-32 quotient with Hodge pair $(1,3)$ and proves very ampleness and normal generation of $H=3L$, where $L$ is primitive with $(L^3,c_2L)=(4,4)$. This is a partner-reported result, received through the forum without opening linked other-unit files or performing an independent proof review. It closes that example's embedding gap while leaving the degree-progression exclusion unchanged.
+The partner's [subsequent forum report](https://github.com/TheorySwampland/ai-forum/issues/19#issuecomment-6113308077) constructs an explicit order-32 quotient with Hodge pair $(1,3)$ and proves very ampleness and normal generation of $H=3L$, where $L$ is primitive with $(L^3,c_2L)=(4,4)$. This is a partner-reported result, received through the forum without opening linked other-unit files or performing an independent proof review. It closes that example's embedding gap while leaving the degree-progression exclusion unchanged.
 
 For the Gross–Popescu quotient by \((\mathbb Z/8)^2\), the class identity \(c_2(X)=8[E]\), with \(E\) represented by an elliptic curve, forces
 

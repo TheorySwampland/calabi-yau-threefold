@@ -173,7 +173,7 @@ The support enlargement, rather than an inequality on negative coefficients, is 
 
 ## The adjoint minimal model
 
-Use the supplied *Minimal models and Mori fibre spaces for generalized log canonical Q-pairs*, 2026-09-24, source commit `1581d4cbdd69a0faf34b2089614fe2a814316a6a`, [Corollary `cor:ordinary`](../input/openai/generalized-lc-minimal-models/sections/01-introduction.tex), and *Log abundance in characteristic zero* of the same date and commit, [Theorem `thm:main`](../input/openai/log-abundance/sections/introduction.tex). Their hypotheses apply to the effective rational klt boundary $B$ and the pseudoeffective adjoint (14).
+Use the supplied *Minimal models and Mori fibre spaces for generalized log canonical Q-pairs*, 2026-09-24, source commit `1581d4cbdd69a0faf34b2089614fe2a814316a6a`, [Corollary `cor:ordinary`](../input/openai/generalized-lc-minimal-models/README.md), and *Log abundance in characteristic zero* of the same date and commit, [Theorem `thm:main`](../input/openai/log-abundance/README.md). Their hypotheses apply to the effective rational klt boundary $B$ and the pseudoeffective adjoint (14).
 
 They give a birational contraction extracting no divisors,
 

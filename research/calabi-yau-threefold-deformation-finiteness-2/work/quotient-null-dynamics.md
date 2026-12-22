@@ -8,7 +8,7 @@ Let \(Y\) be a smooth projective complex threefold with \(K_Y\simeq\mathcal O_Y\
 
 The proved positive result is that an infinite-order automorphism of zero entropy supplies an integral nef Chern-null class, and its norm supplies such a class on \(X\) in every Picard rank. The extraction uses actual automorphism powers. Replacing those powers by the abstract unipotent part of a positive-entropy matrix is not justified.
 
-The accepted [numerical-semiampleness input, version 2026-10-03, Corollary `cor:cy`](../input/openai/numerical-semiampleness/sections/introduction.tex) turns a rational nef class into a semiample numerical representative. Its rationality hypothesis remains in force. The retained real-class result and rank-two averaging argument are in [quotient exceptional degree](quotient-exceptional-degree.md).
+The accepted [numerical-semiampleness input, version 2026-10-03, Corollary `cor:cy`](../input/openai/numerical-semiampleness/README.md) turns a rational nef class into a semiample numerical representative. Its rationality hypothesis remains in force. The retained real-class result and rank-two averaging argument are in [quotient exceptional degree](quotient-exceptional-degree.md).
 
 ## Polynomial orbit theorem
 

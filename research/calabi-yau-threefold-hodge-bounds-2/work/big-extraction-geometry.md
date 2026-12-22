@@ -192,7 +192,7 @@ K_S+B\sim_{\mathbf Q}N:=\Gamma^-+\frac1{2e}E,
 \tag{13}
 $$
 
-Its positive coefficients lie in a fixed finite set once $e$ is bounded. In the big branch, $K_S+B$ is big. Apply the supplied *Minimal models and Mori fibre spaces for generalized log canonical Q-pairs*, 2026-09-24, source commit `1581d4c`, [Corollary `cor:ordinary`](../input/openai/generalized-lc-minimal-models/sections/01-introduction.tex), and *Log abundance in characteristic zero*, same date and commit, [Theorem `thm:main`](../input/openai/log-abundance/sections/introduction.tex), exactly as in the existing support theorem. They give a good minimal model and hence finite generation of a sufficiently divisible adjoint section ring.
+Its positive coefficients lie in a fixed finite set once $e$ is bounded. In the big branch, $K_S+B$ is big. Apply the supplied *Minimal models and Mori fibre spaces for generalized log canonical Q-pairs*, 2026-09-24, source commit `1581d4c`, [Corollary `cor:ordinary`](../input/openai/generalized-lc-minimal-models/README.md), and *Log abundance in characteristic zero*, same date and commit, [Theorem `thm:main`](../input/openai/log-abundance/README.md), exactly as in the existing support theorem. They give a good minimal model and hence finite generation of a sufficiently divisible adjoint section ring.
 
 Since $N$ has full support $E$, the ring $A$ in (4) is the degree-zero part of that section ring localized at the section defining a divisible multiple of $N$. Therefore $A$ is finitely generated. Bigness gives $\operatorname{Frac}A=K$. By (5), $C$ is the normalization of the finitely generated domain $A$ in the finite extension $L/K$, so $C$ is a finite $A$-module and
 

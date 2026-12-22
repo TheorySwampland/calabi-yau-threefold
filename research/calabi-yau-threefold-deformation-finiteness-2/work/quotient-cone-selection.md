@@ -202,6 +202,6 @@ The [equivariant cubic-stabilizer theorem](equivariant-cubic-selection.md) and T
 * [Finite-cover descent](finite-cover-descent.md) and [finite quotient numerical data](quotient-numerical-data.md): the retained bounded-source input and arithmetic numerical reduction.
 * Martinelli–Schreieder–Tasin, [October 1, 2018 author manuscript](https://www.mathematik.uni-muenchen.de/~schreied/MinModBdd.pdf), Corollary 10: converts (6) into algebraic boundedness.
 * Wilson, [arXiv:1706.01268v8](https://arxiv.org/pdf/1706.01268v8), April 25, 2023, Theorem 0.3 and §1: fixed-data context and the positive-index cone. Its simply-connected theorem is not applied directly to the quotients.
-* [Numerical Semiampleness of Nef Adjoint Divisors](../input/openai/numerical-semiampleness/sections/introduction.tex), October 3, 2026, Corollary `cor:cy`, pinned by [input authority](../input/README.md): used only in the conditional nef-attainment observations.
+* [Numerical Semiampleness of Nef Adjoint Divisors](../input/openai/numerical-semiampleness/README.md), October 3, 2026, Corollary `cor:cy`, pinned by [input authority](../input/README.md): used only in the conditional nef-attainment observations.
 
 The exact norm Chern identity, the slice criterion, the binary coefficient test, and the rational-escape deduction are proved in this note.

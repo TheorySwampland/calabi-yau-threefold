@@ -127,7 +127,7 @@ The converse fails: high exceptional degree can be entirely a marking phenomenon
 
 ## An actual degree-escape example
 
-The pinned cache's [Schoen marking construction](https://github.com/ACACIA0047/research-atlas-cache/blob/3849a09b2b61bb6bf30c028093dedc8b27f6e213/problem/0056-calabi-yau-threefold-deformation-finiteness/attempt/20261027-contraction-and-flop-inertia/flop-schoen-obstruction.md) gives one fixed smooth projective strict CY3 \(Y\), a fixed integral divisor \(E\), and actual projectively contractible nodal curves \(C_n\) with
+The pinned cache's [Schoen marking construction](https://github.com/TheorySwampland/research-atlas-cache/blob/3849a09b2b61bb6bf30c028093dedc8b27f6e213/problem/0056-calabi-yau-threefold-deformation-finiteness/attempt/20261027-contraction-and-flop-inertia/flop-schoen-obstruction.md) gives one fixed smooth projective strict CY3 \(Y\), a fixed integral divisor \(E\), and actual projectively contractible nodal curves \(C_n\) with
 
 \[
 EC_n=-1,\qquad

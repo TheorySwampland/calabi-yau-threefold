@@ -106,7 +106,7 @@ $$
 K_Y+\Delta_Y\sim_{\mathbf Q}K_Y+7G
 $$
 
-is nef. The adopted [log-abundance theorem](../input/openai/log-abundance/main.tex), in its projective effective-rational-boundary form, makes it semiample. This is an application to the actual klt pair just constructed; no independent audit of the supplied theorem is needed.
+is nef. The adopted [log-abundance theorem](../input/openai/log-abundance/README.md), in its projective effective-rational-boundary form, makes it semiample. This is an application to the actual klt pair just constructed; no independent audit of the supplied theorem is needed.
 
 The restriction of this semiample divisor to the geometric generic surface has Iitaka dimension zero. Its semiample morphism therefore has image of dimension at most one and is constant on the generic fibre of $g$. If its image is a curve, the map factors through $\mathbf P^1$: the induced function field lies in $k$, and the resulting rational map from the smooth projective base curve extends everywhere. Equality on a dense open makes the factorization global. If the image is a point, the divisor is rationally trivial. In either case,
 
