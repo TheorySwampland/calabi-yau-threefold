@@ -6,21 +6,21 @@
 
 * 本稿独立陈述的主张是定理 1.1 和 1.3。光滑部分只需一端，终点分类需要任意 Weil 素除子的下界、相邻极化的属估计、绝对喷射和两个端点分别取极限。定理 3.1、6.1、7.1 是证明中可独立读的几何估计。引理 8.1 是反证内部的陈述。第 9 节的零泛函分类来自 Oguiso–Sakurai。
 * 第 10 节先只沿大有理边界作实际收缩。遇到立方为零的类，先拉回到原光滑模型，所以 (S) 只需预印本对光滑来源上该类的特例。转成变形有限性还单列 (F) 与 (V)，另引 Birkar 推论 1.6。**秩一原始 ample Cartier 生成元的立方没有统一上界证明。** 目标允许非 $\mathbf Q$-factorial 及正维奇异集，光滑秩一本身也包含在内。
-* [相邻稿](../threefold-hodge-bound/README.md) 取本仓 `0a8a991f2e61e7e0fd56075116f56fad55f902b7`，并对照其[连续底稿](../../../../research-atlas-cache/problem/0002-calabi-yau-threefold-hodge-bound/attempt/20261211-atlas-2-intrinsic-bound/manuscript.tex) `9ebdbad14b8e879e62d1b4db288e988107536f52` 及 `eae0e8c1a95882c4f2c750605f83f510dbf9ccbe` 的整理。该稿是第 2 题候选证明。本文与其共用部分排版、编译和检查代码，均说明 OpenAI 对角线来源。本文未复用其数学结论，没有重复提出 Hodge 上界或声称优先权。
+* [相邻稿](../threefold-hodge-bound/README.md) 取本仓 `0a8a991f2e61e7e0fd56075116f56fad55f902b7`，并对照其[连续底稿](https://github.com/TheorySwampland/research-atlas-cache/blob/main/problem/0002-calabi-yau-threefold-hodge-bound/attempt/20261211-atlas-2-intrinsic-bound/manuscript.tex) `9ebdbad14b8e879e62d1b4db288e988107536f52` 及 `eae0e8c1a95882c4f2c750605f83f510dbf9ccbe` 的整理。该稿是第 2 题候选证明。本文与其共用部分排版、编译和检查代码，均说明 OpenAI 对角线来源。本文未复用其数学结论，没有重复提出 Hodge 上界或声称优先权。
 * 纸面推导供 Owner 审阅。没有开 Lean 编译、证明重放或 Comparator 验收。外部未独立核准的手稿保留文献身份及具体用途。本次未定位到需要撤下两项主张的致命缺口。
 
 ## 版本与来源
 
-* [问题登记](../../../../research-task/problem/cy3-56/status.toml) 与[此前评估](../../../../research-task/problem/cy3-56/review.md) 为 `04c8d54a0360cb69a1a367f75580c1c4d5343076`。登记为 Partial。[本地原题](../../../../research-atlas-cache/problem/0056-calabi-yau-threefold-deformation-finiteness/problem.md) 和官方 `a722fedb9ed234a86b93970e30ffcc32a6a0c9f5` 的文件对象相同。最新逐项核对及文献修正写入 [PRIOR.md](PRIOR.md)。
+* [问题登记](../../../../research-task/problem/cy3-56/status.toml) 与[此前评估](../../../../research-task/problem/cy3-56/review.md) 为 `04c8d54a0360cb69a1a367f75580c1c4d5343076`。登记为 Partial。[本地原题](https://github.com/TheorySwampland/research-atlas-cache/blob/main/problem/0056-calabi-yau-threefold-deformation-finiteness/problem.md) 和官方 `a722fedb9ed234a86b93970e30ffcc32a6a0c9f5` 的文件对象相同。最新逐项核对及文献修正写入 [PRIOR.md](PRIOR.md)。
 * [本仓旧单元](../../research/calabi-yau-threefold-deformation-finiteness-3/ENTRY.md) 以 `82c442eae87668790e0afd82f610fde7358cef9d` 为准。[实际态射与次数传递](../../research/calabi-yau-threefold-deformation-finiteness-3/work/nef-rank-reduction.md) 第 32–93 行及[零泛函与 Klein 选择](../../research/calabi-yau-threefold-deformation-finiteness-3/work/core-chern-cone.md) 第 107–165 行与本稿起笔时一致。未采用中断交接中的开放推断或奇异曲线中心上的通用负界。
-* [本轮入口](../../../../research-atlas-cache/problem/0056-calabi-yau-threefold-deformation-finiteness/attempt/20261211-primitive-degree-and-model/ATTEMPT.md) 在写作期间持续更新。小面积曲线版 `8c1a2d6c453776af667f69d466e39d7e8b1b23a9`，结式及光滑版 `bff3bb550eb24c29697d3d07c6b6d27aa0bf674b`，奇异终点版 `55f340054981499e2584c55a2303f0c2125a4c40`。本文采用 `b270ee21a87015c479442bebaa26d07cde64843c` 修订后的终点证明，包括对全部仿射群元求积、不动集与其单位连通分支的区别、非负泛函在内点消失后的结论。
+* [本轮入口](https://github.com/TheorySwampland/research-atlas-cache/blob/main/problem/0056-calabi-yau-threefold-deformation-finiteness/attempt/20261211-primitive-degree-and-model/ATTEMPT.md) 在写作期间持续更新。小面积曲线版 `8c1a2d6c453776af667f69d466e39d7e8b1b23a9`，结式及光滑版 `bff3bb550eb24c29697d3d07c6b6d27aa0bf674b`，奇异终点版 `55f340054981499e2584c55a2303f0c2125a4c40`。本文采用 `b270ee21a87015c479442bebaa26d07cde64843c` 修订后的终点证明，包括对全部仿射群元求积、不动集与其单位连通分支的区别、非负泛函在内点消失后的结论。
 * 后续已查至 `8fe6a515dc27f0e18763e5f5e56db1abefb3a9ac`。新增了秩一 Weil 极化、ADE、曲线与铅笔、多点喷射和极限、覆盖及 flop 链等推导。与 `b270ee21` 相比，下表所用证明文件均未改动。后续结果没有被当作已确证输入，也不从有效或很充沛推出统一度数。
 * [交付复核](../../../../research-task/task/research-swarm/lean/review/cy3-56.md) 读取时 SHA-256 为 `6dcc0232894b300b4ce3b3e970725eba4ba9961188cf6214dfe16f7e4ef0d635`。这是以三次原稿及第 2 题候选为对象的纸面复核，未认证外部半丰沛性证明。
 * [正式陈述](../../../../research-atlas-comparator/lean/ResearchAtlas/Atlas0056CalabiYauThreefoldDeformationFiniteness/Challenge.lean)、[定义](../../../../research-atlas-comparator/lean/ResearchAtlas/Atlas0056CalabiYauThreefoldDeformationFiniteness/Definition.lean)、[状态](../../../../research-atlas-comparator/problem/0056-calabi-yau-threefold-deformation-finiteness/status.toml) 和[复核](../../../../research-atlas-comparator/problem/0056-calabi-yau-threefold-deformation-finiteness/review.toml) 查至 `6075d18f74b1de0a0e95d4037415c7732f467233`，所涉路径末次提交 `734bec80a6549cd948819f07436cf4fadd117616`。两个 pass 都是陈述复核。第 56 题证明体为 `sorry`。本稿的几何定理没有已编译或验收证明记录。
 
 ## 数学底稿映射
 
-以下文件均相对于[本轮工作目录](../../../../research-atlas-cache/problem/0056-calabi-yau-threefold-deformation-finiteness/attempt/20261211-primitive-degree-and-model/work/)，行号依 `b270ee21`。同名文件的工作树可能继续演化，复读时以提交为准。
+以下文件均相对于[本轮工作目录](https://github.com/TheorySwampland/research-atlas-cache/tree/main/problem/0056-calabi-yau-threefold-deformation-finiteness/attempt/20261211-primitive-degree-and-model/work)，行号依 `b270ee21`。同名文件的工作树可能继续演化，复读时以提交为准。
 
 | 成稿 | 底稿 | 采用范围 |
 | --- | --- | --- |
