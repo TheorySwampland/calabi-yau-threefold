@@ -156,7 +156,7 @@ $$
 \Delta=\frac12(F_1+F_2+F_3+F_4).
 $$
 
-Then $(W,\Delta)$ is a log-smooth klt pair, $K_W+\Delta\sim_{\mathbf Q}L$, and $L$ is big in the general-type branch. The accepted ordinary-pair [minimal-model theorem, Corollary 1.2](../input/openai/generalized-lc-minimal-models/sections/01-introduction.tex), followed by [log abundance, Theorem 1.1](../input/openai/log-abundance/sections/introduction.tex), gives its log canonical model $C$ with ample rational Cartier divisor $A_C$. This uses effective rational boundary and zero generalized nef part, in the supplied papers' stated scope.
+Then $(W,\Delta)$ is a log-smooth klt pair, $K_W+\Delta\sim_{\mathbf Q}L$, and $L$ is big in the general-type branch. The accepted ordinary-pair [minimal-model theorem, Corollary 1.2](../input/openai/generalized-lc-minimal-models/README.md), followed by [log abundance, Theorem 1.1](../input/openai/log-abundance/README.md), gives its log canonical model $C$ with ample rational Cartier divisor $A_C$. This uses effective rational boundary and zero generalized nef part, in the supplied papers' stated scope.
 
 For every sufficiently divisible $n$, the polarization $nA_C$ is generated, its pullback gives the moving part of $|nL|$, and (1) still gives its source trace $2nD$. Its volume is $n^3\operatorname{vol}(L)$. Hence the exact inflation factor on the canonical model is
 

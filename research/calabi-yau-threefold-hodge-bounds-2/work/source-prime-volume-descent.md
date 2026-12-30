@@ -78,11 +78,11 @@ $$
 K_X+\epsilon D\sim_{\mathbf Q}\epsilon D.
 $$
 
-Use the terminating choice of program supplied by the ordinary-pair specialization of the accepted [minimal-model theorem](../input/openai/generalized-lc-minimal-models/sections/01-introduction.tex). While $D$ survives, a negative divisorial contraction can contract only $D$: if another prime were contracted, a general contracted curve in that prime would not lie in $D$, and its intersection with the effective Cartier divisor $D$ would be nonnegative.
+Use the terminating choice of program supplied by the ordinary-pair specialization of the accepted [minimal-model theorem](../input/openai/generalized-lc-minimal-models/README.md). While $D$ survives, a negative divisorial contraction can contract only $D$: if another prime were contracted, a general contracted curve in that prime would not lie in $D$, and its intersection with the effective Cartier divisor $D$ would be nonnegative.
 
 All preceding small steps are $K$-trivial flops. The inherited threefold smooth-flop result keeps those source models smooth. On each such model the strict transform of $D$ is still a prime with the same section ring and Iitaka dimension zero.
 
-The program cannot stop with a nonzero nef transform of $D$. The accepted [log abundance theorem](../input/openai/log-abundance/sections/introduction.tex), applied to the effective rational boundary $\epsilon D$, would make a positive multiple of $D$ generated. A generated divisor of Iitaka dimension zero is trivial. A nonzero effective divisor on a connected projective variety cannot have a positive multiple that is principal. Thus a divisorial contraction of $D$ must occur.
+The program cannot stop with a nonzero nef transform of $D$. The accepted [log abundance theorem](../input/openai/log-abundance/README.md), applied to the effective rational boundary $\epsilon D$, would make a positive multiple of $D$ generated. A generated divisor of Iitaka dimension zero is trivial. A nonzero effective divisor on a connected projective variety cannot have a positive multiple that is principal. Thus a divisorial contraction of $D$ must occur.
 
 After that contraction the boundary is zero, so its adjoint is already nef and the program may stop. This proves the form (2). The nowhere-zero source volume form has zero divisor at every prime of $Y$: all such primes are represented on the smooth source. It therefore defines the Cartier Weil canonical divisor $K_Y=0$. On a common smooth resolution its orders are nonnegative, being the orders of the pullback from the original smooth Calabi–Yau. Hence $Y$ is Gorenstein canonical and (2) is crepant.
 
